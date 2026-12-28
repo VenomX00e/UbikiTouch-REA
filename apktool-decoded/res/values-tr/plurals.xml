@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="other">%d düğüm</item>
+        <item quantity="one">%d düğüm</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="other">%2$s tarihinden beri %1$d katkı</item>
+        <item quantity="one">%2$s tarihinden beri %1$d katkı</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="other">Son 12 ayda %1$d katkı</item>
+        <item quantity="one">Son 12 ayda %1$d katkı</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="other">%2$s olmak için %1$d puan daha</item>
+        <item quantity="one">%2$s olmak için %1$d puan daha</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="other">%1$d destek puanı</item>
+        <item quantity="one">%1$d destek puanı</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="other">Düzenli bahşiş: %1$d ay</item>
+        <item quantity="one">Düzenli bahşiş: %1$d ay</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d yeni bildirim</item>
+        <item quantity="one">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="other">%1$s · %2$d katkı</item>
+        <item quantity="one">%1$s · %2$d katkı</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="other">"İmleci tüm özellikleri açık olarak %1$d hareket daha deneyebilirsiniz. Bunları kalıcı olarak kullanmak için Pro sürümü edinin:
+• uzun tıklamalar ve sürükleme
+• izleyici boyutu ve renkleri
+• ve dahası…
+Aynı zamanda geliştiriciyi de desteklemiş olursunuz. Teşekkürler!"</item>
+        <item quantity="one">"İmleci tüm özellikleri açık olarak %1$d hareket daha deneyebilirsiniz. Bunları kalıcı olarak kullanmak için Pro sürümü edinin:
+• uzun tıklamalar ve sürükleme
+• izleyici boyutu ve renkleri
+• ve dahası…
+Aynı zamanda geliştiriciyi de desteklemiş olursunuz. Teşekkürler!"</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="other">%1$d sürüm</item>
+        <item quantity="one">%1$d sürüm</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="other">Daha fazla seçenek için %1$d saniye bekleyin</item>
+        <item quantity="one">Daha fazla seçenek için %1$d saniye bekleyin</item>
+    </plurals>
+</resources>

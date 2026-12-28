@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_recent_apps_appearance_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_apps_36dp" android:enabled="true" android:title="@string/rows_recent_apps_title" android:key="RECENT_APPS_ROWS_COUNT_PREF" android:defaultValue="3" app:seekBarDialogVisible="false" app:seekBarInterval="1" app:seekBarLayout="@integer/tick_layout_six" app:seekBarMaxValue="6" app:seekBarMinValue="1" />
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_apps_36dp" android:enabled="true" android:title="@string/cols_recent_apps_title" android:key="RECENT_APPS_COLS_COUNT_PREF" android:defaultValue="4" app:seekBarDialogVisible="false" app:seekBarInterval="1" app:seekBarLayout="@integer/tick_layout_six" app:seekBarMaxValue="6" app:seekBarMinValue="1" />
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_icon_resize_36dp" android:enabled="true" android:title="@string/icon_size_recent_apps_title" android:key="RECENT_APPS_ICON_SIZE_PREF" app:seekBarDefaultValue="48" app:seekBarInterval="1" app:seekBarMaxValue="72" app:seekBarMinValue="10" app:seekBarUnit="" />
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_baseline_control_camera_36" android:entries="@array/position_entries" android:title="@string/recents_apps_position_title" android:key="RECENT_APPS_POSITION_PREF" android:summary="%s" android:defaultValue="8" android:entryValues="@array/position_values" />
+</PreferenceScreen>

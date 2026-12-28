@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_permissions_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/required_permission" android:key="CATEGORY_REQUIRED_PERMISSION">
+        <eu.toneiv.preference.AdvancedPreferenceButtons android:icon="@drawable/ic_warning_black_36dp" android:title="@string/accessiblity_permission" android:key="ACCESSIBLITY_PERMISSION_PREF" />
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_settings_36dp" android:title="@string/keep_accessibility_running_title" android:key="KEEP_ACCESSIBLITY_PERMISSION_RUNNING_PREF" android:summary="@string/keep_accessibility_running_summary" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/advanced_permissions_title">
+        <eu.toneiv.preference.AdvancedPreferenceButtons android:icon="@drawable/ic_warning_black_36dp" android:title="@string/secure_settings_title" android:key="SECURE_PERMISSION_PREF" />
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_shizuku_36dp" android:title="@string/shizuku_permission" android:key="SHIZUKU_PERMISSION_SWITCH_PREF" android:summary="@string/shizuku_permission_explanation" android:defaultValue="false" />
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_hashtag_36dp" android:title="@string/root_permission" android:key="ROOT_PERMISSION_SWITCH_PREF" android:summary="@string/root_permission_explanation" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/optional_permissions_title">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_permissions_optional_36dp" android:title="@string/optional_permissions_title" android:key="MENU_OPTIONAL_PERMISSIONS_PREF" android:summary="@string/optional_permissions_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

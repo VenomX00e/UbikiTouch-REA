@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_custom_actions_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/custom_actions" android:key="CUSTOM_ACTION_MANAGER_CATEGORY" />
+    <PreferenceCategory android:title="@string/default_action_category_title">
+        <eu.toneiv.preference.AdvancedPreference android:title="@string/default_action_title" android:key="CUSTOM_ACTION_DEFAULT_ACTION" android:summary="@string/default_action_summary" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_apps_36dp" android:title="@string/default_action_by_app_title" android:key="APP_ACTION_DEFAULT_ACTION" android:summary="@string/default_action_by_app_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

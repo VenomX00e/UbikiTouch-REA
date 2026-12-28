@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_favorite_apps_blacklist_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.FavoriteListAppsPreference android:title="@string/favorite_apps_title" android:key="FAVORITE_APPS_LISTED_PREF" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_restore_36dp" android:title="@string/restore" android:key="RESTORE_LAST_APPS_LISTED_PREF" />
+    <PreferenceCategory android:title="@string/grid_size">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_apps_36dp" android:enabled="true" android:title="@string/rows_favorite_apps_title" android:key="FAVORITE_APPS_ROWS_COUNT_PREF" android:defaultValue="3" app:seekBarDialogVisible="false" app:seekBarInterval="1" app:seekBarLayout="@integer/tick_layout_six_favorite_apps" app:seekBarMaxValue="6" app:seekBarMinValue="1" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_apps_36dp" android:enabled="true" android:title="@string/cols_favorite_apps_title" android:key="FAVORITE_APPS_COLS_COUNT_PREF" android:defaultValue="4" app:seekBarDialogVisible="false" app:seekBarInterval="1" app:seekBarLayout="@integer/tick_layout_six_favorite_apps" app:seekBarMaxValue="6" app:seekBarMinValue="1" />
+    </PreferenceCategory>
+</PreferenceScreen>

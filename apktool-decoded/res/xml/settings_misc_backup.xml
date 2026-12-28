@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_misc_backup_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/preferences">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_save_36dp" android:title="@string/export_preferences_title" android:key="EXPORT_PREFERENCES_PREF" android:summary="@string/export_preferences_summary" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_file_download_36dp" android:title="@string/import_preferences_title" android:key="IMPORT_PREFERENCES_PREF" android:summary="@string/import_preferences_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/custom_actions">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_script_1" android:title="@string/manage_custom_action_backup_title" android:key="MANAGE_CUSTOM_ACTIONS_BACKUP_PREF" android:summary="@string/manage_custom_action_backup_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/custom_action_and_preferences">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_save_36dp" android:title="@string/export_custom_actions_and_preferences_title" android:key="EXPORT_PREFERENCES_ZIP_PREF" android:summary="@string/export_custom_actions_and_preferences_summary" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_file_download_36dp" android:title="@string/import_custom_actions_and_preferences_title" android:key="IMPORT_PREFERENCES_ZIP_PREF" android:summary="@string/import_custom_actions_and_preferences_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

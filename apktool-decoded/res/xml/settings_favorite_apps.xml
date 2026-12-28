@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_favorite_apps_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_app_registration_36" android:title="@string/list_favorite_apps_title" android:key="MENU_FAVORITE_APPS_LIST_PREF" android:summary="@string/list_favorite_apps_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_style_36dp" android:title="@string/favorite_apps_size_appearance_title" android:key="MENU_FAVORITE_APPS_SIZE_APPEARANCE_PREF" android:summary="@string/favorite_apps_size_appearance_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/sound_and_vibration_favorite_apps_title" android:key="MENU_FAVORITE_APPS_VIBRATION_PREF" android:summary="@string/sound_and_vibration_favorite_apps_summary" app:tpShowChevron="true" />
+</PreferenceScreen>

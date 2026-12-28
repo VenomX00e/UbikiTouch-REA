@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_navbar_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/navigation_bar_title">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_navbar_36dp" android:title="@string/navigation_bar_state_title" android:key="NAVBAR_MODE_PREF" android:summary="@string/navigation_bar_state_summary_visible" android:defaultValue="false" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_info_24dp" android:persistent="false" android:title="@string/navbar_requirements_title" android:selectable="false" android:key="NAVBAR_REQUIREMENTS_INFO" android:summary="@string/navbar_requirements_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/back_gesture_category_title" android:key="BACK_GESTURE_CATEGORY">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_baseline_gesture_24dp" android:persistent="false" android:title="@string/back_gesture_edges_title" android:key="BACK_GESTURE_EDGES_DISABLED" android:summary="@string/back_gesture_edges_summary_off" android:defaultValue="false" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_info_24dp" android:persistent="false" android:title="@string/back_gesture_info_title" android:selectable="false" android:key="BACK_GESTURE_INFO" android:summary="@string/back_gesture_info_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

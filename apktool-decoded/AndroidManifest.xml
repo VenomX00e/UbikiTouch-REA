@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="eu.toneiv.ubktouch" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="oppo.permission.OPPO_COMPONENT_SAFE"/>
+    <uses-permission android:name="com.huawei.permission.external_app_settings.USE_COMPONENT"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <queries>
+        <package android:name="moe.shizuku.privileged.api"/>
+        <intent>
+            <action android:name="android.content.pm.action.CONFIRM_PIN_SHORTCUT"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <permission android:name="eu.toneiv.ubktouch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="eu.toneiv.ubktouch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="eu.toneiv.ubktouch.App" android:supportsRtl="true">
+        <activity android:exported="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsMain" android:theme="@style/Theme.AppTheme.Starting">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="eu.toneiv.ubktouch.ui.about.ActivityAbout" android:theme="@style/AppTheme"/>
+        <activity android:name="eu.toneiv.ubktouch.ui.help.ActivityHelp" android:theme="@style/AppTheme"/>
+        <activity android:name="eu.toneiv.ubktouch.ui.adb.ActivityAdb" android:theme="@style/AppTheme"/>
+        <activity android:label="@string/tuto_name" android:launchMode="singleTop" android:name="eu.toneiv.ubktouch.ui.intro.ActivityTuto" android:screenOrientation="locked" android:theme="@style/AppTheme"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsChooseAction" android:theme="@style/AppTheme"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.CustomIconUtil" android:theme="@style/AppTheme.Translucent"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsChooseAppsDefaultAction" android:theme="@style/AppTheme"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.brightness.BrightnessCalibrationActivity" android:theme="@style/AppTheme"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsChooseAppsBlackList" android:theme="@style/AppTheme"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsChooseFavoriteAppsList" android:theme="@style/AppTheme"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.custom_actions.ActivitySettingsManageCustomActions" android:theme="@style/AppTheme"/>
+        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.support.ActivitySupportProgram" android:theme="@style/AppTheme"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="true" android:name="eu.toneiv.ubktouch.service.LauncherShortcuts" android:noHistory="true" android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="eu.toneiv.ubktouch.service.StartServiceActivity" android:noHistory="true" android:stateNotNeeded="true" android:taskAffinity="" android:theme="@android:style/Theme.NoDisplay" android:windowSoftInputMode="stateUnchanged"/>
+        <service android:exported="false" android:foregroundServiceType="" android:label="@string/app_name" android:name="eu.toneiv.ubktouch.service.AccessibleService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" android:process=":service" android:stopWithTask="false">
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="This accessibility service provides the application's main functionality: a menu giving access to shortcuts defined by the user within the application."/>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/accessibility_service"/>
+        </service>
+        <service android:exported="false" android:foregroundServiceType="" android:name="eu.toneiv.ubktouch.service.MonitorService">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="This service tries to restart the application's main service (AccessibleService) if it is stopped."/>
+        </service>
+        <service android:enabled="true" android:name="eu.toneiv.ubktouch.service.IntentListener"/>
+        <service android:enabled="true" android:exported="true" android:name="eu.toneiv.ubktouch.service.NotificationListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="true" android:exported="true" android:name="eu.toneiv.ubktouch.receiver.BootLauncher">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.REBOOT"/>
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="eu.toneiv.ubktouch.receiver.PackageReplacedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="eu.toneiv.ubktouch.receiver.PermissionUpdateReceiver"/>
+        <provider android:authorities="eu.toneiv.ubktouch.eu.toneiv.ubktouch.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="eu.toneiv.ubktouch.util.JsonFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <service android:enabled="false" android:exported="true" android:icon="@drawable/ic_app_logo_36dp" android:label="@string/app_name" android:name="eu.toneiv.ubktouch.service.UbkTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true"/>
+        </service>
+        <service android:enabled="false" android:exported="true" android:icon="@drawable/ic_navbar_white_36dp" android:label="@string/navigation_bar_title" android:name="eu.toneiv.ubktouch.service.UbkNavBarTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true"/>
+        </service>
+        <service android:exported="false" android:name="eu.toneiv.ubktouch.service.MyRootService" android:process=":root"/>
+        <provider android:authorities="eu.toneiv.ubktouch.shizuku" android:enabled="true" android:exported="true" android:multiprocess="false" android:name="rikka.shizuku.ShizukuProvider" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" android:process=":service"/>
+        <provider android:authorities="eu.toneiv.ubktouch.binder_provider" android:exported="false" android:name="eu.toneiv.ubktouch.service.BinderProvider"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="eu.toneiv.ubktouch.service.TrampolineActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Trampoline"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.appcompat.app.AppLocalesMetadataHolderService">
+            <meta-data android:name="autoStoreLocales" android:value="true"/>
+        </service>
+        <activity android:exported="false" android:label="@string/time_saved_title" android:name="eu.toneiv.ubktouch.ui.stats.TimeSavedActivity" android:theme="@style/AppTheme"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="9.1.0"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="false" android:name="com.google.android.play.agesignals.AgeSharingConsentWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.Play.AgeSignals.Transparent"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <provider android:authorities="eu.toneiv.ubktouch.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+    </application>
+</manifest>

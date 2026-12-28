@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/baseline_home_24" android:id="@id/navigation_settings_home" android:title="@string/home" />
+    <item android:orderInCategory="1000" android:title="@string/custom_actions">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:icon="@drawable/ic_script_1" android:id="@id/navigation_settings_custom_actions_1" android:title="@string/customize_actions_1_subtitle" />
+                <item android:icon="@drawable/ic_script_2" android:id="@id/navigation_settings_custom_actions_2" android:title="@string/customize_actions_2_subtitle" />
+                <item android:icon="@drawable/ic_script_3" android:id="@id/navigation_settings_custom_actions_3" android:title="@string/customize_actions_3_subtitle" />
+                <item android:icon="@drawable/ic_settings_applications_36dp" android:id="@id/navigation_settings_custom_actions_advanced" android:title="@string/advanced_settings_title" />
+            </group>
+        </menu>
+    </item>
+    <item android:orderInCategory="2001" android:title="@string/category_features">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:icon="@drawable/ic_cursor_36dp" android:id="@id/navigation_settings_cursor" android:title="@string/auto_cursor_title" />
+                <item android:icon="@drawable/ic_apps_36dp" android:id="@id/navigation_settings_favorite_apps" android:title="@string/favorite_apps_title" />
+                <item android:icon="@drawable/ic_apps_recents_36dp" android:id="@id/navigation_settings_recent_apps" android:title="@string/recent_apps_title" />
+                <item android:icon="@drawable/ic_sliders_36dp" android:id="@id/navigation_settings_sliders" android:title="@string/volume_and_brightness_sliders_title" />
+                <item android:icon="@drawable/ic_more_horiz_36dp" android:id="@id/navigation_settings_misc" android:title="@string/misc" />
+            </group>
+        </menu>
+    </item>
+    <item android:orderInCategory="2002" android:title="@string/category_system">
+        <menu>
+            <group android:id="@id/grp2" android:orderInCategory="3000" android:checkableBehavior="single">
+                <item android:icon="@drawable/ic_permissions_required_36dp" android:id="@id/navigation_settings_permissions" android:title="@string/required_permissions" />
+                <item android:icon="@drawable/ic_permissions_optional_36dp" android:id="@id/navigation_settings_permissions_optional" android:title="@string/optional_permissions_title" />
+            </group>
+        </menu>
+    </item>
+    <group android:id="@id/grp3" android:visible="false" android:orderInCategory="4000" android:checkableBehavior="single">
+        <item android:icon="@drawable/ic_search_black_36dp" android:id="@id/navigation_settings_search" android:orderInCategory="5000" android:title="@string/search" />
+    </group>
+    <group android:id="@id/grp4" android:orderInCategory="6000" android:checkableBehavior="single">
+        <item android:icon="@drawable/ic_info_36dp" android:id="@id/navigation_about" android:title="@string/about" />
+    </group>
+</menu>

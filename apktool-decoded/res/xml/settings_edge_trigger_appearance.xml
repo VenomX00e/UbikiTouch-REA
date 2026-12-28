@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_edge_trigger_appearance_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.MaterialRangeBarPreference android:icon="@drawable/ic_trigger_left_36dp" android:enabled="true" android:title="@string/trigger_position_and_size_title" android:key="EDGE_POSITION_PREF" android:summary="@string/trigger_position_and_size_summary" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_gesture_36dp" android:title="@string/compatibility_with_native_android_system_gesture_title" android:key="TOTAL_EDGE_SIZE_IN_DP" android:summary="@string/compatibility_with_native_android_system_gesture_summary" />
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_unfold_more_horizontal_36dp" android:enabled="true" android:title="@string/trigger_area_thickness_title" android:key="EDGE_THICKNESS_PREF" android:summary="@string/trigger_area_thickness_summary" android:defaultValue="40" app:seekBarInterval="1" app:seekBarMaxValue="200" app:seekBarMinValue="5" app:seekBarUnit="px" />
+    <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/trigger_area_color_title" android:key="EDGE_COLOR_PREF" android:summary="@string/trigger_area_color_summary" app:cpv_showAlphaSlider="true" />
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_baseline_line_weight_24" android:entries="@array/edge_shape_entries" android:title="@string/edge_shape" android:key="EDGE_SHAPE_PREF" android:summary="%s" android:defaultValue="1" android:entryValues="@array/edge_shape_values" />
+</PreferenceScreen>

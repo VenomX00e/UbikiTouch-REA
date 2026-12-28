@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_ui_curve_animation_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/drag">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_tension_36dp" android:enabled="true" android:title="@string/drag_tension_title" android:key="DRAG_TENSION_PREF" android:summary="@string/drag_tension_Summary" android:defaultValue="1000" app:seekBarInterval="1" app:seekBarMaxValue="5000" app:seekBarMinValue="100" app:seekBarUnit="" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_friction_36dp" android:enabled="true" android:title="@string/drag_friction_title" android:key="DRAG_FRICTION_PREF" android:summary="@string/drag_friction_summary" android:defaultValue="100" app:seekBarInterval="1" app:seekBarMaxValue="500" app:seekBarMinValue="10" app:seekBarUnit="" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/release">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_tension_36dp" android:enabled="true" android:title="@string/release_tension_title" android:key="RELEASE_TENSION_PREF" android:summary="@string/release_tension_summary" android:defaultValue="1000" app:seekBarInterval="1" app:seekBarMaxValue="5000" app:seekBarMinValue="200" app:seekBarUnit="" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_friction_36dp" android:enabled="true" android:title="@string/release_friction_title" android:key="RELEASE_FRICTION_PREF" android:summary="@string/release_friction_summary" android:defaultValue="100" app:seekBarInterval="1" app:seekBarMaxValue="500" app:seekBarMinValue="20" app:seekBarUnit="" />
+    </PreferenceCategory>
+</PreferenceScreen>

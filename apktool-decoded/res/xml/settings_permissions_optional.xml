@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_permissions_optional_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.AdvancedPreferenceButtons android:icon="@drawable/ic_warning_black_36dp" android:title="@string/system_write_permission" android:key="SYSTEM_WRITE_PERMISSION_PREF" />
+    <eu.toneiv.preference.AdvancedPreferenceButtons android:icon="@drawable/ic_warning_black_36dp" android:title="@string/notification_policy_permission" android:key="NOTIFICATION_POLICY_PERMISSION_PREF" />
+    <eu.toneiv.preference.AdvancedPreferenceButtons android:icon="@drawable/ic_warning_black_36dp" android:title="@string/call_permission" android:key="CALL_PERMISSION_PREF" />
+    <eu.toneiv.preference.AdvancedPreferenceButtons android:icon="@drawable/ic_warning_black_36dp" android:title="@string/bluetooth_connect_permission" android:key="BLUETOOTH_CONNECT_PERMISSION_PREF" />
+    <eu.toneiv.preference.AdvancedPreferenceButtons android:icon="@drawable/ic_warning_black_36dp" android:title="@string/post_notification_permission" android:key="POST_NOTIFICATION_PERMISSION_PREF" />
+</PreferenceScreen>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_recent_apps_blacklist_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.BlackListAppsPreference android:title="@string/blacklisted_apps_title" android:key="RECENT_APPS_BLACKLISTED_PREF" android:summary="@string/blacklisted_apps_summary" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_restore_36dp" android:title="@string/restore" android:key="RESTORE_LAST_APPS_BLACKLISTED_PREF" />
+</PreferenceScreen>

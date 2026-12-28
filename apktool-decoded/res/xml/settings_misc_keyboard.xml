@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_misc_keyboard_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_keyboard_36dp" android:title="@string/disable_app_keyboard_title" android:key="DISABLE_APP_KEYBOARD_PREF" android:summary="@string/disable_app_keyboard_summary" android:defaultValue="false" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_keyboard_36dp" android:title="@string/show_navbar_keyboard_title" android:key="SHOW_NAVBAR_KEYBOARD_PREF" android:summary="@string/show_navbar_keyboard_summary" android:defaultValue="true" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_keyboard_36dp" android:title="@string/triggers_keyboard_title" android:key="EDGES_KEYBOARD_PREF" android:summary="@string/triggers_keyboard_summary" android:defaultValue="true" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_keyboard_36dp" android:title="@string/bottom_trigger_keyboard_title" android:key="BOTTOM_EDGE_KEYBOARD_PREF" android:summary="@string/bottom_trigger_keyboard_summary" android:defaultValue="false" />
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_keyboard_36dp" android:entries="@array/keyboard_icon_place_entries" android:title="@string/show_keyboard_options_title" android:key="SHOW_KEYBOARD_OPTIONS_PREF" android:summary="@string/show_keyboard_options_summary" android:defaultValue="0" android:entryValues="@array/keyboard_icon_place_values" />
+</PreferenceScreen>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_recent_apps_actions_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/classic_version">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_left_click_36" android:title="@string/recent_apps_define_actions_title" android:key="MENU_RECENT_APPS_ACTIONS_CLASSIC_PREF" android:summary="@string/recent_apps_define_actions_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/shizuku_version">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_left_click_36" android:title="@string/recent_apps_define_actions_title" android:key="MENU_RECENT_APPS_ACTIONS_SHIZUKU_PREF" android:summary="@string/recent_apps_define_actions_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/root_version">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_left_click_36" android:title="@string/recent_apps_define_actions_title" android:key="MENU_RECENT_APPS_ACTIONS_ROOT_PREF" android:summary="@string/recent_apps_define_actions_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

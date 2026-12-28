@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="other">%d 个节点</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="other">自 %2$s 起共 %1$d 次支持</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="other">过去 12 个月内 %1$d 次支持</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="other">再获得 %1$d 积分即可成为%2$s</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="other">%1$d 支持积分</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="other">定期打赏：%1$d 个月</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="other">%1$s · %2$d 次支持</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="other">"你还可以用解锁全部功能的光标试用 %1$d 次手势。购买 Pro 版即可永久保留：
+• 长按和拖动
+• 跟踪器大小和颜色
+• 以及更多…
+你也将支持开发者。谢谢！"</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="other">%1$d 个版本</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="other">等待%d秒以获得更多选项</item>
+    </plurals>
+</resources>

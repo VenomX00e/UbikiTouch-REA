@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_misc_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/notification_settings" android:key="NOTIFICATIONS_CATEGORY">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_notifications_active_36dp" android:title="@string/persistent_notification_title" android:key="PERSISTENT_NOTIFICATION_PREF" android:summary="@string/persistent_notification_summary" android:defaultValue="false" />
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_notifications_active_36dp" android:title="@string/icon_with_persistent_notification_title" android:key="ICON_WITH_PERSISTENT_NOTIFICATION_PREF" android:summary="@string/icon_with_persistent_notification_summary" android:dependency="PERSISTENT_NOTIFICATION_PREF" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/autostart_settings">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_power_settings_new_36dp" android:title="@string/autostart_service_title" android:key="AUTOSTART_SERVICE_PREF" android:summary="@string/autostart_service_summary" android:defaultValue="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_lock_screen_cat_title">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/outline_mobile_unlock_24" android:title="@string/misc_lock_screen_title" android:key="ACTIVATE_ON_LOCK_SCREEN_PREF" android:summary="@string/misc_lock_screen_summary" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/gesture_and_navigation_bar_title">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_navbar_36dp" android:title="@string/gesture_and_navigation_bar_title" android:key="MENU_NAVBAR_PREF" android:summary="@string/gesture_and_navigation_bar_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_blacklist_title">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_lock_36dp" android:title="@string/misc_blacklist_title" android:key="MENU_MISC_BLACKLIST_PREF" android:summary="@string/misc_blacklist_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_rotation">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_rotate_phone_36dp" android:title="@string/misc_rotation_title" android:key="MENU_MISC_TRIGGERS_PREF" android:summary="@string/misc_rotation_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_keyboard">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_keyboard_36dp" android:title="@string/misc_keyboard_title" android:key="MENU_MISC_KEYBOARD_PREF" android:summary="@string/misc_keyboard_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/notifications_pane_settings">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/outline_mobile_arrow_down_36" android:title="@string/notifications_pane_title" android:key="NOTIFICATIONS_PANE_BEHAVIOUR_PREF" android:defaultValue="false" android:summaryOn="@string/notifications_pane_summary_on" android:summaryOff="@string/notifications_pane_summary_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_sound_and_vibration_title">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/sound_and_vibration_trigger_title" android:key="MENU_MISC_VIBRATION_TRIGGER_PREF" android:summary="@string/sound_and_vibration_trigger_summary" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/sound_and_vibration_menu_title" android:key="MENU_MISC_VIBRATION_MENU_PREF" android:summary="@string/sound_and_vibration_menu_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_tile">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_app_registration_36" android:title="@string/misc_tile_title" android:key="MENU_MISC_TILE_PREF" android:summary="@string/misc_tile_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/shortcut_tile">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/baseline_app_shortcut_24" android:title="@string/misc_shortcut_tile" android:key="MENU_MISC_SHORTCUT_PREF" android:summary="@string/misc_shortcut_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_presets" android:key="MENU_MISC_PRESETS_CAT_PREF">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_tune_36dp" android:title="@string/misc_presets_title" android:key="MENU_MISC_PRESETS_PREF" android:summary="@string/misc_presets_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/prefs_themes_category_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_brightness_medium_36dp" android:entries="@array/themes_entries" android:title="@string/prefs_themes_item_actual_title" android:key="THEME_UI_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/themes_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/prefs_language_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_language_36dp" android:entries="@array/language_entries" android:title="@string/prefs_actual_language_title" android:key="LANGUAGE_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/language_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/version">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_lock_outline_36dp" android:title="@string/free_version" android:key="PURCHASE_PRO_PREF" android:summary="@string/go_pro_pay_one_keep_it_forever" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/section_tip" android:key="PURCHASE_TIP_PREF_CATEGORY">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_stars_36" android:title="@string/title_tip_program" android:key="PURCHASE_TIP_PREF" android:summary="@string/pref_badge_summary_none" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc_backup_title">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_save_36dp" android:title="@string/misc_backup_title" android:key="MENU_MISC_BACKUP_RESTORE_PREF" android:summary="@string/misc_backup_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/help">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_help_outline_36dp" android:title="@string/help_title" android:key="HELP_PREF" android:summary="@string/help_summary" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_info_36dp" android:title="@string/tutorial_title" android:key="TUTORIAL_PREF" android:summary="@string/tutorial_summary" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_lightbulb_outline_36dp" android:title="@string/tips_title" android:key="TIPS_PREF" android:summary="@string/tips_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/stats" android:key="STATS_PREF_CATEGORY">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_query_stats_24" android:title="@string/stats_title" android:key="STATS_PREF" android:summary="@string/stats_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

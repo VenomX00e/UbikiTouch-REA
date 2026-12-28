@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/dialog_item_shortcut_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/action_icon" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_margin="12.0dip" android:layout_centerVertical="true" android:contentDescription="@string/type_action" app:srcCompat="@drawable/ic_app_logo_36dp" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/icons_tint" android:id="@id/action" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@id/action_icon" />
+</RelativeLayout>

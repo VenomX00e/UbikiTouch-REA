@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_edge_actions_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.EdgeActionsPreference android:title="@string/menu_edge_menus_reference_title" android:key="EDGE_CLICK_PREF" android:summary="@string/menu_edge_menus_preference_summary" />
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_timer_36dp" android:enabled="true" android:title="@string/long_click_waiting_time_title" android:key="LONG_CLICK_WAITING_TIME_PREF" android:summary="@string/long_click_waiting_time_summary" android:defaultValue="600" app:seekBarInterval="1" app:seekBarMaxValue="2000" app:seekBarMinValue="70" app:seekBarUnit="ms" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_radio_button_checked_black_36" android:title="@string/edge_reveal_title" android:key="EDGE_REVEAL_PREF" android:defaultValue="false" android:switchTextOn="@string/edge_reveal_summary_on" android:switchTextOff="@string/edge_reveal_summary_off" />
+    <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/edge_reveal_color_title" android:key="EDGE_REVEAL_COLOR_PREF" android:summary="@string/edge_reveal_color_summary" app:cpv_showAlphaSlider="true" />
+</PreferenceScreen>

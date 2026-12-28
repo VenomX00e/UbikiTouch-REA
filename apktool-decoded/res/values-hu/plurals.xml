@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="other">%d csomópont</item>
+        <item quantity="one">%d csomópont</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="other">%1$d hozzájárulás %2$s óta</item>
+        <item quantity="one">%1$d hozzájárulás %2$s óta</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="other">%1$d hozzájárulás az elmúlt 12 hónapban</item>
+        <item quantity="one">%1$d hozzájárulás az elmúlt 12 hónapban</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="other">Még %1$d pont, és %2$s leszel</item>
+        <item quantity="one">Még %1$d pont, és %2$s leszel</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="other">%1$d támogatási pont</item>
+        <item quantity="one">%1$d támogatási pont</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="other">Ismétlődő borravaló: %1$d hónap</item>
+        <item quantity="one">Ismétlődő borravaló: %1$d hónap</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d új értesítés</item>
+        <item quantity="one">%d új értesítés</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="other">%1$s · %2$d hozzájárulás</item>
+        <item quantity="one">%1$s · %2$d hozzájárulás</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="other">"Még %1$d gesztus erejéig kipróbálhatod a kurzort minden funkcióval. Szerezd be a Pro verziót, hogy végleg megtartsd őket:
+• hosszú kattintás és húzás
+• a nyomjelző mérete és színei
+• és még sok más…
+Ezzel a fejlesztőt is támogatod. Köszönöm!"</item>
+        <item quantity="one">"Még %1$d gesztus erejéig kipróbálhatod a kurzort minden funkcióval. Szerezd be a Pro verziót, hogy végleg megtartsd őket:
+• hosszú kattintás és húzás
+• a nyomjelző mérete és színei
+• és még sok más…
+Ezzel a fejlesztőt is támogatod. Köszönöm!"</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="other">%1$d verzió</item>
+        <item quantity="one">%1$d verzió</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="other">Várjon %d másodpercet a további lehetőségekért</item>
+        <item quantity="one">Várjon %d másodpercet a további lehetőségekért</item>
+    </plurals>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_misc_triggers_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_rotate_phone_36dp" android:entries="@array/triggers_rotation_visibility_entries" android:title="@string/triggers_rotation_visibility_title" android:key="TRIGGERS_ROTATION_VISIBILITY_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/triggers_rotation_visibility_values" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_rotate_phone_36dp" android:title="@string/triggers_rotate_title" android:key="ROTATE_TRIGGERS_PREF" android:defaultValue="true" android:summaryOn="@string/triggers_rotate_summary_on" android:summaryOff="@string/triggers_rotate_summary_off" />
+</PreferenceScreen>

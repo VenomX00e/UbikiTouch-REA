@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_edge_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_radio_button_checked_black_36" android:title="@string/trigger_left_status_title" android:key="EDGE_SWITCH_PREF" android:summary="@string/trigger_left_status_summary_enable" android:defaultValue="false" />
+    <PreferenceCategory android:title="@string/trigger_settings">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_style_36dp" android:title="@string/trigger_look_title" android:key="TRIGGER_APPEARANCE_PREF" android:summary="@string/trigger_look_summary" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_apps_36dp" android:title="@string/trigger_actions_title" android:key="TRIGGER_ACTIONS_PREF" android:summary="@string/trigger_actions_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/menu_settings">
+        <eu.toneiv.preference.MenuUiPreference android:title="@string/menu_ui_preference_title" android:key="CHOOSE_UI_PREF" android:summary="@string/menu_ui_preference_summary" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_apps_36dp" android:title="@string/menu_actions_title" android:key="MENU_ACTIONS_PREF" android:summary="@string/menu_actions_summary" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_settings_36dp" android:title="@string/menu_ui_appearance_title" android:key="MENU_UI_PREF" android:summary="@string/menu_ui_appearance_summary" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_swipe_right_36dp" android:title="@string/menu_ui_behaviour_title" android:key="MENU_BEHAVIOUR_PREF" android:summary="@string/menu_ui_behaviour_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/template">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_import_export_36" android:title="@string/menu_ui_template_title" android:key="SIDE_TEMPLATE_PREF" android:summary="@string/menu_ui_template_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/misc">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_delete_36dp" android:title="@string/trigger_delete_title" android:key="EDGE_DELETE_PREF" />
+    </PreferenceCategory>
+</PreferenceScreen>

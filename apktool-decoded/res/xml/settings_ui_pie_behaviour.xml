@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_ui_pie_behaviour_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:enabled="true" android:title="@string/origin_point_title" android:key="ORIGIN_POINT_PREF" app:seekBarDialogVisible="false" app:seekBarLayout="@integer/origpoint_layout" app:seekBarMaxValue="2" app:seekBarMinValue="0" />
+    <PreferenceCategory android:title="@string/secondary_action_category_title">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_swipe_right_36dp" android:enabled="true" android:title="@string/secondary_action_distance_title" android:key="SECONDARY_ACTION_DISTANCE_PREF" android:summary="@string/secondary_action_distance_summary" android:defaultValue="0" app:seekBarInterval="1" app:seekBarMaxValue="80" app:seekBarMinValue="0" app:seekBarMinValueLabel="@string/disabled_female" app:seekBarUnit="%" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_timer_36dp" android:enabled="true" android:title="@string/secondary_action_waiting_time_title" android:key="SECONDARY_ACTION_WAITING_TIME_PREF" android:summary="@string/secondary_action_waiting_time_summary" android:defaultValue="700" app:seekBarInterval="1" app:seekBarMaxValue="2000" app:seekBarMinValue="0" app:seekBarUnit="ms" />
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_play_arrow_36dp" android:title="@string/trigger_second_action_after_waiting_time_title" android:key="SECONDARY_ACTION_AUTO_TRIGGER_PREF" android:summary="@string/trigger_second_action_after_waiting_time_summary" android:defaultValue="false" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_warning_amber_36" android:title="@string/warning_trigger_and_custom_actions_title" android:key="SECONDARY_ACTION_AUTO_TRIGGER_WARNING_PREF" android:summary="@string/warning_trigger_and_custom_actions_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/auto_triggerring_action_category_title">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_swipe_right_36dp" android:enabled="true" android:title="@string/trigger_area_swipe_action_distance_title" android:key="EDGE_SWIPE_ACTION_DISTANCE_PREF" android:summary="@string/trigger_area_swipe_action_distance_summary" android:defaultValue="25" app:seekBarInterval="1" app:seekBarMaxValue="80" app:seekBarMinValue="0" app:seekBarMinValueLabel="@string/disabled_female" app:seekBarUnit="%" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_warning_amber_36" android:title="@string/warning_trigger_and_custom_actions_title" android:key="EDGE_SWIPE_ACTION_DISTANCE_WARNING_PREF" android:summary="@string/warning_trigger_and_custom_actions_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_cursor_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_settings_36dp" android:title="@string/auto_cursor_behaviour_title" android:key="MENU_CURSOR_BEHAVIOUR_PREF" android:summary="@string/auto_cursor_behaviour_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_style_36dp" android:title="@string/auto_cursor_size_appearance_title" android:key="MENU_CURSOR_SIZE_APPEARANCE_PREF" android:summary="@string/auto_cursor_size_appearance_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/auto_cursor_color_title" android:key="MENU_CURSOR_COLOR_PREF" android:summary="@string/auto_cursor_color_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/sound_and_vibration_cursor_title" android:key="MENU_CURSOR_VIBRATION_PREF" android:summary="@string/sound_and_vibration_cursor_summary" app:tpShowChevron="true" />
+</PreferenceScreen>

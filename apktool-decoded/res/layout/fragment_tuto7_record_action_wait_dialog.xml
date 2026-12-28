@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:tag="layout/fragment_tuto7_record_action_wait_dialog_0" android:background="@color/primary" android:paddingBottom="@dimen/appIntroBottomBarHeight" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/main" android:paddingTop="@dimen/appIntroDefaultPaddingTop" android:paddingBottom="@dimen/appIntroDefaultPaddingBottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/appIntroDefaultPaddingLeft" android:paddingEnd="@dimen/appIntroDefaultPaddingRight">
+        <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/icons_tint" android:gravity="center|top" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tuto8_title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/icons_tint" android:gravity="fill_horizontal" android:id="@id/description" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:layout_marginTop="8.0dip" android:text="@string/tuto8_description" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

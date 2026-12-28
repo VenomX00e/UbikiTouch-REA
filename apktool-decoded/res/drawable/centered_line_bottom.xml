@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="bottom" android:left="@dimen/margin_center_line" android:top="@dimen/margin_center_line" android:right="@dimen/margin_center_line" android:bottom="@dimen/margin_center_line">
+        <shape android:shape="rectangle">
+            <size android:height="@dimen/margin_center_width" />
+            <solid android:color="@color/primary" />
+            <corners android:radius="@dimen/margin_center_radius" />
+        </shape>
+    </item>
+</layer-list>

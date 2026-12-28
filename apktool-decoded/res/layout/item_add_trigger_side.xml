@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?selectableItemBackground" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="72.0dip" android:paddingStart="24.0dip" android:paddingEnd="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/side_icon" android:layout_width="27.0dip" android:layout_height="45.0dip" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?android:textColorPrimary" android:id="@id/side_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="20.0dip" android:layout_marginEnd="8.0dip" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="20.0dip" android:layout_height="20.0dip" android:importantForAccessibility="no" app:srcCompat="@drawable/tp_ic_chevron_right_24dp" app:tint="@color/tp_chevron" />
+</LinearLayout>

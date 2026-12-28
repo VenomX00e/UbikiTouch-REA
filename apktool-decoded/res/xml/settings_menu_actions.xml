@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_menu_actions_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.MenuActionsPreference android:title="@string/menu_edge_menus_reference_title" android:key="EDGE_MENU_PREF" android:summary="@string/menu_edge_menus_preference_summary" />
+    <eu.toneiv.preference.PieSweepPreference android:icon="@drawable/ic_angle_36dp" android:enabled="true" android:title="@string/angle_menu_item_title" android:key="PIE_SWEEP_PREF" android:summary="@string/angle_menu_item_summary" />
+</PreferenceScreen>

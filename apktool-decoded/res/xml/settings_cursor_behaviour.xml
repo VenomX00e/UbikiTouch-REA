@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_cursor_behaviour_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/cursor_delay_title">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_timer_36dp" android:enabled="true" android:title="@string/cursor_delay_title" android:key="CURSOR_DELAY_PREF" android:summary="@string/cursor_delay_summary" android:defaultValue="5000" app:seekBarInterval="1" app:seekBarMaxValue="10000" app:seekBarMinValue="0" app:seekBarMinValueLabel="@string/disabled_male" app:seekBarUnit="ms" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_long_click_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_long_tap_36dp" android:entries="@array/tracker_long_click_entries" android:title="@string/tracker_long_click_title" android:key="TRACKER_LONG_CLICK_PREF" android:summary="%s" android:defaultValue="2" android:entryValues="@array/tracker_long_click_values" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_timer_36dp" android:enabled="true" android:title="@string/cursor_longclick_delay_title" android:key="CURSOR_LONG_CLICK_DELAY_PREF" android:summary="@string/cursor_longclick_delay_summary" android:defaultValue="600" app:seekBarInterval="1" app:seekBarMaxValue="2000" app:seekBarMinValue="250" app:seekBarUnit="ms" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_double_click_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_double_tap_36dp" android:entries="@array/tracker_double_click_entries" android:title="@string/tracker_double_click_title" android:key="TRACKER_DOUBLE_CLICK_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/tracker_double_click_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_long_click_drag_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_long_and_drag_36dp" android:entries="@array/tracker_long_click_and_drag_entries" android:title="@string/tracker_long_click_and_drag_title" android:key="TRACKER_LONG_CLICK_AND_DRAG_PREF" android:summary="%s" android:defaultValue="2" android:entryValues="@array/tracker_long_click_and_drag_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_auto_click_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_auto_click_36dp" android:entries="@array/tracker_auto_click_entries" android:title="@string/tracker_auto_click_title" android:key="TRACKER_AUTOMATIC_CLICK_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/tracker_auto_click_values" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_lightbulb_outline_36dp" android:key="TRACKER_AUTOMATIC_CLICK_PREF_TIPS" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_click_outside_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_tap_outside_36dp" android:entries="@array/tracker_click_outside_entries" android:title="@string/tracker_click_outside_title" android:key="TRACKER_CLICK_OUTSIDE_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/tracker_click_outside_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_fling_title">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_swipe_36dp" android:title="@string/cursor_fling_tracker_title" android:key="TRACKER_FLING_PREF" android:summary="@string/cursor_fling_tracker_summary" android:defaultValue="false" />
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_noun_elastic_search_36dp" android:entries="@array/tracker_fling_effect_entries" android:title="@string/tracker_fling_effect_title" android:key="TRACKER_FLING_EFFECT_PREF" android:summary="%s" android:defaultValue="1" android:entryValues="@array/tracker_fling_effect_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_sensitivity_title">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/horizontal_move_sensitivity_title" android:key="HORIZONTAL_CURSOR_MOVE_SENSITIVITY_PREF" android:summary="@string/horizontal_move_sensitivity_summary" android:defaultValue="250" app:seekBarInterval="1" app:seekBarMaxValue="500" app:seekBarMinValue="200" app:seekBarUnit="%" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/vertical_move_sensitivity_title" android:key="VERTICAL_CURSOR_MOVE_SENSITIVITY_PREF" android:summary="@string/vertical_move_sensitivity_summary" android:defaultValue="280" app:seekBarInterval="1" app:seekBarMaxValue="600" app:seekBarMinValue="200" app:seekBarUnit="%" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/exponential_cursor_category_title" android:key="EXPONENTIAL_CURSOR_MOVEMENT_CATEGORY_PREF">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_expo_24dp" android:title="@string/exponential_cursor_movement_title" android:key="EXPONENTIAL_CURSOR_MOVEMENT_PREF" android:summary="@string/exponential_cursor_movement_summary" android:defaultValue="false" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/accel_min_gain_horizontal_title" android:key="ACCEL_MIN_GAIN_HORIZONTAL_PREF" android:summary="@string/accel_min_gain_horizontal_summary" android:dependency="EXPONENTIAL_CURSOR_MOVEMENT_PREF" android:defaultValue="40" app:seekBarInterval="5" app:seekBarMaxValue="100" app:seekBarMinValue="10" app:seekBarUnit="" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/accel_min_gain_vertical_title" android:key="ACCEL_MIN_GAIN_VERTICAL_PREF" android:summary="@string/accel_min_gain_vertical_summary" android:dependency="EXPONENTIAL_CURSOR_MOVEMENT_PREF" android:defaultValue="40" app:seekBarInterval="5" app:seekBarMaxValue="100" app:seekBarMinValue="10" app:seekBarUnit="" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/accel_max_gain_horizontal_title" android:key="ACCEL_MAX_GAIN_HORIZONTAL_PREF" android:summary="@string/accel_max_gain_horizontal_summary" android:dependency="EXPONENTIAL_CURSOR_MOVEMENT_PREF" android:defaultValue="300" app:seekBarInterval="10" app:seekBarMaxValue="400" app:seekBarMinValue="100" app:seekBarUnit="" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/accel_max_gain_vertical_title" android:key="ACCEL_MAX_GAIN_VERTICAL_PREF" android:summary="@string/accel_max_gain_vertical_summary" android:dependency="EXPONENTIAL_CURSOR_MOVEMENT_PREF" android:defaultValue="250" app:seekBarInterval="10" app:seekBarMaxValue="400" app:seekBarMinValue="100" app:seekBarUnit="" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/accel_curve_horizontal_title" android:key="ACCEL_CURVE_HORIZONTAL_PREF" android:summary="@string/accel_curve_horizontal_summary" android:dependency="EXPONENTIAL_CURSOR_MOVEMENT_PREF" android:defaultValue="200" app:seekBarInterval="10" app:seekBarMaxValue="400" app:seekBarMinValue="50" app:seekBarUnit="" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_function_36dp" android:enabled="true" android:title="@string/accel_curve_vertical_title" android:key="ACCEL_CURVE_VERTICAL_PREF" android:summary="@string/accel_curve_vertical_summary" android:dependency="EXPONENTIAL_CURSOR_MOVEMENT_PREF" android:defaultValue="200" app:seekBarInterval="10" app:seekBarMaxValue="400" app:seekBarMinValue="50" app:seekBarUnit="" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cursor_reference_point_title">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_baseline_center_focus_strong_32" android:entries="@array/dynamic_vertical_reference_point_entries" android:title="@string/dynamic_vertical_reference_point_title" android:key="DYNAMIC_VERTICAL_REFERENCE_POINT_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/dynamic_vertical_reference_point_values" />
+    </PreferenceCategory>
+</PreferenceScreen>

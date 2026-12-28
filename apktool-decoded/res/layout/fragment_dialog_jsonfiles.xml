@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_dialog_jsonfiles_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@android:color/transparent" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="56.0dip" android:paddingStart="8.0dip" app:titleTextAppearance="@style/ToolbarTitleTextAppearance" app:titleTextColor="?android:textColorPrimary" />
+    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyMedium" android:textColor="?android:textColorSecondary" android:id="@id/swipe_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="@string/json_files_swipe_hint" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:scrollbarStyle="outsideOverlay" android:id="@id/cardListView" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

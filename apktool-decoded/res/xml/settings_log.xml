@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_log_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_attach_email_36" android:title="@string/send_log_title" android:key="SEND_MAIL_PREF" android:summary="@string/send_log_summary" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_restart_alt_36" android:title="@string/log_reset_title" android:key="RESET_LOG_PREF" android:summary="@string/log_reset_summary" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_baseline_disabled_by_default_36" android:title="@string/log_disable_title" android:key="DISABLE_LOG_PREF" android:summary="@string/log_disable_summary" />
+</PreferenceScreen>

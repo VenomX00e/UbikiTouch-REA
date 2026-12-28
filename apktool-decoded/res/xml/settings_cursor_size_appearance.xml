@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_cursor_size_appearance_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/size">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_icon_resize_36dp" android:enabled="true" android:title="@string/cursor_size_title" android:key="CURSOR_POINTER_SIZE_PREF" android:summary="@string/cursor_size_summary" android:defaultValue="32" app:seekBarInterval="1" app:seekBarMaxValue="96" app:seekBarMinValue="16" app:seekBarUnit="dp" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_icon_resize_36dp" android:enabled="true" android:title="@string/tracker_size_title" android:key="CURSOR_SIZE_PREF" android:summary="@string/tracker_size_summary" android:defaultValue="72" app:seekBarInterval="1" app:seekBarMaxValue="200" app:seekBarMinValue="48" app:seekBarUnit="dp" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/appearance">
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_cursor_one_right_36dp" android:entries="@array/cursor_appearance_entries" android:title="@string/cursor_pointer_appearance_title" android:key="CURSOR_POINTER_APPEARANCE_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/cursor_appearance_values" />
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_noun_elastic_search_36dp" android:entries="@array/cursor_click_effect_entries" android:title="@string/cursor_click_effect_title" android:key="CURSOR_CLICK_EFFECT_PREF" android:summary="%s" android:defaultValue="1" android:entryValues="@array/cursor_click_effect_values" />
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_animation_36dp" android:entries="@array/cursor_trail_effect_entries" android:title="@string/cursor_trail_effect_title" android:key="CURSOR_TRAIL_EFFECT_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/cursor_trail_effect_values" />
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_noun_elastic_search_36dp" android:entries="@array/cursor_click_effect_entries" android:title="@string/tracker_click_effect_title" android:key="TRACKER_CLICK_EFFECT_PREF" android:summary="%s" android:defaultValue="1" android:entryValues="@array/cursor_click_effect_values" />
+        <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_baseline_av_timer_36" android:entries="@array/tracker_countdown_appearance_entries" android:title="@string/tracker_countdown_appearance_title" android:key="TRACKER_COUNTDOWN_APPEARANCE_PREF" android:summary="%s" android:defaultValue="1" android:entryValues="@array/tracker_countdown_appearance_values" />
+    </PreferenceCategory>
+</PreferenceScreen>

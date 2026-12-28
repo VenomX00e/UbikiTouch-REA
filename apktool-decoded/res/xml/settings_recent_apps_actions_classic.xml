@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_recent_apps_actions_classic_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_single_tap_36dp" android:entries="@array/recent_apps_actions_entries" android:title="@string/recents_apps_click_action_title" android:key="RECENT_APPS_CLICK_PREF" android:summary="%s" android:defaultValue="1" android:entryValues="@array/recent_apps_actions_values" />
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_long_tap_36dp" android:entries="@array/recent_apps_actions_entries" android:title="@string/recents_apps_long_click_action_title" android:key="RECENT_APPS_LONG_CLICK_PREF" android:summary="%s" android:defaultValue="2" android:entryValues="@array/recent_apps_actions_values" />
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_double_tap_36dp" android:entries="@array/recent_apps_actions_entries" android:title="@string/recents_apps_double_click_action_title" android:key="RECENT_APPS_DOUBLE_CLICK_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/recent_apps_actions_values" />
+</PreferenceScreen>

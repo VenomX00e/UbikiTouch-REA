@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="other">%d 個のノード</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="other">%2$s 以降 %1$d 回の支援</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="other">過去 12 か月で %1$d 回の支援</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="other">あと %1$d ポイントで %2$s</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="other">%1$d 支援ポイント</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="other">定期チップ：%1$d か月</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 件の新しい通知</item>
+        <item quantity="one">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="other">%1$s · 支援 %2$d 回</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="other">"すべての機能を解放したカーソルを、あと %1$d 回のジェスチャーで試せます。Pro 版を入手すると、ずっと使えます：
+• 長押しとドラッグ
+• トラッカーのサイズと色
+• その他…
+開発者の支援にもなります。ありがとうございます！"</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="other">%1$d 個のバージョン</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="other">さらにオプションが表示されるまで %1$d 秒間お待ちください</item>
+    </plurals>
+</resources>

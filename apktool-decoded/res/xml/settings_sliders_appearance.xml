@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_sliders_appearance_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/slider_background_color_and_transparency_title" android:key="SLIDER_BACKGROUND_COLOR_PREF" android:summary="@string/slider_background_color_and_transparency_summary" app:cpv_showAlphaSlider="true" />
+    <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/slider_color_and_transparency_title" android:key="SLIDER_COLOR_PREF" android:summary="@string/slider_color_and_transparency_summary" app:cpv_showAlphaSlider="true" />
+    <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/progress_bar_color_and_transparency_title" android:key="PROGRESS_BAR_COLOR_PREF" android:summary="@string/progress_bar_color_and_transparency_summary" app:cpv_showAlphaSlider="true" />
+    <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/slider_icon_color_and_transparency_title" android:key="SLIDER_ICON_COLOR_PREF" android:summary="@string/slider_icon_color_and_transparency_summary" app:cpv_showAlphaSlider="true" />
+    <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/label_color_and_transparency_title" android:key="LABEL_COLOR_PREF" android:summary="@string/label_color_and_transparency_summary" app:cpv_showAlphaSlider="true" />
+</PreferenceScreen>

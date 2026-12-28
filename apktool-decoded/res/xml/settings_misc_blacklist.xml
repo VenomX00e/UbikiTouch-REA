@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_misc_blacklist_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.BlackListAppsPreference android:title="@string/blacklisted_apps_title" android:key="APPS_BLACKLISTED_PREF" android:summary="@string/blacklisted_apps_summary" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_restore_36dp" android:title="@string/restore" android:key="RESTORE_LAST_APPS_BLACKLISTED_PREF" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_navbar_36dp" android:title="@string/show_navbar_for_blacklisted_apps_title" android:key="SHOW_NAVBAR_FOR_BLACKLISTED_APPS_PREF" android:summary="@string/show_navbar_for_blacklisted_apps_summary" android:defaultValue="true" />
+</PreferenceScreen>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="other">%d nodos</item>
+        <item quantity="one">%d nodo</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="other">%1$d contribuciones desde %2$s</item>
+        <item quantity="one">%1$d contribución desde %2$s</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="other">%1$d contribuciones en los últimos 12 meses</item>
+        <item quantity="one">%1$d contribución en los últimos 12 meses</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="other">%1$d puntos más para ser %2$s</item>
+        <item quantity="one">%1$d punto más para ser %2$s</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="other">%1$d puntos de apoyo</item>
+        <item quantity="one">%1$d punto de apoyo</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="other">Propina recurrente: %1$d meses</item>
+        <item quantity="one">Propina recurrente: %1$d mes</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d notificaciones nuevas</item>
+        <item quantity="one">%d notificación nueva</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="other">%1$s · %2$d contribuciones</item>
+        <item quantity="one">%1$s · %2$d contribución</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="other">"Puedes probar el cursor con todas las funciones desbloqueadas durante %1$d gestos más. Consigue la versión Pro para conservarlas para siempre:
+• clics largos y arrastre
+• tamaño y colores del rastreador
+• y más…
+También apoyarás al desarrollador. ¡Gracias!"</item>
+        <item quantity="one">"Puedes probar el cursor con todas las funciones desbloqueadas durante %1$d gesto más. Consigue la versión Pro para conservarlas para siempre:
+• clics largos y arrastre
+• tamaño y colores del rastreador
+• y más…
+También apoyarás al desarrollador. ¡Gracias!"</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="other">%1$d versiones</item>
+        <item quantity="one">%1$d versión</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="other">Espera %d segundos para más opciones</item>
+        <item quantity="one">Esperar %d segundos para más opciones</item>
+    </plurals>
+</resources>

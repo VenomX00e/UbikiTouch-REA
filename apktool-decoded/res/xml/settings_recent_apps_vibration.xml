@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_recent_apps_vibration_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/menu_short_press_behaviour">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/use_system_default_vibration_pattern" android:key="RECENT_APPS_SHORT_PRESS_VIBRATE_FOLLOW_SYSTEM_PREF" android:defaultValue="false" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_vibration_36dp" android:enabled="true" android:title="@string/vibration_strength_title" android:key="RECENT_APPS_SHORT_PRESS_VIBRATE_PERIOD_PREF" android:summary="@string/vibration_strength_summary" android:defaultValue="0" app:seekBarInterval="1" app:seekBarMaxValue="@integer/max_vibrate" app:seekBarMinValue="0" app:seekBarMinValueLabel="@string/disabled_female" app:seekBarUnit="ms" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_volume_up_36dp" android:enabled="true" android:title="@string/sound" android:key="RECENT_APPS_SHORT_PRESS_SOUND_PREF" android:defaultValue="0" app:seekBarDialogVisible="false" app:seekBarInterval="10" app:seekBarLayout="@integer/tick_layout_eleven" app:seekBarMaxValue="100" app:seekBarMinValue="0" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/menu_long_press_behaviour">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/use_system_default_vibration_pattern" android:key="RECENT_APPS_LONG_PRESS_VIBRATE_FOLLOW_SYSTEM_PREF" android:defaultValue="false" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_vibration_36dp" android:enabled="true" android:title="@string/vibration_strength_title" android:key="RECENT_APPS_LONG_PRESS_VIBRATE_PERIOD_PREF" android:summary="@string/vibration_strength_summary" android:defaultValue="15" app:seekBarInterval="1" app:seekBarMaxValue="@integer/max_vibrate" app:seekBarMinValue="0" app:seekBarMinValueLabel="@string/disabled_female" app:seekBarUnit="ms" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_volume_up_36dp" android:enabled="true" android:title="@string/sound" android:key="RECENT_APPS_LONG_PRESS_SOUND_PREF" android:defaultValue="0" app:seekBarDialogVisible="false" app:seekBarInterval="10" app:seekBarLayout="@integer/tick_layout_eleven" app:seekBarMaxValue="100" app:seekBarMinValue="0" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/trigger_double_click_title">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/use_system_default_vibration_pattern" android:key="RECENT_APPS_DOUBLE_PRESS_VIBRATE_FOLLOW_SYSTEM_PREF" android:defaultValue="false" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_vibration_36dp" android:enabled="true" android:title="@string/vibration_strength_title" android:key="RECENT_APPS_DOUBLE_PRESS_VIBRATE_PERIOD_PREF" android:summary="@string/vibration_strength_summary" android:defaultValue="0" app:seekBarInterval="1" app:seekBarMaxValue="@integer/max_vibrate" app:seekBarMinValue="0" app:seekBarMinValueLabel="@string/disabled_female" app:seekBarUnit="ms" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_volume_up_36dp" android:enabled="true" android:title="@string/sound" android:key="RECENT_APPS_DOUBLE_PRESS_SOUND_PREF" android:defaultValue="0" app:seekBarDialogVisible="false" app:seekBarInterval="10" app:seekBarLayout="@integer/tick_layout_eleven" app:seekBarMaxValue="100" app:seekBarMinValue="0" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingTop="12.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="24.0dip" android:paddingEnd="24.0dip">
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/broadcast_name_label" />
+        <EditText android:id="@id/command_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/command_name_hint" android:maxLines="1" android:maxLength="40" android:inputType="textCapSentences" android:importantForAutofill="no" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/command_label" />
+        <EditText android:gravity="start|center|top" android:id="@id/command_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/command_hint" android:maxLines="6" android:minLines="2" android:scrollHorizontally="false" android:maxLength="1000" android:inputType="textMultiLine|textNoSuggestions" android:fontFamily="monospace" android:importantForAutofill="no" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Caption" android:id="@id/command_help" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Caption" android:textColor="@android:color/holo_orange_dark" android:id="@id/command_warning" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/command_warning_short" />
+        <View android:id="@id/command_delete_divider" android:background="?android:listDivider" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="24.0dip" />
+        <com.google.android.material.button.MaterialButton android:textColor="@android:color/holo_red_dark" android:id="@id/command_delete" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/broadcast_delete" app:cornerRadius="4.0dip" app:rippleColor="#33ffffff" app:strokeColor="@android:color/holo_red_dark" app:strokeWidth="1.0dip" style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+    </LinearLayout>
+</ScrollView>

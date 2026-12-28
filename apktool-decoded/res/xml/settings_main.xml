@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_main_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/configure_menus_and_triggers">
+        <eu.toneiv.preference.EdgesListPreference android:title="@string/menu_edges_preference_title" android:key="MANAGE_EDGES_PREF" android:summary="@string/menu_edges_preference_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/manage_custom_actions">
+        <eu.toneiv.preference.ActionsListPreference android:title="@string/custom_actions_preference_title" android:key="CUSTOM_ACTIONS_PREF" android:summary="@string/custom_actions_preference_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/category_features">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_cursor_36dp" android:title="@string/auto_cursor_title" android:key="MENU_CURSOR_PREF" android:summary="@string/auto_cursor_summary" app:tpIconColor="purple" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_apps_36dp" android:title="@string/favorite_apps_title" android:key="MENU_FAVORITE_APPS_PREF" android:summary="@string/favorite_apps_summary" app:tpIconColor="blue" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_apps_recents_36dp" android:title="@string/recent_apps_title" android:key="MENU_RECENT_APPS_PREF" android:summary="@string/recent_apps_summary" app:tpIconColor="blue" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_sliders_36dp" android:title="@string/volume_and_brightness_sliders_title" android:key="MENU_SLIDERS_PREF" android:summary="@string/volume_and_brightness_sliders_summary" app:tpIconColor="teal" app:tpShowChevron="true" />
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_more_horiz_36dp" android:title="@string/misc" android:key="MENU_MISC_PREF" android:summary="@string/misc_summary" app:tpIconColor="gray" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/category_system">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_permissions_required_36dp" android:title="@string/permissions_title" android:key="MENU_PERMISSIONS_PREF" android:summary="@string/permissions_summary" app:tpIconColor="orange" app:tpShowChevron="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

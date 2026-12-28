@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_ui_pie_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/size">
+        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_settings_applications_36dp" android:title="@string/advanced_settings_title" android:key="UI_SIZE_ADVANCED_PREF" android:summary="@string/pie_advanced_settings_size_summary" app:tpShowChevron="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pie_animation">
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_speed_36dp" android:enabled="true" android:title="@string/animation_period_title" android:key="ANIMATION_PERIOD_PREF" android:summary="@string/animation_period_summary" android:defaultValue="50" app:seekBarInterval="1" app:seekBarMaxValue="120" app:seekBarMinValue="0" app:seekBarUnit="ms" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/idle_menu">
+        <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/idle_menu" android:key="PIE_NORMAL_COLOR_PREF" android:summary="@string/color_and_transparency" app:cpv_showAlphaSlider="true" />
+        <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/idle_glowing_halo_effect_color_title" android:key="MENU_GLOW_COLOR_PREF" android:summary="@string/idle_glowing_halo_effect_color_summary" app:cpv_showAlphaSlider="true" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_baseline_blur_on_36" android:enabled="true" android:title="@string/idle_glowing_halo_effect_strength_title" android:key="MENU_GLOW_STRENGTH_PREF" android:summary="@string/idle_glowing_halo_effect_strength_summary" android:defaultValue="15" app:seekBarInterval="1" app:seekBarMaxValue="150" app:seekBarMinValue="0" app:seekBarUnit="" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/main_menu">
+        <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/main_menu" android:key="PIE_SELECTED_COLOR_PREF" android:summary="@string/color_and_transparency" app:cpv_showAlphaSlider="true" />
+        <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/menu_glowing_halo_effect_color_title" android:key="SELECTED_MENU_GLOW_COLOR_PREF" android:summary="@string/menu_glowing_halo_effect_color_summary" app:cpv_showAlphaSlider="true" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_baseline_blur_on_36" android:enabled="true" android:title="@string/menu_glowing_halo_effect_strength_title" android:key="SELECTED_MENU_GLOW_STRENGTH_PREF" android:summary="@string/menu_glowing_halo_effect_strength_summary" android:defaultValue="15" app:seekBarInterval="1" app:seekBarMaxValue="150" app:seekBarMinValue="0" app:seekBarUnit="" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/sub_menu">
+        <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/sub_menu" android:key="PIE_SUB_COLOR_PREF" android:summary="@string/color_and_transparency" app:cpv_showAlphaSlider="true" />
+        <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/sub_glowing_halo_effect_color_title" android:key="SUB_MENU_GLOW_COLOR_PREF" android:summary="@string/sub_glowing_halo_effect_color_summary" app:cpv_showAlphaSlider="true" />
+        <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_baseline_blur_on_36" android:enabled="true" android:title="@string/sub_glowing_halo_effect_strength_title" android:key="SUB_MENU_GLOW_STRENGTH_PREF" android:summary="@string/sub_glowing_halo_effect_strength_summary" android:defaultValue="15" app:seekBarInterval="1" app:seekBarMaxValue="150" app:seekBarMinValue="0" app:seekBarUnit="" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/icons">
+        <eu.toneiv.preference.AdvancedColorPreference android:icon="@drawable/ic_color_lens_36dp" android:title="@string/icons" android:key="MENU_ICONS_COLOR_PREF" android:summary="@string/color_and_transparency" app:cpv_showAlphaSlider="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

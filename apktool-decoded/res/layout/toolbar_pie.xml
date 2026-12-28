@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:tag="layout/toolbar_pie_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.SubtitleCollapsingToolbarLayout android:id="@id/toolbar_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:collapsedSubtitleTextColor="@color/icons_tint" app:collapsedTitleTextColor="@color/icons_tint" app:contentScrim="@color/toolbar_background" app:expandedSubtitleTextColor="@color/icons_tint" app:expandedTitleTextColor="@color/icons_tint" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:title="@string/app_name">
+        <ImageView android:id="@id/expandedImage" android:background="@color/background" android:layout_width="fill_parent" android:layout_height="200.0dip" android:scaleType="centerCrop" app:layout_collapseMode="parallax" app:layout_collapseParallaxMultiplier="0.7" />
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:layout_collapseMode="pin" />
+    </com.google.android.material.appbar.SubtitleCollapsingToolbarLayout>
+</com.google.android.material.appbar.AppBarLayout>

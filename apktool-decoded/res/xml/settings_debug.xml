@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_debug_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="Pro" android:key="DEBUG_CATEGORY_PRO">
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_bug_report_36dp" android:key="DEBUG_PRO_VERSION" android:summary="Pro version" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Misc" android:key="DEBUG_CATEGORY_MISC" />
+    <PreferenceCategory android:title="Navigation bar" android:key="DEBUG_CATEGORY_NAVBAR" />
+    <PreferenceCategory android:title="Triggers" android:key="DEBUG_CATEGORY_TRIGGERS" />
+    <PreferenceCategory android:title="Menus" android:key="DEBUG_CATEGORY_MENUS">
+        <EditTextPreference android:icon="@drawable/ic_bug_report_36dp" android:key="EDIT_TEXT_TEST" android:summary="Edit text test" />
+    </PreferenceCategory>
+</PreferenceScreen>

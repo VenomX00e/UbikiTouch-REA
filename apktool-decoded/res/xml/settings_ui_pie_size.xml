@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_ui_pie_size_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_icon_resize_36dp" android:enabled="true" android:title="@string/icon_size_title" android:key="ICON_SIZE_PREF" app:seekBarDefaultValue="@integer/item_size" app:seekBarInterval="1" app:seekBarMaxValue="70" app:seekBarMinValue="10" app:seekBarUnit="" />
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_circle_big_36dp" android:enabled="true" android:title="@string/pie_menu_inner_radius_title" android:key="PIE_INNER_RADIUS_PREF" android:summary="@string/pie_menu_inner_radius_summary" android:defaultValue="60" app:seekBarInterval="1" app:seekBarMaxValue="150" app:seekBarMinValue="0" app:seekBarUnit="px" />
+    <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_circle_sharp_36dp" android:enabled="true" android:title="@string/pie_menu_outer_radius_title" android:key="PIE_OUTER_RADIUS_PREF" android:summary="@string/pie_menu_outer_radius_summary" android:defaultValue="80" app:seekBarInterval="1" app:seekBarMaxValue="150" app:seekBarMinValue="30" app:seekBarUnit="px" />
+</PreferenceScreen>

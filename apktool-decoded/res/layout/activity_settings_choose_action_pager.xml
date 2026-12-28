@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main_content" android:tag="layout/activity_settings_choose_action_pager_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/appBarLayoutInclude" layout="@layout/toolbar" />
+    <LinearLayout android:orientation="vertical" android:id="@id/choose_action_content" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/mas_pager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@id/bottom_navigation" android:layout_width="fill_parent" android:layout_height="wrap_content" app:labelVisibilityMode="labeled" />
+    </LinearLayout>
+    <include android:id="@id/bottom_sheet" layout="@layout/bottom_sheet_dialog" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

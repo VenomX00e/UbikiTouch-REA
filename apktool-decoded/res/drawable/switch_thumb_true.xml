@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="28.0dip" android:width="28.0dip" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/baseline_check_circle_24" />
+</layer-list>

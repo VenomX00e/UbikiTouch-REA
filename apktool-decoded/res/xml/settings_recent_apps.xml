@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_recent_apps_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_apps_36dp" android:title="@string/recent_apps_actions_title" android:key="MENU_RECENT_APPS_ACTIONS_PREF" android:summary="@string/recent_apps_actions_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_style_36dp" android:title="@string/recent_apps_size_appearance_title" android:key="MENU_RECENT_APPS_SIZE_APPEARANCE_PREF" android:summary="@string/recent_apps_size_appearance_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_lock_36dp" android:title="@string/blacklist_recent_apps_title" android:key="MENU_RECENT_APPS_BLACKLIST_PREF" android:summary="@string/blacklist_recent_apps_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_vibration_36dp" android:title="@string/sound_and_vibration_recent_apps_title" android:key="MENU_RECENT_APPS_VIBRATION_PREF" android:summary="@string/sound_and_vibration_recent_apps_summary" app:tpShowChevron="true" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/aod_36dp" android:title="@string/show_current_app_in_recent_apps_title" android:key="RECENT_APPS_SHOW_CURRENT_APP_PREF" android:summary="@string/show_current_app_in_recent_apps_summary" android:defaultValue="false" />
+    <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_baseline_clear_36" android:title="@string/clear_all_recent_apps_title" android:key="RECENT_APPS_SHOW_CLEAR_ALL_PREF" android:summary="@string/clear_all_recent_apps_summary" android:defaultValue="true" />
+</PreferenceScreen>

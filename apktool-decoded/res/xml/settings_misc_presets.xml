@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_misc_presets_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_style_36dp" android:title="@string/preset_pie_left_right_title" android:key="EDGE_PRESET_PIE_LEFT_RIGHT_PREFS" android:summary="@string/preset_summary" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_style_36dp" android:title="@string/preset_curve_left_right_title" android:key="EDGE_PRESET_CURVE_LEFT_RIGHT_PREFS" android:summary="@string/preset_summary" />
+    <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_style_36dp" android:title="@string/preset_curve_left_right_wave_bottom_title" android:key="EDGE_PRESET_CURVE_LEFT_RIGHT_WAVE_BOTTOM_PREFS" android:summary="@string/preset_summary" />
+</PreferenceScreen>
