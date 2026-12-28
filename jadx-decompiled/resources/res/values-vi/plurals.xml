@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="other">%d nút</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="other">%1$d lần đóng góp kể từ %2$s</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="other">%1$d lần đóng góp trong 12 tháng qua</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="other">Còn %1$d điểm nữa để trở thành %2$s</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="other">%1$d điểm ủng hộ</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="other">Tip định kỳ: %1$d tháng</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="other">%1$s · %2$d lần đóng góp</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="other">Bạn có thể dùng thử con trỏ với mọi tính năng được mở khóa thêm %1$d cử chỉ nữa. Mua phiên bản Pro để giữ chúng vĩnh viễn:\n• nhấp giữ và kéo\n• kích thước và màu của bộ theo dõi\n• và hơn thế nữa…\nBạn cũng sẽ ủng hộ nhà phát triển. Cảm ơn bạn!</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="other">%1$d phiên bản</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="other">Chờ %1$d giây để xem thêm tùy chọn</item>
+    </plurals>
+</resources>

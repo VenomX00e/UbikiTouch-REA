@@ -1,0 +1,27 @@
+package p000;
+
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf */
+/* JADX INFO: loaded from: classes.dex */
+public interface cm1 {
+    default ux0 bgdu() {
+        return null;
+    }
+
+    default gx0 cjea() {
+        return null;
+    }
+
+    default gx0 mpow() {
+        return null;
+    }
+
+    Map nvkl();
+
+    int rqym();
+
+    void tfhs();
+
+    int xwzp();
+}

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="one">%d węzeł</item>
+        <item quantity="few">%d węzły</item>
+        <item quantity="many">%d węzłów</item>
+        <item quantity="other">%d węzła</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="one">%1$d wpłata od %2$s</item>
+        <item quantity="few">%1$d wpłaty od %2$s</item>
+        <item quantity="many">%1$d wpłat od %2$s</item>
+        <item quantity="other">%1$d wpłaty od %2$s</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="one">%1$d wpłata w ostatnich 12 miesiącach</item>
+        <item quantity="few">%1$d wpłaty w ostatnich 12 miesiącach</item>
+        <item quantity="many">%1$d wpłat w ostatnich 12 miesiącach</item>
+        <item quantity="other">%1$d wpłaty w ostatnich 12 miesiącach</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="one">Jeszcze %1$d punkt do poziomu %2$s</item>
+        <item quantity="few">Jeszcze %1$d punkty do poziomu %2$s</item>
+        <item quantity="many">Jeszcze %1$d punktów do poziomu %2$s</item>
+        <item quantity="other">Jeszcze %1$d punktu do poziomu %2$s</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="one">%1$d punkt wsparcia</item>
+        <item quantity="few">%1$d punkty wsparcia</item>
+        <item quantity="many">%1$d punktów wsparcia</item>
+        <item quantity="other">%1$d punktu wsparcia</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="one">Cykliczny napiwek: %1$d miesiąc</item>
+        <item quantity="few">Cykliczny napiwek: %1$d miesiące</item>
+        <item quantity="many">Cykliczny napiwek: %1$d miesięcy</item>
+        <item quantity="other">Cykliczny napiwek: %1$d miesiąca</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nowe powiadomienie</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+        <item quantity="other">%d nowego powiadomienia</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="one">%1$s · %2$d wpłata</item>
+        <item quantity="few">%1$s · %2$d wpłaty</item>
+        <item quantity="many">%1$s · %2$d wpłat</item>
+        <item quantity="other">%1$s · %2$d wpłaty</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="one">Możesz wypróbować kursor ze wszystkimi odblokowanymi funkcjami jeszcze przez %1$d gest. Kup wersję Pro, aby zachować je na stałe:\n• długie kliknięcia i przeciąganie\n• rozmiar i kolory trackera\n• i więcej…\nWesprzesz też dewelopera. Dziękuję!</item>
+        <item quantity="few">Możesz wypróbować kursor ze wszystkimi odblokowanymi funkcjami jeszcze przez %1$d gesty. Kup wersję Pro, aby zachować je na stałe:\n• długie kliknięcia i przeciąganie\n• rozmiar i kolory trackera\n• i więcej…\nWesprzesz też dewelopera. Dziękuję!</item>
+        <item quantity="many">Możesz wypróbować kursor ze wszystkimi odblokowanymi funkcjami jeszcze przez %1$d gestów. Kup wersję Pro, aby zachować je na stałe:\n• długie kliknięcia i przeciąganie\n• rozmiar i kolory trackera\n• i więcej…\nWesprzesz też dewelopera. Dziękuję!</item>
+        <item quantity="other">Możesz wypróbować kursor ze wszystkimi odblokowanymi funkcjami jeszcze przez %1$d gestu. Kup wersję Pro, aby zachować je na stałe:\n• długie kliknięcia i przeciąganie\n• rozmiar i kolory trackera\n• i więcej…\nWesprzesz też dewelopera. Dziękuję!</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="one">%1$d wersja</item>
+        <item quantity="few">%1$d wersje</item>
+        <item quantity="many">%1$d wersji</item>
+        <item quantity="other">%1$d wersji</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="one">Poczekaj %d sekund na więcej opcji</item>
+        <item quantity="other">Poczekaj %d sekund na więcej opcji</item>
+    </plurals>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="one">%d nó</item>
+        <item quantity="other">%d nós</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="one">%1$d contribuição desde %2$s</item>
+        <item quantity="other">%1$d contribuições desde %2$s</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="one">%1$d contribuição nos últimos 12 meses</item>
+        <item quantity="other">%1$d contribuições nos últimos 12 meses</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="one">Falta %1$d ponto para se tornar %2$s</item>
+        <item quantity="other">Faltam %1$d pontos para se tornar %2$s</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="one">%1$d ponto de apoio</item>
+        <item quantity="other">%1$d pontos de apoio</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="one">Gorjeta recorrente: %1$d mês</item>
+        <item quantity="other">Gorjeta recorrente: %1$d meses</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="one">%1$s · %2$d contribuição</item>
+        <item quantity="other">%1$s · %2$d contribuições</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="one">Você pode experimentar o cursor com todos os recursos desbloqueados por mais %1$d gesto. Adquira a versão Pro para mantê-los de vez:\n• cliques longos e arrastar\n• tamanho e cores do localizador\n• e mais…\nVocê também apoiará o desenvolvedor. Obrigado!</item>
+        <item quantity="other">Você pode experimentar o cursor com todos os recursos desbloqueados por mais %1$d gestos. Adquira a versão Pro para mantê-los de vez:\n• cliques longos e arrastar\n• tamanho e cores do localizador\n• e mais…\nVocê também apoiará o desenvolvedor. Obrigado!</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="one">%1$d versão</item>
+        <item quantity="other">%1$d versões</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="one">Wait %d second for more options</item>
+        <item quantity="other">Wait %d seconds for more options</item>
+    </plurals>
+</resources>

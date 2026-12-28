@@ -1,0 +1,17 @@
+package androidx.preference;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.widget.LinearLayout;
+
+/* JADX INFO: compiled from: r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf */
+/* JADX INFO: loaded from: classes.dex */
+public class UnPressableLinearLayout extends LinearLayout {
+    public UnPressableLinearLayout(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchSetPressed(boolean z) {
+    }
+}

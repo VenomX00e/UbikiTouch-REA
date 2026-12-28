@@ -1,0 +1,167 @@
+package p000;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+import java.util.Objects;
+import java.util.RandomAccess;
+
+/* JADX INFO: compiled from: r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class po3 extends eo3 implements List, RandomAccess {
+    public static final fo3 mpow = new fo3(to3.f8075c, 0);
+
+    /* JADX INFO: renamed from: b */
+    public static to3 m3054b(int i, Object[] objArr) {
+        return i == 0 ? to3.f8075c : new to3(objArr, i);
+    }
+
+    /* JADX INFO: renamed from: c */
+    public static po3 m3055c(ArrayList arrayList) {
+        Object[] array = arrayList.toArray();
+        int length = array.length;
+        for (int i = 0; i < length; i++) {
+            if (array[i] == null) {
+                g42.m1481b(yv1.m4693e(i, "at index "));
+                return null;
+            }
+        }
+        return m3054b(length, array);
+    }
+
+    @Override // java.util.List
+    /* JADX INFO: renamed from: a */
+    public po3 subList(int i, int i2) {
+        dl2.m1111q(i, i2, size());
+        int i3 = i2 - i;
+        if (i3 == size()) {
+            return this;
+        }
+        return i3 == 0 ? to3.f8075c : new go3(this, i, i3);
+    }
+
+    @Override // java.util.List
+    public final void add(int i, Object obj) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.List
+    public final boolean addAll(int i, Collection collection) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean contains(Object obj) {
+        return indexOf(obj) >= 0;
+    }
+
+    @Override // java.util.List
+    /* JADX INFO: renamed from: d, reason: merged with bridge method [inline-methods] */
+    public final fo3 listIterator(int i) {
+        dl2.m1109o(i, size());
+        return isEmpty() ? mpow : new fo3(this, i);
+    }
+
+    @Override // java.util.Collection, java.util.List
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof List) {
+            List list = (List) obj;
+            int size = size();
+            if (size == list.size()) {
+                if (list instanceof RandomAccess) {
+                    for (int i = 0; i < size; i++) {
+                        if (Objects.equals(get(i), list.get(i))) {
+                        }
+                    }
+                    return true;
+                }
+                fo3 fo3VarListIterator = listIterator(0);
+                Iterator it = list.iterator();
+                while (fo3VarListIterator.hasNext()) {
+                    if (it.hasNext() && Objects.equals(fo3VarListIterator.next(), it.next())) {
+                    }
+                }
+                if (!it.hasNext()) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    @Override // java.util.Collection, java.util.List
+    public final int hashCode() {
+        int size = size();
+        int iHashCode = 1;
+        for (int i = 0; i < size; i++) {
+            iHashCode = (iHashCode * 31) + get(i).hashCode();
+        }
+        return iHashCode;
+    }
+
+    @Override // java.util.List
+    public final int indexOf(Object obj) {
+        if (obj == null) {
+            return -1;
+        }
+        int size = size();
+        for (int i = 0; i < size; i++) {
+            if (obj.equals(get(i))) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
+    public final /* synthetic */ Iterator iterator() {
+        return listIterator(0);
+    }
+
+    @Override // java.util.List
+    public final int lastIndexOf(Object obj) {
+        if (obj == null) {
+            return -1;
+        }
+        for (int size = size() - 1; size >= 0; size--) {
+            if (obj.equals(get(size))) {
+                return size;
+            }
+        }
+        return -1;
+    }
+
+    @Override // java.util.List
+    public final /* synthetic */ ListIterator listIterator() {
+        return listIterator(0);
+    }
+
+    @Override // java.util.List
+    public final Object remove(int i) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.List
+    public final Object set(int i, Object obj) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // p000.eo3
+    public int xwzp(Object[] objArr) {
+        int size = size();
+        for (int i = 0; i < size; i++) {
+            objArr[i] = get(i);
+        }
+        return size;
+    }
+
+    @Override // p000.eo3
+    public final po3 bgdu() {
+        return this;
+    }
+}

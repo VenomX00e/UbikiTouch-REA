@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="one">%d nodo</item>
+        <item quantity="other">%d nodi</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="one">%1$d contributo dal %2$s</item>
+        <item quantity="other">%1$d contributi dal %2$s</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="one">%1$d contributo negli ultimi 12 mesi</item>
+        <item quantity="other">%1$d contributi negli ultimi 12 mesi</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="one">Ancora %1$d punto per diventare %2$s</item>
+        <item quantity="other">Ancora %1$d punti per diventare %2$s</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="one">%1$d punto sostegno</item>
+        <item quantity="other">%1$d punti sostegno</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="one">Mancia ricorrente: %1$d mese</item>
+        <item quantity="other">Mancia ricorrente: %1$d mesi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nuova notifica</item>
+        <item quantity="other">%d nuove notifiche</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="one">%1$s · %2$d contributo</item>
+        <item quantity="other">%1$s · %2$d contributi</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="one">Puoi provare il cursore con tutte le funzioni sbloccate ancora per %1$d gesto. Passa alla versione Pro per mantenerle per sempre:\n• tocchi prolungati e trascinamento\n• dimensioni e colori del puntatore\n• e altro…\nSosterrai anche lo sviluppatore. Grazie!</item>
+        <item quantity="other">Puoi provare il cursore con tutte le funzioni sbloccate ancora per %1$d gesti. Passa alla versione Pro per mantenerle per sempre:\n• tocchi prolungati e trascinamento\n• dimensioni e colori del puntatore\n• e altro…\nSosterrai anche lo sviluppatore. Grazie!</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="one">%1$d versione</item>
+        <item quantity="other">%1$d versioni</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="one">Attendi %d secondo per altre opzioni</item>
+        <item quantity="other">Attendi %d secondi per altre opzioni</item>
+    </plurals>
+</resources>

@@ -1,0 +1,22 @@
+package p000;
+
+/* JADX INFO: compiled from: r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf */
+/* JADX INFO: loaded from: classes.dex */
+public final class q53 extends r40 {
+
+    /* JADX INFO: renamed from: a */
+    public cg2 f7037a;
+
+    /* JADX INFO: renamed from: b */
+    public /* synthetic */ Object f7038b;
+
+    /* JADX INFO: renamed from: c */
+    public int f7039c;
+
+    @Override // p000.AbstractC0626lp
+    public final Object invokeSuspend(Object obj) {
+        this.f7038b = obj;
+        this.f7039c |= Integer.MIN_VALUE;
+        return ni2.m2806q(0L, null, this);
+    }
+}

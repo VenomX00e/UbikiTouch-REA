@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ListView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="start"
+    android:id="@+id/list_view_layout"
+    android:tag="layout/pie_item_action_list_0"
+    android:paddingLeft="5sp"
+    android:paddingRight="5sp"
+    android:paddingBottom="24dp"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:listSelector="@drawable/button_selector"
+    android:divider="@android:drawable/divider_horizontal_dark"/>

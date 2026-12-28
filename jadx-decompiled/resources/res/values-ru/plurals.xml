@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_tree_selected_nodes">
+        <item quantity="one">%d узел</item>
+        <item quantity="few">%d узла</item>
+        <item quantity="many">%d узлов</item>
+        <item quantity="other">%d узла</item>
+    </plurals>
+    <plurals name="badge_contributions_since">
+        <item quantity="one">%1$d вклад с %2$s</item>
+        <item quantity="few">%1$d вклада с %2$s</item>
+        <item quantity="many">%1$d вкладов с %2$s</item>
+        <item quantity="other">%1$d вклада с %2$s</item>
+    </plurals>
+    <plurals name="badge_last_year">
+        <item quantity="one">%1$d вклад за последние 12 месяцев</item>
+        <item quantity="few">%1$d вклада за последние 12 месяцев</item>
+        <item quantity="many">%1$d вкладов за последние 12 месяцев</item>
+        <item quantity="other">%1$d вклада за последние 12 месяцев</item>
+    </plurals>
+    <plurals name="badge_next">
+        <item quantity="one">Ещё %1$d очко до уровня «%2$s»</item>
+        <item quantity="few">Ещё %1$d очка до уровня «%2$s»</item>
+        <item quantity="many">Ещё %1$d очков до уровня «%2$s»</item>
+        <item quantity="other">Ещё %1$d очка до уровня «%2$s»</item>
+    </plurals>
+    <plurals name="badge_points">
+        <item quantity="one">%1$d очко поддержки</item>
+        <item quantity="few">%1$d очка поддержки</item>
+        <item quantity="many">%1$d очков поддержки</item>
+        <item quantity="other">%1$d очка поддержки</item>
+    </plurals>
+    <plurals name="badge_recurring_months">
+        <item quantity="one">Регулярные чаевые: %1$d месяц</item>
+        <item quantity="few">Регулярные чаевые: %1$d месяца</item>
+        <item quantity="many">Регулярные чаевые: %1$d месяцев</item>
+        <item quantity="other">Регулярные чаевые: %1$d месяца</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="pref_badge_summary">
+        <item quantity="one">%1$s · %2$d вклад</item>
+        <item quantity="few">%1$s · %2$d вклада</item>
+        <item quantity="many">%1$s · %2$d вкладов</item>
+        <item quantity="other">%1$s · %2$d вклада</item>
+    </plurals>
+    <plurals name="pro_trial_body">
+        <item quantity="one">Вы можете попробовать курсор со всеми открытыми функциями ещё %1$d жест. Купите версию Pro, чтобы сохранить их навсегда:\n• длительные нажатия и перетаскивание\n• размер и цвета трекера\n• и многое другое…\nВы также поддержите разработчика. Спасибо!</item>
+        <item quantity="few">Вы можете попробовать курсор со всеми открытыми функциями ещё %1$d жеста. Купите версию Pro, чтобы сохранить их навсегда:\n• длительные нажатия и перетаскивание\n• размер и цвета трекера\n• и многое другое…\nВы также поддержите разработчика. Спасибо!</item>
+        <item quantity="many">Вы можете попробовать курсор со всеми открытыми функциями ещё %1$d жестов. Купите версию Pro, чтобы сохранить их навсегда:\n• длительные нажатия и перетаскивание\n• размер и цвета трекера\n• и многое другое…\nВы также поддержите разработчика. Спасибо!</item>
+        <item quantity="other">Вы можете попробовать курсор со всеми открытыми функциями ещё %1$d жеста. Купите версию Pro, чтобы сохранить их навсегда:\n• длительные нажатия и перетаскивание\n• размер и цвета трекера\n• и многое другое…\nВы также поддержите разработчика. Спасибо!</item>
+    </plurals>
+    <plurals name="variant_group_count">
+        <item quantity="one">%1$d версия</item>
+        <item quantity="few">%1$d версии</item>
+        <item quantity="many">%1$d версий</item>
+        <item quantity="other">%1$d версии</item>
+    </plurals>
+    <plurals name="wait_x_for_more_options">
+        <item quantity="one">Подождите %d секунду, чтобы увидеть больше параметров</item>
+        <item quantity="few">Подождите %d сек., чтобы увидеть больше параметров</item>
+        <item quantity="many">Подождите %d сек., чтобы увидеть больше параметров</item>
+        <item quantity="other">Подождите %d сек., чтобы увидеть больше параметров</item>
+    </plurals>
+</resources>

@@ -1,0 +1,48 @@
+package com.google.android.gms.internal.play_billing;
+
+import android.os.Bundle;
+import android.os.IInterface;
+
+/* JADX INFO: compiled from: r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf */
+/* JADX INFO: loaded from: classes.dex */
+public interface zzar extends IInterface {
+    int zza(int i, String str, String str2);
+
+    int zzb(int i, String str, String str2);
+
+    int zzc(int i, String str, String str2, Bundle bundle);
+
+    Bundle zzd(int i, String str, String str2, Bundle bundle);
+
+    Bundle zze(int i, String str, String str2, Bundle bundle);
+
+    Bundle zzf(int i, String str, String str2, String str3, String str4);
+
+    Bundle zzg(int i, String str, String str2, String str3, String str4, Bundle bundle);
+
+    Bundle zzh(int i, String str, String str2, String str3);
+
+    Bundle zzi(int i, String str, String str2, String str3, Bundle bundle);
+
+    Bundle zzj(int i, String str, String str2, Bundle bundle, Bundle bundle2);
+
+    void zzk(int i, String str, Bundle bundle, zzx zzxVar);
+
+    void zzl(int i, String str, Bundle bundle, zzz zzzVar);
+
+    void zzm(Bundle bundle, zzac zzacVar);
+
+    void zzn(int i, String str, Bundle bundle, zzae zzaeVar);
+
+    void zzo(int i, String str, Bundle bundle, zzag zzagVar);
+
+    void zzp(int i, String str, Bundle bundle, zzai zzaiVar);
+
+    void zzq(int i, String str, Bundle bundle, zzak zzakVar);
+
+    void zzr(int i, String str, Bundle bundle, zzam zzamVar);
+
+    void zzs(int i, String str, Bundle bundle, zzao zzaoVar);
+
+    void zzt(int i, String str, Bundle bundle, zzat zzatVar);
+}
