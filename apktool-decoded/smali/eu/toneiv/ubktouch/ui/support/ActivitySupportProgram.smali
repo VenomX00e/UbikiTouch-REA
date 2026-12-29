@@ -5139,40 +5139,8 @@
     .line 304
     iget-object p1, p1, Lo9;->m:Landroidx/cardview/widget/CardView;
 
-    .line 305
-    .line 306
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 307
-    .line 308
-    iget-object v4, p0, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->i:Ljava/lang/Boolean;
-
-    .line 309
-    .line 310
-    invoke-virtual {v0, v4}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
-
-    .line 311
-    .line 312
-    .line 313
-    move-result v0
-
-    .line 314
-    if-eqz v0, :cond_1
-
-    .line 315
-    .line 316
-    move v0, v2
-
-    .line 317
-    goto :goto_0
-
-    .line 318
-    :cond_1
     const/16 v0, 0x8
 
-    .line 319
-    .line 320
-    :goto_0
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
     .line 321

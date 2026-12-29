@@ -148,6 +148,8 @@
 
     .line 52
     :cond_1
+    const/4 v0, 0x1
+
     invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 53

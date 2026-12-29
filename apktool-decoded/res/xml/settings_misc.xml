@@ -45,9 +45,6 @@
     <PreferenceCategory android:title="@string/prefs_language_title">
         <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_language_36dp" android:entries="@array/language_entries" android:title="@string/prefs_actual_language_title" android:key="LANGUAGE_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/language_values" />
     </PreferenceCategory>
-    <PreferenceCategory android:title="@string/version">
-        <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_lock_outline_36dp" android:title="@string/free_version" android:key="PURCHASE_PRO_PREF" android:summary="@string/go_pro_pay_one_keep_it_forever" app:tpShowChevron="true" />
-    </PreferenceCategory>
     <PreferenceCategory android:title="@string/section_tip" android:key="PURCHASE_TIP_PREF_CATEGORY">
         <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/outline_stars_36" android:title="@string/title_tip_program" android:key="PURCHASE_TIP_PREF" android:summary="@string/pref_badge_summary_none" app:tpShowChevron="true" />
     </PreferenceCategory>
