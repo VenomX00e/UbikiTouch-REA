@@ -1480,8 +1480,8 @@ UbikiTouch uygulamasının çevrilmesine yardımcı olan kişiler.
     <string name="trigger_settings">Tetikleyici ayarları</string>
     <string name="trigger_status_summary_disable">Tetikleyici devre dışı</string>
     <string name="trigger_status_summary_enable">Tetikleyici etkin</string>
-    <string name="trigger_x_status_summary_disable">\#%1$d tetikleyici devre dışı</string>
-    <string name="trigger_x_status_summary_enable">\#%1$d tetikleyici etkin</string>
+    <string name="trigger_x_status_summary_disable">#%1$d tetikleyici devre dışı</string>
+    <string name="trigger_x_status_summary_enable">#%1$d tetikleyici etkin</string>
     <string name="triggers_and_menus">Tetikleyiciler &amp; menüler</string>
     <string name="triggers_keyboard_summary">Dikey tetikleyicileri yukarı taşıyarak klavye ile çakışmayı önleyin</string>
     <string name="triggers_keyboard_title">Yan klavye çakışmalarını önle</string>
@@ -1505,12 +1505,12 @@ Birini seçin, ardından tetikleyici alanlardan birinden sürükleyerek deneyin.
     <string name="tuto2_title">Menü</string>
     <string name="tuto3_description">Menüdeki her giriş için bir eylem seçebilirsiniz:</string>
     <string name="tuto3_list">"• belirli bir eylemi tetikle:
-\u0009 ▫ geri düğmesi
-\u0009 ▫ son uygulamalar
-\u0009 ▫ bildirimi aç
-\u0009 ▫ ana sayfa
-\u0009 ▫ hızlı ayarları aç
-\u0009 ▫ …
+\t ▫ geri düğmesi
+\t ▫ son uygulamalar
+\t ▫ bildirimi aç
+\t ▫ ana sayfa
+\t ▫ hızlı ayarları aç
+\t ▫ …
 • belirli bir uygulamayı başlat
 • bir kısayolu başlat"</string>
     <string name="tuto3_title">Menü</string>

@@ -495,9 +495,9 @@ Köszönöm a megértést."</string>
     <string name="custom_actions_advanced_settings_subtitle">Egyéni műveletek / Speciális beállítások</string>
     <string name="custom_actions_preference_summary">Műveletek #1, Műveletek #2, Műveletek #3, Speciális beállítások</string>
     <string name="custom_actions_preference_title">Egyéni műveletek</string>
-    <string name="customize_actions_1_subtitle">\#1 művelet testreszabása</string>
-    <string name="customize_actions_2_subtitle">\#2 művelet testreszabása</string>
-    <string name="customize_actions_3_subtitle">\#3 művelet testreszabása</string>
+    <string name="customize_actions_1_subtitle">#1 művelet testreszabása</string>
+    <string name="customize_actions_2_subtitle">#2 művelet testreszabása</string>
+    <string name="customize_actions_3_subtitle">#3 művelet testreszabása</string>
     <string name="customized">Testreszabva</string>
     <string name="dark_mode_toggle_description">Váltás világos és sötét téma között</string>
     <string name="default_action_by_app_summary">Meghatározza, mely műveletet hajtsa végre minden alkalmazásnál, ha nem található egyéni művelet</string>

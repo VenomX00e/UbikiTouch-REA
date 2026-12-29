@@ -57,14 +57,4 @@
     .line 24
     .line 25
     return-void
-    .line 26
-    .line 27
-    .line 28
-    .line 29
-    .line 30
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
 .end method

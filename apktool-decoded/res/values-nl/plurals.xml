@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <plurals name="action_tree_selected_nodes">
-        <item quantity="other">%d knooppunten</item>
         <item quantity="one">%d knooppunt</item>
+        <item quantity="other">%d knooppunten</item>
     </plurals>
     <plurals name="badge_contributions_since">
-        <item quantity="other">%1$d bijdragen sinds %2$s</item>
         <item quantity="one">%1$d bijdrage sinds %2$s</item>
+        <item quantity="other">%1$d bijdragen sinds %2$s</item>
     </plurals>
     <plurals name="badge_last_year">
-        <item quantity="other">%1$d bijdragen in de afgelopen 12 maanden</item>
         <item quantity="one">%1$d bijdrage in de afgelopen 12 maanden</item>
+        <item quantity="other">%1$d bijdragen in de afgelopen 12 maanden</item>
     </plurals>
     <plurals name="badge_next">
-        <item quantity="other">Nog %1$d punten om %2$s te worden</item>
         <item quantity="one">Nog %1$d punt om %2$s te worden</item>
+        <item quantity="other">Nog %1$d punten om %2$s te worden</item>
     </plurals>
     <plurals name="badge_points">
-        <item quantity="other">%1$d steunpunten</item>
         <item quantity="one">%1$d steunpunt</item>
+        <item quantity="other">%1$d steunpunten</item>
     </plurals>
     <plurals name="badge_recurring_months">
-        <item quantity="other">Terugkerende fooi: %1$d maanden</item>
         <item quantity="one">Terugkerende fooi: %1$d maand</item>
+        <item quantity="other">Terugkerende fooi: %1$d maanden</item>
     </plurals>
     <plurals name="mtrl_badge_content_description">
-        <item quantity="other">%d nieuwe meldingen</item>
         <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
     </plurals>
     <plurals name="pref_badge_summary">
-        <item quantity="other">%1$s · %2$d bijdragen</item>
         <item quantity="one">%1$s · %2$d bijdrage</item>
+        <item quantity="other">%1$s · %2$d bijdragen</item>
     </plurals>
     <plurals name="pro_trial_body">
-        <item quantity="other">"Je kunt de cursor met alle functies ontgrendeld nog %1$d gebaren lang proberen. Neem de Pro-versie om ze voorgoed te houden:
+        <item quantity="one">"Je kunt de cursor met alle functies ontgrendeld nog %1$d gebaar lang proberen. Neem de Pro-versie om ze voorgoed te houden:
 • lange klikken en slepen
 • grootte en kleuren van de tracker
 • en meer…
 Je steunt ook de ontwikkelaar. Bedankt!"</item>
-        <item quantity="one">"Je kunt de cursor met alle functies ontgrendeld nog %1$d gebaar lang proberen. Neem de Pro-versie om ze voorgoed te houden:
+        <item quantity="other">"Je kunt de cursor met alle functies ontgrendeld nog %1$d gebaren lang proberen. Neem de Pro-versie om ze voorgoed te houden:
 • lange klikken en slepen
 • grootte en kleuren van de tracker
 • en meer…
 Je steunt ook de ontwikkelaar. Bedankt!"</item>
     </plurals>
     <plurals name="variant_group_count">
-        <item quantity="other">%1$d versies</item>
         <item quantity="one">%1$d versie</item>
+        <item quantity="other">%1$d versies</item>
     </plurals>
     <plurals name="wait_x_for_more_options">
-        <item quantity="other">Wacht %d seconden op meer opties</item>
         <item quantity="one">Wacht %d seconde op meer opties</item>
+        <item quantity="other">Wacht %d seconden op meer opties</item>
     </plurals>
 </resources>

@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <plurals name="action_tree_selected_nodes">
-        <item quantity="other">%d nœuds</item>
         <item quantity="one">%d nœud</item>
+        <item quantity="other">%d nœuds</item>
     </plurals>
     <plurals name="badge_contributions_since">
-        <item quantity="other">%1$d contributions depuis le %2$s</item>
         <item quantity="one">%1$d contribution depuis le %2$s</item>
+        <item quantity="other">%1$d contributions depuis le %2$s</item>
     </plurals>
     <plurals name="badge_last_year">
-        <item quantity="other">%1$d contributions au cours des 12 derniers mois</item>
         <item quantity="one">%1$d contribution au cours des 12 derniers mois</item>
+        <item quantity="other">%1$d contributions au cours des 12 derniers mois</item>
     </plurals>
     <plurals name="badge_next">
-        <item quantity="other">Encore %1$d points pour devenir %2$s</item>
         <item quantity="one">Encore %1$d point pour devenir %2$s</item>
+        <item quantity="other">Encore %1$d points pour devenir %2$s</item>
     </plurals>
     <plurals name="badge_points">
-        <item quantity="other">%1$d points de soutien</item>
         <item quantity="one">%1$d point de soutien</item>
+        <item quantity="other">%1$d points de soutien</item>
     </plurals>
     <plurals name="badge_recurring_months">
-        <item quantity="other">Pourboire récurrent : %1$d mois</item>
         <item quantity="one">Pourboire récurrent : %1$d mois</item>
+        <item quantity="other">Pourboire récurrent : %1$d mois</item>
     </plurals>
     <plurals name="mtrl_badge_content_description">
-        <item quantity="other">%d nouvelles notifications</item>
         <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
     </plurals>
     <plurals name="pref_badge_summary">
-        <item quantity="other">%1$s · %2$d contributions</item>
         <item quantity="one">%1$s · %2$d contribution</item>
+        <item quantity="other">%1$s · %2$d contributions</item>
     </plurals>
     <plurals name="pro_trial_body">
-        <item quantity="other">"Vous pouvez essayer le curseur avec toutes les fonctionnalités débloquées pendant encore %1$d gestes. Passez à la version Pro pour les garder définitivement :
+        <item quantity="one">"Vous pouvez essayer le curseur avec toutes les fonctionnalités débloquées pendant encore %1$d geste. Passez à la version Pro pour les garder définitivement :
 • clics longs et glisser
 • taille et couleurs du tracker
 • et plus encore…
 Vous soutiendrez aussi le développeur. Merci !"</item>
-        <item quantity="one">"Vous pouvez essayer le curseur avec toutes les fonctionnalités débloquées pendant encore %1$d geste. Passez à la version Pro pour les garder définitivement :
+        <item quantity="other">"Vous pouvez essayer le curseur avec toutes les fonctionnalités débloquées pendant encore %1$d gestes. Passez à la version Pro pour les garder définitivement :
 • clics longs et glisser
 • taille et couleurs du tracker
 • et plus encore…
 Vous soutiendrez aussi le développeur. Merci !"</item>
     </plurals>
     <plurals name="variant_group_count">
-        <item quantity="other">%1$d versions</item>
         <item quantity="one">%1$d version</item>
+        <item quantity="other">%1$d versions</item>
     </plurals>
     <plurals name="wait_x_for_more_options">
-        <item quantity="other">"Attendre %d secondes pour plus d'options"</item>
         <item quantity="one">"Attendre %d seconde pour plus d'options"</item>
+        <item quantity="other">"Attendre %d secondes pour plus d'options"</item>
     </plurals>
 </resources>

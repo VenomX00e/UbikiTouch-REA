@@ -68,8 +68,4 @@
     .line 30
     .line 31
     return-object v0
-    .line 32
-    .line 33
-    .line 34
-    .line 35
 .end method

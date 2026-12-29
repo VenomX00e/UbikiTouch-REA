@@ -1,0 +1,62 @@
+name: Build APK (Apktool)
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Rebuild & Sign APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Download Apktool 3.0.3
+        run: |
+          mkdir -p /tmp/apktool-fw dist
+          curl -fsSL -L -o /tmp/apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar
+
+      - name: Install Android 35 framework & Rebuild APK
+        run: |
+          FRAMEWORK_JAR=$(ls -1 "$ANDROID_HOME"/platforms/android-*/android.jar | sort -V | tail -n 1)
+          echo "Using framework: $FRAMEWORK_JAR"
+          java -jar /tmp/apktool.jar if -p /tmp/apktool-fw "$FRAMEWORK_JAR"
+          java -jar /tmp/apktool.jar b -p /tmp/apktool-fw apktool-decoded -o dist/UbikiTouch-unsigned.apk
+
+      - name: Align & Sign APK
+        run: |
+          BUILD_TOOLS=$(ls -1d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          echo "Using build-tools: $BUILD_TOOLS"
+          "$BUILD_TOOLS/zipalign" -p -f 4 dist/UbikiTouch-unsigned.apk dist/UbikiTouch-aligned.apk
+          keytool -genkeypair -v -keystore /tmp/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          "$BUILD_TOOLS/apksigner" sign --ks /tmp/debug.keystore --ks-pass pass:android --ks-key-alias androiddebugkey --key-pass pass:android --out dist/UbikiTouch-debug-signed.apk dist/UbikiTouch-aligned.apk
+          "$BUILD_TOOLS/apksigner" verify dist/UbikiTouch-debug-signed.apk
+
+      - name: Upload Signed APK artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: UbikiTouch-REA-apk
+          path: dist/UbikiTouch-debug-signed.apk
+          if-no-files-found: error
+
+      - name: Create GitHub Release on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          files: dist/UbikiTouch-debug-signed.apk
+          generate_release_notes: true

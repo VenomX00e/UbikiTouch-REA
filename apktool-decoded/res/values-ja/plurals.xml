@@ -19,8 +19,8 @@
         <item quantity="other">定期チップ：%1$d か月</item>
     </plurals>
     <plurals name="mtrl_badge_content_description">
-        <item quantity="other">%d 件の新しい通知</item>
         <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
     </plurals>
     <plurals name="pref_badge_summary">
         <item quantity="other">%1$s · 支援 %2$d 回</item>

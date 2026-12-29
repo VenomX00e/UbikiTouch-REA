@@ -291,12 +291,4 @@
 
     .line 124
     return-object p0
-    .line 125
-    .line 126
-    .line 127
-    .line 128
-    .line 129
-    .line 130
-    .line 131
-    .line 132
 .end method

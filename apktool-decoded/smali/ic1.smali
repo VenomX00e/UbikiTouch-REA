@@ -82,9 +82,4 @@
     .line 29
     .line 30
     return-object p1
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
 .end method

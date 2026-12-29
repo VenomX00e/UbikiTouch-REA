@@ -1604,12 +1604,12 @@ Wähle eine aus und probiere sie aus, indem du von einem der Auslöserbereiche z
     <string name="tuto2_title">Menü</string>
     <string name="tuto3_description">Du kannst für jeden Eintrag im Menü eine Aktion wählen:</string>
     <string name="tuto3_list">"• trigger a specific action : 
-\u0009 ▫ back button
-\u0009 ▫ recent apps
-\u0009 ▫ open notification
-\u0009 ▫ home
-\u0009 ▫ open quick settings
-\u0009 ▫ …
+\t ▫ back button
+\t ▫ recent apps
+\t ▫ open notification
+\t ▫ home
+\t ▫ open quick settings
+\t ▫ …
 • launch a specific application
 • launch a shortcut"</string>
     <string name="tuto3_title">Menü</string>

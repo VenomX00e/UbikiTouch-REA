@@ -6,8 +6,8 @@
             <item>
                 <shape>
                     <gradient android:startColor="@color/switch_background" android:endColor="@color/switch_background" android:angle="0.0" />
-                    <stroke android:width="2.0dip" android:color="@color/switch_background" />
-                    <corners android:radius="100.0dip" />
+                    <stroke android:width="2.0dp" android:color="@color/switch_background" />
+                    <corners android:radius="100.0dp" />
                 </shape>
             </item>
         </layer-list>
@@ -17,8 +17,8 @@
             <item>
                 <shape>
                     <solid android:color="@android:color/transparent" />
-                    <stroke android:width="2.0dip" android:color="@color/icons_tint" />
-                    <corners android:radius="100.0dip" />
+                    <stroke android:width="2.0dp" android:color="@color/icons_tint" />
+                    <corners android:radius="100.0dp" />
                 </shape>
             </item>
         </layer-list>

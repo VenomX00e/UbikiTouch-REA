@@ -69,9 +69,4 @@
     .line 30
     :cond_0
     return-object p0
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
 .end method

@@ -2681,22 +2681,31 @@
     <public type="drawable" name="$mtrl_checkbox_button_unchecked_checked__0" id="0x7f080034" />
     <public type="drawable" name="$mtrl_checkbox_button_unchecked_checked__1" id="0x7f080035" />
     <public type="drawable" name="$mtrl_checkbox_button_unchecked_checked__2" id="0x7f080036" />
+    <public type="drawable" name="abc_ab_share_pack_mtrl_alpha" id="0x7f08003f" />
     <public type="drawable" name="abc_action_bar_item_background_material" id="0x7f080040" />
     <public type="drawable" name="abc_btn_borderless_material" id="0x7f080041" />
     <public type="drawable" name="abc_btn_check_material" id="0x7f080042" />
     <public type="drawable" name="abc_btn_check_material_anim" id="0x7f080043" />
+    <public type="drawable" name="abc_btn_check_to_on_mtrl_000" id="0x7f080044" />
+    <public type="drawable" name="abc_btn_check_to_on_mtrl_015" id="0x7f080045" />
     <public type="drawable" name="abc_btn_colored_material" id="0x7f080046" />
     <public type="drawable" name="abc_btn_default_mtrl_shape" id="0x7f080047" />
     <public type="drawable" name="abc_btn_radio_material" id="0x7f080048" />
     <public type="drawable" name="abc_btn_radio_material_anim" id="0x7f080049" />
+    <public type="drawable" name="abc_btn_radio_to_on_mtrl_000" id="0x7f08004a" />
+    <public type="drawable" name="abc_btn_radio_to_on_mtrl_015" id="0x7f08004b" />
+    <public type="drawable" name="abc_btn_switch_to_on_mtrl_00001" id="0x7f08004c" />
+    <public type="drawable" name="abc_btn_switch_to_on_mtrl_00012" id="0x7f08004d" />
     <public type="drawable" name="abc_cab_background_internal_bg" id="0x7f08004e" />
     <public type="drawable" name="abc_cab_background_top_material" id="0x7f08004f" />
+    <public type="drawable" name="abc_cab_background_top_mtrl_alpha" id="0x7f080050" />
     <public type="drawable" name="abc_control_background_material" id="0x7f080051" />
     <public type="drawable" name="abc_dialog_material_background" id="0x7f080052" />
     <public type="drawable" name="abc_edit_text_material" id="0x7f080053" />
     <public type="drawable" name="abc_ic_ab_back_material" id="0x7f080054" />
     <public type="drawable" name="abc_ic_arrow_drop_right_black_24dp" id="0x7f080055" />
     <public type="drawable" name="abc_ic_clear_material" id="0x7f080056" />
+    <public type="drawable" name="abc_ic_commit_search_api_mtrl_alpha" id="0x7f080057" />
     <public type="drawable" name="abc_ic_go_search_api_material" id="0x7f080058" />
     <public type="drawable" name="abc_ic_menu_copy_mtrl_am_alpha" id="0x7f080059" />
     <public type="drawable" name="abc_ic_menu_cut_mtrl_alpha" id="0x7f08005a" />
@@ -2709,22 +2718,46 @@
     <public type="drawable" name="abc_item_background_holo_dark" id="0x7f080061" />
     <public type="drawable" name="abc_item_background_holo_light" id="0x7f080062" />
     <public type="drawable" name="abc_list_divider_material" id="0x7f080063" />
+    <public type="drawable" name="abc_list_divider_mtrl_alpha" id="0x7f080064" />
+    <public type="drawable" name="abc_list_focused_holo" id="0x7f080065" />
+    <public type="drawable" name="abc_list_longpressed_holo" id="0x7f080066" />
+    <public type="drawable" name="abc_list_pressed_holo_dark" id="0x7f080067" />
+    <public type="drawable" name="abc_list_pressed_holo_light" id="0x7f080068" />
     <public type="drawable" name="abc_list_selector_background_transition_holo_dark" id="0x7f080069" />
     <public type="drawable" name="abc_list_selector_background_transition_holo_light" id="0x7f08006a" />
+    <public type="drawable" name="abc_list_selector_disabled_holo_dark" id="0x7f08006b" />
+    <public type="drawable" name="abc_list_selector_disabled_holo_light" id="0x7f08006c" />
     <public type="drawable" name="abc_list_selector_holo_dark" id="0x7f08006d" />
     <public type="drawable" name="abc_list_selector_holo_light" id="0x7f08006e" />
+    <public type="drawable" name="abc_menu_hardkey_panel_mtrl_mult" id="0x7f08006f" />
+    <public type="drawable" name="abc_popup_background_mtrl_mult" id="0x7f080070" />
     <public type="drawable" name="abc_ratingbar_indicator_material" id="0x7f080071" />
     <public type="drawable" name="abc_ratingbar_material" id="0x7f080072" />
     <public type="drawable" name="abc_ratingbar_small_material" id="0x7f080073" />
+    <public type="drawable" name="abc_scrubber_control_off_mtrl_alpha" id="0x7f080074" />
+    <public type="drawable" name="abc_scrubber_control_to_pressed_mtrl_000" id="0x7f080075" />
+    <public type="drawable" name="abc_scrubber_control_to_pressed_mtrl_005" id="0x7f080076" />
+    <public type="drawable" name="abc_scrubber_primary_mtrl_alpha" id="0x7f080077" />
+    <public type="drawable" name="abc_scrubber_track_mtrl_alpha" id="0x7f080078" />
     <public type="drawable" name="abc_seekbar_thumb_material" id="0x7f080079" />
     <public type="drawable" name="abc_seekbar_tick_mark_material" id="0x7f08007a" />
     <public type="drawable" name="abc_seekbar_track_material" id="0x7f08007b" />
+    <public type="drawable" name="abc_spinner_mtrl_am_alpha" id="0x7f08007c" />
     <public type="drawable" name="abc_spinner_textfield_background_material" id="0x7f08007d" />
     <public type="drawable" name="abc_star_black_48dp" id="0x7f08007e" />
     <public type="drawable" name="abc_star_half_black_48dp" id="0x7f08007f" />
     <public type="drawable" name="abc_switch_thumb_material" id="0x7f080080" />
+    <public type="drawable" name="abc_switch_track_mtrl_alpha" id="0x7f080081" />
     <public type="drawable" name="abc_tab_indicator_material" id="0x7f080082" />
+    <public type="drawable" name="abc_tab_indicator_mtrl_alpha" id="0x7f080083" />
     <public type="drawable" name="abc_text_cursor_material" id="0x7f080084" />
+    <public type="drawable" name="abc_text_select_handle_left_mtrl" id="0x7f080085" />
+    <public type="drawable" name="abc_text_select_handle_middle_mtrl" id="0x7f080086" />
+    <public type="drawable" name="abc_text_select_handle_right_mtrl" id="0x7f080087" />
+    <public type="drawable" name="abc_textfield_activated_mtrl_alpha" id="0x7f080088" />
+    <public type="drawable" name="abc_textfield_default_mtrl_alpha" id="0x7f080089" />
+    <public type="drawable" name="abc_textfield_search_activated_mtrl_alpha" id="0x7f08008a" />
+    <public type="drawable" name="abc_textfield_search_default_mtrl_alpha" id="0x7f08008b" />
     <public type="drawable" name="abc_textfield_search_material" id="0x7f08008c" />
     <public type="drawable" name="abc_vector_test" id="0x7f08008d" />
     <public type="drawable" name="aod_36dp" id="0x7f08008e" />
@@ -2776,8 +2809,10 @@
     <public type="drawable" name="centered_line_bottom" id="0x7f0800c5" />
     <public type="drawable" name="centered_line_left" id="0x7f0800c6" />
     <public type="drawable" name="centered_line_right" id="0x7f0800c7" />
+    <public type="drawable" name="common_full_open_on_phone" id="0x7f0800c8" />
     <public type="drawable" name="compat_splash_screen_no_icon_background" id="0x7f0800dc" />
     <public type="drawable" name="control_background_multi_material" id="0x7f0800dd" />
+    <public type="drawable" name="cpv_alpha" id="0x7f0800de" />
     <public type="drawable" name="cpv_ic_arrow_right_black_24dp" id="0x7f0800e1" />
     <public type="drawable" name="cpv_preset_checked" id="0x7f0800e2" />
     <public type="drawable" name="custom_thumb_selector" id="0x7f0800e3" />
@@ -2805,6 +2840,7 @@
     <public type="drawable" name="ic_animation_36dp" id="0x7f0800fc" />
     <public type="drawable" name="ic_app_logo_36dp" id="0x7f0800fd" />
     <public type="drawable" name="ic_app_logo_50dp" id="0x7f0800fe" />
+    <public type="drawable" name="ic_app_logo_notification" id="0x7f0800ff" />
     <public type="drawable" name="ic_appintro_arrow" id="0x7f080100" />
     <public type="drawable" name="ic_appintro_done" id="0x7f080101" />
     <public type="drawable" name="ic_appintro_fab_background" id="0x7f080102" />
@@ -3000,6 +3036,8 @@
     <public type="drawable" name="ic_play_circle_filled_48dp" id="0x7f0801f0" />
     <public type="drawable" name="ic_play_pause_white_24dp" id="0x7f0801f1" />
     <public type="drawable" name="ic_play_store_36dp" id="0x7f0801f2" />
+    <public type="drawable" name="ic_player_playmusic" id="0x7f0801f5" />
+    <public type="drawable" name="ic_player_poweramp" id="0x7f0801f6" />
     <public type="drawable" name="ic_power_settings_new_36dp" id="0x7f0801f7" />
     <public type="drawable" name="ic_power_settings_new_white_24dp" id="0x7f0801f8" />
     <public type="drawable" name="ic_pro_arrow_back" id="0x7f0801f9" />
@@ -3084,6 +3122,9 @@
     <public type="drawable" name="ic_wave_right" id="0x7f080252" />
     <public type="drawable" name="ic_waves_36dp" id="0x7f080253" />
     <public type="drawable" name="ic_wifi_white_24dp" id="0x7f080254" />
+    <public type="drawable" name="icd_ic_close" id="0x7f080255" />
+    <public type="drawable" name="icd_ic_search" id="0x7f080256" />
+    <public type="drawable" name="icd_ic_unavailable" id="0x7f080257" />
     <public type="drawable" name="icon_background" id="0x7f080258" />
     <public type="drawable" name="isb_indicator_rounded_corners" id="0x7f080259" />
     <public type="drawable" name="isb_indicator_square_corners" id="0x7f08025a" />
@@ -3143,6 +3184,10 @@
     <public type="drawable" name="mtrl_popupmenu_background" id="0x7f0802c8" />
     <public type="drawable" name="mtrl_popupmenu_background_overlay" id="0x7f0802c9" />
     <public type="drawable" name="mtrl_tabs_default_indicator" id="0x7f0802d6" />
+    <public type="drawable" name="multislider_control_off_mtrl_alpha" id="0x7f0802d7" />
+    <public type="drawable" name="multislider_control_to_pressed_mtrl_000" id="0x7f0802d8" />
+    <public type="drawable" name="multislider_control_to_pressed_mtrl_005" id="0x7f0802d9" />
+    <public type="drawable" name="multislider_primary_mtrl_alpha" id="0x7f0802da" />
     <public type="drawable" name="multislider_range_material" id="0x7f0802db" />
     <public type="drawable" name="multislider_thumb_material" id="0x7f0802dc" />
     <public type="drawable" name="multislider_thumb_material_anim" id="0x7f0802dd" />
@@ -3152,14 +3197,21 @@
     <public type="drawable" name="multislider_thumb_unpressed_to_pressed_animation" id="0x7f0802e1" />
     <public type="drawable" name="multislider_tick_mark_material" id="0x7f0802e2" />
     <public type="drawable" name="multislider_track_material" id="0x7f0802e3" />
+    <public type="drawable" name="multislider_track_mtrl_alpha" id="0x7f0802e4" />
     <public type="drawable" name="navigation_empty_icon" id="0x7f0802e5" />
     <public type="drawable" name="notification_action_background" id="0x7f0802e6" />
     <public type="drawable" name="notification_bg" id="0x7f0802e7" />
     <public type="drawable" name="notification_bg_low" id="0x7f0802e8" />
+    <public type="drawable" name="notification_bg_low_normal" id="0x7f0802e9" />
+    <public type="drawable" name="notification_bg_low_pressed" id="0x7f0802ea" />
+    <public type="drawable" name="notification_bg_normal" id="0x7f0802eb" />
+    <public type="drawable" name="notification_bg_normal_pressed" id="0x7f0802ec" />
     <public type="drawable" name="notification_icon_background" id="0x7f0802ed" />
+    <public type="drawable" name="notification_oversize_large_icon_bg" id="0x7f0802ee" />
     <public type="drawable" name="notification_template_icon_bg" id="0x7f0802ef" />
     <public type="drawable" name="notification_template_icon_low_bg" id="0x7f0802f0" />
     <public type="drawable" name="notification_tile_bg" id="0x7f0802f1" />
+    <public type="drawable" name="notify_panel_notification_icon_bg" id="0x7f0802f2" />
     <public type="drawable" name="outline_123_24" id="0x7f0802f3" />
     <public type="drawable" name="outline_app_registration_36" id="0x7f0802f4" />
     <public type="drawable" name="outline_bottom_navigation_24" id="0x7f0802f6" />
@@ -3210,6 +3262,7 @@
     <public type="drawable" name="screen_navbar_curve_left_right" id="0x7f080329" />
     <public type="drawable" name="screen_navbar_pie_left_right" id="0x7f08032a" />
     <public type="drawable" name="scrubber_control_normal" id="0x7f08032b" />
+    <public type="drawable" name="scrubber_control_normal_holo" id="0x7f08032c" />
     <public type="drawable" name="searchpreference_ic_clear" id="0x7f08032f" />
     <public type="drawable" name="searchpreference_ic_history" id="0x7f080330" />
     <public type="drawable" name="searchpreference_ic_more" id="0x7f080331" />
@@ -3235,59 +3288,6 @@
     <public type="drawable" name="tp_ic_chevron_right_24dp" id="0x7f080347" />
     <public type="drawable" name="tp_ic_crown_24dp" id="0x7f080348" />
     <public type="drawable" name="tp_ic_help_24dp" id="0x7f080349" />
-    <public type="drawable" name="icd_ic_close" id="0x7f080255" />
-    <public type="drawable" name="icd_ic_search" id="0x7f080256" />
-    <public type="drawable" name="icd_ic_unavailable" id="0x7f080257" />
-    <public type="drawable" name="abc_ab_share_pack_mtrl_alpha" id="0x7f08003f" />
-    <public type="drawable" name="abc_btn_check_to_on_mtrl_000" id="0x7f080044" />
-    <public type="drawable" name="abc_btn_check_to_on_mtrl_015" id="0x7f080045" />
-    <public type="drawable" name="abc_btn_radio_to_on_mtrl_000" id="0x7f08004a" />
-    <public type="drawable" name="abc_btn_radio_to_on_mtrl_015" id="0x7f08004b" />
-    <public type="drawable" name="abc_btn_switch_to_on_mtrl_00001" id="0x7f08004c" />
-    <public type="drawable" name="abc_btn_switch_to_on_mtrl_00012" id="0x7f08004d" />
-    <public type="drawable" name="abc_cab_background_top_mtrl_alpha" id="0x7f080050" />
-    <public type="drawable" name="abc_ic_commit_search_api_mtrl_alpha" id="0x7f080057" />
-    <public type="drawable" name="abc_list_divider_mtrl_alpha" id="0x7f080064" />
-    <public type="drawable" name="abc_list_focused_holo" id="0x7f080065" />
-    <public type="drawable" name="abc_list_longpressed_holo" id="0x7f080066" />
-    <public type="drawable" name="abc_list_pressed_holo_dark" id="0x7f080067" />
-    <public type="drawable" name="abc_list_pressed_holo_light" id="0x7f080068" />
-    <public type="drawable" name="abc_list_selector_disabled_holo_dark" id="0x7f08006b" />
-    <public type="drawable" name="abc_list_selector_disabled_holo_light" id="0x7f08006c" />
-    <public type="drawable" name="abc_menu_hardkey_panel_mtrl_mult" id="0x7f08006f" />
-    <public type="drawable" name="abc_popup_background_mtrl_mult" id="0x7f080070" />
-    <public type="drawable" name="abc_scrubber_control_off_mtrl_alpha" id="0x7f080074" />
-    <public type="drawable" name="abc_scrubber_control_to_pressed_mtrl_000" id="0x7f080075" />
-    <public type="drawable" name="abc_scrubber_control_to_pressed_mtrl_005" id="0x7f080076" />
-    <public type="drawable" name="abc_scrubber_primary_mtrl_alpha" id="0x7f080077" />
-    <public type="drawable" name="abc_scrubber_track_mtrl_alpha" id="0x7f080078" />
-    <public type="drawable" name="abc_spinner_mtrl_am_alpha" id="0x7f08007c" />
-    <public type="drawable" name="abc_switch_track_mtrl_alpha" id="0x7f080081" />
-    <public type="drawable" name="abc_tab_indicator_mtrl_alpha" id="0x7f080083" />
-    <public type="drawable" name="abc_text_select_handle_left_mtrl" id="0x7f080085" />
-    <public type="drawable" name="abc_text_select_handle_middle_mtrl" id="0x7f080086" />
-    <public type="drawable" name="abc_text_select_handle_right_mtrl" id="0x7f080087" />
-    <public type="drawable" name="abc_textfield_activated_mtrl_alpha" id="0x7f080088" />
-    <public type="drawable" name="abc_textfield_default_mtrl_alpha" id="0x7f080089" />
-    <public type="drawable" name="abc_textfield_search_activated_mtrl_alpha" id="0x7f08008a" />
-    <public type="drawable" name="abc_textfield_search_default_mtrl_alpha" id="0x7f08008b" />
-    <public type="drawable" name="ic_app_logo_notification" id="0x7f0800ff" />
-    <public type="drawable" name="ic_player_playmusic" id="0x7f0801f5" />
-    <public type="drawable" name="ic_player_poweramp" id="0x7f0801f6" />
-    <public type="drawable" name="multislider_control_off_mtrl_alpha" id="0x7f0802d7" />
-    <public type="drawable" name="multislider_control_to_pressed_mtrl_000" id="0x7f0802d8" />
-    <public type="drawable" name="multislider_control_to_pressed_mtrl_005" id="0x7f0802d9" />
-    <public type="drawable" name="multislider_primary_mtrl_alpha" id="0x7f0802da" />
-    <public type="drawable" name="multislider_track_mtrl_alpha" id="0x7f0802e4" />
-    <public type="drawable" name="notification_bg_low_normal" id="0x7f0802e9" />
-    <public type="drawable" name="notification_bg_low_pressed" id="0x7f0802ea" />
-    <public type="drawable" name="notification_bg_normal" id="0x7f0802eb" />
-    <public type="drawable" name="notification_bg_normal_pressed" id="0x7f0802ec" />
-    <public type="drawable" name="notify_panel_notification_icon_bg" id="0x7f0802f2" />
-    <public type="drawable" name="scrubber_control_normal_holo" id="0x7f08032c" />
-    <public type="drawable" name="common_full_open_on_phone" id="0x7f0800c8" />
-    <public type="drawable" name="cpv_alpha" id="0x7f0800de" />
-    <public type="drawable" name="notification_oversize_large_icon_bg" id="0x7f0802ee" />
     <public type="font" name="cascadia_code" id="0x7f090000" />
     <public type="font" name="google_sans_text_medium" id="0x7f090005" />
     <public type="id" name="ALT" id="0x7f0a0000" />
@@ -4598,6 +4598,7 @@
     <public type="layout" name="material_clock_display" id="0x7f0d009d" />
     <public type="layout" name="material_clock_display_divider" id="0x7f0d009e" />
     <public type="layout" name="material_clock_period_toggle" id="0x7f0d009f" />
+    <public type="layout" name="material_clock_period_toggle_land" id="0x7f0d00a0" />
     <public type="layout" name="material_clockface_textview" id="0x7f0d00a1" />
     <public type="layout" name="material_clockface_view" id="0x7f0d00a2" />
     <public type="layout" name="material_radial_view_group" id="0x7f0d00a3" />
@@ -4699,7 +4700,6 @@
     <public type="layout" name="view_recent_apps" id="0x7f0d0110" />
     <public type="layout" name="view_recent_apps_item" id="0x7f0d0111" />
     <public type="layout" name="view_volume" id="0x7f0d0112" />
-    <public type="layout" name="material_clock_period_toggle_land" id="0x7f0d00a0" />
     <public type="menu" name="action_edit_menu" id="0x7f0f0000" />
     <public type="menu" name="custom_actions_menu_action_tree" id="0x7f0f0001" />
     <public type="menu" name="drawer_menu" id="0x7f0f0002" />
@@ -6890,6 +6890,11 @@
     <public type="style" name="Base.V22.Theme.AppCompat.Light" id="0x7f1400d0" />
     <public type="style" name="Base.V23.Theme.AppCompat" id="0x7f1400d1" />
     <public type="style" name="Base.V23.Theme.AppCompat.Light" id="0x7f1400d2" />
+    <public type="style" name="Base.V26.Theme.AppCompat" id="0x7f1400d7" />
+    <public type="style" name="Base.V26.Theme.AppCompat.Light" id="0x7f1400d8" />
+    <public type="style" name="Base.V26.Widget.AppCompat.Toolbar" id="0x7f1400d9" />
+    <public type="style" name="Base.V28.Theme.AppCompat" id="0x7f1400da" />
+    <public type="style" name="Base.V28.Theme.AppCompat.Light" id="0x7f1400db" />
     <public type="style" name="Base.V7.Theme.AppCompat" id="0x7f1400dc" />
     <public type="style" name="Base.V7.Theme.AppCompat.Dialog" id="0x7f1400dd" />
     <public type="style" name="Base.V7.Theme.AppCompat.Light" id="0x7f1400de" />
@@ -6966,6 +6971,8 @@
     <public type="style" name="Base.Widget.MaterialComponents.TextView" id="0x7f140146" />
     <public type="style" name="Base.v21.Theme.SplashScreen" id="0x7f140147" />
     <public type="style" name="Base.v21.Theme.SplashScreen.Light" id="0x7f140148" />
+    <public type="style" name="Base.v27.Theme.SplashScreen" id="0x7f140149" />
+    <public type="style" name="Base.v27.Theme.SplashScreen.Light" id="0x7f14014a" />
     <public type="style" name="BaseIcdStyle" id="0x7f14014b" />
     <public type="style" name="BasePreferenceThemeOverlay" id="0x7f14014c" />
     <public type="style" name="CardView" id="0x7f14014d" />
@@ -7017,6 +7024,8 @@
     <public type="style" name="Platform.ThemeOverlay.AppCompat.Light" id="0x7f14018f" />
     <public type="style" name="Platform.V21.AppCompat" id="0x7f140190" />
     <public type="style" name="Platform.V21.AppCompat.Light" id="0x7f140191" />
+    <public type="style" name="Platform.V25.AppCompat" id="0x7f140192" />
+    <public type="style" name="Platform.V25.AppCompat.Light" id="0x7f140193" />
     <public type="style" name="Preference" id="0x7f140195" />
     <public type="style" name="Preference.Category" id="0x7f140196" />
     <public type="style" name="Preference.Category.Material" id="0x7f140197" />
@@ -7631,15 +7640,6 @@
     <public type="style" name="ubkPopupMenu" id="0x7f140650" />
     <public type="style" name="ubkPopupTheme" id="0x7f140651" />
     <public type="style" name="ubkToolbar" id="0x7f140652" />
-    <public type="style" name="Platform.V25.AppCompat" id="0x7f140192" />
-    <public type="style" name="Platform.V25.AppCompat.Light" id="0x7f140193" />
-    <public type="style" name="Base.V26.Theme.AppCompat" id="0x7f1400d7" />
-    <public type="style" name="Base.V26.Theme.AppCompat.Light" id="0x7f1400d8" />
-    <public type="style" name="Base.V26.Widget.AppCompat.Toolbar" id="0x7f1400d9" />
-    <public type="style" name="Base.v27.Theme.SplashScreen" id="0x7f140149" />
-    <public type="style" name="Base.v27.Theme.SplashScreen.Light" id="0x7f14014a" />
-    <public type="style" name="Base.V28.Theme.AppCompat" id="0x7f1400da" />
-    <public type="style" name="Base.V28.Theme.AppCompat.Light" id="0x7f1400db" />
     <public type="xml" name="accessibility_service" id="0x7f160000" />
     <public type="xml" name="iconpack_default_icons" id="0x7f160003" />
     <public type="xml" name="iconpack_default_tags" id="0x7f160004" />

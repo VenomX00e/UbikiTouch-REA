@@ -1298,11 +1298,11 @@ Other devices from Android 12: root or Shizuku started with root."</string>
     <string name="notifications_pane_summary_off">Leave triggers untouched with notifications pane expanded</string>
     <string name="notifications_pane_summary_on">Disable triggers with notifications pane expanded</string>
     <string name="notifications_pane_title">Triggers behaviour with notification pane</string>
-    <string name="number_1">\#1</string>
-    <string name="number_2">\#2</string>
-    <string name="number_3">\#3</string>
-    <string name="number_4">\#4</string>
-    <string name="number_5">\#5</string>
+    <string name="number_1">#1</string>
+    <string name="number_2">#2</string>
+    <string name="number_3">#3</string>
+    <string name="number_4">#4</string>
+    <string name="number_5">#5</string>
     <string name="observed">Observed</string>
     <string name="observed_percentage">Observed percentage (0–100)</string>
     <string name="ok_permission_granted">OK: permission is granted !</string>
@@ -2022,12 +2022,12 @@ Choose one, then try it by dragging from one of the triggers area."</string>
     <string name="tuto2_title">Menu</string>
     <string name="tuto3_description">You can choose an action for each entry in the menu:</string>
     <string name="tuto3_list">"• trigger a specific action : 
-\u0009 ▫ back button
-\u0009 ▫ recent apps
-\u0009 ▫ open notification
-\u0009 ▫ home
-\u0009 ▫ open quick settings
-\u0009 ▫ …
+\t ▫ back button
+\t ▫ recent apps
+\t ▫ open notification
+\t ▫ home
+\t ▫ open quick settings
+\t ▫ …
 • launch a specific application
 • launch a shortcut"</string>
     <string name="tuto3_title">Menu</string>

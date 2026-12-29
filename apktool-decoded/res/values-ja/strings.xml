@@ -1508,12 +1508,12 @@ UbikiTouch の翻訳にご協力いただいた皆様。
     <string name="tuto2_title">メニュー</string>
     <string name="tuto3_description">メニューの各エントリにアクションを選択できます:</string>
     <string name="tuto3_list">"• 特定のアクションをトリガーする:
-\u0009 ▫ 戻るボタン
-\u0009 ▫ 最近使用したアプリ
-\u0009 ▫ 通知を開く
-\u0009 ▫ ホーム
-\u0009 ▫ クイック設定を開く
-\u0009 ▫ …
+\t ▫ 戻るボタン
+\t ▫ 最近使用したアプリ
+\t ▫ 通知を開く
+\t ▫ ホーム
+\t ▫ クイック設定を開く
+\t ▫ …
 • 特定のアプリケーションを起動する
 • ショートカットを起動する"</string>
     <string name="tuto3_title">メニュー</string>

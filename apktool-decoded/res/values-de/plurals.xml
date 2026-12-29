@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <plurals name="action_tree_selected_nodes">
-        <item quantity="other">%d Knoten</item>
         <item quantity="one">%d Knoten</item>
+        <item quantity="other">%d Knoten</item>
     </plurals>
     <plurals name="badge_contributions_since">
-        <item quantity="other">%1$d Beiträge seit %2$s</item>
         <item quantity="one">%1$d Beitrag seit %2$s</item>
+        <item quantity="other">%1$d Beiträge seit %2$s</item>
     </plurals>
     <plurals name="badge_last_year">
-        <item quantity="other">%1$d Beiträge in den letzten 12 Monaten</item>
         <item quantity="one">%1$d Beitrag in den letzten 12 Monaten</item>
+        <item quantity="other">%1$d Beiträge in den letzten 12 Monaten</item>
     </plurals>
     <plurals name="badge_next">
-        <item quantity="other">Noch %1$d Punkte bis %2$s</item>
         <item quantity="one">Noch %1$d Punkt bis %2$s</item>
+        <item quantity="other">Noch %1$d Punkte bis %2$s</item>
     </plurals>
     <plurals name="badge_points">
-        <item quantity="other">%1$d Unterstützungspunkte</item>
         <item quantity="one">%1$d Unterstützungspunkt</item>
+        <item quantity="other">%1$d Unterstützungspunkte</item>
     </plurals>
     <plurals name="badge_recurring_months">
-        <item quantity="other">Wiederkehrendes Trinkgeld: %1$d Monate</item>
         <item quantity="one">Wiederkehrendes Trinkgeld: %1$d Monat</item>
+        <item quantity="other">Wiederkehrendes Trinkgeld: %1$d Monate</item>
     </plurals>
     <plurals name="mtrl_badge_content_description">
-        <item quantity="other">%d neue Benachrichtigungen</item>
         <item quantity="one">%d neue Benachrichtigung</item>
+        <item quantity="other">%d neue Benachrichtigungen</item>
     </plurals>
     <plurals name="pref_badge_summary">
-        <item quantity="other">%1$s · %2$d Beiträge</item>
         <item quantity="one">%1$s · %2$d Beitrag</item>
+        <item quantity="other">%1$s · %2$d Beiträge</item>
     </plurals>
     <plurals name="pro_trial_body">
-        <item quantity="other">"Du kannst den Cursor noch %1$d Gesten lang mit allen freigeschalteten Funktionen testen. Hol dir die Pro-Version, um sie dauerhaft zu behalten:
+        <item quantity="one">"Du kannst den Cursor noch %1$d Geste lang mit allen freigeschalteten Funktionen testen. Hol dir die Pro-Version, um sie dauerhaft zu behalten:
 • lange Klicks und Ziehen
 • Größe und Farben des Trackers
 • und mehr…
 Damit unterstützt du auch den Entwickler. Danke!"</item>
-        <item quantity="one">"Du kannst den Cursor noch %1$d Geste lang mit allen freigeschalteten Funktionen testen. Hol dir die Pro-Version, um sie dauerhaft zu behalten:
+        <item quantity="other">"Du kannst den Cursor noch %1$d Gesten lang mit allen freigeschalteten Funktionen testen. Hol dir die Pro-Version, um sie dauerhaft zu behalten:
 • lange Klicks und Ziehen
 • Größe und Farben des Trackers
 • und mehr…
 Damit unterstützt du auch den Entwickler. Danke!"</item>
     </plurals>
     <plurals name="variant_group_count">
-        <item quantity="other">%1$d Versionen</item>
         <item quantity="one">%1$d Version</item>
+        <item quantity="other">%1$d Versionen</item>
     </plurals>
     <plurals name="wait_x_for_more_options">
-        <item quantity="other">Warte %d Sekunden auf weitere Optionen</item>
         <item quantity="one">Warte %d Sekunde auf weitere Optionen</item>
+        <item quantity="other">Warte %d Sekunden auf weitere Optionen</item>
     </plurals>
 </resources>

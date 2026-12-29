@@ -2,6 +2,16 @@
 <resources>
     <style name="Base.Theme.AppCompat" parent="@style/Base.V26.Theme.AppCompat" />
     <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V26.Theme.AppCompat.Light" />
+    <style name="Base.V26.Theme.AppCompat" parent="@style/Base.V23.Theme.AppCompat">
+        <item name="colorError">?android:colorError</item>
+    </style>
+    <style name="Base.V26.Theme.AppCompat.Light" parent="@style/Base.V23.Theme.AppCompat.Light">
+        <item name="colorError">?android:colorError</item>
+    </style>
+    <style name="Base.V26.Widget.AppCompat.Toolbar" parent="@style/Base.V7.Widget.AppCompat.Toolbar">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
     <style name="Base.Widget.AppCompat.Toolbar" parent="@style/Base.V26.Widget.AppCompat.Toolbar" />
     <style name="Widget.Design.AppBarLayout" parent="@android:style/Widget">
         <item name="android:background">?colorPrimary</item>
@@ -15,7 +25,7 @@
         <item name="android:keyboardNavigationCluster">false</item>
         <item name="addElevationShadow">true</item>
         <item name="backgroundTint">?colorSurface</item>
-        <item name="elevation">8.0dip</item>
+        <item name="elevation">8.0dp</item>
         <item name="enforceMaterialTheme">true</item>
         <item name="fabAlignmentMode">center</item>
         <item name="fabAnchorMode">cradle</item>
@@ -37,15 +47,5 @@
         <item name="subtitleTextColor">?android:textColorSecondary</item>
         <item name="titleTextAppearance">?textAppearanceHeadline6</item>
         <item name="titleTextColor">?android:textColorPrimary</item>
-    </style>
-    <style name="Base.V26.Theme.AppCompat" parent="@style/Base.V23.Theme.AppCompat">
-        <item name="colorError">?android:colorError</item>
-    </style>
-    <style name="Base.V26.Theme.AppCompat.Light" parent="@style/Base.V23.Theme.AppCompat.Light">
-        <item name="colorError">?android:colorError</item>
-    </style>
-    <style name="Base.V26.Widget.AppCompat.Toolbar" parent="@style/Base.V7.Widget.AppCompat.Toolbar">
-        <item name="android:touchscreenBlocksFocus">true</item>
-        <item name="android:keyboardNavigationCluster">true</item>
     </style>
 </resources>

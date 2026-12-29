@@ -134,6 +134,4 @@
     .line 65
     .line 66
     return-void
-    .line 67
-    .line 68
 .end method

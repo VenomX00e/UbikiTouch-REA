@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector android:height="36.0dip" android:width="36.0dip" android:viewportWidth="36.0" android:viewportHeight="36.0"
+<vector android:height="36.0dp" android:width="36.0dp" android:viewportWidth="36.0" android:viewportHeight="36.0"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <group>
         <clip-path android:pathData="M0,0h36v36h-36z M 0,0" />
-        <path android:fillColor="#ffffffff" android:pathData="M25.0,22.0h7.0v12.222h-7.0z" />
+        <path android:fillColor="#fff" android:pathData="M25.0,22.0h7.0v12.222h-7.0z" />
         <group>
             <clip-path android:pathData="M0,0h36v36h-36z M 0,0" />
-            <path android:fillColor="#ff000000" android:pathData=" M 34.222 20 L 21.778 20 C 20.8 20 20 20.8 20 21.778 L 20 34.222 C 20 35.2 20.8 36 21.778 36 L 34.222 36 C 35.2 36 36 35.2 36 34.222 L 36 21.778 C 36 20.8 35.2 20 34.222 20 Z  M 30.667 27.111 C 30.667 28.098 29.867 28.889 28.889 28.889 L 27.111 28.889 L 27.111 30.667 L 30.667 30.667 L 30.667 32.444 L 25.333 32.444 L 25.333 28.889 C 25.333 27.902 26.133 27.111 27.111 27.111 L 28.889 27.111 L 28.889 25.333 L 25.333 25.333 L 25.333 23.556 L 28.889 23.556 C 29.867 23.556 30.667 24.347 30.667 25.333 L 30.667 27.111 Z " />
+            <path android:fillColor="#000" android:pathData=" M 34.222 20 L 21.778 20 C 20.8 20 20 20.8 20 21.778 L 20 34.222 C 20 35.2 20.8 36 21.778 36 L 34.222 36 C 35.2 36 36 35.2 36 34.222 L 36 21.778 C 36 20.8 35.2 20 34.222 20 Z  M 30.667 27.111 C 30.667 28.098 29.867 28.889 28.889 28.889 L 27.111 28.889 L 27.111 30.667 L 30.667 30.667 L 30.667 32.444 L 25.333 32.444 L 25.333 28.889 C 25.333 27.902 26.133 27.111 27.111 27.111 L 28.889 27.111 L 28.889 25.333 L 25.333 25.333 L 25.333 23.556 L 28.889 23.556 C 29.867 23.556 30.667 24.347 30.667 25.333 L 30.667 27.111 Z " />
         </group>
     </group>
 </vector>

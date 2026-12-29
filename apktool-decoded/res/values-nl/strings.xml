@@ -1561,12 +1561,12 @@ De mensen die hebben geholpen UbikiTouch te vertalen.
     <string name="tuto2_title">Menu</string>
     <string name="tuto3_description">U kunt voor elk item in het menu een actie kiezen:</string>
     <string name="tuto3_list">"• een specifieke actie activeren : 
-\u0009 ▫ terugknop
-\u0009 ▫ recente apps
-\u0009 ▫ open kennisgeving
-\u0009 ▫ huiswaarts
-\u0009 ▫ snelle instellingen openen
-\u0009 ▫ …
+\t ▫ terugknop
+\t ▫ recente apps
+\t ▫ open kennisgeving
+\t ▫ huiswaarts
+\t ▫ snelle instellingen openen
+\t ▫ …
 • een specifieke toepassing lanceren
 • een snelkoppeling starten"</string>
     <string name="tuto3_title">Menu</string>

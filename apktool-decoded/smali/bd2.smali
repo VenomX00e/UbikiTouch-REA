@@ -352,9 +352,4 @@
         0x1010512
         0x1010513
     .end array-data
-    .line 132
-    .line 133
-    .line 134
-    .line 135
-    .line 136
 .end method

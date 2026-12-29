@@ -1535,12 +1535,12 @@ As pessoas que ajudaram a traduzir o UbikiTouch.
     <string name="tuto2_title">Menu</string>
     <string name="tuto3_description">É possível selecionar uma ação para cada entrada no menu:</string>
     <string name="tuto3_list">"• dispara uma acção específica :
-\u0009▫ botão de volta
-\u0009▫ aplicativos recentes
-\u0009▫ notificação aberta
-\u0009▫ home
-\u0009▫ abrir configurações rápidas
-\u0009▫ …
+\t▫ botão de volta
+\t▫ aplicativos recentes
+\t▫ notificação aberta
+\t▫ home
+\t▫ abrir configurações rápidas
+\t▫ …
 • lançar uma aplicação específica
 • lançar um atalho"</string>
     <string name="tuto3_title">Menu</string>

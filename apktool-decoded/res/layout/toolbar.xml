@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.appbar.AppBarLayout android:tag="layout/toolbar_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<com.google.android.material.appbar.AppBarLayout android:tag="layout/toolbar_0" android:layout_width="match_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="?actionBarSize" app:navigationContentDescription="@string/navigate_up" app:navigationIcon="?homeAsUpIndicator" app:title="@string/app_name" app:titleTextAppearance="@style/ToolbarTitleTextAppearance" />
-    <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:layout_below="@id/toolbar" app:tabTextAppearance="@style/AppTheme.TextAppearance.Design.Tab" style="@style/AppTheme.TabLayout" />
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="?actionBarSize" app:navigationContentDescription="@string/navigate_up" app:navigationIcon="?homeAsUpIndicator" app:title="@string/app_name" app:titleTextAppearance="@style/ToolbarTitleTextAppearance" />
+    <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:layout_below="@id/toolbar" app:tabTextAppearance="@style/AppTheme.TextAppearance.Design.Tab" style="@style/AppTheme.TabLayout" />
 </com.google.android.material.appbar.AppBarLayout>

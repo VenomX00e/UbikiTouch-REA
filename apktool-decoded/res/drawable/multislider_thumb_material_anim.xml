@@ -2,9 +2,9 @@
 <animated-selector
   xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:state_enabled="false">
-        <shape android:tint="?android:colorControlNormal" android:shape="ring" android:useLevel="false" android:insetLeft="3.0dip" android:insetRight="3.0dip" android:innerRadius="2.0dip" android:thickness="2.0dip">
+        <shape android:tint="?android:colorControlNormal" android:shape="ring" android:useLevel="false" android:insetLeft="3.0dp" android:insetRight="3.0dp" android:innerRadius="2.0dp" android:thickness="2.0dp">
             <solid android:color="@color/white" />
-            <size android:height="18.0dip" android:width="18.0dip" />
+            <size android:height="18.0dp" android:width="18.0dp" />
         </shape>
     </item>
     <item android:state_pressed="true" android:id="@id/pressed" android:drawable="@drawable/multislider_thumb_pressed_to_unpressed" />

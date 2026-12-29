@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:tag="layout/activity_brightness_calibration_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:tag="layout/activity_brightness_calibration_0" android:layout_width="match_parent" android:layout_height="match_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <com.google.android.material.appbar.AppBarLayout android:id="@id/app_bar_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="?actionBarSize" android:text="@string/brightness_slider_calibration_title" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:titleTextAppearance="@style/ToolbarTitleTextAppearance" />
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="?actionBarSize" android:text="@string/brightness_slider_calibration_title" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:titleTextAppearance="@style/ToolbarTitleTextAppearance" />
     </com.google.android.material.appbar.AppBarLayout>
-    <ScrollView android:id="@id/scroll_view" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
-        <LinearLayout android:orientation="vertical" android:padding="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
-            <LinearLayout android:orientation="vertical" android:id="@id/introSection" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/this_procedure_will_adjust_the_brightness" />
-                <Button android:id="@id/startButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/start" android:backgroundTint="@color/accent" />
+    <ScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+        <LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/introSection" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/this_procedure_will_adjust_the_brightness" />
+                <Button android:id="@id/startButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/start" android:backgroundTint="@color/accent" />
             </LinearLayout>
-            <LinearLayout android:orientation="vertical" android:id="@id/wizardSection" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/wizardSection" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
                 <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/stepLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
-                <TextView android:textSize="28.0sp" android:id="@id/targetLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/open_the_system_brightness_panel" />
-                <Button android:id="@id/openSettingsButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/open_the_brightness_settings" android:backgroundTint="@color/accent" />
-                <EditText android:id="@id/observedInput" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:hint="@string/observed_percentage" android:inputType="numberDecimal" />
-                <Button android:id="@id/validateButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/next" android:backgroundTint="@color/accent" />
+                <TextView android:textSize="28.0sp" android:id="@id/targetLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="@string/open_the_system_brightness_panel" />
+                <Button android:id="@id/openSettingsButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/open_the_brightness_settings" android:backgroundTint="@color/accent" />
+                <EditText android:id="@id/observedInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:hint="@string/observed_percentage" android:inputType="numberDecimal" />
+                <Button android:id="@id/validateButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/next" android:backgroundTint="@color/accent" />
             </LinearLayout>
-            <LinearLayout android:orientation="vertical" android:id="@id/refineSection" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                <TextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/points_recorded" />
-                <LinearLayout android:orientation="vertical" android:background="@drawable/table_border" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
-                    <LinearLayout android:orientation="horizontal" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="8.0dip" android:paddingEnd="8.0dip">
-                        <TextView android:textStyle="bold" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/target" android:layout_weight="1.0" />
-                        <TextView android:textStyle="bold" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/observed" android:layout_weight="1.0" />
-                        <View android:layout_width="40.0dip" android:layout_height="1.0dip" />
+            <LinearLayout android:orientation="vertical" android:id="@id/refineSection" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/points_recorded" />
+                <LinearLayout android:orientation="vertical" android:background="@drawable/table_border" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+                        <TextView android:textStyle="bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/target" android:layout_weight="1.0" />
+                        <TextView android:textStyle="bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/observed" android:layout_weight="1.0" />
+                        <View android:layout_width="40.0dp" android:layout_height="1.0dp" />
                     </LinearLayout>
-                    <View android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="1.0dip" android:backgroundTint="?android:textColorSecondary" />
-                    <LinearLayout android:orientation="vertical" android:id="@id/pointsTableContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@drawable/table_row_divider" android:showDividers="middle" />
+                    <View android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="1.0dp" android:backgroundTint="?android:textColorSecondary" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/pointsTableContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@drawable/table_row_divider" android:showDividers="middle" />
                 </LinearLayout>
-                <TextView android:textStyle="bold" android:textColor="@android:color/holo_red_dark" android:id="@id/warning_msg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/your_distribution_is_inconsistent" android:textAlignment="center" />
-                <TextView android:textStyle="bold" android:id="@id/customTargetTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" android:text="@string/extra_points" />
-                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                    <EditText android:id="@id/customTargetInput" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="@string/target_percent_to_be_tested" android:layout_weight="3.0" android:inputType="numberDecimal" />
-                    <Button android:textSize="11.0sp" android:id="@id/testCustomTargetButton" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/test" android:layout_weight="1.0" android:layout_marginStart="8.0dip" android:backgroundTint="@color/accent" />
+                <TextView android:textStyle="bold" android:textColor="@android:color/holo_red_dark" android:id="@id/warning_msg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/your_distribution_is_inconsistent" android:textAlignment="center" />
+                <TextView android:textStyle="bold" android:id="@id/customTargetTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dp" android:text="@string/extra_points" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <EditText android:id="@id/customTargetInput" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/target_percent_to_be_tested" android:layout_weight="3.0" android:inputType="numberDecimal" />
+                    <Button android:textSize="11.0sp" android:id="@id/testCustomTargetButton" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/test" android:layout_weight="1.0" android:layout_marginStart="8.0dp" android:backgroundTint="@color/accent" />
                 </LinearLayout>
             </LinearLayout>
-            <Button android:id="@id/closeButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" android:text="@string/close" android:backgroundTint="@color/accent" />
-            <Button android:id="@id/resetButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" android:text="@string/reset" android:backgroundTint="@color/accent" />
+            <Button android:id="@id/closeButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dp" android:text="@string/close" android:backgroundTint="@color/accent" />
+            <Button android:id="@id/resetButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dp" android:text="@string/reset" android:backgroundTint="@color/accent" />
         </LinearLayout>
     </ScrollView>
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

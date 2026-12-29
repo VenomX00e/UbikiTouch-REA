@@ -39,8 +39,8 @@
         <item name="autoSizeTextType">uniform</item>
     </style>
     <style name="AppIntroDefaultImage">
-        <item name="android:paddingLeft">32.0dip</item>
-        <item name="android:paddingRight">32.0dip</item>
+        <item name="android:paddingLeft">32.0dp</item>
+        <item name="android:paddingRight">32.0dp</item>
         <item name="android:scaleType">centerInside</item>
     </style>
     <style name="AppIntroDefaultText" parent="@style/TextAppearance.AppCompat.Body1">
@@ -67,7 +67,7 @@
     </style>
     <style name="AppPreferenceThemeOverlay" parent="@style/PreferenceThemeOverlay">
         <item name="android:divider">@null</item>
-        <item name="android:dividerHeight">0.0dip</item>
+        <item name="android:dividerHeight">0.0dp</item>
         <item name="android:fontFamily">@font/google_sans_text_medium</item>
         <item name="preferenceCategoryStyle">@style/AppPreferenceCategory</item>
     </style>
@@ -137,7 +137,7 @@
     </style>
     <style name="AppTheme.ShapeAppearance.Dialog24" parent="@style/ShapeAppearance.MaterialComponents.MediumComponent">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">24.0dip</item>
+        <item name="cornerSize">24.0dp</item>
     </style>
     <style name="AppTheme.ShapeAppearance.DrawerItem" parent="@style/ShapeAppearance.MaterialComponents.SmallComponent">
         <item name="cornerFamily">rounded</item>
@@ -208,8 +208,8 @@
         <item name="android:paddingRight">?dialogPreferredPadding</item>
     </style>
     <style name="Base.MaterialAlertDialog.MaterialComponents.Title.Icon" parent="@android:style/Widget">
-        <item name="android:layout_width">32.0dip</item>
-        <item name="android:layout_height">32.0dip</item>
+        <item name="android:layout_width">32.0dp</item>
+        <item name="android:layout_height">32.0dp</item>
         <item name="android:src">@null</item>
         <item name="android:scaleType">fitCenter</item>
         <item name="android:contentDescription">@null</item>
@@ -219,7 +219,7 @@
         <item name="android:paddingLeft">?dialogPreferredPadding</item>
         <item name="android:paddingTop">@dimen/abc_dialog_padding_top_material</item>
         <item name="android:paddingRight">?dialogPreferredPadding</item>
-        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
     </style>
     <style name="Base.MaterialAlertDialog.MaterialComponents.Title.Text" parent="@style/RtlOverlay.DialogWindowTitle.AppCompat">
@@ -1027,13 +1027,13 @@
     <style name="Base.V14.Widget.MaterialComponents.AutoCompleteTextView" parent="@style/Widget.AppCompat.AutoCompleteTextView">
         <item name="android:textAppearance">?textAppearanceSubtitle1</item>
         <item name="android:background">@null</item>
-        <item name="android:paddingLeft">16.0dip</item>
-        <item name="android:paddingTop">17.0dip</item>
-        <item name="android:paddingRight">16.0dip</item>
-        <item name="android:paddingBottom">17.0dip</item>
+        <item name="android:paddingLeft">16.0dp</item>
+        <item name="android:paddingTop">17.0dp</item>
+        <item name="android:paddingRight">16.0dp</item>
+        <item name="android:paddingBottom">17.0dp</item>
         <item name="android:dropDownVerticalOffset">@dimen/mtrl_exposed_dropdown_menu_popup_vertical_offset</item>
-        <item name="android:paddingStart">16.0dip</item>
-        <item name="android:paddingEnd">16.0dip</item>
+        <item name="android:paddingStart">16.0dp</item>
+        <item name="android:paddingEnd">16.0dp</item>
         <item name="android:popupElevation">@dimen/mtrl_exposed_dropdown_menu_popup_elevation</item>
         <item name="enforceMaterialTheme">true</item>
         <item name="enforceTextAppearance">true</item>
@@ -1294,8 +1294,8 @@
         <item name="android:borderlessButtonStyle">@style/Widget.AppCompat.Button.Borderless</item>
         <item name="android:buttonBarStyle">@style/Widget.AppCompat.ButtonBar.AlertDialog</item>
         <item name="android:windowCloseOnTouchOutside">true</item>
-        <item name="listPreferredItemPaddingLeft">24.0dip</item>
-        <item name="listPreferredItemPaddingRight">24.0dip</item>
+        <item name="listPreferredItemPaddingLeft">24.0dp</item>
+        <item name="listPreferredItemPaddingRight">24.0dp</item>
         <item name="windowActionBar">false</item>
         <item name="windowActionModeOverlay">true</item>
     </style>
@@ -1439,8 +1439,8 @@
         <item name="android:borderlessButtonStyle">@style/Widget.AppCompat.Button.Borderless</item>
         <item name="android:buttonBarStyle">@style/Widget.AppCompat.ButtonBar.AlertDialog</item>
         <item name="android:windowCloseOnTouchOutside">true</item>
-        <item name="listPreferredItemPaddingLeft">24.0dip</item>
-        <item name="listPreferredItemPaddingRight">24.0dip</item>
+        <item name="listPreferredItemPaddingLeft">24.0dp</item>
+        <item name="listPreferredItemPaddingRight">24.0dp</item>
         <item name="windowActionBar">false</item>
         <item name="windowActionModeOverlay">true</item>
     </style>
@@ -1460,8 +1460,8 @@
         <item name="android:borderlessButtonStyle">@style/Widget.AppCompat.Button.Borderless</item>
         <item name="android:buttonBarStyle">@style/Widget.AppCompat.ButtonBar.AlertDialog</item>
         <item name="android:windowCloseOnTouchOutside">true</item>
-        <item name="listPreferredItemPaddingLeft">24.0dip</item>
-        <item name="listPreferredItemPaddingRight">24.0dip</item>
+        <item name="listPreferredItemPaddingLeft">24.0dp</item>
+        <item name="listPreferredItemPaddingRight">24.0dp</item>
         <item name="windowActionBar">false</item>
         <item name="windowActionModeOverlay">true</item>
         <item name="windowFixedHeightMajor">@null</item>
@@ -1478,11 +1478,11 @@
         <item name="buttonGravity">top</item>
         <item name="collapseContentDescription">@string/abc_toolbar_collapse_description</item>
         <item name="collapseIcon">?homeAsUpIndicator</item>
-        <item name="contentInsetStart">16.0dip</item>
+        <item name="contentInsetStart">16.0dp</item>
         <item name="contentInsetStartWithNavigation">@dimen/abc_action_bar_content_inset_with_nav</item>
         <item name="maxButtonHeight">@dimen/abc_action_bar_default_height_material</item>
         <item name="subtitleTextAppearance">@style/TextAppearance.Widget.AppCompat.Toolbar.Subtitle</item>
-        <item name="titleMargin">4.0dip</item>
+        <item name="titleMargin">4.0dp</item>
         <item name="titleTextAppearance">@style/TextAppearance.Widget.AppCompat.Toolbar.Title</item>
     </style>
     <style name="Base.Widget.AppCompat.ActionBar" parent="">
@@ -1510,14 +1510,14 @@
     </style>
     <style name="Base.Widget.AppCompat.ActionBar.TabBar" parent="">
         <item name="divider">?actionBarDivider</item>
-        <item name="dividerPadding">8.0dip</item>
+        <item name="dividerPadding">8.0dp</item>
         <item name="showDividers">middle</item>
     </style>
     <style name="Base.Widget.AppCompat.ActionBar.TabText" parent="@android:style/Widget.Material.ActionBar.TabText" />
     <style name="Base.Widget.AppCompat.ActionBar.TabView" parent="@android:style/Widget.Material.ActionBar.TabView" />
     <style name="Base.Widget.AppCompat.ActionButton" parent="@android:style/Widget.Material.ActionButton" />
     <style name="Base.Widget.AppCompat.ActionButton.CloseMode" parent="@android:style/Widget.Material.ActionButton.CloseMode">
-        <item name="android:minWidth">56.0dip</item>
+        <item name="android:minWidth">56.0dp</item>
     </style>
     <style name="Base.Widget.AppCompat.ActionButton.Overflow" parent="@android:style/Widget.Material.ActionButton.Overflow" />
     <style name="Base.Widget.AppCompat.ActionMode" parent="">
@@ -1530,19 +1530,19 @@
         <item name="backgroundSplit">?actionModeSplitBackground</item>
         <item name="buttonGravity">top</item>
         <item name="closeItemLayout">@layout/abc_action_mode_close_item_material</item>
-        <item name="contentInsetStart">16.0dip</item>
+        <item name="contentInsetStart">16.0dp</item>
         <item name="contentInsetStartWithNavigation">@dimen/abc_action_bar_content_inset_with_nav</item>
         <item name="height">?actionBarSize</item>
         <item name="maxButtonHeight">@dimen/abc_action_bar_default_height_material</item>
         <item name="subtitleTextStyle">@style/TextAppearance.AppCompat.Widget.ActionMode.Subtitle</item>
-        <item name="titleMargin">4.0dip</item>
+        <item name="titleMargin">4.0dp</item>
         <item name="titleTextStyle">@style/TextAppearance.AppCompat.Widget.ActionMode.Title</item>
     </style>
     <style name="Base.Widget.AppCompat.ActivityChooserView" parent="">
         <item name="android:gravity">center</item>
         <item name="android:background">@drawable/abc_ab_share_pack_mtrl_alpha</item>
         <item name="divider">?dividerVertical</item>
-        <item name="dividerPadding">6.0dip</item>
+        <item name="dividerPadding">6.0dp</item>
         <item name="showDividers">middle</item>
     </style>
     <style name="Base.Widget.AppCompat.AutoCompleteTextView" parent="@android:style/Widget.Material.AutoCompleteTextView">
@@ -1552,7 +1552,7 @@
     <style name="Base.Widget.AppCompat.Button.Borderless" parent="@android:style/Widget.Material.Button.Borderless" />
     <style name="Base.Widget.AppCompat.Button.Borderless.Colored" parent="@android:style/Widget.Material.Button.Borderless.Colored" />
     <style name="Base.Widget.AppCompat.Button.ButtonBar.AlertDialog" parent="@style/Widget.AppCompat.Button.Borderless.Colored">
-        <item name="android:minWidth">64.0dip</item>
+        <item name="android:minWidth">64.0dp</item>
         <item name="android:minHeight">@dimen/abc_alert_dialog_button_bar_height</item>
     </style>
     <style name="Base.Widget.AppCompat.Button.Colored" parent="@android:style/Widget.Material.Button.Colored">
@@ -1574,16 +1574,16 @@
         <item name="track">@drawable/abc_switch_track_mtrl_alpha</item>
     </style>
     <style name="Base.Widget.AppCompat.DrawerArrowToggle" parent="@style/Base.Widget.AppCompat.DrawerArrowToggle.Common">
-        <item name="barLength">18.0dip</item>
-        <item name="drawableSize">24.0dip</item>
-        <item name="gapBetweenBars">3.0dip</item>
+        <item name="barLength">18.0dp</item>
+        <item name="drawableSize">24.0dp</item>
+        <item name="gapBetweenBars">3.0dp</item>
     </style>
     <style name="Base.Widget.AppCompat.DrawerArrowToggle.Common" parent="">
-        <item name="arrowHeadLength">8.0dip</item>
-        <item name="arrowShaftLength">16.0dip</item>
+        <item name="arrowHeadLength">8.0dp</item>
+        <item name="arrowShaftLength">16.0dp</item>
         <item name="color">?android:textColorSecondary</item>
         <item name="spinBars">true</item>
-        <item name="thickness">2.0dip</item>
+        <item name="thickness">2.0dp</item>
     </style>
     <style name="Base.Widget.AppCompat.DropDownItem.Spinner" parent="@android:style/Widget.Material.DropDownItem.Spinner" />
     <style name="Base.Widget.AppCompat.EditText" parent="@android:style/Widget.Material.EditText">
@@ -1605,7 +1605,7 @@
     <style name="Base.Widget.AppCompat.Light.ActionBar.TabView" parent="@android:style/Widget.Material.Light.ActionBar.TabView" />
     <style name="Base.Widget.AppCompat.Light.PopupMenu" parent="@android:style/Widget.Material.Light.PopupMenu" />
     <style name="Base.Widget.AppCompat.Light.PopupMenu.Overflow" parent="@style/Base.Widget.AppCompat.Light.PopupMenu">
-        <item name="android:dropDownHorizontalOffset">-4.0dip</item>
+        <item name="android:dropDownHorizontalOffset">-4.0dp</item>
         <item name="android:overlapAnchor">true</item>
     </style>
     <style name="Base.Widget.AppCompat.ListMenuView" parent="@android:style/Widget">
@@ -1617,7 +1617,7 @@
     <style name="Base.Widget.AppCompat.ListView.Menu" parent="@style/Base.Widget.AppCompat.ListView" />
     <style name="Base.Widget.AppCompat.PopupMenu" parent="@android:style/Widget.Material.PopupMenu" />
     <style name="Base.Widget.AppCompat.PopupMenu.Overflow" parent="@style/Base.Widget.AppCompat.PopupMenu">
-        <item name="android:dropDownHorizontalOffset">-4.0dip</item>
+        <item name="android:dropDownHorizontalOffset">-4.0dp</item>
         <item name="android:overlapAnchor">true</item>
     </style>
     <style name="Base.Widget.AppCompat.RatingBar" parent="@android:style/Widget.Material.RatingBar" />
@@ -1659,8 +1659,8 @@
         <item name="tabIndicatorColor">?colorAccent</item>
         <item name="tabIndicatorGravity">bottom</item>
         <item name="tabMaxWidth">@dimen/design_tab_max_width</item>
-        <item name="tabPaddingEnd">12.0dip</item>
-        <item name="tabPaddingStart">12.0dip</item>
+        <item name="tabPaddingEnd">12.0dp</item>
+        <item name="tabPaddingStart">12.0dp</item>
         <item name="tabRippleColor">?colorControlHighlight</item>
         <item name="tabTextAppearance">@style/TextAppearance.Design.Tab</item>
         <item name="tabTextColor">@null</item>
@@ -1692,32 +1692,32 @@
         <item name="checkedIcon">@drawable/ic_mtrl_chip_checked_circle</item>
         <item name="checkedIconVisible">true</item>
         <item name="chipBackgroundColor">@color/mtrl_chip_background_color</item>
-        <item name="chipEndPadding">6.0dip</item>
+        <item name="chipEndPadding">6.0dp</item>
         <item name="chipIcon">@null</item>
-        <item name="chipIconSize">24.0dip</item>
+        <item name="chipIconSize">24.0dp</item>
         <item name="chipIconVisible">true</item>
-        <item name="chipMinHeight">32.0dip</item>
-        <item name="chipMinTouchTargetSize">48.0dip</item>
-        <item name="chipStartPadding">4.0dip</item>
+        <item name="chipMinHeight">32.0dp</item>
+        <item name="chipMinTouchTargetSize">48.0dp</item>
+        <item name="chipStartPadding">4.0dp</item>
         <item name="chipStrokeColor">?colorOnSurface</item>
-        <item name="chipStrokeWidth">0.0dip</item>
+        <item name="chipStrokeWidth">0.0dp</item>
         <item name="chipSurfaceColor">@color/mtrl_chip_surface_color</item>
         <item name="closeIcon">@drawable/ic_mtrl_chip_close_circle</item>
-        <item name="closeIconEndPadding">2.0dip</item>
-        <item name="closeIconSize">18.0dip</item>
-        <item name="closeIconStartPadding">2.0dip</item>
+        <item name="closeIconEndPadding">2.0dp</item>
+        <item name="closeIconSize">18.0dp</item>
+        <item name="closeIconStartPadding">2.0dp</item>
         <item name="closeIconTint">@color/mtrl_chip_close_icon_tint</item>
         <item name="closeIconVisible">true</item>
         <item name="enforceMaterialTheme">true</item>
         <item name="enforceTextAppearance">true</item>
         <item name="ensureMinTouchTargetSize">true</item>
-        <item name="iconEndPadding">0.0dip</item>
-        <item name="iconStartPadding">0.0dip</item>
+        <item name="iconEndPadding">0.0dp</item>
+        <item name="iconStartPadding">0.0dp</item>
         <item name="rippleColor">@color/mtrl_on_surface_ripple_color</item>
         <item name="shapeAppearance">?shapeAppearanceSmallComponent</item>
         <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.MaterialComponents.Chip</item>
-        <item name="textEndPadding">6.0dip</item>
-        <item name="textStartPadding">8.0dip</item>
+        <item name="textEndPadding">6.0dp</item>
+        <item name="textStartPadding">8.0dp</item>
     </style>
     <style name="Base.Widget.MaterialComponents.MaterialCalendar.HeaderToggleButton" parent="@style/Widget.AppCompat.ImageButton">
         <item name="android:background">?actionBarItemBackground</item>
@@ -1736,8 +1736,8 @@
     </style>
     <style name="Base.Widget.MaterialComponents.PopupMenu.ListPopupWindow" parent="@style/Widget.AppCompat.ListPopupWindow">
         <item name="android:popupBackground">?popupMenuBackground</item>
-        <item name="android:dropDownVerticalOffset">1.0dip</item>
-        <item name="android:popupElevation">8.0dip</item>
+        <item name="android:dropDownVerticalOffset">1.0dp</item>
+        <item name="android:popupElevation">8.0dp</item>
     </style>
     <style name="Base.Widget.MaterialComponents.PopupMenu.Overflow" parent="@style/Widget.AppCompat.PopupMenu.Overflow">
         <item name="android:dropDownVerticalOffset">1.0px</item>
@@ -1746,7 +1746,7 @@
         <item name="haloColor">@color/material_slider_halo_color</item>
         <item name="haloRadius">@dimen/mtrl_slider_halo_radius</item>
         <item name="labelStyle">@style/Widget.MaterialComponents.Tooltip</item>
-        <item name="minSeparation">0.0dip</item>
+        <item name="minSeparation">0.0dp</item>
         <item name="thumbColor">@color/material_slider_thumb_color</item>
         <item name="thumbElevation">@dimen/mtrl_slider_thumb_elevation</item>
         <item name="thumbRadius">@dimen/mtrl_slider_thumb_radius</item>
@@ -1767,12 +1767,12 @@
     <style name="Base.Widget.MaterialComponents.TextInputEditText" parent="@style/Widget.Design.TextInputEditText">
         <item name="android:textAppearance">?textAppearanceSubtitle1</item>
         <item name="android:background">@null</item>
-        <item name="android:paddingLeft">16.0dip</item>
-        <item name="android:paddingTop">17.0dip</item>
-        <item name="android:paddingRight">16.0dip</item>
-        <item name="android:paddingBottom">17.0dip</item>
-        <item name="android:paddingStart">16.0dip</item>
-        <item name="android:paddingEnd">16.0dip</item>
+        <item name="android:paddingLeft">16.0dp</item>
+        <item name="android:paddingTop">17.0dp</item>
+        <item name="android:paddingRight">16.0dp</item>
+        <item name="android:paddingBottom">17.0dp</item>
+        <item name="android:paddingStart">16.0dp</item>
+        <item name="android:paddingEnd">16.0dp</item>
         <item name="enforceMaterialTheme">true</item>
         <item name="enforceTextAppearance">true</item>
         <item name="textInputLayoutFocusedRectEnabled">true</item>
@@ -1783,7 +1783,7 @@
         <item name="android:minWidth">@dimen/material_textinput_min_width</item>
         <item name="boxBackgroundColor">@null</item>
         <item name="boxBackgroundMode">outline</item>
-        <item name="boxCollapsedPaddingTop">0.0dip</item>
+        <item name="boxCollapsedPaddingTop">0.0dp</item>
         <item name="boxStrokeColor">@color/mtrl_outlined_stroke_color</item>
         <item name="boxStrokeErrorColor">@color/mtrl_error</item>
         <item name="boxStrokeWidth">@dimen/mtrl_textinput_box_stroke_width_default</item>
@@ -1875,8 +1875,8 @@
     <style name="IcdCancelSearchIconStyle">
         <item name="android:disabledAlpha">1.0</item>
         <item name="android:background">?selectableItemBackgroundBorderless</item>
-        <item name="android:paddingLeft">8.0dip</item>
-        <item name="android:paddingRight">8.0dip</item>
+        <item name="android:paddingLeft">8.0dp</item>
+        <item name="android:paddingRight">8.0dp</item>
         <item name="srcCompat">@drawable/icd_ic_close</item>
         <item name="tint">@color/material_on_background_emphasis_medium</item>
     </style>
@@ -1889,33 +1889,33 @@
         <item name="android:clickable">true</item>
     </style>
     <style name="IcdIconStyle">
-        <item name="android:padding">8.0dip</item>
+        <item name="android:padding">8.0dp</item>
         <item name="tint">@color/icd_icon_color</item>
     </style>
     <style name="IcdListHeaderStyle">
         <item name="android:textAppearance">@style/IcdListHeaderTextAppearance</item>
         <item name="android:textColor">?android:textColorSecondary</item>
-        <item name="android:paddingLeft">8.0dip</item>
-        <item name="android:paddingTop">8.0dip</item>
-        <item name="android:paddingRight">8.0dip</item>
-        <item name="android:paddingBottom">8.0dip</item>
+        <item name="android:paddingLeft">8.0dp</item>
+        <item name="android:paddingTop">8.0dp</item>
+        <item name="android:paddingRight">8.0dp</item>
+        <item name="android:paddingBottom">8.0dp</item>
     </style>
     <style name="IcdListHeaderTextAppearance" parent="@style/TextAppearance.MaterialComponents.Subtitle2">
         <item name="android:textColor">@color/material_on_background_emphasis_medium</item>
     </style>
     <style name="IcdListStickyHeaderStyle" parent="@style/IcdListHeaderStyle">
         <item name="android:background">?colorBackgroundFloating</item>
-        <item name="android:paddingLeft">16.0dip</item>
-        <item name="android:paddingRight">16.0dip</item>
+        <item name="android:paddingLeft">16.0dp</item>
+        <item name="android:paddingRight">16.0dp</item>
     </style>
     <style name="IcdListStyle">
-        <item name="android:padding">8.0dip</item>
+        <item name="android:padding">8.0dp</item>
         <item name="android:clipToPadding">false</item>
     </style>
     <style name="IcdNoResultLabelStyle">
         <item name="android:textAppearance">@style/TextAppearance.AppCompat.Small</item>
-        <item name="android:paddingLeft">24.0dip</item>
-        <item name="android:paddingRight">24.0dip</item>
+        <item name="android:paddingLeft">24.0dp</item>
+        <item name="android:paddingRight">24.0dp</item>
         <item name="android:text">@string/icd_no_result</item>
     </style>
     <style name="IcdSearchBarStyle">
@@ -1928,8 +1928,8 @@
     </style>
     <style name="IcdSearchIconStyle">
         <item name="android:background">?selectableItemBackgroundBorderless</item>
-        <item name="android:paddingLeft">8.0dip</item>
-        <item name="android:paddingRight">8.0dip</item>
+        <item name="android:paddingLeft">8.0dp</item>
+        <item name="android:paddingRight">8.0dp</item>
         <item name="srcCompat">@drawable/icd_ic_search</item>
         <item name="tint">@color/material_on_background_emphasis_medium</item>
     </style>
@@ -1939,10 +1939,10 @@
     <style name="IcdTitleStyle">
         <item name="android:textAppearance">@style/TextAppearance.AppCompat.Title</item>
         <item name="android:ellipsize">end</item>
-        <item name="android:paddingLeft">8.0dip</item>
-        <item name="android:paddingTop">4.0dip</item>
-        <item name="android:paddingRight">8.0dip</item>
-        <item name="android:paddingBottom">4.0dip</item>
+        <item name="android:paddingLeft">8.0dp</item>
+        <item name="android:paddingTop">4.0dp</item>
+        <item name="android:paddingRight">8.0dp</item>
+        <item name="android:paddingBottom">4.0dp</item>
         <item name="android:minLines">1</item>
     </style>
     <style name="MaterialAlertDialog.MaterialComponents" parent="@style/AlertDialog.AppCompat">
@@ -1963,8 +1963,8 @@
     </style>
     <style name="MaterialAlertDialog.MaterialComponents.Title.Icon" parent="@style/Base.MaterialAlertDialog.MaterialComponents.Title.Icon">
         <item name="android:layout_gravity">start|center</item>
-        <item name="android:layout_marginRight">8.0dip</item>
-        <item name="android:layout_marginEnd">8.0dip</item>
+        <item name="android:layout_marginRight">8.0dp</item>
+        <item name="android:layout_marginEnd">8.0dp</item>
     </style>
     <style name="MaterialAlertDialog.MaterialComponents.Title.Icon.CenterStacked" parent="@style/Base.MaterialAlertDialog.MaterialComponents.Title.Icon">
         <item name="android:layout_gravity">center</item>
@@ -2182,27 +2182,27 @@
         <item name="android:textColor">?preferenceCategoryTitleTextColor</item>
     </style>
     <style name="PreferenceFragment">
-        <item name="android:paddingLeft">0.0dip</item>
-        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:paddingLeft">0.0dp</item>
+        <item name="android:paddingRight">0.0dp</item>
         <item name="android:divider">?android:listDivider</item>
-        <item name="android:paddingStart">0.0dip</item>
-        <item name="android:paddingEnd">0.0dip</item>
+        <item name="android:paddingStart">0.0dp</item>
+        <item name="android:paddingEnd">0.0dp</item>
     </style>
     <style name="PreferenceFragment.Material" parent="@style/PreferenceFragment">
         <item name="android:divider">@drawable/preference_list_divider_material</item>
         <item name="allowDividerAfterLastItem">false</item>
     </style>
     <style name="PreferenceFragmentList">
-        <item name="android:paddingLeft">16.0dip</item>
-        <item name="android:paddingRight">16.0dip</item>
-        <item name="android:paddingStart">16.0dip</item>
-        <item name="android:paddingEnd">16.0dip</item>
+        <item name="android:paddingLeft">16.0dp</item>
+        <item name="android:paddingRight">16.0dp</item>
+        <item name="android:paddingStart">16.0dp</item>
+        <item name="android:paddingEnd">16.0dp</item>
     </style>
     <style name="PreferenceFragmentList.Material" parent="@style/PreferenceFragmentList">
-        <item name="android:paddingLeft">0.0dip</item>
-        <item name="android:paddingRight">0.0dip</item>
-        <item name="android:paddingStart">0.0dip</item>
-        <item name="android:paddingEnd">0.0dip</item>
+        <item name="android:paddingLeft">0.0dp</item>
+        <item name="android:paddingRight">0.0dp</item>
+        <item name="android:paddingStart">0.0dp</item>
+        <item name="android:paddingEnd">0.0dp</item>
     </style>
     <style name="PreferenceScreen_Modern">
         <item name="preferenceStyle">@style/Preference_Modern</item>
@@ -2217,30 +2217,30 @@
     <style name="PreferenceThemeOverlay.v14.Material" parent="@style/PreferenceThemeOverlay.v14" />
     <style name="Preference_Modern" parent="@style/Preference">
         <item name="android:layout">@layout/preference_modern</item>
-        <item name="android:minHeight">64.0dip</item>
+        <item name="android:minHeight">64.0dp</item>
     </style>
     <style name="RtlOverlay.DialogWindowTitle.AppCompat" parent="@style/Base.DialogWindowTitle.AppCompat">
         <item name="android:textAlignment">viewStart</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.ActionBar.TitleItem" parent="@android:style/Widget">
         <item name="android:layout_gravity">start|center</item>
-        <item name="android:paddingEnd">8.0dip</item>
+        <item name="android:paddingEnd">8.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.DialogTitle.Icon" parent="@android:style/Widget">
-        <item name="android:layout_marginEnd">8.0dip</item>
+        <item name="android:layout_marginEnd">8.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem" parent="@android:style/Widget">
-        <item name="android:paddingEnd">16.0dip</item>
+        <item name="android:paddingEnd">16.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.InternalGroup" parent="@android:style/Widget">
-        <item name="android:layout_marginStart">16.0dip</item>
+        <item name="android:layout_marginStart">16.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.Shortcut" parent="@android:style/Widget">
         <item name="android:textAlignment">viewEnd</item>
-        <item name="android:layout_marginStart">16.0dip</item>
+        <item name="android:layout_marginStart">16.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.SubmenuArrow" parent="@android:style/Widget">
-        <item name="android:layout_marginStart">8.0dip</item>
+        <item name="android:layout_marginStart">8.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.Text" parent="@android:style/Widget">
         <item name="android:textAlignment">viewStart</item>
@@ -2248,11 +2248,11 @@
     </style>
     <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.Title" parent="@android:style/Widget">
         <item name="android:textAlignment">viewStart</item>
-        <item name="android:layout_marginStart">16.0dip</item>
+        <item name="android:layout_marginStart">16.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.Search.DropDown" parent="@android:style/Widget">
         <item name="android:paddingStart">@dimen/abc_dropdownitem_text_padding_left</item>
-        <item name="android:paddingEnd">4.0dip</item>
+        <item name="android:paddingEnd">4.0dp</item>
     </style>
     <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Icon1" parent="@android:style/Widget">
         <item name="android:layout_alignParentStart">true</item>
@@ -2271,8 +2271,8 @@
         <item name="android:layout_marginStart">@dimen/abc_dropdownitem_text_padding_left</item>
     </style>
     <style name="RtlUnderlay.Widget.AppCompat.ActionButton" parent="@android:style/Widget">
-        <item name="android:paddingStart">12.0dip</item>
-        <item name="android:paddingEnd">12.0dip</item>
+        <item name="android:paddingStart">12.0dp</item>
+        <item name="android:paddingEnd">12.0dp</item>
     </style>
     <style name="RtlUnderlay.Widget.AppCompat.ActionButton.Overflow" parent="@style/Base.Widget.AppCompat.ActionButton">
         <item name="android:paddingStart">@dimen/abc_action_bar_overflow_padding_start_material</item>
@@ -2322,19 +2322,19 @@
     <style name="ShapeAppearance.M3.Comp.Toolbar.Floating.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.ExtraExtraLarge" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">48.0dip</item>
+        <item name="cornerSize">48.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.ExtraLarge" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">28.0dip</item>
+        <item name="cornerSize">28.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.ExtraLargeIncreased" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">32.0dip</item>
+        <item name="cornerSize">32.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.ExtraSmall" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">4.0dip</item>
+        <item name="cornerSize">4.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.Full" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
@@ -2342,23 +2342,23 @@
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.Large" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">16.0dip</item>
+        <item name="cornerSize">16.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.LargeIncreased" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">20.0dip</item>
+        <item name="cornerSize">20.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.Medium" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">12.0dip</item>
+        <item name="cornerSize">12.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.None" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">0.0dip</item>
+        <item name="cornerSize">0.0dp</item>
     </style>
     <style name="ShapeAppearance.M3.Sys.Shape.Corner.Small" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
-        <item name="cornerSize">8.0dip</item>
+        <item name="cornerSize">8.0dp</item>
     </style>
     <style name="ShapeAppearance.Material3.Corner.ExtraExtraLarge" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
@@ -2396,7 +2396,7 @@
     </style>
     <style name="ShapeAppearance.Material3.LargeComponent" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">8.0dip</item>
+        <item name="cornerSize">8.0dp</item>
     </style>
     <style name="ShapeAppearance.Material3.ListItem.Checked" parent="">
         <item name="cornerFamily">?shapeCornerFamily</item>
@@ -2426,12 +2426,12 @@
     </style>
     <style name="ShapeAppearance.Material3.MediumComponent" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">8.0dip</item>
+        <item name="cornerSize">8.0dp</item>
     </style>
     <style name="ShapeAppearance.Material3.NavigationBarView.ActiveIndicator" parent="@style/ShapeAppearance.M3.Comp.NavigationDrawer.ActiveIndicator.Shape" />
     <style name="ShapeAppearance.Material3.SmallComponent" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">4.0dip</item>
+        <item name="cornerSize">4.0dp</item>
     </style>
     <style name="ShapeAppearance.Material3.Tooltip" parent="@style/ShapeAppearance.Material3.Corner.Full" />
     <style name="ShapeAppearance.MaterialComponents" parent="">
@@ -2452,29 +2452,29 @@
     </style>
     <style name="ShapeAppearance.MaterialComponents.Tooltip" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">4.0dip</item>
+        <item name="cornerSize">4.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Button" parent="">
         <item name="cornerSize">50.0%</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Chip" parent="">
-        <item name="cornerSize">8.0dip</item>
+        <item name="cornerSize">8.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Corner.Bottom" parent="">
-        <item name="cornerSizeTopLeft">0.0dip</item>
-        <item name="cornerSizeTopRight">0.0dip</item>
+        <item name="cornerSizeTopLeft">0.0dp</item>
+        <item name="cornerSizeTopRight">0.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Corner.Left" parent="">
-        <item name="cornerSizeBottomRight">0.0dip</item>
-        <item name="cornerSizeTopRight">0.0dip</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
+        <item name="cornerSizeTopRight">0.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Corner.Right" parent="">
-        <item name="cornerSizeBottomLeft">0.0dip</item>
-        <item name="cornerSizeTopLeft">0.0dip</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeTopLeft">0.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.Corner.Top" parent="">
-        <item name="cornerSizeBottomLeft">0.0dip</item>
-        <item name="cornerSizeBottomRight">0.0dip</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.Material3.FloatingActionButton" parent="">
         <item name="cornerSize">@dimen/m3_fab_corner_size</item>
@@ -2486,8 +2486,8 @@
         <item name="cornerSize">@dimen/m3_alert_dialog_corner_size</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.BottomSheet" parent="">
-        <item name="cornerSizeBottomLeft">0.0dip</item>
-        <item name="cornerSizeBottomRight">0.0dip</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.Chip" parent="">
         <item name="cornerSize">50.0%</item>
@@ -2502,7 +2502,7 @@
         <item name="cornerSize">@dimen/mtrl_calendar_day_corner</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Window.Fullscreen" parent="">
-        <item name="cornerSize">0.0dip</item>
+        <item name="cornerSize">0.0dp</item>
     </style>
     <style name="ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Year" parent="">
         <item name="cornerSize">@dimen/mtrl_calendar_year_corner</item>
@@ -3509,14 +3509,14 @@
     <style name="ThemeOverlay.AppCompat.Dialog.Alert" parent="@style/Base.ThemeOverlay.AppCompat.Dialog.Alert" />
     <style name="ThemeOverlay.AppCompat.Light" parent="@style/Base.ThemeOverlay.AppCompat.Light" />
     <style name="ThemeOverlay.ClockFaceView" parent="">
-        <item name="focusRingsInset">2.0dip</item>
+        <item name="focusRingsInset">2.0dp</item>
         <item name="focusRingsShapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
         <item name="shapeCornerFamily">rounded</item>
     </style>
     <style name="ThemeOverlay.Design.TextInputEditText" parent="" />
     <style name="ThemeOverlay.Material3.CheckBox" parent="">
-        <item name="focusRingsInset">2.0dip</item>
-        <item name="focusRingsRadius">4.0dip</item>
+        <item name="focusRingsInset">2.0dp</item>
+        <item name="focusRingsRadius">4.0dp</item>
     </style>
     <style name="ThemeOverlay.Material3.MaterialButtonGroup.Overflow" parent="">
         <item name="checkboxStyle">@style/Widget.Material3.MaterialButtonGroup.Overflow.CheckBox</item>
@@ -3732,7 +3732,7 @@
     </style>
     <style name="Widget.Design.BottomNavigationView" parent="">
         <item name="android:minHeight">@dimen/design_bottom_navigation_height</item>
-        <item name="activeIndicatorLabelPadding">1.0dip</item>
+        <item name="activeIndicatorLabelPadding">1.0dp</item>
         <item name="compatShadowEnabled">true</item>
         <item name="elevation">@dimen/design_bottom_navigation_elevation</item>
         <item name="enforceMaterialTheme">false</item>
@@ -3742,7 +3742,7 @@
         <item name="itemHorizontalTranslationEnabled">true</item>
         <item name="itemIconGravity">top</item>
         <item name="itemIconSize">@dimen/design_bottom_navigation_icon_size</item>
-        <item name="itemPaddingBottom">0.0dip</item>
+        <item name="itemPaddingBottom">0.0dp</item>
         <item name="itemPaddingTop">@dimen/design_bottom_navigation_margin</item>
         <item name="labelVisibilityMode">auto</item>
         <item name="measureBottomPaddingFromLabelBaseline">false</item>
@@ -3777,7 +3777,7 @@
         <item name="android:background">?android:windowBackground</item>
         <item name="android:fitsSystemWindows">true</item>
         <item name="android:maxWidth">@dimen/design_navigation_max_width</item>
-        <item name="drawerLayoutCornerSize">0.0dip</item>
+        <item name="drawerLayoutCornerSize">0.0dp</item>
         <item name="elevation">@dimen/design_navigation_elevation</item>
         <item name="itemHorizontalPadding">@dimen/design_navigation_item_horizontal_padding</item>
         <item name="itemIconPadding">@dimen/design_navigation_item_icon_padding</item>
@@ -3785,7 +3785,7 @@
         <item name="subheaderInsetStart">?listPreferredItemPaddingStart</item>
     </style>
     <style name="Widget.Design.ScrimInsetsFrameLayout" parent="">
-        <item name="insetForeground">#44000000</item>
+        <item name="insetForeground">#4000</item>
     </style>
     <style name="Widget.Design.Snackbar" parent="@android:style/Widget">
         <item name="android:background">@drawable/design_snackbar_background</item>
@@ -3799,7 +3799,7 @@
         <item name="maxActionInlineWidth">@dimen/design_snackbar_action_inline_max_width</item>
     </style>
     <style name="Widget.Design.SubtitleCollapsingToolbar" parent="@android:style/Widget">
-        <item name="expandedTitleMargin">32.0dip</item>
+        <item name="expandedTitleMargin">32.0dp</item>
         <item name="statusBarScrim">?colorPrimaryDark</item>
     </style>
     <style name="Widget.Design.TabLayout" parent="@style/Base.Widget.Design.TabLayout">
@@ -3849,8 +3849,8 @@
         <item name="android:background">@drawable/m3_focus_ring_framework_button_background</item>
     </style>
     <style name="Widget.Material.Button.Small.FocusRing" parent="@style/Widget.Material.Button.FocusRing">
-        <item name="android:minWidth">48.0dip</item>
-        <item name="android:minHeight">48.0dip</item>
+        <item name="android:minWidth">48.0dp</item>
+        <item name="android:minHeight">48.0dp</item>
     </style>
     <style name="Widget.Material.CompoundButton.CheckBox.FocusRing" parent="@android:style/Widget.Material.CompoundButton.CheckBox">
         <item name="android:background">@drawable/m3_focus_ring_framework_checkbox_background</item>
@@ -3871,8 +3871,8 @@
     <style name="Widget.Material3.MaterialButtonGroup.Overflow.CheckBox" parent="@style/Widget.Material3.CompoundButton.CheckBox">
         <item name="android:background">@android:color/transparent</item>
         <item name="android:button">@null</item>
-        <item name="android:minWidth">24.0dip</item>
-        <item name="android:minHeight">24.0dip</item>
+        <item name="android:minWidth">24.0dp</item>
+        <item name="android:minHeight">24.0dp</item>
         <item name="buttonIcon">@drawable/m3_overflow_item_checkbox</item>
         <item name="buttonIconTint">?colorOnSurfaceVariant</item>
     </style>
@@ -3885,7 +3885,7 @@
     </style>
     <style name="Widget.MaterialComponents.ActionBar.Surface" parent="@style/Widget.AppCompat.Light.ActionBar.Solid">
         <item name="background">?colorSurface</item>
-        <item name="elevation">0.0dip</item>
+        <item name="elevation">0.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.ActionMode" parent="@style/Widget.AppCompat.ActionMode">
         <item name="android:minHeight">@dimen/mtrl_toolbar_default_height</item>
@@ -3898,8 +3898,8 @@
         <item name="android:background">?colorSurface</item>
     </style>
     <style name="Widget.MaterialComponents.AutoCompleteTextView.FilledBox" parent="@style/Base.Widget.MaterialComponents.AutoCompleteTextView">
-        <item name="android:paddingTop">24.0dip</item>
-        <item name="android:paddingBottom">10.0dip</item>
+        <item name="android:paddingTop">24.0dp</item>
+        <item name="android:paddingBottom">10.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.AutoCompleteTextView.OutlinedBox" parent="@style/Base.Widget.MaterialComponents.AutoCompleteTextView" />
     <style name="Widget.MaterialComponents.Badge" parent="@android:style/Widget">
@@ -3922,7 +3922,7 @@
         <item name="android:touchscreenBlocksFocus">false</item>
         <item name="addElevationShadow">true</item>
         <item name="backgroundTint">?colorSurface</item>
-        <item name="elevation">8.0dip</item>
+        <item name="elevation">8.0dp</item>
         <item name="enforceMaterialTheme">true</item>
         <item name="fabAlignmentMode">center</item>
         <item name="fabAnchorMode">cradle</item>
@@ -3969,8 +3969,8 @@
         <item name="android:paddingRight">@dimen/mtrl_btn_padding_right</item>
         <item name="android:paddingBottom">@dimen/mtrl_btn_padding_bottom</item>
         <item name="android:maxWidth">@dimen/mtrl_btn_max_width</item>
-        <item name="android:insetLeft">0.0dip</item>
-        <item name="android:insetRight">0.0dip</item>
+        <item name="android:insetLeft">0.0dp</item>
+        <item name="android:insetRight">0.0dp</item>
         <item name="android:insetTop">@dimen/mtrl_btn_inset</item>
         <item name="android:insetBottom">@dimen/mtrl_btn_inset</item>
         <item name="android:stateListAnimator">@animator/mtrl_btn_state_list_anim</item>
@@ -4011,8 +4011,8 @@
         <item name="android:layout_marginStart">@dimen/mtrl_btn_text_btn_padding_left</item>
     </style>
     <style name="Widget.MaterialComponents.Button.TextButton.Dialog.Flush" parent="@style/Widget.MaterialComponents.Button.TextButton.Dialog">
-        <item name="android:layout_marginLeft">0.0dip</item>
-        <item name="android:layout_marginStart">0.0dip</item>
+        <item name="android:layout_marginLeft">0.0dp</item>
+        <item name="android:layout_marginStart">0.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.Button.TextButton.Icon" parent="@style/Widget.MaterialComponents.Button.TextButton" />
     <style name="Widget.MaterialComponents.Button.TextButton.Icon.Close.Snackbar" parent="@style/Widget.MaterialComponents.Button.TextButton.Icon">
@@ -4027,7 +4027,7 @@
     </style>
     <style name="Widget.MaterialComponents.Button.UnelevatedButton" parent="@style/Widget.MaterialComponents.Button">
         <item name="android:stateListAnimator">@animator/mtrl_btn_unelevated_state_list_anim</item>
-        <item name="elevation">0.0dip</item>
+        <item name="elevation">0.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.CardView" parent="@style/CardView">
         <item name="android:stateListAnimator">@animator/mtrl_card_state_list_anim</item>
@@ -4065,7 +4065,7 @@
     </style>
     <style name="Widget.MaterialComponents.ChipGroup" parent="@android:style/Widget">
         <item name="android:importantForAccessibility">yes</item>
-        <item name="chipSpacingHorizontal">8.0dip</item>
+        <item name="chipSpacingHorizontal">8.0dp</item>
         <item name="singleLine">false</item>
         <item name="singleSelection">false</item>
     </style>
@@ -4104,8 +4104,8 @@
         <item name="android:minWidth">@dimen/mtrl_extended_fab_min_width</item>
         <item name="android:minHeight">@dimen/mtrl_extended_fab_min_height</item>
         <item name="android:maxLines">1</item>
-        <item name="android:insetTop">0.0dip</item>
-        <item name="android:insetBottom">0.0dip</item>
+        <item name="android:insetTop">0.0dp</item>
+        <item name="android:insetBottom">0.0dp</item>
         <item name="android:paddingStart">@dimen/mtrl_extended_fab_start_padding</item>
         <item name="android:paddingEnd">@dimen/mtrl_extended_fab_end_padding</item>
         <item name="android:stateListAnimator">@animator/mtrl_extended_fab_state_list_animator</item>
@@ -4177,12 +4177,12 @@
         <item name="itemShapeAppearanceOverlay">@style/ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.Day.Invalid" parent="@style/Widget.MaterialComponents.MaterialCalendar.Day">
-        <item name="itemStrokeWidth">0.0dip</item>
+        <item name="itemStrokeWidth">0.0dp</item>
         <item name="itemTextColor">@color/material_on_surface_disabled</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.Day.Selected" parent="@style/Widget.MaterialComponents.MaterialCalendar.Day">
         <item name="itemFillColor">?colorPrimary</item>
-        <item name="itemStrokeWidth">0.0dip</item>
+        <item name="itemStrokeWidth">0.0dp</item>
         <item name="itemTextColor">?colorOnPrimary</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.Day.Today" parent="@style/Widget.MaterialComponents.MaterialCalendar.Day">
@@ -4215,7 +4215,7 @@
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.HeaderLayout" parent="@android:style/Widget">
         <item name="android:background">?colorPrimary</item>
-        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">@dimen/mtrl_calendar_header_height</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.HeaderLayout.Fullscreen" parent="@style/Widget.MaterialComponents.MaterialCalendar.HeaderLayout">
@@ -4225,8 +4225,8 @@
         <item name="android:textAppearance">?textAppearanceHeadline4</item>
         <item name="android:textColor">?colorOnPrimary</item>
         <item name="android:ellipsize">end</item>
-        <item name="android:layout_gravity">start|center|top</item>
-        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_gravity">start|top</item>
+        <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:maxLines">@integer/mtrl_calendar_selection_text_lines</item>
         <item name="autoSizeMaxTextSize">34.0sp</item>
@@ -4248,13 +4248,13 @@
         <item name="autoSizeTextType">uniform</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.HeaderToggleButton" parent="@style/Base.Widget.MaterialComponents.MaterialCalendar.HeaderToggleButton">
-        <item name="android:layout_gravity">end|bottom|center</item>
+        <item name="android:layout_gravity">end|bottom</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.Item" parent="">
         <item name="itemFillColor">@android:color/transparent</item>
         <item name="itemShapeAppearance">?shapeAppearanceSmallComponent</item>
         <item name="itemStrokeColor">@color/mtrl_calendar_item_stroke_color</item>
-        <item name="itemStrokeWidth">1.0dip</item>
+        <item name="itemStrokeWidth">1.0dp</item>
         <item name="itemTextColor">@color/material_on_surface_emphasis_high_type</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.MonthNavigationButton" parent="@style/Base.Widget.MaterialComponents.MaterialCalendar.NavigationButton" />
@@ -4274,7 +4274,7 @@
     <style name="Widget.MaterialComponents.MaterialCalendar.Year.Selected" parent="@style/Widget.MaterialComponents.MaterialCalendar.Year">
         <item name="itemFillColor">?colorPrimary</item>
         <item name="itemStrokeColor">?colorOnPrimary</item>
-        <item name="itemStrokeWidth">0.0dip</item>
+        <item name="itemStrokeWidth">0.0dp</item>
         <item name="itemTextColor">?colorOnPrimary</item>
     </style>
     <style name="Widget.MaterialComponents.MaterialCalendar.Year.Today" parent="@style/Widget.MaterialComponents.MaterialCalendar.Year">
@@ -4330,19 +4330,19 @@
     </style>
     <style name="Widget.MaterialComponents.PopupMenu" parent="@style/Base.Widget.MaterialComponents.PopupMenu">
         <item name="android:popupBackground">?popupMenuBackground</item>
-        <item name="android:popupElevation">8.0dip</item>
+        <item name="android:popupElevation">8.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.PopupMenu.ContextMenu" parent="@style/Base.Widget.MaterialComponents.PopupMenu.ContextMenu">
         <item name="android:popupBackground">?popupMenuBackground</item>
-        <item name="android:popupElevation">8.0dip</item>
+        <item name="android:popupElevation">8.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.PopupMenu.ListPopupWindow" parent="@style/Base.Widget.MaterialComponents.PopupMenu.ListPopupWindow">
         <item name="android:popupBackground">?popupMenuBackground</item>
-        <item name="android:popupElevation">8.0dip</item>
+        <item name="android:popupElevation">8.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.PopupMenu.Overflow" parent="@style/Base.Widget.MaterialComponents.PopupMenu.Overflow">
         <item name="android:popupBackground">?popupMenuBackground</item>
-        <item name="android:popupElevation">8.0dip</item>
+        <item name="android:popupElevation">8.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.ProgressIndicator" parent="@android:style/Widget">
         <item name="android:indeterminateOnly">false</item>
@@ -4385,22 +4385,22 @@
         <item name="tabUnboundedRipple">true</item>
     </style>
     <style name="Widget.MaterialComponents.TextInputEditText.FilledBox" parent="@style/Base.Widget.MaterialComponents.TextInputEditText">
-        <item name="android:paddingTop">24.0dip</item>
-        <item name="android:paddingBottom">10.0dip</item>
+        <item name="android:paddingTop">24.0dp</item>
+        <item name="android:paddingBottom">10.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.TextInputEditText.FilledBox.Dense" parent="@style/Widget.MaterialComponents.TextInputEditText.FilledBox">
-        <item name="android:paddingTop">24.0dip</item>
-        <item name="android:paddingBottom">8.0dip</item>
+        <item name="android:paddingTop">24.0dp</item>
+        <item name="android:paddingBottom">8.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.TextInputEditText.OutlinedBox" parent="@style/Base.Widget.MaterialComponents.TextInputEditText" />
     <style name="Widget.MaterialComponents.TextInputEditText.OutlinedBox.Dense" parent="@style/Widget.MaterialComponents.TextInputEditText.OutlinedBox">
-        <item name="android:paddingTop">13.0dip</item>
-        <item name="android:paddingBottom">13.0dip</item>
+        <item name="android:paddingTop">13.0dp</item>
+        <item name="android:paddingBottom">13.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.TextInputLayout.FilledBox" parent="@style/Base.Widget.MaterialComponents.TextInputLayout">
         <item name="boxBackgroundColor">@color/mtrl_filled_background_color</item>
         <item name="boxBackgroundMode">filled</item>
-        <item name="boxCollapsedPaddingTop">10.0dip</item>
+        <item name="boxCollapsedPaddingTop">10.0dp</item>
         <item name="boxStrokeColor">@color/mtrl_filled_stroke_color</item>
         <item name="endIconTint">@color/mtrl_filled_icon_tint</item>
         <item name="materialThemeOverlay">@style/ThemeOverlay.MaterialComponents.TextInputEditText.FilledBox</item>
@@ -4415,7 +4415,7 @@
         <item name="materialThemeOverlay">@style/ThemeOverlay.MaterialComponents.AutoCompleteTextView.FilledBox</item>
     </style>
     <style name="Widget.MaterialComponents.TextInputLayout.OutlinedBox" parent="@style/Base.Widget.MaterialComponents.TextInputLayout">
-        <item name="boxCollapsedPaddingTop">0.0dip</item>
+        <item name="boxCollapsedPaddingTop">0.0dp</item>
         <item name="materialThemeOverlay">@style/ThemeOverlay.MaterialComponents.TextInputEditText.OutlinedBox</item>
     </style>
     <style name="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense" parent="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
@@ -4429,10 +4429,10 @@
     <style name="Widget.MaterialComponents.TimePicker.Button" parent="@style/Widget.MaterialComponents.Button.OutlinedButton">
         <item name="android:textAppearance">?textAppearanceSubtitle2</item>
         <item name="android:textSize">16.0sp</item>
-        <item name="android:padding">0.0dip</item>
-        <item name="android:layout_height">48.0dip</item>
-        <item name="android:insetTop">0.0dip</item>
-        <item name="android:insetBottom">0.0dip</item>
+        <item name="android:padding">0.0dp</item>
+        <item name="android:layout_height">48.0dp</item>
+        <item name="android:insetTop">0.0dp</item>
+        <item name="android:insetBottom">0.0dp</item>
         <item name="android:textAlignment">center</item>
         <item name="backgroundTint">@color/material_timepicker_button_background</item>
         <item name="shapeAppearanceOverlay">?shapeAppearanceMediumComponent</item>
@@ -4446,7 +4446,7 @@
     </style>
     <style name="Widget.MaterialComponents.TimePicker.Display" parent="@style/Widget.MaterialComponents.Chip.Choice">
         <item name="android:textAppearance">?textAppearanceHeadline3</item>
-        <item name="android:textSize">56.0dip</item>
+        <item name="android:textSize">56.0dp</item>
         <item name="android:textAlignment">center</item>
         <item name="ensureMinTouchTargetSize">false</item>
         <item name="materialThemeOverlay">@style/ThemeOverlay.MaterialComponents.TimePicker.Display</item>
@@ -4454,28 +4454,28 @@
     </style>
     <style name="Widget.MaterialComponents.TimePicker.Display.Divider" parent="">
         <item name="android:textAppearance">?textAppearanceHeadline3</item>
-        <item name="android:textSize">56.0dip</item>
+        <item name="android:textSize">56.0dp</item>
         <item name="android:textColor">?colorOnSurface</item>
         <item name="android:text">@string/material_clock_display_divider</item>
         <item name="android:maxEms">1</item>
         <item name="android:includeFontPadding">false</item>
-        <item name="android:lineSpacingExtra">0.0dip</item>
+        <item name="android:lineSpacingExtra">0.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.TimePicker.Display.HelperText" parent="@style/Widget.MaterialComponents.TextView">
         <item name="android:textAppearance">?textAppearanceCaption</item>
     </style>
     <style name="Widget.MaterialComponents.TimePicker.Display.TextInputEditText" parent="@style/Widget.MaterialComponents.TextInputEditText.OutlinedBox">
         <item name="android:textAppearance">?textAppearanceHeadline3</item>
-        <item name="android:textSize">56.0dip</item>
+        <item name="android:textSize">56.0dp</item>
         <item name="android:gravity">center</item>
-        <item name="android:paddingTop">0.0dip</item>
-        <item name="android:paddingBottom">0.0dip</item>
+        <item name="android:paddingTop">0.0dp</item>
+        <item name="android:paddingBottom">0.0dp</item>
         <item name="android:minEms">2</item>
         <item name="android:includeFontPadding">false</item>
         <item name="android:inputType">number</item>
         <item name="android:textAlignment">center</item>
-        <item name="android:paddingStart">0.0dip</item>
-        <item name="android:paddingEnd">0.0dip</item>
+        <item name="android:paddingStart">0.0dp</item>
+        <item name="android:paddingEnd">0.0dp</item>
     </style>
     <style name="Widget.MaterialComponents.TimePicker.Display.TextInputLayout" parent="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
         <item name="materialThemeOverlay">@style/ThemeOverlay.MaterialComponents.TimePicker.Display.TextInputEditText</item>
@@ -4485,10 +4485,10 @@
     <style name="Widget.MaterialComponents.TimePicker.ImageButton" parent="">
         <item name="android:minWidth">?minTouchTargetSize</item>
         <item name="android:minHeight">?minTouchTargetSize</item>
-        <item name="android:insetTop">0.0dip</item>
-        <item name="android:insetBottom">0.0dip</item>
+        <item name="android:insetTop">0.0dp</item>
+        <item name="android:insetBottom">0.0dp</item>
         <item name="iconGravity">textStart</item>
-        <item name="iconPadding">0.0dip</item>
+        <item name="iconPadding">0.0dp</item>
         <item name="iconTint">@color/material_timepicker_modebutton_tint</item>
         <item name="rippleColor">@color/mtrl_on_surface_ripple_color</item>
         <item name="shapeAppearance">@style/Widget.MaterialComponents.TimePicker.ImageButton.ShapeAppearance</item>
@@ -4509,22 +4509,22 @@
     <style name="Widget.MaterialComponents.Tooltip" parent="@android:style/Widget">
         <item name="android:textAppearance">@style/TextAppearance.MaterialComponents.Tooltip</item>
         <item name="android:padding">@dimen/mtrl_tooltip_padding</item>
-        <item name="android:layout_margin">8.0dip</item>
+        <item name="android:layout_margin">8.0dp</item>
         <item name="android:minWidth">@dimen/mtrl_tooltip_minWidth</item>
         <item name="android:minHeight">@dimen/mtrl_tooltip_minHeight</item>
         <item name="shapeAppearance">@style/ShapeAppearance.MaterialComponents.Tooltip</item>
     </style>
     <style name="Widget.Support.CoordinatorLayout" parent="@android:style/Widget">
-        <item name="statusBarBackground">#ff000000</item>
+        <item name="statusBarBackground">#000000</item>
     </style>
     <style name="cpv_ColorPickerViewStyle">
-        <item name="android:layout_width">fill_parent</item>
-        <item name="android:layout_height">315.0dip</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">315.0dp</item>
     </style>
     <style name="cusToolbarNavigationButtonStyle" parent="@style/Widget.AppCompat.Toolbar.Button.Navigation">
-        <item name="android:paddingLeft">16.0dip</item>
-        <item name="android:paddingRight">16.0dip</item>
-        <item name="android:minWidth">0.0dip</item>
+        <item name="android:paddingLeft">16.0dp</item>
+        <item name="android:paddingRight">16.0dp</item>
+        <item name="android:minWidth">0.0dp</item>
     </style>
     <style name="ubkOverflowMenu" parent="@style/Widget.AppCompat.PopupMenu.Overflow">
         <item name="android:popupBackground">@drawable/bg_popup_day_night</item>
@@ -4540,10 +4540,10 @@
     </style>
     <style name="ubkToolbar" parent="@style/Widget.AppCompat.Toolbar">
         <item name="android:background">@color/toolbar_background</item>
-        <item name="contentInsetStartWithNavigation">0.0dip</item>
+        <item name="contentInsetStartWithNavigation">0.0dp</item>
         <item name="popupTheme">@style/ubkPopupTheme</item>
         <item name="subtitleTextColor">@color/icons_tint</item>
-        <item name="titleMargin">0.0dip</item>
+        <item name="titleMargin">0.0dp</item>
         <item name="titleTextColor">@color/icons_tint</item>
     </style>
 </resources>

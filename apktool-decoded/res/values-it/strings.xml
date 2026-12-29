@@ -1574,12 +1574,12 @@ Scegline uno, poi provalo trascinando il dito da una delle aree sensibili."</str
     <string name="tuto2_title">Menu</string>
     <string name="tuto3_description">"È possibile scegliere un'azione per ogni voce di menu:"</string>
     <string name="tuto3_list">"• innescare un'azione specifica: 
-\u0009 ▫ pulsante indietro
-\u0009 ▫ applicazioni recenti
-\u0009 ▫ espandere le notifiche
-\u0009 ▫ espandere impostazioni rapide
-\u0009 ▫ home
-\u0009 ▫ …
+\t ▫ pulsante indietro
+\t ▫ applicazioni recenti
+\t ▫ espandere le notifiche
+\t ▫ espandere impostazioni rapide
+\t ▫ home
+\t ▫ …
 • lancia un'applicazione
 • lancia una scorciatoia"</string>
     <string name="tuto3_title">Menu</string>

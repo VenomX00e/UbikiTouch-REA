@@ -1,0 +1,5 @@
+apktool-decoded/build/
+dist/
+*.apk
+*.keystore
+*.idsig

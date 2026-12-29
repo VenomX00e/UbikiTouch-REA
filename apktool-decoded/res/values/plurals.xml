@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <plurals name="action_tree_selected_nodes">
-        <item quantity="other">%d nodes</item>
         <item quantity="one">%d node</item>
+        <item quantity="other">%d nodes</item>
     </plurals>
     <plurals name="badge_contributions_since">
-        <item quantity="other">%1$d contributions since %2$s</item>
         <item quantity="one">%1$d contribution since %2$s</item>
+        <item quantity="other">%1$d contributions since %2$s</item>
     </plurals>
     <plurals name="badge_last_year">
-        <item quantity="other">%1$d contributions in the last 12 months</item>
         <item quantity="one">%1$d contribution in the last 12 months</item>
+        <item quantity="other">%1$d contributions in the last 12 months</item>
     </plurals>
     <plurals name="badge_next">
-        <item quantity="other">%1$d more points to become %2$s</item>
         <item quantity="one">%1$d more point to become %2$s</item>
+        <item quantity="other">%1$d more points to become %2$s</item>
     </plurals>
     <plurals name="badge_points">
-        <item quantity="other">%1$d support points</item>
         <item quantity="one">%1$d support point</item>
+        <item quantity="other">%1$d support points</item>
     </plurals>
     <plurals name="badge_recurring_months">
-        <item quantity="other">Recurring tip: %1$d months</item>
         <item quantity="one">Recurring tip: %1$d month</item>
+        <item quantity="other">Recurring tip: %1$d months</item>
     </plurals>
     <plurals name="mtrl_badge_content_description">
-        <item quantity="other">%d new notifications</item>
         <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
     </plurals>
     <plurals name="pref_badge_summary">
-        <item quantity="other">%1$s · %2$d contributions</item>
         <item quantity="one">%1$s · %2$d contribution</item>
+        <item quantity="other">%1$s · %2$d contributions</item>
     </plurals>
     <plurals name="pro_trial_body">
-        <item quantity="other">"You can try the cursor with every feature unlocked for %1$d more gestures. Get the Pro version to keep them for good:
+        <item quantity="one">"You can try the cursor with every feature unlocked for 1 more gesture. Get the Pro version to keep them for good:
 • long clicks and drag
 • tracker size and colors
 • and more…
 You will also support the developer. Thank you!"</item>
-        <item quantity="one">"You can try the cursor with every feature unlocked for 1 more gesture. Get the Pro version to keep them for good:
+        <item quantity="other">"You can try the cursor with every feature unlocked for %1$d more gestures. Get the Pro version to keep them for good:
 • long clicks and drag
 • tracker size and colors
 • and more…
 You will also support the developer. Thank you!"</item>
     </plurals>
     <plurals name="variant_group_count">
-        <item quantity="other">%1$d versions</item>
         <item quantity="one">%1$d version</item>
+        <item quantity="other">%1$d versions</item>
     </plurals>
     <plurals name="wait_x_for_more_options">
-        <item quantity="other">Wait %d seconds for more options</item>
         <item quantity="one">Wait %d second for more options</item>
+        <item quantity="other">Wait %d seconds for more options</item>
     </plurals>
 </resources>

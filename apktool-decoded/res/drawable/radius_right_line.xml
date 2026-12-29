@@ -2,6 +2,6 @@
 <shape
   xmlns:android="http://schemas.android.com/apk/res/android">
     <solid android:color="@android:color/transparent" />
-    <stroke android:width="2.0dip" android:color="#ffffffff" />
-    <corners android:topLeftRadius="6.0dip" android:bottomLeftRadius="6.0dip" />
+    <stroke android:width="2.0dp" android:color="#ffffff" />
+    <corners android:topLeftRadius="6.0dp" android:bottomLeftRadius="6.0dp" />
 </shape>

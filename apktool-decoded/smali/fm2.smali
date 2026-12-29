@@ -25,35 +25,6 @@
     .line 5
     .line 6
     return-void
-    .line 7
-    .line 8
-    .line 9
-    .line 10
-    .line 11
-    .line 12
-    .line 13
-    .line 14
-    .line 15
-    .line 16
-    .line 17
-    .line 18
-    .line 19
-    .line 20
-    .line 21
-    .line 22
-    .line 23
-    .line 24
-    .line 25
-    .line 26
-    .line 27
-    .line 28
-    .line 29
-    .line 30
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
 .end method
 
 
@@ -2662,77 +2633,4 @@
         :pswitch_f
         :pswitch_e
     .end packed-switch
-    .line 1272
-    .line 1273
-    .line 1274
-    .line 1275
-    .line 1276
-    .line 1277
-    .line 1278
-    .line 1279
-    .line 1280
-    .line 1281
-    .line 1282
-    .line 1283
-    .line 1284
-    .line 1285
-    .line 1286
-    .line 1287
-    .line 1288
-    .line 1289
-    .line 1290
-    .line 1291
-    .line 1292
-    .line 1293
-    .line 1294
-    .line 1295
-    .line 1296
-    .line 1297
-    .line 1298
-    .line 1299
-    .line 1300
-    .line 1301
-    .line 1302
-    .line 1303
-    .line 1304
-    .line 1305
-    .line 1306
-    .line 1307
-    .line 1308
-    .line 1309
-    .line 1310
-    .line 1311
-    .line 1312
-    .line 1313
-    .line 1314
-    .line 1315
-    .line 1316
-    .line 1317
-    .line 1318
-    .line 1319
-    .line 1320
-    .line 1321
-    .line 1322
-    .line 1323
-    .line 1324
-    .line 1325
-    .line 1326
-    .line 1327
-    .line 1328
-    .line 1329
-    .line 1330
-    .line 1331
-    .line 1332
-    .line 1333
-    .line 1334
-    .line 1335
-    .line 1336
-    .line 1337
-    .line 1338
-    .line 1339
-    .line 1340
-    .line 1341
-    .line 1342
-    .line 1343
-    .line 1344
 .end method

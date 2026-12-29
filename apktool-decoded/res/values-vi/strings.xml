@@ -1503,12 +1503,12 @@ Chọn một loại, sau đó dùng thử bằng cách kéo từ một trong cá
     <string name="tuto2_title">Menu</string>
     <string name="tuto3_description">Bạn có thể chọn một hành động cho mỗi mục trong menu:</string>
     <string name="tuto3_list">"• kích hoạt một hành động cụ thể:
-\u0009 ▫ nút quay lại
-\u0009 ▫ ứng dụng gần đây
-\u0009 ▫ mở thông báo
-\u0009 ▫ trang chủ
-\u0009 ▫ mở cài đặt nhanh
-\u0009 ▫ …
+\t ▫ nút quay lại
+\t ▫ ứng dụng gần đây
+\t ▫ mở thông báo
+\t ▫ trang chủ
+\t ▫ mở cài đặt nhanh
+\t ▫ …
 • khởi chạy một ứng dụng cụ thể
 • khởi chạy một lối tắt"</string>
     <string name="tuto3_title">Menu</string>

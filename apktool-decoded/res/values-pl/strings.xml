@@ -1575,12 +1575,12 @@ Wybierz jeden, a następnie spróbuj go przeciągając z jednego z obszarów wyz
     <string name="tuto2_title">Menu</string>
     <string name="tuto3_description">Mozna wybrac akcje dla kazdego wpisu w menu:</string>
     <string name="tuto3_list">"• wyzwala okreslona akcje :
-\u0009▫ przycisk wsteczny
-\u0009▫ ostatnie aplikacje
-\u0009▫ ostatnio uruchomiona aplikacja
-\u0009▫ home
-\u0009▫ otwarte szybkie nastawy
-\u0009▫ …
+\t▫ przycisk wsteczny
+\t▫ ostatnie aplikacje
+\t▫ ostatnio uruchomiona aplikacja
+\t▫ home
+\t▫ otwarte szybkie nastawy
+\t▫ …
 • uruchamiaja specjalna aplikacje
 • uruchamiaja skrót"</string>
     <string name="tuto3_title">Menu</string>

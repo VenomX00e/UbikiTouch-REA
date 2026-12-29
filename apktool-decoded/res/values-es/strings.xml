@@ -1605,12 +1605,12 @@ Las personas que ayudaron a traducir UbikiTouch.
     <string name="tuto2_title">Menú</string>
     <string name="tuto3_description">Puede elegir una acción para cada entrada del menú:</string>
     <string name="tuto3_list">"• desencadenar una acción específica :
-\u0009 ▫ Botón de retroceso del
-\u0009 ▫ Aplicaciones recientes del
-\u0009 ▫ Notificación de apertura del
-\u0009 ▫ casa
-\u0009 ▫ abrir ajustes rápidos
-\u0009 ▫ …
+\t ▫ Botón de retroceso del
+\t ▫ Aplicaciones recientes del
+\t ▫ Notificación de apertura del
+\t ▫ casa
+\t ▫ abrir ajustes rápidos
+\t ▫ …
 • lanzar una aplicación específica
 • lanzar un acceso directo"</string>
     <string name="tuto3_title">Menú</string>

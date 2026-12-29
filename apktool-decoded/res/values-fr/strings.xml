@@ -1599,12 +1599,12 @@ Choisissez-en un, puis essayez-le en balayant depuis une des zones de déclenche
     <string name="tuto2_title">Menu</string>
     <string name="tuto3_description">Vous pouvez choisir une action pour chaque entrée du menu :</string>
     <string name="tuto3_list">"• déclencher une action spécifique : 
-\u0009 ▫ bouton retour
-\u0009 ▫ applications récentes
-\u0009 ▫ ouverture des notifications
-\u0009 ▫ accueil
-\u0009 ▫ ouverture des réglages rapides
-\u0009 ▫ …
+\t ▫ bouton retour
+\t ▫ applications récentes
+\t ▫ ouverture des notifications
+\t ▫ accueil
+\t ▫ ouverture des réglages rapides
+\t ▫ …
 • lancer une application spécifique
 • démarrer un raccourci"</string>
     <string name="tuto3_title">Menu</string>

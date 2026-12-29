@@ -75,6 +75,4 @@
     .line 30
     .line 31
     throw p0
-    .line 32
-    .line 33
 .end method
