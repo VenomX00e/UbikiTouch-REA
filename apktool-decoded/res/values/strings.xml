@@ -235,7 +235,7 @@ Scroll down a little and enable USB debugging."</string>
     <string name="app_intro_next_button">NEXT</string>
     <string name="app_intro_skip_button">SKIP</string>
     <string name="app_is_not_running">UbikiTouch is not running</string>
-    <string name="app_name">UbikiTouch</string>
+    <string name="app_name">UbikiTouch REA</string>
     <string name="app_package">eu.toneiv.ubktouch</string>
     <string name="app_unknown">(unknown)</string>
     <string name="appearance">Appearance</string>

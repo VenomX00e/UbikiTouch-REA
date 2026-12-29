@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="eu.toneiv.ubktouch" platformBuildVersionCode="37" platformBuildVersionName="17">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="eu.toneiv.ubktouch.rea" platformBuildVersionCode="37" platformBuildVersionName="17">
     <uses-feature android:name="android.hardware.wifi" android:required="false"/>
     <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
@@ -32,8 +32,8 @@
         </intent>
     </queries>
     <uses-permission android:name="com.android.vending.BILLING"/>
-    <permission android:name="eu.toneiv.ubktouch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
-    <uses-permission android:name="eu.toneiv.ubktouch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <permission android:name="eu.toneiv.ubktouch.rea.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="eu.toneiv.ubktouch.rea.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <uses-permission android:name="moe.shizuku.manager.permission.API_V23"/>
     <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="eu.toneiv.ubktouch.App" android:supportsRtl="true">
         <activity android:exported="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsMain" android:theme="@style/Theme.AppTheme.Starting">
@@ -94,7 +94,7 @@
             </intent-filter>
         </receiver>
         <receiver android:exported="false" android:name="eu.toneiv.ubktouch.receiver.PermissionUpdateReceiver"/>
-        <provider android:authorities="eu.toneiv.ubktouch.eu.toneiv.ubktouch.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="eu.toneiv.ubktouch.util.JsonFileProvider">
+        <provider android:authorities="eu.toneiv.ubktouch.rea.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="eu.toneiv.ubktouch.util.JsonFileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
         </provider>
         <service android:enabled="false" android:exported="true" android:icon="@drawable/ic_app_logo_36dp" android:label="@string/app_name" android:name="eu.toneiv.ubktouch.service.UbkTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
@@ -110,8 +110,8 @@
             <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true"/>
         </service>
         <service android:exported="false" android:name="eu.toneiv.ubktouch.service.MyRootService" android:process=":root"/>
-        <provider android:authorities="eu.toneiv.ubktouch.shizuku" android:enabled="true" android:exported="true" android:multiprocess="false" android:name="rikka.shizuku.ShizukuProvider" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" android:process=":service"/>
-        <provider android:authorities="eu.toneiv.ubktouch.binder_provider" android:exported="false" android:name="eu.toneiv.ubktouch.service.BinderProvider"/>
+        <provider android:authorities="eu.toneiv.ubktouch.rea.shizuku" android:enabled="true" android:exported="true" android:multiprocess="false" android:name="rikka.shizuku.ShizukuProvider" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" android:process=":service"/>
+        <provider android:authorities="eu.toneiv.ubktouch.rea.binder_provider" android:exported="false" android:name="eu.toneiv.ubktouch.service.BinderProvider"/>
         <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="eu.toneiv.ubktouch.service.TrampolineActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Trampoline"/>
         <service android:enabled="false" android:exported="false" android:name="androidx.appcompat.app.AppLocalesMetadataHolderService">
             <meta-data android:name="autoStoreLocales" android:value="true"/>
@@ -125,7 +125,7 @@
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
         <uses-library android:name="androidx.window.extensions" android:required="false"/>
         <uses-library android:name="androidx.window.sidecar" android:required="false"/>
-        <provider android:authorities="eu.toneiv.ubktouch.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+        <provider android:authorities="eu.toneiv.ubktouch.rea.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
             <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
             <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
             <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
