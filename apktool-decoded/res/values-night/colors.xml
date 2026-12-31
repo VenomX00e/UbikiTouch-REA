@@ -40,6 +40,7 @@
     <color name="tp_card_stroke">#3a4350</color>
     <color name="tp_chevron">#7d8796</color>
     <color name="tp_dashed_stroke">#6b7686</color>
+    <color name="tp_hidden_fg">#fda29b</color>
     <color name="tp_icon_amber_bg">#3a2f12</color>
     <color name="tp_icon_amber_fg">#fcd34d</color>
     <color name="tp_icon_background">#2b333d</color>

@@ -44,6 +44,10 @@ You will also support the developer. Thank you!"</item>
 • and more…
 You will also support the developer. Thank you!"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="one">%d action found</item>
+        <item quantity="other">%d actions found</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="one">%1$d version</item>
         <item quantity="other">%1$d versions</item>

@@ -1,51 +1,52 @@
 .class public final Lb50;
-.super Lyo1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lzo2;
+.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
 
 
 # instance fields
-.field public m:Z
-
-.field public n:Lgx0;
+.field public final synthetic cjea:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
 
 
-# virtual methods
-.method public final R(Lip2;)V
+# direct methods
+.method public constructor <init>(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lb50;->n:Lgx0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-interface {p0, p1}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 4
+    iput-object p1, p0, Lb50;->cjea:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
     .line 5
     .line 6
     return-void
 .end method
 
-.method public final T()Z
-    .locals 0
+
+# virtual methods
+.method public final onPreDraw()Z
+    .locals 1
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final V()Z
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Lb50;->m:Z
+    iget-object p0, p0, Lb50;->cjea:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
 
     .line 2
     .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    invoke-virtual {p0, v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->h(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
     return p0
 .end method

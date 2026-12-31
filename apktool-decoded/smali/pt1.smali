@@ -1,6 +1,8 @@
-.class public final Lpt1;
+.class public interface abstract Lpt1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Lqt1;
+
+# virtual methods
+.method public abstract xwzp(ZLqt1;)V
+.end method

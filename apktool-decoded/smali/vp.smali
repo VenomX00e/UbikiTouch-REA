@@ -1,566 +1,937 @@
-.class public final Lvp;
+.class public abstract Lvp;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public a:I
 
-.field public final synthetic mpow:Laq;
+.field public b:I
+
+.field public bgdu:[I
+
+.field public c:I
+
+.field public cjea:I
+
+.field public d:I
+
+.field public e:I
+
+.field public f:I
+
+.field public g:F
+
+.field public h:F
+
+.field public i:F
+
+.field public mpow:I
+
+.field public nvkl:F
+
+.field public rqym:I
+
+.field public tfhs:Z
+
+.field public xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Laq;I)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 8
 
     .line 1
-    iput p2, p0, Lvp;->cjea:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lvp;->mpow:Laq;
-
-    .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 7
-
-    .line 1
-    iget v0, p0, Lvp;->cjea:I
-
     .line 2
     .line 3
-    iget-object p0, p0, Lvp;->mpow:Laq;
-
     .line 4
+    const/4 v0, 0x0
+
     .line 5
-    const/4 v1, 0x2
+    new-array v1, v0, [I
 
     .line 6
-    const/4 v2, 0x1
-
     .line 7
-    packed-switch v0, :pswitch_data_0
+    iput-object v1, p0, Lvp;->bgdu:[I
 
     .line 8
     .line 9
-    .line 10
-    iget-object v0, p0, Laq;->b:Lzp;
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
+    .line 10
     .line 11
     .line 12
-    if-nez v0, :cond_0
+    move-result-object v1
 
     .line 13
+    sget v2, Lma2;->mtrl_progress_track_thickness:I
+
     .line 14
-    goto/16 :goto_0
-
     .line 15
-    .line 16
-    :cond_0
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
+    .line 16
     .line 17
     .line 18
+    move-result v1
+
     .line 19
-    move-result-object v3
+    sget-object v4, Lmd2;->BaseProgressIndicator:[I
 
     .line 20
-    const/4 v4, 0x0
-
     .line 21
-    if-eqz v3, :cond_1
+    new-array v7, v0, [I
 
     .line 22
     .line 23
-    invoke-virtual {v0, v4}, Landroid/view/View;->setVisibility(I)V
+    invoke-static {p1, p2, p3, p4}, Lz53;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 24
     .line 25
     .line 26
-    :cond_1
-    invoke-virtual {v0}, Lzp;->getAnimationMode()I
+    move-object v2, p1
 
     .line 27
+    move-object v3, p2
+
     .line 28
+    move v5, p3
+
     .line 29
-    move-result v3
+    move v6, p4
 
     .line 30
-    if-ne v3, v2, :cond_2
+    invoke-static/range {v2 .. v7}, Lz53;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 31
     .line 32
-    new-array v0, v1, [F
-
     .line 33
-    .line 34
-    fill-array-data v0, :array_0
+    invoke-virtual {v2, v3, v4, v5, v6}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
+    .line 34
     .line 35
     .line 36
+    move-result-object p1
+
     .line 37
-    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    sget p2, Lmd2;->BaseProgressIndicator_trackThickness:I
 
     .line 38
     .line 39
+    invoke-static {v2, p1, p2, v1}, Lsc;->p(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
+
     .line 40
-    move-result-object v0
-
     .line 41
-    iget-object v3, p0, Laq;->tfhs:Landroid/animation/TimeInterpolator;
-
     .line 42
+    move-result p2
+
     .line 43
-    invoke-virtual {v0, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    iput p2, p0, Lvp;->xwzp:I
 
     .line 44
     .line 45
+    sget p2, Lmd2;->BaseProgressIndicator_trackCornerRadius:I
+
     .line 46
-    new-instance v3, Ltp;
-
     .line 47
-    .line 48
-    invoke-direct {v3, p0, v4}, Ltp;-><init>(Laq;I)V
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->peekValue(I)Landroid/util/TypedValue;
 
+    .line 48
     .line 49
     .line 50
+    move-result-object p2
+
     .line 51
-    invoke-virtual {v0, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    const/4 p3, 0x1
 
     .line 52
+    const/high16 p4, 0x3f800000    # 1.0f
+
     .line 53
     .line 54
-    new-array v3, v1, [F
+    if-eqz p2, :cond_1
 
     .line 55
     .line 56
-    fill-array-data v3, :array_1
+    iget v1, p2, Landroid/util/TypedValue;->type:I
 
     .line 57
     .line 58
+    const/4 v3, 0x5
+
     .line 59
-    invoke-static {v3}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    if-ne v1, v3, :cond_0
 
     .line 60
     .line 61
-    .line 62
-    move-result-object v3
+    iget p2, p2, Landroid/util/TypedValue;->data:I
 
+    .line 62
     .line 63
-    iget-object v5, p0, Laq;->cjea:Landroid/animation/TimeInterpolator;
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->getResources()Landroid/content/res/Resources;
 
     .line 64
     .line 65
-    invoke-virtual {v3, v5}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
     .line 66
-    .line 67
-    .line 68
-    new-instance v5, Ltp;
+    move-result-object v1
 
+    .line 67
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    .line 68
     .line 69
     .line 70
-    invoke-direct {v5, p0, v2}, Ltp;-><init>(Laq;I)V
+    move-result-object v1
 
     .line 71
+    invoke-static {p2, v1}, Landroid/util/TypedValue;->complexToDimensionPixelSize(ILandroid/util/DisplayMetrics;)I
+
     .line 72
     .line 73
-    invoke-virtual {v3, v5}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
     .line 74
+    move-result p2
+
     .line 75
+    iget v1, p0, Lvp;->xwzp:I
+
     .line 76
-    new-instance v5, Landroid/animation/AnimatorSet;
-
     .line 77
-    .line 78
-    invoke-direct {v5}, Landroid/animation/AnimatorSet;-><init>()V
+    div-int/lit8 v1, v1, 0x2
 
+    .line 78
     .line 79
+    invoke-static {p2, v1}, Ljava/lang/Math;->min(II)I
+
     .line 80
     .line 81
-    new-array v1, v1, [Landroid/animation/Animator;
-
     .line 82
+    move-result p2
+
     .line 83
-    aput-object v0, v1, v4
+    iput p2, p0, Lvp;->rqym:I
 
     .line 84
     .line 85
-    aput-object v3, v1, v2
+    iput-boolean v0, p0, Lvp;->tfhs:Z
 
     .line 86
     .line 87
-    invoke-virtual {v5, v1}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
+    goto :goto_0
 
     .line 88
+    :cond_0
+    const/4 v3, 0x6
+
     .line 89
+    if-ne v1, v3, :cond_1
+
     .line 90
-    iget v0, p0, Laq;->xwzp:I
-
     .line 91
+    invoke-virtual {p2, p4, p4}, Landroid/util/TypedValue;->getFraction(FF)F
+
     .line 92
-    int-to-long v0, v0
-
     .line 93
-    invoke-virtual {v5, v0, v1}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
-
     .line 94
+    move-result p2
+
     .line 95
+    const/high16 v1, 0x3f000000    # 0.5f
+
     .line 96
-    new-instance v0, Lsp;
-
     .line 97
+    invoke-static {p2, v1}, Ljava/lang/Math;->min(FF)F
+
     .line 98
-    const/4 v1, 0x3
-
     .line 99
-    invoke-direct {v0, p0, v1}, Lsp;-><init>(Laq;I)V
-
     .line 100
-    .line 101
-    .line 102
-    invoke-virtual {v5, v0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    move-result p2
 
+    .line 101
+    iput p2, p0, Lvp;->nvkl:F
+
+    .line 102
     .line 103
+    iput-boolean p3, p0, Lvp;->tfhs:Z
+
     .line 104
     .line 105
-    invoke-virtual {v5}, Landroid/animation/AnimatorSet;->start()V
+    :cond_1
+    :goto_0
+    sget p2, Lmd2;->BaseProgressIndicator_showAnimationBehavior:I
 
     .line 106
     .line 107
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getInt(II)I
+
     .line 108
-    goto :goto_0
-
     .line 109
-    :cond_2
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
     .line 110
-    .line 111
-    .line 112
-    move-result v3
+    move-result p2
 
+    .line 111
+    iput p2, p0, Lvp;->mpow:I
+
+    .line 112
     .line 113
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    sget p2, Lmd2;->BaseProgressIndicator_hideAnimationBehavior:I
 
     .line 114
     .line 115
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getInt(II)I
+
     .line 116
-    move-result-object v5
-
     .line 117
-    instance-of v6, v5, Landroid/view/ViewGroup$MarginLayoutParams;
-
     .line 118
+    move-result p2
+
     .line 119
-    if-eqz v6, :cond_3
+    iput p2, p0, Lvp;->a:I
 
     .line 120
     .line 121
-    check-cast v5, Landroid/view/ViewGroup$MarginLayoutParams;
+    sget p2, Lmd2;->BaseProgressIndicator_indicatorTrackGapSize:I
 
     .line 122
     .line 123
-    iget v5, v5, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     .line 124
     .line 125
-    add-int/2addr v3, v5
-
     .line 126
-    :cond_3
-    int-to-float v5, v3
+    move-result p2
 
     .line 127
-    invoke-virtual {v0, v5}, Landroid/view/View;->setTranslationY(F)V
+    iput p2, p0, Lvp;->b:I
 
     .line 128
     .line 129
+    sget p2, Lmd2;->BaseProgressIndicator_wavelength:I
+
     .line 130
-    new-instance v0, Landroid/animation/ValueAnimator;
-
     .line 131
-    .line 132
-    invoke-direct {v0}, Landroid/animation/ValueAnimator;-><init>()V
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 132
     .line 133
     .line 134
+    move-result p2
+
     .line 135
-    filled-new-array {v3, v4}, [I
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
 
     .line 136
     .line 137
     .line 138
-    move-result-object v3
+    move-result p2
 
     .line 139
-    invoke-virtual {v0, v3}, Landroid/animation/ValueAnimator;->setIntValues([I)V
+    sget v1, Lmd2;->BaseProgressIndicator_wavelengthDeterminate:I
 
     .line 140
     .line 141
-    .line 142
-    iget-object v3, p0, Laq;->bgdu:Landroid/animation/TimeInterpolator;
+    invoke-virtual {p1, v1, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 142
     .line 143
     .line 144
-    invoke-virtual {v0, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    move-result v1
 
     .line 145
+    invoke-static {v1}, Ljava/lang/Math;->abs(I)I
+
     .line 146
     .line 147
-    iget v3, p0, Laq;->nvkl:I
-
     .line 148
+    move-result v1
+
     .line 149
-    int-to-long v3, v3
+    iput v1, p0, Lvp;->c:I
 
     .line 150
-    invoke-virtual {v0, v3, v4}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
     .line 151
+    sget v1, Lmd2;->BaseProgressIndicator_wavelengthIndeterminate:I
+
     .line 152
     .line 153
-    new-instance v3, Lsp;
+    invoke-virtual {p1, v1, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     .line 154
     .line 155
-    invoke-direct {v3, p0, v2}, Lsp;-><init>(Laq;I)V
-
     .line 156
-    .line 157
-    .line 158
-    invoke-virtual {v0, v3}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    move-result p2
 
+    .line 157
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 158
     .line 159
     .line 160
+    move-result p2
+
     .line 161
-    new-instance v2, Ltp;
+    iput p2, p0, Lvp;->d:I
 
     .line 162
     .line 163
-    invoke-direct {v2, p0, v1}, Ltp;-><init>(Laq;I)V
+    sget p2, Lmd2;->BaseProgressIndicator_waveAmplitude:I
 
     .line 164
     .line 165
-    .line 166
-    invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 166
     .line 167
     .line 168
+    move-result p2
+
     .line 169
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
 
     .line 170
     .line 171
     .line 172
-    :goto_0
-    return-void
+    move-result p2
 
     .line 173
-    :pswitch_0
-    invoke-virtual {p0}, Laq;->rqym()V
+    iput p2, p0, Lvp;->e:I
 
     .line 174
     .line 175
-    .line 176
-    return-void
+    sget p2, Lmd2;->BaseProgressIndicator_waveSpeed:I
 
+    .line 176
     .line 177
-    :pswitch_1
-    iget-object v0, p0, Laq;->b:Lzp;
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     .line 178
     .line 179
-    if-eqz v0, :cond_6
-
     .line 180
+    move-result p2
+
     .line 181
-    iget-object v3, p0, Laq;->a:Landroid/content/Context;
+    iput p2, p0, Lvp;->f:I
 
     .line 182
     .line 183
-    invoke-static {v3}, Lfk2;->tfhs(Landroid/content/Context;)Landroid/graphics/Rect;
+    sget p2, Lmd2;->BaseProgressIndicator_indeterminateAnimatorDurationScale:I
 
     .line 184
     .line 185
+    invoke-virtual {p1, p2, p4}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
     .line 186
-    move-result-object v3
-
     .line 187
-    invoke-virtual {v3}, Landroid/graphics/Rect;->height()I
-
     .line 188
-    .line 189
-    .line 190
-    move-result v3
+    move-result p2
 
+    .line 189
+    iput p2, p0, Lvp;->g:F
+
+    .line 190
     .line 191
-    new-array v1, v1, [I
+    sget p2, Lmd2;->BaseProgressIndicator_waveAmplitudeRampProgressMin:I
 
     .line 192
     .line 193
-    invoke-virtual {v0, v1}, Landroid/view/View;->getLocationInWindow([I)V
+    const p4, 0x3dcccccd    # 0.1f
 
     .line 194
     .line 195
     .line 196
-    aget v1, v1, v2
+    invoke-virtual {p1, p2, p4}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
     .line 197
     .line 198
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
     .line 199
-    .line 200
-    .line 201
-    move-result v2
+    move-result p2
 
+    .line 200
+    iput p2, p0, Lvp;->h:F
+
+    .line 201
     .line 202
-    add-int/2addr v2, v1
+    sget p2, Lmd2;->BaseProgressIndicator_waveAmplitudeRampProgressMax:I
 
     .line 203
-    sub-int/2addr v3, v2
-
     .line 204
-    invoke-virtual {v0}, Landroid/view/View;->getTranslationY()F
+    const p4, 0x3f666666    # 0.9f
 
     .line 205
     .line 206
     .line 207
-    move-result v1
+    invoke-virtual {p1, p2, p4}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
     .line 208
-    float-to-int v1, v1
-
     .line 209
-    add-int/2addr v3, v1
-
     .line 210
-    iget v1, p0, Laq;->i:I
+    move-result p2
 
     .line 211
+    iput p2, p0, Lvp;->i:F
+
     .line 212
-    if-lt v3, v1, :cond_4
-
     .line 213
+    sget p2, Lmd2;->BaseProgressIndicator_indicatorColor:I
+
     .line 214
-    iput v1, p0, Laq;->j:I
-
     .line 215
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
     .line 216
-    goto :goto_1
-
     .line 217
-    :cond_4
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
     .line 218
+    move-result p2
+
     .line 219
+    const/4 p4, -0x1
+
     .line 220
-    move-result-object v1
+    if-nez p2, :cond_3
 
     .line 221
-    instance-of v2, v1, Landroid/view/ViewGroup$MarginLayoutParams;
-
     .line 222
+    sget p2, Lda2;->colorPrimary:I
+
     .line 223
-    if-nez v2, :cond_5
-
     .line 224
-    .line 225
-    sget-object p0, Laq;->n:Ldk0;
+    invoke-static {v2, p2}, Ltr3;->l(Landroid/content/Context;I)Ljava/lang/Integer;
 
+    .line 225
     .line 226
     .line 227
-    goto :goto_1
+    move-result-object p2
 
     .line 228
-    :cond_5
-    iget v2, p0, Laq;->i:I
+    if-eqz p2, :cond_2
 
     .line 229
     .line 230
-    iput v2, p0, Laq;->j:I
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
 
     .line 231
     .line 232
-    check-cast v1, Landroid/view/ViewGroup$MarginLayoutParams;
-
     .line 233
+    move-result p2
+
     .line 234
-    iget p0, v1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    goto :goto_1
 
     .line 235
+    :cond_2
+    move p2, p4
+
     .line 236
-    sub-int/2addr v2, v3
+    :goto_1
+    filled-new-array {p2}, [I
 
     .line 237
-    add-int/2addr v2, p0
-
     .line 238
-    iput v2, v1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
-
     .line 239
+    move-result-object p2
+
     .line 240
-    invoke-virtual {v0}, Landroid/view/View;->requestLayout()V
+    iput-object p2, p0, Lvp;->bgdu:[I
 
     .line 241
     .line 242
+    goto :goto_2
+
     .line 243
-    :cond_6
-    :goto_1
-    return-void
+    :cond_3
+    sget p2, Lmd2;->BaseProgressIndicator_indicatorColor:I
 
     .line 244
-    nop
-
     .line 245
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->peekValue(I)Landroid/util/TypedValue;
 
     .line 246
     .line 247
     .line 248
+    move-result-object p2
+
     .line 249
+    iget p2, p2, Landroid/util/TypedValue;->type:I
+
     .line 250
     .line 251
+    if-eq p2, p3, :cond_4
+
     .line 252
     .line 253
-    :array_0
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
+    sget p2, Lmd2;->BaseProgressIndicator_indicatorColor:I
 
     .line 254
     .line 255
+    invoke-virtual {p1, p2, p4}, Landroid/content/res/TypedArray;->getColor(II)I
+
     .line 256
     .line 257
     .line 258
+    move-result p2
+
     .line 259
+    filled-new-array {p2}, [I
+
     .line 260
     .line 261
-    :array_1
-    .array-data 4
-        0x3f4ccccd    # 0.8f
-        0x3f800000    # 1.0f
-    .end array-data
+    .line 262
+    move-result-object p2
+
+    .line 263
+    iput-object p2, p0, Lvp;->bgdu:[I
+
+    .line 264
+    .line 265
+    goto :goto_2
+
+    .line 266
+    :cond_4
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 267
+    .line 268
+    .line 269
+    move-result-object p2
+
+    .line 270
+    sget p3, Lmd2;->BaseProgressIndicator_indicatorColor:I
+
+    .line 271
+    .line 272
+    invoke-virtual {p1, p3, p4}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    .line 273
+    .line 274
+    .line 275
+    move-result p3
+
+    .line 276
+    invoke-virtual {p2, p3}, Landroid/content/res/Resources;->getIntArray(I)[I
+
+    .line 277
+    .line 278
+    .line 279
+    move-result-object p2
+
+    .line 280
+    iput-object p2, p0, Lvp;->bgdu:[I
+
+    .line 281
+    .line 282
+    array-length p2, p2
+
+    .line 283
+    if-eqz p2, :cond_6
+
+    .line 284
+    .line 285
+    :goto_2
+    sget p2, Lmd2;->BaseProgressIndicator_trackColor:I
+
+    .line 286
+    .line 287
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    .line 288
+    .line 289
+    .line 290
+    move-result p2
+
+    .line 291
+    if-eqz p2, :cond_5
+
+    .line 292
+    .line 293
+    sget p2, Lmd2;->BaseProgressIndicator_trackColor:I
+
+    .line 294
+    .line 295
+    invoke-virtual {p1, p2, p4}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    .line 296
+    .line 297
+    .line 298
+    move-result p2
+
+    .line 299
+    iput p2, p0, Lvp;->cjea:I
+
+    .line 300
+    .line 301
+    goto :goto_3
+
+    .line 302
+    :cond_5
+    iget-object p2, p0, Lvp;->bgdu:[I
+
+    .line 303
+    .line 304
+    aget p2, p2, v0
+
+    .line 305
+    .line 306
+    iput p2, p0, Lvp;->cjea:I
+
+    .line 307
+    .line 308
+    invoke-virtual {v2}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    .line 309
+    .line 310
+    .line 311
+    move-result-object p2
+
+    .line 312
+    const p3, 0x1010033
+
+    .line 313
+    .line 314
+    .line 315
+    filled-new-array {p3}, [I
+
+    .line 316
+    .line 317
+    .line 318
+    move-result-object p3
+
+    .line 319
+    invoke-virtual {p2, p3}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
+
+    .line 320
+    .line 321
+    .line 322
+    move-result-object p2
+
+    .line 323
+    const p3, 0x3e4ccccd    # 0.2f
+
+    .line 324
+    .line 325
+    .line 326
+    invoke-virtual {p2, v0, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    .line 327
+    .line 328
+    .line 329
+    move-result p3
+
+    .line 330
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 331
+    .line 332
+    .line 333
+    const/high16 p2, 0x437f0000    # 255.0f
+
+    .line 334
+    .line 335
+    mul-float/2addr p3, p2
+
+    .line 336
+    float-to-int p2, p3
+
+    .line 337
+    iget p3, p0, Lvp;->cjea:I
+
+    .line 338
+    .line 339
+    invoke-static {p3, p2}, Ltr3;->b(II)I
+
+    .line 340
+    .line 341
+    .line 342
+    move-result p2
+
+    .line 343
+    iput p2, p0, Lvp;->cjea:I
+
+    .line 344
+    .line 345
+    :goto_3
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 346
+    .line 347
+    .line 348
+    return-void
+
+    .line 349
+    :cond_6
+    const-string p0, "indicatorColors cannot be empty when indicatorColor is not used."
+
+    .line 350
+    .line 351
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 352
+    .line 353
+    .line 354
+    const/4 p0, 0x0
+
+    .line 355
+    throw p0
+.end method
+
+
+# virtual methods
+.method public nvkl()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lvp;->tfhs:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget p0, p0, Lvp;->nvkl:F
+
+    .line 6
+    .line 7
+    const/high16 v0, 0x3f000000    # 0.5f
+
+    .line 8
+    .line 9
+    cmpl-float p0, p0, v0
+
+    .line 10
+    .line 11
+    if-nez p0, :cond_0
+
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    return p0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+.end method
+
+.method public final rqym(Z)Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lvp;->e:I
+
+    .line 2
+    .line 3
+    if-lez v0, :cond_2
+
+    .line 4
+    .line 5
+    if-nez p1, :cond_0
+
+    .line 6
+    .line 7
+    iget v0, p0, Lvp;->d:I
+
+    .line 8
+    .line 9
+    if-gtz v0, :cond_1
+
+    .line 10
+    .line 11
+    :cond_0
+    if-eqz p1, :cond_2
+
+    .line 12
+    .line 13
+    iget p0, p0, Lvp;->c:I
+
+    .line 14
+    .line 15
+    if-lez p0, :cond_2
+
+    .line 16
+    .line 17
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+
+    .line 19
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
+.end method
+
+.method public tfhs()V
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lvp;->b:I
+
+    .line 2
+    .line 3
+    if-ltz p0, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    const-string p0, "indicatorTrackGapSize must be >= 0."
+
+    .line 7
+    .line 8
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final xwzp()I
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lvp;->tfhs:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget v0, p0, Lvp;->xwzp:I
+
+    .line 6
+    .line 7
+    int-to-float v0, v0
+
+    .line 8
+    iget p0, p0, Lvp;->nvkl:F
+
+    .line 9
+    .line 10
+    mul-float/2addr v0, p0
+
+    .line 11
+    float-to-int p0, v0
+
+    .line 12
+    return p0
+
+    .line 13
+    :cond_0
+    iget p0, p0, Lvp;->rqym:I
+
+    .line 14
+    .line 15
+    return p0
 .end method

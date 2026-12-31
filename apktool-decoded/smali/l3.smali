@@ -1,21 +1,37 @@
-.class public final Ll3;
+.class public final synthetic Ll3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/widget/AdapterView$OnItemSelectedListener;
+.implements Lh73;
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/android/material/textfield/TextInputLayout;
+.field public final synthetic a:Lpe;
 
-.field public final synthetic cjea:Landroid/widget/Spinner;
+.field public final synthetic b:Leu/toneiv/ubktouch/action/model/Action;
 
-.field public final synthetic mpow:Lne;
+.field public final synthetic c:Landroid/widget/EditText;
+
+.field public final synthetic cjea:Lo3;
+
+.field public final synthetic d:Landroid/widget/EditText;
+
+.field public final synthetic e:Landroidx/appcompat/widget/SwitchCompat;
+
+.field public final synthetic f:[I
+
+.field public final synthetic g:Landroid/widget/Spinner;
+
+.field public final synthetic h:Landroid/widget/EditText;
+
+.field public final synthetic i:Lz3;
+
+.field public final synthetic mpow:Lpe;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/Spinner;Lne;Lcom/google/android/material/textfield/TextInputLayout;)V
+.method public synthetic constructor <init>(Lo3;Lpe;Lpe;Leu/toneiv/ubktouch/action/model/Action;Landroid/widget/EditText;Landroid/widget/EditText;Landroidx/appcompat/widget/SwitchCompat;[ILandroid/widget/Spinner;Landroid/widget/EditText;Lz3;)V
     .locals 0
 
     .line 1
@@ -24,134 +40,602 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ll3;->cjea:Landroid/widget/Spinner;
+    iput-object p1, p0, Ll3;->cjea:Lo3;
 
     .line 5
     .line 6
-    iput-object p2, p0, Ll3;->mpow:Lne;
+    iput-object p2, p0, Ll3;->mpow:Lpe;
 
     .line 7
     .line 8
-    iput-object p3, p0, Ll3;->a:Lcom/google/android/material/textfield/TextInputLayout;
+    iput-object p3, p0, Ll3;->a:Lpe;
 
     .line 9
     .line 10
+    iput-object p4, p0, Ll3;->b:Leu/toneiv/ubktouch/action/model/Action;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Ll3;->c:Landroid/widget/EditText;
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Ll3;->d:Landroid/widget/EditText;
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Ll3;->e:Landroidx/appcompat/widget/SwitchCompat;
+
+    .line 17
+    .line 18
+    iput-object p8, p0, Ll3;->f:[I
+
+    .line 19
+    .line 20
+    iput-object p9, p0, Ll3;->g:Landroid/widget/Spinner;
+
+    .line 21
+    .line 22
+    iput-object p10, p0, Ll3;->h:Landroid/widget/EditText;
+
+    .line 23
+    .line 24
+    iput-object p11, p0, Ll3;->i:Lz3;
+
+    .line 25
+    .line 26
     return-void
 .end method
 
 
 # virtual methods
-.method public final onItemSelected(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 6
+.method public final onMenuItemClick(Landroid/view/MenuItem;)Z
+    .locals 15
 
     .line 1
-    iget-object p1, p0, Ll3;->cjea:Landroid/widget/Spinner;
+    invoke-interface/range {p1 .. p1}, Landroid/view/MenuItem;->getItemId()I
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Landroid/view/View;->isEnabled()Z
-
     .line 4
-    .line 5
-    .line 6
-    move-result p1
+    move-result v1
 
+    .line 5
+    sget v2, Lpb2;->action_edit_save:I
+
+    .line 6
     .line 7
-    if-eqz p1, :cond_2
+    const/4 v3, 0x0
 
     .line 8
-    .line 9
-    const/4 p1, 0x1
+    if-eq v1, v2, :cond_0
 
+    .line 9
     .line 10
-    iget-object v4, p0, Ll3;->a:Lcom/google/android/material/textfield/TextInputLayout;
+    return v3
 
     .line 11
+    :cond_0
+    iget-object v1, p0, Ll3;->mpow:Lpe;
+
     .line 12
-    iget-object v5, p0, Ll3;->mpow:Lne;
-
     .line 13
-    .line 14
-    if-ne p3, p1, :cond_1
+    invoke-virtual {v1}, Lpe;->s()Z
 
+    .line 14
     .line 15
     .line 16
-    invoke-virtual {v5}, Lne;->f()Ljava/lang/Integer;
+    move-result v2
 
     .line 17
+    iget-object v4, p0, Ll3;->a:Lpe;
+
     .line 18
     .line 19
-    move-result-object p0
+    invoke-virtual {v4}, Lpe;->s()Z
 
     .line 20
-    if-nez p0, :cond_0
-
     .line 21
     .line 22
-    const-wide/16 p0, 0x0
+    move-result v5
 
     .line 23
+    const/4 v6, 0x1
+
     .line 24
-    :goto_0
-    move-wide v1, p0
+    if-nez v5, :cond_1
 
     .line 25
-    goto :goto_1
-
     .line 26
-    :cond_0
-    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+    iget-object v0, v4, Lpe;->xwzp:Ljava/lang/Object;
 
     .line 27
     .line 28
-    .line 29
-    move-result p0
+    check-cast v0, Landroid/widget/EditText;
 
+    .line 29
     .line 30
-    int-to-long p0, p0
+    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
 
     .line 31
-    goto :goto_0
-
     .line 32
-    :goto_1
-    const/4 v0, 0x1
-
     .line 33
-    const/4 v3, 0x0
+    return v6
 
     .line 34
-    invoke-static/range {v0 .. v5}, Lm3;->e(IJZLandroid/view/View;Lne;)V
+    :cond_1
+    if-nez v2, :cond_2
 
     .line 35
     .line 36
-    .line 37
-    return-void
+    iget-object v0, v1, Lpe;->xwzp:Ljava/lang/Object;
 
+    .line 37
     .line 38
-    :cond_1
-    const-wide/16 v1, -0x1
+    check-cast v0, Landroid/widget/EditText;
 
     .line 39
     .line 40
-    const/4 v3, 0x0
+    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
 
     .line 41
-    const/4 v0, 0x0
-
     .line 42
-    invoke-static/range {v0 .. v5}, Lm3;->e(IJZLandroid/view/View;Lne;)V
-
     .line 43
+    return v6
+
     .line 44
-    .line 45
     :cond_2
-    return-void
-.end method
+    iget-object v2, p0, Ll3;->c:Landroid/widget/EditText;
 
-.method public final onNothingSelected(Landroid/widget/AdapterView;)V
-    .locals 0
+    .line 45
+    .line 46
+    invoke-virtual {v2}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
 
-    .line 1
-    return-void
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v2
+
+    .line 50
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v2
+
+    .line 54
+    iget-object v5, p0, Ll3;->d:Landroid/widget/EditText;
+
+    .line 55
+    .line 56
+    invoke-virtual {v5}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v5
+
+    .line 60
+    invoke-virtual {v5}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object v5
+
+    .line 64
+    new-instance v7, Leu/toneiv/ubktouch/action/model/Action;
+
+    .line 65
+    .line 66
+    iget-object v8, p0, Ll3;->b:Leu/toneiv/ubktouch/action/model/Action;
+
+    .line 67
+    .line 68
+    invoke-direct {v7, v8}, Leu/toneiv/ubktouch/action/model/Action;-><init>(Leu/toneiv/ubktouch/action/model/Action;)V
+
+    .line 69
+    .line 70
+    .line 71
+    iget-object v8, p0, Ll3;->e:Landroidx/appcompat/widget/SwitchCompat;
+
+    .line 72
+    .line 73
+    invoke-virtual {v8}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v8
+
+    .line 77
+    invoke-virtual {v7, v8}, Leu/toneiv/ubktouch/action/model/Action;->setCursorFeedback(Z)V
+
+    .line 78
+    .line 79
+    .line 80
+    invoke-virtual {v7}, Leu/toneiv/ubktouch/action/model/Action;->getType()I
+
+    .line 81
+    .line 82
+    .line 83
+    move-result v8
+
+    .line 84
+    const/4 v9, 0x6
+
+    .line 85
+    if-ne v8, v9, :cond_3
+
+    .line 86
+    .line 87
+    move v8, v9
+
+    .line 88
+    goto :goto_0
+
+    .line 89
+    :cond_3
+    iget-object v8, p0, Ll3;->g:Landroid/widget/Spinner;
+
+    .line 90
+    .line 91
+    invoke-virtual {v8}, Landroid/widget/AdapterView;->getSelectedItemPosition()I
+
+    .line 92
+    .line 93
+    .line 94
+    move-result v8
+
+    .line 95
+    iget-object v10, p0, Ll3;->f:[I
+
+    .line 96
+    .line 97
+    aget v8, v10, v8
+
+    .line 98
+    .line 99
+    :goto_0
+    invoke-virtual {v7, v8}, Leu/toneiv/ubktouch/action/model/Action;->setType(I)V
+
+    .line 100
+    .line 101
+    .line 102
+    invoke-virtual {v4}, Lpe;->e()Ljava/lang/Integer;
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-object v8
+
+    .line 106
+    iget v10, v4, Lpe;->rqym:I
+
+    .line 107
+    .line 108
+    if-nez v8, :cond_4
+
+    .line 109
+    .line 110
+    goto :goto_1
+
+    .line 111
+    :cond_4
+    invoke-virtual {v8}, Ljava/lang/Integer;->intValue()I
+
+    .line 112
+    .line 113
+    .line 114
+    move-result v8
+
+    .line 115
+    int-to-long v11, v8
+
+    .line 116
+    int-to-long v13, v10
+
+    .line 117
+    iget v4, v4, Lpe;->nvkl:I
+
+    .line 118
+    .line 119
+    int-to-long v3, v4
+
+    .line 120
+    invoke-static {v3, v4, v11, v12}, Ljava/lang/Math;->min(JJ)J
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-wide v3
+
+    .line 124
+    invoke-static {v13, v14, v3, v4}, Ljava/lang/Math;->max(JJ)J
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-wide v3
+
+    .line 128
+    long-to-int v10, v3
+
+    .line 129
+    :goto_1
+    int-to-long v3, v10
+
+    .line 130
+    invoke-virtual {v7, v3, v4}, Leu/toneiv/ubktouch/action/model/Action;->setWaitingTime(J)V
+
+    .line 131
+    .line 132
+    .line 133
+    invoke-virtual {v7}, Leu/toneiv/ubktouch/action/model/Action;->getType()I
+
+    .line 134
+    .line 135
+    .line 136
+    move-result v3
+
+    .line 137
+    if-eq v3, v9, :cond_6
+
+    .line 138
+    .line 139
+    invoke-virtual {v7}, Leu/toneiv/ubktouch/action/model/Action;->getType()I
+
+    .line 140
+    .line 141
+    .line 142
+    move-result v3
+
+    .line 143
+    if-ne v3, v6, :cond_5
+
+    .line 144
+    .line 145
+    goto :goto_2
+
+    .line 146
+    :cond_5
+    const-wide/16 v3, 0x32
+
+    .line 147
+    .line 148
+    invoke-virtual {v7, v3, v4}, Leu/toneiv/ubktouch/action/model/Action;->setDuration(J)V
+
+    .line 149
+    .line 150
+    .line 151
+    goto :goto_4
+
+    .line 152
+    :cond_6
+    :goto_2
+    invoke-virtual {v7}, Leu/toneiv/ubktouch/action/model/Action;->isBezier()Z
+
+    .line 153
+    .line 154
+    .line 155
+    move-result v3
+
+    .line 156
+    if-nez v3, :cond_8
+
+    .line 157
+    .line 158
+    invoke-virtual {v1}, Lpe;->e()Ljava/lang/Integer;
+
+    .line 159
+    .line 160
+    .line 161
+    move-result-object v3
+
+    .line 162
+    iget v4, v1, Lpe;->rqym:I
+
+    .line 163
+    .line 164
+    if-nez v3, :cond_7
+
+    .line 165
+    .line 166
+    goto :goto_3
+
+    .line 167
+    :cond_7
+    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
+
+    .line 168
+    .line 169
+    .line 170
+    move-result v3
+
+    .line 171
+    int-to-long v8, v3
+
+    .line 172
+    int-to-long v3, v4
+
+    .line 173
+    iget v1, v1, Lpe;->nvkl:I
+
+    .line 174
+    .line 175
+    int-to-long v10, v1
+
+    .line 176
+    invoke-static {v10, v11, v8, v9}, Ljava/lang/Math;->min(JJ)J
+
+    .line 177
+    .line 178
+    .line 179
+    move-result-wide v8
+
+    .line 180
+    invoke-static {v3, v4, v8, v9}, Ljava/lang/Math;->max(JJ)J
+
+    .line 181
+    .line 182
+    .line 183
+    move-result-wide v3
+
+    .line 184
+    long-to-int v4, v3
+
+    .line 185
+    :goto_3
+    int-to-long v3, v4
+
+    .line 186
+    const-wide/16 v8, 0x320
+
+    .line 187
+    .line 188
+    invoke-static {v3, v4, v8, v9}, Ljava/lang/Math;->min(JJ)J
+
+    .line 189
+    .line 190
+    .line 191
+    move-result-wide v3
+
+    .line 192
+    invoke-virtual {v7, v3, v4}, Leu/toneiv/ubktouch/action/model/Action;->setDuration(J)V
+
+    .line 193
+    .line 194
+    .line 195
+    :cond_8
+    :goto_4
+    invoke-virtual {v7}, Leu/toneiv/ubktouch/action/model/Action;->isTouchOnlyAction()Z
+
+    .line 196
+    .line 197
+    .line 198
+    move-result v1
+
+    .line 199
+    iget-object v3, p0, Ll3;->h:Landroid/widget/EditText;
+
+    .line 200
+    .line 201
+    if-eqz v1, :cond_9
+
+    .line 202
+    .line 203
+    invoke-virtual {v7, v2}, Leu/toneiv/ubktouch/action/model/Action;->setDescription(Ljava/lang/String;)V
+
+    .line 204
+    .line 205
+    .line 206
+    invoke-virtual {v3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 207
+    .line 208
+    .line 209
+    move-result-object v1
+
+    .line 210
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 211
+    .line 212
+    .line 213
+    move-result-object v1
+
+    .line 214
+    invoke-virtual {v7, v1}, Leu/toneiv/ubktouch/action/model/Action;->setScreenTitle(Ljava/lang/String;)V
+
+    .line 215
+    .line 216
+    .line 217
+    goto :goto_5
+
+    .line 218
+    :cond_9
+    invoke-virtual {v7, v2}, Leu/toneiv/ubktouch/action/model/Action;->setDescription(Ljava/lang/String;)V
+
+    .line 219
+    .line 220
+    .line 221
+    invoke-virtual {v7, v5}, Leu/toneiv/ubktouch/action/model/Action;->setFeedback(Ljava/lang/String;)V
+
+    .line 222
+    .line 223
+    .line 224
+    invoke-virtual {v3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 225
+    .line 226
+    .line 227
+    move-result-object v1
+
+    .line 228
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 229
+    .line 230
+    .line 231
+    move-result-object v1
+
+    .line 232
+    invoke-virtual {v7, v1}, Leu/toneiv/ubktouch/action/model/Action;->setText(Ljava/lang/String;)V
+
+    .line 233
+    .line 234
+    .line 235
+    :goto_5
+    iget-object v1, p0, Ll3;->cjea:Lo3;
+
+    .line 236
+    .line 237
+    const/4 v2, 0x0
+
+    .line 238
+    invoke-virtual {v1, v2, v2}, Landroidx/fragment/app/mpow;->cjea(ZZ)V
+
+    .line 239
+    .line 240
+    .line 241
+    iget-object v0, p0, Ll3;->i:Lz3;
+
+    .line 242
+    .line 243
+    iget-object v1, v0, Lz3;->b:Ljava/lang/Object;
+
+    .line 244
+    .line 245
+    check-cast v1, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;
+
+    .line 246
+    .line 247
+    iget-object v0, v0, Lz3;->mpow:Ljava/lang/Object;
+
+    .line 248
+    .line 249
+    check-cast v0, Ljava/lang/String;
+
+    .line 250
+    .line 251
+    new-instance v3, Lg9;
+
+    .line 252
+    .line 253
+    invoke-direct {v3, v0, v2, v7}, Lg9;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+
+    .line 254
+    .line 255
+    .line 256
+    sget v0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->q:I
+
+    .line 257
+    .line 258
+    invoke-virtual {v1, v3, v2}, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b(Lh9;Z)V
+
+    .line 259
+    .line 260
+    .line 261
+    return v6
 .end method

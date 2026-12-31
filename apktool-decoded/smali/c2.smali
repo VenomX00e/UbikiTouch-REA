@@ -1,6 +1,6 @@
 .class public final synthetic Lc2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -60,7 +60,7 @@
     move-result-object p0
 
     .line 12
-    invoke-static {p0}, Lvj1;->Y(Landroid/content/Context;)V
+    invoke-static {p0}, Ltk1;->Y(Landroid/content/Context;)V
 
     .line 13
     .line 14
@@ -81,7 +81,7 @@
     move-result-object p0
 
     .line 22
-    invoke-static {p0}, Lvj1;->Y(Landroid/content/Context;)V
+    invoke-static {p0}, Ltk1;->Y(Landroid/content/Context;)V
 
     .line 23
     .line 24

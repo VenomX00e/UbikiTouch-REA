@@ -1,11 +1,259 @@
-.class public interface abstract Lhh0;
+.class public abstract synthetic Lhh0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract a(Ljava/lang/CharSequence;IILbb3;)Z
+# direct methods
+.method public static bridge synthetic a()Ljava/lang/Class;
+    .locals 1
+
+    .line 1
+    const-class v0, Landroid/content/pm/ShortcutManager;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method
 
-.method public abstract xwzp()Ljava/lang/Object;
+.method public static bridge synthetic b(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/pm/ShortcutInfo;->getId()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic bgdu(Landroid/content/pm/ShortcutInfo$Builder;)Landroid/content/pm/ShortcutInfo;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/pm/ShortcutInfo$Builder;->build()Landroid/content/pm/ShortcutInfo;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic c()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public static bridge synthetic cjea(Ljava/lang/Object;)Landroid/content/pm/ShortcutManager;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/content/pm/ShortcutManager;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic d(Landroid/content/pm/ShortcutInfo$Builder;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/content/pm/ShortcutInfo$Builder;->setDisabledMessage(Ljava/lang/CharSequence;)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static bridge synthetic e(Landroid/content/pm/ShortcutInfo$Builder;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/pm/ShortcutInfo$Builder;->setRank(I)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic f(Landroid/content/pm/ShortcutInfo$Builder;Landroid/graphics/drawable/Icon;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/pm/ShortcutInfo$Builder;->setIcon(Landroid/graphics/drawable/Icon;)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic g(Landroid/content/pm/ShortcutInfo$Builder;Landroid/os/PersistableBundle;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/pm/ShortcutInfo$Builder;->setExtras(Landroid/os/PersistableBundle;)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic h(Landroid/content/pm/ShortcutInfo$Builder;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/pm/ShortcutInfo$Builder;->setLongLabel(Ljava/lang/CharSequence;)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic i(Landroid/view/inputmethod/EditorInfo;[Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Landroid/view/inputmethod/EditorInfo;->contentMimeTypes:[Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public static bridge synthetic j(Landroid/content/pm/ShortcutManager;Ljava/util/ArrayList;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/pm/ShortcutManager;->setDynamicShortcuts(Ljava/util/List;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic k(Landroid/view/inputmethod/EditorInfo;)[Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroid/view/inputmethod/EditorInfo;->contentMimeTypes:[Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic l(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/pm/ShortcutInfo;->getPackage()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic mpow(Landroid/content/pm/ShortcutInfo;)Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/pm/ShortcutInfo;->getShortLabel()Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic nvkl(Landroid/content/pm/ShortcutInfo$Builder;Ljava/lang/String;)Landroid/content/pm/ShortcutInfo$Builder;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/pm/ShortcutInfo$Builder;->setShortLabel(Ljava/lang/CharSequence;)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic rqym(Landroid/content/Context;Ljava/lang/String;)Landroid/content/pm/ShortcutInfo$Builder;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1}, Landroid/content/pm/ShortcutInfo$Builder;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static bridge synthetic tfhs(Landroid/content/pm/ShortcutInfo$Builder;[Landroid/content/Intent;)Landroid/content/pm/ShortcutInfo$Builder;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/pm/ShortcutInfo$Builder;->setIntents([Landroid/content/Intent;)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic xwzp(Landroid/content/pm/ShortcutInfo;)Landroid/content/ComponentName;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/pm/ShortcutInfo;->getActivity()Landroid/content/ComponentName;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

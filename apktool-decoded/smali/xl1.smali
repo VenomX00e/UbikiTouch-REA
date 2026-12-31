@@ -1,37 +1,158 @@
 .class public final Lxl1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Landroidx/recyclerview/widget/LinearLayoutManager;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final nvkl:Z
+.field public final synthetic C:I
 
-.field public final rqym:Z
-
-.field public final xwzp:Lqb1;
+.field public final synthetic D:Lbm1;
 
 
 # direct methods
-.method public constructor <init>(Lqb1;ZZ)V
+.method public constructor <init>(Lbm1;II)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lxl1;->D:Lbm1;
 
     .line 2
     .line 3
+    iput p3, p0, Lxl1;->C:I
+
     .line 4
-    iput-object p1, p0, Lxl1;->xwzp:Lqb1;
-
     .line 5
-    .line 6
-    iput-boolean p2, p0, Lxl1;->rqym:Z
+    invoke-direct {p0, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(I)V
 
+    .line 6
     .line 7
     .line 8
-    iput-boolean p3, p0, Lxl1;->nvkl:Z
+    return-void
+.end method
+
+
+# virtual methods
+.method public final G0(Landroidx/recyclerview/widget/RecyclerView;I)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ly8;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const/4 v1, 0x2
+
+    .line 8
+    invoke-direct {v0, p1, v1}, Ly8;-><init>(Landroid/content/Context;I)V
 
     .line 9
     .line 10
+    .line 11
+    iput p2, v0, Lbh1;->xwzp:I
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/bgdu;->H0(Lbh1;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public final J0(Lvg2;[I)V
+    .locals 3
+
+    .line 1
+    iget-object p1, p0, Lxl1;->D:Lbm1;
+
+    .line 2
+    .line 3
+    iget-object v0, p1, Lbm1;->f:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    iget p0, p0, Lxl1;->C:I
+
+    .line 8
+    .line 9
+    if-nez p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    aput p0, p2, v2
+
+    .line 16
+    .line 17
+    iget-object p0, p1, Lbm1;->f:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    aput p0, p2, v1
+
+    .line 24
+    .line 25
+    return-void
+
+    .line 26
+    :cond_0
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p0
+
+    .line 30
+    aput p0, p2, v2
+
+    .line 31
+    .line 32
+    iget-object p0, p1, Lbm1;->f:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result p0
+
+    .line 38
+    aput p0, p2, v1
+
+    .line 39
+    .line 40
     return-void
 .end method

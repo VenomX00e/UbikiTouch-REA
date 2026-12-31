@@ -1,963 +1,428 @@
-.class public final Ly3;
+.class public abstract Ly3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lp03;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public a:Landroid/graphics/drawable/Drawable;
-
-.field public b:Landroid/content/Context;
-
-.field public bgdu:I
-
-.field public c:Ljava/lang/CharSequence;
-
-.field public cjea:C
-
-.field public d:Ljava/lang/CharSequence;
-
-.field public e:Landroid/content/res/ColorStateList;
-
-.field public f:Landroid/graphics/PorterDuff$Mode;
-
-.field public g:Z
-
-.field public h:Z
-
-.field public i:I
-
-.field public mpow:I
-
-.field public nvkl:Landroid/content/Intent;
-
-.field public rqym:Ljava/lang/CharSequence;
-
-.field public tfhs:C
-
-.field public xwzp:Ljava/lang/CharSequence;
+# static fields
+.field public static final xwzp:Ljava/util/EnumMap;
 
 
-# virtual methods
-.method public final collapseActionView()Z
-    .locals 0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 12
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final expandActionView()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final getActionProvider()Landroid/view/ActionProvider;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    new-instance v0, Ljava/util/EnumMap;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+    const-class v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 4
     .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final getActionView()Landroid/view/View;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final getAlphabeticModifiers()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ly3;->mpow:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final getAlphabeticShortcut()C
-    .locals 0
-
-    .line 1
-    iget-char p0, p0, Ly3;->cjea:C
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final getContentDescription()Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly3;->c:Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getGroupId()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final getIcon()Landroid/graphics/drawable/Drawable;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly3;->a:Landroid/graphics/drawable/Drawable;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getIconTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly3;->e:Landroid/content/res/ColorStateList;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getIconTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly3;->f:Landroid/graphics/PorterDuff$Mode;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getIntent()Landroid/content/Intent;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly3;->nvkl:Landroid/content/Intent;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getItemId()I
-    .locals 0
-
-    .line 1
-    const p0, 0x102002c
-
-    .line 2
-    .line 3
-    .line 4
-    return p0
-.end method
-
-.method public final getMenuInfo()Landroid/view/ContextMenu$ContextMenuInfo;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final getNumericModifiers()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ly3;->bgdu:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final getNumericShortcut()C
-    .locals 0
-
-    .line 1
-    iget-char p0, p0, Ly3;->tfhs:C
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final getOrder()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final getSubMenu()Landroid/view/SubMenu;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final getTitle()Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly3;->xwzp:Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getTitleCondensed()Ljava/lang/CharSequence;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Ly3;->rqym:Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    return-object v0
-
-    .line 6
-    :cond_0
-    iget-object p0, p0, Ly3;->xwzp:Ljava/lang/CharSequence;
-
-    .line 7
-    .line 8
-    return-object p0
-.end method
-
-.method public final getTooltipText()Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly3;->d:Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final hasSubMenu()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final isActionViewExpanded()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final isCheckable()Z
-    .locals 1
-
-    .line 1
-    iget p0, p0, Ly3;->i:I
-
-    .line 2
-    .line 3
-    const/4 v0, 0x1
-
-    .line 4
-    and-int/2addr p0, v0
-
-    .line 5
-    if-eqz p0, :cond_0
+    invoke-direct {v0, v1}, Ljava/util/EnumMap;-><init>(Ljava/lang/Class;)V
 
     .line 6
     .line 7
-    return v0
-
     .line 8
-    :cond_0
-    const/4 p0, 0x0
+    sput-object v0, Ly3;->xwzp:Ljava/util/EnumMap;
 
     .line 9
-    return p0
-.end method
-
-.method public final isChecked()Z
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ly3;->i:I
-
-    .line 2
-    .line 3
-    and-int/lit8 p0, p0, 0x2
-
-    .line 4
-    .line 5
-    if-eqz p0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p0, 0x1
-
-    .line 8
-    return p0
-
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
-
     .line 10
-    return p0
-.end method
+    sget-object v0, Lx3;->c:Lx3;
 
-.method public final isEnabled()Z
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ly3;->i:I
-
-    .line 2
-    .line 3
-    and-int/lit8 p0, p0, 0x10
-
-    .line 4
-    .line 5
-    if-eqz p0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p0, 0x1
-
-    .line 8
-    return p0
-
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-.end method
-
-.method public final isVisible()Z
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ly3;->i:I
-
-    .line 2
-    .line 3
-    and-int/lit8 p0, p0, 0x8
-
-    .line 4
-    .line 5
-    if-nez p0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p0, 0x1
-
-    .line 8
-    return p0
-
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-.end method
-
-.method public final nvkl()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Ly3;->a:Landroid/graphics/drawable/Drawable;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_2
-
-    .line 4
-    .line 5
-    iget-boolean v1, p0, Ly3;->g:Z
-
-    .line 6
-    .line 7
-    if-nez v1, :cond_0
-
-    .line 8
-    .line 9
-    iget-boolean v1, p0, Ly3;->h:Z
-
-    .line 10
     .line 11
-    if-eqz v1, :cond_2
-
     .line 12
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->BACK:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
     .line 13
-    :cond_0
-    iput-object v0, p0, Ly3;->a:Landroid/graphics/drawable/Drawable;
-
     .line 14
-    .line 15
-    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->HOME:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
+    .line 15
     .line 16
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
     .line 17
     .line 18
-    move-result-object v0
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 19
-    iput-object v0, p0, Ly3;->a:Landroid/graphics/drawable/Drawable;
-
     .line 20
+    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
     .line 21
-    iget-boolean v1, p0, Ly3;->g:Z
-
     .line 22
+    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP_:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
     .line 23
-    if-eqz v1, :cond_1
-
     .line 24
+    sget-object v7, Leu/toneiv/ubktouch/action/model/MenuActionNative;->FAVORITE_APPS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
     .line 25
-    iget-object v1, p0, Ly3;->e:Landroid/content/res/ColorStateList;
-
     .line 26
-    .line 27
-    invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setTintList(Landroid/content/res/ColorStateList;)V
+    sget-object v8, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_ROOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
+    .line 27
     .line 28
+    sget-object v9, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
     .line 29
     .line 30
-    :cond_1
-    iget-boolean v0, p0, Ly3;->h:Z
+    sget-object v10, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP_ROOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 31
     .line 32
-    if-eqz v0, :cond_2
+    sget-object v11, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 33
     .line 34
-    iget-object v0, p0, Ly3;->a:Landroid/graphics/drawable/Drawable;
+    filled-new-array/range {v1 .. v11}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 35
     .line 36
-    iget-object p0, p0, Ly3;->f:Landroid/graphics/PorterDuff$Mode;
-
     .line 37
+    move-result-object v1
+
     .line 38
-    invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setTintMode(Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
 
     .line 39
     .line 40
     .line 41
-    :cond_2
+    sget-object v0, Lx3;->d:Lx3;
+
+    .line 42
+    .line 43
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->OPEN_NOTIFICATIONS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 44
+    .line 45
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->QUICK_SETTINGS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 46
+    .line 47
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SYSTEM_SETTINGS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 48
+    .line 49
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SHUTDOWN_DIALOG:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 50
+    .line 51
+    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->LOCK_SCREEN:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 52
+    .line 53
+    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TURN_OFF_SCREEN:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 54
+    .line 55
+    sget-object v7, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREENSHOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 56
+    .line 57
+    sget-object v8, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TOGGLE_NAVBAR:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 58
+    .line 59
+    sget-object v9, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REACHABILITY_WINDOW:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 60
+    .line 61
+    filled-new-array/range {v1 .. v9}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v1
+
+    .line 65
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 66
+    .line 67
+    .line 68
+    sget-object v0, Lx3;->e:Lx3;
+
+    .line 69
+    .line 70
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_PASTE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 71
+    .line 72
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_COPY:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 73
+    .line 74
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_CUT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 75
+    .line 76
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_SELECT_ALL:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 77
+    .line 78
+    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->MOVE_CURSOR_START:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 79
+    .line 80
+    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->MOVE_CURSOR_END:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 81
+    .line 82
+    sget-object v7, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCROLL_BACKWARD:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 83
+    .line 84
+    sget-object v8, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCROLL_FORWARD:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 85
+    .line 86
+    filled-new-array/range {v1 .. v8}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 87
+    .line 88
+    .line 89
+    move-result-object v1
+
+    .line 90
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 91
+    .line 92
+    .line 93
+    sget-object v0, Lx3;->f:Lx3;
+
+    .line 94
+    .line 95
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->MARKET:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 96
+    .line 97
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SEARCH:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 98
+    .line 99
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->VOICE_ASSISTANT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 100
+    .line 101
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ASSISTANT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 102
+    .line 103
+    filled-new-array {v1, v2, v3, v4}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object v1
+
+    .line 107
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 108
+    .line 109
+    .line 110
+    sget-object v0, Lx3;->g:Lx3;
+
+    .line 111
+    .line 112
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOTE_CURSOR:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 113
+    .line 114
+    filled-new-array {v1}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 115
+    .line 116
+    .line 117
+    move-result-object v1
+
+    .line 118
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 119
+    .line 120
+    .line 121
+    sget-object v0, Lx3;->i:Lx3;
+
+    .line 122
+    .line 123
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS_5:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 124
+    .line 125
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS_10:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 126
+    .line 127
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS_30:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 128
+    .line 129
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 130
+    .line 131
+    filled-new-array {v1, v2, v3, v4}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 132
+    .line 133
+    .line 134
+    move-result-object v1
+
+    .line 135
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 136
+    .line 137
+    .line 138
+    sget-object v0, Lx3;->h:Lx3;
+
+    .line 139
+    .line 140
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->KILL_FOREGROUND_APP:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 141
+    .line 142
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_CURRENT_FROM_RECENTS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 143
+    .line 144
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_ALL_FROM_RECENTS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 145
+    .line 146
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->KILL_FOREGROUND_APP_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 147
+    .line 148
+    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_CURRENT_FROM_RECENTS_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 149
+    .line 150
+    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_ALL_FROM_RECENTS_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 151
+    .line 152
+    filled-new-array/range {v1 .. v6}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 153
+    .line 154
+    .line 155
+    move-result-object v1
+
+    .line 156
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 157
+    .line 158
+    .line 159
+    sget-object v0, Lx3;->k:Lx3;
+
+    .line 160
+    .line 161
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_BRIGHTNESS_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 162
+    .line 163
+    filled-new-array {v1}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 164
+    .line 165
+    .line 166
+    move-result-object v1
+
+    .line 167
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 168
+    .line 169
+    .line 170
+    sget-object v0, Lx3;->l:Lx3;
+
+    .line 171
+    .line 172
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_0:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 173
+    .line 174
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_90:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 175
+    .line 176
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_180:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 177
+    .line 178
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_270:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 179
+    .line 180
+    filled-new-array {v1, v2, v3, v4}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 181
+    .line 182
+    .line 183
+    move-result-object v1
+
+    .line 184
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 185
+    .line 186
+    .line 187
+    sget-object v0, Lx3;->n:Lx3;
+
+    .line 188
+    .line 189
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_SYSTEM_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 190
+    .line 191
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_MEDIA_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 192
+    .line 193
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_ALARM_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 194
+    .line 195
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_RINGTONE_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 196
+    .line 197
+    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_NOTIFICATION_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 198
+    .line 199
+    filled-new-array {v1, v2, v3, v4, v5}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 200
+    .line 201
+    .line 202
+    move-result-object v1
+
+    .line 203
+    invoke-static {v0, v1}, Ly3;->xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+
+    .line 204
+    .line 205
+    .line 206
     return-void
 .end method
 
-.method public final rqym()Lrn1;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final setActionProvider(Landroid/view/ActionProvider;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final setActionView(I)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 7
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    throw p0
-.end method
-
-.method public final setActionView(Landroid/view/View;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final setAlphabeticShortcut(C)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 14
-    invoke-static {p1}, Ljava/lang/Character;->toLowerCase(C)C
-
-    move-result p1
-
-    iput-char p1, p0, Ly3;->cjea:C
-
-    return-object p0
-.end method
-
-.method public final setAlphabeticShortcut(CI)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    invoke-static {p1}, Ljava/lang/Character;->toLowerCase(C)C
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p1
-
-    .line 5
-    iput-char p1, p0, Ly3;->cjea:C
-
-    .line 6
-    .line 7
-    invoke-static {p2}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p1
-
-    .line 11
-    iput p1, p0, Ly3;->mpow:I
-
-    .line 12
-    .line 13
-    return-object p0
-.end method
-
-.method public final setCheckable(Z)Landroid/view/MenuItem;
+.method public static rqym(Leu/toneiv/ubktouch/action/model/MenuActionNative;)Lx3;
     .locals 1
 
     .line 1
-    iget v0, p0, Ly3;->i:I
+    sget-object v0, Ly3;->xwzp:Ljava/util/EnumMap;
 
     .line 2
     .line 3
-    and-int/lit8 v0, v0, -0x2
-
-    .line 4
-    .line 5
-    or-int/2addr p1, v0
-
-    .line 6
-    iput p1, p0, Ly3;->i:I
-
-    .line 7
-    .line 8
-    return-object p0
-.end method
-
-.method public final setChecked(Z)Landroid/view/MenuItem;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Ly3;->i:I
-
-    .line 2
-    .line 3
-    and-int/lit8 v0, v0, -0x3
-
-    .line 4
-    .line 5
-    if-eqz p1, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p1, 0x2
-
-    .line 8
-    goto :goto_0
-
-    .line 9
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 10
-    :goto_0
-    or-int/2addr p1, v0
-
-    .line 11
-    iput p1, p0, Ly3;->i:I
-
-    .line 12
-    .line 13
-    return-object p0
-.end method
-
-.method public final setContentDescription(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 4
-    iput-object p1, p0, Ly3;->c:Ljava/lang/CharSequence;
-
-    return-object p0
-.end method
-
-.method public final setContentDescription(Ljava/lang/CharSequence;)Lp03;
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Ly3;->c:Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final setEnabled(Z)Landroid/view/MenuItem;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Ly3;->i:I
-
-    .line 2
-    .line 3
-    and-int/lit8 v0, v0, -0x11
-
-    .line 4
-    .line 5
-    if-eqz p1, :cond_0
-
-    .line 6
-    .line 7
-    const/16 p1, 0x10
-
-    .line 8
-    .line 9
-    goto :goto_0
-
-    .line 10
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 11
-    :goto_0
-    or-int/2addr p1, v0
-
-    .line 12
-    iput p1, p0, Ly3;->i:I
-
-    .line 13
-    .line 14
-    return-object p0
-.end method
-
-.method public final setIcon(I)Landroid/view/MenuItem;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Ly3;->b:Landroid/content/Context;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    iput-object p1, p0, Ly3;->a:Landroid/graphics/drawable/Drawable;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Ly3;->nvkl()V
-
-    .line 10
-    .line 11
-    .line 12
-    return-object p0
-.end method
-
-.method public final setIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 13
-    iput-object p1, p0, Ly3;->a:Landroid/graphics/drawable/Drawable;
-
-    .line 14
-    invoke-virtual {p0}, Ly3;->nvkl()V
-
-    return-object p0
-.end method
-
-.method public final setIconTintList(Landroid/content/res/ColorStateList;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Ly3;->e:Landroid/content/res/ColorStateList;
-
-    .line 2
-    .line 3
-    const/4 p1, 0x1
-
-    .line 4
-    iput-boolean p1, p0, Ly3;->g:Z
-
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Ly3;->nvkl()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public final setIconTintMode(Landroid/graphics/PorterDuff$Mode;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Ly3;->f:Landroid/graphics/PorterDuff$Mode;
-
-    .line 2
-    .line 3
-    const/4 p1, 0x1
-
-    .line 4
-    iput-boolean p1, p0, Ly3;->h:Z
-
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Ly3;->nvkl()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public final setIntent(Landroid/content/Intent;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Ly3;->nvkl:Landroid/content/Intent;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final setNumericShortcut(C)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 10
-    iput-char p1, p0, Ly3;->tfhs:C
-
-    return-object p0
-.end method
-
-.method public final setNumericShortcut(CI)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    iput-char p1, p0, Ly3;->tfhs:C
-
-    .line 2
-    .line 3
-    invoke-static {p2}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    iput p1, p0, Ly3;->bgdu:I
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public final setOnActionExpandListener(Landroid/view/MenuItem$OnActionExpandListener;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final setOnMenuItemClickListener(Landroid/view/MenuItem$OnMenuItemClickListener;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    return-object p0
-.end method
-
-.method public final setShortcut(CC)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 22
-    iput-char p1, p0, Ly3;->tfhs:C
-
-    .line 23
-    invoke-static {p2}, Ljava/lang/Character;->toLowerCase(C)C
-
-    move-result p1
-
-    iput-char p1, p0, Ly3;->cjea:C
-
-    return-object p0
-.end method
-
-.method public final setShortcut(CCII)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    iput-char p1, p0, Ly3;->tfhs:C
-
-    .line 2
-    .line 3
-    invoke-static {p3}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    iput p1, p0, Ly3;->bgdu:I
-
-    .line 8
-    .line 9
-    invoke-static {p2}, Ljava/lang/Character;->toLowerCase(C)C
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p1
-
-    .line 13
-    iput-char p1, p0, Ly3;->cjea:C
-
-    .line 14
-    .line 15
-    invoke-static {p4}, Landroid/view/KeyEvent;->normalizeMetaState(I)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    iput p1, p0, Ly3;->mpow:I
-
-    .line 20
-    .line 21
-    return-object p0
-.end method
-
-.method public final setShowAsAction(I)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final setShowAsActionFlags(I)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    return-object p0
-.end method
-
-.method public final setTitle(I)Landroid/view/MenuItem;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Ly3;->b:Landroid/content/Context;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0, p0}, Ljava/util/EnumMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -965,107 +430,139 @@
     move-result-object v0
 
     .line 7
-    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    check-cast v0, Lx3;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p1
+    if-eqz v0, :cond_0
 
+    .line 10
     .line 11
-    iput-object p1, p0, Ly3;->xwzp:Ljava/lang/CharSequence;
+    return-object v0
 
     .line 12
+    :cond_0
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionNative;->getType()I
+
     .line 13
-    return-object p0
-.end method
-
-.method public final setTitle(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
-    .locals 0
-
     .line 14
-    iput-object p1, p0, Ly3;->xwzp:Ljava/lang/CharSequence;
+    .line 15
+    move-result p0
 
+    .line 16
+    if-eqz p0, :cond_5
+
+    .line 17
+    .line 18
+    const/4 v0, 0x1
+
+    .line 19
+    if-eq p0, v0, :cond_4
+
+    .line 20
+    .line 21
+    const/4 v0, 0x2
+
+    .line 22
+    if-eq p0, v0, :cond_3
+
+    .line 23
+    .line 24
+    const/4 v0, 0x3
+
+    .line 25
+    if-eq p0, v0, :cond_2
+
+    .line 26
+    .line 27
+    const/4 v0, 0x4
+
+    .line 28
+    if-eq p0, v0, :cond_1
+
+    .line 29
+    .line 30
+    const/4 p0, 0x0
+
+    .line 31
+    return-object p0
+
+    .line 32
+    :cond_1
+    sget-object p0, Lx3;->g:Lx3;
+
+    .line 33
+    .line 34
+    return-object p0
+
+    .line 35
+    :cond_2
+    sget-object p0, Lx3;->m:Lx3;
+
+    .line 36
+    .line 37
+    return-object p0
+
+    .line 38
+    :cond_3
+    sget-object p0, Lx3;->j:Lx3;
+
+    .line 39
+    .line 40
+    return-object p0
+
+    .line 41
+    :cond_4
+    sget-object p0, Lx3;->d:Lx3;
+
+    .line 42
+    .line 43
+    return-object p0
+
+    .line 44
+    :cond_5
+    sget-object p0, Lx3;->q:Lx3;
+
+    .line 45
+    .line 46
     return-object p0
 .end method
 
-.method public final setTitleCondensed(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
-    .locals 0
+.method public static varargs xwzp(Lx3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+    .locals 4
 
     .line 1
-    iput-object p1, p0, Ly3;->rqym:Ljava/lang/CharSequence;
+    array-length v0, p1
 
     .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final setTooltipText(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 4
-    iput-object p1, p0, Ly3;->d:Ljava/lang/CharSequence;
-
-    return-object p0
-.end method
-
-.method public final setTooltipText(Ljava/lang/CharSequence;)Lp03;
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Ly3;->d:Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final setVisible(Z)Landroid/view/MenuItem;
-    .locals 2
-
-    .line 1
-    iget v0, p0, Ly3;->i:I
-
-    .line 2
-    .line 3
-    const/16 v1, 0x8
-
-    .line 4
-    .line 5
-    and-int/2addr v0, v1
-
-    .line 6
-    if-eqz p1, :cond_0
-
-    .line 7
-    .line 8
     const/4 v1, 0x0
 
-    .line 9
-    :cond_0
-    or-int p1, v0, v1
-
-    .line 10
-    .line 11
-    iput p1, p0, Ly3;->i:I
-
-    .line 12
-    .line 13
-    return-object p0
-.end method
-
-.method public final xwzp(Lrn1;)Lp03;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+    :goto_0
+    if-ge v1, v0, :cond_0
 
     .line 4
     .line 5
+    aget-object v2, p1, v1
+
     .line 6
-    throw p0
+    .line 7
+    sget-object v3, Ly3;->xwzp:Ljava/util/EnumMap;
+
+    .line 8
+    .line 9
+    invoke-virtual {v3, v2, p0}, Ljava/util/EnumMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    add-int/lit8 v1, v1, 0x1
+
+    .line 13
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    return-void
 .end method

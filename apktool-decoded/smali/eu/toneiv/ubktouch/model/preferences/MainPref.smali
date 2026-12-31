@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/model/preferences/MainPref;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -31,6 +31,18 @@
             "Ljava/util/HashSet<",
             "Ljava/lang/String;",
             ">;"
+        }
+    .end annotation
+.end field
+
+.field private volatile hiddenTriggers:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/util/Set<",
+            "Ljava/lang/Integer;",
+            ">;>;"
         }
     .end annotation
 .end field
@@ -203,7 +215,7 @@
 
     .line 12
     .line 13
-    invoke-static {p1}, Lr62;->y(Leu/toneiv/preference/AppSettings;)I
+    invoke-static {p1}, Lo72;->y(Leu/toneiv/preference/AppSettings;)I
 
     .line 14
     .line 15
@@ -231,7 +243,7 @@
 
     .line 25
     .line 26
-    invoke-static {p1}, Lr62;->C(Leu/toneiv/preference/AppSettings;)Ljava/lang/String;
+    invoke-static {p1}, Lo72;->C(Leu/toneiv/preference/AppSettings;)Ljava/lang/String;
 
     .line 27
     .line 28
@@ -251,7 +263,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1}, Lr62;->r(Leu/toneiv/preference/AppSettings;)Z
+    invoke-static {p1}, Lo72;->r(Leu/toneiv/preference/AppSettings;)Z
 
     .line 36
     .line 37
@@ -296,7 +308,7 @@
     .line 55
     .line 56
     .line 57
-    invoke-static {p0, p1}, Lqj1;->bgdu(Ljava/lang/String;Ljava/lang/Long;)Ljava/lang/Long;
+    invoke-static {p0, p1}, Lpk1;->bgdu(Ljava/lang/String;Ljava/lang/Long;)Ljava/lang/Long;
 
     .line 58
     .line 59
@@ -341,7 +353,7 @@
     move-result p1
 
     .line 79
-    invoke-static {p0, p1}, Lr62;->v(Ljava/lang/String;F)F
+    invoke-static {p0, p1}, Lo72;->v(Ljava/lang/String;F)F
 
     .line 80
     .line 81
@@ -430,7 +442,7 @@
 
     .line 13
     .line 14
-    invoke-static {v2, v1}, Lr62;->D(Ljava/lang/String;Ljava/util/HashSet;)Ljava/util/Set;
+    invoke-static {v2, v1}, Lo72;->D(Ljava/lang/String;Ljava/util/HashSet;)Ljava/util/Set;
 
     .line 15
     .line 16
@@ -447,7 +459,7 @@
 
     .line 22
     .line 23
-    sget-object v1, Lqk;->xwzp:Ljava/util/Map;
+    sget-object v1, Ltk;->xwzp:Ljava/util/Map;
 
     .line 24
     .line 25
@@ -567,7 +579,7 @@
 
     .line 13
     .line 14
-    invoke-static {v2, v1}, Lr62;->D(Ljava/lang/String;Ljava/util/HashSet;)Ljava/util/Set;
+    invoke-static {v2, v1}, Lo72;->D(Ljava/lang/String;Ljava/util/HashSet;)Ljava/util/Set;
 
     .line 15
     .line 16
@@ -589,6 +601,27 @@
 
     .line 24
     .line 25
+    return-object p0
+.end method
+
+.method public getHiddenTriggers(Ljava/lang/String;)Ljava/util/Set;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            ")",
+            "Ljava/util/Set<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
+
+    .line 2
+    .line 3
     return-object p0
 .end method
 
@@ -648,7 +681,7 @@
 
     .line 13
     .line 14
-    invoke-static {v2, v1}, Lr62;->D(Ljava/lang/String;Ljava/util/HashSet;)Ljava/util/Set;
+    invoke-static {v2, v1}, Lo72;->D(Ljava/lang/String;Ljava/util/HashSet;)Ljava/util/Set;
 
     .line 15
     .line 16
@@ -839,6 +872,10 @@
 
     .line 3
     .line 4
+    iput-object v0, p0, Leu/toneiv/ubktouch/model/preferences/MainPref;->hiddenTriggers:Ljava/util/Map;
+
+    .line 5
+    .line 6
     return-void
 .end method
 

@@ -1,60 +1,159 @@
-.class public Llw0;
-.super Landroidx/fragment/app/e;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Llw0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+
+# instance fields
+.field public final synthetic xwzp:Lnw0;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public constructor <init>(Lnw0;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroidx/fragment/app/e;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
+    iput-object p1, p0, Llw0;->xwzp:Lnw0;
+
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
-    .locals 1
+.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
+    .locals 0
 
     .line 1
-    sget p0, Ljw0;->e:I
+    iget-object p0, p0, Llw0;->xwzp:Lnw0;
 
     .line 2
     .line 3
-    sget-object p0, Ls70;->xwzp:Landroidx/databinding/DataBinderMapperImpl;
+    if-eqz p2, :cond_0
 
     .line 4
     .line 5
-    const/4 p0, 0x0
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
 
     .line 6
-    sget p3, Lmb2;->fragment_tuto7_record_action_wait_dialog:I
-
     .line 7
     .line 8
-    const/4 v0, 0x0
+    move-result-object p1
 
     .line 9
-    invoke-static {p1, p3, p2, v0, p0}, Lef3;->bgdu(Landroid/view/LayoutInflater;ILandroid/view/ViewGroup;ZLjava/lang/Object;)Lef3;
+    const/4 p2, 0x1
 
     .line 10
+    invoke-static {p1, p2}, Ljk;->nvkl(Landroid/content/Context;I)V
+
     .line 11
     .line 12
-    move-result-object p0
-
     .line 13
-    check-cast p0, Ljw0;
+    iget-object p1, p0, Lnw0;->cjea:Low0;
 
     .line 14
     .line 15
-    iget-object p0, p0, Lef3;->nvkl:Landroid/view/View;
+    iget-object p1, p1, Low0;->f:Lcom/google/android/material/switchmaterial/SwitchMaterial;
 
     .line 16
     .line 17
-    return-object p0
+    const/4 p2, 0x0
+
+    .line 18
+    invoke-virtual {p1, p2}, Landroidx/appcompat/widget/SwitchCompat;->setChecked(Z)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object p0, p0, Lnw0;->cjea:Low0;
+
+    .line 22
+    .line 23
+    iget-object p0, p0, Low0;->g:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, p2}, Landroidx/appcompat/widget/SwitchCompat;->setChecked(Z)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+
+    .line 29
+    :cond_0
+    iget-object p1, p0, Lnw0;->cjea:Low0;
+
+    .line 30
+    .line 31
+    iget-object p1, p1, Low0;->f:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p1
+
+    .line 37
+    if-eqz p1, :cond_1
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :cond_1
+    iget-object p1, p0, Lnw0;->cjea:Low0;
+
+    .line 41
+    .line 42
+    iget-object p1, p1, Low0;->g:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+
+    .line 43
+    .line 44
+    invoke-virtual {p1}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result p1
+
+    .line 48
+    if-eqz p1, :cond_2
+
+    .line 49
+    .line 50
+    :goto_0
+    return-void
+
+    .line 51
+    :cond_2
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p0
+
+    .line 55
+    const/4 p1, -0x1
+
+    .line 56
+    invoke-static {p0, p1}, Ljk;->nvkl(Landroid/content/Context;I)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
 .end method

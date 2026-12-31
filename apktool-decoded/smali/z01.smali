@@ -1,505 +1,499 @@
-.class public final Lz01;
+.class public final synthetic Lz01;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/lang/reflect/ParameterizedType;
+.implements Ljava/util/function/Function;
 
 
 # instance fields
-.field public final a:[Ljava/lang/reflect/Type;
+.field public final synthetic nvkl:Ljava/lang/Object;
 
-.field public final cjea:Ljava/lang/reflect/Type;
+.field public final synthetic rqym:Ljava/lang/Object;
 
-.field public final mpow:Ljava/lang/reflect/Type;
+.field public final synthetic tfhs:Ljava/lang/Object;
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method public varargs constructor <init>(Ljava/lang/reflect/Type;Ljava/lang/Class;[Ljava/lang/reflect/Type;)V
-    .locals 2
+.method public synthetic constructor <init>(Lba3;Lpo1;Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x1
 
     .line 2
+    iput v0, p0, Lz01;->xwzp:I
+
     .line 3
     .line 4
-    invoke-static {p2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
     .line 7
-    const/4 v0, 0x0
+    iput-object p1, p0, Lz01;->nvkl:Ljava/lang/Object;
 
     .line 8
-    if-nez p1, :cond_1
-
     .line 9
-    .line 10
-    invoke-virtual {p2}, Ljava/lang/Class;->getModifiers()I
+    iput-object p2, p0, Lz01;->tfhs:Ljava/lang/Object;
 
+    .line 10
     .line 11
+    iput-object p3, p0, Lz01;->rqym:Ljava/lang/Object;
+
     .line 12
     .line 13
-    move-result v1
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Object;Leu/toneiv/ubktouch/action/model/MenuAction;Ljava/lang/Object;I)V
+    .locals 0
 
     .line 14
-    invoke-static {v1}, Ljava/lang/reflect/Modifier;->isStatic(I)Z
+    iput p4, p0, Lz01;->xwzp:I
 
-    .line 15
-    .line 16
-    .line 17
-    move-result v1
+    iput-object p1, p0, Lz01;->rqym:Ljava/lang/Object;
 
-    .line 18
-    if-nez v1, :cond_1
+    iput-object p2, p0, Lz01;->nvkl:Ljava/lang/Object;
 
-    .line 19
-    .line 20
-    invoke-virtual {p2}, Ljava/lang/Class;->getDeclaringClass()Ljava/lang/Class;
+    iput-object p3, p0, Lz01;->tfhs:Ljava/lang/Object;
 
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 24
-    if-nez v1, :cond_0
-
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    const-string p0, "Must specify owner type for "
-
-    .line 28
-    .line 29
-    invoke-static {p2, p0}, Ls30;->p(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 30
-    .line 31
-    .line 32
-    throw v0
-
-    .line 33
-    :cond_1
-    :goto_0
-    if-nez p1, :cond_2
-
-    .line 34
-    .line 35
-    goto :goto_1
-
-    .line 36
-    :cond_2
-    invoke-static {p1}, Lqc3;->cjea(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object v0
-
-    .line 40
-    :goto_1
-    iput-object v0, p0, Lz01;->cjea:Ljava/lang/reflect/Type;
-
-    .line 41
-    .line 42
-    invoke-static {p2}, Lqc3;->cjea(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object p1
-
-    .line 46
-    iput-object p1, p0, Lz01;->mpow:Ljava/lang/reflect/Type;
-
-    .line 47
-    .line 48
-    invoke-virtual {p3}, [Ljava/lang/reflect/Type;->clone()Ljava/lang/Object;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object p1
-
-    .line 52
-    check-cast p1, [Ljava/lang/reflect/Type;
-
-    .line 53
-    .line 54
-    iput-object p1, p0, Lz01;->a:[Ljava/lang/reflect/Type;
-
-    .line 55
-    .line 56
-    array-length p1, p1
-
-    .line 57
-    const/4 p2, 0x0
-
-    .line 58
-    :goto_2
-    if-ge p2, p1, :cond_3
-
-    .line 59
-    .line 60
-    iget-object p3, p0, Lz01;->a:[Ljava/lang/reflect/Type;
-
-    .line 61
-    .line 62
-    aget-object p3, p3, p2
-
-    .line 63
-    .line 64
-    invoke-static {p3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 65
-    .line 66
-    .line 67
-    iget-object p3, p0, Lz01;->a:[Ljava/lang/reflect/Type;
-
-    .line 68
-    .line 69
-    aget-object p3, p3, p2
-
-    .line 70
-    .line 71
-    invoke-static {p3}, Lqc3;->c(Ljava/lang/reflect/Type;)V
-
-    .line 72
-    .line 73
-    .line 74
-    iget-object p3, p0, Lz01;->a:[Ljava/lang/reflect/Type;
-
-    .line 75
-    .line 76
-    aget-object v0, p3, p2
-
-    .line 77
-    .line 78
-    invoke-static {v0}, Lqc3;->cjea(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
-
-    .line 79
-    .line 80
-    .line 81
-    move-result-object v0
-
-    .line 82
-    aput-object v0, p3, p2
-
-    .line 83
-    .line 84
-    add-int/lit8 p2, p2, 0x1
-
-    .line 85
-    .line 86
-    goto :goto_2
-
-    .line 87
-    :cond_3
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    instance-of v0, p1, Ljava/lang/reflect/ParameterizedType;
+    iget v0, p0, Lz01;->xwzp:I
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    iget-object v1, p0, Lz01;->tfhs:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast p1, Ljava/lang/reflect/ParameterizedType;
+    iget-object v2, p0, Lz01;->nvkl:Ljava/lang/Object;
 
     .line 6
     .line 7
-    invoke-static {p0, p1}, Lqc3;->j(Ljava/lang/reflect/Type;Ljava/lang/reflect/Type;)Z
+    iget-object p0, p0, Lz01;->rqym:Ljava/lang/Object;
 
     .line 8
     .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    if-eqz p0, :cond_0
-
-    .line 12
-    .line 13
-    const/4 p0, 0x1
-
-    .line 14
-    return p0
-
-    .line 15
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 16
-    return p0
-.end method
-
-.method public final getActualTypeArguments()[Ljava/lang/reflect/Type;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lz01;->a:[Ljava/lang/reflect/Type;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, [Ljava/lang/reflect/Type;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, [Ljava/lang/reflect/Type;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public final getOwnerType()Ljava/lang/reflect/Type;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lz01;->cjea:Ljava/lang/reflect/Type;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getRawType()Ljava/lang/reflect/Type;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lz01;->mpow:Ljava/lang/reflect/Type;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lz01;->a:[Ljava/lang/reflect/Type;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    iget-object v1, p0, Lz01;->mpow:Ljava/lang/reflect/Type;
-
-    .line 8
-    .line 9
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
     .line 12
-    move-result v1
+    check-cast p0, Lba3;
 
     .line 13
-    xor-int/2addr v0, v1
-
     .line 14
-    iget-object p0, p0, Lz01;->cjea:Ljava/lang/reflect/Type;
+    check-cast v2, Leu/toneiv/ubktouch/action/model/MenuAction;
 
     .line 15
     .line 16
-    if-eqz p0, :cond_0
+    check-cast v1, [Lpo1;
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    check-cast p1, Lpo1;
 
     .line 19
     .line 20
-    .line 21
-    move-result p0
+    iget-object v0, p0, Lca3;->rqym:Landroid/content/Context;
 
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 24
-    :goto_0
-    xor-int/2addr p0, v0
-
-    .line 25
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lz01;->a:[Ljava/lang/reflect/Type;
-
-    .line 2
-    .line 3
-    array-length v1, v0
-
-    .line 4
-    iget-object p0, p0, Lz01;->mpow:Ljava/lang/reflect/Type;
-
-    .line 5
-    .line 6
-    if-nez v1, :cond_0
-
-    .line 7
-    .line 8
-    invoke-static {p0}, Lqc3;->M(Ljava/lang/reflect/Type;)Ljava/lang/String;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    return-object p0
-
-    .line 13
-    :cond_0
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 14
-    .line 15
-    add-int/lit8 v3, v1, 0x1
-
-    .line 16
-    .line 17
-    mul-int/lit8 v3, v3, 0x1e
-
-    .line 18
-    .line 19
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    .line 20
     .line 21
     .line 22
-    invoke-static {p0}, Lqc3;->M(Ljava/lang/reflect/Type;)Ljava/lang/String;
+    const/4 v3, -0x1
 
     .line 23
+    iget-object p0, p0, Lca3;->a:Leu/toneiv/ubktouch/model/preferences/AllPref;
+
     .line 24
     .line 25
-    move-result-object p0
+    const/4 v4, 0x0
 
     .line 26
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-interface {v2, v0, v4, v3, p0}, Leu/toneiv/ubktouch/action/model/MenuAction;->getPieItemCompletable(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;)Ljava/util/concurrent/CompletableFuture;
 
     .line 27
     .line 28
     .line 29
-    const-string p0, "<"
-
-    .line 30
-    .line 31
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 32
-    .line 33
-    .line 34
-    const/4 p0, 0x0
-
-    .line 35
-    aget-object p0, v0, p0
-
-    .line 36
-    .line 37
-    invoke-static {p0}, Lqc3;->M(Ljava/lang/reflect/Type;)Ljava/lang/String;
-
-    .line 38
-    .line 39
-    .line 40
     move-result-object p0
 
+    .line 30
+    new-instance v0, Lnl0;
+
+    .line 31
+    .line 32
+    const/4 v2, 0x2
+
+    .line 33
+    invoke-direct {v0, p1, v2, v1}, Lnl0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {p0, v0}, Ljava/util/concurrent/CompletableFuture;->thenAccept(Ljava/util/function/Consumer;)Ljava/util/concurrent/CompletableFuture;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p0
+
+    .line 40
+    return-object p0
+
     .line 41
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :pswitch_0
+    check-cast v2, Lba3;
 
     .line 42
     .line 43
-    .line 44
-    const/4 p0, 0x1
+    check-cast v1, Lpo1;
 
+    .line 44
     .line 45
-    :goto_0
-    if-ge p0, v1, :cond_1
+    check-cast p0, Ljava/lang/String;
 
     .line 46
     .line 47
-    const-string v3, ", "
+    check-cast p1, Lpo1;
 
     .line 48
     .line 49
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object p1, v1, Lpo1;->j:Lpo1;
 
     .line 50
     .line 51
+    iget-object p1, v2, Lba3;->o:Laa3;
+
     .line 52
-    aget-object v3, v0, p0
-
     .line 53
-    .line 54
-    invoke-static {v3}, Lqc3;->M(Ljava/lang/reflect/Type;)Ljava/lang/String;
+    invoke-virtual {p1, p0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 54
     .line 55
     .line 56
+    return-object v1
+
     .line 57
-    move-result-object v3
+    :pswitch_1
+    check-cast p0, Ljava/lang/String;
 
     .line 58
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 59
+    check-cast v2, Leu/toneiv/ubktouch/action/model/MenuAction;
+
     .line 60
     .line 61
-    add-int/lit8 p0, p0, 0x1
+    check-cast v1, Landroid/content/Context;
 
     .line 62
     .line 63
-    goto :goto_0
+    check-cast p1, Landroid/graphics/drawable/Drawable;
 
     .line 64
-    :cond_1
-    const-string p0, ">"
-
     .line 65
-    .line 66
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v0, "GraphicUtil"
 
+    .line 66
     .line 67
+    if-eqz p1, :cond_0
+
     .line 68
     .line 69
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 70
     .line 71
     .line 72
-    move-result-object p0
+    move-result-object v0
 
     .line 73
+    const-string v1, "getIconFromActionCompletable %s NOT NULL"
+
+    .line 74
+    .line 75
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p0
+
+    .line 79
+    invoke-virtual {v0, v1, p0}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 80
+    .line 81
+    .line 82
+    new-instance p0, Landroid/util/Pair;
+
+    .line 83
+    .line 84
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 85
+    .line 86
+    invoke-direct {p0, p1, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 87
+    .line 88
+    .line 89
+    goto/16 :goto_1
+
+    .line 90
+    .line 91
+    :cond_0
+    instance-of p1, v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 92
+    .line 93
+    if-eqz p1, :cond_1
+
+    .line 94
+    .line 95
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p1
+
+    .line 99
+    invoke-interface {v2}, Leu/toneiv/ubktouch/action/model/MenuAction;->getIcon()I
+
+    .line 100
+    .line 101
+    .line 102
+    move-result v0
+
+    .line 103
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object v0
+
+    .line 107
+    filled-new-array {p0, v0}, [Ljava/lang/Object;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object p0
+
+    .line 111
+    const-string v0, "getIconFromActionCompletable %s MenuActionNative %s"
+
+    .line 112
+    .line 113
+    invoke-virtual {p1, v0, p0}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-interface {v2}, Leu/toneiv/ubktouch/action/model/MenuAction;->getIcon()I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result p0
+
+    .line 120
+    new-instance p1, Ly01;
+
+    .line 121
+    .line 122
+    const/4 v0, 0x1
+
+    .line 123
+    invoke-direct {p1, v1, v2, v0}, Ly01;-><init>(Landroid/content/Context;Leu/toneiv/ubktouch/action/model/MenuAction;I)V
+
+    .line 124
+    .line 125
+    .line 126
+    invoke-static {p0, p1}, Lsi2;->nvkl(ILri2;)Landroid/graphics/drawable/Drawable;
+
+    .line 127
+    .line 128
+    .line 129
+    move-result-object p0
+
+    .line 130
+    new-instance p1, Landroid/util/Pair;
+
+    .line 131
+    .line 132
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 133
+    .line 134
+    invoke-direct {p1, p0, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 135
+    .line 136
+    .line 137
+    :goto_0
+    move-object p0, p1
+
+    .line 138
+    goto :goto_1
+
+    .line 139
+    :cond_1
+    instance-of p1, v2, Leu/toneiv/ubktouch/action/model/MenuActionApp;
+
+    .line 140
+    .line 141
+    if-eqz p1, :cond_2
+
+    .line 142
+    .line 143
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object p1
+
+    .line 147
+    check-cast v2, Leu/toneiv/ubktouch/action/model/MenuActionApp;
+
+    .line 148
+    .line 149
+    iget-object v0, v2, Leu/toneiv/ubktouch/action/model/MenuActionApp;->mIcon:Landroid/graphics/drawable/Drawable;
+
+    .line 150
+    .line 151
+    filled-new-array {p0, v0}, [Ljava/lang/Object;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object p0
+
+    .line 155
+    const-string v0, "getIconFromActionCompletable %s MenuActionApp %s"
+
+    .line 156
+    .line 157
+    invoke-virtual {p1, v0, p0}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 158
+    .line 159
+    .line 160
+    new-instance p0, Landroid/util/Pair;
+
+    .line 161
+    .line 162
+    iget-object p1, v2, Leu/toneiv/ubktouch/action/model/MenuActionApp;->mIcon:Landroid/graphics/drawable/Drawable;
+
+    .line 163
+    .line 164
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 165
+    .line 166
+    invoke-direct {p0, p1, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 167
+    .line 168
+    .line 169
+    goto :goto_1
+
+    .line 170
+    :cond_2
+    instance-of p0, v2, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
+
+    .line 171
+    .line 172
+    if-eqz p0, :cond_3
+
+    .line 173
+    .line 174
+    new-instance p0, Landroid/util/Pair;
+
+    .line 175
+    .line 176
+    check-cast v2, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
+
+    .line 177
+    .line 178
+    iget-object p1, v2, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->mIcon:Landroid/graphics/drawable/Drawable;
+
+    .line 179
+    .line 180
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 181
+    .line 182
+    invoke-direct {p0, p1, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 183
+    .line 184
+    .line 185
+    goto :goto_1
+
+    .line 186
+    :cond_3
+    sget p0, Lza2;->ic_broken_image_24dp:I
+
+    .line 187
+    .line 188
+    new-instance p1, Lw01;
+
+    .line 189
+    .line 190
+    const/4 v0, 0x4
+
+    .line 191
+    invoke-direct {p1, v1, v0}, Lw01;-><init>(Landroid/content/Context;I)V
+
+    .line 192
+    .line 193
+    .line 194
+    invoke-static {p0, p1}, Lsi2;->nvkl(ILri2;)Landroid/graphics/drawable/Drawable;
+
+    .line 195
+    .line 196
+    .line 197
+    move-result-object p0
+
+    .line 198
+    new-instance p1, Landroid/util/Pair;
+
+    .line 199
+    .line 200
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 201
+    .line 202
+    invoke-direct {p1, p0, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 203
+    .line 204
+    .line 205
+    goto :goto_0
+
+    .line 206
+    :goto_1
     return-object p0
+
+    .line 207
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

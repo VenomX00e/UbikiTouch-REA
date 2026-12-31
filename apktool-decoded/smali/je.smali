@@ -1,444 +1,128 @@
 .class public final Lje;
-.super Li50;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final k:Lh13;
-
-.field public static final l:Lhe;
+.super Ljava/lang/ThreadLocal;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final a:Landroid/view/Choreographer;
-
-.field public final b:Landroid/os/Handler;
-
-.field public final c:Ljava/lang/Object;
-
-.field public final d:Lkotlin/collections/ArrayDeque;
-
-.field public e:Ljava/util/ArrayList;
-
-.field public f:Ljava/util/ArrayList;
-
-.field public g:Z
-
-.field public h:Z
-
-.field public final i:Lie;
-
-.field public final j:Lme;
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lrc;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x5
-
-    .line 4
-    invoke-direct {v0, v1}, Lrc;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    new-instance v1, Lh13;
-
-    .line 8
-    .line 9
-    invoke-direct {v1, v0}, Lh13;-><init>(Lex0;)V
-
-    .line 10
-    .line 11
-    .line 12
-    sput-object v1, Lje;->k:Lh13;
-
-    .line 13
-    .line 14
-    new-instance v0, Lhe;
-
-    .line 15
-    .line 16
-    const/4 v1, 0x0
-
-    .line 17
-    invoke-direct {v0, v1}, Lhe;-><init>(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    sput-object v0, Lje;->l:Lhe;
-
-    .line 21
-    .line 22
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/view/Choreographer;Landroid/os/Handler;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Li50;-><init>()V
+    iput p1, p0, Lje;->xwzp:I
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lje;->a:Landroid/view/Choreographer;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lje;->b:Landroid/os/Handler;
-
-    .line 7
-    .line 8
-    new-instance p2, Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
-
-    .line 11
-    .line 12
-    .line 13
-    iput-object p2, p0, Lje;->c:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    new-instance p2, Lkotlin/collections/ArrayDeque;
-
-    .line 16
-    .line 17
-    invoke-direct {p2}, Lkotlin/collections/ArrayDeque;-><init>()V
-
-    .line 18
-    .line 19
-    .line 20
-    iput-object p2, p0, Lje;->d:Lkotlin/collections/ArrayDeque;
-
-    .line 21
-    .line 22
-    new-instance p2, Ljava/util/ArrayList;
-
-    .line 23
-    .line 24
-    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-object p2, p0, Lje;->e:Ljava/util/ArrayList;
-
-    .line 28
-    .line 29
-    new-instance p2, Ljava/util/ArrayList;
-
-    .line 30
-    .line 31
-    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
-
-    .line 32
-    .line 33
-    .line 34
-    iput-object p2, p0, Lje;->f:Ljava/util/ArrayList;
-
-    .line 35
-    .line 36
-    new-instance p2, Lie;
-
-    .line 37
-    .line 38
-    invoke-direct {p2, p0}, Lie;-><init>(Lje;)V
-
-    .line 39
-    .line 40
-    .line 41
-    iput-object p2, p0, Lje;->i:Lie;
-
-    .line 42
-    .line 43
-    new-instance p2, Lme;
-
-    .line 44
-    .line 45
-    invoke-direct {p2, p1, p0}, Lme;-><init>(Landroid/view/Choreographer;Lje;)V
-
-    .line 46
-    .line 47
-    .line 48
-    iput-object p2, p0, Lje;->j:Lme;
-
-    .line 49
-    .line 50
-    return-void
-.end method
-
-.method public static final g(Lje;)V
-    .locals 2
-
-    .line 1
-    :cond_0
-    iget-object v0, p0, Lje;->c:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
+    invoke-direct {p0}, Ljava/lang/ThreadLocal;-><init>()V
 
     .line 4
-    :try_start_0
-    iget-object v1, p0, Lje;->d:Lkotlin/collections/ArrayDeque;
-
     .line 5
     .line 6
-    invoke-virtual {v1}, Lkotlin/collections/ArrayDeque;->removeFirstOrNull()Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    check-cast v1, Ljava/lang/Runnable;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
-
-    .line 11
-    .line 12
-    monitor-exit v0
-
-    .line 13
-    :goto_0
-    if-eqz v1, :cond_1
-
-    .line 14
-    .line 15
-    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object v0, p0, Lje;->c:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    monitor-enter v0
-
-    .line 21
-    :try_start_1
-    iget-object v1, p0, Lje;->d:Lkotlin/collections/ArrayDeque;
-
-    .line 22
-    .line 23
-    invoke-virtual {v1}, Lkotlin/collections/ArrayDeque;->removeFirstOrNull()Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v1
-
-    .line 27
-    check-cast v1, Ljava/lang/Runnable;
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 28
-    .line 29
-    monitor-exit v0
-
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :catchall_0
-    move-exception p0
-
-    .line 32
-    monitor-exit v0
-
-    .line 33
-    throw p0
-
-    .line 34
-    :cond_1
-    iget-object v0, p0, Lje;->c:Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    monitor-enter v0
-
-    .line 37
-    :try_start_2
-    iget-object v1, p0, Lje;->d:Lkotlin/collections/ArrayDeque;
-
-    .line 38
-    .line 39
-    invoke-virtual {v1}, Lkotlin/collections/ArrayDeque;->isEmpty()Z
-
-    .line 40
-    .line 41
-    .line 42
-    move-result v1
-
-    .line 43
-    if-eqz v1, :cond_2
-
-    .line 44
-    .line 45
-    const/4 v1, 0x0
-
-    .line 46
-    iput-boolean v1, p0, Lje;->g:Z
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    .line 47
-    .line 48
-    goto :goto_1
-
-    .line 49
-    :catchall_1
-    move-exception p0
-
-    .line 50
-    goto :goto_2
-
-    .line 51
-    :cond_2
-    const/4 v1, 0x1
-
-    .line 52
-    :goto_1
-    monitor-exit v0
-
-    .line 53
-    if-nez v1, :cond_0
-
-    .line 54
-    .line 55
     return-void
-
-    .line 56
-    :goto_2
-    monitor-exit v0
-
-    .line 57
-    throw p0
-
-    .line 58
-    :catchall_2
-    move-exception p0
-
-    .line 59
-    monitor-exit v0
-
-    .line 60
-    throw p0
 .end method
 
 
 # virtual methods
-.method public final bgdu(Lg50;Ljava/lang/Runnable;)V
+.method public final initialValue()Ljava/lang/Object;
     .locals 2
 
     .line 1
-    iget-object p1, p0, Lje;->c:Ljava/lang/Object;
+    iget p0, p0, Lje;->xwzp:I
 
     .line 2
     .line 3
-    monitor-enter p1
+    packed-switch p0, :pswitch_data_0
 
     .line 4
-    :try_start_0
-    iget-object v0, p0, Lje;->d:Lkotlin/collections/ArrayDeque;
-
     .line 5
     .line 6
-    invoke-virtual {v0, p2}, Lkotlin/collections/ArrayDeque;->addLast(Ljava/lang/Object;)V
+    new-instance p0, Ljava/util/Random;
 
     .line 7
     .line 8
-    .line 9
-    iget-boolean p2, p0, Lje;->g:Z
+    invoke-direct {p0}, Ljava/util/Random;-><init>()V
 
+    .line 9
     .line 10
     .line 11
-    if-nez p2, :cond_0
+    return-object p0
 
     .line 12
-    .line 13
-    const/4 p2, 0x1
+    :pswitch_0
+    new-instance p0, Lle;
 
+    .line 13
     .line 14
-    iput-boolean p2, p0, Lje;->g:Z
+    invoke-static {}, Landroid/view/Choreographer;->getInstance()Landroid/view/Choreographer;
 
     .line 15
     .line 16
-    iget-object v0, p0, Lje;->b:Landroid/os/Handler;
-
     .line 17
+    move-result-object v0
+
     .line 18
-    iget-object v1, p0, Lje;->i:Lie;
+    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
     .line 21
+    move-result-object v1
+
     .line 22
+    if-eqz v1, :cond_0
+
     .line 23
-    iget-boolean v0, p0, Lje;->h:Z
-
     .line 24
-    .line 25
-    if-nez v0, :cond_0
+    invoke-static {v1}, Llm3;->u(Landroid/os/Looper;)Landroid/os/Handler;
 
+    .line 25
     .line 26
     .line 27
-    iput-boolean p2, p0, Lje;->h:Z
+    move-result-object v1
 
     .line 28
-    .line 29
-    iget-object p2, p0, Lje;->a:Landroid/view/Choreographer;
+    invoke-direct {p0, v0, v1}, Lle;-><init>(Landroid/view/Choreographer;Landroid/os/Handler;)V
 
+    .line 29
     .line 30
     .line 31
-    iget-object p0, p0, Lje;->i:Lie;
+    iget-object v0, p0, Lle;->j:Loe;
 
     .line 32
     .line 33
-    invoke-virtual {p2, p0}, Landroid/view/Choreographer;->postFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-static {p0, v0}, Lg80;->P(Lh50;Lj50;)Lj50;
 
     .line 34
     .line 35
     .line 36
-    goto :goto_0
+    move-result-object p0
 
     .line 37
-    :catchall_0
-    move-exception p0
+    goto :goto_0
 
     .line 38
-    goto :goto_1
+    :cond_0
+    const-string p0, "no Looper on this thread"
 
     .line 39
-    :cond_0
-    :goto_0
-    monitor-exit p1
-
     .line 40
-    return-void
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 41
-    :goto_1
-    monitor-exit p1
-
     .line 42
-    throw p0
+    .line 43
+    const/4 p0, 0x0
+
+    .line 44
+    :goto_0
+    return-object p0
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

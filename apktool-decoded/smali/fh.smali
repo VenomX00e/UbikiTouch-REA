@@ -1,6 +1,6 @@
 .class public final Lfh;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -30,98 +30,17 @@
 
 
 # virtual methods
-.method public final bgdu(Landroid/window/BackEvent;)F
+.method public final xwzp(IZ)I
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {p1, p2}, Landroid/view/SoundEffectConstants;->getConstantForFocusDirection(IZ)I
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Landroid/window/BackEvent;->getTouchY()F
-
-    .line 5
-    .line 6
-    .line 7
     move-result p0
 
-    .line 8
-    return p0
-.end method
-
-.method public final nvkl(Landroid/window/BackEvent;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/window/BackEvent;->getSwipeEdge()I
-
     .line 5
-    .line 6
-    .line 7
-    move-result p0
-
-    .line 8
     return p0
-.end method
-
-.method public final rqym(Landroid/window/BackEvent;)F
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/window/BackEvent;->getProgress()F
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p0
-
-    .line 8
-    return p0
-.end method
-
-.method public final tfhs(Landroid/window/BackEvent;)F
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/window/BackEvent;->getTouchX()F
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p0
-
-    .line 8
-    return p0
-.end method
-
-.method public final xwzp(FFFI)Landroid/window/BackEvent;
-    .locals 0
-
-    .line 1
-    new-instance p0, Landroid/window/BackEvent;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p1, p2, p3, p4}, Landroid/window/BackEvent;-><init>(FFFI)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object p0
 .end method

@@ -1,49 +1,37 @@
-.class public final synthetic Lni;
+.class public final Lni;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lja1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:Loi;
+.field public a:Lun1;
 
+.field public b:Lvh1;
 
-# direct methods
-.method public synthetic constructor <init>(Loi;)V
-    .locals 0
+.field public bgdu:Lmi;
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public c:Lr40;
 
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lni;->cjea:Loi;
+.field public cjea:Landroid/view/View;
 
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public d:Z
 
+.field public e:Z
 
-# virtual methods
-.method public final superDispatchKeyEvent(Landroid/view/KeyEvent;)Z
-    .locals 0
+.field public f:Z
 
-    .line 1
-    iget-object p0, p0, Lni;->cjea:Loi;
+.field public g:Z
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Loi;->bgdu(Landroid/view/KeyEvent;)Z
+.field public h:Z
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
+.field public i:Landroid/os/Bundle;
 
-    .line 7
-    return p0
-.end method
+.field public mpow:Landroid/view/View;
+
+.field public nvkl:I
+
+.field public rqym:I
+
+.field public tfhs:I
+
+.field public xwzp:I

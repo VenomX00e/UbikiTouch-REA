@@ -1,118 +1,244 @@
 .class public final Lwn3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+.super Lcom/google/android/play/core/review/ReviewInfo;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final rqym:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public final cjea:Landroid/app/PendingIntent;
 
-.field public final xwzp:Ljava/util/concurrent/ThreadFactory;
+.field public final mpow:Z
 
 
 # direct methods
-.method public constructor <init>(Lqq;)V
-    .locals 1
+.method public constructor <init>(Landroid/app/PendingIntent;Z)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/play/core/review/ReviewInfo;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Ljava/util/concurrent/Executors;->defaultThreadFactory()Ljava/util/concurrent/ThreadFactory;
+    if-eqz p1, :cond_0
 
     .line 5
     .line 6
-    .line 7
-    move-result-object p1
+    iput-object p1, p0, Lwn3;->cjea:Landroid/app/PendingIntent;
 
+    .line 7
     .line 8
-    iput-object p1, p0, Lwn3;->xwzp:Ljava/util/concurrent/ThreadFactory;
+    iput-boolean p2, p0, Lwn3;->mpow:Z
 
     .line 9
     .line 10
-    new-instance p1, Ljava/util/concurrent/atomic/AtomicInteger;
+    return-void
 
     .line 11
-    .line 12
-    const/4 v0, 0x1
+    :cond_0
+    const-string p0, "Null pendingIntent"
 
+    .line 12
     .line 13
-    invoke-direct {p1, v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
+    invoke-static {p0}, Ld52;->b(Ljava/lang/String;)V
 
     .line 14
     .line 15
     .line 16
-    iput-object p1, p0, Lwn3;->rqym:Ljava/util/concurrent/atomic/AtomicInteger;
+    const/4 p0, 0x0
 
     .line 17
-    .line 18
-    return-void
+    throw p0
 .end method
 
 
 # virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lwn3;->xwzp:Ljava/util/concurrent/ThreadFactory;
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p1, p0, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lcom/google/android/play/core/review/ReviewInfo;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-eqz v1, :cond_1
+
+    .line 9
+    .line 10
+    check-cast p1, Lcom/google/android/play/core/review/ReviewInfo;
+
+    .line 11
+    .line 12
+    check-cast p1, Lwn3;
+
+    .line 13
+    .line 14
+    iget-object v1, p1, Lwn3;->cjea:Landroid/app/PendingIntent;
+
+    .line 15
+    .line 16
+    iget-object v3, p0, Lwn3;->cjea:Landroid/app/PendingIntent;
+
+    .line 17
+    .line 18
+    invoke-virtual {v3, v1}, Landroid/app/PendingIntent;->equals(Ljava/lang/Object;)Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    if-eqz v1, :cond_1
+
+    .line 23
+    .line 24
+    iget-boolean p0, p0, Lwn3;->mpow:Z
+
+    .line 25
+    .line 26
+    iget-boolean p1, p1, Lwn3;->mpow:Z
+
+    .line 27
+    .line 28
+    if-ne p0, p1, :cond_1
+
+    .line 29
+    .line 30
+    return v0
+
+    .line 31
+    :cond_1
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lwn3;->cjea:Landroid/app/PendingIntent;
 
     .line 2
     .line 3
-    invoke-interface {v0, p1}, Ljava/util/concurrent/ThreadFactory;->newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    invoke-virtual {v0}, Landroid/app/PendingIntent;->hashCode()I
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
+    move-result v0
 
     .line 7
-    iget-object p0, p0, Lwn3;->rqym:Ljava/util/concurrent/atomic/AtomicInteger;
+    const v1, 0xf4243
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
+    .line 10
+    xor-int/2addr v0, v1
+
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    iget-boolean p0, p0, Lwn3;->mpow:Z
+
+    .line 13
+    .line 14
+    if-eq v2, p0, :cond_0
+
+    .line 15
+    .line 16
+    const/16 p0, 0x4d5
+
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_0
+    const/16 p0, 0x4cf
+
+    .line 20
+    .line 21
+    :goto_0
+    mul-int/2addr v0, v1
+
+    .line 22
+    xor-int/2addr p0, v0
+
+    .line 23
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lwn3;->cjea:Landroid/app/PendingIntent;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const-string v1, "ReviewInfo{pendingIntent="
+
+    .line 8
+    .line 9
+    const-string v2, ", isNoOp="
 
     .line 10
     .line 11
+    invoke-static {v1, v0, v2}, Lwx2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 12
-    move-result p0
-
     .line 13
-    new-instance v0, Ljava/lang/StringBuilder;
-
     .line 14
+    move-result-object v0
+
     .line 15
-    const-string v1, "PlayBillingLibrary-"
+    iget-boolean p0, p0, Lwn3;->mpow:Z
 
     .line 16
     .line 17
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     .line 18
     .line 19
     .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string p0, "}"
 
     .line 21
     .line 22
-    .line 23
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 23
     .line 24
     .line 25
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 26
+    .line 27
+    .line 28
     move-result-object p0
 
-    .line 27
-    invoke-virtual {p1, p0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
-
-    .line 28
     .line 29
-    .line 30
-    return-object p1
+    return-object p0
 .end method

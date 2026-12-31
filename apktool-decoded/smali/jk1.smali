@@ -1,431 +1,184 @@
-.class public final Ljk1;
-.super Landroid/widget/ArrayAdapter;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final enum Ljk1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic a:Lkk1;
+# static fields
+.field public static final enum a:Ljk1;
 
-.field public cjea:Landroid/content/res/ColorStateList;
+.field public static final enum b:Ljk1;
 
-.field public mpow:Landroid/content/res/ColorStateList;
+.field public static final enum c:Ljk1;
+
+.field public static final enum cjea:Ljk1;
+
+.field public static final synthetic d:[Ljk1;
+
+.field public static final enum mpow:Ljk1;
 
 
 # direct methods
-.method public constructor <init>(Lkk1;Landroid/content/Context;I[Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Ljk1;->a:Lkk1;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p2, p3, p4}, Landroid/widget/ArrayAdapter;-><init>(Landroid/content/Context;I[Ljava/lang/Object;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Ljk1;->xwzp()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-
-# virtual methods
-.method public final getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-    .locals 4
-
-    .line 1
-    invoke-super {p0, p1, p2, p3}, Landroid/widget/ArrayAdapter;->getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    instance-of p2, p1, Landroid/widget/TextView;
-
-    .line 6
-    .line 7
-    if-eqz p2, :cond_3
-
-    .line 8
-    .line 9
-    move-object p2, p1
-
-    .line 10
-    check-cast p2, Landroid/widget/TextView;
-
-    .line 11
-    .line 12
-    iget-object p3, p0, Ljk1;->a:Lkk1;
-
-    .line 13
-    .line 14
-    invoke-virtual {p3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    invoke-virtual {p2}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v1
-
-    .line 26
-    invoke-virtual {v0, v1}, Ljava/lang/String;->contentEquals(Ljava/lang/CharSequence;)Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    const/4 v1, 0x0
-
-    .line 31
-    if-eqz v0, :cond_2
-
-    .line 32
-    .line 33
-    iget v0, p3, Lkk1;->j:I
-
-    .line 34
-    .line 35
-    if-eqz v0, :cond_2
-
-    .line 36
-    .line 37
-    new-instance v0, Landroid/graphics/drawable/ColorDrawable;
-
-    .line 38
-    .line 39
-    iget v2, p3, Lkk1;->j:I
-
-    .line 40
-    .line 41
-    invoke-direct {v0, v2}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
-
-    .line 42
-    .line 43
-    .line 44
-    iget-object v2, p0, Ljk1;->mpow:Landroid/content/res/ColorStateList;
-
-    .line 45
-    .line 46
-    if-eqz v2, :cond_1
-
-    .line 47
-    .line 48
-    iget-object v2, p0, Ljk1;->cjea:Landroid/content/res/ColorStateList;
-
-    .line 49
-    .line 50
-    invoke-virtual {v0, v2}, Landroid/graphics/drawable/Drawable;->setTintList(Landroid/content/res/ColorStateList;)V
-
-    .line 51
-    .line 52
-    .line 53
-    new-instance v2, Landroid/graphics/drawable/RippleDrawable;
-
-    .line 54
-    .line 55
-    iget-object v3, p0, Ljk1;->mpow:Landroid/content/res/ColorStateList;
-
-    .line 56
-    .line 57
-    invoke-direct {v2, v3, v0, v1}, Landroid/graphics/drawable/RippleDrawable;-><init>(Landroid/content/res/ColorStateList;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-
-    .line 58
-    .line 59
-    .line 60
-    invoke-virtual {p0}, Landroid/widget/ArrayAdapter;->getContext()Landroid/content/Context;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p0
-
-    .line 64
-    invoke-static {p0, v2, v1}, Lcom/google/android/material/focus/FocusRingDrawable;->bgdu(Landroid/content/Context;Landroid/graphics/drawable/LayerDrawable;Lpl1;)Lcom/google/android/material/focus/FocusRingDrawable;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object p0
-
-    .line 68
-    if-eqz p0, :cond_0
-
-    .line 69
-    .line 70
-    iget-object p3, p3, Lkk1;->e:[I
-
-    .line 71
-    .line 72
-    iget-object p0, p0, Lcom/google/android/material/focus/FocusRingDrawable;->m:Lmo0;
-
-    .line 73
-    .line 74
-    iput-object p3, p0, Lmo0;->q:[I
-
-    .line 75
-    .line 76
-    :cond_0
-    move-object v1, v2
-
-    .line 77
-    goto :goto_0
-
-    .line 78
-    :cond_1
-    move-object v1, v0
-
-    .line 79
-    :cond_2
-    :goto_0
-    invoke-virtual {p2, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    .line 80
-    .line 81
-    .line 82
-    :cond_3
-    return-object p1
-.end method
-
-.method public final xwzp()V
+.method static constructor <clinit>()V
     .locals 7
 
     .line 1
-    iget-object v0, p0, Ljk1;->a:Lkk1;
+    new-instance v0, Ljk1;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lkk1;->k:Landroid/content/res/ColorStateList;
+    const-string v1, "LevelDebug"
 
     .line 4
     .line 5
     const/4 v2, 0x0
 
     .line 6
-    const/4 v3, 0x0
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
-    if-eqz v1, :cond_0
-
     .line 8
     .line 9
-    const v4, 0x10100a7
+    sput-object v0, Ljk1;->cjea:Ljk1;
 
     .line 10
     .line 11
-    .line 12
-    filled-new-array {v4}, [I
+    new-instance v1, Ljk1;
 
+    .line 12
     .line 13
+    const-string v2, "LevelInfo"
+
     .line 14
     .line 15
-    move-result-object v4
+    const/4 v3, 0x1
 
     .line 16
-    invoke-virtual {v1, v4, v3}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    move-result v1
+    sput-object v1, Ljk1;->mpow:Ljk1;
 
     .line 20
-    filled-new-array {v1, v3}, [I
-
     .line 21
+    new-instance v2, Ljk1;
+
     .line 22
     .line 23
-    move-result-object v1
+    const-string v3, "LevelWarning"
 
     .line 24
-    new-array v5, v3, [I
-
     .line 25
+    const/4 v4, 0x2
+
     .line 26
-    filled-new-array {v4, v5}, [[I
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
     .line 29
-    move-result-object v4
+    sput-object v2, Ljk1;->a:Ljk1;
 
     .line 30
-    new-instance v5, Landroid/content/res/ColorStateList;
-
     .line 31
-    .line 32
-    invoke-direct {v5, v4, v1}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
+    new-instance v3, Ljk1;
 
+    .line 32
     .line 33
+    const-string v4, "LevelError"
+
     .line 34
     .line 35
-    goto :goto_0
+    const/4 v5, 0x3
 
     .line 36
-    :cond_0
-    move-object v5, v2
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
-    :goto_0
-    iput-object v5, p0, Ljk1;->mpow:Landroid/content/res/ColorStateList;
-
     .line 38
     .line 39
-    iget v1, v0, Lkk1;->j:I
+    sput-object v3, Ljk1;->b:Ljk1;
 
     .line 40
     .line 41
-    if-eqz v1, :cond_1
+    new-instance v4, Ljk1;
 
     .line 42
     .line 43
-    iget-object v1, v0, Lkk1;->k:Landroid/content/res/ColorStateList;
+    const-string v5, "LevelNone"
 
     .line 44
     .line 45
-    if-eqz v1, :cond_1
+    const/4 v6, 0x4
 
     .line 46
-    .line 47
-    const v1, 0x1010367
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 47
     .line 48
     .line 49
-    .line 50
-    const v2, -0x10100a7
+    sput-object v4, Ljk1;->c:Ljk1;
 
+    .line 50
     .line 51
+    filled-new-array {v0, v1, v2, v3, v4}, [Ljk1;
+
     .line 52
     .line 53
-    filled-new-array {v1, v2}, [I
-
     .line 54
-    .line 55
-    .line 56
-    move-result-object v1
-
-    .line 57
-    const v4, 0x10100a1
-
-    .line 58
-    .line 59
-    .line 60
-    filled-new-array {v4, v2}, [I
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object v2
-
-    .line 64
-    iget-object v4, v0, Lkk1;->k:Landroid/content/res/ColorStateList;
-
-    .line 65
-    .line 66
-    invoke-virtual {v4, v2, v3}, Landroid/content/res/ColorStateList;->getColorForState([II)I
-
-    .line 67
-    .line 68
-    .line 69
-    move-result v4
-
-    .line 70
-    iget-object v5, v0, Lkk1;->k:Landroid/content/res/ColorStateList;
-
-    .line 71
-    .line 72
-    invoke-virtual {v5, v1, v3}, Landroid/content/res/ColorStateList;->getColorForState([II)I
-
-    .line 73
-    .line 74
-    .line 75
-    move-result v5
-
-    .line 76
-    iget v6, v0, Lkk1;->j:I
-
-    .line 77
-    .line 78
-    invoke-static {v4, v6}, Lqz;->nvkl(II)I
-
-    .line 79
-    .line 80
-    .line 81
-    move-result v4
-
-    .line 82
-    iget v6, v0, Lkk1;->j:I
-
-    .line 83
-    .line 84
-    invoke-static {v5, v6}, Lqz;->nvkl(II)I
-
-    .line 85
-    .line 86
-    .line 87
-    move-result v5
-
-    .line 88
-    iget v0, v0, Lkk1;->j:I
-
-    .line 89
-    .line 90
-    filled-new-array {v4, v5, v0}, [I
-
-    .line 91
-    .line 92
-    .line 93
     move-result-object v0
 
-    .line 94
-    new-array v3, v3, [I
+    .line 55
+    sput-object v0, Ljk1;->d:[Ljk1;
 
-    .line 95
-    .line 96
-    filled-new-array {v2, v1, v3}, [[I
-
-    .line 97
-    .line 98
-    .line 99
-    move-result-object v1
-
-    .line 100
-    new-instance v2, Landroid/content/res/ColorStateList;
-
-    .line 101
-    .line 102
-    invoke-direct {v2, v1, v0}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
-
-    .line 103
-    .line 104
-    .line 105
-    :cond_1
-    iput-object v2, p0, Ljk1;->cjea:Landroid/content/res/ColorStateList;
-
-    .line 106
-    .line 107
+    .line 56
+    .line 57
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ljk1;
+    .locals 1
+
+    .line 1
+    const-class v0, Ljk1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Ljk1;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Ljk1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ljk1;->d:[Ljk1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Ljk1;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Ljk1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

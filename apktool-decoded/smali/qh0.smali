@@ -1,97 +1,113 @@
-.class public abstract Lqh0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/app/Application$ActivityLifecycleCallbacks;
+.class public final Lqh0;
+.super Lum1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+# instance fields
+.field public final synthetic m:Lum1;
+
+.field public final synthetic n:Ljava/util/concurrent/ThreadPoolExecutor;
+
+
+# direct methods
+.method public constructor <init>(Lum1;Ljava/util/concurrent/ThreadPoolExecutor;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    return-void
-.end method
-
-.method public onActivityDestroyed(Landroid/app/Activity;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public onActivityPaused(Landroid/app/Activity;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public onActivityResumed(Landroid/app/Activity;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, Lqh0;->m:Lum1;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lqh0;->n:Ljava/util/concurrent/ThreadPoolExecutor;
+
     .line 7
+    .line 8
     return-void
 .end method
 
-.method public onActivityStarted(Landroid/app/Activity;)V
-    .locals 0
+
+# virtual methods
+.method public final w(Ljava/lang/Throwable;)V
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lqh0;->n:Ljava/util/concurrent/ThreadPoolExecutor;
 
     .line 2
     .line 3
+    :try_start_0
+    iget-object p0, p0, Lqh0;->m:Lum1;
+
     .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Lum1;->w(Ljava/lang/Throwable;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
+
+    .line 9
+    .line 10
+    .line 11
     return-void
+
+    .line 12
+    :catchall_0
+    move-exception p0
+
+    .line 13
+    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
+
+    .line 14
+    .line 15
+    .line 16
+    throw p0
 .end method
 
-.method public onActivityStopped(Landroid/app/Activity;)V
-    .locals 0
+.method public final x(Lhy;)V
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lqh0;->n:Ljava/util/concurrent/ThreadPoolExecutor;
 
     .line 2
     .line 3
+    :try_start_0
+    iget-object p0, p0, Lqh0;->m:Lum1;
+
     .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Lum1;->x(Lhy;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
+
+    .line 9
+    .line 10
+    .line 11
     return-void
+
+    .line 12
+    :catchall_0
+    move-exception p0
+
+    .line 13
+    invoke-virtual {v0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
+
+    .line 14
+    .line 15
+    .line 16
+    throw p0
 .end method

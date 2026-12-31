@@ -1,25 +1,25 @@
 .class public Lcom/google/android/gms/common/api/internal/StatusCallback;
 .super Lcom/google/android/gms/common/api/internal/IStatusCallback$Stub;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field private final resultHolder:Lop;
+.field private final resultHolder:Lsp;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lop;"
+            "Lsp;"
         }
     .end annotation
 .end field
 
 
 # direct methods
-.method public constructor <init>(Lop;)V
+.method public constructor <init>(Lsp;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lop;",
+            "Lsp;",
             ")V"
         }
     .end annotation

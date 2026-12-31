@@ -1,325 +1,527 @@
 .class public final Lb71;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:J
+.field public final bgdu:Lt31;
+
+.field public final cjea:Ljava/io/Serializable;
+
+.field public final nvkl:Lt31;
+
+.field public final rqym:Lt31;
+
+.field public final tfhs:Lt31;
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(J)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 3
 
-    .line 1
+    const/4 v0, 0x1
+
+    iput v0, p0, Lb71;->xwzp:I
+
+    .line 155
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    iput-wide p1, p0, Lb71;->xwzp:J
+    iput-object p1, p0, Lb71;->cjea:Ljava/io/Serializable;
 
-    .line 5
-    .line 6
+    .line 156
+    new-instance p1, Lt31;
+
+    const/4 v1, 0x0
+
+    .line 157
+    invoke-direct {p1, v0, v1}, Lt31;-><init>(ILqy0;)V
+
+    .line 158
+    iput-object p1, p0, Lb71;->rqym:Lt31;
+
+    .line 159
+    new-instance p1, Lt31;
+
+    const/4 v2, 0x0
+
+    .line 160
+    invoke-direct {p1, v2, v1}, Lt31;-><init>(ILqy0;)V
+
+    .line 161
+    iput-object p1, p0, Lb71;->nvkl:Lt31;
+
+    .line 162
+    new-instance p1, Lt31;
+
+    .line 163
+    invoke-direct {p1, v0, v1}, Lt31;-><init>(ILqy0;)V
+
+    .line 164
+    iput-object p1, p0, Lb71;->tfhs:Lt31;
+
+    .line 165
+    new-instance p1, Lt31;
+
+    .line 166
+    invoke-direct {p1, v2, v1}, Lt31;-><init>(ILqy0;)V
+
+    .line 167
+    iput-object p1, p0, Lb71;->bgdu:Lt31;
+
     return-void
 .end method
 
-.method public static final nvkl(JJ)J
-    .locals 4
+.method public constructor <init>([Lb71;)V
+    .locals 5
 
     .line 1
-    const/16 v0, 0x20
+    const/4 v0, 0x0
 
     .line 2
+    iput v0, p0, Lb71;->xwzp:I
+
     .line 3
-    shr-long v1, p0, v0
-
     .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 5
-    long-to-int v1, v1
-
     .line 6
-    shr-long v2, p2, v0
-
     .line 7
-    .line 8
-    long-to-int v2, v2
+    iput-object p1, p0, Lb71;->cjea:Ljava/io/Serializable;
 
+    .line 8
     .line 9
-    add-int/2addr v1, v2
+    array-length p1, p1
 
     .line 10
-    const-wide v2, 0xffffffffL
+    new-array v1, p1, [Lt31;
 
     .line 11
     .line 12
+    move v2, v0
+
     .line 13
+    :goto_0
+    if-ge v2, p1, :cond_0
+
     .line 14
     .line 15
-    and-long/2addr p0, v2
+    iget-object v3, p0, Lb71;->cjea:Ljava/io/Serializable;
 
     .line 16
-    long-to-int p0, p0
-
     .line 17
-    and-long p1, p2, v2
+    check-cast v3, [Lb71;
 
     .line 18
     .line 19
-    long-to-int p1, p1
+    aget-object v3, v3, v2
 
     .line 20
-    add-int/2addr p0, p1
-
     .line 21
-    int-to-long p1, v1
+    invoke-virtual {v3}, Lb71;->rqym()Lt31;
 
     .line 22
-    shl-long/2addr p1, v0
-
     .line 23
-    int-to-long v0, p0
-
     .line 24
-    and-long/2addr v0, v2
+    move-result-object v3
 
     .line 25
-    or-long p0, p1, v0
+    aput-object v3, v1, v2
 
     .line 26
     .line 27
-    return-wide p0
-.end method
+    add-int/lit8 v2, v2, 0x1
 
-.method public static final rqym(JJ)J
-    .locals 4
+    .line 28
+    .line 29
+    goto :goto_0
 
-    .line 1
-    const/16 v0, 0x20
-
-    .line 2
-    .line 3
-    shr-long v1, p0, v0
-
-    .line 4
-    .line 5
-    long-to-int v1, v1
-
-    .line 6
-    shr-long v2, p2, v0
-
-    .line 7
-    .line 8
-    long-to-int v2, v2
-
-    .line 9
-    sub-int/2addr v1, v2
-
-    .line 10
-    const-wide v2, 0xffffffffL
-
-    .line 11
-    .line 12
-    .line 13
-    .line 14
-    .line 15
-    and-long/2addr p0, v2
-
-    .line 16
-    long-to-int p0, p0
-
-    .line 17
-    and-long p1, p2, v2
-
-    .line 18
-    .line 19
-    long-to-int p1, p1
-
-    .line 20
-    sub-int/2addr p0, p1
-
-    .line 21
-    int-to-long p1, v1
-
-    .line 22
-    shl-long/2addr p1, v0
-
-    .line 23
-    int-to-long v0, p0
-
-    .line 24
-    and-long/2addr v0, v2
-
-    .line 25
-    or-long p0, p1, v0
-
-    .line 26
-    .line 27
-    return-wide p0
-.end method
-
-.method public static tfhs(J)Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    const/16 v0, 0x20
-
-    .line 2
-    .line 3
-    shr-long v0, p0, v0
-
-    .line 4
-    .line 5
-    long-to-int v0, v0
-
-    .line 6
-    const-wide v1, 0xffffffffL
-
-    .line 7
-    .line 8
-    .line 9
-    .line 10
-    .line 11
-    and-long/2addr p0, v1
-
-    .line 12
-    long-to-int p0, p0
-
-    .line 13
-    const-string p1, ", "
-
-    .line 14
-    .line 15
-    const-string v1, ")"
-
-    .line 16
-    .line 17
-    const-string v2, "("
-
-    .line 18
-    .line 19
-    invoke-static {v0, v2, p0, p1, v1}, Lyv1;->f(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p0
-
-    .line 23
-    return-object p0
-.end method
-
-.method public static final xwzp(JJ)Z
-    .locals 0
-
-    .line 1
-    cmp-long p0, p0, p2
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x1
-
-    .line 6
-    return p0
-
-    .line 7
+    .line 30
     :cond_0
-    const/4 p0, 0x0
+    new-instance p1, Ljf3;
 
-    .line 8
-    return p0
+    .line 31
+    .line 32
+    const/4 v2, 0x1
+
+    .line 33
+    invoke-direct {p1, v1, v2}, Ljf3;-><init>([Lt31;I)V
+
+    .line 34
+    .line 35
+    .line 36
+    new-instance v1, Lt31;
+
+    .line 37
+    .line 38
+    invoke-direct {v1, v2, p1}, Lt31;-><init>(ILqy0;)V
+
+    .line 39
+    .line 40
+    .line 41
+    iput-object v1, p0, Lb71;->rqym:Lt31;
+
+    .line 42
+    .line 43
+    iget-object p1, p0, Lb71;->cjea:Ljava/io/Serializable;
+
+    .line 44
+    .line 45
+    check-cast p1, [Lb71;
+
+    .line 46
+    .line 47
+    array-length p1, p1
+
+    .line 48
+    new-array v1, p1, [Lt31;
+
+    .line 49
+    .line 50
+    move v3, v0
+
+    .line 51
+    :goto_1
+    if-ge v3, p1, :cond_1
+
+    .line 52
+    .line 53
+    iget-object v4, p0, Lb71;->cjea:Ljava/io/Serializable;
+
+    .line 54
+    .line 55
+    check-cast v4, [Lb71;
+
+    .line 56
+    .line 57
+    aget-object v4, v4, v3
+
+    .line 58
+    .line 59
+    invoke-virtual {v4}, Lb71;->tfhs()Lt31;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v4
+
+    .line 63
+    aput-object v4, v1, v3
+
+    .line 64
+    .line 65
+    add-int/lit8 v3, v3, 0x1
+
+    .line 66
+    .line 67
+    goto :goto_1
+
+    .line 68
+    :cond_1
+    new-instance p1, Lt31;
+
+    .line 69
+    .line 70
+    new-instance v3, Ls31;
+
+    .line 71
+    .line 72
+    invoke-direct {v3, v1, v2}, Ls31;-><init>([Lt31;I)V
+
+    .line 73
+    .line 74
+    .line 75
+    invoke-direct {p1, v0, v3}, Lt31;-><init>(ILqy0;)V
+
+    .line 76
+    .line 77
+    .line 78
+    iput-object p1, p0, Lb71;->nvkl:Lt31;
+
+    .line 79
+    .line 80
+    iget-object p1, p0, Lb71;->cjea:Ljava/io/Serializable;
+
+    .line 81
+    .line 82
+    check-cast p1, [Lb71;
+
+    .line 83
+    .line 84
+    array-length p1, p1
+
+    .line 85
+    new-array v1, p1, [Lt31;
+
+    .line 86
+    .line 87
+    move v3, v0
+
+    .line 88
+    :goto_2
+    if-ge v3, p1, :cond_2
+
+    .line 89
+    .line 90
+    iget-object v4, p0, Lb71;->cjea:Ljava/io/Serializable;
+
+    .line 91
+    .line 92
+    check-cast v4, [Lb71;
+
+    .line 93
+    .line 94
+    aget-object v4, v4, v3
+
+    .line 95
+    .line 96
+    invoke-virtual {v4}, Lb71;->nvkl()Lt31;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object v4
+
+    .line 100
+    aput-object v4, v1, v3
+
+    .line 101
+    .line 102
+    add-int/lit8 v3, v3, 0x1
+
+    .line 103
+    .line 104
+    goto :goto_2
+
+    .line 105
+    :cond_2
+    new-instance p1, Ljf3;
+
+    .line 106
+    .line 107
+    invoke-direct {p1, v1, v0}, Ljf3;-><init>([Lt31;I)V
+
+    .line 108
+    .line 109
+    .line 110
+    new-instance v1, Lt31;
+
+    .line 111
+    .line 112
+    invoke-direct {v1, v2, p1}, Lt31;-><init>(ILqy0;)V
+
+    .line 113
+    .line 114
+    .line 115
+    iput-object v1, p0, Lb71;->tfhs:Lt31;
+
+    .line 116
+    .line 117
+    iget-object p1, p0, Lb71;->cjea:Ljava/io/Serializable;
+
+    .line 118
+    .line 119
+    check-cast p1, [Lb71;
+
+    .line 120
+    .line 121
+    array-length p1, p1
+
+    .line 122
+    new-array v1, p1, [Lt31;
+
+    .line 123
+    .line 124
+    move v2, v0
+
+    .line 125
+    :goto_3
+    if-ge v2, p1, :cond_3
+
+    .line 126
+    .line 127
+    iget-object v3, p0, Lb71;->cjea:Ljava/io/Serializable;
+
+    .line 128
+    .line 129
+    check-cast v3, [Lb71;
+
+    .line 130
+    .line 131
+    aget-object v3, v3, v2
+
+    .line 132
+    .line 133
+    invoke-virtual {v3}, Lb71;->xwzp()Lt31;
+
+    .line 134
+    .line 135
+    .line 136
+    move-result-object v3
+
+    .line 137
+    aput-object v3, v1, v2
+
+    .line 138
+    .line 139
+    add-int/lit8 v2, v2, 0x1
+
+    .line 140
+    .line 141
+    goto :goto_3
+
+    .line 142
+    :cond_3
+    new-instance p1, Lt31;
+
+    .line 143
+    .line 144
+    new-instance v2, Ls31;
+
+    .line 145
+    .line 146
+    invoke-direct {v2, v1, v0}, Ls31;-><init>([Lt31;I)V
+
+    .line 147
+    .line 148
+    .line 149
+    invoke-direct {p1, v0, v2}, Lt31;-><init>(ILqy0;)V
+
+    .line 150
+    .line 151
+    .line 152
+    iput-object p1, p0, Lb71;->bgdu:Lt31;
+
+    .line 153
+    .line 154
+    return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final nvkl()Lt31;
+    .locals 1
 
     .line 1
-    instance-of v0, p1, Lb71;
+    iget v0, p0, Lb71;->xwzp:I
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    iget-object p0, p0, Lb71;->tfhs:Lt31;
 
     .line 4
     .line 5
-    goto :goto_0
-
-    .line 6
-    :cond_0
-    check-cast p1, Lb71;
-
-    .line 7
-    .line 8
-    iget-wide v0, p1, Lb71;->xwzp:J
-
-    .line 9
-    .line 10
-    iget-wide p0, p0, Lb71;->xwzp:J
-
-    .line 11
-    .line 12
-    cmp-long p0, p0, v0
-
-    .line 13
-    .line 14
-    if-eqz p0, :cond_1
-
-    .line 15
-    .line 16
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 17
-    return p0
-
-    .line 18
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 19
-    return p0
+    return-object p0
 .end method
 
-.method public final hashCode()I
-    .locals 2
+.method public final rqym()Lt31;
+    .locals 1
 
     .line 1
-    iget-wide v0, p0, Lb71;->xwzp:J
+    iget v0, p0, Lb71;->xwzp:I
 
     .line 2
     .line 3
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+    iget-object p0, p0, Lb71;->rqym:Lt31;
 
     .line 4
     .line 5
-    .line 6
-    move-result p0
+    return-object p0
+.end method
 
-    .line 7
-    return p0
+.method public final tfhs()Lt31;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb71;->xwzp:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lb71;->nvkl:Lt31;
+
+    .line 4
+    .line 5
+    return-object p0
 .end method
 
 .method public final toString()Ljava/lang/String;
     .locals 2
 
     .line 1
-    iget-wide v0, p0, Lb71;->xwzp:J
+    iget v0, p0, Lb71;->xwzp:I
 
     .line 2
     .line 3
-    invoke-static {v0, v1}, Lb71;->tfhs(J)Ljava/lang/String;
+    iget-object p0, p0, Lb71;->cjea:Ljava/io/Serializable;
 
     .line 4
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
+    .line 7
+    .line 8
+    check-cast p0, Ljava/lang/String;
+
+    .line 9
+    .line 10
+    const-string v0, "RectRulers("
+
+    .line 11
+    .line 12
+    const-string v1, ")"
+
+    .line 13
+    .line 14
+    invoke-static {v0, p0, v1}, Lwx2;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
     move-result-object p0
 
-    .line 7
+    .line 18
+    return-object p0
+
+    .line 19
+    :pswitch_0
+    check-cast p0, [Lb71;
+
+    .line 20
+    .line 21
+    invoke-static {p0}, Lkotlin/collections/ArraysKt;->q([Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    return-object p0
+
+    .line 26
+    nop
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final xwzp()Lt31;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb71;->xwzp:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lb71;->bgdu:Lt31;
+
+    .line 4
+    .line 5
     return-object p0
 .end method

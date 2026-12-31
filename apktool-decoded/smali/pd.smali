@@ -1,130 +1,151 @@
-.class public abstract Lpd;
+.class public final Lpd;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final synthetic xwzp:I
+# instance fields
+.field public final xwzp:Landroid/graphics/Bitmap;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Landroid/graphics/Bitmap;)V
+    .locals 0
 
     .line 1
-    const-wide v0, 0xff666666L
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
+    iput-object p1, p0, Lpd;->xwzp:Landroid/graphics/Bitmap;
+
     .line 5
     .line 6
-    invoke-static {v0, v1}, Lvl1;->nvkl(J)J
+    return-void
+.end method
+
+
+# virtual methods
+.method public final xwzp()I
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Lpd;->xwzp:Landroid/graphics/Bitmap;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getConfig()Landroid/graphics/Bitmap$Config;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
     .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 8
     .line 9
-    const/4 v0, 0x0
-
     .line 10
-    cmpl-float v1, v0, v0
+    sget-object v0, Landroid/graphics/Bitmap$Config;->ALPHA_8:Landroid/graphics/Bitmap$Config;
 
     .line 11
     .line 12
-    const/4 v2, 0x0
+    if-ne p0, v0, :cond_0
 
     .line 13
-    const/4 v3, 0x1
-
     .line 14
-    if-ltz v1, :cond_0
+    const/4 p0, 0x1
 
     .line 15
+    return p0
+
     .line 16
-    move v1, v3
+    :cond_0
+    sget-object v0, Landroid/graphics/Bitmap$Config;->RGB_565:Landroid/graphics/Bitmap$Config;
 
     .line 17
-    goto :goto_0
-
     .line 18
-    :cond_0
-    move v1, v2
+    if-ne p0, v0, :cond_1
 
     .line 19
-    :goto_0
-    cmpl-float v4, v0, v0
-
     .line 20
+    const/4 p0, 0x2
+
     .line 21
-    if-ltz v4, :cond_1
+    return p0
 
     .line 22
-    .line 23
-    move v4, v3
+    :cond_1
+    sget-object v0, Landroid/graphics/Bitmap$Config;->ARGB_4444:Landroid/graphics/Bitmap$Config;
 
+    .line 23
     .line 24
-    goto :goto_1
+    if-ne p0, v0, :cond_2
 
     .line 25
-    :cond_1
-    move v4, v2
-
     .line 26
-    :goto_1
-    and-int/2addr v1, v4
+    goto :goto_0
 
     .line 27
-    cmpl-float v4, v0, v0
+    :cond_2
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 28
     .line 29
-    if-ltz v4, :cond_2
+    const/16 v1, 0x1a
 
     .line 30
     .line 31
-    move v4, v3
+    if-lt v0, v1, :cond_3
 
     .line 32
-    goto :goto_2
-
     .line 33
-    :cond_2
-    move v4, v2
+    invoke-static {}, Lt0;->tfhs()Landroid/graphics/Bitmap$Config;
 
     .line 34
-    :goto_2
-    and-int/2addr v1, v4
-
     .line 35
-    cmpl-float v0, v0, v0
-
     .line 36
+    move-result-object v2
+
     .line 37
-    if-ltz v0, :cond_3
+    if-ne p0, v2, :cond_3
 
     .line 38
     .line 39
-    move v2, v3
+    const/4 p0, 0x3
 
     .line 40
-    :cond_3
-    and-int v0, v1, v2
+    return p0
 
     .line 41
+    :cond_3
+    if-lt v0, v1, :cond_4
+
     .line 42
-    if-nez v0, :cond_4
-
     .line 43
-    .line 44
-    const-string v0, "Padding must be non-negative"
+    invoke-static {}, Lt0;->u()Landroid/graphics/Bitmap$Config;
 
+    .line 44
     .line 45
     .line 46
-    invoke-static {v0}, Lt51;->xwzp(Ljava/lang/String;)V
+    move-result-object v0
 
     .line 47
+    if-ne p0, v0, :cond_4
+
     .line 48
     .line 49
+    const/4 p0, 0x4
+
+    .line 50
+    return p0
+
+    .line 51
     :cond_4
-    return-void
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 52
+    return p0
 .end method

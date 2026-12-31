@@ -1,6 +1,6 @@
 .class public Lcom/jaredrummler/android/colorpicker/ColorPreferenceCompat;
 .super Landroidx/preference/Preference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -24,7 +24,7 @@
 
 .field private dialogType:I
 
-.field private onShowDialogListener:Ljz;
+.field private onShowDialogListener:Lmz;
 
 .field private presets:[I
 
@@ -105,7 +105,7 @@
     move-result-object v1
 
     .line 9
-    sget-object v2, Lsc2;->ColorPreference:[I
+    sget-object v2, Lod2;->ColorPreference:[I
 
     .line 10
     .line 11
@@ -117,7 +117,7 @@
     move-result-object p1
 
     .line 15
-    sget v1, Lsc2;->ColorPreference_cpv_showDialog:I
+    sget v1, Lod2;->ColorPreference_cpv_showDialog:I
 
     .line 16
     .line 17
@@ -133,7 +133,7 @@
 
     .line 22
     .line 23
-    sget v1, Lsc2;->ColorPreference_cpv_dialogType:I
+    sget v1, Lod2;->ColorPreference_cpv_dialogType:I
 
     .line 24
     .line 25
@@ -149,7 +149,7 @@
 
     .line 30
     .line 31
-    sget v1, Lsc2;->ColorPreference_cpv_colorShape:I
+    sget v1, Lod2;->ColorPreference_cpv_colorShape:I
 
     .line 32
     .line 33
@@ -165,7 +165,7 @@
 
     .line 38
     .line 39
-    sget v1, Lsc2;->ColorPreference_cpv_allowPresets:I
+    sget v1, Lod2;->ColorPreference_cpv_allowPresets:I
 
     .line 40
     .line 41
@@ -181,7 +181,7 @@
 
     .line 46
     .line 47
-    sget v1, Lsc2;->ColorPreference_cpv_allowCustom:I
+    sget v1, Lod2;->ColorPreference_cpv_allowCustom:I
 
     .line 48
     .line 49
@@ -197,7 +197,7 @@
 
     .line 54
     .line 55
-    sget v1, Lsc2;->ColorPreference_cpv_showAlphaSlider:I
+    sget v1, Lod2;->ColorPreference_cpv_showAlphaSlider:I
 
     .line 56
     .line 57
@@ -216,7 +216,7 @@
 
     .line 63
     .line 64
-    sget v1, Lsc2;->ColorPreference_cpv_showColorShades:I
+    sget v1, Lod2;->ColorPreference_cpv_showColorShades:I
 
     .line 65
     .line 66
@@ -232,7 +232,7 @@
 
     .line 71
     .line 72
-    sget v1, Lsc2;->ColorPreference_cpv_previewSize:I
+    sget v1, Lod2;->ColorPreference_cpv_previewSize:I
 
     .line 73
     .line 74
@@ -248,7 +248,7 @@
 
     .line 79
     .line 80
-    sget v1, Lsc2;->ColorPreference_cpv_colorPresets:I
+    sget v1, Lod2;->ColorPreference_cpv_colorPresets:I
 
     .line 81
     .line 82
@@ -260,11 +260,11 @@
     move-result v1
 
     .line 86
-    sget v2, Lsc2;->ColorPreference_cpv_dialogTitle:I
+    sget v2, Lod2;->ColorPreference_cpv_dialogTitle:I
 
     .line 87
     .line 88
-    sget v3, Lcc2;->cpv_default_title:I
+    sget v3, Lyc2;->cpv_default_title:I
 
     .line 89
     .line 90
@@ -316,7 +316,7 @@
 
     .line 113
     :cond_0
-    sget-object v1, Lgz;->I:[I
+    sget-object v1, Ljz;->I:[I
 
     .line 114
     .line 115
@@ -341,7 +341,7 @@
 
     .line 124
     .line 125
-    sget v0, Lib2;->cpv_preference_circle_large:I
+    sget v0, Lec2;->cpv_preference_circle_large:I
 
     .line 126
     .line 127
@@ -349,7 +349,7 @@
 
     .line 128
     :cond_1
-    sget v0, Lib2;->cpv_preference_circle:I
+    sget v0, Lec2;->cpv_preference_circle:I
 
     .line 129
     .line 130
@@ -367,7 +367,7 @@
 
     .line 135
     .line 136
-    sget v0, Lib2;->cpv_preference_square_large:I
+    sget v0, Lec2;->cpv_preference_square_large:I
 
     .line 137
     .line 138
@@ -375,7 +375,7 @@
 
     .line 139
     :cond_3
-    sget v0, Lib2;->cpv_preference_square:I
+    sget v0, Lec2;->cpv_preference_square:I
 
     .line 140
     .line 141
@@ -462,7 +462,7 @@
 
     .line 30
     .line 31
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 32
     .line 33
@@ -574,7 +574,7 @@
     move-result-object v0
 
     .line 24
-    check-cast v0, Lgz;
+    check-cast v0, Ljz;
 
     .line 25
     .line 26
@@ -582,7 +582,7 @@
 
     .line 27
     .line 28
-    iput-object p0, v0, Lgz;->o:Lcom/jaredrummler/android/colorpicker/ColorPreferenceCompat;
+    iput-object p0, v0, Ljz;->o:Lcom/jaredrummler/android/colorpicker/ColorPreferenceCompat;
 
     .line 29
     .line 30
@@ -590,11 +590,11 @@
     return-void
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
@@ -603,7 +603,7 @@
 
     .line 5
     .line 6
-    sget v0, Lqa2;->cpv_preference_preview_color_panel:I
+    sget v0, Lmb2;->cpv_preference_preview_color_panel:I
 
     .line 7
     .line 8
@@ -652,15 +652,15 @@
 
     .line 6
     .line 7
-    sget v1, Lcc2;->cpv_presets:I
+    sget v1, Lyc2;->cpv_presets:I
 
     .line 8
     .line 9
-    sget v2, Lcc2;->cpv_custom:I
+    sget v2, Lyc2;->cpv_custom:I
 
     .line 10
     .line 11
-    sget v3, Lcc2;->cpv_select:I
+    sget v3, Lyc2;->cpv_select:I
 
     .line 12
     .line 13
@@ -700,11 +700,11 @@
 
     .line 30
     .line 31
-    new-instance v13, Lgz;
+    new-instance v13, Ljz;
 
     .line 32
     .line 33
-    invoke-direct {v13}, Lgz;-><init>()V
+    invoke-direct {v13}, Ljz;-><init>()V
 
     .line 34
     .line 35
@@ -847,7 +847,7 @@
 
     .line 111
     .line 112
-    iput-object v1, v13, Lgz;->o:Lcom/jaredrummler/android/colorpicker/ColorPreferenceCompat;
+    iput-object v1, v13, Ljz;->o:Lcom/jaredrummler/android/colorpicker/ColorPreferenceCompat;
 
     .line 113
     .line 114
@@ -1103,7 +1103,7 @@
     return-void
 .end method
 
-.method public setOnShowDialogListener(Ljz;)V
+.method public setOnShowDialogListener(Lmz;)V
     .locals 0
 
     .line 1

@@ -1,32 +1,20 @@
-.class public interface abstract Lbs3;
+.class public abstract Lbs3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract a(Lvq3;)I
-.end method
+# static fields
+.field public static final synthetic xwzp:I
 
-.method public abstract bgdu(Ljava/lang/Object;La93;)V
-.end method
 
-.method public abstract cjea(Ljava/lang/Object;)Z
-.end method
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
-.method public abstract mpow(Lir3;)I
-.end method
+    .line 1
+    const-class v0, Llibcore/io/Memory;
 
-.method public abstract nvkl(Lir3;Lir3;)Z
-.end method
-
-.method public abstract rqym(Ljava/lang/Object;[BIILkn0;)V
-.end method
-
-.method public abstract tfhs(Ljava/lang/Object;Ljava/lang/Object;)V
-.end method
-
-.method public abstract xwzp(Ljava/lang/Object;)V
-.end method
-
-.method public abstract zze()Lir3;
+    .line 2
+    .line 3
+    return-void
 .end method

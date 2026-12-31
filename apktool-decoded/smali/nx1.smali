@@ -1,11 +1,42 @@
-.class public interface abstract Lnx1;
+.class public abstract Lnx1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract d(Lcj0;)V
-.end method
+# static fields
+.field public static final rqym:Les1;
 
-.method public abstract mpow()V
+.field public static final xwzp:[Ljava/lang/Object;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    new-array v1, v0, [Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    sput-object v1, Lnx1;->xwzp:[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    new-instance v1, Les1;
+
+    .line 7
+    .line 8
+    invoke-direct {v1, v0}, Les1;-><init>(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    sput-object v1, Lnx1;->rqym:Les1;
+
+    .line 12
+    .line 13
+    return-void
 .end method

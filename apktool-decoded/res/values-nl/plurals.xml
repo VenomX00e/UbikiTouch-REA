@@ -44,6 +44,10 @@ Je steunt ook de ontwikkelaar. Bedankt!"</item>
 • en meer…
 Je steunt ook de ontwikkelaar. Bedankt!"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="one">%d actie gevonden</item>
+        <item quantity="other">%d acties gevonden</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="one">%1$d versie</item>
         <item quantity="other">%1$d versies</item>

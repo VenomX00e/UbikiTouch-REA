@@ -1,505 +1,356 @@
-.class public abstract synthetic Lf70;
+.class public final synthetic Lf70;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final synthetic rqym:[I
+# instance fields
+.field public final synthetic a:F
 
-.field public static final synthetic xwzp:[I
+.field public final synthetic b:F
+
+.field public final synthetic cjea:Lo70;
+
+.field public final synthetic mpow:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(Lo70;IFF)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Leu/toneiv/ubktouch/action/model/MenuActionNative;->values()[Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iput-object p1, p0, Lf70;->cjea:Lo70;
 
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    iput p2, p0, Lf70;->mpow:I
 
     .line 7
     .line 8
-    sput-object v0, Lf70;->rqym:[I
+    iput p3, p0, Lf70;->a:F
 
     .line 9
     .line 10
-    const/4 v1, 0x1
+    iput p4, p0, Lf70;->b:F
 
     .line 11
-    :try_start_0
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TOGGLE_SCREEN_ROTATION:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 12
-    .line 13
-    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+    return-void
+.end method
 
+
+# virtual methods
+.method public final run()V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lf70;->cjea:Lo70;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lo70;->c:Ll2;
+
+    .line 4
+    .line 5
+    iget-object v2, v0, Lo70;->d:Ll2;
+
+    .line 6
+    .line 7
+    const/4 v3, -0x1
+
+    .line 8
+    iget v4, p0, Lf70;->mpow:I
+
+    .line 9
+    .line 10
+    iget v5, p0, Lf70;->a:F
+
+    .line 11
+    .line 12
+    iget p0, p0, Lf70;->b:F
+
+    .line 13
     .line 14
+    if-ne v4, v3, :cond_0
+
     .line 15
     .line 16
-    move-result v2
+    :try_start_0
+    invoke-virtual {v2}, Ll2;->t()Lpm;
 
     .line 17
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 18
     .line 19
-    :catch_0
-    const/4 v0, 0x2
+    move-result-object v3
 
     .line 20
-    :try_start_1
-    sget-object v2, Lf70;->rqym:[I
+    if-eqz v3, :cond_0
 
     .line 21
     .line 22
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TOGGLE_AUTO_BRIGHTNESS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-virtual {v2}, Ll2;->t()Lpm;
 
     .line 23
     .line 24
-    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
-
     .line 25
+    move-result-object v2
+
     .line 26
+    float-to-int v3, v5
+
     .line 27
-    move-result v3
+    float-to-int v6, p0
 
     .line 28
-    aput v0, v2, v3
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    iget-object v2, v2, Ld60;->a:Lqm;
 
     .line 29
     .line 30
-    :catch_1
-    const/4 v2, 0x3
+    iget-object v2, v2, Lqm;->rqym:Ljava/lang/Object;
 
     .line 31
-    :try_start_2
-    sget-object v3, Lf70;->rqym:[I
-
     .line 32
+    check-cast v2, Ln60;
+
     .line 33
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOTE_CURSOR:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 34
-    .line 35
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v2, v3, v6}, Ln60;->mpow(II)V
 
+    .line 35
     .line 36
     .line 37
+    :cond_0
+    const/4 v2, -0x2
+
     .line 38
-    move-result v4
+    if-ne v4, v2, :cond_1
 
     .line 39
-    aput v2, v3, v4
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
     .line 40
-    .line 41
-    :catch_2
-    :try_start_3
-    sget-object v3, Lf70;->rqym:[I
+    invoke-virtual {v1}, Ll2;->u()Ld60;
 
+    .line 41
     .line 42
     .line 43
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REACHABILITY_WINDOW:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    move-result-object v2
 
     .line 44
-    .line 45
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    if-eqz v2, :cond_1
 
+    .line 45
     .line 46
+    invoke-virtual {v1}, Ll2;->u()Ld60;
+
     .line 47
     .line 48
-    move-result v4
-
     .line 49
-    const/4 v5, 0x4
+    move-result-object v1
 
     .line 50
-    aput v5, v3, v4
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+    float-to-int v2, v5
 
     .line 51
+    float-to-int v3, p0
+
     .line 52
-    :catch_3
-    :try_start_4
-    sget-object v3, Lf70;->rqym:[I
+    iget-object v1, v1, Ld60;->a:Lqm;
 
     .line 53
     .line 54
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    iget-object v1, v1, Lqm;->rqym:Ljava/lang/Object;
 
     .line 55
     .line 56
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    check-cast v1, Ln60;
 
     .line 57
     .line 58
+    invoke-virtual {v1, v2, v3}, Ln60;->mpow(II)V
+
     .line 59
-    move-result v4
-
     .line 60
-    const/4 v5, 0x5
-
     .line 61
-    aput v5, v3, v4
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+    :cond_1
+    iget-object v0, v0, Lo70;->rqym:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 62
     .line 63
-    :catch_4
-    :try_start_5
-    sget-object v3, Lf70;->rqym:[I
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
     .line 64
     .line 65
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_ROOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 66
+    move-result-object v0
+
     .line 67
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    check-cast v0, Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 68
     .line 69
+    invoke-virtual {v0}, Ljava/util/concurrent/ConcurrentHashMap;->entrySet()Ljava/util/Set;
+
     .line 70
-    move-result v4
-
     .line 71
-    const/4 v5, 0x6
-
     .line 72
-    aput v5, v3, v4
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+    move-result-object v0
 
     .line 73
-    .line 74
-    :catch_5
-    :try_start_6
-    sget-object v3, Lf70;->rqym:[I
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
+    .line 74
     .line 75
     .line 76
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    move-result-object v0
 
     .line 77
-    .line 78
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    :cond_2
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 78
     .line 79
     .line 80
+    move-result v1
+
     .line 81
-    move-result v4
+    if-eqz v1, :cond_3
 
     .line 82
-    const/4 v5, 0x7
-
     .line 83
-    aput v5, v3, v4
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 84
     .line 85
-    :catch_6
-    :try_start_7
-    sget-object v3, Lf70;->rqym:[I
-
     .line 86
+    move-result-object v1
+
     .line 87
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_MEDIA_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    check-cast v1, Ljava/util/Map$Entry;
 
     .line 88
     .line 89
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     .line 90
     .line 91
     .line 92
-    move-result v4
+    move-result-object v2
 
     .line 93
-    const/16 v5, 0x8
+    check-cast v2, Ljava/lang/Integer;
 
     .line 94
     .line 95
-    aput v5, v3, v4
-    :try_end_7
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
 
     .line 96
     .line 97
-    :catch_7
-    :try_start_8
-    sget-object v3, Lf70;->rqym:[I
-
     .line 98
+    move-result v2
+
     .line 99
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_RINGTONE_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    if-ne v2, v4, :cond_2
 
     .line 100
     .line 101
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 102
     .line 103
     .line 104
-    move-result v4
+    move-result-object v1
 
     .line 105
-    const/16 v5, 0x9
+    check-cast v1, Lba3;
 
     .line 106
     .line 107
-    aput v5, v3, v4
-    :try_end_8
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_8 .. :try_end_8} :catch_8
+    float-to-int v2, v5
 
     .line 108
+    float-to-int v3, p0
+
     .line 109
-    :catch_8
-    :try_start_9
-    sget-object v3, Lf70;->rqym:[I
+    iget-object v1, v1, Lca3;->xwzp:Ljn1;
 
     .line 110
     .line 111
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_ALARM_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    if-eqz v1, :cond_2
 
     .line 112
     .line 113
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    iget-object v1, v1, Ljn1;->u:Lpm;
 
     .line 114
     .line 115
-    .line 116
-    move-result v4
+    if-eqz v1, :cond_2
 
+    .line 116
     .line 117
-    const/16 v5, 0xa
+    iget-object v1, v1, Ld60;->a:Lqm;
 
     .line 118
     .line 119
-    aput v5, v3, v4
-    :try_end_9
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_9 .. :try_end_9} :catch_9
+    iget-object v1, v1, Lqm;->rqym:Ljava/lang/Object;
 
     .line 120
     .line 121
-    :catch_9
-    :try_start_a
-    sget-object v3, Lf70;->rqym:[I
+    check-cast v1, Ln60;
 
     .line 122
     .line 123
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_SYSTEM_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-virtual {v1, v2, v3}, Ln60;->mpow(II)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 124
     .line 125
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
-
     .line 126
+    goto :goto_0
+
     .line 127
+    :cond_3
+    return-void
+
     .line 128
-    move-result v4
+    :catch_0
+    move-exception p0
 
     .line 129
-    const/16 v5, 0xb
+    const-string v0, "CustomController"
 
     .line 130
     .line 131
-    aput v5, v3, v4
-    :try_end_a
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_a .. :try_end_a} :catch_a
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 132
     .line 133
-    :catch_a
-    :try_start_b
-    sget-object v3, Lf70;->rqym:[I
-
     .line 134
+    move-result-object v0
+
     .line 135
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_NOTIFICATION_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    const/4 v1, 0x0
 
     .line 136
-    .line 137
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    new-array v1, v1, [Ljava/lang/Object;
 
+    .line 137
     .line 138
+    const-string v2, "setCursorPositioSync"
+
     .line 139
     .line 140
-    move-result v4
+    invoke-virtual {v0, p0, v2, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 141
-    const/16 v5, 0xc
-
     .line 142
     .line 143
-    aput v5, v3, v4
-    :try_end_b
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_b .. :try_end_b} :catch_b
-
-    .line 144
-    .line 145
-    :catch_b
-    :try_start_c
-    sget-object v3, Lf70;->rqym:[I
-
-    .line 146
-    .line 147
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_BRIGHTNESS_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 148
-    .line 149
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
-
-    .line 150
-    .line 151
-    .line 152
-    move-result v4
-
-    .line 153
-    const/16 v5, 0xd
-
-    .line 154
-    .line 155
-    aput v5, v3, v4
-    :try_end_c
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_c .. :try_end_c} :catch_c
-
-    .line 156
-    .line 157
-    :catch_c
-    :try_start_d
-    sget-object v3, Lf70;->rqym:[I
-
-    .line 158
-    .line 159
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREENSHOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 160
-    .line 161
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
-
-    .line 162
-    .line 163
-    .line 164
-    move-result v4
-
-    .line 165
-    const/16 v5, 0xe
-
-    .line 166
-    .line 167
-    aput v5, v3, v4
-    :try_end_d
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_d .. :try_end_d} :catch_d
-
-    .line 168
-    .line 169
-    :catch_d
-    invoke-static {}, Leu/toneiv/preference/AppSettings;->values()[Leu/toneiv/preference/AppSettings;
-
-    .line 170
-    .line 171
-    .line 172
-    move-result-object v3
-
-    .line 173
-    array-length v3, v3
-
-    .line 174
-    new-array v3, v3, [I
-
-    .line 175
-    .line 176
-    sput-object v3, Lf70;->xwzp:[I
-
-    .line 177
-    .line 178
-    :try_start_e
-    sget-object v4, Leu/toneiv/preference/AppSettings;->SHOW_DEBUG_LOG:Leu/toneiv/preference/AppSettings;
-
-    .line 179
-    .line 180
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
-
-    .line 181
-    .line 182
-    .line 183
-    move-result v4
-
-    .line 184
-    aput v1, v3, v4
-    :try_end_e
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_e .. :try_end_e} :catch_e
-
-    .line 185
-    .line 186
-    :catch_e
-    :try_start_f
-    sget-object v1, Lf70;->xwzp:[I
-
-    .line 187
-    .line 188
-    sget-object v3, Leu/toneiv/preference/AppSettings;->CUSTOM_ACTION_FEEDBACK:Leu/toneiv/preference/AppSettings;
-
-    .line 189
-    .line 190
-    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
-
-    .line 191
-    .line 192
-    .line 193
-    move-result v3
-
-    .line 194
-    aput v0, v1, v3
-    :try_end_f
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_f .. :try_end_f} :catch_f
-
-    .line 195
-    .line 196
-    :catch_f
-    :try_start_10
-    sget-object v0, Lf70;->xwzp:[I
-
-    .line 197
-    .line 198
-    sget-object v1, Leu/toneiv/preference/AppSettings;->MAX_TIME_BETWEEN_ACTION_AND_SUBACTION:Leu/toneiv/preference/AppSettings;
-
-    .line 199
-    .line 200
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 201
-    .line 202
-    .line 203
-    move-result v1
-
-    .line 204
-    aput v2, v0, v1
-    :try_end_10
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_10 .. :try_end_10} :catch_10
-
-    .line 205
-    .line 206
-    :catch_10
     return-void
 .end method

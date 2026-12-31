@@ -1,21 +1,25 @@
-.class public Lm02;
-.super Ljf2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lm02;
+.super Lg80;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public nvkl:Lsz1;
+.field public e:[Lk02;
 
-.field public final rqym:Luv2;
+.field public f:I
 
-.field public tfhs:Lsz1;
+.field public g:[I
 
-.field public xwzp:Landroidx/recyclerview/widget/RecyclerView;
+.field public h:I
+
+.field public i:[Ljava/lang/Object;
+
+.field public j:I
 
 
 # direct methods
 .method public constructor <init>()V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,718 +27,533 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Luv2;
+    const/16 v0, 0x10
 
     .line 5
     .line 6
-    invoke-direct {v0, p0}, Luv2;-><init>(Lm02;)V
+    new-array v1, v0, [Lk02;
 
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lm02;->rqym:Luv2;
+    iput-object v1, p0, Lm02;->e:[Lk02;
 
+    .line 9
     .line 10
+    new-array v1, v0, [I
+
     .line 11
+    .line 12
+    iput-object v1, p0, Lm02;->g:[I
+
+    .line 13
+    .line 14
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    iput-object v0, p0, Lm02;->i:[Ljava/lang/Object;
+
+    .line 17
+    .line 18
     return-void
-.end method
-
-.method public static nvkl(Landroid/view/View;Ltg0;)I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1, p0}, Ltg0;->bgdu(Landroid/view/View;)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    invoke-virtual {p1, p0}, Ltg0;->nvkl(Landroid/view/View;)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    div-int/lit8 p0, p0, 0x2
-
-    .line 10
-    .line 11
-    add-int/2addr p0, v0
-
-    .line 12
-    invoke-virtual {p1}, Ltg0;->d()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    invoke-virtual {p1}, Ltg0;->e()I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result p1
-
-    .line 20
-    div-int/lit8 p1, p1, 0x2
-
-    .line 21
-    .line 22
-    add-int/2addr p1, v0
-
-    .line 23
-    sub-int/2addr p0, p1
-
-    .line 24
-    return p0
-.end method
-
-.method public static tfhs(Landroidx/recyclerview/widget/bgdu;Ltg0;)Landroid/view/View;
-    .locals 8
-
-    .line 1
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/bgdu;->z()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    if-nez v0, :cond_0
-
-    .line 7
-    .line 8
-    return-object v1
-
-    .line 9
-    :cond_0
-    invoke-virtual {p1}, Ltg0;->d()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v2
-
-    .line 13
-    invoke-virtual {p1}, Ltg0;->e()I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v3
-
-    .line 17
-    div-int/lit8 v3, v3, 0x2
-
-    .line 18
-    .line 19
-    add-int/2addr v3, v2
-
-    .line 20
-    const v2, 0x7fffffff
-
-    .line 21
-    .line 22
-    .line 23
-    const/4 v4, 0x0
-
-    .line 24
-    :goto_0
-    if-ge v4, v0, :cond_2
-
-    .line 25
-    .line 26
-    invoke-virtual {p0, v4}, Landroidx/recyclerview/widget/bgdu;->y(I)Landroid/view/View;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v5
-
-    .line 30
-    invoke-virtual {p1, v5}, Ltg0;->bgdu(Landroid/view/View;)I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v6
-
-    .line 34
-    invoke-virtual {p1, v5}, Ltg0;->nvkl(Landroid/view/View;)I
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v7
-
-    .line 38
-    div-int/lit8 v7, v7, 0x2
-
-    .line 39
-    .line 40
-    add-int/2addr v7, v6
-
-    .line 41
-    sub-int/2addr v7, v3
-
-    .line 42
-    invoke-static {v7}, Ljava/lang/Math;->abs(I)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v6
-
-    .line 46
-    if-ge v6, v2, :cond_1
-
-    .line 47
-    .line 48
-    move-object v1, v5
-
-    .line 49
-    move v2, v6
-
-    .line 50
-    :cond_1
-    add-int/lit8 v4, v4, 0x1
-
-    .line 51
-    .line 52
-    goto :goto_0
-
-    .line 53
-    :cond_2
-    return-object v1
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
-    :cond_0
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/bgdu;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    if-nez v0, :cond_1
-
-    .line 11
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_1
-    invoke-virtual {p0, v0}, Lm02;->bgdu(Landroidx/recyclerview/widget/bgdu;)Landroid/view/View;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v1
-
-    .line 17
-    if-nez v1, :cond_2
-
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_2
-    invoke-virtual {p0, v0, v1}, Lm02;->rqym(Landroidx/recyclerview/widget/bgdu;Landroid/view/View;)[I
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    const/4 v1, 0x0
-
-    .line 25
-    aget v2, v0, v1
-
-    .line 26
-    .line 27
-    const/4 v3, 0x1
-
-    .line 28
-    if-nez v2, :cond_4
-
-    .line 29
-    .line 30
-    aget v4, v0, v3
-
-    .line 31
-    .line 32
-    if-eqz v4, :cond_3
-
-    .line 33
-    .line 34
-    goto :goto_1
-
-    .line 35
-    :cond_3
-    :goto_0
-    return-void
-
-    .line 36
-    :cond_4
-    :goto_1
-    iget-object p0, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
-
-    .line 37
-    .line 38
-    aget v0, v0, v3
-
-    .line 39
-    .line 40
-    invoke-virtual {p0, v2, v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->f0(IIZ)V
-
-    .line 41
-    .line 42
-    .line 43
-    return-void
-.end method
-
-.method public bgdu(Landroidx/recyclerview/widget/bgdu;)Landroid/view/View;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/bgdu;->i()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1}, Lm02;->mpow(Landroidx/recyclerview/widget/bgdu;)Ltg0;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    invoke-static {p1, p0}, Lm02;->tfhs(Landroidx/recyclerview/widget/bgdu;Ltg0;)Landroid/view/View;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-
-    .line 16
-    :cond_0
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/bgdu;->h()Z
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v0
-
-    .line 20
-    if-eqz v0, :cond_1
-
-    .line 21
-    .line 22
-    invoke-virtual {p0, p1}, Lm02;->cjea(Landroidx/recyclerview/widget/bgdu;)Ltg0;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
-
-    .line 26
-    invoke-static {p1, p0}, Lm02;->tfhs(Landroidx/recyclerview/widget/bgdu;Ltg0;)Landroid/view/View;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    return-object p0
-
-    .line 31
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 32
-    return-object p0
-.end method
-
-.method public final cjea(Landroidx/recyclerview/widget/bgdu;)Ltg0;
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lm02;->tfhs:Lsz1;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, v0, Ltg0;->rqym:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast v0, Landroidx/recyclerview/widget/bgdu;
-
-    .line 8
-    .line 9
-    if-eq v0, p1, :cond_1
-
-    .line 10
-    .line 11
-    :cond_0
-    new-instance v0, Lsz1;
-
-    .line 12
-    .line 13
-    const/4 v1, 0x0
-
-    .line 14
-    invoke-direct {v0, p1, v1}, Lsz1;-><init>(Landroidx/recyclerview/widget/bgdu;I)V
-
-    .line 15
-    .line 16
-    .line 17
-    iput-object v0, p0, Lm02;->tfhs:Lsz1;
-
-    .line 18
-    .line 19
-    :cond_1
-    iget-object p0, p0, Lm02;->tfhs:Lsz1;
-
-    .line 20
-    .line 21
-    return-object p0
-.end method
-
-.method public final mpow(Landroidx/recyclerview/widget/bgdu;)Ltg0;
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lm02;->nvkl:Lsz1;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, v0, Ltg0;->rqym:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast v0, Landroidx/recyclerview/widget/bgdu;
-
-    .line 8
-    .line 9
-    if-eq v0, p1, :cond_1
-
-    .line 10
-    .line 11
-    :cond_0
-    new-instance v0, Lsz1;
-
-    .line 12
-    .line 13
-    const/4 v1, 0x1
-
-    .line 14
-    invoke-direct {v0, p1, v1}, Lsz1;-><init>(Landroidx/recyclerview/widget/bgdu;I)V
-
-    .line 15
-    .line 16
-    .line 17
-    iput-object v0, p0, Lm02;->nvkl:Lsz1;
-
-    .line 18
-    .line 19
-    :cond_1
-    iget-object p0, p0, Lm02;->nvkl:Lsz1;
-
-    .line 20
-    .line 21
-    return-object p0
-.end method
-
-.method public final rqym(Landroidx/recyclerview/widget/bgdu;Landroid/view/View;)[I
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    new-array v0, v0, [I
-
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/bgdu;->h()Z
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v1
-
-    .line 8
-    const/4 v2, 0x0
-
-    .line 9
-    if-eqz v1, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, p1}, Lm02;->cjea(Landroidx/recyclerview/widget/bgdu;)Ltg0;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    invoke-static {p2, v1}, Lm02;->nvkl(Landroid/view/View;Ltg0;)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    aput v1, v0, v2
-
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_0
-    aput v2, v0, v2
-
-    .line 23
-    .line 24
-    :goto_0
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/bgdu;->i()Z
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v1
-
-    .line 28
-    const/4 v3, 0x1
-
-    .line 29
-    if-eqz v1, :cond_1
-
-    .line 30
-    .line 31
-    invoke-virtual {p0, p1}, Lm02;->mpow(Landroidx/recyclerview/widget/bgdu;)Ltg0;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object p0
-
-    .line 35
-    invoke-static {p2, p0}, Lm02;->nvkl(Landroid/view/View;Ltg0;)I
-
-    .line 36
-    .line 37
-    .line 38
-    move-result p0
-
-    .line 39
-    aput p0, v0, v3
-
-    .line 40
-    .line 41
-    return-object v0
-
-    .line 42
-    :cond_1
-    aput v2, v0, v3
-
-    .line 43
-    .line 44
-    return-object v0
-.end method
-
-.method public final xwzp(Landroidx/recyclerview/widget/RecyclerView;)V
+.method public final b0()V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
+    const/4 v0, 0x0
 
     .line 2
+    iput v0, p0, Lm02;->f:I
+
     .line 3
-    if-ne v0, p1, :cond_0
-
     .line 4
-    .line 5
-    goto :goto_0
+    iput v0, p0, Lm02;->h:I
 
+    .line 5
     .line 6
-    :cond_0
-    iget-object v1, p0, Lm02;->rqym:Luv2;
+    iget-object v1, p0, Lm02;->i:[Ljava/lang/Object;
 
     .line 7
     .line 8
-    if-eqz v0, :cond_2
+    iget v2, p0, Lm02;->j:I
 
     .line 9
     .line 10
-    iget-object v0, v0, Landroidx/recyclerview/widget/RecyclerView;->h0:Ljava/util/ArrayList;
+    invoke-static {v1, v0, v2}, Lkotlin/collections/ArraysKt;->m([Ljava/lang/Object;II)V
 
     .line 11
     .line 12
-    if-eqz v0, :cond_1
+    .line 13
+    iput v0, p0, Lm02;->j:I
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final c0(Lvk;Luw2;Lwh2;Ll02;)V
+    .locals 8
+
+    .line 1
+    iget v0, p0, Lm02;->f:I
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_2
+
+    .line 4
+    .line 5
+    new-instance v2, Lnz0;
+
+    .line 6
+    .line 7
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object p0, v2, Lnz0;->tfhs:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    iget-object v0, v2, Lnz0;->tfhs:Ljava/lang/Object;
 
     .line 13
     .line 14
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    check-cast v0, Lm02;
 
     .line 15
     .line 16
+    :goto_0
+    iget-object v1, v0, Lm02;->e:[Lk02;
+
     .line 17
-    :cond_1
-    iget-object v0, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
-
     .line 18
-    .line 19
-    const/4 v2, 0x0
+    iget v3, v2, Lnz0;->xwzp:I
 
+    .line 19
     .line 20
-    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->setOnFlingListener(Ljf2;)V
+    aget-object v1, v1, v3
 
     .line 21
     .line 22
-    .line 23
-    :cond_2
-    iput-object p1, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-virtual {v1, v2}, Lk02;->rqym(Lnz0;)Ldz0;
 
+    .line 23
     .line 24
     .line 25
-    if-eqz p1, :cond_4
+    move-result-object v7
 
     .line 26
+    move-object v3, p1
+
     .line 27
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getOnFlingListener()Ljf2;
+    move-object v4, p2
 
     .line 28
+    move-object v5, p3
+
     .line 29
+    move-object v6, p4
+
     .line 30
-    move-result-object p1
+    :try_start_0
+    invoke-virtual/range {v1 .. v6}, Lk02;->xwzp(Lnz0;Lvk;Luw2;Lwh2;Ll02;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 31
-    if-nez p1, :cond_3
-
     .line 32
     .line 33
-    iget-object p1, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
+    iget p1, v2, Lnz0;->xwzp:I
 
     .line 34
     .line 35
-    invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/RecyclerView;->c(Llf2;)V
+    iget p2, v0, Lm02;->f:I
 
     .line 36
     .line 37
-    .line 38
-    iget-object p1, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
+    if-lt p1, p2, :cond_0
 
+    .line 38
     .line 39
+    goto :goto_2
+
     .line 40
-    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/RecyclerView;->setOnFlingListener(Ljf2;)V
+    :cond_0
+    iget-object p3, v0, Lm02;->e:[Lk02;
 
     .line 41
     .line 42
+    aget-object p3, p3, p1
+
     .line 43
-    new-instance p1, Landroid/widget/Scroller;
-
     .line 44
+    iget p4, v2, Lnz0;->rqym:I
+
     .line 45
-    iget-object v0, p0, Lm02;->xwzp:Landroidx/recyclerview/widget/RecyclerView;
-
     .line 46
+    iget v1, p3, Lk02;->xwzp:I
+
     .line 47
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 48
-    .line 49
-    .line 50
-    move-result-object v0
+    add-int/2addr p4, v1
 
+    .line 49
+    iput p4, v2, Lnz0;->rqym:I
+
+    .line 50
     .line 51
-    new-instance v1, Landroid/view/animation/DecelerateInterpolator;
+    iget p4, v2, Lnz0;->nvkl:I
 
     .line 52
     .line 53
-    invoke-direct {v1}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
+    iget p3, p3, Lk02;->rqym:I
 
     .line 54
     .line 55
+    add-int/2addr p4, p3
+
     .line 56
-    invoke-direct {p1, v0, v1}, Landroid/widget/Scroller;-><init>(Landroid/content/Context;Landroid/view/animation/Interpolator;)V
+    iput p4, v2, Lnz0;->nvkl:I
 
     .line 57
     .line 58
+    add-int/lit8 p1, p1, 0x1
+
     .line 59
-    invoke-virtual {p0}, Lm02;->a()V
+    .line 60
+    iput p1, v2, Lnz0;->xwzp:I
+
+    .line 61
+    .line 62
+    if-ge p1, p2, :cond_2
+
+    .line 63
+    .line 64
+    move-object p1, v3
+
+    .line 65
+    move-object p2, v4
+
+    .line 66
+    move-object p3, v5
+
+    .line 67
+    move-object p4, v6
+
+    .line 68
+    goto :goto_0
+
+    .line 69
+    :catchall_0
+    move-exception v0
+
+    .line 70
+    move-object p0, v0
+
+    .line 71
+    if-nez v6, :cond_1
+
+    .line 72
+    .line 73
+    goto :goto_1
+
+    .line 74
+    :cond_1
+    new-instance p1, Lo5;
+
+    .line 75
+    .line 76
+    const/16 p2, 0x8
+
+    .line 77
+    .line 78
+    invoke-direct {p1, v7, v4, v6, p2}, Lo5;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-static {p0, p1}, Lt71;->A(Ljava/lang/Throwable;Lay0;)Z
+
+    .line 82
+    .line 83
+    .line 84
+    :goto_1
+    throw p0
+
+    .line 85
+    :cond_2
+    :goto_2
+    invoke-virtual {p0}, Lm02;->b0()V
+
+    .line 86
+    .line 87
+    .line 88
+    return-void
+.end method
+
+.method public final d0()Z
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lm02;->f:I
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+.end method
+
+.method public final e0(Lk02;)V
+    .locals 7
+
+    .line 1
+    iget v0, p0, Lm02;->f:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lm02;->e:[Lk02;
+
+    .line 4
+    .line 5
+    array-length v2, v1
+
+    .line 6
+    const/16 v3, 0x400
+
+    .line 7
+    .line 8
+    const/4 v4, 0x0
+
+    .line 9
+    if-ne v0, v2, :cond_1
+
+    .line 10
+    .line 11
+    if-le v0, v3, :cond_0
+
+    .line 12
+    .line 13
+    move v2, v3
+
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    move v2, v0
+
+    .line 16
+    :goto_0
+    add-int/2addr v2, v0
+
+    .line 17
+    new-array v2, v2, [Lk02;
+
+    .line 18
+    .line 19
+    invoke-static {v1, v4, v2, v4, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 20
+    .line 21
+    .line 22
+    iput-object v2, p0, Lm02;->e:[Lk02;
+
+    .line 23
+    .line 24
+    :cond_1
+    iget v0, p0, Lm02;->h:I
+
+    .line 25
+    .line 26
+    iget v1, p1, Lk02;->xwzp:I
+
+    .line 27
+    .line 28
+    iget v2, p1, Lk02;->rqym:I
+
+    .line 29
+    .line 30
+    add-int/2addr v0, v1
+
+    .line 31
+    iget-object v1, p0, Lm02;->g:[I
+
+    .line 32
+    .line 33
+    array-length v5, v1
+
+    .line 34
+    if-le v0, v5, :cond_4
+
+    .line 35
+    .line 36
+    if-le v5, v3, :cond_2
+
+    .line 37
+    .line 38
+    move v6, v3
+
+    .line 39
+    goto :goto_1
+
+    .line 40
+    :cond_2
+    move v6, v5
+
+    .line 41
+    :goto_1
+    add-int/2addr v6, v5
+
+    .line 42
+    if-ge v6, v0, :cond_3
+
+    .line 43
+    .line 44
+    goto :goto_2
+
+    .line 45
+    :cond_3
+    move v0, v6
+
+    .line 46
+    :goto_2
+    new-array v0, v0, [I
+
+    .line 47
+    .line 48
+    invoke-static {v1, v0, v4, v4, v5}, Lkotlin/collections/ArraysKt;->f([I[IIII)V
+
+    .line 49
+    .line 50
+    .line 51
+    iput-object v0, p0, Lm02;->g:[I
+
+    .line 52
+    .line 53
+    :cond_4
+    iget v0, p0, Lm02;->j:I
+
+    .line 54
+    .line 55
+    add-int/2addr v0, v2
+
+    .line 56
+    iget-object v1, p0, Lm02;->i:[Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    array-length v5, v1
+
+    .line 59
+    if-le v0, v5, :cond_7
 
     .line 60
     .line 61
-    .line 62
-    return-void
+    if-le v5, v3, :cond_5
 
+    .line 62
     .line 63
-    :cond_3
-    const-string p0, "An instance of OnFlingListener already set."
+    goto :goto_3
 
     .line 64
+    :cond_5
+    move v3, v5
+
     .line 65
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    :goto_3
+    add-int/2addr v3, v5
 
     .line 66
+    if-ge v3, v0, :cond_6
+
     .line 67
     .line 68
-    :cond_4
-    :goto_0
+    goto :goto_4
+
+    .line 69
+    :cond_6
+    move v0, v3
+
+    .line 70
+    :goto_4
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 71
+    .line 72
+    invoke-static {v1, v4, v0, v4, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 73
+    .line 74
+    .line 75
+    iput-object v0, p0, Lm02;->i:[Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    :cond_7
+    iget-object v0, p0, Lm02;->e:[Lk02;
+
+    .line 78
+    .line 79
+    iget v1, p0, Lm02;->f:I
+
+    .line 80
+    .line 81
+    add-int/lit8 v3, v1, 0x1
+
+    .line 82
+    .line 83
+    iput v3, p0, Lm02;->f:I
+
+    .line 84
+    .line 85
+    aput-object p1, v0, v1
+
+    .line 86
+    .line 87
+    iget v0, p0, Lm02;->h:I
+
+    .line 88
+    .line 89
+    iget p1, p1, Lk02;->xwzp:I
+
+    .line 90
+    .line 91
+    add-int/2addr v0, p1
+
+    .line 92
+    iput v0, p0, Lm02;->h:I
+
+    .line 93
+    .line 94
+    iget p1, p0, Lm02;->j:I
+
+    .line 95
+    .line 96
+    add-int/2addr p1, v2
+
+    .line 97
+    iput p1, p0, Lm02;->j:I
+
+    .line 98
+    .line 99
     return-void
 .end method

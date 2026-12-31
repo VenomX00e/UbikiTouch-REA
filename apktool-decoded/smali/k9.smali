@@ -1,27 +1,27 @@
 .class public final synthetic Lk9;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lr72;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic cjea:Ljava/lang/ref/WeakReference;
+.field public final synthetic cjea:I
 
-.field public final synthetic mpow:Ljava/lang/String;
+.field public final synthetic mpow:Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/ref/WeakReference;Ljava/lang/String;)V
+.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lk9;->cjea:Ljava/lang/ref/WeakReference;
+    iput p2, p0, Lk9;->cjea:I
 
     .line 2
     .line 3
-    iput-object p2, p0, Lk9;->mpow:Ljava/lang/String;
+    iput-object p1, p0, Lk9;->mpow:Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;
 
     .line 4
     .line 5
@@ -35,74 +35,179 @@
 
 
 # virtual methods
-.method public bgdu(Lar;Lnt0;)V
-    .locals 3
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lj9;
+    iget p1, p0, Lk9;->cjea:I
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     .line 4
-    iget-object v2, p0, Lk9;->mpow:Ljava/lang/String;
+    iget-object p0, p0, Lk9;->mpow:Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;
 
     .line 5
     .line 6
-    invoke-direct {v0, v2, p1, p2, v1}, Lj9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    packed-switch p1, :pswitch_data_0
 
     .line 7
     .line 8
     .line 9
-    iget-object p0, p0, Lk9;->cjea:Ljava/lang/ref/WeakReference;
+    sget-object p1, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
 
     .line 10
     .line 11
-    invoke-static {p0, v0}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->l(Ljava/lang/ref/WeakReference;Lm9;)V
+    new-instance p1, Landroid/content/Intent;
 
     .line 12
     .line 13
-    .line 14
-    return-void
-.end method
-
-.method public xwzp(Lar;)V
-    .locals 2
-
-    .line 1
-    sget-object v0, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
-
-    .line 2
-    .line 3
-    iget p1, p1, Lar;->xwzp:I
-
-    .line 4
-    .line 5
-    new-instance p1, Lz8;
-
-    .line 6
-    .line 7
-    const/4 v0, 0x2
-
-    .line 8
-    iget-object v1, p0, Lk9;->mpow:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-direct {p1, v1, v0}, Lz8;-><init>(Ljava/lang/String;I)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lk9;->cjea:Ljava/lang/ref/WeakReference;
+    const-class v0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
 
     .line 14
     .line 15
-    invoke-static {p0, p1}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->l(Ljava/lang/ref/WeakReference;Lm9;)V
+    invoke-direct {p1, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 16
     .line 17
     .line 18
+    const v0, 0x10008000
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {p1, v0}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 22
+    .line 23
+    .line 24
+    const-string v0, "BUY_PRO_VERSION_ACTION"
+
+    .line 25
+    .line 26
+    invoke-virtual {p1, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
+    .line 30
+    .line 31
+    .line 32
     return-void
+
+    .line 33
+    :pswitch_0
+    sget-object p1, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
+
+    .line 34
+    .line 35
+    const-string p1, "sub_gold_monthly"
+
+    .line 36
+    .line 37
+    invoke-virtual {p0, p1}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->d(Ljava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+
+    .line 41
+    :pswitch_1
+    sget-object p1, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
+
+    .line 42
+    .line 43
+    const-string p1, "sub_silver_monthly"
+
+    .line 44
+    .line 45
+    invoke-virtual {p0, p1}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->d(Ljava/lang/String;)V
+
+    .line 46
+    .line 47
+    .line 48
+    return-void
+
+    .line 49
+    :pswitch_2
+    sget-object p1, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
+
+    .line 50
+    .line 51
+    const-string p1, "sub_bronze_monthly"
+
+    .line 52
+    .line 53
+    invoke-virtual {p0, p1}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->d(Ljava/lang/String;)V
+
+    .line 54
+    .line 55
+    .line 56
+    return-void
+
+    .line 57
+    :pswitch_3
+    sget-object p1, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
+
+    .line 58
+    .line 59
+    const-string p1, "tip_gold_consumable"
+
+    .line 60
+    .line 61
+    invoke-virtual {p0, p1, v0}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->f(Ljava/lang/String;Lh92;)V
+
+    .line 62
+    .line 63
+    .line 64
+    return-void
+
+    .line 65
+    :pswitch_4
+    sget-object p1, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
+
+    .line 66
+    .line 67
+    const-string p1, "tip_silver_consumable"
+
+    .line 68
+    .line 69
+    invoke-virtual {p0, p1, v0}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->f(Ljava/lang/String;Lh92;)V
+
+    .line 70
+    .line 71
+    .line 72
+    return-void
+
+    .line 73
+    :pswitch_5
+    sget-object p1, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->m:Ljava/util/List;
+
+    .line 74
+    .line 75
+    const-string p1, "tip_bronze_consumable"
+
+    .line 76
+    .line 77
+    invoke-virtual {p0, p1, v0}, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;->f(Ljava/lang/String;Lh92;)V
+
+    .line 78
+    .line 79
+    .line 80
+    return-void
+
+    .line 81
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

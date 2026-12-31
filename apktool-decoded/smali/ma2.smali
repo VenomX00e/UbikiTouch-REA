@@ -3,1342 +3,1990 @@
 
 
 # static fields
-.field public static BOTTOM_END:I = 0x7f0a0001
+.field public static appcompat_dialog_background_inset:I = 0x7f07005a
 
-.field public static BOTTOM_START:I = 0x7f0a0002
+.field public static clock_face_margin_start:I = 0x7f070073
 
-.field public static NO_DEBUG:I = 0x7f0a0006
+.field public static default_navigation_active_text_size:I = 0x7f070086
 
-.field public static SHOW_ALL:I = 0x7f0a0008
+.field public static default_navigation_text_size:I = 0x7f070087
 
-.field public static SHOW_PATH:I = 0x7f0a0009
+.field public static design_appbar_elevation:I = 0x7f070089
 
-.field public static SHOW_PROGRESS:I = 0x7f0a000a
+.field public static design_bottom_navigation_active_item_max_width:I = 0x7f07008a
 
-.field public static TOP_END:I = 0x7f0a000c
+.field public static design_bottom_navigation_active_item_min_width:I = 0x7f07008b
 
-.field public static TOP_START:I = 0x7f0a000d
+.field public static design_bottom_navigation_active_text_size:I = 0x7f07008c
 
-.field public static above:I = 0x7f0a001b
+.field public static design_bottom_navigation_elevation:I = 0x7f07008d
 
-.field public static accelerate:I = 0x7f0a001c
+.field public static design_bottom_navigation_height:I = 0x7f07008e
 
-.field public static accessibility_action_clickable_span:I = 0x7f0a001d
+.field public static design_bottom_navigation_icon_size:I = 0x7f07008f
 
-.field public static accessibility_custom_action_0:I = 0x7f0a001e
+.field public static design_bottom_navigation_item_max_width:I = 0x7f070090
 
-.field public static accessibility_custom_action_1:I = 0x7f0a001f
+.field public static design_bottom_navigation_item_min_width:I = 0x7f070091
 
-.field public static accessibility_custom_action_10:I = 0x7f0a0020
+.field public static design_bottom_navigation_label_padding:I = 0x7f070092
 
-.field public static accessibility_custom_action_11:I = 0x7f0a0021
+.field public static design_bottom_navigation_margin:I = 0x7f070093
 
-.field public static accessibility_custom_action_12:I = 0x7f0a0022
+.field public static design_bottom_navigation_shadow_height:I = 0x7f070094
 
-.field public static accessibility_custom_action_13:I = 0x7f0a0023
+.field public static design_bottom_navigation_text_size:I = 0x7f070095
 
-.field public static accessibility_custom_action_14:I = 0x7f0a0024
+.field public static design_bottom_sheet_elevation:I = 0x7f070096
 
-.field public static accessibility_custom_action_15:I = 0x7f0a0025
+.field public static design_bottom_sheet_modal_elevation:I = 0x7f070097
 
-.field public static accessibility_custom_action_16:I = 0x7f0a0026
+.field public static design_bottom_sheet_peek_height_min:I = 0x7f070098
 
-.field public static accessibility_custom_action_17:I = 0x7f0a0027
+.field public static design_fab_border_width:I = 0x7f070099
 
-.field public static accessibility_custom_action_18:I = 0x7f0a0028
+.field public static design_fab_elevation:I = 0x7f07009a
 
-.field public static accessibility_custom_action_19:I = 0x7f0a0029
+.field public static design_fab_image_size:I = 0x7f07009b
 
-.field public static accessibility_custom_action_2:I = 0x7f0a002a
+.field public static design_fab_size_mini:I = 0x7f07009c
 
-.field public static accessibility_custom_action_20:I = 0x7f0a002b
+.field public static design_fab_size_normal:I = 0x7f07009d
 
-.field public static accessibility_custom_action_21:I = 0x7f0a002c
+.field public static design_fab_translation_z_hovered_focused:I = 0x7f07009e
 
-.field public static accessibility_custom_action_22:I = 0x7f0a002d
+.field public static design_fab_translation_z_pressed:I = 0x7f07009f
 
-.field public static accessibility_custom_action_23:I = 0x7f0a002e
+.field public static design_navigation_elevation:I = 0x7f0700a0
 
-.field public static accessibility_custom_action_24:I = 0x7f0a002f
+.field public static design_navigation_icon_padding:I = 0x7f0700a1
 
-.field public static accessibility_custom_action_25:I = 0x7f0a0030
+.field public static design_navigation_icon_size:I = 0x7f0700a2
 
-.field public static accessibility_custom_action_26:I = 0x7f0a0031
+.field public static design_navigation_item_horizontal_padding:I = 0x7f0700a3
 
-.field public static accessibility_custom_action_27:I = 0x7f0a0032
+.field public static design_navigation_item_icon_padding:I = 0x7f0700a4
 
-.field public static accessibility_custom_action_28:I = 0x7f0a0033
+.field public static design_navigation_item_vertical_padding:I = 0x7f0700a5
 
-.field public static accessibility_custom_action_29:I = 0x7f0a0034
+.field public static design_navigation_max_width:I = 0x7f0700a6
 
-.field public static accessibility_custom_action_3:I = 0x7f0a0035
+.field public static design_navigation_padding_bottom:I = 0x7f0700a7
 
-.field public static accessibility_custom_action_30:I = 0x7f0a0036
+.field public static design_navigation_separator_vertical_padding:I = 0x7f0700a8
 
-.field public static accessibility_custom_action_31:I = 0x7f0a0037
+.field public static design_snackbar_action_inline_max_width:I = 0x7f0700a9
 
-.field public static accessibility_custom_action_4:I = 0x7f0a0038
+.field public static design_snackbar_action_text_color_alpha:I = 0x7f0700aa
 
-.field public static accessibility_custom_action_5:I = 0x7f0a0039
+.field public static design_snackbar_background_corner_radius:I = 0x7f0700ab
 
-.field public static accessibility_custom_action_6:I = 0x7f0a003a
+.field public static design_snackbar_elevation:I = 0x7f0700ac
 
-.field public static accessibility_custom_action_7:I = 0x7f0a003b
+.field public static design_snackbar_extra_spacing_horizontal:I = 0x7f0700ad
 
-.field public static accessibility_custom_action_8:I = 0x7f0a003c
+.field public static design_snackbar_max_width:I = 0x7f0700ae
 
-.field public static accessibility_custom_action_9:I = 0x7f0a003d
+.field public static design_snackbar_min_width:I = 0x7f0700af
 
-.field public static actionDown:I = 0x7f0a003f
+.field public static design_snackbar_padding_horizontal:I = 0x7f0700b0
 
-.field public static actionDownUp:I = 0x7f0a0040
+.field public static design_snackbar_padding_vertical:I = 0x7f0700b1
 
-.field public static actionUp:I = 0x7f0a0041
+.field public static design_snackbar_padding_vertical_2lines:I = 0x7f0700b2
 
-.field public static action_bar:I = 0x7f0a0043
+.field public static design_snackbar_text_size:I = 0x7f0700b3
 
-.field public static action_bar_activity_content:I = 0x7f0a0044
+.field public static design_tab_max_width:I = 0x7f0700b4
 
-.field public static action_bar_container:I = 0x7f0a0045
+.field public static design_tab_scrollable_min_width:I = 0x7f0700b5
 
-.field public static action_bar_root:I = 0x7f0a0046
+.field public static design_tab_text_size:I = 0x7f0700b6
 
-.field public static action_bar_spinner:I = 0x7f0a0047
+.field public static design_tab_text_size_2line:I = 0x7f0700b7
 
-.field public static action_bar_subtitle:I = 0x7f0a0048
+.field public static design_textinput_caption_translate_y:I = 0x7f0700b8
 
-.field public static action_bar_title:I = 0x7f0a0049
+.field public static m3_alert_dialog_action_bottom_padding:I = 0x7f0700cf
 
-.field public static action_container:I = 0x7f0a0050
+.field public static m3_alert_dialog_action_top_padding:I = 0x7f0700d0
 
-.field public static action_context_bar:I = 0x7f0a0051
+.field public static m3_alert_dialog_corner_size:I = 0x7f0700d1
 
-.field public static action_divider:I = 0x7f0a0056
+.field public static m3_alert_dialog_elevation:I = 0x7f0700d2
 
-.field public static action_image:I = 0x7f0a0060
+.field public static m3_alert_dialog_icon_margin:I = 0x7f0700d3
 
-.field public static action_menu_divider:I = 0x7f0a0063
+.field public static m3_alert_dialog_icon_size:I = 0x7f0700d4
 
-.field public static action_menu_presenter:I = 0x7f0a0064
+.field public static m3_alert_dialog_title_bottom_margin:I = 0x7f0700d5
 
-.field public static action_mode_bar:I = 0x7f0a0065
+.field public static m3_appbar_expanded_title_margin_bottom:I = 0x7f0700d6
 
-.field public static action_mode_bar_stub:I = 0x7f0a0066
+.field public static m3_appbar_expanded_title_margin_horizontal:I = 0x7f0700d7
 
-.field public static action_mode_close_button:I = 0x7f0a0067
+.field public static m3_appbar_scrim_height_trigger:I = 0x7f0700d8
 
-.field public static action_text:I = 0x7f0a006b
+.field public static m3_appbar_scrim_height_trigger_large:I = 0x7f0700d9
 
-.field public static actions:I = 0x7f0a006d
+.field public static m3_appbar_scrim_height_trigger_medium:I = 0x7f0700da
 
-.field public static actions_add_trigger:I = 0x7f0a006e
+.field public static m3_appbar_size_compact:I = 0x7f0700db
 
-.field public static actions_add_trigger_text:I = 0x7f0a006f
+.field public static m3_appbar_size_large:I = 0x7f0700dc
 
-.field public static actions_advanced_settings_container:I = 0x7f0a0070
+.field public static m3_appbar_size_large_with_subtitle:I = 0x7f0700dd
 
-.field public static activity_chooser_view_content:I = 0x7f0a0071
+.field public static m3_appbar_size_medium:I = 0x7f0700de
 
-.field public static add:I = 0x7f0a0072
+.field public static m3_appbar_size_medium_with_subtitle:I = 0x7f0700df
 
-.field public static advance:I = 0x7f0a0076
+.field public static m3_back_progress_bottom_container_max_scale_x_distance:I = 0x7f0700e0
 
-.field public static alertTitle:I = 0x7f0a0077
+.field public static m3_back_progress_bottom_container_max_scale_y_distance:I = 0x7f0700e1
 
-.field public static aligned:I = 0x7f0a007a
+.field public static m3_back_progress_main_container_max_translation_y:I = 0x7f0700e2
 
-.field public static allStates:I = 0x7f0a007c
+.field public static m3_back_progress_main_container_min_edge_gap:I = 0x7f0700e3
 
-.field public static amber:I = 0x7f0a0080
+.field public static m3_back_progress_side_container_max_scale_x_distance_grow:I = 0x7f0700e4
 
-.field public static animateToEnd:I = 0x7f0a0084
+.field public static m3_back_progress_side_container_max_scale_x_distance_shrink:I = 0x7f0700e5
 
-.field public static animateToStart:I = 0x7f0a0085
+.field public static m3_back_progress_side_container_max_scale_y_distance:I = 0x7f0700e6
 
-.field public static antiClockwise:I = 0x7f0a0086
+.field public static m3_badge_horizontal_offset:I = 0x7f0700e7
 
-.field public static anticipate:I = 0x7f0a0087
+.field public static m3_badge_offset:I = 0x7f0700e8
 
-.field public static app_icon:I = 0x7f0a008b
+.field public static m3_badge_size:I = 0x7f0700e9
 
-.field public static app_tile:I = 0x7f0a008e
+.field public static m3_badge_vertical_offset:I = 0x7f0700ea
 
-.field public static app_title:I = 0x7f0a008f
+.field public static m3_badge_with_text_horizontal_offset:I = 0x7f0700eb
 
-.field public static arc:I = 0x7f0a0090
+.field public static m3_badge_with_text_offset:I = 0x7f0700ec
 
-.field public static asConfigured:I = 0x7f0a0091
+.field public static m3_badge_with_text_size:I = 0x7f0700ed
 
-.field public static async:I = 0x7f0a0092
+.field public static m3_badge_with_text_vertical_offset:I = 0x7f0700ee
 
-.field public static auto:I = 0x7f0a0093
+.field public static m3_badge_with_text_vertical_padding:I = 0x7f0700ef
 
-.field public static autoComplete:I = 0x7f0a0094
+.field public static m3_bottom_nav_item_active_indicator_height:I = 0x7f0700f0
 
-.field public static autoCompleteToEnd:I = 0x7f0a0095
+.field public static m3_bottom_nav_item_active_indicator_margin_horizontal:I = 0x7f0700f1
 
-.field public static autoCompleteToStart:I = 0x7f0a0096
+.field public static m3_bottom_nav_item_active_indicator_width:I = 0x7f0700f2
 
-.field public static autoHide:I = 0x7f0a0097
+.field public static m3_bottom_nav_item_expanded_active_indicator_height:I = 0x7f0700f3
 
-.field public static autoLimit:I = 0x7f0a0098
+.field public static m3_bottom_nav_item_padding_bottom:I = 0x7f0700f4
 
-.field public static availableSpace:I = 0x7f0a009a
+.field public static m3_bottom_nav_item_padding_top:I = 0x7f0700f5
 
-.field public static axisRelative:I = 0x7f0a009b
+.field public static m3_bottom_nav_min_height:I = 0x7f0700f6
 
-.field public static baseline:I = 0x7f0a00a0
+.field public static m3_bottom_sheet_drag_handle_bottom_padding:I = 0x7f0700f7
 
-.field public static below:I = 0x7f0a00a3
+.field public static m3_bottom_sheet_elevation:I = 0x7f0700f8
 
-.field public static bestChoice:I = 0x7f0a00a4
+.field public static m3_bottom_sheet_modal_elevation:I = 0x7f0700f9
 
-.field public static blocking:I = 0x7f0a00a5
+.field public static m3_bottomappbar_fab_cradle_margin:I = 0x7f0700fa
 
-.field public static blue:I = 0x7f0a00a7
+.field public static m3_bottomappbar_fab_cradle_rounded_corner_radius:I = 0x7f0700fb
 
-.field public static bottom:I = 0x7f0a00a9
+.field public static m3_bottomappbar_fab_cradle_vertical_offset:I = 0x7f0700fc
 
-.field public static bounce:I = 0x7f0a00b7
+.field public static m3_bottomappbar_fab_end_margin:I = 0x7f0700fd
 
-.field public static breadcrumbs:I = 0x7f0a00bc
+.field public static m3_bottomappbar_height:I = 0x7f0700fe
 
-.field public static buttonPanel:I = 0x7f0a00cf
+.field public static m3_bottomappbar_horizontal_padding:I = 0x7f0700ff
 
-.field public static button_item_raz:I = 0x7f0a00d0
+.field public static m3_btn_dialog_btn_min_width:I = 0x7f070100
 
-.field public static callMeasure:I = 0x7f0a00d3
+.field public static m3_btn_dialog_btn_spacing:I = 0x7f070101
 
-.field public static cancel_button:I = 0x7f0a00d4
+.field public static m3_btn_disabled_elevation:I = 0x7f070102
 
-.field public static carryVelocity:I = 0x7f0a00d7
+.field public static m3_btn_disabled_translation_z:I = 0x7f070103
 
-.field public static center:I = 0x7f0a00df
+.field public static m3_btn_elevated_translation_z_hovered:I = 0x7f070104
 
-.field public static centerCrop:I = 0x7f0a00e0
+.field public static m3_btn_elevation:I = 0x7f070105
 
-.field public static centerInside:I = 0x7f0a00e1
+.field public static m3_btn_group_overflow_item_icon_horizontal_padding:I = 0x7f070106
 
-.field public static chain:I = 0x7f0a00e4
+.field public static m3_btn_icon_btn_padding_left:I = 0x7f070107
 
-.field public static chain2:I = 0x7f0a00e5
+.field public static m3_btn_icon_btn_padding_right:I = 0x7f070108
 
-.field public static checkbox:I = 0x7f0a00e7
+.field public static m3_btn_icon_only_default_padding:I = 0x7f070109
 
-.field public static checked:I = 0x7f0a00e8
+.field public static m3_btn_icon_only_default_size:I = 0x7f07010a
 
-.field public static chronometer:I = 0x7f0a00ed
+.field public static m3_btn_icon_only_icon_padding:I = 0x7f07010b
 
-.field public static circle:I = 0x7f0a00ee
+.field public static m3_btn_icon_only_min_width:I = 0x7f07010c
 
-.field public static circle_center:I = 0x7f0a00ef
+.field public static m3_btn_inset:I = 0x7f07010d
 
-.field public static circular_bubble:I = 0x7f0a00f0
+.field public static m3_btn_max_width:I = 0x7f07010e
 
-.field public static clear:I = 0x7f0a00f1
+.field public static m3_btn_padding_bottom:I = 0x7f07010f
 
-.field public static clear_history:I = 0x7f0a00f2
+.field public static m3_btn_padding_left:I = 0x7f070110
 
-.field public static clear_text:I = 0x7f0a00f3
+.field public static m3_btn_padding_right:I = 0x7f070111
 
-.field public static click_0:I = 0x7f0a00f4
+.field public static m3_btn_padding_top:I = 0x7f070112
 
-.field public static click_0_container:I = 0x7f0a00f5
+.field public static m3_btn_stroke_size:I = 0x7f070113
 
-.field public static click_0_label:I = 0x7f0a00f6
+.field public static m3_btn_text_btn_icon_padding_left:I = 0x7f070114
 
-.field public static clockwise:I = 0x7f0a00f9
+.field public static m3_btn_text_btn_icon_padding_right:I = 0x7f070115
 
-.field public static close:I = 0x7f0a00fa
+.field public static m3_btn_text_btn_padding_left:I = 0x7f070116
 
-.field public static closest:I = 0x7f0a00fc
+.field public static m3_btn_text_btn_padding_right:I = 0x7f070117
 
-.field public static column:I = 0x7f0a00fe
+.field public static m3_btn_translation_z_base:I = 0x7f070118
 
-.field public static column_reverse:I = 0x7f0a00ff
+.field public static m3_btn_translation_z_hovered:I = 0x7f070119
 
-.field public static compress:I = 0x7f0a0108
+.field public static m3_card_disabled_z:I = 0x7f07011a
 
-.field public static confirm_button:I = 0x7f0a0109
+.field public static m3_card_dragged_z:I = 0x7f07011b
 
-.field public static constraint:I = 0x7f0a010c
+.field public static m3_card_elevated_disabled_z:I = 0x7f07011c
 
-.field public static container:I = 0x7f0a010e
+.field public static m3_card_elevated_dragged_z:I = 0x7f07011d
 
-.field public static content:I = 0x7f0a010f
+.field public static m3_card_elevated_elevation:I = 0x7f07011e
 
-.field public static contentPanel:I = 0x7f0a0110
+.field public static m3_card_elevated_hovered_z:I = 0x7f07011f
 
-.field public static contiguous:I = 0x7f0a0111
+.field public static m3_card_elevation:I = 0x7f070120
 
-.field public static continuousVelocity:I = 0x7f0a0112
+.field public static m3_card_hovered_z:I = 0x7f070121
 
-.field public static coordinator:I = 0x7f0a0115
+.field public static m3_card_stroke_width:I = 0x7f070122
 
-.field public static cos:I = 0x7f0a0116
+.field public static m3_carousel_debug_keyline_width:I = 0x7f070123
 
-.field public static counterclockwise:I = 0x7f0a0117
+.field public static m3_carousel_extra_small_item_size:I = 0x7f070124
 
-.field public static cpv_arrow_right:I = 0x7f0a0118
+.field public static m3_carousel_gone_size:I = 0x7f070125
 
-.field public static cpv_color_image_view:I = 0x7f0a0119
+.field public static m3_carousel_small_item_default_corner_size:I = 0x7f070126
 
-.field public static cpv_color_panel_new:I = 0x7f0a011a
+.field public static m3_carousel_small_item_size_max:I = 0x7f070127
 
-.field public static cpv_color_panel_old:I = 0x7f0a011b
+.field public static m3_carousel_small_item_size_min:I = 0x7f070128
 
-.field public static cpv_color_panel_view:I = 0x7f0a011c
+.field public static m3_chip_checked_hovered_translation_z:I = 0x7f070129
 
-.field public static cpv_color_picker_view:I = 0x7f0a011d
+.field public static m3_chip_corner_size:I = 0x7f07012a
 
-.field public static cpv_hex:I = 0x7f0a011e
+.field public static m3_chip_disabled_translation_z:I = 0x7f07012b
 
-.field public static cpv_preference_preview_color_panel:I = 0x7f0a011f
+.field public static m3_chip_dragged_translation_z:I = 0x7f07012c
 
-.field public static cradle:I = 0x7f0a0120
+.field public static m3_chip_elevated_elevation:I = 0x7f07012d
 
-.field public static currentState:I = 0x7f0a0121
+.field public static m3_chip_hovered_translation_z:I = 0x7f07012e
 
-.field public static custom:I = 0x7f0a0122
+.field public static m3_chip_icon_size:I = 0x7f07012f
 
-.field public static customPanel:I = 0x7f0a0123
+.field public static m3_comp_app_bar_container_elevation:I = 0x7f070130
 
-.field public static customValue:I = 0x7f0a0126
+.field public static m3_comp_app_bar_large_container_height:I = 0x7f070131
 
-.field public static cut:I = 0x7f0a0127
+.field public static m3_comp_app_bar_large_flexible_container_height:I = 0x7f070132
 
-.field public static date_picker_actions:I = 0x7f0a012a
+.field public static m3_comp_app_bar_medium_container_height:I = 0x7f070133
 
-.field public static decelerate:I = 0x7f0a012b
+.field public static m3_comp_app_bar_medium_flexible_container_height:I = 0x7f070134
 
-.field public static decelerateAndComplete:I = 0x7f0a012c
+.field public static m3_comp_app_bar_on_scroll_container_elevation:I = 0x7f070135
 
-.field public static decor_content_parent:I = 0x7f0a012d
+.field public static m3_comp_app_bar_search_leading_space:I = 0x7f070136
 
-.field public static default_activity_button:I = 0x7f0a012e
+.field public static m3_comp_app_bar_search_trailing_space:I = 0x7f070137
 
-.field public static deltaRelative:I = 0x7f0a0130
+.field public static m3_comp_app_bar_small_container_height:I = 0x7f070138
 
-.field public static design_bottom_sheet:I = 0x7f0a0138
+.field public static m3_comp_app_bar_small_search_container_height:I = 0x7f070139
 
-.field public static design_menu_item_action_area:I = 0x7f0a0139
+.field public static m3_comp_assist_chip_container_height:I = 0x7f07013a
 
-.field public static design_menu_item_action_area_stub:I = 0x7f0a013a
+.field public static m3_comp_assist_chip_elevated_container_elevation:I = 0x7f07013b
 
-.field public static design_menu_item_text:I = 0x7f0a013b
+.field public static m3_comp_assist_chip_flat_container_elevation:I = 0x7f07013c
 
-.field public static design_navigation_view:I = 0x7f0a013c
+.field public static m3_comp_assist_chip_flat_outline_width:I = 0x7f07013d
 
-.field public static dialog_button:I = 0x7f0a013d
+.field public static m3_comp_assist_chip_with_icon_icon_size:I = 0x7f07013e
 
-.field public static dialog_title_interval:I = 0x7f0a013e
+.field public static m3_comp_badge_large_size:I = 0x7f07013f
 
-.field public static direct:I = 0x7f0a0140
+.field public static m3_comp_badge_size:I = 0x7f070140
 
-.field public static disabled:I = 0x7f0a0145
+.field public static m3_comp_bottom_app_bar_container_elevation:I = 0x7f070141
 
-.field public static disjoint:I = 0x7f0a0146
+.field public static m3_comp_bottom_app_bar_container_height:I = 0x7f070142
 
-.field public static dismiss_button:I = 0x7f0a0147
+.field public static m3_comp_button_elevated_container_elevation:I = 0x7f070143
 
-.field public static divider:I = 0x7f0a0148
+.field public static m3_comp_button_elevated_disabled_container_elevation:I = 0x7f070144
 
-.field public static double_click_0:I = 0x7f0a014a
+.field public static m3_comp_button_filled_container_elevation:I = 0x7f070145
 
-.field public static double_click_0_container:I = 0x7f0a014b
+.field public static m3_comp_button_filled_disabled_container_elevation:I = 0x7f070146
 
-.field public static double_click_0_label:I = 0x7f0a014c
+.field public static m3_comp_button_group_connected_small_between_space:I = 0x7f070147
 
-.field public static dragAnticlockwise:I = 0x7f0a014d
+.field public static m3_comp_button_group_standard_small_between_space:I = 0x7f070148
 
-.field public static dragClockwise:I = 0x7f0a014e
+.field public static m3_comp_button_large_icon_label_space:I = 0x7f070149
 
-.field public static dragDown:I = 0x7f0a014f
+.field public static m3_comp_button_large_icon_size:I = 0x7f07014a
 
-.field public static dragEnd:I = 0x7f0a0150
+.field public static m3_comp_button_large_leading_space:I = 0x7f07014b
 
-.field public static dragLeft:I = 0x7f0a0152
+.field public static m3_comp_button_large_outlined_outline_width:I = 0x7f07014c
 
-.field public static dragRight:I = 0x7f0a0153
+.field public static m3_comp_button_large_trailing_space:I = 0x7f07014d
 
-.field public static dragStart:I = 0x7f0a0154
+.field public static m3_comp_button_medium_icon_label_space:I = 0x7f07014e
 
-.field public static dragUp:I = 0x7f0a0155
+.field public static m3_comp_button_medium_icon_size:I = 0x7f07014f
 
-.field public static dropdown_menu:I = 0x7f0a0158
+.field public static m3_comp_button_medium_leading_space:I = 0x7f070150
 
-.field public static easeIn:I = 0x7f0a015b
+.field public static m3_comp_button_medium_outlined_outline_width:I = 0x7f070151
 
-.field public static easeInOut:I = 0x7f0a015c
+.field public static m3_comp_button_medium_trailing_space:I = 0x7f070152
 
-.field public static easeOut:I = 0x7f0a015d
+.field public static m3_comp_button_outlined_focused_state_layer_opacity:I = 0x7f070153
 
-.field public static east:I = 0x7f0a015e
+.field public static m3_comp_button_outlined_hovered_state_layer_opacity:I = 0x7f070154
 
-.field public static edge:I = 0x7f0a015f
+.field public static m3_comp_button_outlined_pressed_state_layer_opacity:I = 0x7f070155
 
-.field public static edit_query:I = 0x7f0a0160
+.field public static m3_comp_button_small_icon_label_space:I = 0x7f070156
 
-.field public static edit_text_id:I = 0x7f0a0161
+.field public static m3_comp_button_small_icon_size:I = 0x7f070157
 
-.field public static elastic:I = 0x7f0a0162
+.field public static m3_comp_button_small_leading_space:I = 0x7f070158
 
-.field public static embed:I = 0x7f0a0163
+.field public static m3_comp_button_small_outlined_outline_width:I = 0x7f070159
 
-.field public static end:I = 0x7f0a0164
+.field public static m3_comp_button_small_trailing_space:I = 0x7f07015a
 
-.field public static endToStart:I = 0x7f0a0165
+.field public static m3_comp_button_text_focused_state_layer_opacity:I = 0x7f07015b
 
-.field public static entireSpace:I = 0x7f0a0168
+.field public static m3_comp_button_text_hovered_state_layer_opacity:I = 0x7f07015c
 
-.field public static escape:I = 0x7f0a0169
+.field public static m3_comp_button_text_pressed_state_layer_opacity:I = 0x7f07015d
 
-.field public static expand_activities_button:I = 0x7f0a016b
+.field public static m3_comp_button_tonal_container_elevation:I = 0x7f07015e
 
-.field public static expanded_menu:I = 0x7f0a016d
+.field public static m3_comp_button_xlarge_icon_label_space:I = 0x7f07015f
 
-.field public static fade:I = 0x7f0a0172
+.field public static m3_comp_button_xlarge_icon_size:I = 0x7f070160
 
-.field public static fill:I = 0x7f0a017d
+.field public static m3_comp_button_xlarge_leading_space:I = 0x7f070161
 
-.field public static filled:I = 0x7f0a0180
+.field public static m3_comp_button_xlarge_outlined_outline_width:I = 0x7f070162
 
-.field public static fitCenter:I = 0x7f0a0182
+.field public static m3_comp_button_xlarge_trailing_space:I = 0x7f070163
 
-.field public static fitEnd:I = 0x7f0a0183
+.field public static m3_comp_button_xsmall_icon_label_space:I = 0x7f070164
 
-.field public static fitStart:I = 0x7f0a0184
+.field public static m3_comp_button_xsmall_icon_size:I = 0x7f070165
 
-.field public static fitXY:I = 0x7f0a0186
+.field public static m3_comp_button_xsmall_leading_space:I = 0x7f070166
 
-.field public static fixed:I = 0x7f0a0187
+.field public static m3_comp_button_xsmall_outlined_outline_width:I = 0x7f070167
 
-.field public static flex_end:I = 0x7f0a0188
+.field public static m3_comp_button_xsmall_trailing_space:I = 0x7f070168
 
-.field public static flex_start:I = 0x7f0a0189
+.field public static m3_comp_checkbox_selected_disabled_container_opacity:I = 0x7f070169
 
-.field public static flip:I = 0x7f0a018a
+.field public static m3_comp_date_picker_modal_date_today_container_outline_width:I = 0x7f07016a
 
-.field public static floating:I = 0x7f0a018b
+.field public static m3_comp_date_picker_modal_header_container_height:I = 0x7f07016b
 
-.field public static forever:I = 0x7f0a018c
+.field public static m3_comp_date_picker_modal_range_selection_header_container_height:I = 0x7f07016c
 
-.field public static fragment_container_view_tag:I = 0x7f0a018d
+.field public static m3_comp_divider_thickness:I = 0x7f07016d
 
-.field public static frost:I = 0x7f0a0190
+.field public static m3_comp_elevated_card_container_elevation:I = 0x7f07016e
 
-.field public static fullscreen_header:I = 0x7f0a0191
+.field public static m3_comp_elevated_card_icon_size:I = 0x7f07016f
 
-.field public static ghost_view:I = 0x7f0a0192
+.field public static m3_comp_extended_fab_large_container_height:I = 0x7f070170
 
-.field public static ghost_view_holder:I = 0x7f0a0193
+.field public static m3_comp_extended_fab_large_icon_label_space:I = 0x7f070171
 
-.field public static gone:I = 0x7f0a0194
+.field public static m3_comp_extended_fab_large_icon_size:I = 0x7f070172
 
-.field public static gray:I = 0x7f0a0197
+.field public static m3_comp_extended_fab_large_leading_space:I = 0x7f070173
 
-.field public static gridView:I = 0x7f0a0198
+.field public static m3_comp_extended_fab_large_trailing_space:I = 0x7f070174
 
-.field public static group_divider:I = 0x7f0a0199
+.field public static m3_comp_extended_fab_medium_container_height:I = 0x7f070175
 
-.field public static guideline:I = 0x7f0a019f
+.field public static m3_comp_extended_fab_medium_icon_label_space:I = 0x7f070176
 
-.field public static header_title:I = 0x7f0a01a1
+.field public static m3_comp_extended_fab_medium_icon_size:I = 0x7f070177
 
-.field public static hidden:I = 0x7f0a01a2
+.field public static m3_comp_extended_fab_medium_leading_space:I = 0x7f070178
 
-.field public static hide_ime_id:I = 0x7f0a01a4
+.field public static m3_comp_extended_fab_medium_trailing_space:I = 0x7f070179
 
-.field public static home:I = 0x7f0a01a9
+.field public static m3_comp_extended_fab_primary_container_container_elevation:I = 0x7f07017a
 
-.field public static honorRequest:I = 0x7f0a01ab
+.field public static m3_comp_extended_fab_primary_container_focused_container_elevation:I = 0x7f07017b
 
-.field public static horizontal:I = 0x7f0a01ac
+.field public static m3_comp_extended_fab_primary_container_focused_state_layer_opacity:I = 0x7f07017c
 
-.field public static horizontal_only:I = 0x7f0a01ad
+.field public static m3_comp_extended_fab_primary_container_hovered_container_elevation:I = 0x7f07017d
 
-.field public static icon:I = 0x7f0a01be
+.field public static m3_comp_extended_fab_primary_container_hovered_state_layer_opacity:I = 0x7f07017e
 
-.field public static icon_a:I = 0x7f0a01bf
+.field public static m3_comp_extended_fab_primary_container_pressed_container_elevation:I = 0x7f07017f
 
-.field public static icon_b:I = 0x7f0a01c0
+.field public static m3_comp_extended_fab_primary_container_pressed_state_layer_opacity:I = 0x7f070180
 
-.field public static icon_c:I = 0x7f0a01c1
+.field public static m3_comp_extended_fab_small_container_height:I = 0x7f070181
 
-.field public static icon_d:I = 0x7f0a01c2
+.field public static m3_comp_extended_fab_small_icon_label_space:I = 0x7f070182
 
-.field public static icon_frame:I = 0x7f0a01c3
+.field public static m3_comp_extended_fab_small_icon_size:I = 0x7f070183
 
-.field public static icon_group:I = 0x7f0a01c4
+.field public static m3_comp_extended_fab_small_leading_space:I = 0x7f070184
 
-.field public static ignore:I = 0x7f0a01c9
+.field public static m3_comp_extended_fab_small_trailing_space:I = 0x7f070185
 
-.field public static ignoreRequest:I = 0x7f0a01ca
+.field public static m3_comp_fab_container_height:I = 0x7f070186
 
-.field public static image:I = 0x7f0a01cb
+.field public static m3_comp_fab_icon_size:I = 0x7f070187
 
-.field public static immediateStop:I = 0x7f0a01ce
+.field public static m3_comp_fab_large_container_height:I = 0x7f070188
 
-.field public static import_container:I = 0x7f0a01cf
+.field public static m3_comp_fab_large_icon_size:I = 0x7f070189
 
-.field public static import_icon:I = 0x7f0a01d0
+.field public static m3_comp_fab_medium_container_height:I = 0x7f07018a
 
-.field public static included:I = 0x7f0a01d1
+.field public static m3_comp_fab_medium_icon_size:I = 0x7f07018b
 
-.field public static indeterminate:I = 0x7f0a01d2
+.field public static m3_comp_fab_primary_container_container_elevation:I = 0x7f07018c
 
-.field public static indicator_arrow:I = 0x7f0a01d3
+.field public static m3_comp_fab_primary_container_focused_container_elevation:I = 0x7f07018d
 
-.field public static indicator_container:I = 0x7f0a01d4
+.field public static m3_comp_fab_primary_container_focused_state_layer_opacity:I = 0x7f07018e
 
-.field public static indicator_horizontal:I = 0x7f0a01d5
+.field public static m3_comp_fab_primary_container_hovered_container_elevation:I = 0x7f07018f
 
-.field public static indicator_vertical:I = 0x7f0a01d6
+.field public static m3_comp_fab_primary_container_hovered_state_layer_opacity:I = 0x7f070190
 
-.field public static indirect:I = 0x7f0a01d7
+.field public static m3_comp_fab_primary_container_pressed_container_elevation:I = 0x7f070191
 
-.field public static info:I = 0x7f0a01d8
+.field public static m3_comp_fab_primary_container_pressed_state_layer_opacity:I = 0x7f070192
 
-.field public static invisible:I = 0x7f0a01db
+.field public static m3_comp_fab_small_container_height:I = 0x7f070193
 
-.field public static inward:I = 0x7f0a01dc
+.field public static m3_comp_fab_small_icon_size:I = 0x7f070194
 
-.field public static isb_progress:I = 0x7f0a01de
+.field public static m3_comp_filled_autocomplete_menu_container_elevation:I = 0x7f070195
 
-.field public static italic:I = 0x7f0a01df
+.field public static m3_comp_filled_card_container_elevation:I = 0x7f070196
 
-.field public static item_touch_helper_previous_elevation:I = 0x7f0a01e0
+.field public static m3_comp_filled_card_dragged_state_layer_opacity:I = 0x7f070197
 
-.field public static jumpToEnd:I = 0x7f0a01e3
+.field public static m3_comp_filled_card_focus_state_layer_opacity:I = 0x7f070198
 
-.field public static jumpToStart:I = 0x7f0a01e4
+.field public static m3_comp_filled_card_hover_state_layer_opacity:I = 0x7f070199
 
-.field public static label_bottom:I = 0x7f0a01e5
+.field public static m3_comp_filled_card_icon_size:I = 0x7f07019a
 
-.field public static label_left:I = 0x7f0a01e6
+.field public static m3_comp_filled_card_pressed_state_layer_opacity:I = 0x7f07019b
 
-.field public static label_right:I = 0x7f0a01e7
+.field public static m3_comp_filled_text_field_disabled_active_indicator_opacity:I = 0x7f07019c
 
-.field public static labeled:I = 0x7f0a01e8
+.field public static m3_comp_filter_chip_container_height:I = 0x7f07019d
 
-.field public static large:I = 0x7f0a01ea
+.field public static m3_comp_filter_chip_elevated_container_elevation:I = 0x7f07019e
 
-.field public static layout:I = 0x7f0a01eb
+.field public static m3_comp_filter_chip_flat_container_elevation:I = 0x7f07019f
 
-.field public static left:I = 0x7f0a01ec
+.field public static m3_comp_filter_chip_flat_unselected_outline_width:I = 0x7f0701a0
 
-.field public static leftToRight:I = 0x7f0a01ed
+.field public static m3_comp_filter_chip_with_icon_icon_size:I = 0x7f0701a1
 
-.field public static legacy:I = 0x7f0a01ee
+.field public static m3_comp_icon_button_large_default_leading_space:I = 0x7f0701a2
 
-.field public static line1:I = 0x7f0a01f9
+.field public static m3_comp_icon_button_large_default_trailing_space:I = 0x7f0701a3
 
-.field public static line3:I = 0x7f0a01fa
+.field public static m3_comp_icon_button_large_icon_size:I = 0x7f0701a4
 
-.field public static linear:I = 0x7f0a01fb
+.field public static m3_comp_icon_button_large_narrow_leading_space:I = 0x7f0701a5
 
-.field public static list:I = 0x7f0a01fd
+.field public static m3_comp_icon_button_large_narrow_trailing_space:I = 0x7f0701a6
 
-.field public static listMode:I = 0x7f0a01fe
+.field public static m3_comp_icon_button_large_outlined_outline_width:I = 0x7f0701a7
 
-.field public static list_actions:I = 0x7f0a01ff
+.field public static m3_comp_icon_button_large_wide_leading_space:I = 0x7f0701a8
 
-.field public static list_edges:I = 0x7f0a0200
+.field public static m3_comp_icon_button_large_wide_trailing_space:I = 0x7f0701a9
 
-.field public static list_edges_bottom:I = 0x7f0a0201
+.field public static m3_comp_icon_button_medium_default_leading_space:I = 0x7f0701aa
 
-.field public static list_edges_groups:I = 0x7f0a0202
+.field public static m3_comp_icon_button_medium_default_trailing_space:I = 0x7f0701ab
 
-.field public static list_edges_left:I = 0x7f0a0203
+.field public static m3_comp_icon_button_medium_icon_size:I = 0x7f0701ac
 
-.field public static list_edges_right:I = 0x7f0a0204
+.field public static m3_comp_icon_button_medium_narrow_leading_space:I = 0x7f0701ad
 
-.field public static list_item:I = 0x7f0a0205
+.field public static m3_comp_icon_button_medium_narrow_trailing_space:I = 0x7f0701ae
 
-.field public static long_click_0:I = 0x7f0a0208
+.field public static m3_comp_icon_button_medium_outlined_outline_width:I = 0x7f0701af
 
-.field public static long_click_0_container:I = 0x7f0a0209
+.field public static m3_comp_icon_button_medium_wide_leading_space:I = 0x7f0701b0
 
-.field public static long_click_0_label:I = 0x7f0a020a
+.field public static m3_comp_icon_button_medium_wide_trailing_space:I = 0x7f0701b1
 
-.field public static m3_side_sheet:I = 0x7f0a020f
+.field public static m3_comp_icon_button_small_default_leading_space:I = 0x7f0701b2
 
-.field public static marquee:I = 0x7f0a0212
+.field public static m3_comp_icon_button_small_default_trailing_space:I = 0x7f0701b3
 
-.field public static masked:I = 0x7f0a0214
+.field public static m3_comp_icon_button_small_icon_size:I = 0x7f0701b4
 
-.field public static match_constraint:I = 0x7f0a0215
+.field public static m3_comp_icon_button_small_narrow_leading_space:I = 0x7f0701b5
 
-.field public static match_parent:I = 0x7f0a0216
+.field public static m3_comp_icon_button_small_narrow_trailing_space:I = 0x7f0701b6
 
-.field public static material_clock_display:I = 0x7f0a0217
+.field public static m3_comp_icon_button_small_outlined_outline_width:I = 0x7f0701b7
 
-.field public static material_clock_display_and_toggle:I = 0x7f0a0218
+.field public static m3_comp_icon_button_small_wide_leading_space:I = 0x7f0701b8
 
-.field public static material_clock_face:I = 0x7f0a0219
+.field public static m3_comp_icon_button_small_wide_trailing_space:I = 0x7f0701b9
 
-.field public static material_clock_hand:I = 0x7f0a021a
+.field public static m3_comp_icon_button_xlarge_default_leading_space:I = 0x7f0701ba
 
-.field public static material_clock_level:I = 0x7f0a021b
+.field public static m3_comp_icon_button_xlarge_default_trailing_space:I = 0x7f0701bb
 
-.field public static material_clock_period_am_button:I = 0x7f0a021c
+.field public static m3_comp_icon_button_xlarge_icon_size:I = 0x7f0701bc
 
-.field public static material_clock_period_pm_button:I = 0x7f0a021d
+.field public static m3_comp_icon_button_xlarge_narrow_leading_space:I = 0x7f0701bd
 
-.field public static material_clock_period_toggle:I = 0x7f0a021e
+.field public static m3_comp_icon_button_xlarge_narrow_trailing_space:I = 0x7f0701be
 
-.field public static material_hour_text_input:I = 0x7f0a021f
+.field public static m3_comp_icon_button_xlarge_outlined_outline_width:I = 0x7f0701bf
 
-.field public static material_hour_tv:I = 0x7f0a0220
+.field public static m3_comp_icon_button_xlarge_wide_leading_space:I = 0x7f0701c0
 
-.field public static material_label:I = 0x7f0a0221
+.field public static m3_comp_icon_button_xlarge_wide_trailing_space:I = 0x7f0701c1
 
-.field public static material_minute_text_input:I = 0x7f0a0222
+.field public static m3_comp_icon_button_xsmall_default_leading_space:I = 0x7f0701c2
 
-.field public static material_minute_tv:I = 0x7f0a0223
+.field public static m3_comp_icon_button_xsmall_default_trailing_space:I = 0x7f0701c3
 
-.field public static material_textinput_timepicker:I = 0x7f0a0224
+.field public static m3_comp_icon_button_xsmall_icon_size:I = 0x7f0701c4
 
-.field public static material_timepicker_cancel_button:I = 0x7f0a0225
+.field public static m3_comp_icon_button_xsmall_narrow_leading_space:I = 0x7f0701c5
 
-.field public static material_timepicker_container:I = 0x7f0a0226
+.field public static m3_comp_icon_button_xsmall_narrow_trailing_space:I = 0x7f0701c6
 
-.field public static material_timepicker_mode_button:I = 0x7f0a0227
+.field public static m3_comp_icon_button_xsmall_outlined_outline_width:I = 0x7f0701c7
 
-.field public static material_timepicker_ok_button:I = 0x7f0a0228
+.field public static m3_comp_icon_button_xsmall_wide_leading_space:I = 0x7f0701c8
 
-.field public static material_timepicker_view:I = 0x7f0a0229
+.field public static m3_comp_icon_button_xsmall_wide_trailing_space:I = 0x7f0701c9
 
-.field public static material_value_index:I = 0x7f0a022a
+.field public static m3_comp_input_chip_container_elevation:I = 0x7f0701ca
 
-.field public static matrix:I = 0x7f0a022b
+.field public static m3_comp_input_chip_container_height:I = 0x7f0701cb
 
-.field public static maxValue:I = 0x7f0a022c
+.field public static m3_comp_input_chip_unselected_outline_width:I = 0x7f0701cc
 
-.field public static menu:I = 0x7f0a022d
+.field public static m3_comp_input_chip_with_avatar_avatar_size:I = 0x7f0701cd
 
-.field public static menu_0:I = 0x7f0a022e
+.field public static m3_comp_input_chip_with_leading_icon_leading_icon_size:I = 0x7f0701ce
 
-.field public static menu_0_container:I = 0x7f0a022f
+.field public static m3_comp_list_list_item_bottom_space:I = 0x7f0701cf
 
-.field public static menu_0_label:I = 0x7f0a0230
+.field public static m3_comp_list_list_item_container_elevation:I = 0x7f0701d0
 
-.field public static menu_1:I = 0x7f0a0231
+.field public static m3_comp_list_list_item_disabled_label_text_opacity:I = 0x7f0701d1
 
-.field public static menu_1_container:I = 0x7f0a0232
+.field public static m3_comp_list_list_item_disabled_leading_icon_opacity:I = 0x7f0701d2
 
-.field public static menu_1_label:I = 0x7f0a0233
+.field public static m3_comp_list_list_item_disabled_overline_opacity:I = 0x7f0701d3
 
-.field public static menu_2:I = 0x7f0a0234
+.field public static m3_comp_list_list_item_disabled_state_layer_opacity:I = 0x7f0701d4
 
-.field public static menu_2_container:I = 0x7f0a0235
+.field public static m3_comp_list_list_item_disabled_supporting_text_opacity:I = 0x7f0701d5
 
-.field public static menu_2_label:I = 0x7f0a0236
+.field public static m3_comp_list_list_item_disabled_trailing_icon_opacity:I = 0x7f0701d6
 
-.field public static menu_3:I = 0x7f0a0237
+.field public static m3_comp_list_list_item_focus_state_layer_opacity:I = 0x7f0701d7
 
-.field public static menu_3_container:I = 0x7f0a0238
+.field public static m3_comp_list_list_item_hover_state_layer_opacity:I = 0x7f0701d8
 
-.field public static menu_3_label:I = 0x7f0a0239
+.field public static m3_comp_list_list_item_leading_space:I = 0x7f0701d9
 
-.field public static menu_4:I = 0x7f0a023a
+.field public static m3_comp_list_list_item_pressed_state_layer_opacity:I = 0x7f0701da
 
-.field public static menu_4_container:I = 0x7f0a023b
+.field public static m3_comp_list_list_item_selected_disabled_container_opacity:I = 0x7f0701db
 
-.field public static menu_4_label:I = 0x7f0a023c
+.field public static m3_comp_list_list_item_selected_disabled_label_text_opacity:I = 0x7f0701dc
 
-.field public static menu_action:I = 0x7f0a023d
+.field public static m3_comp_list_list_item_selected_disabled_leading_icon_opacity:I = 0x7f0701dd
 
-.field public static menu_action_container:I = 0x7f0a023e
+.field public static m3_comp_list_list_item_selected_disabled_overline_opacity:I = 0x7f0701de
 
-.field public static menu_action_number:I = 0x7f0a023f
+.field public static m3_comp_list_list_item_selected_disabled_state_layer_opacity:I = 0x7f0701df
 
-.field public static menu_action_pro:I = 0x7f0a0240
+.field public static m3_comp_list_list_item_selected_disabled_supporting_text_opacity:I = 0x7f0701e0
 
-.field public static menu_action_title:I = 0x7f0a0241
+.field public static m3_comp_list_list_item_selected_disabled_trailing_icon_opacity:I = 0x7f0701e1
 
-.field public static menu_container:I = 0x7f0a0242
+.field public static m3_comp_list_list_item_selected_disabled_trailing_supporting_text_opacity:I = 0x7f0701e2
 
-.field public static menu_icon:I = 0x7f0a0243
+.field public static m3_comp_list_list_item_selected_focus_state_layer_opacity:I = 0x7f0701e3
 
-.field public static menu_sub_container:I = 0x7f0a0244
+.field public static m3_comp_list_list_item_selected_hover_state_layer_opacity:I = 0x7f0701e4
 
-.field public static menu_summary:I = 0x7f0a0245
+.field public static m3_comp_list_list_item_selected_pressed_state_layer_opacity:I = 0x7f0701e5
 
-.field public static menu_title:I = 0x7f0a0246
+.field public static m3_comp_list_list_item_top_space:I = 0x7f0701e6
 
-.field public static menu_ui_0:I = 0x7f0a0247
+.field public static m3_comp_list_list_item_trailing_space:I = 0x7f0701e7
 
-.field public static menu_ui_0_container:I = 0x7f0a0248
+.field public static m3_comp_loading_indicator_container_height:I = 0x7f0701e8
 
-.field public static menu_ui_0_label:I = 0x7f0a0249
+.field public static m3_comp_loading_indicator_container_width:I = 0x7f0701e9
 
-.field public static menu_ui_0_pro:I = 0x7f0a024a
+.field public static m3_comp_menu_container_elevation:I = 0x7f0701ea
 
-.field public static menu_ui_1:I = 0x7f0a024b
+.field public static m3_comp_nav_bar_container_elevation:I = 0x7f0701eb
 
-.field public static menu_ui_1_container:I = 0x7f0a024c
+.field public static m3_comp_nav_bar_container_height:I = 0x7f0701ec
 
-.field public static menu_ui_1_label:I = 0x7f0a024d
+.field public static m3_comp_nav_bar_item_active_indicator_icon_label_space:I = 0x7f0701ed
 
-.field public static menu_ui_1_pro:I = 0x7f0a024e
+.field public static m3_comp_nav_bar_item_horizontal_active_indicator_height:I = 0x7f0701ee
 
-.field public static menu_ui_2:I = 0x7f0a024f
+.field public static m3_comp_nav_bar_item_icon_size:I = 0x7f0701ef
 
-.field public static menu_ui_2_container:I = 0x7f0a0250
+.field public static m3_comp_nav_bar_item_vertical_active_indicator_height:I = 0x7f0701f0
 
-.field public static menu_ui_2_label:I = 0x7f0a0251
+.field public static m3_comp_nav_bar_item_vertical_active_indicator_width:I = 0x7f0701f1
 
-.field public static menu_ui_2_pro:I = 0x7f0a0252
+.field public static m3_comp_nav_bar_item_vertical_container_between_space:I = 0x7f0701f2
 
-.field public static menu_ui_3:I = 0x7f0a0253
+.field public static m3_comp_nav_rail_collapsed_container_elevation:I = 0x7f0701f3
 
-.field public static menu_ui_3_container:I = 0x7f0a0254
+.field public static m3_comp_nav_rail_collapsed_container_width:I = 0x7f0701f4
 
-.field public static menu_ui_3_label:I = 0x7f0a0255
+.field public static m3_comp_nav_rail_collapsed_item_vertical_space:I = 0x7f0701f5
 
-.field public static menu_ui_3_pro:I = 0x7f0a0256
+.field public static m3_comp_nav_rail_collapsed_narrow_container_width:I = 0x7f0701f6
 
-.field public static menu_ui_4:I = 0x7f0a0257
+.field public static m3_comp_nav_rail_collapsed_top_space:I = 0x7f0701f7
 
-.field public static menu_ui_4_container:I = 0x7f0a0258
+.field public static m3_comp_nav_rail_expanded_container_width_maximum:I = 0x7f0701f8
 
-.field public static menu_ui_4_label:I = 0x7f0a0259
+.field public static m3_comp_nav_rail_expanded_container_width_minimum:I = 0x7f0701f9
 
-.field public static menu_ui_4_pro:I = 0x7f0a025a
+.field public static m3_comp_nav_rail_item_active_focused_state_layer_opacity:I = 0x7f0701fa
 
-.field public static message:I = 0x7f0a025b
+.field public static m3_comp_nav_rail_item_active_hovered_state_layer_opacity:I = 0x7f0701fb
 
-.field public static middle:I = 0x7f0a025c
+.field public static m3_comp_nav_rail_item_active_pressed_state_layer_opacity:I = 0x7f0701fc
 
-.field public static minValue:I = 0x7f0a025e
+.field public static m3_comp_nav_rail_item_container_height:I = 0x7f0701fd
 
-.field public static mini:I = 0x7f0a025f
+.field public static m3_comp_nav_rail_item_container_vertical_space:I = 0x7f0701fe
 
-.field public static monospace:I = 0x7f0a0260
+.field public static m3_comp_nav_rail_item_header_space_minimum:I = 0x7f0701ff
 
-.field public static month_grid:I = 0x7f0a0261
+.field public static m3_comp_nav_rail_item_horizontal_active_indicator_height:I = 0x7f070200
 
-.field public static month_navigation_bar:I = 0x7f0a0262
+.field public static m3_comp_nav_rail_item_horizontal_full_width_leading_space:I = 0x7f070201
 
-.field public static month_navigation_fragment_toggle:I = 0x7f0a0263
+.field public static m3_comp_nav_rail_item_horizontal_full_width_trailing_space:I = 0x7f070202
 
-.field public static month_navigation_next:I = 0x7f0a0264
+.field public static m3_comp_nav_rail_item_horizontal_icon_label_space:I = 0x7f070203
 
-.field public static month_navigation_previous:I = 0x7f0a0265
+.field public static m3_comp_nav_rail_item_icon_size:I = 0x7f070204
 
-.field public static month_title:I = 0x7f0a0266
+.field public static m3_comp_nav_rail_item_short_container_height:I = 0x7f070205
 
-.field public static more:I = 0x7f0a0267
+.field public static m3_comp_nav_rail_item_vertical_active_indicator_height:I = 0x7f070206
 
-.field public static motion_base:I = 0x7f0a026c
+.field public static m3_comp_nav_rail_item_vertical_active_indicator_width:I = 0x7f070207
 
-.field public static mtrl_calendar_day_selector_frame:I = 0x7f0a026e
+.field public static m3_comp_nav_rail_item_vertical_icon_label_space:I = 0x7f070208
 
-.field public static mtrl_calendar_days_of_week:I = 0x7f0a026f
+.field public static m3_comp_nav_rail_item_vertical_leading_space:I = 0x7f070209
 
-.field public static mtrl_calendar_frame:I = 0x7f0a0270
+.field public static m3_comp_nav_rail_item_vertical_trailing_space:I = 0x7f07020a
 
-.field public static mtrl_calendar_main_pane:I = 0x7f0a0271
+.field public static m3_comp_navigation_drawer_container_width:I = 0x7f07020b
 
-.field public static mtrl_calendar_months:I = 0x7f0a0272
+.field public static m3_comp_navigation_drawer_focus_state_layer_opacity:I = 0x7f07020c
 
-.field public static mtrl_calendar_selection_frame:I = 0x7f0a0273
+.field public static m3_comp_navigation_drawer_hover_state_layer_opacity:I = 0x7f07020d
 
-.field public static mtrl_calendar_text_input_frame:I = 0x7f0a0274
+.field public static m3_comp_navigation_drawer_icon_size:I = 0x7f07020e
 
-.field public static mtrl_calendar_year_selector_frame:I = 0x7f0a0275
+.field public static m3_comp_navigation_drawer_modal_container_elevation:I = 0x7f07020f
 
-.field public static mtrl_card_checked_layer_id:I = 0x7f0a0276
+.field public static m3_comp_navigation_drawer_pressed_state_layer_opacity:I = 0x7f070210
 
-.field public static mtrl_child_content_container:I = 0x7f0a0277
+.field public static m3_comp_navigation_drawer_standard_container_elevation:I = 0x7f070211
 
-.field public static mtrl_internal_children_alpha_tag:I = 0x7f0a0278
+.field public static m3_comp_outlined_autocomplete_menu_container_elevation:I = 0x7f070212
 
-.field public static mtrl_motion_snapshot_view:I = 0x7f0a0279
+.field public static m3_comp_outlined_card_container_elevation:I = 0x7f070213
 
-.field public static mtrl_picker_edit_text_date:I = 0x7f0a027a
+.field public static m3_comp_outlined_card_disabled_outline_opacity:I = 0x7f070214
 
-.field public static mtrl_picker_edit_text_range_end:I = 0x7f0a027b
+.field public static m3_comp_outlined_card_icon_size:I = 0x7f070215
 
-.field public static mtrl_picker_edit_text_range_start:I = 0x7f0a027c
+.field public static m3_comp_outlined_card_outline_width:I = 0x7f070216
 
-.field public static mtrl_picker_fullscreen:I = 0x7f0a027d
+.field public static m3_comp_outlined_text_field_disabled_input_text_opacity:I = 0x7f070217
 
-.field public static mtrl_picker_header:I = 0x7f0a027e
+.field public static m3_comp_outlined_text_field_disabled_label_text_opacity:I = 0x7f070218
 
-.field public static mtrl_picker_header_selection_text:I = 0x7f0a027f
+.field public static m3_comp_outlined_text_field_disabled_supporting_text_opacity:I = 0x7f070219
 
-.field public static mtrl_picker_header_title_and_selection:I = 0x7f0a0280
+.field public static m3_comp_outlined_text_field_focus_outline_width:I = 0x7f07021a
 
-.field public static mtrl_picker_header_toggle:I = 0x7f0a0281
+.field public static m3_comp_outlined_text_field_outline_width:I = 0x7f07021b
 
-.field public static mtrl_picker_text_input_date:I = 0x7f0a0282
+.field public static m3_comp_primary_navigation_tab_active_focus_state_layer_opacity:I = 0x7f07021c
 
-.field public static mtrl_picker_text_input_range_end:I = 0x7f0a0283
+.field public static m3_comp_primary_navigation_tab_active_hover_state_layer_opacity:I = 0x7f07021d
 
-.field public static mtrl_picker_text_input_range_start:I = 0x7f0a0284
+.field public static m3_comp_primary_navigation_tab_active_indicator_height:I = 0x7f07021e
 
-.field public static mtrl_picker_title_text:I = 0x7f0a0285
+.field public static m3_comp_primary_navigation_tab_active_pressed_state_layer_opacity:I = 0x7f07021f
 
-.field public static mtrl_snackbar_close:I = 0x7f0a0286
+.field public static m3_comp_primary_navigation_tab_inactive_focus_state_layer_opacity:I = 0x7f070220
 
-.field public static mtrl_view_tag_bottom_padding:I = 0x7f0a0287
+.field public static m3_comp_primary_navigation_tab_inactive_hover_state_layer_opacity:I = 0x7f070221
 
-.field public static multiply:I = 0x7f0a0288
+.field public static m3_comp_primary_navigation_tab_inactive_pressed_state_layer_opacity:I = 0x7f070222
 
-.field public static navigation_bar_item_active_indicator_view:I = 0x7f0a0292
+.field public static m3_comp_primary_navigation_tab_with_icon_icon_size:I = 0x7f070223
 
-.field public static navigation_bar_item_content_container:I = 0x7f0a0293
+.field public static m3_comp_progress_indicator_circular_active_indicator_wave_amplitude:I = 0x7f070224
 
-.field public static navigation_bar_item_icon_container:I = 0x7f0a0294
+.field public static m3_comp_progress_indicator_circular_active_indicator_wave_wavelength:I = 0x7f070225
 
-.field public static navigation_bar_item_icon_view:I = 0x7f0a0295
+.field public static m3_comp_progress_indicator_circular_size:I = 0x7f070226
 
-.field public static navigation_bar_item_inner_content_container:I = 0x7f0a0296
+.field public static m3_comp_progress_indicator_circular_track_active_indicator_space:I = 0x7f070227
 
-.field public static navigation_bar_item_labels_group:I = 0x7f0a0297
+.field public static m3_comp_progress_indicator_circular_track_thickness:I = 0x7f070228
 
-.field public static navigation_bar_item_large_label_view:I = 0x7f0a0298
+.field public static m3_comp_progress_indicator_circular_with_wave_size:I = 0x7f070229
 
-.field public static navigation_bar_item_small_label_view:I = 0x7f0a0299
+.field public static m3_comp_progress_indicator_linear_active_indicator_wave_amplitude:I = 0x7f07022a
 
-.field public static navigation_header_container:I = 0x7f0a029a
+.field public static m3_comp_progress_indicator_linear_active_indicator_wave_wavelength:I = 0x7f07022b
 
-.field public static navigation_menu_subheader_label:I = 0x7f0a029b
+.field public static m3_comp_progress_indicator_linear_indeterminate_active_indicator_wave_wavelength:I = 0x7f07022c
 
-.field public static neverCompleteToEnd:I = 0x7f0a02b0
+.field public static m3_comp_progress_indicator_linear_stop_indicator_size:I = 0x7f07022d
 
-.field public static neverCompleteToStart:I = 0x7f0a02b1
+.field public static m3_comp_progress_indicator_linear_track_active_indicator_space:I = 0x7f07022e
 
-.field public static noState:I = 0x7f0a02b4
+.field public static m3_comp_progress_indicator_linear_track_thickness:I = 0x7f07022f
 
-.field public static no_results:I = 0x7f0a02b5
+.field public static m3_comp_radio_button_disabled_selected_icon_opacity:I = 0x7f070230
 
-.field public static none:I = 0x7f0a02b6
+.field public static m3_comp_radio_button_disabled_unselected_icon_opacity:I = 0x7f070231
 
-.field public static normal:I = 0x7f0a02b7
+.field public static m3_comp_radio_button_selected_focus_state_layer_opacity:I = 0x7f070232
 
-.field public static north:I = 0x7f0a02b8
+.field public static m3_comp_radio_button_selected_hover_state_layer_opacity:I = 0x7f070233
 
-.field public static notification_background:I = 0x7f0a02b9
+.field public static m3_comp_radio_button_selected_pressed_state_layer_opacity:I = 0x7f070234
 
-.field public static notification_main_column:I = 0x7f0a02ba
+.field public static m3_comp_radio_button_unselected_focus_state_layer_opacity:I = 0x7f070235
 
-.field public static notification_main_column_container:I = 0x7f0a02bb
+.field public static m3_comp_radio_button_unselected_hover_state_layer_opacity:I = 0x7f070236
 
-.field public static nowrap:I = 0x7f0a02bc
+.field public static m3_comp_radio_button_unselected_pressed_state_layer_opacity:I = 0x7f070237
 
-.field public static off:I = 0x7f0a02be
+.field public static m3_comp_scrim_container_opacity:I = 0x7f070238
 
-.field public static on:I = 0x7f0a02bf
+.field public static m3_comp_search_bar_avatar_size:I = 0x7f070239
 
-.field public static open_changelog:I = 0x7f0a02c4
+.field public static m3_comp_search_bar_contained_avatar_target_size:I = 0x7f07023a
 
-.field public static open_search_bar_placeholder_text_view:I = 0x7f0a02c5
+.field public static m3_comp_search_bar_contained_icon_label_gap:I = 0x7f07023b
 
-.field public static open_search_bar_text_view:I = 0x7f0a02c6
+.field public static m3_comp_search_bar_contained_leading_margin:I = 0x7f07023c
 
-.field public static open_search_bar_text_view_container:I = 0x7f0a02c7
+.field public static m3_comp_search_bar_contained_leading_space:I = 0x7f07023d
 
-.field public static open_search_view_background:I = 0x7f0a02c8
+.field public static m3_comp_search_bar_contained_no_actions_leading_space:I = 0x7f07023e
 
-.field public static open_search_view_clear_button:I = 0x7f0a02c9
+.field public static m3_comp_search_bar_contained_no_actions_trailing_space:I = 0x7f07023f
 
-.field public static open_search_view_content_container:I = 0x7f0a02ca
+.field public static m3_comp_search_bar_contained_trailing_actions_gap:I = 0x7f070240
 
-.field public static open_search_view_divider:I = 0x7f0a02cb
+.field public static m3_comp_search_bar_contained_trailing_actions_leading_space:I = 0x7f070241
 
-.field public static open_search_view_dummy_text_view:I = 0x7f0a02cc
+.field public static m3_comp_search_bar_contained_trailing_actions_trailing_space:I = 0x7f070242
 
-.field public static open_search_view_dummy_toolbar:I = 0x7f0a02cd
+.field public static m3_comp_search_bar_contained_trailing_margin:I = 0x7f070243
 
-.field public static open_search_view_edit_text:I = 0x7f0a02ce
+.field public static m3_comp_search_bar_contained_trailing_space:I = 0x7f070244
 
-.field public static open_search_view_header_container:I = 0x7f0a02cf
+.field public static m3_comp_search_bar_container_elevation:I = 0x7f070245
 
-.field public static open_search_view_root:I = 0x7f0a02d0
+.field public static m3_comp_search_bar_container_height:I = 0x7f070246
 
-.field public static open_search_view_scrim:I = 0x7f0a02d1
+.field public static m3_comp_search_bar_hover_state_layer_opacity:I = 0x7f070247
 
-.field public static open_search_view_search_prefix:I = 0x7f0a02d2
+.field public static m3_comp_search_bar_icon_size:I = 0x7f070248
 
-.field public static open_search_view_status_bar_spacer:I = 0x7f0a02d3
+.field public static m3_comp_search_bar_leading_icon_leading_icon_label_space:I = 0x7f070249
 
-.field public static open_search_view_text_container:I = 0x7f0a02d4
+.field public static m3_comp_search_bar_leading_space:I = 0x7f07024a
 
-.field public static open_search_view_toolbar:I = 0x7f0a02d5
+.field public static m3_comp_search_bar_pressed_state_layer_opacity:I = 0x7f07024b
 
-.field public static open_search_view_toolbar_container:I = 0x7f0a02d6
+.field public static m3_comp_search_bar_trailing_icon_label_trailing_icon_space:I = 0x7f07024c
 
-.field public static orange:I = 0x7f0a02d7
+.field public static m3_comp_search_bar_trailing_space:I = 0x7f07024d
 
-.field public static outline:I = 0x7f0a02d8
+.field public static m3_comp_search_view_contained_docked_bar_results_gap:I = 0x7f07024e
 
-.field public static outward:I = 0x7f0a02d9
+.field public static m3_comp_search_view_contained_full_screen_bar_container_height:I = 0x7f07024f
 
-.field public static oval:I = 0x7f0a02da
+.field public static m3_comp_search_view_contained_icon_label_gap:I = 0x7f070250
 
-.field public static overflow_button:I = 0x7f0a02db
+.field public static m3_comp_search_view_contained_leading_margin:I = 0x7f070251
 
-.field public static overshoot:I = 0x7f0a02dc
+.field public static m3_comp_search_view_contained_trailing_margin:I = 0x7f070252
 
-.field public static packed:I = 0x7f0a02dd
+.field public static m3_comp_search_view_container_elevation:I = 0x7f070253
 
-.field public static parallax:I = 0x7f0a02de
+.field public static m3_comp_search_view_docked_header_container_height:I = 0x7f070254
 
-.field public static parent:I = 0x7f0a02df
+.field public static m3_comp_search_view_full_screen_header_container_height:I = 0x7f070255
 
-.field public static parentPanel:I = 0x7f0a02e0
+.field public static m3_comp_search_view_leading_icon_leading_icon_label_space:I = 0x7f070256
 
-.field public static parentRelative:I = 0x7f0a02e1
+.field public static m3_comp_search_view_leading_space:I = 0x7f070257
 
-.field public static parent_matrix:I = 0x7f0a02e2
+.field public static m3_comp_search_view_trailing_icon_label_trailing_icon_space:I = 0x7f070258
 
-.field public static password_toggle:I = 0x7f0a02e3
+.field public static m3_comp_search_view_trailing_space:I = 0x7f070259
 
-.field public static path:I = 0x7f0a02e4
+.field public static m3_comp_secondary_navigation_tab_active_indicator_height:I = 0x7f07025a
 
-.field public static pathRelative:I = 0x7f0a02e5
+.field public static m3_comp_secondary_navigation_tab_focus_state_layer_opacity:I = 0x7f07025b
 
-.field public static percent:I = 0x7f0a02e7
+.field public static m3_comp_secondary_navigation_tab_hover_state_layer_opacity:I = 0x7f07025c
 
-.field public static pie_range_seekbar:I = 0x7f0a02ea
+.field public static m3_comp_secondary_navigation_tab_pressed_state_layer_opacity:I = 0x7f07025d
 
-.field public static pie_sweep_container:I = 0x7f0a02ef
+.field public static m3_comp_sheet_bottom_docked_drag_handle_height:I = 0x7f07025e
 
-.field public static pin:I = 0x7f0a02f0
+.field public static m3_comp_sheet_bottom_docked_drag_handle_width:I = 0x7f07025f
 
-.field public static position:I = 0x7f0a02f3
+.field public static m3_comp_sheet_bottom_docked_modal_container_elevation:I = 0x7f070260
 
-.field public static postLayout:I = 0x7f0a02f5
+.field public static m3_comp_sheet_bottom_docked_standard_container_elevation:I = 0x7f070261
 
-.field public static preferences_detail:I = 0x7f0a02f6
+.field public static m3_comp_sheet_side_docked_container_width:I = 0x7f070262
 
-.field public static preferences_header:I = 0x7f0a02f7
+.field public static m3_comp_sheet_side_docked_modal_container_elevation:I = 0x7f070263
 
-.field public static preferences_sliding_pane_layout:I = 0x7f0a02f8
+.field public static m3_comp_sheet_side_docked_standard_container_elevation:I = 0x7f070264
 
-.field public static preset:I = 0x7f0a02f9
+.field public static m3_comp_slider_active_handle_height:I = 0x7f070265
 
-.field public static pressed:I = 0x7f0a02fa
+.field public static m3_comp_slider_active_handle_leading_space:I = 0x7f070266
 
-.field public static progressBar:I = 0x7f0a030a
+.field public static m3_comp_slider_active_handle_width:I = 0x7f070267
 
-.field public static progress_circular:I = 0x7f0a030b
+.field public static m3_comp_slider_active_stop_indicator_container_opacity:I = 0x7f070268
 
-.field public static progress_horizontal:I = 0x7f0a030c
+.field public static m3_comp_slider_disabled_active_track_opacity:I = 0x7f070269
 
-.field public static protection_layout:I = 0x7f0a030f
+.field public static m3_comp_slider_disabled_handle_opacity:I = 0x7f07026a
 
-.field public static purple:I = 0x7f0a0311
+.field public static m3_comp_slider_disabled_inactive_track_opacity:I = 0x7f07026b
 
-.field public static radio:I = 0x7f0a0313
+.field public static m3_comp_slider_inactive_stop_indicator_container_opacity:I = 0x7f07026c
 
-.field public static rectangle:I = 0x7f0a031d
+.field public static m3_comp_slider_inactive_track_height:I = 0x7f07026d
 
-.field public static rectangles:I = 0x7f0a031e
+.field public static m3_comp_slider_large_active_handle_height:I = 0x7f07026e
 
-.field public static recycler_view:I = 0x7f0a031f
+.field public static m3_comp_slider_large_active_track_height:I = 0x7f07026f
 
-.field public static regular:I = 0x7f0a0321
+.field public static m3_comp_slider_large_active_track_shape_leading:I = 0x7f070270
 
-.field public static remove_icon:I = 0x7f0a0322
+.field public static m3_comp_slider_large_icon_size:I = 0x7f070271
 
-.field public static report_drawn:I = 0x7f0a0323
+.field public static m3_comp_slider_medium_active_handle_height:I = 0x7f070272
 
-.field public static retreat:I = 0x7f0a0327
+.field public static m3_comp_slider_medium_active_track_height:I = 0x7f070273
 
-.field public static reverseSawtooth:I = 0x7f0a0328
+.field public static m3_comp_slider_medium_active_track_shape_leading:I = 0x7f070274
 
-.field public static right:I = 0x7f0a0329
+.field public static m3_comp_slider_medium_icon_size:I = 0x7f070275
 
-.field public static rightToLeft:I = 0x7f0a032a
+.field public static m3_comp_slider_small_active_handle_height:I = 0x7f070276
 
-.field public static right_icon:I = 0x7f0a032b
+.field public static m3_comp_slider_small_active_track_height:I = 0x7f070277
 
-.field public static right_side:I = 0x7f0a032c
+.field public static m3_comp_slider_small_active_track_shape_leading:I = 0x7f070278
 
-.field public static rounded:I = 0x7f0a032e
+.field public static m3_comp_slider_stop_indicator_size:I = 0x7f070279
 
-.field public static rounded_rectangle:I = 0x7f0a032f
+.field public static m3_comp_slider_value_indicator_active_bottom_space:I = 0x7f07027a
 
-.field public static row:I = 0x7f0a0330
+.field public static m3_comp_slider_xlarge_active_handle_height:I = 0x7f07027b
 
-.field public static row_index_key:I = 0x7f0a0331
+.field public static m3_comp_slider_xlarge_active_track_height:I = 0x7f07027c
 
-.field public static row_reverse:I = 0x7f0a0332
+.field public static m3_comp_slider_xlarge_active_track_shape_leading:I = 0x7f07027d
 
-.field public static sans:I = 0x7f0a0334
+.field public static m3_comp_slider_xlarge_icon_size:I = 0x7f07027e
 
-.field public static save_non_transition_alpha:I = 0x7f0a0335
+.field public static m3_comp_slider_xsmall_active_handle_height:I = 0x7f07027f
 
-.field public static save_overlay_view:I = 0x7f0a0336
+.field public static m3_comp_slider_xsmall_active_track_height:I = 0x7f070280
 
-.field public static sawtooth:I = 0x7f0a0337
+.field public static m3_comp_slider_xsmall_active_track_shape_leading:I = 0x7f070281
 
-.field public static scale:I = 0x7f0a0338
+.field public static m3_comp_snackbar_container_elevation:I = 0x7f070282
 
-.field public static screen:I = 0x7f0a0339
+.field public static m3_comp_split_button_large_leading_button_leading_space:I = 0x7f070283
 
-.field public static scrollIndicatorDown:I = 0x7f0a033c
+.field public static m3_comp_split_button_large_leading_button_trailing_space:I = 0x7f070284
 
-.field public static scrollIndicatorUp:I = 0x7f0a033d
+.field public static m3_comp_split_button_large_trailing_button_icon_size:I = 0x7f070285
 
-.field public static scrollView:I = 0x7f0a033e
+.field public static m3_comp_split_button_large_trailing_button_leading_space:I = 0x7f070286
 
-.field public static scrollable:I = 0x7f0a0340
+.field public static m3_comp_split_button_large_trailing_button_trailing_space:I = 0x7f070287
 
-.field public static search:I = 0x7f0a0342
+.field public static m3_comp_split_button_medium_leading_button_leading_space:I = 0x7f070288
 
-.field public static search_badge:I = 0x7f0a0343
+.field public static m3_comp_split_button_medium_leading_button_trailing_space:I = 0x7f070289
 
-.field public static search_bar:I = 0x7f0a0344
+.field public static m3_comp_split_button_medium_trailing_button_icon_size:I = 0x7f07028a
 
-.field public static search_button:I = 0x7f0a0345
+.field public static m3_comp_split_button_medium_trailing_button_leading_space:I = 0x7f07028b
 
-.field public static search_card:I = 0x7f0a0346
+.field public static m3_comp_split_button_medium_trailing_button_trailing_space:I = 0x7f07028c
 
-.field public static search_close_btn:I = 0x7f0a0347
+.field public static m3_comp_split_button_small_leading_button_leading_space:I = 0x7f07028d
 
-.field public static search_edit_frame:I = 0x7f0a0348
+.field public static m3_comp_split_button_small_leading_button_trailing_space:I = 0x7f07028e
 
-.field public static search_go_btn:I = 0x7f0a0349
+.field public static m3_comp_split_button_small_trailing_button_icon_size:I = 0x7f07028f
 
-.field public static search_mag_icon:I = 0x7f0a034a
+.field public static m3_comp_split_button_small_trailing_button_leading_space:I = 0x7f070290
 
-.field public static search_plate:I = 0x7f0a034b
+.field public static m3_comp_split_button_small_trailing_button_trailing_space:I = 0x7f070291
 
-.field public static search_src_text:I = 0x7f0a034c
+.field public static m3_comp_split_button_xlarge_leading_button_leading_space:I = 0x7f070292
 
-.field public static search_voice_btn:I = 0x7f0a034d
+.field public static m3_comp_split_button_xlarge_leading_button_trailing_space:I = 0x7f070293
 
-.field public static seekbar:I = 0x7f0a0351
+.field public static m3_comp_split_button_xlarge_trailing_button_icon_size:I = 0x7f070294
 
-.field public static seekbar_value:I = 0x7f0a0352
+.field public static m3_comp_split_button_xlarge_trailing_button_leading_space:I = 0x7f070295
 
-.field public static seekbar_value_end:I = 0x7f0a0353
+.field public static m3_comp_split_button_xlarge_trailing_button_trailing_space:I = 0x7f070296
 
-.field public static seekbar_value_start:I = 0x7f0a0354
+.field public static m3_comp_split_button_xsmall_leading_button_leading_space:I = 0x7f070297
 
-.field public static select_dialog_listview:I = 0x7f0a0355
+.field public static m3_comp_split_button_xsmall_leading_button_trailing_space:I = 0x7f070298
 
-.field public static selected:I = 0x7f0a0356
+.field public static m3_comp_split_button_xsmall_trailing_button_icon_size:I = 0x7f070299
 
-.field public static selection_type:I = 0x7f0a0357
+.field public static m3_comp_split_button_xsmall_trailing_button_leading_space:I = 0x7f07029a
 
-.field public static serif:I = 0x7f0a0358
+.field public static m3_comp_split_button_xsmall_trailing_button_trailing_space:I = 0x7f07029b
 
-.field public static shades_divider:I = 0x7f0a0359
+.field public static m3_comp_suggestion_chip_container_height:I = 0x7f07029c
 
-.field public static shades_layout:I = 0x7f0a035a
+.field public static m3_comp_suggestion_chip_elevated_container_elevation:I = 0x7f07029d
 
-.field public static sharedValueSet:I = 0x7f0a035b
+.field public static m3_comp_suggestion_chip_flat_container_elevation:I = 0x7f07029e
 
-.field public static sharedValueUnset:I = 0x7f0a035c
+.field public static m3_comp_suggestion_chip_flat_outline_width:I = 0x7f07029f
 
-.field public static shortcut:I = 0x7f0a035d
+.field public static m3_comp_suggestion_chip_with_leading_icon_leading_icon_size:I = 0x7f0702a0
 
-.field public static sin:I = 0x7f0a0366
+.field public static m3_comp_switch_disabled_selected_handle_opacity:I = 0x7f0702a1
 
-.field public static skipped:I = 0x7f0a0369
+.field public static m3_comp_switch_disabled_selected_icon_opacity:I = 0x7f0702a2
 
-.field public static slide:I = 0x7f0a036a
+.field public static m3_comp_switch_disabled_track_opacity:I = 0x7f0702a3
 
-.field public static snackbar_action:I = 0x7f0a036b
+.field public static m3_comp_switch_disabled_unselected_handle_opacity:I = 0x7f0702a4
 
-.field public static snackbar_text:I = 0x7f0a036c
+.field public static m3_comp_switch_disabled_unselected_icon_opacity:I = 0x7f0702a5
 
-.field public static south:I = 0x7f0a036f
+.field public static m3_comp_switch_selected_focus_state_layer_opacity:I = 0x7f0702a6
 
-.field public static space_around:I = 0x7f0a0370
+.field public static m3_comp_switch_selected_hover_state_layer_opacity:I = 0x7f0702a7
 
-.field public static space_between:I = 0x7f0a0371
+.field public static m3_comp_switch_selected_pressed_state_layer_opacity:I = 0x7f0702a8
 
-.field public static space_evenly:I = 0x7f0a0372
+.field public static m3_comp_switch_track_height:I = 0x7f0702a9
 
-.field public static spacer:I = 0x7f0a0373
+.field public static m3_comp_switch_track_width:I = 0x7f0702aa
 
-.field public static special_effects_controller_view_tag:I = 0x7f0a0374
+.field public static m3_comp_switch_unselected_focus_state_layer_opacity:I = 0x7f0702ab
 
-.field public static spinner:I = 0x7f0a0375
+.field public static m3_comp_switch_unselected_hover_state_layer_opacity:I = 0x7f0702ac
 
-.field public static spline:I = 0x7f0a0377
+.field public static m3_comp_switch_unselected_pressed_state_layer_opacity:I = 0x7f0702ad
 
-.field public static split_action_bar:I = 0x7f0a0378
+.field public static m3_comp_time_input_time_input_field_focus_outline_width:I = 0x7f0702ae
 
-.field public static spread:I = 0x7f0a0379
+.field public static m3_comp_time_picker_container_elevation:I = 0x7f0702af
 
-.field public static spread_inside:I = 0x7f0a037a
+.field public static m3_comp_time_picker_period_selector_focus_state_layer_opacity:I = 0x7f0702b0
 
-.field public static spring:I = 0x7f0a037b
+.field public static m3_comp_time_picker_period_selector_hover_state_layer_opacity:I = 0x7f0702b1
 
-.field public static square:I = 0x7f0a037c
+.field public static m3_comp_time_picker_period_selector_outline_width:I = 0x7f0702b2
 
-.field public static src_atop:I = 0x7f0a037d
+.field public static m3_comp_time_picker_period_selector_pressed_state_layer_opacity:I = 0x7f0702b3
 
-.field public static src_in:I = 0x7f0a037e
+.field public static m3_comp_time_picker_time_selector_focus_state_layer_opacity:I = 0x7f0702b4
 
-.field public static src_over:I = 0x7f0a037f
+.field public static m3_comp_time_picker_time_selector_hover_state_layer_opacity:I = 0x7f0702b5
 
-.field public static standard:I = 0x7f0a0380
+.field public static m3_comp_time_picker_time_selector_pressed_state_layer_opacity:I = 0x7f0702b6
 
-.field public static start:I = 0x7f0a0381
+.field public static m3_comp_toolbar_docked_container_height:I = 0x7f0702b7
 
-.field public static startHorizontal:I = 0x7f0a0383
+.field public static m3_comp_toolbar_docked_container_leading_space:I = 0x7f0702b8
 
-.field public static startToEnd:I = 0x7f0a0384
+.field public static m3_comp_toolbar_docked_container_trailing_space:I = 0x7f0702b9
 
-.field public static startVertical:I = 0x7f0a0385
+.field public static m3_comp_toolbar_floating_container_elevation:I = 0x7f0702ba
 
-.field public static start_center:I = 0x7f0a0386
+.field public static m3_comp_toolbar_floating_container_leading_space:I = 0x7f0702bb
 
-.field public static staticLayout:I = 0x7f0a0387
+.field public static m3_comp_toolbar_floating_container_trailing_space:I = 0x7f0702bc
 
-.field public static staticPostLayout:I = 0x7f0a0388
+.field public static m3_comp_toolbar_floating_horizontal_container_height:I = 0x7f0702bd
 
-.field public static stop:I = 0x7f0a0390
+.field public static m3_comp_toolbar_floating_vertical_container_width:I = 0x7f0702be
 
-.field public static stretch:I = 0x7f0a0391
+.field public static m3_comp_toolbar_standard_disabled_icon_opacity:I = 0x7f0702bf
 
-.field public static stroke:I = 0x7f0a0392
+.field public static m3_comp_toolbar_standard_disabled_label_text_opacity:I = 0x7f0702c0
 
-.field public static sub_menu_0:I = 0x7f0a0393
+.field public static m3_comp_toolbar_vibrant_disabled_icon_opacity:I = 0x7f0702c1
 
-.field public static sub_menu_0_container:I = 0x7f0a0394
+.field public static m3_comp_toolbar_vibrant_disabled_label_text_opacity:I = 0x7f0702c2
 
-.field public static sub_menu_0_label:I = 0x7f0a0395
+.field public static m3_control_ripple_color_selector_default_alpha:I = 0x7f0702c3
 
-.field public static sub_menu_1:I = 0x7f0a0396
+.field public static m3_control_ripple_color_selector_focused_alpha:I = 0x7f0702c4
 
-.field public static sub_menu_1_container:I = 0x7f0a0397
+.field public static m3_control_ripple_color_selector_hovered_alpha:I = 0x7f0702c5
 
-.field public static sub_menu_1_label:I = 0x7f0a0398
+.field public static m3_control_ripple_color_selector_pressed_alpha:I = 0x7f0702c6
 
-.field public static sub_menu_2:I = 0x7f0a0399
+.field public static m3_datepicker_elevation:I = 0x7f0702c7
 
-.field public static sub_menu_2_container:I = 0x7f0a039a
+.field public static m3_divider_heavy_thickness:I = 0x7f0702c8
 
-.field public static sub_menu_2_label:I = 0x7f0a039b
+.field public static m3_extended_fab_bottom_padding:I = 0x7f0702c9
 
-.field public static sub_menu_3:I = 0x7f0a039c
+.field public static m3_extended_fab_disabled_elevation:I = 0x7f0702ca
 
-.field public static sub_menu_3_container:I = 0x7f0a039d
+.field public static m3_extended_fab_disabled_translation_z:I = 0x7f0702cb
 
-.field public static sub_menu_3_label:I = 0x7f0a039e
+.field public static m3_extended_fab_end_padding:I = 0x7f0702cc
 
-.field public static sub_menu_4:I = 0x7f0a039f
+.field public static m3_extended_fab_icon_padding:I = 0x7f0702cd
 
-.field public static sub_menu_4_container:I = 0x7f0a03a0
+.field public static m3_extended_fab_min_height:I = 0x7f0702ce
 
-.field public static sub_menu_4_label:I = 0x7f0a03a1
+.field public static m3_extended_fab_start_padding:I = 0x7f0702cf
 
-.field public static submenuarrow:I = 0x7f0a03a2
+.field public static m3_extended_fab_top_padding:I = 0x7f0702d0
 
-.field public static submit_area:I = 0x7f0a03a3
+.field public static m3_extended_fab_translation_z_base:I = 0x7f0702d1
 
-.field public static subtitle:I = 0x7f0a03a4
+.field public static m3_extended_fab_translation_z_focused:I = 0x7f0702d2
 
-.field public static summary:I = 0x7f0a03a5
+.field public static m3_extended_fab_translation_z_hovered:I = 0x7f0702d3
 
-.field public static support_button:I = 0x7f0a03a7
+.field public static m3_extended_fab_translation_z_pressed:I = 0x7f0702d4
 
-.field public static switchWidget:I = 0x7f0a03aa
+.field public static m3_fab_border_width:I = 0x7f0702d5
 
-.field public static tabMode:I = 0x7f0a03b2
+.field public static m3_fab_corner_size:I = 0x7f0702d6
 
-.field public static tag_accessibility_actions:I = 0x7f0a03b4
+.field public static m3_fab_disabled_elevation:I = 0x7f0702d7
 
-.field public static tag_accessibility_clickable_spans:I = 0x7f0a03b5
+.field public static m3_fab_disabled_translation_z:I = 0x7f0702d8
 
-.field public static tag_accessibility_heading:I = 0x7f0a03b6
+.field public static m3_fab_translation_z_base:I = 0x7f0702d9
 
-.field public static tag_accessibility_pane_title:I = 0x7f0a03b7
+.field public static m3_fab_translation_z_focused:I = 0x7f0702da
 
-.field public static tag_compat_insets_dispatch:I = 0x7f0a03b8
+.field public static m3_fab_translation_z_hovered:I = 0x7f0702db
 
-.field public static tag_on_apply_window_listener:I = 0x7f0a03b9
+.field public static m3_fab_translation_z_pressed:I = 0x7f0702dc
 
-.field public static tag_on_receive_content_listener:I = 0x7f0a03ba
+.field public static m3_floatingtoolbar_min_height:I = 0x7f0702dd
 
-.field public static tag_on_receive_content_mime_types:I = 0x7f0a03bb
+.field public static m3_floatingtoolbar_min_width:I = 0x7f0702de
 
-.field public static tag_screen_reader_focusable:I = 0x7f0a03bc
+.field public static m3_large_fab_max_image_size:I = 0x7f0702df
 
-.field public static tag_state_description:I = 0x7f0a03bd
+.field public static m3_large_fab_size:I = 0x7f0702e0
 
-.field public static tag_system_bar_state_monitor:I = 0x7f0a03be
+.field public static m3_large_text_vertical_offset_adjustment:I = 0x7f0702e1
 
-.field public static tag_transition_group:I = 0x7f0a03bf
+.field public static m3_list_max_swipe_overshoot:I = 0x7f0702e2
 
-.field public static tag_unhandled_key_event_manager:I = 0x7f0a03c0
+.field public static m3_list_reveal_min_child_width:I = 0x7f0702e3
 
-.field public static tag_unhandled_key_listeners:I = 0x7f0a03c1
+.field public static m3_loading_indicator_container_size:I = 0x7f0702e4
 
-.field public static tag_window_insets_animation_callback:I = 0x7f0a03c2
+.field public static m3_loading_indicator_shape_size:I = 0x7f0702e5
 
-.field public static teal:I = 0x7f0a03c4
+.field public static m3_menu_elevation:I = 0x7f0702e6
 
-.field public static term:I = 0x7f0a03c5
+.field public static m3_multiline_hint_filled_text_extra_space:I = 0x7f0702e7
 
-.field public static text:I = 0x7f0a03cb
+.field public static m3_nav_badge_with_text_vertical_offset:I = 0x7f0702e8
 
-.field public static text2:I = 0x7f0a03cc
+.field public static m3_navigation_content_horizontal_margin:I = 0x7f0702e9
 
-.field public static textSpacerNoButtons:I = 0x7f0a03ce
+.field public static m3_navigation_divider_bottom_margin:I = 0x7f0702ea
 
-.field public static textSpacerNoTitle:I = 0x7f0a03cf
+.field public static m3_navigation_divider_top_margin:I = 0x7f0702eb
 
-.field public static textView0_0:I = 0x7f0a03d2
+.field public static m3_navigation_drawer_layout_corner_size:I = 0x7f0702ec
 
-.field public static textView0_1:I = 0x7f0a03d3
+.field public static m3_navigation_item_active_indicator_label_padding:I = 0x7f0702ed
 
-.field public static textView0_2:I = 0x7f0a03d4
+.field public static m3_navigation_item_expanded_active_indicator_height_default:I = 0x7f0702ee
 
-.field public static textView1_0:I = 0x7f0a03d5
+.field public static m3_navigation_item_horizontal_padding:I = 0x7f0702ef
 
-.field public static textView1_1:I = 0x7f0a03d6
+.field public static m3_navigation_item_icon_padding:I = 0x7f0702f0
 
-.field public static textView2_0:I = 0x7f0a03d7
+.field public static m3_navigation_item_leading_trailing_space:I = 0x7f0702f1
 
-.field public static textView2_1:I = 0x7f0a03d8
+.field public static m3_navigation_item_shape_inset_bottom:I = 0x7f0702f2
 
-.field public static textView3_0:I = 0x7f0a03d9
+.field public static m3_navigation_item_shape_inset_end:I = 0x7f0702f3
 
-.field public static textView3_1:I = 0x7f0a03da
+.field public static m3_navigation_item_shape_inset_start:I = 0x7f0702f4
 
-.field public static textView4_0:I = 0x7f0a03db
+.field public static m3_navigation_item_shape_inset_top:I = 0x7f0702f5
 
-.field public static textView4_1:I = 0x7f0a03dc
+.field public static m3_navigation_item_vertical_padding:I = 0x7f0702f6
 
-.field public static text_input_end_icon:I = 0x7f0a03de
+.field public static m3_navigation_menu_divider_horizontal_padding:I = 0x7f0702f7
 
-.field public static text_input_error_icon:I = 0x7f0a03df
+.field public static m3_navigation_menu_headline_horizontal_padding:I = 0x7f0702f8
 
-.field public static text_input_start_icon:I = 0x7f0a03e0
+.field public static m3_navigation_rail_default_width:I = 0x7f0702f9
 
-.field public static textinput_counter:I = 0x7f0a03e2
+.field public static m3_navigation_rail_elevation:I = 0x7f0702fa
 
-.field public static textinput_error:I = 0x7f0a03e3
+.field public static m3_navigation_rail_expanded_active_indicator_height:I = 0x7f0702fb
 
-.field public static textinput_helper_text:I = 0x7f0a03e4
+.field public static m3_navigation_rail_expanded_item_spacing:I = 0x7f0702fc
 
-.field public static textinput_placeholder:I = 0x7f0a03e5
+.field public static m3_navigation_rail_expanded_leading_trailing_space:I = 0x7f0702fd
 
-.field public static textinput_prefix_text:I = 0x7f0a03e6
+.field public static m3_navigation_rail_icon_label_horizontal_padding:I = 0x7f0702fe
 
-.field public static textinput_suffix_text:I = 0x7f0a03e7
+.field public static m3_navigation_rail_icon_label_padding:I = 0x7f0702ff
 
-.field public static time:I = 0x7f0a03e8
+.field public static m3_navigation_rail_icon_size:I = 0x7f070300
 
-.field public static title:I = 0x7f0a03e9
+.field public static m3_navigation_rail_item_active_indicator_height:I = 0x7f070301
 
-.field public static titleDividerNoCustom:I = 0x7f0a03eb
+.field public static m3_navigation_rail_item_active_indicator_margin_horizontal:I = 0x7f070302
 
-.field public static title_template:I = 0x7f0a03ec
+.field public static m3_navigation_rail_item_active_indicator_width:I = 0x7f070303
 
-.field public static top:I = 0x7f0a03f5
+.field public static m3_navigation_rail_item_min_height:I = 0x7f070304
 
-.field public static topPanel:I = 0x7f0a03f6
+.field public static m3_navigation_rail_item_padding_bottom:I = 0x7f070305
 
-.field public static top_center:I = 0x7f0a03f8
+.field public static m3_navigation_rail_item_padding_bottom_with_large_font:I = 0x7f070306
 
-.field public static touch_outside:I = 0x7f0a03f9
+.field public static m3_navigation_rail_item_padding_top:I = 0x7f070307
 
-.field public static tp_changelog_version:I = 0x7f0a03fc
+.field public static m3_navigation_rail_item_padding_top_with_large_font:I = 0x7f070308
 
-.field public static tp_chevron:I = 0x7f0a03fd
+.field public static m3_navigation_rail_label_padding_horizontal:I = 0x7f070309
 
-.field public static tp_choice_label:I = 0x7f0a03fe
+.field public static m3_navigation_rail_max_expanded_width:I = 0x7f07030a
 
-.field public static tp_choice_radio:I = 0x7f0a03ff
+.field public static m3_navigation_rail_min_expanded_width:I = 0x7f07030b
 
-.field public static tp_choice_row:I = 0x7f0a0400
+.field public static m3_navigation_subheader_horizontal_padding:I = 0x7f07030c
 
-.field public static tp_counter_faq:I = 0x7f0a0401
+.field public static m3_navigation_subheader_top_margin:I = 0x7f07030d
 
-.field public static tp_counter_features:I = 0x7f0a0402
+.field public static m3_navigation_subheader_vertical_padding:I = 0x7f07030e
 
-.field public static tp_counter_icon:I = 0x7f0a0403
+.field public static m3_overflow_item_icon_horizontal_padding:I = 0x7f07030f
 
-.field public static tp_counter_purchase:I = 0x7f0a0404
+.field public static m3_ripple_default_alpha:I = 0x7f070310
 
-.field public static tp_counter_remaining:I = 0x7f0a0405
+.field public static m3_ripple_focused_alpha:I = 0x7f070311
 
-.field public static tp_tip_button:I = 0x7f0a0406
+.field public static m3_ripple_hovered_alpha:I = 0x7f070312
 
-.field public static transition_clip:I = 0x7f0a0409
+.field public static m3_ripple_pressed_alpha:I = 0x7f070313
 
-.field public static transition_current_scene:I = 0x7f0a040a
+.field public static m3_ripple_selectable_pressed_alpha:I = 0x7f070314
 
-.field public static transition_image_transform:I = 0x7f0a040b
+.field public static m3_searchbar_elevation:I = 0x7f070315
 
-.field public static transition_layout_save:I = 0x7f0a040c
+.field public static m3_searchbar_height:I = 0x7f070316
 
-.field public static transition_pause_alpha:I = 0x7f0a040d
+.field public static m3_searchbar_margin_horizontal:I = 0x7f070317
 
-.field public static transition_position:I = 0x7f0a040e
+.field public static m3_searchbar_margin_vertical:I = 0x7f070318
 
-.field public static transition_scene_layoutid_cache:I = 0x7f0a040f
+.field public static m3_searchbar_outlined_stroke_width:I = 0x7f070319
 
-.field public static transition_transform:I = 0x7f0a0410
+.field public static m3_searchbar_padding_start:I = 0x7f07031a
 
-.field public static transparency_layout:I = 0x7f0a0411
+.field public static m3_searchbar_parent_width_breakpoint:I = 0x7f07031b
 
-.field public static transparency_seekbar:I = 0x7f0a0412
+.field public static m3_searchbar_text_margin_start_no_navigation_icon:I = 0x7f07031c
 
-.field public static transparency_text:I = 0x7f0a0413
+.field public static m3_searchbar_text_size:I = 0x7f07031d
 
-.field public static transparency_title:I = 0x7f0a0414
+.field public static m3_searchview_divider_size:I = 0x7f07031e
 
-.field public static triangle:I = 0x7f0a0415
+.field public static m3_searchview_elevation:I = 0x7f07031f
 
-.field public static unchecked:I = 0x7f0a0437
+.field public static m3_searchview_height:I = 0x7f070320
 
-.field public static uniform:I = 0x7f0a0438
+.field public static m3_side_sheet_margin_detached:I = 0x7f070321
 
-.field public static unlabeled:I = 0x7f0a0439
+.field public static m3_side_sheet_modal_elevation:I = 0x7f070322
 
-.field public static unpressed:I = 0x7f0a043a
+.field public static m3_side_sheet_standard_elevation:I = 0x7f070323
 
-.field public static up:I = 0x7f0a043b
+.field public static m3_side_sheet_width:I = 0x7f070324
 
-.field public static vertical:I = 0x7f0a043f
+.field public static m3_simple_item_color_hovered_alpha:I = 0x7f070325
 
-.field public static vertical_only:I = 0x7f0a0440
+.field public static m3_simple_item_color_selected_alpha:I = 0x7f070326
 
-.field public static view_offset_helper:I = 0x7f0a0441
+.field public static m3_slider_focus_ring_padding:I = 0x7f070327
 
-.field public static view_transition:I = 0x7f0a0443
+.field public static m3_slider_focus_ring_thumb_height_decrease:I = 0x7f070328
 
-.field public static view_tree_disjoint_parent:I = 0x7f0a0444
+.field public static m3_slider_thumb_elevation:I = 0x7f070329
 
-.field public static view_tree_lifecycle_owner:I = 0x7f0a0445
+.field public static m3_slider_track_icon_padding:I = 0x7f07032a
 
-.field public static view_tree_on_back_pressed_dispatcher_owner:I = 0x7f0a0446
+.field public static m3_small_fab_max_image_size:I = 0x7f07032b
 
-.field public static view_tree_saved_state_registry_owner:I = 0x7f0a0447
+.field public static m3_small_fab_size:I = 0x7f07032c
 
-.field public static view_tree_view_model_store_owner:I = 0x7f0a0448
+.field public static m3_snackbar_action_text_color_alpha:I = 0x7f07032d
 
-.field public static visible:I = 0x7f0a0449
+.field public static m3_snackbar_margin:I = 0x7f07032e
 
-.field public static visible_removing_fragment_view_tag:I = 0x7f0a044a
+.field public static m3_sys_elevation_level0:I = 0x7f07032f
 
-.field public static west:I = 0x7f0a0450
+.field public static m3_sys_elevation_level1:I = 0x7f070330
 
-.field public static with_icon:I = 0x7f0a0453
+.field public static m3_sys_elevation_level2:I = 0x7f070331
 
-.field public static withinBounds:I = 0x7f0a0454
+.field public static m3_sys_elevation_level3:I = 0x7f070332
 
-.field public static wrap:I = 0x7f0a0456
+.field public static m3_sys_elevation_level4:I = 0x7f070333
 
-.field public static wrap_content:I = 0x7f0a0457
+.field public static m3_sys_elevation_level5:I = 0x7f070334
 
-.field public static wrap_content_constrained:I = 0x7f0a0458
+.field public static m3_sys_motion_easing_emphasized_accelerate_control_x1:I = 0x7f070335
 
-.field public static wrap_reverse:I = 0x7f0a0459
+.field public static m3_sys_motion_easing_emphasized_accelerate_control_x2:I = 0x7f070336
 
-.field public static x_left:I = 0x7f0a045b
+.field public static m3_sys_motion_easing_emphasized_accelerate_control_y1:I = 0x7f070337
 
-.field public static x_right:I = 0x7f0a045c
+.field public static m3_sys_motion_easing_emphasized_accelerate_control_y2:I = 0x7f070338
+
+.field public static m3_sys_motion_easing_emphasized_decelerate_control_x1:I = 0x7f070339
+
+.field public static m3_sys_motion_easing_emphasized_decelerate_control_x2:I = 0x7f07033a
+
+.field public static m3_sys_motion_easing_emphasized_decelerate_control_y1:I = 0x7f07033b
+
+.field public static m3_sys_motion_easing_emphasized_decelerate_control_y2:I = 0x7f07033c
+
+.field public static m3_sys_motion_easing_legacy_accelerate_control_x1:I = 0x7f07033d
+
+.field public static m3_sys_motion_easing_legacy_accelerate_control_x2:I = 0x7f07033e
+
+.field public static m3_sys_motion_easing_legacy_accelerate_control_y1:I = 0x7f07033f
+
+.field public static m3_sys_motion_easing_legacy_accelerate_control_y2:I = 0x7f070340
+
+.field public static m3_sys_motion_easing_legacy_control_x1:I = 0x7f070341
+
+.field public static m3_sys_motion_easing_legacy_control_x2:I = 0x7f070342
+
+.field public static m3_sys_motion_easing_legacy_control_y1:I = 0x7f070343
+
+.field public static m3_sys_motion_easing_legacy_control_y2:I = 0x7f070344
+
+.field public static m3_sys_motion_easing_legacy_decelerate_control_x1:I = 0x7f070345
+
+.field public static m3_sys_motion_easing_legacy_decelerate_control_x2:I = 0x7f070346
+
+.field public static m3_sys_motion_easing_legacy_decelerate_control_y1:I = 0x7f070347
+
+.field public static m3_sys_motion_easing_legacy_decelerate_control_y2:I = 0x7f070348
+
+.field public static m3_sys_motion_easing_linear_control_x1:I = 0x7f070349
+
+.field public static m3_sys_motion_easing_linear_control_x2:I = 0x7f07034a
+
+.field public static m3_sys_motion_easing_linear_control_y1:I = 0x7f07034b
+
+.field public static m3_sys_motion_easing_linear_control_y2:I = 0x7f07034c
+
+.field public static m3_sys_motion_easing_standard_accelerate_control_x1:I = 0x7f07034d
+
+.field public static m3_sys_motion_easing_standard_accelerate_control_x2:I = 0x7f07034e
+
+.field public static m3_sys_motion_easing_standard_accelerate_control_y1:I = 0x7f07034f
+
+.field public static m3_sys_motion_easing_standard_accelerate_control_y2:I = 0x7f070350
+
+.field public static m3_sys_motion_easing_standard_control_x1:I = 0x7f070351
+
+.field public static m3_sys_motion_easing_standard_control_x2:I = 0x7f070352
+
+.field public static m3_sys_motion_easing_standard_control_y1:I = 0x7f070353
+
+.field public static m3_sys_motion_easing_standard_control_y2:I = 0x7f070354
+
+.field public static m3_sys_motion_easing_standard_decelerate_control_x1:I = 0x7f070355
+
+.field public static m3_sys_motion_easing_standard_decelerate_control_x2:I = 0x7f070356
+
+.field public static m3_sys_motion_easing_standard_decelerate_control_y1:I = 0x7f070357
+
+.field public static m3_sys_motion_easing_standard_decelerate_control_y2:I = 0x7f070358
+
+.field public static m3_sys_motion_expressive_spring_default_effects_damping:I = 0x7f070359
+
+.field public static m3_sys_motion_expressive_spring_default_effects_stiffness:I = 0x7f07035a
+
+.field public static m3_sys_motion_expressive_spring_default_spatial_damping:I = 0x7f07035b
+
+.field public static m3_sys_motion_expressive_spring_default_spatial_stiffness:I = 0x7f07035c
+
+.field public static m3_sys_motion_expressive_spring_fast_effects_damping:I = 0x7f07035d
+
+.field public static m3_sys_motion_expressive_spring_fast_effects_stiffness:I = 0x7f07035e
+
+.field public static m3_sys_motion_expressive_spring_fast_spatial_damping:I = 0x7f07035f
+
+.field public static m3_sys_motion_expressive_spring_fast_spatial_stiffness:I = 0x7f070360
+
+.field public static m3_sys_motion_expressive_spring_slow_effects_damping:I = 0x7f070361
+
+.field public static m3_sys_motion_expressive_spring_slow_effects_stiffness:I = 0x7f070362
+
+.field public static m3_sys_motion_expressive_spring_slow_spatial_damping:I = 0x7f070363
+
+.field public static m3_sys_motion_expressive_spring_slow_spatial_stiffness:I = 0x7f070364
+
+.field public static m3_sys_motion_standard_spring_default_effects_damping:I = 0x7f070365
+
+.field public static m3_sys_motion_standard_spring_default_effects_stiffness:I = 0x7f070366
+
+.field public static m3_sys_motion_standard_spring_default_spatial_damping:I = 0x7f070367
+
+.field public static m3_sys_motion_standard_spring_default_spatial_stiffness:I = 0x7f070368
+
+.field public static m3_sys_motion_standard_spring_fast_effects_damping:I = 0x7f070369
+
+.field public static m3_sys_motion_standard_spring_fast_effects_stiffness:I = 0x7f07036a
+
+.field public static m3_sys_motion_standard_spring_fast_spatial_damping:I = 0x7f07036b
+
+.field public static m3_sys_motion_standard_spring_fast_spatial_stiffness:I = 0x7f07036c
+
+.field public static m3_sys_motion_standard_spring_slow_effects_damping:I = 0x7f07036d
+
+.field public static m3_sys_motion_standard_spring_slow_effects_stiffness:I = 0x7f07036e
+
+.field public static m3_sys_motion_standard_spring_slow_spatial_damping:I = 0x7f07036f
+
+.field public static m3_sys_motion_standard_spring_slow_spatial_stiffness:I = 0x7f070370
+
+.field public static m3_sys_shape_corner_value_extra_extra_large:I = 0x7f070371
+
+.field public static m3_sys_shape_corner_value_extra_large:I = 0x7f070372
+
+.field public static m3_sys_shape_corner_value_extra_large_increased:I = 0x7f070373
+
+.field public static m3_sys_shape_corner_value_extra_small:I = 0x7f070374
+
+.field public static m3_sys_shape_corner_value_large:I = 0x7f070375
+
+.field public static m3_sys_shape_corner_value_large_increased:I = 0x7f070376
+
+.field public static m3_sys_shape_corner_value_medium:I = 0x7f070377
+
+.field public static m3_sys_shape_corner_value_none:I = 0x7f070378
+
+.field public static m3_sys_shape_corner_value_small:I = 0x7f070379
+
+.field public static m3_sys_state_disabled_state_layer_opacity:I = 0x7f07037a
+
+.field public static m3_sys_state_dragged_state_layer_opacity:I = 0x7f07037b
+
+.field public static m3_sys_state_focus_state_layer_opacity:I = 0x7f07037c
+
+.field public static m3_sys_state_hover_state_layer_opacity:I = 0x7f07037d
+
+.field public static m3_sys_state_pressed_state_layer_opacity:I = 0x7f07037e
+
+.field public static m3_timepicker_display_stroke_width:I = 0x7f07037f
+
+.field public static m3_timepicker_window_elevation:I = 0x7f070380
+
+.field public static m3_toolbar_button_circle_size:I = 0x7f070381
+
+.field public static m3_toolbar_text_size_title:I = 0x7f070382
+
+.field public static m3e_searchview_appbarwithsearch_toolbar_height:I = 0x7f070383
+
+.field public static m3expressive_alert_dialog_bottom_padding:I = 0x7f070384
+
+.field public static m3expressive_alert_dialog_top_padding:I = 0x7f070385
+
+.field public static m3expressive_btn_min_height:I = 0x7f070386
+
+.field public static m3expressive_btn_min_width:I = 0x7f070387
+
+.field public static m3expressive_nav_rail_content_margin_top:I = 0x7f070388
+
+.field public static m3expressive_nav_rail_header_items_margin:I = 0x7f070389
+
+.field public static m3expressive_nav_rail_item_leading_trailing_padding:I = 0x7f07038a
+
+.field public static m3expressive_nav_rail_item_min_height:I = 0x7f07038b
+
+.field public static m3expressive_nav_rail_item_spacing:I = 0x7f07038c
+
+.field public static m3expressive_nav_rail_item_vertical_padding:I = 0x7f07038d
+
+.field public static m3expressive_nav_rail_min_width:I = 0x7f07038e
+
+.field public static material_bottom_sheet_max_width:I = 0x7f070392
+
+.field public static material_clock_display_height:I = 0x7f070393
+
+.field public static material_clock_display_padding:I = 0x7f070394
+
+.field public static material_clock_display_width:I = 0x7f070395
+
+.field public static material_clock_face_margin_bottom:I = 0x7f070396
+
+.field public static material_clock_face_margin_top:I = 0x7f070397
+
+.field public static material_clock_hand_center_dot_radius:I = 0x7f070398
+
+.field public static material_clock_hand_padding:I = 0x7f070399
+
+.field public static material_clock_hand_stroke_width:I = 0x7f07039a
+
+.field public static material_clock_number_text_size:I = 0x7f07039b
+
+.field public static material_clock_period_toggle_height:I = 0x7f07039c
+
+.field public static material_clock_period_toggle_horizontal_gap:I = 0x7f07039d
+
+.field public static material_clock_period_toggle_vertical_gap:I = 0x7f07039e
+
+.field public static material_clock_period_toggle_width:I = 0x7f07039f
+
+.field public static material_clock_size:I = 0x7f0703a0
+
+.field public static material_cursor_inset:I = 0x7f0703a1
+
+.field public static material_cursor_width:I = 0x7f0703a2
+
+.field public static material_divider_thickness:I = 0x7f0703a3
+
+.field public static material_emphasis_disabled:I = 0x7f0703a4
+
+.field public static material_emphasis_disabled_background:I = 0x7f0703a5
+
+.field public static material_emphasis_high_type:I = 0x7f0703a6
+
+.field public static material_emphasis_medium:I = 0x7f0703a7
+
+.field public static material_filled_edittext_font_1_3_padding_bottom:I = 0x7f0703a8
+
+.field public static material_filled_edittext_font_1_3_padding_top:I = 0x7f0703a9
+
+.field public static material_filled_edittext_font_2_0_padding_bottom:I = 0x7f0703aa
+
+.field public static material_filled_edittext_font_2_0_padding_top:I = 0x7f0703ab
+
+.field public static material_font_1_3_box_collapsed_padding_top:I = 0x7f0703ac
+
+.field public static material_font_2_0_box_collapsed_padding_top:I = 0x7f0703ad
+
+.field public static material_helper_text_default_padding_top:I = 0x7f0703ae
+
+.field public static material_helper_text_font_1_3_padding_horizontal:I = 0x7f0703af
+
+.field public static material_helper_text_font_1_3_padding_top:I = 0x7f0703b0
+
+.field public static material_input_text_to_prefix_suffix_padding:I = 0x7f0703b1
+
+.field public static material_textinput_default_width:I = 0x7f0703b2
+
+.field public static material_textinput_max_width:I = 0x7f0703b3
+
+.field public static material_textinput_min_width:I = 0x7f0703b4
+
+.field public static material_textinput_min_width_with_label:I = 0x7f0703b5
+
+.field public static material_time_picker_minimum_screen_height:I = 0x7f0703b6
+
+.field public static material_time_picker_minimum_screen_width:I = 0x7f0703b7
+
+.field public static mtrl_alert_dialog_background_inset_bottom:I = 0x7f0703ba
+
+.field public static mtrl_alert_dialog_background_inset_end:I = 0x7f0703bb
+
+.field public static mtrl_alert_dialog_background_inset_start:I = 0x7f0703bc
+
+.field public static mtrl_alert_dialog_background_inset_top:I = 0x7f0703bd
+
+.field public static mtrl_alert_dialog_picker_background_inset:I = 0x7f0703be
+
+.field public static mtrl_badge_horizontal_edge_offset:I = 0x7f0703bf
+
+.field public static mtrl_badge_long_text_horizontal_padding:I = 0x7f0703c0
+
+.field public static mtrl_badge_size:I = 0x7f0703c1
+
+.field public static mtrl_badge_text_horizontal_edge_offset:I = 0x7f0703c2
+
+.field public static mtrl_badge_text_size:I = 0x7f0703c3
+
+.field public static mtrl_badge_toolbar_action_menu_item_horizontal_offset:I = 0x7f0703c4
+
+.field public static mtrl_badge_toolbar_action_menu_item_vertical_offset:I = 0x7f0703c5
+
+.field public static mtrl_badge_with_text_size:I = 0x7f0703c6
+
+.field public static mtrl_bottomappbar_fabOffsetEndMode:I = 0x7f0703c7
+
+.field public static mtrl_bottomappbar_fab_bottom_margin:I = 0x7f0703c8
+
+.field public static mtrl_bottomappbar_fab_cradle_margin:I = 0x7f0703c9
+
+.field public static mtrl_bottomappbar_fab_cradle_rounded_corner_radius:I = 0x7f0703ca
+
+.field public static mtrl_bottomappbar_fab_cradle_vertical_offset:I = 0x7f0703cb
+
+.field public static mtrl_bottomappbar_height:I = 0x7f0703cc
+
+.field public static mtrl_btn_corner_radius:I = 0x7f0703cd
+
+.field public static mtrl_btn_dialog_btn_min_width:I = 0x7f0703ce
+
+.field public static mtrl_btn_disabled_elevation:I = 0x7f0703cf
+
+.field public static mtrl_btn_disabled_z:I = 0x7f0703d0
+
+.field public static mtrl_btn_elevation:I = 0x7f0703d1
+
+.field public static mtrl_btn_focused_z:I = 0x7f0703d2
+
+.field public static mtrl_btn_hovered_z:I = 0x7f0703d3
+
+.field public static mtrl_btn_icon_btn_padding_left:I = 0x7f0703d4
+
+.field public static mtrl_btn_icon_padding:I = 0x7f0703d5
+
+.field public static mtrl_btn_inset:I = 0x7f0703d6
+
+.field public static mtrl_btn_letter_spacing:I = 0x7f0703d7
+
+.field public static mtrl_btn_max_width:I = 0x7f0703d8
+
+.field public static mtrl_btn_padding_bottom:I = 0x7f0703d9
+
+.field public static mtrl_btn_padding_left:I = 0x7f0703da
+
+.field public static mtrl_btn_padding_right:I = 0x7f0703db
+
+.field public static mtrl_btn_padding_top:I = 0x7f0703dc
+
+.field public static mtrl_btn_pressed_z:I = 0x7f0703dd
+
+.field public static mtrl_btn_snackbar_margin_horizontal:I = 0x7f0703de
+
+.field public static mtrl_btn_stroke_size:I = 0x7f0703df
+
+.field public static mtrl_btn_text_btn_icon_padding:I = 0x7f0703e0
+
+.field public static mtrl_btn_text_btn_padding_left:I = 0x7f0703e1
+
+.field public static mtrl_btn_text_btn_padding_right:I = 0x7f0703e2
+
+.field public static mtrl_btn_text_size:I = 0x7f0703e3
+
+.field public static mtrl_btn_z:I = 0x7f0703e4
+
+.field public static mtrl_calendar_action_confirm_button_min_width:I = 0x7f0703e5
+
+.field public static mtrl_calendar_action_height:I = 0x7f0703e6
+
+.field public static mtrl_calendar_action_padding:I = 0x7f0703e7
+
+.field public static mtrl_calendar_bottom_padding:I = 0x7f0703e8
+
+.field public static mtrl_calendar_content_padding:I = 0x7f0703e9
+
+.field public static mtrl_calendar_day_corner:I = 0x7f0703ea
+
+.field public static mtrl_calendar_day_height:I = 0x7f0703eb
+
+.field public static mtrl_calendar_day_horizontal_padding:I = 0x7f0703ec
+
+.field public static mtrl_calendar_day_today_stroke:I = 0x7f0703ed
+
+.field public static mtrl_calendar_day_vertical_padding:I = 0x7f0703ee
+
+.field public static mtrl_calendar_day_width:I = 0x7f0703ef
+
+.field public static mtrl_calendar_days_of_week_height:I = 0x7f0703f0
+
+.field public static mtrl_calendar_dialog_background_inset:I = 0x7f0703f1
+
+.field public static mtrl_calendar_header_content_padding:I = 0x7f0703f2
+
+.field public static mtrl_calendar_header_content_padding_fullscreen:I = 0x7f0703f3
+
+.field public static mtrl_calendar_header_divider_thickness:I = 0x7f0703f4
+
+.field public static mtrl_calendar_header_height:I = 0x7f0703f5
+
+.field public static mtrl_calendar_header_height_fullscreen:I = 0x7f0703f6
+
+.field public static mtrl_calendar_header_selection_line_height:I = 0x7f0703f7
+
+.field public static mtrl_calendar_header_text_padding:I = 0x7f0703f8
+
+.field public static mtrl_calendar_header_toggle_margin_bottom:I = 0x7f0703f9
+
+.field public static mtrl_calendar_header_toggle_margin_top:I = 0x7f0703fa
+
+.field public static mtrl_calendar_landscape_header_width:I = 0x7f0703fb
+
+.field public static mtrl_calendar_maximum_default_fullscreen_minor_axis:I = 0x7f0703fc
+
+.field public static mtrl_calendar_month_horizontal_padding:I = 0x7f0703fd
+
+.field public static mtrl_calendar_month_vertical_padding:I = 0x7f0703fe
+
+.field public static mtrl_calendar_navigation_bottom_padding:I = 0x7f0703ff
+
+.field public static mtrl_calendar_navigation_height:I = 0x7f070400
+
+.field public static mtrl_calendar_navigation_top_padding:I = 0x7f070401
+
+.field public static mtrl_calendar_selection_baseline_to_top_fullscreen:I = 0x7f070402
+
+.field public static mtrl_calendar_selection_text_baseline_to_bottom:I = 0x7f070403
+
+.field public static mtrl_calendar_selection_text_baseline_to_bottom_fullscreen:I = 0x7f070404
+
+.field public static mtrl_calendar_selection_text_baseline_to_top:I = 0x7f070405
+
+.field public static mtrl_calendar_text_input_padding_top:I = 0x7f070406
+
+.field public static mtrl_calendar_title_baseline_to_top:I = 0x7f070407
+
+.field public static mtrl_calendar_title_baseline_to_top_fullscreen:I = 0x7f070408
+
+.field public static mtrl_calendar_year_corner:I = 0x7f070409
+
+.field public static mtrl_calendar_year_height:I = 0x7f07040a
+
+.field public static mtrl_calendar_year_horizontal_padding:I = 0x7f07040b
+
+.field public static mtrl_calendar_year_vertical_padding:I = 0x7f07040c
+
+.field public static mtrl_calendar_year_width:I = 0x7f07040d
+
+.field public static mtrl_card_checked_icon_margin:I = 0x7f07040e
+
+.field public static mtrl_card_checked_icon_size:I = 0x7f07040f
+
+.field public static mtrl_card_corner_radius:I = 0x7f070410
+
+.field public static mtrl_card_dragged_z:I = 0x7f070411
+
+.field public static mtrl_card_elevation:I = 0x7f070412
+
+.field public static mtrl_card_spacing:I = 0x7f070413
+
+.field public static mtrl_chip_pressed_translation_z:I = 0x7f070414
+
+.field public static mtrl_chip_text_size:I = 0x7f070415
+
+.field public static mtrl_exposed_dropdown_menu_popup_elevation:I = 0x7f070416
+
+.field public static mtrl_exposed_dropdown_menu_popup_vertical_offset:I = 0x7f070417
+
+.field public static mtrl_exposed_dropdown_menu_popup_vertical_padding:I = 0x7f070418
+
+.field public static mtrl_extended_fab_bottom_padding:I = 0x7f070419
+
+.field public static mtrl_extended_fab_disabled_elevation:I = 0x7f07041a
+
+.field public static mtrl_extended_fab_disabled_translation_z:I = 0x7f07041b
+
+.field public static mtrl_extended_fab_elevation:I = 0x7f07041c
+
+.field public static mtrl_extended_fab_end_padding:I = 0x7f07041d
+
+.field public static mtrl_extended_fab_end_padding_icon:I = 0x7f07041e
+
+.field public static mtrl_extended_fab_icon_size:I = 0x7f07041f
+
+.field public static mtrl_extended_fab_icon_text_spacing:I = 0x7f070420
+
+.field public static mtrl_extended_fab_min_height:I = 0x7f070421
+
+.field public static mtrl_extended_fab_min_width:I = 0x7f070422
+
+.field public static mtrl_extended_fab_start_padding:I = 0x7f070423
+
+.field public static mtrl_extended_fab_start_padding_icon:I = 0x7f070424
+
+.field public static mtrl_extended_fab_top_padding:I = 0x7f070425
+
+.field public static mtrl_extended_fab_translation_z_base:I = 0x7f070426
+
+.field public static mtrl_extended_fab_translation_z_hovered_focused:I = 0x7f070427
+
+.field public static mtrl_extended_fab_translation_z_pressed:I = 0x7f070428
+
+.field public static mtrl_fab_elevation:I = 0x7f070429
+
+.field public static mtrl_fab_min_touch_target:I = 0x7f07042a
+
+.field public static mtrl_fab_translation_z_hovered_focused:I = 0x7f07042b
+
+.field public static mtrl_fab_translation_z_pressed:I = 0x7f07042c
+
+.field public static mtrl_focus_ring_inner_stroke_inset:I = 0x7f07042d
+
+.field public static mtrl_focus_ring_inner_stroke_width:I = 0x7f07042e
+
+.field public static mtrl_focus_ring_outer_stroke_width:I = 0x7f07042f
+
+.field public static mtrl_high_ripple_default_alpha:I = 0x7f070430
+
+.field public static mtrl_high_ripple_focused_alpha:I = 0x7f070431
+
+.field public static mtrl_high_ripple_hovered_alpha:I = 0x7f070432
+
+.field public static mtrl_high_ripple_pressed_alpha:I = 0x7f070433
+
+.field public static mtrl_low_ripple_default_alpha:I = 0x7f070434
+
+.field public static mtrl_low_ripple_focused_alpha:I = 0x7f070435
+
+.field public static mtrl_low_ripple_hovered_alpha:I = 0x7f070436
+
+.field public static mtrl_low_ripple_pressed_alpha:I = 0x7f070437
+
+.field public static mtrl_min_touch_target_size:I = 0x7f070438
+
+.field public static mtrl_navigation_bar_item_default_icon_size:I = 0x7f070439
+
+.field public static mtrl_navigation_bar_item_default_margin:I = 0x7f07043a
+
+.field public static mtrl_navigation_elevation:I = 0x7f07043b
+
+.field public static mtrl_navigation_item_horizontal_padding:I = 0x7f07043c
+
+.field public static mtrl_navigation_item_icon_padding:I = 0x7f07043d
+
+.field public static mtrl_navigation_item_icon_size:I = 0x7f07043e
+
+.field public static mtrl_navigation_item_shape_horizontal_margin:I = 0x7f07043f
+
+.field public static mtrl_navigation_item_shape_vertical_margin:I = 0x7f070440
+
+.field public static mtrl_navigation_rail_active_text_size:I = 0x7f070441
+
+.field public static mtrl_navigation_rail_compact_width:I = 0x7f070442
+
+.field public static mtrl_navigation_rail_default_width:I = 0x7f070443
+
+.field public static mtrl_navigation_rail_elevation:I = 0x7f070444
+
+.field public static mtrl_navigation_rail_icon_margin:I = 0x7f070445
+
+.field public static mtrl_navigation_rail_icon_size:I = 0x7f070446
+
+.field public static mtrl_navigation_rail_margin:I = 0x7f070447
+
+.field public static mtrl_navigation_rail_text_bottom_margin:I = 0x7f070448
+
+.field public static mtrl_navigation_rail_text_size:I = 0x7f070449
+
+.field public static mtrl_progress_circular_inset:I = 0x7f07044a
+
+.field public static mtrl_progress_circular_inset_extra_small:I = 0x7f07044b
+
+.field public static mtrl_progress_circular_inset_medium:I = 0x7f07044c
+
+.field public static mtrl_progress_circular_inset_small:I = 0x7f07044d
+
+.field public static mtrl_progress_circular_radius:I = 0x7f07044e
+
+.field public static mtrl_progress_circular_size:I = 0x7f07044f
+
+.field public static mtrl_progress_circular_size_extra_small:I = 0x7f070450
+
+.field public static mtrl_progress_circular_size_medium:I = 0x7f070451
+
+.field public static mtrl_progress_circular_size_small:I = 0x7f070452
+
+.field public static mtrl_progress_circular_track_thickness_extra_small:I = 0x7f070453
+
+.field public static mtrl_progress_circular_track_thickness_medium:I = 0x7f070454
+
+.field public static mtrl_progress_circular_track_thickness_small:I = 0x7f070455
+
+.field public static mtrl_progress_indicator_full_rounded_corner_radius:I = 0x7f070456
+
+.field public static mtrl_progress_track_thickness:I = 0x7f070457
+
+.field public static mtrl_shape_corner_size_large_component:I = 0x7f070458
+
+.field public static mtrl_shape_corner_size_medium_component:I = 0x7f070459
+
+.field public static mtrl_shape_corner_size_small_component:I = 0x7f07045a
+
+.field public static mtrl_slider_halo_radius:I = 0x7f07045b
+
+.field public static mtrl_slider_label_padding:I = 0x7f07045c
+
+.field public static mtrl_slider_label_radius:I = 0x7f07045d
+
+.field public static mtrl_slider_label_square_side:I = 0x7f07045e
+
+.field public static mtrl_slider_thumb_elevation:I = 0x7f07045f
+
+.field public static mtrl_slider_thumb_radius:I = 0x7f070460
+
+.field public static mtrl_slider_tick_min_spacing:I = 0x7f070461
+
+.field public static mtrl_slider_tick_radius:I = 0x7f070462
+
+.field public static mtrl_slider_track_height:I = 0x7f070463
+
+.field public static mtrl_slider_track_side_padding:I = 0x7f070464
+
+.field public static mtrl_slider_widget_height:I = 0x7f070465
+
+.field public static mtrl_snackbar_action_text_color_alpha:I = 0x7f070466
+
+.field public static mtrl_snackbar_background_corner_radius:I = 0x7f070467
+
+.field public static mtrl_snackbar_background_overlay_color_alpha:I = 0x7f070468
+
+.field public static mtrl_snackbar_margin:I = 0x7f070469
+
+.field public static mtrl_snackbar_message_margin_horizontal:I = 0x7f07046a
+
+.field public static mtrl_snackbar_padding_horizontal:I = 0x7f07046b
+
+.field public static mtrl_switch_text_padding:I = 0x7f07046c
+
+.field public static mtrl_switch_thumb_elevation:I = 0x7f07046d
+
+.field public static mtrl_switch_thumb_icon_size:I = 0x7f07046e
+
+.field public static mtrl_switch_thumb_size:I = 0x7f07046f
+
+.field public static mtrl_switch_track_height:I = 0x7f070470
+
+.field public static mtrl_switch_track_width:I = 0x7f070471
+
+.field public static mtrl_textinput_box_corner_radius_medium:I = 0x7f070472
+
+.field public static mtrl_textinput_box_corner_radius_small:I = 0x7f070473
+
+.field public static mtrl_textinput_box_label_cutout_padding:I = 0x7f070474
+
+.field public static mtrl_textinput_box_stroke_width_default:I = 0x7f070475
+
+.field public static mtrl_textinput_box_stroke_width_focused:I = 0x7f070476
+
+.field public static mtrl_textinput_counter_margin_start:I = 0x7f070477
+
+.field public static mtrl_textinput_end_icon_margin_start:I = 0x7f070478
+
+.field public static mtrl_textinput_outline_box_expanded_padding:I = 0x7f070479
+
+.field public static mtrl_textinput_start_icon_margin_end:I = 0x7f07047a
+
+.field public static mtrl_toolbar_default_height:I = 0x7f07047b
+
+.field public static mtrl_tooltip_arrowSize:I = 0x7f07047c
+
+.field public static mtrl_tooltip_cornerSize:I = 0x7f07047d
+
+.field public static mtrl_tooltip_minHeight:I = 0x7f07047e
+
+.field public static mtrl_tooltip_minWidth:I = 0x7f07047f
+
+.field public static mtrl_tooltip_padding:I = 0x7f070480
+
+.field public static mtrl_transition_shared_axis_slide_distance:I = 0x7f070481

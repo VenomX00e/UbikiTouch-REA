@@ -1,297 +1,362 @@
-.class public final Lgl0;
-.super Landroid/widget/ArrayAdapter;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lgl0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/function/Supplier;
 
 
 # instance fields
-.field public final synthetic a:Ljava/util/List;
+.field public final synthetic nvkl:I
 
-.field public final synthetic b:Ljava/lang/String;
+.field public final synthetic rqym:Ljava/util/HashSet;
 
-.field public final synthetic c:Landroid/content/pm/PackageManager;
+.field public final synthetic tfhs:I
 
-.field public cjea:Lfl0;
-
-.field public final synthetic mpow:Landroid/content/Context;
+.field public final synthetic xwzp:Lml0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Ljava/util/List;Landroid/content/Context;Ljava/util/List;Ljava/lang/String;Landroid/content/pm/PackageManager;)V
+.method public synthetic constructor <init>(Lml0;Ljava/util/HashSet;II)V
     .locals 0
 
     .line 1
-    iput-object p3, p0, Lgl0;->mpow:Landroid/content/Context;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p4, p0, Lgl0;->a:Ljava/util/List;
-
     .line 4
+    iput-object p1, p0, Lgl0;->xwzp:Lml0;
+
     .line 5
-    iput-object p5, p0, Lgl0;->b:Ljava/lang/String;
-
     .line 6
+    iput-object p2, p0, Lgl0;->rqym:Ljava/util/HashSet;
+
     .line 7
-    iput-object p6, p0, Lgl0;->c:Landroid/content/pm/PackageManager;
-
     .line 8
-    .line 9
-    const p3, 0x109000f
+    iput p3, p0, Lgl0;->nvkl:I
 
+    .line 9
     .line 10
+    iput p4, p0, Lgl0;->tfhs:I
+
     .line 11
     .line 12
-    invoke-direct {p0, p1, p3, p2}, Landroid/widget/ArrayAdapter;-><init>(Landroid/content/Context;ILjava/util/List;)V
-
-    .line 13
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-    .locals 2
+.method public final get()Ljava/lang/Object;
+    .locals 11
 
     .line 1
-    iget-object p3, p0, Lgl0;->mpow:Landroid/content/Context;
+    iget-object v0, p0, Lgl0;->xwzp:Lml0;
 
     .line 2
     .line 3
-    const-string v0, "layout_inflater"
+    iget-object v1, p0, Lgl0;->rqym:Ljava/util/HashSet;
 
     .line 4
     .line 5
-    invoke-virtual {p3, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    iget v2, p0, Lgl0;->nvkl:I
 
     .line 6
     .line 7
-    .line 8
-    move-result-object p3
+    iget p0, p0, Lgl0;->tfhs:I
 
+    .line 8
     .line 9
-    check-cast p3, Landroid/view/LayoutInflater;
+    iget-object v3, v0, Lml0;->rqym:Leu/toneiv/ubktouch/service/AccessibleService;
 
     .line 10
     .line 11
-    if-nez p2, :cond_0
+    invoke-static {v3}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->labelOrder(Landroid/content/Context;)Ljava/util/Comparator;
 
     .line 12
     .line 13
-    sget p2, Lmb2;->dialog_item_ime:I
-
     .line 14
+    move-result-object v3
+
     .line 15
-    const/4 v0, 0x0
+    invoke-static {v1, v2, p0, v3}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->parse(Ljava/util/Collection;IILjava/util/Comparator;)Leu/toneiv/ubktouch/model/FavoriteAppsSlots;
 
     .line 16
-    invoke-virtual {p3, p2, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
-
     .line 17
     .line 18
+    move-result-object v3
+
     .line 19
-    move-result-object p2
+    iget-object v0, v0, Lml0;->rqym:Leu/toneiv/ubktouch/service/AccessibleService;
 
     .line 20
-    new-instance p3, Lfl0;
-
     .line 21
-    .line 22
-    invoke-direct {p3}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
+    .line 22
     .line 23
     .line 24
+    move-result-object v0
+
     .line 25
-    iput-object p3, p0, Lgl0;->cjea:Lfl0;
+    new-instance v4, Ljava/util/HashMap;
 
     .line 26
     .line 27
-    sget v0, Lta2;->radio_icon:I
+    invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
 
     .line 28
     .line 29
-    invoke-virtual {p2, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
     .line 30
+    new-instance v5, Ljava/util/ArrayList;
+
     .line 31
     .line 32
-    move-result-object v0
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->size()I
 
     .line 33
-    check-cast v0, Landroidx/appcompat/widget/AppCompatImageView;
-
     .line 34
     .line 35
-    iput-object v0, p3, Lfl0;->xwzp:Landroidx/appcompat/widget/AppCompatImageView;
+    move-result v6
 
     .line 36
-    .line 37
-    iget-object p3, p0, Lgl0;->cjea:Lfl0;
+    invoke-direct {v5, v6}, Ljava/util/ArrayList;-><init>(I)V
 
+    .line 37
     .line 38
     .line 39
-    sget v0, Lta2;->description:I
+    const/4 v6, 0x0
 
     .line 40
-    .line 41
-    invoke-virtual {p2, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    :goto_0
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->size()I
 
+    .line 41
     .line 42
     .line 43
+    move-result v7
+
     .line 44
-    move-result-object v0
+    if-ge v6, v7, :cond_6
 
     .line 45
-    check-cast v0, Landroid/widget/TextView;
-
     .line 46
-    .line 47
-    iput-object v0, p3, Lfl0;->rqym:Landroid/widget/TextView;
+    invoke-virtual {v3, v6}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->get(I)Ljava/lang/String;
 
+    .line 47
     .line 48
     .line 49
-    iget-object p3, p0, Lgl0;->cjea:Lfl0;
+    move-result-object v7
 
     .line 50
+    const/4 v8, 0x0
+
     .line 51
-    invoke-virtual {p2, p3}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    if-nez v7, :cond_0
 
     .line 52
     .line 53
+    invoke-virtual {v5, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 54
-    goto :goto_0
-
     .line 55
-    :cond_0
-    invoke-virtual {p2}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
     .line 56
+    goto :goto_4
+
     .line 57
+    :cond_0
+    invoke-virtual {v4, v7}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
     .line 58
-    move-result-object p3
-
     .line 59
-    check-cast p3, Lfl0;
-
     .line 60
+    move-result v9
+
     .line 61
-    iput-object p3, p0, Lgl0;->cjea:Lfl0;
+    if-nez v9, :cond_1
 
     .line 62
     .line 63
-    :goto_0
-    iget-object p3, p0, Lgl0;->a:Ljava/util/List;
+    const-string v9, "PROFILE_APP_INFO_"
 
     .line 64
     .line 65
-    invoke-interface {p3, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v7, v9}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 66
     .line 67
     .line 68
-    move-result-object v0
+    move-result v9
 
     .line 69
-    check-cast v0, Landroid/view/inputmethod/InputMethodInfo;
+    if-eqz v9, :cond_1
 
     .line 70
     .line 71
-    invoke-virtual {v0}, Landroid/view/inputmethod/InputMethodInfo;->getId()Ljava/lang/String;
+    sget-object v9, Lq82;->xwzp:Landroid/os/Handler;
 
     .line 72
     .line 73
+    invoke-virtual {v4, v7, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 74
-    move-result-object v0
-
     .line 75
-    iget-object v1, p0, Lgl0;->b:Ljava/lang/String;
-
     .line 76
-    .line 77
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    :cond_1
+    invoke-virtual {v4, v7}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
+    .line 77
     .line 78
     .line 79
+    move-result v9
+
     .line 80
-    move-result v0
+    if-nez v9, :cond_5
 
     .line 81
-    iget-object v1, p0, Lgl0;->cjea:Lfl0;
-
     .line 82
-    .line 83
-    if-eqz v0, :cond_1
+    :try_start_0
+    invoke-static {v7}, Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;->getFromCache(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
+    .line 83
     .line 84
     .line 85
-    iget-object v0, v1, Lfl0;->xwzp:Landroidx/appcompat/widget/AppCompatImageView;
+    move-result-object v9
+    :try_end_0
+    .catch Ljava/util/ConcurrentModificationException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 86
-    .line 87
-    sget v1, Lda2;->ic_radio_button_checked_black_24dp:I
-
-    .line 88
-    .line 89
-    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/AppCompatImageView;->setBackgroundResource(I)V
-
-    .line 90
-    .line 91
-    .line 92
     goto :goto_1
 
+    .line 87
+    :catch_0
+    move-object v9, v8
+
+    .line 88
+    :goto_1
+    if-eqz v9, :cond_2
+
+    .line 89
+    .line 90
+    invoke-virtual {v9}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->getComponentName()Landroid/content/ComponentName;
+
+    .line 91
+    .line 92
     .line 93
-    :cond_1
-    iget-object v0, v1, Lfl0;->xwzp:Landroidx/appcompat/widget/AppCompatImageView;
+    move-result-object v9
 
     .line 94
+    goto :goto_2
+
     .line 95
-    sget v1, Lda2;->ic_radio_button_unchecked_black_24dp:I
+    :cond_2
+    move-object v9, v8
 
     .line 96
-    .line 97
-    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/AppCompatImageView;->setBackgroundResource(I)V
+    :goto_2
+    if-nez v9, :cond_3
 
+    .line 97
     .line 98
+    invoke-virtual {v0, v7}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
+
     .line 99
     .line 100
-    :goto_1
-    iget-object v0, p0, Lgl0;->cjea:Lfl0;
-
     .line 101
+    move-result-object v10
+
     .line 102
-    iget-object v0, v0, Lfl0;->rqym:Landroid/widget/TextView;
+    if-eqz v10, :cond_3
 
     .line 103
     .line 104
-    invoke-interface {p3, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v10}, Landroid/content/Intent;->getComponent()Landroid/content/ComponentName;
 
     .line 105
     .line 106
     .line 107
-    move-result-object p1
+    move-result-object v9
 
     .line 108
-    check-cast p1, Landroid/view/inputmethod/InputMethodInfo;
+    :cond_3
+    if-nez v9, :cond_4
 
     .line 109
     .line 110
-    iget-object p0, p0, Lgl0;->c:Landroid/content/pm/PackageManager;
+    goto :goto_3
 
     .line 111
-    .line 112
-    invoke-virtual {p1, p0}, Landroid/view/inputmethod/InputMethodInfo;->loadLabel(Landroid/content/pm/PackageManager;)Ljava/lang/CharSequence;
+    :cond_4
+    new-instance v8, Lmk;
 
+    .line 112
     .line 113
+    invoke-virtual {v9}, Landroid/content/ComponentName;->getClassName()Ljava/lang/String;
+
     .line 114
     .line 115
-    move-result-object p0
-
     .line 116
-    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    move-result-object v9
 
     .line 117
+    invoke-direct {v8, v7, v9}, Lmk;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
     .line 118
     .line 119
-    return-object p2
+    .line 120
+    :goto_3
+    invoke-virtual {v4, v7, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 121
+    .line 122
+    .line 123
+    :cond_5
+    invoke-virtual {v4, v7}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-object v7
+
+    .line 127
+    check-cast v7, Lmk;
+
+    .line 128
+    .line 129
+    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 130
+    .line 131
+    .line 132
+    :goto_4
+    add-int/lit8 v6, v6, 0x1
+
+    .line 133
+    .line 134
+    goto :goto_0
+
+    .line 135
+    :cond_6
+    invoke-static {v5}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    .line 136
+    .line 137
+    .line 138
+    move-result-object v0
+
+    .line 139
+    new-instance v3, Lyi0;
+
+    .line 140
+    .line 141
+    invoke-direct {v3, v1, v2, p0, v0}, Lyi0;-><init>(Ljava/util/HashSet;IILjava/util/List;)V
+
+    .line 142
+    .line 143
+    .line 144
+    sput-object v3, Lml0;->v:Lyi0;
+
+    .line 145
+    .line 146
+    return-object v0
 .end method

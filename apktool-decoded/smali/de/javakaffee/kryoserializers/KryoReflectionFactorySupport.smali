@@ -1,6 +1,6 @@
 .class public Lde/javakaffee/kryoserializers/KryoReflectionFactorySupport;
 .super Lcom/esotericsoftware/kryo/Kryo;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -214,7 +214,7 @@
     move-exception p0
 
     .line 20
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 21
     .line 22
@@ -256,7 +256,7 @@
     move-exception p0
 
     .line 9
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 10
     .line 11
@@ -455,7 +455,7 @@
 
     .line 32
     .line 33
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 34
     .line 35

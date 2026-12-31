@@ -160,8 +160,9 @@ Cuộn xuống một chút và bật Gỡ lỗi USB."</string>
     <string name="age_signals_open_play_store">Mở Cửa hàng Play</string>
     <string name="age_signals_verification_message">Luật tại khu vực của bạn yêu cầu Google Play xác nhận độ tuổi của bạn trước khi chia sẻ với các ứng dụng. Hãy mở Cửa hàng Play để hoàn tất bước này.</string>
     <string name="age_signals_verification_title">Cần xác nhận độ tuổi</string>
+    <string name="all_other_apps">Tất cả ứng dụng khác</string>
+    <string name="all_other_apps_summary">Ứng dụng không có cài đặt riêng</string>
     <string name="all_tips_have_been_restored">Tất cả các mẹo đã được khôi phục</string>
-    <string name="an_action_has_been_found">Đã tìm thấy một hành động</string>
     <string name="androidx_compose_foundation_autofill">Tự động điền</string>
     <string name="androidx_compose_ui_autofill">Tự động điền</string>
     <string name="angle_menu_item_title">Góc cử chỉ</string>
@@ -230,9 +231,19 @@ Cần quyền WRITE_SECURE_SETTINGS, Shizuku hoặc root."</string>
     <string name="badge_next_max">Đã đạt huy hiệu cao nhất. Cảm ơn bạn rất nhiều!</string>
     <string name="badge_none">Chưa có đóng góp nào. Lịch sử ủng hộ của bạn sẽ hiển thị ở đây.</string>
     <string name="badge_tips_detail">Tip: Đồng %1$d · Bạc %2$d · Vàng %3$d</string>
+    <string name="blacklist_hidden_triggers_all">Tất cả</string>
+    <string name="blacklist_hidden_triggers_count">%1$d/%2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Kích hoạt đã ẩn: %1$d/%2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">Bao gồm cả những kích hoạt thêm sau</string>
+    <string name="blacklist_hide_all_triggers_title">Ẩn tất cả kích hoạt</string>
     <string name="blacklist_recent_apps_subtitle">Ứng dụng gần đây / Danh sách đen</string>
     <string name="blacklist_recent_apps_summary">Quản lý danh sách đen các ứng dụng không nên xuất hiện trong các ứng dụng gần đây</string>
     <string name="blacklist_recent_apps_title">Danh sách đen</string>
+    <string name="blacklist_remove_from_list">Xóa khỏi danh sách</string>
+    <string name="blacklist_tap_trigger_hint">Nhấn vào một kích hoạt để ẩn hoặc hiện</string>
+    <string name="blacklist_trigger_active">Hoạt động</string>
+    <string name="blacklist_trigger_hidden">Đã ẩn</string>
+    <string name="blacklist_triggers_hint">Nhấn vào một ứng dụng để chọn các kích hoạt cần ẩn</string>
     <string name="blacklisted_apps_summary">UbikiTouch sẽ bị vô hiệu hóa nếu ứng dụng hiện tại là một trong số ứng dụng đã chọn</string>
     <string name="blacklisted_apps_title">Ứng dụng trong danh sách đen</string>
     <string name="bluetooth_connect_permission">Quyền kết nối Bluetooth</string>
@@ -474,6 +485,8 @@ Cảm ơn bạn đã thông cảm."</string>
     <string name="curve_size_width_ratio_title">Kích thước theo chiều rộng</string>
     <string name="custom_action_and_preferences">Tùy chỉnh hành động và tùy chọn</string>
     <string name="custom_action_appearance">Hình thức</string>
+    <string name="custom_action_feedback_all_summary">Hiển thị con trỏ khi một hành động tùy chỉnh được thực hiện. Nếu tắt, con trỏ sẽ bị ẩn với mọi hành động.</string>
+    <string name="custom_action_feedback_disabled">Đã tắt cho mọi hành động trong cài đặt nâng cao của hành động tùy chỉnh</string>
     <string name="custom_action_feedback_summary">Hiển thị con trỏ khi một hành động được thực hiện</string>
     <string name="custom_action_feedback_title">Con trỏ phản hồi</string>
     <string name="custom_actions">Hành động tùy chỉnh</string>
@@ -507,8 +520,6 @@ Cảm ơn bạn đã thông cảm."</string>
     <string name="disabled_male">Đã tắt</string>
     <string name="disabled_press_and_hold_to_enable">Đã tắt. Nhấn giữ để bật.</string>
     <string name="do_not_show_again">Không hiển thị lại</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Bạn có muốn ghi lại một hành động chạm cho ứng dụng:
-- %1$s"</string>
     <string name="download_adb">Tải xuống ADB</string>
     <string name="download_and_install_adb_explanation">&lt;b>Tải xuống và cài đặt ADB trên máy tính của bạn&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - Cách cài đặt ADB trên Windows, macOS và Linux&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux</string>
     <string name="dp_in_landscape">dp (màn hình ngang)</string>
@@ -516,11 +527,8 @@ Cảm ơn bạn đã thông cảm."</string>
     <string name="drag">Kéo</string>
     <string name="drag_friction_summary">Mặc định là 10</string>
     <string name="drag_friction_title">Ma sát khi kéo</string>
-    <string name="drag_on_screen_to_edit_coord">Kéo trên màn hình để sửa tọa độ</string>
     <string name="drag_tension_Summary">Mặc định là 200</string>
     <string name="drag_tension_title">Lực căng khi kéo</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">Kéo biểu tượng xác nhận lên biểu tượng liên quan để thoát</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">Kéo biểu tượng xác nhận lên biểu tượng liên quan để lưu hoặc hủy</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">Cố định: phía dưới màn hình</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">Động: được xác định khi kích hoạt con trỏ</string>
     <string name="dynamic_vertical_reference_point_title">Điểm tham chiếu dọc</string>
@@ -533,6 +541,11 @@ Cảm ơn bạn đã thông cảm."</string>
     <string name="edge_shape">Hình dạng của vùng kích hoạt</string>
     <string name="edit_coord">Sửa tọa độ</string>
     <string name="edit_icon">Sửa biểu tượng</string>
+    <string name="edit_touch_curved_message">Không thể sửa tọa độ của thao tác vuốt cong</string>
+    <string name="edit_touch_point_coordinates">Vị trí: %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Kéo điểm để di chuyển</string>
+    <string name="edit_touch_swipe_coordinates">Bắt đầu: %1$d, %2$d · Kết thúc: %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Kéo hai đầu để di chuyển</string>
     <string name="enable">Bật</string>
     <string name="enable_accessibility_dialog_text">Bạn phải bật Dịch vụ Hỗ trợ tiếp cận của UbikiTouch để sử dụng chức năng này</string>
     <string name="enable_accessibility_dialog_title">Bật Dịch vụ Hỗ trợ tiếp cận của UbikiTouch</string>
@@ -724,10 +737,16 @@ Nhấp vào đây để cấp quyền."</string>
     <string name="menu_actions">Hành động menu</string>
     <string name="menu_actions_summary">Xác định hành động trên menu</string>
     <string name="menu_actions_title">Hành động menu</string>
+    <string name="menu_angles_handle_description">Giới hạn</string>
+    <string name="menu_angles_hint">Kéo các núm để thay đổi góc. Vùng nét đứt: không có hành động</string>
     <string name="menu_edge_menus_preference_summary">Hành động vuốt, Hành động vuốt &amp; giữ</string>
     <string name="menu_edge_menus_reference_title">Chọn hành động menu</string>
     <string name="menu_edges_preference_summary">Trái, Phải, Dưới</string>
     <string name="menu_edges_preference_title">Cạnh bên</string>
+    <string name="menu_fan_change_icon_hint">Nhấn giữ một hành động để đổi biểu tượng, nếu có thể tùy chỉnh</string>
+    <string name="menu_fan_inner_ring">Vòng trong: %1$s</string>
+    <string name="menu_fan_item_description">Vị trí %1$d, %2$s: %3$s</string>
+    <string name="menu_fan_outer_ring">Vòng ngoài: %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">Chọn màu cho hiệu ứng hào quang phát sáng cho menu chính</string>
     <string name="menu_glowing_halo_effect_color_title">Màu hiệu ứng hào quang phát sáng</string>
     <string name="menu_glowing_halo_effect_strength_summary">Đặt độ mạnh cho hiệu ứng hào quang phát sáng cho menu chính</string>
@@ -838,7 +857,6 @@ Thiết bị khác từ Android 12: root hoặc Shizuku khởi động bằng ro
     <string name="no_data_available">Không có dữ liệu</string>
     <string name="no_destination_selected">Không có đích nào được chọn</string>
     <string name="no_events_could_be_recorded">Không thể ghi lại sự kiện nào</string>
-    <string name="no_events_could_be_recorded_please_try_again">Không thể ghi lại sự kiện nào, vui lòng thử lại.</string>
     <string name="no_events_could_be_recorded_select_current_application">Không thể ghi lại sự kiện nào. Chọn ứng dụng hiện tại để tập trung vào nó, sau đó thử lại.</string>
     <string name="no_favorite_apps_data">Chưa đặt ứng dụng yêu thích nào</string>
     <string name="no_files_currently_available">Hiện không có tệp nào</string>
@@ -944,6 +962,10 @@ Trình kích hoạt bên phải với Pie"</string>
     <string name="previous_app_native">Ứng dụng trước Native</string>
     <string name="previous_app_root">Ứng dụng trước đó (Root)</string>
     <string name="previous_app_shizuku">Ứng dụng trước đó (Shizuku)</string>
+    <string name="priority_order_app_actions">Hành động tùy chỉnh của ứng dụng</string>
+    <string name="priority_order_app_default">Hành động mặc định của ứng dụng</string>
+    <string name="priority_order_summary">Hành động nào chạy trong mỗi ứng dụng</string>
+    <string name="priority_order_title">Thứ tự ưu tiên</string>
     <string name="privacy_description">"Quyền riêng tư của bạn rất quan trọng đối với chúng tôi và chúng tôi không kinh doanh việc bán lại thông tin cá nhân.
 
 "<b>UbikiTouch</b>" không hiển thị quảng cáo hoặc thu thập số liệu thống kê sử dụng hoặc dữ liệu cá nhân.
@@ -992,6 +1014,7 @@ Trình kích hoạt bên phải với Pie"</string>
     <string name="pro_trial_remaining">Còn %1$d/%2$d cử chỉ con trỏ</string>
     <string name="pro_trial_title">Dùng thử phiên bản Pro</string>
     <string name="pro_version">Phiên bản Pro</string>
+    <string name="pro_version_not_available_for_purchase">Hiện không thể mua phiên bản Pro. Vui lòng thử lại sau.</string>
     <string name="progress_bar_color_and_transparency_summary">Điều chỉnh màu sắc và độ trong suốt của thanh tiến trình</string>
     <string name="progress_bar_color_and_transparency_title">Màu sắc và độ trong suốt của thanh tiến trình</string>
     <string name="purchase_pro_advantage">Bạn sẽ mở khóa mọi tính năng và ủng hộ phát triển tiếp</string>
@@ -1003,7 +1026,6 @@ Trình kích hoạt bên phải với Pie"</string>
     <string name="question_accessibility_disabled">Khả năng truy cập tự tắt theo thời gian</string>
     <string name="question_accessibility_lag">Dịch vụ hỗ trợ tiếp cận gây chậm máy của tôi</string>
     <string name="question_action_app_launch_is_not_working">Khi tôi cố gắng khởi chạy một ứng dụng khác, nó không phải lúc nào cũng hoạt động</string>
-    <string name="question_app_limited_android_version_prior_nougat">Ứng dụng rất hạn chế đối với phiên bản Android của tôi</string>
     <string name="question_could_not_find_answers_to_my_questions">Tôi không thể tìm thấy câu trả lời cho câu hỏi của mình</string>
     <string name="question_cursor_not_working">Nhấp vào con trỏ không hoạt động hoặc ngừng hoạt động sau một khoảng thời gian nhất định</string>
     <string name="question_custom_actions_stopped_working_app_update">Các hành động tùy chỉnh của tôi đột ngột ngừng hoạt động</string>
@@ -1030,9 +1052,29 @@ Trình kích hoạt bên phải với Pie"</string>
     <string name="record_action_1">Ghi lại hành động 1</string>
     <string name="record_action_2">Ghi lại hành động 2</string>
     <string name="record_action_3">Ghi lại hành động 3</string>
-    <string name="record_an_action_click_on_item">"Sẵn sàng ghi.
-Nhấp vào mục có liên quan."</string>
-    <string name="record_touch_action">Ghi lại một hành động chạm</string>
+    <string name="record_detected_gesture">Cử chỉ</string>
+    <string name="record_detected_list">Danh sách</string>
+    <string name="record_detected_message">Chạm vào hành động cần ghi lại</string>
+    <string name="record_detected_selected">Đã chọn</string>
+    <string name="record_detected_type_button">Nút</string>
+    <string name="record_detected_type_checkbox">Hộp kiểm</string>
+    <string name="record_detected_type_dropdown">Danh sách thả xuống</string>
+    <string name="record_detected_type_field">Trường văn bản</string>
+    <string name="record_detected_type_image">Hình ảnh</string>
+    <string name="record_detected_type_item">Mục</string>
+    <string name="record_detected_type_radio">Tùy chọn</string>
+    <string name="record_detected_type_slider">Thanh trượt</string>
+    <string name="record_detected_type_switch">Công tắc</string>
+    <string name="record_last_click">Lần nhấp cuối</string>
+    <string name="record_last_click_message">Vị trí lần nhấp cuối của bạn trong ứng dụng. Thực hiện một cử chỉ để thay thế.</string>
+    <string name="record_nothing_found_message">Thay vào đó, hãy thực hiện một cử chỉ: nhấp hoặc vuốt ở bất kỳ đâu. Di chuyển thanh này nếu nó che khuất.</string>
+    <string name="record_nothing_found_title">Không tìm thấy hành động</string>
+    <string name="record_touch_redo_message">Thực hiện lại cử chỉ để thay thế</string>
+    <string name="record_touch_start_message">Nhấp hoặc vuốt ở bất kỳ đâu. Di chuyển thanh này nếu nó che khuất.</string>
+    <string name="record_touch_start_title">Thực hiện cử chỉ cần ghi lại</string>
+    <string name="record_use_app">Dùng ứng dụng</string>
+    <string name="record_use_app_message">Đi đến mục cần ghi lại. Các hành động sẽ hiển thị vài giây sau lần chạm cuối của bạn.</string>
+    <string name="record_use_app_show">Xem hành động</string>
     <string name="rectangle">Hình chữ nhật</string>
     <string name="rectangle_with_round_corners">Hình chữ nhật bo tròn</string>
     <string name="recurring_bronze_price">€x.xx mỗi tháng</string>
@@ -1063,7 +1105,6 @@ Nhấp vào mục có liên quan."</string>
     <string name="reset">Đặt lại</string>
     <string name="reset_calibration">Đặt lại hiệu chỉnh</string>
     <string name="resource_name">Tên tài nguyên</string>
-    <string name="resource_name_x">Tên tài nguyên: %1$s</string>
     <string name="response_accessibility_disabled">"Hiện tượng này có thể xảy ra trên một số thiết bị và không phụ thuộc vào chúng tôi. Bạn có thể thử tắt tối ưu hóa pin cho UbikiTouch.
 
 Cài đặt > Pin > Menu > Tối ưu hóa pin (hoặc liên kết bên dưới).
@@ -1074,7 +1115,6 @@ Cuối cùng, bạn có thể bật tùy chọn \"Giữ trợ năng chạy\" có
     <string name="response_accessibility_lag">Đây là một vấn đề đã biết với hệ thống Android ảnh hưởng đến một số lượng thiết bị hạn chế. Nếu thiết bị của bạn bị ảnh hưởng, hiện tại không có giải pháp nào để khắc phục. Xin lỗi về điều đó.</string>
     <string name="response_action_app_launch_is_not_working">"Trên thiết bị Xiaomi, cần cấp thêm quyền để mở ứng dụng từ menu.
 Để thực hiện việc này: Đi tới cài đặt > Quản lý ứng dụng > Chọn UbikiTouch > Quyền khác > Hiển thị cửa sổ pop-up khi chạy nền."</string>
-    <string name="response_app_limited_android_version_prior_nougat">Nhiều tính năng của UbikiTouch yêu cầu phiên bản Android từ Android 7 Nougat trở lên. Ở các phiên bản trước, không thể truy xuất tên cửa sổ, khiến việc nhận dạng màn hình khó khăn hơn, và không thể mô phỏng cử chỉ, khiến một số thao tác tùy chỉnh là không thể. Ứng dụng vẫn hoạt động bình thường đối với các tác vụ \"thông thường\" như nút quay lại, ứng dụng gần đây, bật/tắt bluetooth, …</string>
     <string name="response_could_not_find_answers_to_my_questions">Bạn có thể tìm thấy Câu hỏi thường gặp tại địa chỉ bên dưới</string>
     <string name="response_cursor_not_working">"Bạn có thể thử các giải pháp sau:
 - Khởi động lại dịch vụ hỗ trợ tiếp cận
@@ -1118,7 +1158,6 @@ Trong trường hợp này, giải pháp tốt nhất là đăng ký lại các 
     <string name="screen_text_edit">Hãy cẩn thận khi sử dụng! Bạn có thể thay đổi giá trị dùng để nhận dạng tài nguyên. Có thể dùng biểu thức chính quy.</string>
     <string name="screen_title">Tiêu đề màn hình</string>
     <string name="screen_title_edit">Hãy cẩn thận khi sử dụng! Bạn có thể thay đổi giá trị dùng để xác định màn hình. Có thể dùng biểu thức chính quy.</string>
-    <string name="screen_title_x">Tiêu đề màn hình: %1$s</string>
     <string name="scroll_backward">Cuộn về phía sau</string>
     <string name="scroll_forward">Cuộn về phía trước</string>
     <string name="search">Tìm kiếm</string>
@@ -1148,10 +1187,8 @@ Trong trường hợp này, giải pháp tốt nhất là đăng ký lại các 
     <string name="section_toggles">Bật/tắt</string>
     <string name="section_volume">Âm lượng</string>
     <string name="secure_settings_title">Ghi Cài đặt Bảo mật</string>
-    <string name="select_action_below">Chọn hành động được liệt kê bên dưới</string>
     <string name="select_an_icon">Chọn một biểu tượng</string>
     <string name="select_input_method">Chọn phương thức nhập</string>
-    <string name="select_one_of_x_actions_below">Chọn một trong {0} hành động được liệt kê bên dưới</string>
     <string name="selected">Đã chọn</string>
     <string name="selected_menu">Menu đã chọn</string>
     <string name="send_log_body">Cảm ơn bạn đã tham gia. Chúng tôi cam kết không sử dụng địa chỉ email của bạn.</string>
@@ -1297,14 +1334,6 @@ Vị trí biểu tượng: %1$s"</string>
     <string name="text_action_x">Hành động văn bản: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">Địa chỉ đã được sao chép vào clipboard</string>
     <string name="the_command_has_been_copied_to_the_clipboard">Lệnh đã được sao chép vào clipboard</string>
-    <string name="the_following_action_has_been_found">"Đã tìm thấy hành động sau:
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"Đã tìm thấy hành động sau:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">Hành động phụ bị tắt vì khoảng cách tự động kích hoạt hành động nhỏ hơn khoảng cách kích hoạt hành động phụ</string>
     <string name="the_service_is_not_yet_available_please_try_again">Dịch vụ này hiện chưa khả dụng. Vui lòng thử lại sau.</string>
     <string name="the_tile_has_been_successfully_added">Gạch đã được thêm vào thành công</string>
@@ -1317,8 +1346,6 @@ Vị trí biểu tượng: %1$s"</string>
     <string name="this_option_is_unavailable_because_keep_accessibility_running">Tùy chọn này không khả dụng vì tùy chọn \"Luôn chạy hỗ trợ tiếp cận\" đã được bật trong trang quyền yêu cầu</string>
     <string name="this_procedure_will_adjust_the_brightness">Quy trình này sẽ điều chỉnh độ sáng màn hình của bạn nhiều lần liên tiếp để so sánh thanh trượt của bạn với thanh trượt hệ thống. Quy trình bắt đầu với mục tiêu 10% ngay khi bạn nhấn “Bắt đầu”.</string>
     <string name="this_rotation_is_not_available_on_your_system">Phép xoay này không khả dụng trên hệ thống của bạn</string>
-    <string name="thumb_color_and_transparency_summary">Điều chỉnh màu sắc và độ trong suốt của nút thanh trượt</string>
-    <string name="thumb_color_and_transparency_title">Màu sắc và độ trong suốt của nút thanh trượt</string>
     <string name="tip_billing_unavailable">Thanh toán qua Google Play không khả dụng trên thiết bị này.</string>
     <string name="tip_bronze_title">Đồng</string>
     <string name="tip_desc">Ủng hộ UbikiTouch bao nhiêu lần tùy thích!</string>
@@ -1341,10 +1368,11 @@ Vị trí biểu tượng: %1$s"</string>
     <string name="toggle_brightness_mode">Bật/tắt Chế độ độ sáng</string>
     <string name="toggle_flashlight">Bật/tắt Đèn pin</string>
     <string name="toggle_gps">Bật/tắt GPS</string>
+    <string name="toggle_media_sound">Âm thanh phương tiện bật/tắt</string>
     <string name="toggle_navigation_bar">Bật/tắt thanh điều hướng</string>
     <string name="toggle_screen_autorotate">Bật/tắt Tự động xoay màn hình</string>
-    <string name="toggle_sound">Bật/tắt âm thanh</string>
-    <string name="toggle_sound_vibrate">Âm thanh/Rung</string>
+    <string name="toggle_sound">Chuông bật/im lặng</string>
+    <string name="toggle_sound_vibrate">Chuông bật/rung</string>
     <string name="toggle_split_screen">Bật/tắt Chia đôi màn hình</string>
     <string name="toggle_wifi">Bật/tắt Wifi</string>
     <string name="top">Trên</string>
@@ -1384,6 +1412,8 @@ Vị trí biểu tượng: %1$s"</string>
     <string name="tracker_fling_effect_none">Không có</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Fling effect</string>
+    <string name="tracker_fling_sensitivity_summary">Giá trị cao hơn cho phép vẩy con trỏ bằng thao tác chậm hoặc ngắn hơn</string>
+    <string name="tracker_fling_sensitivity_title">Độ nhạy vẩy</string>
     <string name="tracker_glowing_halo_effect_category_title">Hiệu ứng hào quang phát sáng của trình theo dõi</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">Chọn màu cho hiệu ứng hào quang phát sáng trên trình theo dõi khi bật tự động nhấp</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">Màu hiệu ứng hào quang phát sáng của trình theo dõi khi bật tự động nhấp</string>
@@ -1401,6 +1431,17 @@ Vị trí biểu tượng: %1$s"</string>
     <string name="tracker_glowing_halo_effect_strength_long_click_title">Độ mạnh của hiệu ứng hào quang phát sáng của trình theo dõi khi nhấp giữ</string>
     <string name="tracker_glowing_halo_effect_strength_summary">Đặt độ mạnh cho hiệu ứng hào quang phát sáng trên trình theo dõi</string>
     <string name="tracker_glowing_halo_effect_strength_title">Độ mạnh của hiệu ứng hào quang phát sáng của trình theo dõi</string>
+    <string name="tracker_limit_screen_left_lower">Trái, nửa dưới</string>
+    <string name="tracker_limit_screen_left_upper">Trái, nửa trên</string>
+    <string name="tracker_limit_screen_mode_title">Kích hoạt hành động khi con trỏ</string>
+    <string name="tracker_limit_screen_mode_touch">Chạm vào cạnh màn hình</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">Chạm vào cạnh màn hình, rồi khi nhấp</string>
+    <string name="tracker_limit_screen_right_lower">Phải, nửa dưới</string>
+    <string name="tracker_limit_screen_right_upper">Phải, nửa trên</string>
+    <string name="tracker_limit_screen_summary">Hành động khi con trỏ chạm vào cạnh hoặc góc</string>
+    <string name="tracker_limit_screen_title">Hành động ở cạnh màn hình</string>
+    <string name="tracker_limit_screen_zones_summary">Chạm vào một cạnh hoặc góc màn hình để chọn hành động</string>
+    <string name="tracker_limit_screen_zones_title">Hành động của từng vùng</string>
     <string name="tracker_long_click_and_drag_drag">Kéo</string>
     <string name="tracker_long_click_and_drag_none">Không có</string>
     <string name="tracker_long_click_and_drag_title">Hành động khi nhấp chuột dài &amp; kéo</string>
@@ -1459,6 +1500,7 @@ Những người đã giúp dịch UbikiTouch.
     <string name="trigger_click_title">Âm thanh và rung khi nhấp</string>
     <string name="trigger_delete_title">Xóa kích hoạt</string>
     <string name="trigger_double_click_title">Âm thanh và rung khi nhấp đúp</string>
+    <string name="trigger_gestures_hint">Nhấn vào một cử chỉ để thay đổi hành động</string>
     <string name="trigger_left_status_summary_disable">Kích hoạt bên trái đang bị tắt</string>
     <string name="trigger_left_status_summary_enable">Kích hoạt bên trái đang được bật</string>
     <string name="trigger_left_status_title">Trạng thái kích hoạt bên trái</string>
@@ -1523,26 +1565,30 @@ Một hộp thoại sẽ đề nghị bạn ghi lại hành động này."</stri
     <string name="tuto5_description">Tuyệt vời! Bây giờ kích hoạt &lt;b>Hành động 1&lt;/b> $ khi nhấp đơn giản</string>
     <string name="tuto5_description_2">Hành động đã ghi sẽ trông như thế này trong cài đặt. Bạn có thể xóa, sắp xếp hoặc đổi tên một hành động cụ thể.</string>
     <string name="tuto5_title">Ghi lại một hành động</string>
-    <string name="tuto6_description">"Hành động này được gọi là &lt;b>Hành động văn bản&lt;/b>.
+    <string name="tuto6_switch_description">Hành động này được gọi là <b>Hành động văn bản</b>".
 
-Bạn có thể ghi lại nhiều hành động cho một màn hình cụ thể, hành động đầu tiên được tìm thấy sẽ được thực thi và những hành động còn lại sẽ bị bỏ qua.
-Điều này có thể hữu ích cho các hành động bật/tắt như &lt;b>Đánh dấu là đã đọc&lt;/b> / &lt;b>Đánh dấu là chưa đọc&lt;/b>…
+Bạn có thể ghi lại nhiều hành động cho một màn hình cụ thể: hành động đầu tiên được tìm thấy sẽ được thực thi và những hành động còn lại bị bỏ qua. Điều này có thể hữu ích cho các hành động bật/tắt như "<b>Đánh dấu là đã đọc</b> / <b>Đánh dấu là chưa đọc</b>"…
 
-Bạn có thể kiểm tra chức năng này bằng cách ghi lại và thực hiện hai hành động thay thế cho công tắc bên dưới"</string>
+Hãy thử tính năng này với công tắc bên dưới:
+1. Ghi lại trạng thái hiện tại
+2. Chạm vào công tắc để đổi trạng thái
+3. Ghi lại trạng thái mới
+
+Sau đó thực thi hành động vài lần: công tắc đổi trạng thái mỗi lần."</string>
     <string name="tuto6_title">Ghi lại một hành động</string>
     <string name="tuto7_description">"Hoàn thành!
 
 Bây giờ bạn có thể kích hoạt hành động này được xác định bằng tọa độ của nó khi nhấp đơn giản."</string>
-    <string name="tuto7_description_alt">Một số phần tử không thể được nhận dạng bằng văn bản. Trong trường hợp này, sau vài giây <b>UbikiTouch</b>" sẽ đề xuất ghi lại một thao tác theo vị trí, một thao tác được xác định bằng tọa độ của nó.
+    <string name="tuto7_gesture_description">"Một số phần tử không thể được nhận dạng bằng văn bản. Trong trường hợp này, không tìm thấy hành động nào và bạn có thể thực hiện một cử chỉ thay thế: hành động được xác định bằng tọa độ của nó.
 
-Kiểm tra chức năng này bằng cách ghi lại một thao tác trên hình ảnh bên dưới."</string>
+Hãy thử tính năng này: kích hoạt quá trình ghi, nhấp vào hình ảnh bên dưới, rồi lưu."</string>
     <string name="tuto7_title">Ghi lại một hành động</string>
-    <string name="tuto8_description">"Trong một số tình huống, tốt hơn là có danh sách các mục có sẵn trong cửa sổ hơn là nhấp vào chúng.
-
-Để thực hiện việc này, hãy kích hoạt quá trình ghi và đợi vài giây mà không tương tác với màn hình: một cửa sổ sẽ hiển thị cho bạn tất cả các thành phần có thể nhấp vào và cũng sẽ cung cấp khả năng ghi lại &lt;b>Hành động tọa độ&lt;/b>.
-
-Bạn có thể thoải mái kiểm tra tính năng này sau khi kết thúc hướng dẫn này."</string>
     <string name="tuto8_title">Ghi lại một hành động</string>
+    <string name="tuto8_use_app_description">Khi tìm thấy nhiều hành động, hãy chạm vào hành động cần ghi lại hoặc chọn trong <b>Danh sách</b>. <b>Cử chỉ</b>" ghi lại một lần nhấp hoặc vuốt ở bất kỳ đâu trên màn hình.
+
+Nếu mục cần ghi lại chưa hiển thị (trong menu, trên màn hình khác…), hãy chọn "<b>Dùng ứng dụng</b> và đi đến mục đó: các hành động hiển thị vài giây sau lần chạm cuối của bạn, hoặc ngay lập tức với <b>Xem hành động</b>. Nếu mục bạn nhấp cuối cùng không có văn bản, <b>Lần nhấp cuối</b>" ghi lại vị trí của nó.
+
+Bạn có thể thoải mái thử tính năng này sau khi kết thúc hướng dẫn này."</string>
     <string name="tuto9_description">"Chúng ta gần như đã sẵn sàng. Chỉ còn một điều nữa: đối với mỗi màn hình và tập hợp các hành động, bạn có thể xác định sự phụ thuộc giữa các hành động. Nói cách khác, bạn có thể thực hiện một hành động sau một hành động khác.
 
 Ví dụ: các hành động này cho phép bạn chuyển đổi tài khoản trong Gmail chỉ bằng một thao tác:"</string>
@@ -1589,6 +1635,7 @@ Ví dụ: các hành động này cho phép bạn chuyển đổi tài khoản t
     <string name="use_web_adb">&lt;b>Gần xong: Bạn có thể sử dụng ADB mà không cần cài đặt bất cứ thứ gì nhờ trình duyệt của bạn.&lt;/b>&lt;br/>&lt;br/>Để làm điều này, hãy truy cập địa chỉ sau bằng máy tính của bạn:&lt;br/>https://ubikitouch.toneiv.eu/adb</string>
     <string name="used_by_action">\"Được sử dụng bởi hành động:\"</string>
     <string name="used_by_actions">Được sử dụng bởi các hành động:</string>
+    <string name="user_denied_shizuku_authorisation">Người dùng từ chối ủy quyền Shizuku</string>
     <string name="v7_preference_off">TẮT</string>
     <string name="v7_preference_on">BẬT</string>
     <string name="variant_group_collapsed">Đã thu gọn</string>

@@ -1,127 +1,54 @@
-.class public abstract Lis3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lis3;
+.super Lun3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:Ljava/lang/Object;
+.field public final synthetic mpow:Lrp;
 
 
 # direct methods
-.method public constructor <init>(I)V
+.method public constructor <init>(Lrp;ILandroid/os/Bundle;)V
     .locals 0
 
     .line 1
-    packed-switch p1, :pswitch_data_0
+    iput-object p1, p0, Lis3;->mpow:Lrp;
 
     .line 2
     .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2, p3}, Lun3;-><init>(Lrp;ILandroid/os/Bundle;)V
 
+    .line 4
     .line 5
     .line 6
-    .line 7
-    new-instance p1, Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object p1, p0, Lis3;->xwzp:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    return-void
-
-    .line 15
-    :pswitch_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 16
-    .line 17
-    .line 18
-    new-instance p1, Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    .line 21
-    .line 22
-    .line 23
-    iput-object p1, p0, Lis3;->xwzp:Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    nop
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x3
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 27
-    iput-object p1, p0, Lis3;->xwzp:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public abstract a(Law;)V
-.end method
-
-.method public abstract b(JLjava/lang/Object;)D
-.end method
-
-.method public abstract bgdu()V
-.end method
-
-.method public abstract c(JLjava/lang/Object;)F
-.end method
-
-.method public cjea(ILjava/lang/Object;Loy0;Ljava/lang/Object;)V
+.method public final rqym(Lv20;)V
     .locals 0
 
     .line 1
-    sget-object p4, Lu10;->xwzp:Lvj2;
+    iget-object p0, p0, Lis3;->mpow:Lrp;
 
     .line 2
     .line 3
-    invoke-static {p2, p4}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
     .line 5
     .line 6
-    move-result p2
+    iget-object p0, p0, Lrp;->b:Lqp;
 
     .line 7
-    if-nez p2, :cond_0
-
     .line 8
+    invoke-interface {p0, p1}, Lqp;->mpow(Lv20;)V
+
     .line 9
-    return-void
-
     .line 10
-    :cond_0
-    const/4 p2, 0x0
-
     .line 11
-    invoke-virtual {p0, p1, p3, p2}, Lis3;->rqym(ILoy0;Ljava/lang/Object;)V
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 12
     .line 13
@@ -129,192 +56,29 @@
     return-void
 .end method
 
-.method public abstract d(Ljava/lang/Object;JZ)V
-.end method
-
-.method public abstract e(Ljava/lang/Object;JD)V
-.end method
-
-.method public abstract f(Ljava/lang/Object;JF)V
-.end method
-
-.method public abstract g(JLjava/lang/Object;)Z
-.end method
-
-.method public abstract mpow(Lpp2;)Lgx0;
-.end method
-
-.method public abstract nvkl(Lpp2;)V
-.end method
-
-.method public rqym(ILoy0;Ljava/lang/Object;)V
-    .locals 0
+.method public final xwzp()Z
+    .locals 1
 
     .line 1
-    new-instance p2, Lp10;
+    iget-object p0, p0, Lis3;->mpow:Lrp;
 
     .line 2
     .line 3
-    const/4 p3, 0x0
+    iget-object p0, p0, Lrp;->b:Lqp;
 
     .line 4
-    invoke-direct {p2, p1, p3, p3}, Lp10;-><init>(ILvm2;Ljava/lang/Integer;)V
-
     .line 5
+    sget-object v0, Lv20;->d:Lv20;
+
     .line 6
     .line 7
-    iget-object p0, p0, Lis3;->xwzp:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast p0, Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public abstract tfhs()V
-.end method
-
-.method public xwzp(ILoy0;Ljava/lang/Object;)Z
-    .locals 7
-
-    .line 1
-    iget-object v0, p2, Loy0;->xwzp:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    if-nez v0, :cond_0
-
-    .line 5
-    .line 6
-    const/4 p3, 0x0
-
-    .line 7
-    invoke-virtual {p0, p1, p2, p3}, Lis3;->rqym(ILoy0;Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Lqp;->mpow(Lv20;)V
 
     .line 8
     .line 9
     .line 10
-    return v1
+    const/4 p0, 0x1
 
     .line 11
-    :cond_0
-    invoke-interface {v0}, Ljava/util/Collection;->size()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v2
-
-    .line 15
-    const/4 v3, 0x0
-
-    .line 16
-    move v4, v3
-
-    .line 17
-    :goto_0
-    if-ge v4, v2, :cond_5
-
-    .line 18
-    .line 19
-    invoke-interface {v0, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v5
-
-    .line 23
-    instance-of v6, v5, Lhy0;
-
-    .line 24
-    .line 25
-    if-eqz v6, :cond_2
-
-    .line 26
-    .line 27
-    if-eq v5, p3, :cond_1
-
-    .line 28
-    .line 29
-    goto :goto_1
-
-    .line 30
-    :cond_1
-    invoke-virtual {p0, v3, p2, v5}, Lis3;->rqym(ILoy0;Ljava/lang/Object;)V
-
-    .line 31
-    .line 32
-    .line 33
-    return v1
-
-    .line 34
-    :cond_2
-    instance-of v6, v5, Loy0;
-
-    .line 35
-    .line 36
-    if-eqz v6, :cond_4
-
-    .line 37
-    .line 38
-    move-object v6, v5
-
-    .line 39
-    check-cast v6, Loy0;
-
-    .line 40
-    .line 41
-    invoke-virtual {p0, p1, v6, p3}, Lis3;->xwzp(ILoy0;Ljava/lang/Object;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result v6
-
-    .line 45
-    if-eqz v6, :cond_3
-
-    .line 46
-    .line 47
-    invoke-virtual {p0, v3, p2, v5}, Lis3;->rqym(ILoy0;Ljava/lang/Object;)V
-
-    .line 48
-    .line 49
-    .line 50
-    return v1
-
-    .line 51
-    :cond_3
-    :goto_1
-    add-int/lit8 v4, v4, 0x1
-
-    .line 52
-    .line 53
-    goto :goto_0
-
-    .line 54
-    :cond_4
-    const-string p0, "Unexpected child source info "
-
-    .line 55
-    .line 56
-    invoke-static {v5, p0}, Ls30;->j(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 57
-    .line 58
-    .line 59
-    :cond_5
-    return v3
+    return p0
 .end method

@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/service/UbkNavBarTileService;
 .super Landroid/service/quicksettings/TileService;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -71,7 +71,7 @@
     move-result-object v0
 
     .line 24
-    invoke-static {p0, v0}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    invoke-static {p0, v0}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
 
     .line 25
     .line 26
@@ -105,15 +105,15 @@
     .line 40
     .line 41
     .line 42
-    new-instance v2, Luj1;
+    new-instance v2, Lmt0;
 
     .line 43
     .line 44
-    const/16 v3, 0x13
+    const/16 v3, 0x1d
 
     .line 45
     .line 46
-    invoke-direct {v2, p0, v3, v0}, Luj1;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v2, p0, v3, v0}, Lmt0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 47
     .line 48
@@ -152,7 +152,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Lqk;->w(Landroid/content/Context;)Z
+    invoke-static {p0}, Ltk;->v(Landroid/content/Context;)Z
 
     .line 11
     .line 12
@@ -235,7 +235,7 @@
 
     .line 9
     .line 10
-    invoke-static {v2, v3, v0, v1}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v2, v3, v0, v1}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 11
     .line 12
@@ -252,7 +252,7 @@
 
     .line 18
     .line 19
-    invoke-static {p0}, Lqk;->w(Landroid/content/Context;)Z
+    invoke-static {p0}, Ltk;->v(Landroid/content/Context;)Z
 
     .line 20
     .line 21
@@ -335,7 +335,7 @@
 
     .line 9
     .line 10
-    invoke-static {v1, v2, p0, v0}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v1, v2, p0, v0}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 11
     .line 12

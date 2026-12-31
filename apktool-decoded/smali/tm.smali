@@ -1,15 +1,15 @@
 .class public final Ltm;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Llw1;
+.implements Lix1;
 
 
 # static fields
-.field public static final nvkl:Lol0;
+.field public static final nvkl:Lgm0;
 
-.field public static final rqym:Lol0;
+.field public static final rqym:Lgm0;
 
 .field public static final xwzp:Ltm;
 
@@ -32,14 +32,14 @@
 
     .line 7
     .line 8
-    new-instance v0, Ltl;
+    new-instance v0, Lwl;
 
     .line 9
     .line 10
     const/4 v1, 0x1
 
     .line 11
-    invoke-direct {v0, v1}, Ltl;-><init>(I)V
+    invoke-direct {v0, v1}, Lwl;-><init>(I)V
 
     .line 12
     .line 13
@@ -53,7 +53,7 @@
     .line 17
     .line 18
     .line 19
-    const-class v2, Lb82;
+    const-class v2, La92;
 
     .line 20
     .line 21
@@ -62,7 +62,7 @@
     .line 22
     .line 23
     .line 24
-    new-instance v0, Lol0;
+    new-instance v0, Lgm0;
 
     .line 25
     .line 26
@@ -83,27 +83,27 @@
     move-result-object v1
 
     .line 35
-    const-string v3, "startMs"
+    const-string v3, "eventsDroppedCount"
 
     .line 36
     .line 37
-    invoke-direct {v0, v3, v1}, Lol0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    invoke-direct {v0, v3, v1}, Lgm0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
 
     .line 38
     .line 39
     .line 40
-    sput-object v0, Ltm;->rqym:Lol0;
+    sput-object v0, Ltm;->rqym:Lgm0;
 
     .line 41
     .line 42
-    new-instance v0, Ltl;
+    new-instance v0, Lwl;
 
     .line 43
     .line 44
-    const/4 v1, 0x2
+    const/4 v1, 0x3
 
     .line 45
-    invoke-direct {v0, v1}, Ltl;-><init>(I)V
+    invoke-direct {v0, v1}, Lwl;-><init>(I)V
 
     .line 46
     .line 47
@@ -122,7 +122,7 @@
     .line 54
     .line 55
     .line 56
-    new-instance v0, Lol0;
+    new-instance v0, Lgm0;
 
     .line 57
     .line 58
@@ -143,16 +143,16 @@
     move-result-object v1
 
     .line 67
-    const-string v2, "endMs"
+    const-string v2, "reason"
 
     .line 68
     .line 69
-    invoke-direct {v0, v2, v1}, Lol0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    invoke-direct {v0, v2, v1}, Lgm0;-><init>(Ljava/lang/String;Ljava/util/Map;)V
 
     .line 70
     .line 71
     .line 72
-    sput-object v0, Ltm;->nvkl:Lol0;
+    sput-object v0, Ltm;->nvkl:Lgm0;
 
     .line 73
     .line 74
@@ -165,36 +165,36 @@
     .locals 2
 
     .line 1
-    check-cast p1, Ln53;
+    check-cast p1, Lij1;
 
     .line 2
     .line 3
-    check-cast p2, Lmw1;
+    check-cast p2, Ljx1;
 
     .line 4
     .line 5
-    sget-object p0, Ltm;->rqym:Lol0;
+    sget-object p0, Ltm;->rqym:Lgm0;
 
     .line 6
     .line 7
-    iget-wide v0, p1, Ln53;->xwzp:J
+    iget-wide v0, p1, Lij1;->xwzp:J
 
     .line 8
     .line 9
-    invoke-interface {p2, p0, v0, v1}, Lmw1;->tfhs(Lol0;J)Lmw1;
+    invoke-interface {p2, p0, v0, v1}, Ljx1;->tfhs(Lgm0;J)Ljx1;
 
     .line 10
     .line 11
     .line 12
-    sget-object p0, Ltm;->nvkl:Lol0;
+    sget-object p0, Ltm;->nvkl:Lgm0;
 
     .line 13
     .line 14
-    iget-wide v0, p1, Ln53;->rqym:J
+    iget-object p1, p1, Lij1;->rqym:Lhj1;
 
     .line 15
     .line 16
-    invoke-interface {p2, p0, v0, v1}, Lmw1;->tfhs(Lol0;J)Lmw1;
+    invoke-interface {p2, p0, p1}, Ljx1;->xwzp(Lgm0;Ljava/lang/Object;)Ljx1;
 
     .line 17
     .line 18

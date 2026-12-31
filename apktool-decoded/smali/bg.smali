@@ -1,61 +1,83 @@
 .class public final Lbg;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lpb1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lqy0;
 
 
-# instance fields
-.field public final rqym:Lit2;
-
-.field public final xwzp:Lc12;
+# static fields
+.field public static final cjea:Lbg;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lbg;
 
     .line 2
     .line 3
+    const/4 v1, 0x2
+
     .line 4
-    new-instance v0, Li71;
+    invoke-direct {v0, v1}, Lpb1;-><init>(I)V
 
     .line 5
     .line 6
-    const-wide/16 v1, 0x0
-
     .line 7
-    .line 8
-    invoke-direct {v0, v1, v2}, Li71;-><init>(J)V
+    sput-object v0, Lbg;->cjea:Lbg;
 
+    .line 8
     .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lbj0;
+
+    .line 2
+    .line 3
+    check-cast p2, Lbj0;
+
+    .line 4
+    .line 5
+    if-ne p1, p2, :cond_0
+
+    .line 6
+    .line 7
+    sget-object p0, Lbj0;->a:Lbj0;
+
+    .line 8
+    .line 9
+    if-ne p2, p0, :cond_0
+
     .line 10
     .line 11
-    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
+    const/4 p0, 0x1
 
     .line 12
+    goto :goto_0
+
     .line 13
+    :cond_0
+    const/4 p0, 0x0
+
     .line 14
-    move-result-object v0
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 15
-    iput-object v0, p0, Lbg;->xwzp:Lc12;
-
     .line 16
     .line 17
-    new-instance v0, Lit2;
+    move-result-object p0
 
     .line 18
-    .line 19
-    invoke-direct {v0}, Lit2;-><init>()V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-object v0, p0, Lbg;->rqym:Lit2;
-
-    .line 23
-    .line 24
-    return-void
+    return-object p0
 .end method

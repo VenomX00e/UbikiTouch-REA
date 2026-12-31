@@ -1,129 +1,120 @@
 .class public final Lzi3;
-.super Laj3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final bgdu:Landroid/view/WindowInsetsAnimation;
+.field public final synthetic cjea:Lcj3;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/WindowInsetsAnimation;)V
-    .locals 4
+.method public constructor <init>(Lcj3;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    const-wide/16 v1, 0x0
-
     .line 3
     .line 4
-    const/4 v3, 0x0
+    iput-object p1, p0, Lzi3;->cjea:Lcj3;
 
     .line 5
-    invoke-direct {p0, v3, v0, v1, v2}, Laj3;-><init>(ILandroid/view/animation/Interpolator;J)V
-
     .line 6
-    .line 7
-    .line 8
-    iput-object p1, p0, Lzi3;->bgdu:Landroid/view/WindowInsetsAnimation;
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(F)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzi3;->bgdu:Landroid/view/WindowInsetsAnimation;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Lv0;->k(Landroid/view/WindowInsetsAnimation;F)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final nvkl()F
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzi3;->bgdu:Landroid/view/WindowInsetsAnimation;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lv0;->r(Landroid/view/WindowInsetsAnimation;)F
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final rqym()J
+.method public final run()V
     .locals 2
 
     .line 1
-    iget-object p0, p0, Lzi3;->bgdu:Landroid/view/WindowInsetsAnimation;
+    iget-object p0, p0, Lzi3;->cjea:Lcj3;
 
     .line 2
     .line 3
-    invoke-static {p0}, Lv0;->tfhs(Landroid/view/WindowInsetsAnimation;)J
+    iget v0, p0, Lcj3;->J:F
 
     .line 4
     .line 5
-    .line 6
-    move-result-wide v0
+    const/high16 v1, -0x40800000    # -1.0f
 
+    .line 6
     .line 7
-    return-wide v0
-.end method
+    cmpl-float v0, v0, v1
 
-.method public final tfhs()I
-    .locals 0
+    .line 8
+    .line 9
+    if-eqz v0, :cond_1
 
-    .line 1
-    iget-object p0, p0, Lzi3;->bgdu:Landroid/view/WindowInsetsAnimation;
+    .line 10
+    .line 11
+    iget-object v0, p0, Lcj3;->g:Ljava/lang/String;
 
-    .line 2
-    .line 3
-    invoke-static {p0}, Lv0;->nvkl(Landroid/view/WindowInsetsAnimation;)I
+    .line 12
+    .line 13
+    const-string v1, "0"
 
-    .line 4
-    .line 5
-    .line 6
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    iget-object v1, p0, Lcj3;->l:Labak/tr/com/boxedverticalseekbar/BoxedVertical;
+
+    .line 20
+    .line 21
+    if-eqz v0, :cond_0
+
+    .line 22
+    .line 23
+    iget v0, p0, Lcj3;->I:F
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, v0}, Lcj3;->nvkl(F)I
+
+    .line 26
+    .line 27
+    .line 28
     move-result p0
 
-    .line 7
-    return p0
-.end method
+    .line 29
+    invoke-virtual {v1, p0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->setValue(I)V
 
-.method public final xwzp()F
-    .locals 0
+    .line 30
+    .line 31
+    .line 32
+    return-void
 
-    .line 1
-    iget-object p0, p0, Lzi3;->bgdu:Landroid/view/WindowInsetsAnimation;
+    .line 33
+    :cond_0
+    iget v0, p0, Lcj3;->J:F
 
-    .line 2
-    .line 3
-    invoke-static {p0}, Lv0;->xwzp(Landroid/view/WindowInsetsAnimation;)F
+    .line 34
+    .line 35
+    invoke-virtual {p0, v0}, Lcj3;->nvkl(F)I
 
-    .line 4
-    .line 5
-    .line 6
+    .line 36
+    .line 37
+    .line 38
     move-result p0
 
-    .line 7
-    return p0
+    .line 39
+    invoke-virtual {v1, p0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->setValue(I)V
+
+    .line 40
+    .line 41
+    .line 42
+    :cond_1
+    return-void
 .end method

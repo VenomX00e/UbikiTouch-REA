@@ -1,6 +1,6 @@
 .class public final Lot3;
 .super La0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -14,43 +14,88 @@
     .end annotation
 .end field
 
+.field public static final b:Ljava/util/List;
+
+.field public static final c:Lwv3;
+
 
 # instance fields
-.field public final a:Lcom/google/android/gms/location/zzax;
+.field public final a:Ljava/lang/String;
 
-.field public final b:Lcom/google/android/gms/internal/location/zzai;
+.field public final cjea:Lwv3;
 
-.field public final cjea:I
-
-.field public final mpow:Lks3;
+.field public final mpow:Ljava/util/List;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 9
 
     .line 1
-    new-instance v0, Lpm3;
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     .line 2
     .line 3
-    const/16 v1, 0x1c
+    sput-object v0, Lot3;->b:Ljava/util/List;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lpm3;-><init>(I)V
+    new-instance v1, Lwv3;
 
     .line 6
     .line 7
-    .line 8
-    sput-object v0, Lot3;->CREATOR:Landroid/os/Parcelable$Creator;
+    const-wide v6, 0x7fffffffffffffffL
 
+    .line 8
     .line 9
     .line 10
+    .line 11
+    .line 12
+    const v8, 0x7fffffff
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v2, 0x1
+
+    .line 16
+    const-wide/16 v3, 0x32
+
+    .line 17
+    .line 18
+    const/4 v5, 0x0
+
+    .line 19
+    invoke-direct/range {v1 .. v8}, Lwv3;-><init>(ZJFJI)V
+
+    .line 20
+    .line 21
+    .line 22
+    sput-object v1, Lot3;->c:Lwv3;
+
+    .line 23
+    .line 24
+    new-instance v0, Ltn3;
+
+    .line 25
+    .line 26
+    const/16 v1, 0x18
+
+    .line 27
+    .line 28
+    invoke-direct {v0, v1}, Ltn3;-><init>(I)V
+
+    .line 29
+    .line 30
+    .line 31
+    sput-object v0, Lot3;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 32
+    .line 33
     return-void
 .end method
 
-.method public constructor <init>(ILks3;Landroid/os/IBinder;Landroid/os/IBinder;)V
+.method public constructor <init>(Lwv3;Ljava/util/List;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -59,105 +104,274 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lot3;->cjea:I
+    iput-object p1, p0, Lot3;->cjea:Lwv3;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lot3;->mpow:Lks3;
+    iput-object p2, p0, Lot3;->mpow:Ljava/util/List;
 
     .line 7
     .line 8
-    const/4 p1, 0x0
+    iput-object p3, p0, Lot3;->a:Ljava/lang/String;
 
     .line 9
-    if-nez p3, :cond_0
-
     .line 10
-    .line 11
-    move-object p2, p1
-
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    invoke-static {p3}, Lcom/google/android/gms/location/zzaw;->zzb(Landroid/os/IBinder;)Lcom/google/android/gms/location/zzax;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p2
-
-    .line 17
-    :goto_0
-    iput-object p2, p0, Lot3;->a:Lcom/google/android/gms/location/zzax;
-
-    .line 18
-    .line 19
-    if-nez p4, :cond_1
-
-    .line 20
-    .line 21
-    goto :goto_1
-
-    .line 22
-    :cond_1
-    const-string p1, "com.google.android.gms.location.internal.IFusedLocationProviderCallback"
-
-    .line 23
-    .line 24
-    invoke-interface {p4, p1}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object p1
-
-    .line 28
-    instance-of p2, p1, Lcom/google/android/gms/internal/location/zzai;
-
-    .line 29
-    .line 30
-    if-eqz p2, :cond_2
-
-    .line 31
-    .line 32
-    check-cast p1, Lcom/google/android/gms/internal/location/zzai;
-
-    .line 33
-    .line 34
-    goto :goto_1
-
-    .line 35
-    :cond_2
-    new-instance p1, Lcom/google/android/gms/internal/location/zzag;
-
-    .line 36
-    .line 37
-    invoke-direct {p1, p4}, Lcom/google/android/gms/internal/location/zzag;-><init>(Landroid/os/IBinder;)V
-
-    .line 38
-    .line 39
-    .line 40
-    :goto_1
-    iput-object p1, p0, Lot3;->b:Lcom/google/android/gms/internal/location/zzai;
-
-    .line 41
-    .line 42
     return-void
 .end method
 
 
 # virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 1
+    instance-of v0, p1, Lot3;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-nez v0, :cond_0
+
+    .line 5
+    .line 6
+    return v1
+
+    .line 7
+    :cond_0
+    check-cast p1, Lot3;
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lot3;->cjea:Lwv3;
+
+    .line 10
+    .line 11
+    iget-object v2, p1, Lot3;->cjea:Lwv3;
+
+    .line 12
+    .line 13
+    invoke-static {v0, v2}, Ltd3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_1
+
+    .line 18
+    .line 19
+    iget-object v0, p0, Lot3;->mpow:Ljava/util/List;
+
+    .line 20
+    .line 21
+    iget-object v2, p1, Lot3;->mpow:Ljava/util/List;
+
+    .line 22
+    .line 23
+    invoke-static {v0, v2}, Ltd3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-eqz v0, :cond_1
+
+    .line 28
+    .line 29
+    iget-object p0, p0, Lot3;->a:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    iget-object p1, p1, Lot3;->a:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-static {p0, p1}, Ltd3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p0
+
+    .line 37
+    if-eqz p0, :cond_1
+
+    .line 38
+    .line 39
+    const/4 p0, 0x1
+
+    .line 40
+    return p0
+
+    .line 41
+    :cond_1
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lot3;->cjea:Lwv3;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lwv3;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lot3;->cjea:Lwv3;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-object v1, p0, Lot3;->mpow:Ljava/util/List;
+
+    .line 8
+    .line 9
+    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v2
+
+    .line 17
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v3
+
+    .line 21
+    iget-object p0, p0, Lot3;->a:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v4
+
+    .line 27
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v4
+
+    .line 31
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    .line 32
+    .line 33
+    add-int/lit8 v2, v2, 0x4d
+
+    .line 34
+    .line 35
+    add-int/2addr v2, v3
+
+    .line 36
+    add-int/2addr v2, v4
+
+    .line 37
+    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 38
+    .line 39
+    .line 40
+    const-string v2, "DeviceOrientationRequestInternal{deviceOrientationRequest="
+
+    .line 41
+    .line 42
+    const-string v3, ", clients="
+
+    .line 43
+    .line 44
+    invoke-static {v5, v2, v0, v3, v1}, Lvw1;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    const-string v0, ", tag=\'"
+
+    .line 48
+    .line 49
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 53
+    .line 54
+    .line 55
+    const-string p0, "\'}"
+
+    .line 56
+    .line 57
+    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 58
+    .line 59
+    .line 60
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p0
+
+    .line 64
+    return-object p0
+.end method
+
 .method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 4
+    .locals 3
 
     .line 1
     const/16 v0, 0x4f45
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lel2;->l(Landroid/os/Parcel;I)I
+    invoke-static {p1, v0}, Lhm2;->l(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
@@ -168,100 +382,43 @@
     const/4 v1, 0x1
 
     .line 8
-    const/4 v2, 0x4
+    iget-object v2, p0, Lot3;->cjea:Lwv3;
 
     .line 9
-    invoke-static {p1, v1, v2}, Lel2;->k(Landroid/os/Parcel;II)V
-
     .line 10
+    invoke-static {p1, v1, v2, p2}, Lhm2;->e(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+
     .line 11
     .line 12
-    iget v1, p0, Lot3;->cjea:I
-
     .line 13
+    const/4 p2, 0x2
+
     .line 14
-    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeInt(I)V
+    iget-object v1, p0, Lot3;->mpow:Ljava/util/List;
 
     .line 15
     .line 16
+    invoke-static {p1, p2, v1}, Lhm2;->h(Landroid/os/Parcel;ILjava/util/List;)V
+
     .line 17
-    const/4 v1, 0x2
-
     .line 18
-    iget-object v3, p0, Lot3;->mpow:Lks3;
-
     .line 19
+    const/4 p2, 0x3
+
     .line 20
-    invoke-static {p1, v1, v3, p2}, Lel2;->e(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    iget-object p0, p0, Lot3;->a:Ljava/lang/String;
 
     .line 21
     .line 22
+    invoke-static {p1, p2, p0}, Lhm2;->f(Landroid/os/Parcel;ILjava/lang/String;)V
+
     .line 23
-    const/4 p2, 0x0
-
     .line 24
-    iget-object v1, p0, Lot3;->a:Lcom/google/android/gms/location/zzax;
-
     .line 25
-    .line 26
-    if-nez v1, :cond_0
+    invoke-static {p1, v0}, Lhm2;->o(Landroid/os/Parcel;I)V
 
+    .line 26
     .line 27
     .line 28
-    move-object v1, p2
-
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    invoke-interface {v1}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v1
-
-    .line 34
-    :goto_0
-    const/4 v3, 0x3
-
-    .line 35
-    invoke-static {p1, v3, v1}, Lel2;->d(Landroid/os/Parcel;ILandroid/os/IBinder;)V
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object p0, p0, Lot3;->b:Lcom/google/android/gms/internal/location/zzai;
-
-    .line 39
-    .line 40
-    if-nez p0, :cond_1
-
-    .line 41
-    .line 42
-    goto :goto_1
-
-    .line 43
-    :cond_1
-    invoke-interface {p0}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object p2
-
-    .line 47
-    :goto_1
-    invoke-static {p1, v2, p2}, Lel2;->d(Landroid/os/Parcel;ILandroid/os/IBinder;)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-static {p1, v0}, Lel2;->o(Landroid/os/Parcel;I)V
-
-    .line 51
-    .line 52
-    .line 53
     return-void
 .end method

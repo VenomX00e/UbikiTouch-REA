@@ -1,187 +1,87 @@
 .class public final Lgs3;
-.super Lis3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/io/IOException;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final b(JLjava/lang/Object;)D
-    .locals 0
+# direct methods
+.method public constructor <init>(JJILjava/lang/IndexOutOfBoundsException;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lis3;->xwzp:Ljava/lang/Object;
+    sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
     .line 2
     .line 3
-    check-cast p0, Lsun/misc/Unsafe;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 4
     .line 5
-    invoke-virtual {p0, p3, p1, p2}, Lsun/misc/Unsafe;->getLong(Ljava/lang/Object;J)J
+    const-string v1, "Pos: "
 
     .line 6
     .line 7
-    .line 8
-    move-result-wide p0
-
-    .line 9
-    invoke-static {p0, p1}, Ljava/lang/Double;->longBitsToDouble(J)D
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-wide p0
-
-    .line 13
-    return-wide p0
-.end method
-
-.method public final c(JLjava/lang/Object;)F
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lis3;->xwzp:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast p0, Lsun/misc/Unsafe;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p3, p1, p2}, Lsun/misc/Unsafe;->getInt(Ljava/lang/Object;J)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    return p0
-.end method
-
-.method public final d(Ljava/lang/Object;JZ)V
-    .locals 0
-
-    .line 1
-    sget-boolean p0, Ljs3;->bgdu:Z
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-static {p1, p2, p3, p4}, Ljs3;->cjea(Ljava/lang/Object;JZ)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-
-    .line 9
-    :cond_0
-    invoke-static {p1, p2, p3, p4}, Ljs3;->mpow(Ljava/lang/Object;JZ)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final e(Ljava/lang/Object;JD)V
-    .locals 0
-
-    .line 1
-    invoke-static {p4, p5}, Ljava/lang/Double;->doubleToLongBits(D)J
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-wide p4
-
-    .line 5
-    iget-object p0, p0, Lis3;->xwzp:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast p0, Lsun/misc/Unsafe;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 8
     .line 9
-    invoke-virtual/range {p0 .. p5}, Lsun/misc/Unsafe;->putLong(Ljava/lang/Object;JJ)V
-
     .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final f(Ljava/lang/Object;JF)V
-    .locals 0
-
-    .line 1
-    invoke-static {p4}, Ljava/lang/Float;->floatToIntBits(F)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p4
-
-    .line 5
-    iget-object p0, p0, Lis3;->xwzp:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast p0, Lsun/misc/Unsafe;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0, p1, p2, p3, p4}, Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final g(JLjava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    sget-boolean p0, Ljs3;->bgdu:Z
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-static {p1, p2, p3}, Ljs3;->d(JLjava/lang/Object;)Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-
-    .line 10
-    :cond_0
-    invoke-static {p1, p2, p3}, Ljs3;->e(JLjava/lang/Object;)Z
+    invoke-virtual {v0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
     .line 13
-    move-result p0
+    const-string p1, ", limit: "
 
     .line 14
-    return p0
+    .line 15
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0, p3, p4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 19
+    .line 20
+    .line 21
+    const-string p1, ", len: "
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {v0, p5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p1
+
+    .line 33
+    const-string p2, "CodedOutputStream was writing to a flat byte array and ran out of space.: "
+
+    .line 34
+    .line 35
+    invoke-virtual {p2, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object p1
+
+    .line 39
+    invoke-direct {p0, p1, p6}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
 .end method

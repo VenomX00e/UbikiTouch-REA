@@ -1,217 +1,186 @@
-.class public final synthetic Lho;
+.class public final Lho;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/Object;
+.field public final nvkl:F
 
-.field public final synthetic cjea:I
+.field public final rqym:F
 
-.field public final synthetic mpow:Z
+.field public final tfhs:I
+
+.field public final xwzp:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;IZ)V
-    .locals 0
+.method public constructor <init>(Landroid/window/BackEvent;)V
+    .locals 4
 
     .line 1
-    iput p2, p0, Lho;->cjea:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lho;->a:Ljava/lang/Object;
-
     .line 4
+    sget-object v0, Lhh;->xwzp:Lhh;
+
     .line 5
-    iput-boolean p3, p0, Lho;->mpow:Z
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {v0, p1}, Lhh;->tfhs(Landroid/window/BackEvent;)F
 
+    .line 7
     .line 8
     .line 9
+    move-result v1
+
     .line 10
+    invoke-virtual {v0, p1}, Lhh;->bgdu(Landroid/window/BackEvent;)F
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v2
+
+    .line 14
+    invoke-virtual {v0, p1}, Lhh;->rqym(Landroid/window/BackEvent;)F
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v3
+
+    .line 18
+    invoke-virtual {v0, p1}, Lhh;->nvkl(Landroid/window/BackEvent;)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 23
+    .line 24
+    .line 25
+    iput v1, p0, Lho;->xwzp:F
+
+    .line 26
+    .line 27
+    iput v2, p0, Lho;->rqym:F
+
+    .line 28
+    .line 29
+    iput v3, p0, Lho;->nvkl:F
+
+    .line 30
+    .line 31
+    iput p1, p0, Lho;->tfhs:I
+
+    .line 32
+    .line 33
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    iget v0, p0, Lho;->cjea:I
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    iget-boolean v1, p0, Lho;->mpow:Z
+    const-string v1, "BackEventCompat{touchX="
 
     .line 4
     .line 5
-    iget-object p0, p0, Lho;->a:Ljava/lang/Object;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
-
     .line 8
+    iget v1, p0, Lho;->xwzp:F
+
     .line 9
     .line 10
-    check-cast p0, Lzh3;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
-    iget-object v0, p0, Lzh3;->rqym:Leu/toneiv/ubktouch/service/AccessibleService;
-
     .line 13
-    .line 14
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    const-string v1, ", touchY="
 
+    .line 14
     .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 16
     .line 17
-    move-result-object v2
-
     .line 18
-    iput-object v2, p0, Lzh3;->C:Ljava/lang/Boolean;
+    iget v1, p0, Lho;->rqym:F
 
     .line 19
     .line 20
-    iget-object p0, p0, Lzh3;->l:Labak/tr/com/boxedverticalseekbar/BoxedVertical;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
-    if-eqz v1, :cond_0
-
     .line 23
+    const-string v1, ", progress="
+
     .line 24
-    sget v1, Lda2;->ic_baseline_media_bluetooth_on_24:I
-
     .line 25
-    .line 26
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 26
     .line 27
     .line 28
-    .line 29
-    move-result-object v0
+    iget v1, p0, Lho;->nvkl:F
 
+    .line 29
     .line 30
-    invoke-virtual {p0, v0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->setDefaultImage(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
     .line 31
     .line 32
     .line 33
-    goto :goto_0
+    const-string v1, ", swipeEdge="
 
     .line 34
-    :cond_0
-    sget v1, Lda2;->ic_baseline_music_note_24:I
-
     .line 35
-    .line 36
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 36
     .line 37
     .line 38
-    .line 39
-    move-result-object v0
+    iget p0, p0, Lho;->tfhs:I
 
+    .line 39
     .line 40
-    invoke-virtual {p0, v0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->setDefaultImage(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 41
     .line 42
     .line 43
-    :goto_0
-    return-void
+    const/16 p0, 0x7d
 
     .line 44
-    :pswitch_0
-    check-cast p0, Lps1;
-
     .line 45
-    .line 46
-    sget-object v0, Lts1;->a:Lts1;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
+    .line 46
     .line 47
     .line 48
-    invoke-virtual {p0, v1, v0}, Lps1;->xwzp(ZLts1;)V
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 49
     .line 50
     .line 51
-    return-void
+    move-result-object p0
 
     .line 52
-    :pswitch_1
-    check-cast p0, Leu/toneiv/ubktouch/service/controller/xwzp;
-
-    .line 53
-    .line 54
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/xwzp;->nvkl:Leu/toneiv/ubktouch/service/AccessibleService;
-
-    .line 55
-    .line 56
-    invoke-static {p0}, Loj2;->b(Landroid/content/Context;)Z
-
-    .line 57
-    .line 58
-    .line 59
-    move-result p0
-
-    .line 60
-    if-eqz p0, :cond_1
-
-    .line 61
-    .line 62
-    goto :goto_1
-
-    .line 63
-    :cond_1
-    new-instance p0, Lzi2;
-
-    .line 64
-    .line 65
-    const/4 v0, 0x1
-
-    .line 66
-    invoke-direct {p0, v1, v0}, Lzi2;-><init>(ZI)V
-
-    .line 67
-    .line 68
-    .line 69
-    invoke-static {p0}, Loj2;->tfhs(Lkj2;)V
-
-    .line 70
-    .line 71
-    .line 72
-    :goto_1
-    return-void
-
-    .line 73
-    :pswitch_2
-    check-cast p0, Lc9;
-
-    .line 74
-    .line 75
-    invoke-virtual {p0, v1}, Lc9;->xwzp(Z)V
-
-    .line 76
-    .line 77
-    .line 78
-    return-void
-
-    .line 79
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

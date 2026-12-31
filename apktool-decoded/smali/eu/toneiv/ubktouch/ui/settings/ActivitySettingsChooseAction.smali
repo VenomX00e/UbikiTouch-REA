@@ -1,10 +1,10 @@
 .class public Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;
-.super Lkp;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lop;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lh31;
-.implements Lno2;
+.implements Lg41;
+.implements Lrp2;
 
 
 # annotations
@@ -24,7 +24,7 @@
 
 .field public b:J
 
-.field public final c:Lh2;
+.field public final c:Li2;
 
 .field public cjea:Landroidx/viewpager2/widget/ViewPager2;
 
@@ -40,11 +40,11 @@
 
 .field public i:Ljava/lang/String;
 
-.field public j:Lq6;
+.field public j:Ls6;
 
 .field public k:Z
 
-.field public l:Ld41;
+.field public l:Lc51;
 
 .field public mpow:Ljava/lang/String;
 
@@ -54,24 +54,24 @@
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lh2;
+    new-instance v0, Li2;
 
     .line 5
     .line 6
     const/4 v1, 0x1
 
     .line 7
-    invoke-direct {v0, v1, p0}, Lh2;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Li2;-><init>(ILjava/lang/Object;)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->c:Lh2;
+    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->c:Li2;
 
     .line 11
     .line 12
@@ -147,7 +147,7 @@
     .line 20
     .line 21
     :try_start_0
-    sget p1, Lub2;->select_an_icon:I
+    sget p1, Lqc2;->select_an_icon:I
 
     .line 22
     .line 23
@@ -171,7 +171,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {p0, p1, v0}, La10;->startActivityForResult(Landroid/content/Intent;I)V
+    invoke-virtual {p0, p1, v0}, Ld10;->startActivityForResult(Landroid/content/Intent;I)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -182,14 +182,14 @@
 
     .line 37
     :catch_0
-    sget p1, Lub2;->unable_to_perform_the_action_sorry_for_inconvenience:I
+    sget p1, Lqc2;->unable_to_perform_the_action_sorry_for_inconvenience:I
 
     .line 38
     .line 39
     const/4 v0, 0x1
 
     .line 40
-    invoke-static {p0, p1, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p0, p1, v0}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 41
     .line 42
@@ -197,15 +197,15 @@
     return-void
 .end method
 
-.method public static b(Landroid/app/Activity;Lf8;)V
+.method public static b(Landroid/app/Activity;Lh8;)V
     .locals 14
 
     .line 1
-    new-instance v0, Lz7;
+    new-instance v0, Lb8;
 
     .line 2
     .line 3
-    sget v1, Lub2;->generic_music_player:I
+    sget v1, Lqc2;->generic_music_player:I
 
     .line 4
     .line 5
@@ -217,7 +217,7 @@
     move-result-object v1
 
     .line 9
-    sget v2, Lda2;->ic_play_circle_filled_48dp:I
+    sget v2, Lza2;->ic_play_circle_filled_48dp:I
 
     .line 10
     .line 11
@@ -232,16 +232,16 @@
     const/4 v3, 0x0
 
     .line 16
-    invoke-direct {v0, v1, v2, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
+    invoke-direct {v0, v1, v2, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 17
     .line 18
     .line 19
-    new-instance v1, Lz7;
+    new-instance v1, Lb8;
 
     .line 20
     .line 21
-    sget v2, Lub2;->google_play_music:I
+    sget v2, Lqc2;->google_play_music:I
 
     .line 22
     .line 23
@@ -253,7 +253,7 @@
     move-result-object v2
 
     .line 27
-    sget v4, Lda2;->ic_player_playmusic:I
+    sget v4, Lza2;->ic_player_playmusic:I
 
     .line 28
     .line 29
@@ -265,16 +265,16 @@
     move-result-object v4
 
     .line 33
-    invoke-direct {v1, v2, v4, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
+    invoke-direct {v1, v2, v4, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 34
     .line 35
     .line 36
-    new-instance v2, Lz7;
+    new-instance v2, Lb8;
 
     .line 37
     .line 38
-    sget v4, Lub2;->poweramp:I
+    sget v4, Lqc2;->poweramp:I
 
     .line 39
     .line 40
@@ -286,7 +286,7 @@
     move-result-object v4
 
     .line 44
-    sget v5, Lda2;->ic_player_poweramp:I
+    sget v5, Lza2;->ic_player_poweramp:I
 
     .line 45
     .line 46
@@ -298,12 +298,12 @@
     move-result-object v5
 
     .line 50
-    invoke-direct {v2, v4, v5, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
+    invoke-direct {v2, v4, v5, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 51
     .line 52
     .line 53
-    filled-new-array {v0, v1, v2}, [Lz7;
+    filled-new-array {v0, v1, v2}, [Lb8;
 
     .line 54
     .line 55
@@ -315,7 +315,7 @@
 
     .line 58
     .line 59
-    sget v0, Llc2;->AppTheme:I
+    sget v0, Lhd2;->AppTheme:I
 
     .line 60
     .line 61
@@ -356,7 +356,7 @@
     move-result v0
 
     .line 80
-    invoke-static {v0, v1}, Lr62;->w(ILjava/lang/String;)I
+    invoke-static {v0, v1}, Lo72;->w(ILjava/lang/String;)I
 
     .line 81
     .line 82
@@ -364,11 +364,11 @@
     move-result v10
 
     .line 84
-    new-instance v6, Ls7;
+    new-instance v6, Lu7;
 
     .line 85
     .line 86
-    sget v8, Lmb2;->item_dialog_choice:I
+    sget v8, Lic2;->item_dialog_choice:I
 
     .line 87
     .line 88
@@ -381,25 +381,25 @@
     move-object v13, v7
 
     .line 91
-    invoke-direct/range {v6 .. v13}, Ls7;-><init>(Landroid/view/ContextThemeWrapper;I[Lz7;I[Lz7;ZLandroid/view/ContextThemeWrapper;)V
+    invoke-direct/range {v6 .. v13}, Lu7;-><init>(Landroid/view/ContextThemeWrapper;I[Lb8;I[Lb8;ZLandroid/view/ContextThemeWrapper;)V
 
     .line 92
     .line 93
     .line 94
-    new-instance v0, Lik1;
+    new-instance v0, Lgl1;
 
     .line 95
     .line 96
-    sget v1, Llc2;->AppTheme_MaterialAlertDialog_Modern:I
+    sget v1, Lhd2;->AppTheme_MaterialAlertDialog_Modern:I
 
     .line 97
     .line 98
-    invoke-direct {v0, v7, v1}, Lik1;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, v7, v1}, Lgl1;-><init>(Landroid/content/Context;I)V
 
     .line 99
     .line 100
     .line 101
-    sget v1, Lub2;->music_player_application:I
+    sget v1, Lqc2;->music_player_application:I
 
     .line 102
     .line 103
@@ -411,15 +411,15 @@
     move-result-object v1
 
     .line 107
-    iget-object v2, v0, Lza;->a:Ljava/lang/Object;
+    iget-object v2, v0, Lbb;->a:Ljava/lang/Object;
 
     .line 108
     .line 109
-    check-cast v2, Lva;
+    check-cast v2, Lxa;
 
     .line 110
     .line 111
-    iput-object v1, v2, Lva;->tfhs:Ljava/lang/CharSequence;
+    iput-object v1, v2, Lxa;->tfhs:Ljava/lang/CharSequence;
 
     .line 112
     .line 113
@@ -430,26 +430,26 @@
     const/4 v2, 0x0
 
     .line 116
-    invoke-virtual {v0, v1, v2}, Lik1;->m(ILandroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {v0, v1, v2}, Lgl1;->m(ILandroid/content/DialogInterface$OnClickListener;)V
 
     .line 117
     .line 118
     .line 119
-    new-instance v1, Lu7;
+    new-instance v1, Lw7;
 
     .line 120
     .line 121
-    invoke-direct {v1, p0, p1}, Lu7;-><init>(Landroid/app/Activity;Lf8;)V
+    invoke-direct {v1, p0, p1}, Lw7;-><init>(Landroid/app/Activity;Lh8;)V
 
     .line 122
     .line 123
     .line 124
-    invoke-virtual {v0, v6, v1}, Lik1;->k(Landroid/widget/ArrayAdapter;Landroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {v0, v6, v1}, Lgl1;->k(Landroid/widget/ArrayAdapter;Landroid/content/DialogInterface$OnClickListener;)V
 
     .line 125
     .line 126
     .line 127
-    invoke-virtual {v0}, Lza;->j()Lab;
+    invoke-virtual {v0}, Lbb;->j()Lcb;
 
     .line 128
     .line 129
@@ -485,7 +485,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lph;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p0}, Lrh;->getResources()Landroid/content/res/Resources;
 
     .line 14
     .line 15
@@ -558,7 +558,7 @@
     move-result p1
 
     .line 48
-    sget-object v1, Lwh2;->xwzp:Ljava/lang/ThreadLocal;
+    sget-object v1, Lzi2;->xwzp:Ljava/lang/ThreadLocal;
 
     .line 49
     .line 50
@@ -654,7 +654,7 @@
     move-result-object v0
 
     .line 27
-    check-cast v0, Lf8;
+    check-cast v0, Lh8;
 
     .line 28
     .line 29
@@ -731,11 +731,11 @@
     move-result-object v0
 
     .line 29
-    check-cast v0, Lf8;
+    check-cast v0, Lh8;
 
     .line 30
     .line 31
-    invoke-virtual {v0}, Lmm1;->getFilter()Landroid/widget/Filter;
+    invoke-virtual {v0}, Lmn1;->getFilter()Landroid/widget/Filter;
 
     .line 32
     .line 33
@@ -832,7 +832,7 @@
 
     .line 35
     .line 36
-    invoke-static {v9}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v9}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 37
     .line 38
@@ -872,12 +872,12 @@
 
     .line 55
     .line 56
-    invoke-virtual {v12, v10, v4}, Lb53;->bgdu(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v12, v10, v4}, Li63;->bgdu(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 57
     .line 58
     .line 59
-    invoke-static {v1}, Ly32;->cjea(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;)Z
+    invoke-static {v1}, Lv42;->cjea(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;)Z
 
     .line 60
     .line 61
@@ -935,7 +935,7 @@
 
     .line 86
     :cond_0
-    invoke-static {v1}, Ly32;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
+    invoke-static {v1}, Lv42;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
 
     .line 87
     .line 88
@@ -994,11 +994,11 @@
     .line 115
     .line 116
     :goto_0
-    sget v4, Lub2;->shortcut_picker_returned_nothing:I
+    sget v4, Lqc2;->shortcut_picker_returned_nothing:I
 
     .line 117
     .line 118
-    invoke-static {v1, v4, v15}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {v1, v4, v15}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 119
     .line 120
@@ -1017,16 +1017,16 @@
     .line 124
     .line 125
     .line 126
-    invoke-static {v1, v4, v5}, Ly32;->tfhs(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/ComponentName;I)V
+    invoke-static {v1, v4, v5}, Lv42;->tfhs(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/ComponentName;I)V
 
     .line 127
     .line 128
     .line 129
-    sget v4, Lub2;->shortcut_picker_launcher_only_hidden:I
+    sget v4, Lqc2;->shortcut_picker_launcher_only_hidden:I
 
     .line 130
     .line 131
-    invoke-static {v1, v4, v15}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {v1, v4, v15}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 132
     .line 133
@@ -1057,7 +1057,7 @@
 
     .line 145
     .line 146
-    invoke-static {v1}, Ly32;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
+    invoke-static {v1}, Lv42;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
 
     .line 147
     .line 148
@@ -1145,7 +1145,7 @@
     .line 188
     .line 189
     :cond_6
-    invoke-static {v9}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v9}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 190
     .line 191
@@ -1165,7 +1165,7 @@
     move-result-object v4
 
     .line 199
-    invoke-virtual {v0, v2, v4}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v4}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 200
     .line 201
@@ -1182,11 +1182,11 @@
     .line 206
     .line 207
     .line 208
-    new-instance v2, Lo7;
+    new-instance v2, Lq7;
 
     .line 209
     .line 210
-    invoke-direct {v2, v1, v10}, Lo7;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;I)V
+    invoke-direct {v2, v1, v10}, Lq7;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;I)V
 
     .line 211
     .line 212
@@ -1195,7 +1195,7 @@
 
     .line 214
     .line 215
-    invoke-static {v1, v0, v2}, Li72;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+    invoke-static {v1, v0, v2}, Lg82;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
 
     .line 216
     .line 217
@@ -1208,12 +1208,12 @@
 
     .line 220
     .line 221
-    invoke-static {v0}, Lqk;->d(I)I
+    invoke-static {v0}, Ltk;->c(I)I
 
     .line 222
     .line 223
     .line 224
-    invoke-static {v9}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v9}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 225
     .line 226
@@ -1233,7 +1233,7 @@
     move-result-object v4
 
     .line 234
-    invoke-virtual {v0, v2, v4}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v4}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 235
     .line 236
@@ -1341,7 +1341,7 @@
     move-exception v0
 
     .line 279
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 280
     .line 281
@@ -1357,7 +1357,7 @@
 
     .line 286
     .line 287
-    invoke-virtual {v4, v0, v11, v12}, Lb53;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v4, v0, v11, v12}, Li63;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 288
     .line 289
@@ -1369,7 +1369,7 @@
     move-exception v0
 
     .line 292
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 293
     .line 294
@@ -1385,7 +1385,7 @@
 
     .line 299
     .line 300
-    invoke-virtual {v4, v0, v11, v12}, Lb53;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v4, v0, v11, v12}, Li63;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 301
     .line 302
@@ -1398,14 +1398,14 @@
 
     .line 305
     .line 306
-    new-instance v2, Lu30;
+    new-instance v2, Lx30;
 
     .line 307
     .line 308
     const/4 v4, 0x0
 
     .line 309
-    invoke-direct {v2, v0, v4, v7}, Lu30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
+    invoke-direct {v2, v0, v4, v7}, Lx30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
 
     .line 310
     .line 311
@@ -1470,7 +1470,7 @@
     .line 338
     :cond_f
     :try_start_2
-    invoke-static {v0, v3}, Ltt2;->bgdu(Landroid/content/pm/LauncherApps;Landroid/content/Intent;)Landroid/content/pm/LauncherApps$PinItemRequest;
+    invoke-static {v0, v3}, Lbk2;->bgdu(Landroid/content/pm/LauncherApps;Landroid/content/Intent;)Landroid/content/pm/LauncherApps$PinItemRequest;
 
     .line 339
     .line 340
@@ -1484,7 +1484,7 @@
 
     .line 343
     .line 344
-    invoke-static {v0}, Ltt2;->xwzp(Landroid/content/pm/LauncherApps$PinItemRequest;)I
+    invoke-static {v0}, Lbk2;->xwzp(Landroid/content/pm/LauncherApps$PinItemRequest;)I
 
     .line 345
     .line 346
@@ -1503,7 +1503,7 @@
 
     .line 352
     :cond_10
-    invoke-static {v0}, Ltt2;->cjea(Landroid/content/pm/LauncherApps$PinItemRequest;)Landroid/content/pm/ShortcutInfo;
+    invoke-static {v0}, Lbk2;->cjea(Landroid/content/pm/LauncherApps$PinItemRequest;)Landroid/content/pm/ShortcutInfo;
 
     .line 353
     .line 354
@@ -1515,14 +1515,14 @@
 
     .line 357
     .line 358
-    new-instance v0, Lu30;
+    new-instance v0, Lx30;
 
     .line 359
     .line 360
     const/4 v4, 0x0
 
     .line 361
-    invoke-direct {v0, v4, v4, v10}, Lu30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
+    invoke-direct {v0, v4, v4, v10}, Lx30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
 
     .line 362
     .line 363
@@ -1536,7 +1536,7 @@
     .line 367
     .line 368
     :cond_11
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 369
     .line 370
@@ -1544,7 +1544,7 @@
     move-result-object v0
 
     .line 372
-    invoke-static {v4}, Lpg0;->l(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    invoke-static {v4}, Lhh0;->l(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
 
     .line 373
     .line 374
@@ -1552,7 +1552,7 @@
     move-result-object v11
 
     .line 376
-    invoke-static {v4}, Lpg0;->b(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    invoke-static {v4}, Lhh0;->b(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
 
     .line 377
     .line 378
@@ -1560,7 +1560,7 @@
     move-result-object v12
 
     .line 380
-    invoke-static {v4}, Lpg0;->xwzp(Landroid/content/pm/ShortcutInfo;)Landroid/content/ComponentName;
+    invoke-static {v4}, Lhh0;->xwzp(Landroid/content/pm/ShortcutInfo;)Landroid/content/ComponentName;
 
     .line 381
     .line 382
@@ -1580,17 +1580,17 @@
 
     .line 389
     .line 390
-    invoke-virtual {v0, v12, v11}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v12, v11}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 391
     .line 392
     .line 393
-    invoke-static {v4}, Lpg0;->mpow(Landroid/content/pm/ShortcutInfo;)Ljava/lang/CharSequence;
+    invoke-static {v4}, Lhh0;->mpow(Landroid/content/pm/ShortcutInfo;)Ljava/lang/CharSequence;
 
     .line 394
     .line 395
     .line 396
-    invoke-static {v4}, Lpg0;->l(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    invoke-static {v4}, Lhh0;->l(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
 
     .line 397
     .line 398
@@ -1598,7 +1598,7 @@
     move-result-object v0
 
     .line 400
-    invoke-static {v4}, Lpg0;->xwzp(Landroid/content/pm/ShortcutInfo;)Landroid/content/ComponentName;
+    invoke-static {v4}, Lhh0;->xwzp(Landroid/content/pm/ShortcutInfo;)Landroid/content/ComponentName;
 
     .line 401
     .line 402
@@ -1606,7 +1606,7 @@
     move-result-object v11
 
     .line 404
-    invoke-static {v4}, Lpg0;->b(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    invoke-static {v4}, Lhh0;->b(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
 
     .line 405
     .line 406
@@ -2149,7 +2149,7 @@
 
     .line 648
     .line 649
-    new-instance v0, Lnt0;
+    new-instance v0, Lju0;
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_0
 
@@ -2172,7 +2172,7 @@
     .line 657
     :cond_1c
     :try_start_9
-    sget-object v6, Lwh2;->xwzp:Ljava/lang/ThreadLocal;
+    sget-object v6, Lzi2;->xwzp:Ljava/lang/ThreadLocal;
 
     .line 658
     .line 659
@@ -2191,7 +2191,7 @@
 
     .line 664
     :goto_d
-    const/16 v5, 0x1b
+    const/16 v5, 0x1c
 
     .line 665
     .line 666
@@ -2200,7 +2200,7 @@
     .line 667
     .line 668
     :try_start_a
-    invoke-direct {v0, v6, v5, v4}, Lnt0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v0, v6, v5, v4}, Lju0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_0
 
@@ -2359,7 +2359,7 @@
 
     .line 728
     :goto_12
-    invoke-static/range {p2 .. p2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static/range {p2 .. p2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 729
     .line 730
@@ -2383,7 +2383,7 @@
 
     .line 739
     .line 740
-    invoke-virtual {v4, v0, v5, v2}, Lb53;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v4, v0, v5, v2}, Li63;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 741
     .line 742
@@ -2450,7 +2450,7 @@
 
     .line 768
     .line 769
-    iget-object v2, v0, Lnt0;->mpow:Ljava/lang/Object;
+    iget-object v2, v0, Lju0;->mpow:Ljava/lang/Object;
 
     .line 770
     .line 771
@@ -2569,7 +2569,7 @@
 
     .line 822
     :cond_24
-    invoke-static {v1, v2}, Lni2;->c(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/Intent;)Z
+    invoke-static {v1, v2}, Lqj2;->c(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/Intent;)Z
 
     .line 823
     .line 824
@@ -2596,7 +2596,7 @@
 
     .line 832
     :cond_26
-    iget-object v0, v0, Lnt0;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lju0;->a:Ljava/lang/Object;
 
     .line 833
     .line 834
@@ -2608,7 +2608,7 @@
 
     .line 837
     .line 838
-    invoke-static/range {v22 .. v22}, Lpg0;->l(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    invoke-static/range {v22 .. v22}, Lhh0;->l(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
 
     .line 839
     .line 840
@@ -2644,14 +2644,14 @@
     .line 852
     :cond_27
     :goto_17
-    new-instance v4, Lu30;
+    new-instance v4, Lx30;
 
     .line 853
     .line 854
     const/4 v10, 0x1
 
     .line 855
-    invoke-direct {v4, v2, v0, v10}, Lu30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
+    invoke-direct {v4, v2, v0, v10}, Lx30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
 
     .line 856
     .line 857
@@ -2663,7 +2663,7 @@
 
     .line 860
     :goto_18
-    invoke-static/range {p2 .. p2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static/range {p2 .. p2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 861
     .line 862
@@ -2671,7 +2671,7 @@
     move-result-object v0
 
     .line 864
-    invoke-static/range {v22 .. v22}, Lpg0;->b(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
+    invoke-static/range {v22 .. v22}, Lhh0;->b(Landroid/content/pm/ShortcutInfo;)Ljava/lang/String;
 
     .line 865
     .line 866
@@ -2691,19 +2691,19 @@
 
     .line 873
     .line 874
-    invoke-virtual {v0, v4, v2}, Lb53;->e(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v4, v2}, Li63;->e(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 875
     .line 876
     .line 877
-    new-instance v0, Lu30;
+    new-instance v0, Lx30;
 
     .line 878
     .line 879
     const/4 v4, 0x0
 
     .line 880
-    invoke-direct {v0, v4, v4, v10}, Lu30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
+    invoke-direct {v0, v4, v4, v10}, Lx30;-><init>(Landroid/content/Intent;Landroid/graphics/drawable/Drawable;Z)V
 
     .line 881
     .line 882
@@ -2723,7 +2723,7 @@
 
     .line 888
     .line 889
-    invoke-static/range {p2 .. p2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static/range {p2 .. p2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 890
     .line 891
@@ -2742,7 +2742,7 @@
 
     .line 897
     .line 898
-    invoke-virtual {v2, v0, v4, v5}, Lb53;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v2, v0, v4, v5}, Li63;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 899
     .line 900
@@ -2760,7 +2760,7 @@
 
     .line 905
     .line 906
-    iget-object v0, v4, Lu30;->nvkl:Ljava/lang/Object;
+    iget-object v0, v4, Lx30;->nvkl:Ljava/lang/Object;
 
     .line 907
     .line 908
@@ -2780,7 +2780,7 @@
 
     .line 913
     .line 914
-    invoke-static/range {v23 .. v23}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static/range {v23 .. v23}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 915
     .line 916
@@ -2800,7 +2800,7 @@
     move-result-object v3
 
     .line 924
-    invoke-virtual {v0, v2, v3}, Lb53;->e(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v3}, Li63;->e(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 925
     .line 926
@@ -2816,7 +2816,7 @@
 
     .line 931
     .line 932
-    invoke-static {v1}, Ly32;->cjea(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;)Z
+    invoke-static {v1}, Lv42;->cjea(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;)Z
 
     .line 933
     .line 934
@@ -2837,7 +2837,7 @@
 
     .line 941
     .line 942
-    iget-boolean v2, v4, Lu30;->rqym:Z
+    iget-boolean v2, v4, Lx30;->rqym:Z
 
     .line 943
     .line 944
@@ -2852,7 +2852,7 @@
     const/4 v9, 0x3
 
     .line 949
-    invoke-static {v1, v0, v9}, Ly32;->tfhs(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/ComponentName;I)V
+    invoke-static {v1, v0, v9}, Lv42;->tfhs(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/ComponentName;I)V
 
     .line 950
     .line 951
@@ -2862,14 +2862,14 @@
     .line 953
     .line 954
     .line 955
-    sget v0, Lub2;->shortcut_picker_launcher_only_hidden:I
+    sget v0, Lqc2;->shortcut_picker_launcher_only_hidden:I
 
     .line 956
     .line 957
     const/4 v10, 0x1
 
     .line 958
-    invoke-static {v1, v0, v10}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {v1, v0, v10}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 959
     .line 960
@@ -2883,7 +2883,7 @@
 
     .line 964
     .line 965
-    iget-boolean v0, v4, Lu30;->rqym:Z
+    iget-boolean v0, v4, Lx30;->rqym:Z
 
     .line 966
     .line 967
@@ -2891,7 +2891,7 @@
 
     .line 968
     .line 969
-    sget v0, Lub2;->sorry_shortcut_launcher_only:I
+    sget v0, Lqc2;->sorry_shortcut_launcher_only:I
 
     .line 970
     .line 971
@@ -2903,7 +2903,7 @@
 
     .line 973
     :cond_2b
-    sget v0, Lub2;->sorry_shortcut_unavailable:I
+    sget v0, Lqc2;->sorry_shortcut_unavailable:I
 
     .line 974
     .line 975
@@ -2911,7 +2911,7 @@
 
     .line 976
     :goto_1d
-    invoke-static {v1, v0, v10}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {v1, v0, v10}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 977
     .line 978
@@ -2921,7 +2921,7 @@
     .line 980
     .line 981
     :cond_2c
-    invoke-static {v1}, Ly32;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
+    invoke-static {v1}, Lv42;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
 
     .line 982
     .line 983
@@ -2976,7 +2976,7 @@
     .line 1007
     .line 1008
     .line 1009
-    invoke-static {v1, v0}, Lni2;->c(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/Intent;)Z
+    invoke-static {v1, v0}, Lqj2;->c(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/Intent;)Z
 
     .line 1010
     .line 1011
@@ -3043,19 +3043,19 @@
     const/4 v9, 0x2
 
     .line 1042
-    invoke-static {v1, v0, v9}, Ly32;->tfhs(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/ComponentName;I)V
+    invoke-static {v1, v0, v9}, Lv42;->tfhs(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;Landroid/content/ComponentName;I)V
 
     .line 1043
     .line 1044
     .line 1045
-    sget v0, Lub2;->shortcut_picker_blocked_by_android_hidden:I
+    sget v0, Lqc2;->shortcut_picker_blocked_by_android_hidden:I
 
     .line 1046
     .line 1047
     const/4 v10, 0x1
 
     .line 1048
-    invoke-static {v1, v0, v10}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {v1, v0, v10}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 1049
     .line 1050
@@ -3076,11 +3076,11 @@
     const/4 v10, 0x1
 
     .line 1057
-    sget v0, Lub2;->sorry_shortcut_blocked_by_android:I
+    sget v0, Lqc2;->sorry_shortcut_blocked_by_android:I
 
     .line 1058
     .line 1059
-    invoke-static {v1, v0, v10}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {v1, v0, v10}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 1060
     .line 1061
@@ -3196,7 +3196,7 @@
 
     .line 1114
     .line 1115
-    invoke-static {v1, v0}, Lqk;->r(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+    invoke-static {v1, v0}, Ltk;->q(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
 
     .line 1116
     .line 1117
@@ -3217,7 +3217,7 @@
 
     .line 1124
     .line 1125
-    iget-object v3, v4, Lu30;->tfhs:Ljava/lang/Object;
+    iget-object v3, v4, Lx30;->tfhs:Ljava/lang/Object;
 
     .line 1126
     .line 1127
@@ -3226,7 +3226,7 @@
     .line 1128
     .line 1129
     :cond_31
-    invoke-static {v3}, Ld01;->c(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Bitmap;
+    invoke-static {v3}, Lc11;->c(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Bitmap;
 
     .line 1130
     .line 1131
@@ -3234,7 +3234,7 @@
     move-result-object v3
 
     .line 1133
-    invoke-static {v3, v0}, Lz70;->a0(Landroid/graphics/Bitmap;Ljava/io/File;)V
+    invoke-static {v3, v0}, Lg80;->a0(Landroid/graphics/Bitmap;Ljava/io/File;)V
     :try_end_f
     .catch Ljava/lang/Exception; {:try_start_f .. :try_end_f} :catch_d
 
@@ -3245,11 +3245,11 @@
 
     .line 1137
     :catch_d
-    sget v0, Lda2;->ic_broken_image_24dp:I
+    sget v0, Lza2;->ic_broken_image_24dp:I
 
     .line 1138
     .line 1139
-    invoke-static {v1, v0}, Lqc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v1, v0}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 1140
     .line 1141
@@ -3288,7 +3288,7 @@
 
     .line 1155
     .line 1156
-    invoke-static {v1, v0, v5}, Lr62;->N(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v1, v0, v5}, Lo72;->N(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Object;)V
 
     .line 1157
     .line 1158
@@ -3319,7 +3319,7 @@
     move-result-object v0
 
     .line 1172
-    invoke-static {v1, v0}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    invoke-static {v1, v0}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
 
     .line 1173
     .line 1174
@@ -3372,16 +3372,16 @@
     .locals 9
 
     .line 1
-    sget v0, Llc2;->AppTheme:I
+    sget v0, Lhd2;->AppTheme:I
 
     .line 2
     .line 3
-    invoke-virtual {p0, v0}, Lph;->setTheme(I)V
+    invoke-virtual {p0, v0}, Lrh;->setTheme(I)V
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, Lkp;->onCreate(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lop;->onCreate(Landroid/os/Bundle;)V
 
     .line 7
     .line 8
@@ -3446,20 +3446,20 @@
     const/4 v1, 0x4
 
     .line 36
-    iget-object v2, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->c:Lh2;
+    iget-object v2, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->c:Li2;
 
     .line 37
     .line 38
-    invoke-static {p0, v2, p1, v0, v1}, Lu61;->r(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;I)Landroid/content/Intent;
+    invoke-static {p0, v2, p1, v0, v1}, Lt71;->r(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;I)Landroid/content/Intent;
 
     .line 39
     .line 40
     .line 41
-    sget p1, Lmb2;->activity_settings_choose_action_pager:I
+    sget p1, Lic2;->activity_settings_choose_action_pager:I
 
     .line 42
     .line 43
-    invoke-static {p0, p1}, Ls70;->nvkl(Landroid/app/Activity;I)Lef3;
+    invoke-static {p0, p1}, Lz70;->nvkl(Landroid/app/Activity;I)Lhg3;
 
     .line 44
     .line 45
@@ -3467,15 +3467,15 @@
     move-result-object p1
 
     .line 47
-    check-cast p1, Lg8;
+    check-cast p1, Li8;
 
     .line 48
     .line 49
-    iget-object v1, p1, Lg8;->e:Lj63;
+    iget-object v1, p1, Li8;->e:Lo73;
 
     .line 50
     .line 51
-    iget-object v2, v1, Lj63;->f:Landroidx/appcompat/widget/Toolbar;
+    iget-object v2, v1, Lo73;->f:Landroidx/appcompat/widget/Toolbar;
 
     .line 52
     .line 53
@@ -3487,7 +3487,7 @@
     move-result-object v3
 
     .line 57
-    sget v4, Lub2;->choose_action:I
+    sget v4, Lqc2;->choose_action:I
 
     .line 58
     .line 59
@@ -3504,7 +3504,7 @@
     .line 64
     .line 65
     .line 66
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 67
     .line 68
@@ -3524,17 +3524,17 @@
     move-result-object v5
 
     .line 76
-    invoke-static {v4, v2, v5}, Lqk;->a(Lw2;Landroidx/appcompat/widget/Toolbar;Ljava/lang/String;)V
+    invoke-static {v4, v2, v5}, Ltk;->a(Ly2;Landroidx/appcompat/widget/Toolbar;Ljava/lang/String;)V
 
     .line 77
     .line 78
     .line 79
-    invoke-virtual {p0, v2}, Lph;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-virtual {p0, v2}, Lrh;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 80
     .line 81
     .line 82
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 83
     .line 84
@@ -3549,7 +3549,7 @@
 
     .line 88
     .line 89
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 90
     .line 91
@@ -3557,12 +3557,12 @@
     move-result-object v4
 
     .line 93
-    invoke-virtual {v4, v5}, Lw2;->g(Z)V
+    invoke-virtual {v4, v5}, Ly2;->g(Z)V
 
     .line 94
     .line 95
     .line 96
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 97
     .line 98
@@ -3570,31 +3570,31 @@
     move-result-object v4
 
     .line 100
-    invoke-virtual {v4}, Lw2;->h()V
+    invoke-virtual {v4}, Ly2;->h()V
 
     .line 101
     .line 102
     .line 103
     :cond_2
-    invoke-static {v2}, Lqk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-static {v2}, Ltk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 104
     .line 105
     .line 106
-    iget-object v2, v1, Lef3;->nvkl:Landroid/view/View;
+    iget-object v2, v1, Lhg3;->nvkl:Landroid/view/View;
 
     .line 107
     .line 108
-    invoke-static {v2}, Lqk;->T(Landroid/view/View;)V
+    invoke-static {v2}, Ltk;->U(Landroid/view/View;)V
 
     .line 109
     .line 110
     .line 111
-    iget-object v2, p1, Lg8;->g:Landroid/view/View;
+    iget-object v2, p1, Li8;->g:Landroid/view/View;
 
     .line 112
     .line 113
-    invoke-static {v2}, Lqk;->U(Landroid/view/View;)V
+    invoke-static {v2}, Ltk;->V(Landroid/view/View;)V
 
     .line 114
     .line 115
@@ -3619,7 +3619,7 @@
 
     .line 125
     .line 126
-    invoke-static {v2}, Lr62;->y(Leu/toneiv/preference/AppSettings;)I
+    invoke-static {v2}, Lo72;->y(Leu/toneiv/preference/AppSettings;)I
 
     .line 127
     .line 128
@@ -3634,7 +3634,7 @@
 
     .line 132
     .line 133
-    invoke-static {}, Lzh3;->c()Z
+    invoke-static {}, Lcj3;->c()Z
 
     .line 134
     .line 135
@@ -3690,7 +3690,7 @@
 
     .line 160
     .line 161
-    invoke-static {v2}, Lzh3;->rqym(Landroid/media/AudioManager;)I
+    invoke-static {v2}, Lcj3;->rqym(Landroid/media/AudioManager;)I
 
     .line 162
     .line 163
@@ -3703,7 +3703,7 @@
 
     .line 166
     .line 167
-    invoke-static {}, Lu3;->values()[Lu3;
+    invoke-static {}, Lw3;->values()[Lw3;
 
     .line 168
     .line 169
@@ -3723,7 +3723,7 @@
 
     .line 176
     .line 177
-    iget-object v1, v1, Lj63;->e:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v1, v1, Lo73;->e:Lcom/google/android/material/tabs/TabLayout;
 
     .line 178
     .line 179
@@ -3744,7 +3744,7 @@
 
     .line 187
     .line 188
-    invoke-static {v1, v2}, Lqj1;->cjea(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lpk1;->cjea(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 189
     .line 190
@@ -3787,7 +3787,7 @@
 
     .line 206
     .line 207
-    sget-object v4, Lw3;->xwzp:Ljava/util/EnumMap;
+    sget-object v4, Ly3;->xwzp:Ljava/util/EnumMap;
 
     .line 208
     .line 209
@@ -3795,7 +3795,7 @@
 
     .line 210
     .line 211
-    sget-object v0, Lu3;->b:Lu3;
+    sget-object v0, Lw3;->b:Lw3;
 
     .line 212
     .line 213
@@ -3815,7 +3815,7 @@
 
     .line 219
     .line 220
-    invoke-static {v1}, Lw3;->rqym(Leu/toneiv/ubktouch/action/model/MenuActionNative;)Lv3;
+    invoke-static {v1}, Ly3;->rqym(Leu/toneiv/ubktouch/action/model/MenuActionNative;)Lx3;
 
     .line 221
     .line 222
@@ -3860,7 +3860,7 @@
 
     .line 241
     :pswitch_0
-    sget-object v0, Lv3;->t:Lv3;
+    sget-object v0, Lx3;->t:Lx3;
 
     .line 242
     .line 243
@@ -3868,7 +3868,7 @@
 
     .line 244
     :pswitch_1
-    sget-object v0, Lv3;->s:Lv3;
+    sget-object v0, Lx3;->s:Lx3;
 
     .line 245
     .line 246
@@ -3876,7 +3876,7 @@
 
     .line 247
     :pswitch_2
-    sget-object v0, Lv3;->r:Lv3;
+    sget-object v0, Lx3;->r:Lx3;
 
     .line 248
     .line 249
@@ -3884,7 +3884,7 @@
 
     .line 250
     :cond_7
-    sget-object v0, Lv3;->p:Lv3;
+    sget-object v0, Lx3;->p:Lx3;
 
     .line 251
     .line 252
@@ -3892,7 +3892,7 @@
 
     .line 253
     :cond_8
-    sget-object v0, Lv3;->o:Lv3;
+    sget-object v0, Lx3;->o:Lx3;
 
     .line 254
     .line 255
@@ -3901,7 +3901,7 @@
 
     .line 256
     .line 257
-    invoke-static {}, Lu3;->values()[Lu3;
+    invoke-static {}, Lw3;->values()[Lw3;
 
     .line 258
     .line 259
@@ -3924,7 +3924,7 @@
 
     .line 266
     .line 267
-    invoke-virtual {v7}, Lu3;->xwzp()Ljava/util/ArrayList;
+    invoke-virtual {v7}, Lw3;->xwzp()Ljava/util/ArrayList;
 
     .line 268
     .line 269
@@ -3959,7 +3959,7 @@
 
     .line 282
     :cond_a
-    sget-object v0, Lu3;->b:Lu3;
+    sget-object v0, Lw3;->b:Lw3;
 
     .line 283
     .line 284
@@ -3980,7 +3980,7 @@
     move-result v0
 
     .line 292
-    iget-object v1, p1, Lg8;->h:Landroidx/viewpager2/widget/ViewPager2;
+    iget-object v1, p1, Li8;->h:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 293
     .line 294
@@ -4015,7 +4015,7 @@
     .line 309
     .line 310
     .line 311
-    iget-object p1, p1, Lg8;->f:Lcom/google/android/material/bottomnavigation/BottomNavigationView;
+    iget-object p1, p1, Li8;->f:Lcom/google/android/material/bottomnavigation/BottomNavigationView;
 
     .line 312
     .line 313
@@ -4023,7 +4023,7 @@
 
     .line 314
     .line 315
-    invoke-virtual {p1}, Lkt1;->getMenu()Landroid/view/Menu;
+    invoke-virtual {p1}, Lhu1;->getMenu()Landroid/view/Menu;
 
     .line 316
     .line 317
@@ -4063,7 +4063,7 @@
     move-result-object v2
 
     .line 334
-    check-cast v2, Lu3;
+    check-cast v2, Lw3;
 
     .line 335
     .line 336
@@ -4071,7 +4071,7 @@
 
     .line 337
     .line 338
-    iget v6, v2, Lu3;->cjea:I
+    iget v6, v2, Lw3;->cjea:I
 
     .line 339
     .line 340
@@ -4083,7 +4083,7 @@
     move-result-object v1
 
     .line 344
-    iget v2, v2, Lu3;->mpow:I
+    iget v2, v2, Lw3;->mpow:I
 
     .line 345
     .line 346
@@ -4103,16 +4103,16 @@
 
     .line 352
     .line 353
-    new-instance v2, Ln7;
+    new-instance v2, Lp7;
 
     .line 354
     .line 355
-    invoke-direct {v2, v3, p0}, Ln7;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, p0}, Lp7;-><init>(ILjava/lang/Object;)V
 
     .line 356
     .line 357
     .line 358
-    invoke-virtual {v1, v2}, Lkt1;->setOnItemSelectedListener(Lit1;)V
+    invoke-virtual {v1, v2}, Lhu1;->setOnItemSelectedListener(Lfu1;)V
 
     .line 359
     .line 360
@@ -4121,20 +4121,20 @@
 
     .line 362
     .line 363
-    new-instance v2, Lq7;
+    new-instance v2, Ls7;
 
     .line 364
     .line 365
-    invoke-direct {v2, v3, p0}, Lq7;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, p0}, Ls7;-><init>(ILjava/lang/Object;)V
 
     .line 366
     .line 367
     .line 368
-    iget-object v1, v1, Landroidx/viewpager2/widget/ViewPager2;->a:Lq7;
+    iget-object v1, v1, Landroidx/viewpager2/widget/ViewPager2;->a:Ls7;
 
     .line 369
     .line 370
-    iget-object v1, v1, Lq7;->rqym:Ljava/lang/Object;
+    iget-object v1, v1, Ls7;->rqym:Ljava/lang/Object;
 
     .line 371
     .line 372
@@ -4177,11 +4177,11 @@
     .line 391
     .line 392
     :cond_c
-    sget p1, Lta2;->bottom_sheet:I
+    sget p1, Lpb2;->bottom_sheet:I
 
     .line 393
     .line 394
-    invoke-virtual {p0, p1}, Lph;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Lrh;->findViewById(I)Landroid/view/View;
 
     .line 395
     .line 396
@@ -4189,25 +4189,25 @@
     move-result-object p1
 
     .line 398
-    invoke-static {p0, p1}, Ld01;->j(Lkp;Landroid/view/View;)V
+    invoke-static {p0, p1}, Lc11;->j(Lop;Landroid/view/View;)V
 
     .line 399
     .line 400
     .line 401
-    new-instance p1, Lq6;
+    new-instance p1, Ls6;
 
     .line 402
     .line 403
-    invoke-direct {p1, p0, v5}, Lq6;-><init>(Lph;I)V
+    invoke-direct {p1, p0, v5}, Ls6;-><init>(Lrh;I)V
 
     .line 404
     .line 405
     .line 406
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->j:Lq6;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->j:Ls6;
 
     .line 407
     .line 408
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 409
     .line 410
@@ -4215,34 +4215,34 @@
     move-result-object p1
 
     .line 412
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->j:Lq6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->j:Ls6;
 
     .line 413
     .line 414
-    invoke-virtual {p1, p0, v0}, Lkx1;->xwzp(Lbf1;Lcx1;)V
+    invoke-virtual {p1, p0, v0}, Lhy1;->xwzp(Lzf1;Lzx1;)V
 
     .line 415
     .line 416
     .line 417
-    new-instance p1, Ld41;
+    new-instance p1, Lc51;
 
     .line 418
     .line 419
-    new-instance v0, Lo7;
+    new-instance v0, Lq7;
 
     .line 420
     .line 421
-    invoke-direct {v0, p0, v3}, Lo7;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;I)V
+    invoke-direct {v0, p0, v3}, Lq7;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;I)V
 
     .line 422
     .line 423
     .line 424
-    invoke-direct {p1, p0, v0}, Ld41;-><init>(Lph;Ljava/lang/Runnable;)V
+    invoke-direct {p1, p0, v0}, Lc51;-><init>(Lrh;Ljava/lang/Runnable;)V
 
     .line 425
     .line 426
     .line 427
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->l:Ld41;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->l:Lc51;
 
     .line 428
     .line 429
@@ -4264,7 +4264,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lph;->getMenuInflater()Landroid/view/MenuInflater;
+    invoke-virtual {p0}, Lrh;->getMenuInflater()Landroid/view/MenuInflater;
 
     .line 2
     .line 3
@@ -4272,7 +4272,7 @@
     move-result-object v0
 
     .line 5
-    sget v1, Lob2;->menu_search:I
+    sget v1, Lkc2;->menu_search:I
 
     .line 6
     .line 7
@@ -4281,7 +4281,7 @@
     .line 8
     .line 9
     .line 10
-    sget v0, Lta2;->action_search:I
+    sget v0, Lpb2;->action_search:I
 
     .line 11
     .line 12
@@ -4315,7 +4315,7 @@
     .line 26
     .line 27
     .line 28
-    sget v0, Lta2;->search_button:I
+    sget v0, Lpb2;->search_button:I
 
     .line 29
     .line 30
@@ -4331,7 +4331,7 @@
 
     .line 35
     .line 36
-    sget v1, Lda2;->baseline_filter_list_24:I
+    sget v1, Lza2;->baseline_filter_list_24:I
 
     .line 37
     .line 38
@@ -4340,7 +4340,7 @@
     .line 39
     .line 40
     .line 41
-    sget v0, Lta2;->search_edit_frame:I
+    sget v0, Lpb2;->search_edit_frame:I
 
     .line 42
     .line 43
@@ -4376,7 +4376,7 @@
 
     .line 58
     .line 59
-    invoke-virtual {p1, p0}, Landroidx/appcompat/widget/SearchView;->setOnQueryTextListener(Lno2;)V
+    invoke-virtual {p1, p0}, Landroidx/appcompat/widget/SearchView;->setOnQueryTextListener(Lrp2;)V
 
     .line 60
     .line 61
@@ -4392,7 +4392,7 @@
 
     .line 1
     :try_start_0
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->c:Lh2;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->c:Li2;
 
     .line 2
     .line 3
@@ -4404,7 +4404,7 @@
     .line 5
     .line 6
     :catch_0
-    invoke-super {p0}, Lph;->onDestroy()V
+    invoke-super {p0}, Lrh;->onDestroy()V
 
     .line 7
     .line 8
@@ -4416,7 +4416,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, La10;->onNewIntent(Landroid/content/Intent;)V
+    invoke-super {p0, p1}, Ld10;->onNewIntent(Landroid/content/Intent;)V
 
     .line 2
     .line 3
@@ -4454,7 +4454,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p0}, Ly32;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
+    invoke-static {p0}, Lv42;->mpow(Landroid/content/Context;)Lcom/tencent/mmkv/MMKV;
 
     .line 5
     .line 6
@@ -4524,11 +4524,11 @@
 
     .line 35
     .line 36
-    sget v0, Lub2;->shortcut_picker_pin_only_hidden:I
+    sget v0, Lqc2;->shortcut_picker_pin_only_hidden:I
 
     .line 37
     .line 38
-    invoke-static {p0, v0, v1}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p0, v0, v1}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 39
     .line 40
@@ -4546,11 +4546,11 @@
 
     .line 46
     .line 47
-    sget v0, Lub2;->shortcut_picker_unusable_hidden:I
+    sget v0, Lqc2;->shortcut_picker_unusable_hidden:I
 
     .line 48
     .line 49
-    invoke-static {p0, v0, v1}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p0, v0, v1}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 50
     .line 51
@@ -4568,7 +4568,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, La10;->onSaveInstanceState(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Ld10;->onSaveInstanceState(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
@@ -4606,7 +4606,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 2
     .line 3
@@ -4614,7 +4614,7 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0}, Lkx1;->rqym()V
+    invoke-virtual {p0}, Lhy1;->rqym()V
 
     .line 6
     .line 7
@@ -4675,14 +4675,14 @@
     .line 18
     .line 19
     .line 20
-    new-instance p1, Lo7;
+    new-instance p1, Lq7;
 
     .line 21
     .line 22
     const/4 v1, 0x2
 
     .line 23
-    invoke-direct {p1, p0, v1}, Lo7;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;I)V
+    invoke-direct {p1, p0, v1}, Lq7;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;I)V
 
     .line 24
     .line 25
@@ -4691,7 +4691,7 @@
 
     .line 27
     .line 28
-    invoke-static {p0, v0, p1}, Li72;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+    invoke-static {p0, v0, p1}, Lg82;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
 
     .line 29
     .line 30
@@ -4700,19 +4700,19 @@
     return-void
 .end method
 
-.method public final xwzp()Lqd;
+.method public final xwzp()Lsd;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->l:Ld41;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;->l:Lc51;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ld41;->cjea:Lph;
+    iget-object p0, p0, Lc51;->cjea:Lrh;
 
     .line 4
     .line 5
-    invoke-static {p0}, Lc41;->xwzp(Landroid/content/Context;)Lqd;
+    invoke-static {p0}, Lb51;->xwzp(Landroid/content/Context;)Lsd;
 
     .line 6
     .line 7

@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/switchmaterial/SwitchMaterial;
 .super Landroidx/appcompat/widget/SwitchCompat;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -10,7 +10,7 @@
 
 
 # instance fields
-.field public final R:Lrg0;
+.field public final R:Ljh0;
 
 .field public S:Landroid/content/res/ColorStateList;
 
@@ -24,7 +24,7 @@
     .locals 5
 
     .line 1
-    sget v0, Lic2;->Widget_MaterialComponents_CompoundButton_Switch:I
+    sget v0, Led2;->Widget_MaterialComponents_CompoundButton_Switch:I
 
     .line 2
     .line 3
@@ -103,7 +103,7 @@
     .locals 6
 
     .line 1
-    sget v3, Lg92;->switchStyle:I
+    sget v3, Lda2;->switchStyle:I
 
     .line 2
     .line 3
@@ -111,7 +111,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, p2, v3, v4}, Lul1;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, v3, v4}, Ltm1;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 6
     .line 7
@@ -132,20 +132,20 @@
     move-result-object v0
 
     .line 16
-    new-instance p1, Lrg0;
+    new-instance p1, Ljh0;
 
     .line 17
     .line 18
-    invoke-direct {p1, v0}, Lrg0;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, v0}, Ljh0;-><init>(Landroid/content/Context;)V
 
     .line 19
     .line 20
     .line 21
-    iput-object p1, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->R:Lrg0;
+    iput-object p1, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->R:Ljh0;
 
     .line 22
     .line 23
-    sget-object v2, Lqc2;->SwitchMaterial:[I
+    sget-object v2, Lmd2;->SwitchMaterial:[I
 
     .line 24
     .line 25
@@ -156,7 +156,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0, p2, v3, v4}, Ls43;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-static {v0, p2, v3, v4}, Lz53;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 29
     .line 30
@@ -164,7 +164,7 @@
     move-object v1, p2
 
     .line 32
-    invoke-static/range {v0 .. v5}, Ls43;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
+    invoke-static/range {v0 .. v5}, Lz53;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 33
     .line 34
@@ -177,7 +177,7 @@
     move-result-object p2
 
     .line 39
-    sget v0, Lqc2;->SwitchMaterial_useMaterialThemeColors:I
+    sget v0, Lmd2;->SwitchMaterial_useMaterialThemeColors:I
 
     .line 40
     .line 41
@@ -213,7 +213,7 @@
 
     .line 4
     .line 5
-    sget v0, Lf92;->colorSurface:I
+    sget v0, Lca2;->colorSurface:I
 
     .line 6
     .line 7
@@ -225,7 +225,7 @@
     move-result-object v1
 
     .line 11
-    invoke-static {p0, v0}, Lgl3;->d0(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {v0, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
 
     .line 12
     .line 13
@@ -233,7 +233,7 @@
     move-result-object v0
 
     .line 15
-    invoke-static {v1, v0}, Lpq3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v1, v0}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 16
     .line 17
@@ -241,7 +241,7 @@
     move-result v0
 
     .line 19
-    sget v1, Lg92;->colorControlActivated:I
+    sget v1, Lda2;->colorControlActivated:I
 
     .line 20
     .line 21
@@ -253,7 +253,7 @@
     move-result-object v2
 
     .line 25
-    invoke-static {p0, v1}, Lgl3;->d0(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {v1, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
 
     .line 26
     .line 27
@@ -261,7 +261,7 @@
     move-result-object v1
 
     .line 29
-    invoke-static {v2, v1}, Lpq3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v2, v1}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 30
     .line 31
@@ -277,7 +277,7 @@
     move-result-object v2
 
     .line 37
-    sget v3, Lp92;->mtrl_switch_thumb_elevation:I
+    sget v3, Lma2;->mtrl_switch_thumb_elevation:I
 
     .line 38
     .line 39
@@ -289,11 +289,11 @@
     move-result v2
 
     .line 43
-    iget-object v3, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->R:Lrg0;
+    iget-object v3, p0, Lcom/google/android/material/switchmaterial/SwitchMaterial;->R:Ljh0;
 
     .line 44
     .line 45
-    iget-boolean v4, v3, Lrg0;->xwzp:Z
+    iget-boolean v4, v3, Ljh0;->xwzp:Z
 
     .line 46
     .line 47
@@ -355,7 +355,7 @@
 
     .line 72
     :cond_1
-    invoke-virtual {v3, v2, v0}, Lrg0;->xwzp(FI)I
+    invoke-virtual {v3, v2, v0}, Ljh0;->xwzp(FI)I
 
     .line 73
     .line 74
@@ -367,7 +367,7 @@
 
     .line 77
     .line 78
-    invoke-static {v0, v3, v1}, Lpq3;->z(IFI)I
+    invoke-static {v0, v3, v1}, Ltr3;->z(IFI)I
 
     .line 79
     .line 80
@@ -380,7 +380,7 @@
     .line 83
     .line 84
     .line 85
-    invoke-static {v0, v4, v1}, Lpq3;->z(IFI)I
+    invoke-static {v0, v4, v1}, Ltr3;->z(IFI)I
 
     .line 86
     .line 87
@@ -433,7 +433,7 @@
 
     .line 4
     .line 5
-    sget v0, Lf92;->colorSurface:I
+    sget v0, Lca2;->colorSurface:I
 
     .line 6
     .line 7
@@ -445,7 +445,7 @@
     move-result-object v1
 
     .line 11
-    invoke-static {p0, v0}, Lgl3;->d0(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {v0, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
 
     .line 12
     .line 13
@@ -453,7 +453,7 @@
     move-result-object v0
 
     .line 15
-    invoke-static {v1, v0}, Lpq3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v1, v0}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 16
     .line 17
@@ -461,7 +461,7 @@
     move-result v0
 
     .line 19
-    sget v1, Lg92;->colorControlActivated:I
+    sget v1, Lda2;->colorControlActivated:I
 
     .line 20
     .line 21
@@ -473,7 +473,7 @@
     move-result-object v2
 
     .line 25
-    invoke-static {p0, v1}, Lgl3;->d0(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {v1, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
 
     .line 26
     .line 27
@@ -481,7 +481,7 @@
     move-result-object v1
 
     .line 29
-    invoke-static {v2, v1}, Lpq3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v2, v1}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 30
     .line 31
@@ -489,7 +489,7 @@
     move-result v1
 
     .line 33
-    sget v2, Lf92;->colorOnSurface:I
+    sget v2, Lca2;->colorOnSurface:I
 
     .line 34
     .line 35
@@ -501,7 +501,7 @@
     move-result-object v3
 
     .line 39
-    invoke-static {p0, v2}, Lgl3;->d0(Landroid/view/View;I)Landroid/util/TypedValue;
+    invoke-static {v2, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
 
     .line 40
     .line 41
@@ -509,7 +509,7 @@
     move-result-object v2
 
     .line 43
-    invoke-static {v3, v2}, Lpq3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+    invoke-static {v3, v2}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
 
     .line 44
     .line 45
@@ -522,7 +522,7 @@
     .line 48
     .line 49
     .line 50
-    invoke-static {v0, v3, v1}, Lpq3;->z(IFI)I
+    invoke-static {v0, v3, v1}, Ltr3;->z(IFI)I
 
     .line 51
     .line 52
@@ -535,7 +535,7 @@
     .line 55
     .line 56
     .line 57
-    invoke-static {v0, v4, v2}, Lpq3;->z(IFI)I
+    invoke-static {v0, v4, v2}, Ltr3;->z(IFI)I
 
     .line 58
     .line 59
@@ -548,7 +548,7 @@
     .line 62
     .line 63
     .line 64
-    invoke-static {v0, v5, v1}, Lpq3;->z(IFI)I
+    invoke-static {v0, v5, v1}, Ltr3;->z(IFI)I
 
     .line 65
     .line 66
@@ -556,7 +556,7 @@
     move-result v1
 
     .line 68
-    invoke-static {v0, v5, v2}, Lpq3;->z(IFI)I
+    invoke-static {v0, v5, v2}, Ltr3;->z(IFI)I
 
     .line 69
     .line 70

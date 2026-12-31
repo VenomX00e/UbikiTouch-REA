@@ -1,50 +1,37 @@
-.class public final Ldf3;
+.class public abstract Ldf3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/view/Choreographer$FrameCallback;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic cjea:Lef3;
+# static fields
+.field public static final xwzp:Ljava/util/Map;
 
 
 # direct methods
-.method public constructor <init>(Lef3;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Ldf3;->cjea:Lef3;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final doFrame(J)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldf3;->cjea:Lef3;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lef3;->xwzp:Ld62;
+    invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Ld62;->run()V
-
     .line 6
+    invoke-static {v0}, Ljava/util/Collections;->synchronizedMap(Ljava/util/Map;)Ljava/util/Map;
+
     .line 7
     .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    sput-object v0, Ldf3;->xwzp:Ljava/util/Map;
+
+    .line 11
+    .line 12
     return-void
 .end method

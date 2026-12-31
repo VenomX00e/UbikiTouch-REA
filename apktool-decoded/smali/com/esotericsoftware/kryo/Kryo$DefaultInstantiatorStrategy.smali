@@ -1,9 +1,9 @@
 .class public Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lv61;
+.implements Lu71;
 
 
 # annotations
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field private fallbackStrategy:Lv61;
+.field private fallbackStrategy:Lu71;
 
 
 # direct methods
@@ -31,7 +31,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lv61;)V
+.method public constructor <init>(Lu71;)V
     .locals 0
 
     .line 1
@@ -40,7 +40,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lv61;
+    iput-object p1, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lu71;
 
     .line 5
     .line 6
@@ -49,18 +49,18 @@
 
 
 # virtual methods
-.method public getFallbackInstantiatorStrategy()Lv61;
+.method public getFallbackInstantiatorStrategy()Lu71;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lv61;
+    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lu71;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public newInstantiatorOf(Ljava/lang/Class;)Low1;
+.method public newInstantiatorOf(Ljava/lang/Class;)Llx1;
     .locals 2
 
     .line 1
@@ -197,7 +197,7 @@
 
     .line 58
     :catch_2
-    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lv61;
+    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lu71;
 
     .line 59
     .line 60
@@ -387,7 +387,7 @@
 
     .line 153
     :cond_5
-    invoke-interface {p0, p1}, Lv61;->newInstantiatorOf(Ljava/lang/Class;)Low1;
+    invoke-interface {p0, p1}, Lu71;->newInstantiatorOf(Ljava/lang/Class;)Llx1;
 
     .line 154
     .line 155
@@ -398,11 +398,11 @@
     return-object p0
 .end method
 
-.method public setFallbackInstantiatorStrategy(Lv61;)V
+.method public setFallbackInstantiatorStrategy(Lu71;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lv61;
+    iput-object p1, p0, Lcom/esotericsoftware/kryo/Kryo$DefaultInstantiatorStrategy;->fallbackStrategy:Lu71;
 
     .line 2
     .line 3

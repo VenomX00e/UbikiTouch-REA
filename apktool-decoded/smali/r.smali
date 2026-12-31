@@ -1,9 +1,9 @@
 .class public abstract Lr;
 .super Lkotlin/collections/AbstractList;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lq41;
+.implements Lp51;
 
 
 # virtual methods
@@ -17,7 +17,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lr;->cjea()Li32;
+    invoke-virtual {p0}, Lr;->cjea()Lf42;
 
     .line 2
     .line 3
@@ -25,12 +25,12 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0, p1}, Li32;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {p0, p1}, Lf42;->addAll(Ljava/util/Collection;)Z
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0}, Li32;->xwzp()Lr;
+    invoke-virtual {p0}, Lf42;->xwzp()Lr;
 
     .line 9
     .line 10
@@ -41,7 +41,7 @@
     return-object p0
 .end method
 
-.method public abstract cjea()Li32;
+.method public abstract cjea()Lf42;
 .end method
 
 .method public final contains(Ljava/lang/Object;)Z
@@ -215,11 +215,11 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lp41;
+    new-instance v0, Lo51;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0, p1, p2}, Lp41;-><init>(Lq41;II)V
+    invoke-direct {v0, p0, p1, p2}, Lo51;-><init>(Lp51;II)V
 
     .line 4
     .line 5

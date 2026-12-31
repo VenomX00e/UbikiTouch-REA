@@ -1,350 +1,435 @@
-.class public final Len1;
-.super Ljm1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Len1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Ljn1;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/view/WindowManager;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/Rect;Landroid/graphics/Point;ILu22;)V
-    .locals 11
+.method public synthetic constructor <init>(Ljn1;I)V
+    .locals 0
 
     .line 1
-    const/4 v7, 0x0
+    iput p2, p0, Len1;->cjea:I
 
     .line 2
-    move-object v0, p0
-
     .line 3
-    move-object v1, p1
+    iput-object p1, p0, Len1;->mpow:Ljn1;
 
     .line 4
-    move-object v2, p2
-
     .line 5
-    move v3, p3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    move v4, p4
-
     .line 7
-    move-object/from16 v5, p5
-
     .line 8
-    .line 9
-    move-object/from16 v6, p6
-
-    .line 10
-    .line 11
-    move-object/from16 v8, p7
-
-    .line 12
-    .line 13
-    move/from16 v9, p8
-
-    .line 14
-    .line 15
-    move-object/from16 v10, p9
-
-    .line 16
-    .line 17
-    invoke-direct/range {v0 .. v10}, Ljm1;-><init>(Landroid/content/Context;Landroid/view/WindowManager;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/Rect;ZLandroid/graphics/Point;ILu22;)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Ljm1;->s()V
-
-    .line 21
-    .line 22
-    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final P()V
-    .locals 0
+.method public final run()V
+    .locals 11
 
     .line 1
-    return-void
-.end method
-
-.method public final bgdu(Landroid/view/MotionEvent;)Z
-    .locals 6
-
-    .line 1
-    iget-boolean v0, p0, Ljm1;->c:Z
+    iget v0, p0, Len1;->cjea:I
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    iget-object p0, p0, Len1;->mpow:Ljn1;
 
     .line 4
-    if-eqz v0, :cond_0
-
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
-    return v1
-
     .line 7
-    :cond_0
-    iget-boolean v0, p0, Ljm1;->n0:Z
-
     .line 8
-    .line 9
-    const/4 v2, 0x0
+    iget-object p0, p0, Ljn1;->d0:Landroid/content/Context;
 
+    .line 9
     .line 10
-    if-nez v0, :cond_2
+    sget v0, Lqc2;->feature_is_available_in_pro_version:I
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Ljm1;->Q()Z
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 13
     .line 14
     .line 15
-    move-result v0
+    move-result-object v0
 
     .line 16
-    if-eqz v0, :cond_1
+    const/4 v1, 0x1
 
     .line 17
-    .line 18
-    invoke-virtual {p0}, Ljm1;->M()V
+    invoke-static {v1, p0, v0}, Ltk1;->S(ILandroid/content/Context;Ljava/lang/String;)V
 
+    .line 18
     .line 19
     .line 20
+    return-void
+
     .line 21
-    invoke-virtual {p0}, Ljm1;->B()V
+    :pswitch_0
+    const-wide/16 v0, 0x1f4
 
     .line 22
     .line 23
-    .line 24
-    iget-object v0, p0, Ljm1;->i0:Lu63;
+    invoke-virtual {p0, v0, v1}, Ljn1;->G(J)V
 
+    .line 24
     .line 25
     .line 26
-    invoke-virtual {v0, p1}, Lu63;->xwzp(Landroid/view/MotionEvent;)V
+    return-void
 
     .line 27
+    :pswitch_1
+    const-string v1, "Menu"
+
     .line 28
     .line 29
-    invoke-virtual {p0, v0}, Ljm1;->mpow(Lu63;)V
+    iget-boolean v0, p0, Ljn1;->s:Z
 
     .line 30
     .line 31
-    .line 32
-    invoke-virtual {p0}, Ljm1;->L()V
+    if-eqz v0, :cond_9
 
+    .line 32
     .line 33
+    iget-boolean v0, p0, Ljn1;->t:Z
+
     .line 34
     .line 35
-    iput-boolean v1, p0, Ljm1;->n0:Z
+    if-nez v0, :cond_9
 
     .line 36
     .line 37
-    goto :goto_0
+    instance-of v0, p0, Lfo1;
 
     .line 38
-    :cond_1
-    return v2
-
     .line 39
-    :cond_2
-    :goto_0
-    iget-object v0, p0, Ljm1;->u:Lmm;
+    const/4 v2, 0x0
 
     .line 40
+    if-eqz v0, :cond_0
+
     .line 41
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
-
     .line 42
-    .line 43
-    .line 44
-    move-result v1
+    goto :goto_1
 
+    .line 43
+    :cond_0
+    iget-object v0, p0, Ljn1;->g:[Lpo1;
+
+    .line 44
     .line 45
-    float-to-int v1, v1
+    if-nez v0, :cond_1
 
     .line 46
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
-
     .line 47
+    goto/16 :goto_5
+
     .line 48
     .line 49
-    move-result v3
+    :cond_1
+    array-length v3, v0
 
     .line 50
-    float-to-int v3, v3
+    move v4, v2
 
     .line 51
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getEventTime()J
+    :goto_0
+    if-ge v4, v3, :cond_9
 
     .line 52
     .line 53
-    .line 54
-    move-result-wide v4
+    aget-object v5, v0, v4
 
+    .line 54
     .line 55
-    invoke-virtual {v0, v1, v3, v4, v5}, Lmm;->D(IIJ)V
+    if-nez v5, :cond_2
 
     .line 56
     .line 57
-    .line 58
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+    goto/16 :goto_4
 
+    .line 58
     .line 59
+    :cond_2
+    iget-object v6, v5, Lpo1;->rqym:Leu/toneiv/ubktouch/action/model/MenuAction;
+
     .line 60
     .line 61
-    return v2
-.end method
+    sget-object v7, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOTE_CURSOR:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
-.method public final cjea(Lu63;)V
-    .locals 1
+    .line 62
+    .line 63
+    if-ne v6, v7, :cond_3
 
-    .line 1
-    invoke-virtual {p0}, Ljm1;->M()V
+    .line 64
+    .line 65
+    goto :goto_1
 
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Ljm1;->B()V
+    .line 66
+    :cond_3
+    invoke-virtual {v5}, Lpo1;->nvkl()Z
 
-    .line 5
-    .line 6
-    .line 7
-    iget-boolean v0, p0, Ljm1;->c:Z
+    .line 67
+    .line 68
+    .line 69
+    move-result v6
 
-    .line 8
-    .line 9
-    if-eqz v0, :cond_0
+    .line 70
+    if-eqz v6, :cond_8
 
-    .line 10
-    .line 11
-    return-void
+    .line 71
+    .line 72
+    iget-object v5, v5, Lpo1;->j:Lpo1;
 
-    .line 12
-    :cond_0
-    iget-boolean v0, p0, Ljm1;->n0:Z
+    .line 73
+    .line 74
+    if-eqz v5, :cond_8
 
-    .line 13
-    .line 14
-    if-nez v0, :cond_1
+    .line 75
+    .line 76
+    iget-object v5, v5, Lpo1;->rqym:Leu/toneiv/ubktouch/action/model/MenuAction;
 
-    .line 15
-    .line 16
-    invoke-virtual {p0, p1}, Ljm1;->y(Lu63;)V
+    .line 77
+    .line 78
+    if-ne v5, v7, :cond_8
 
-    .line 17
-    .line 18
-    .line 19
-    return-void
+    .line 79
+    .line 80
+    :goto_1
+    iget-object v0, p0, Ljn1;->y0:Lpm;
 
-    .line 20
-    :cond_1
-    invoke-virtual {p0}, Ljm1;->L()V
+    .line 81
+    .line 82
+    if-eqz v0, :cond_4
 
-    .line 21
-    .line 22
-    .line 23
-    const/4 p1, 0x0
+    .line 83
+    .line 84
+    iget-boolean v3, v0, Lpm;->p0:Z
 
-    .line 24
-    iput-boolean p1, p0, Ljm1;->a0:Z
+    .line 85
+    .line 86
+    if-eqz v3, :cond_4
 
-    .line 25
-    .line 26
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+    .line 87
+    .line 88
+    iget-boolean v0, v0, Ld60;->c:Z
 
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Ljm1;->o()Z
+    .line 89
+    .line 90
+    if-nez v0, :cond_4
 
-    .line 30
-    .line 31
-    .line 32
-    move-result p1
+    .line 91
+    .line 92
+    goto :goto_5
 
-    .line 33
-    invoke-virtual {p0, p1}, Ljm1;->z(Z)V
+    .line 93
+    :cond_4
+    invoke-virtual {p0}, Ljn1;->t()Z
 
-    .line 34
-    .line 35
-    .line 36
-    return-void
-.end method
-
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final tfhs(Landroid/view/MotionEvent;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Ljm1;->J()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Ljm1;->u:Lmm;
-
-    .line 5
-    .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    iput-boolean v1, v0, Lmm;->C0:Z
-
-    .line 10
-    .line 11
-    iput-boolean v1, v0, Lmm;->D0:Z
-
-    .line 12
-    .line 13
-    :cond_0
-    iput-boolean v1, p0, Ljm1;->c:Z
-
-    .line 14
-    .line 15
-    iget-object v0, p0, Ljm1;->l:Leu/toneiv/ubktouch/model/preferences/MenuPref;
-
-    .line 16
-    .line 17
-    invoke-virtual {v0}, Leu/toneiv/ubktouch/model/preferences/MenuPref;->hasLongTriggerActions()Z
-
-    .line 18
-    .line 19
-    .line 20
+    .line 94
+    .line 95
+    .line 96
     move-result v0
 
-    .line 21
-    if-eqz v0, :cond_1
+    .line 97
+    if-eqz v0, :cond_5
 
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Ljm1;->I()V
+    .line 98
+    .line 99
+    const-wide/16 v0, 0x3e8
 
-    .line 24
-    .line 25
-    .line 26
-    :cond_1
-    iget-object p0, p0, Ljm1;->h0:Lu63;
+    .line 100
+    .line 101
+    invoke-virtual {p0, v0, v1}, Ljn1;->G(J)V
 
-    .line 27
-    .line 28
-    invoke-virtual {p0, p1}, Lu63;->xwzp(Landroid/view/MotionEvent;)V
+    .line 102
+    .line 103
+    .line 104
+    goto :goto_5
 
-    .line 29
-    .line 30
-    .line 31
+    .line 105
+    :cond_5
+    iget-object v0, p0, Ljn1;->u:Lpm;
+
+    .line 106
+    .line 107
+    if-eqz v0, :cond_6
+
+    .line 108
+    .line 109
+    iget-boolean v0, v0, Ld60;->c:Z
+
+    .line 110
+    .line 111
+    if-eqz v0, :cond_6
+
+    .line 112
+    .line 113
+    goto :goto_5
+
+    .line 114
+    :cond_6
+    :try_start_0
+    iget-object v0, p0, Ljn1;->y0:Lpm;
+
+    .line 115
+    .line 116
+    if-eqz v0, :cond_7
+
+    .line 117
+    .line 118
+    invoke-virtual {v0}, Lpm;->k()V
+
+    .line 119
+    .line 120
+    .line 121
+    goto :goto_2
+
+    .line 122
+    :catch_0
+    move-exception v0
+
+    .line 123
+    goto :goto_3
+
+    .line 124
+    :cond_7
+    :goto_2
+    new-instance v3, Lpm;
+
+    .line 125
+    .line 126
+    iget-object v7, p0, Ljn1;->d0:Landroid/content/Context;
+
+    .line 127
+    .line 128
+    iget-object v9, p0, Ljn1;->e0:Landroid/view/WindowManager;
+
+    .line 129
+    .line 130
+    iget v4, p0, Ljn1;->cjea:I
+
+    .line 131
+    .line 132
+    iget v5, p0, Ljn1;->l0:I
+
+    .line 133
+    .line 134
+    iget-object v10, p0, Ljn1;->k:Leu/toneiv/ubktouch/model/preferences/AllPref;
+
+    .line 135
+    .line 136
+    iget-object v8, p0, Ljn1;->B:Landroid/graphics/Point;
+
+    .line 137
+    .line 138
+    iget v6, p0, Ljn1;->p0:I
+
+    .line 139
+    .line 140
+    invoke-direct/range {v3 .. v10}, Lpm;-><init>(IIILandroid/content/Context;Landroid/graphics/Point;Landroid/view/WindowManager;Leu/toneiv/ubktouch/model/preferences/AllPref;)V
+
+    .line 141
+    .line 142
+    .line 143
+    iput-object v3, p0, Ljn1;->y0:Lpm;
+
+    .line 144
+    .line 145
+    invoke-virtual {v3}, Lpm;->v()V
+
+    .line 146
+    .line 147
+    .line 148
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 149
+    .line 150
+    .line 151
+    move-result-object v0
+
+    .line 152
+    const-string v3, "prepareCursorIfNeeded: cursor windows added ahead of time"
+
+    .line 153
+    .line 154
+    new-array v4, v2, [Ljava/lang/Object;
+
+    .line 155
+    .line 156
+    invoke-virtual {v0, v3, v4}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 157
+    .line 158
+    .line 159
+    goto :goto_5
+
+    .line 160
+    :goto_3
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 161
+    .line 162
+    .line 163
+    move-result-object v1
+
+    .line 164
+    const-string v3, "prepareCursorIfNeeded"
+
+    .line 165
+    .line 166
+    new-array v2, v2, [Ljava/lang/Object;
+
+    .line 167
+    .line 168
+    invoke-virtual {v1, v0, v3, v2}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 169
+    .line 170
+    .line 171
+    const/4 v0, 0x0
+
+    .line 172
+    iput-object v0, p0, Ljn1;->y0:Lpm;
+
+    .line 173
+    .line 174
+    goto :goto_5
+
+    .line 175
+    :cond_8
+    :goto_4
+    add-int/lit8 v4, v4, 0x1
+
+    .line 176
+    .line 177
+    goto :goto_0
+
+    .line 178
+    :cond_9
+    :goto_5
     return-void
+
+    .line 179
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

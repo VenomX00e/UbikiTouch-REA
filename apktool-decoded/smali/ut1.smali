@@ -1,3 +1,76 @@
 .class public final Lut1;
-.super Lvt1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+
+
+# instance fields
+.field public final synthetic rqym:Lwt1;
+
+.field public final synthetic xwzp:F
+
+
+# direct methods
+.method public constructor <init>(Lwt1;F)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lut1;->rqym:Lwt1;
+
+    .line 5
+    .line 6
+    iput p2, p0, Lut1;->xwzp:F
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    check-cast p1, Ljava/lang/Float;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    iget-object v0, p0, Lut1;->rqym:Lwt1;
+
+    .line 12
+    .line 13
+    iget p0, p0, Lut1;->xwzp:F
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, p1, p0}, Lwt1;->tfhs(FF)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+.end method

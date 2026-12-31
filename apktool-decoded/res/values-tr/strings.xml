@@ -160,8 +160,9 @@ Biraz aşağı kaydırın ve USB hata ayıklamayı etkinleştirin."</string>
     <string name="age_signals_open_play_store">"Play Store'u aç"</string>
     <string name="age_signals_verification_message">"Bölgenizdeki yasalar, Google Play'in yaş aralığınızı uygulamalarla paylaşmadan önce onaylamasını gerektiriyor. Bu adımı tamamlamak için Play Store'u açın."</string>
     <string name="age_signals_verification_title">Yaş onayı gerekli</string>
+    <string name="all_other_apps">Diğer tüm uygulamalar</string>
+    <string name="all_other_apps_summary">Kendi ayarı olmayan uygulamalar</string>
     <string name="all_tips_have_been_restored">Tüm ipuçları geri yüklendi</string>
-    <string name="an_action_has_been_found">Bir eylem bulundu</string>
     <string name="androidx_compose_foundation_autofill">Otomatik doldurma</string>
     <string name="androidx_compose_ui_autofill">Otomatik doldurma</string>
     <string name="angle_menu_item_title">Hareket açıları</string>
@@ -227,9 +228,19 @@ WRITE_SECURE_SETTINGS izni, Shizuku veya root gerektirir."</string>
     <string name="badge_next_max">En yüksek rozete ulaşıldı. Çok teşekkürler!</string>
     <string name="badge_none">Henüz katkı yok. Destek geçmişiniz burada görünecek.</string>
     <string name="badge_tips_detail">Bahşişler: Bronz %1$d · Gümüş %2$d · Altın %3$d</string>
+    <string name="blacklist_hidden_triggers_all">Tümü</string>
+    <string name="blacklist_hidden_triggers_count">%1$d / %2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Gizli tetikleyiciler: %1$d / %2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">Sonradan eklenenler dahil</string>
+    <string name="blacklist_hide_all_triggers_title">Tüm tetikleyicileri gizle</string>
     <string name="blacklist_recent_apps_subtitle">Son uygulamalar / Kara liste</string>
     <string name="blacklist_recent_apps_summary">Son uygulamalarda görünmemesi gereken uygulamaların kara liste yönetimi</string>
     <string name="blacklist_recent_apps_title">Kara liste</string>
+    <string name="blacklist_remove_from_list">Listeden kaldır</string>
+    <string name="blacklist_tap_trigger_hint">Gizlemek veya göstermek için bir tetikleyiciye dokunun</string>
+    <string name="blacklist_trigger_active">Etkin</string>
+    <string name="blacklist_trigger_hidden">Gizli</string>
+    <string name="blacklist_triggers_hint">Gizlenecek tetikleyicileri seçmek için bir uygulamaya dokunun</string>
     <string name="blacklisted_apps_summary">Mevcut uygulama seçilenlerden biri ise UbikiTouch devre dışı bırakılacaktır</string>
     <string name="blacklisted_apps_title">Kara Listeye Alınmış Uygulamalar</string>
     <string name="bluetooth_connect_permission">Bluetooth bağlantısı izni</string>
@@ -476,6 +487,8 @@ Anlayışınız için teşekkür ederiz."</string>
     <string name="curve_size_width_ratio_title">Genişliğe göre boyut</string>
     <string name="custom_action_and_preferences">Özel eylemler ve tercihler</string>
     <string name="custom_action_appearance">Görünüm</string>
+    <string name="custom_action_feedback_all_summary">Özel bir eylem yürütüldüğünde imleç göster. Devre dışı bırakılırsa tüm eylemler için gizlenir.</string>
+    <string name="custom_action_feedback_disabled">Özel eylemlerin gelişmiş ayarlarında tüm eylemler için devre dışı bırakıldı</string>
     <string name="custom_action_feedback_summary">Bir eylem yürütüldüğünde imleç göster</string>
     <string name="custom_action_feedback_title">Geri bildirim imleci</string>
     <string name="custom_actions">Özel eylemler</string>
@@ -509,8 +522,6 @@ Anlayışınız için teşekkür ederiz."</string>
     <string name="disabled_male">Devre dışı (erkek)</string>
     <string name="disabled_press_and_hold_to_enable">Devre dışı. Etkinleştirmek için basılı tutun.</string>
     <string name="do_not_show_again">Tekrar gösterme</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Uygulama için bir dokunma eylemi kaydetmek istiyor musunuz:
-- %1$s"</string>
     <string name="download_adb">"ADB'yi İndir"</string>
     <string name="download_and_install_adb_explanation">"&lt;b>ADB'yi bilgisayarınıza indirin ve kurun&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - Windows, macOS ve Linux'a ADB Nasıl Kurulur&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux"</string>
     <string name="dp_in_landscape">dp (yatay mod)</string>
@@ -518,11 +529,8 @@ Anlayışınız için teşekkür ederiz."</string>
     <string name="drag">Sürükle</string>
     <string name="drag_friction_summary">"Varsayılan 10'dur"</string>
     <string name="drag_friction_title">Sürükleme sürtünmesi</string>
-    <string name="drag_on_screen_to_edit_coord">Koordinatları düzenlemek için ekranda sürükleyin</string>
     <string name="drag_tension_Summary">"Varsayılan 200'dür"</string>
     <string name="drag_tension_title">Sürükleme gerginliği</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">Çıkmak için onay simgesini ilgili simgenin üzerine sürükleyin</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">Kaydetmek veya iptal etmek için onay simgesini ilgili simgenin üzerine sürükleyin</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">Sabit: ekranın altı</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">Dinamik: izleyici etkinleştirmesinde tanımlanır</string>
     <string name="dynamic_vertical_reference_point_title">Dikey referans noktası</string>
@@ -535,6 +543,11 @@ Anlayışınız için teşekkür ederiz."</string>
     <string name="edge_shape">Tetiğin şekli</string>
     <string name="edit_coord">Koordinatları düzenle</string>
     <string name="edit_icon">Simgeyi düzenle</string>
+    <string name="edit_touch_curved_message">Kavisli bir kaydırmanın koordinatları düzenlenemez</string>
+    <string name="edit_touch_point_coordinates">Konum: %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Taşımak için noktayı sürükleyin</string>
+    <string name="edit_touch_swipe_coordinates">Başlangıç: %1$d, %2$d · Bitiş: %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Taşımak için iki ucu sürükleyin</string>
     <string name="enable">Etkinleştir</string>
     <string name="enable_accessibility_dialog_text">"Bu işlevselliği kullanabilmek için UbikiTouch Erişilebilirlik Servisi'ni etkinleştirmelisiniz"</string>
     <string name="enable_accessibility_dialog_title">"UbikiTouch Erişilebilirlik Servisi'ni Etkinleştir"</string>
@@ -726,10 +739,16 @@ Anlayışınız için teşekkür ederiz."</string>
     <string name="menu_actions">Menü eylemleri</string>
     <string name="menu_actions_summary">Menüdeki eylemleri tanımla</string>
     <string name="menu_actions_title">Menü eylemleri</string>
+    <string name="menu_angles_handle_description">Sınır</string>
+    <string name="menu_angles_hint">Açıları değiştirmek için tutamaçları sürükleyin. Kesikli alanlar: eylem yok</string>
     <string name="menu_edge_menus_preference_summary">Kaydırma eylemi, Kaydır ve Tut eylemi</string>
     <string name="menu_edge_menus_reference_title">Menü eylemlerini seçin</string>
     <string name="menu_edges_preference_summary">Sol, Sağ, Alt</string>
     <string name="menu_edges_preference_title">Kenar</string>
+    <string name="menu_fan_change_icon_hint">Özelleştirilebiliyorsa simgesini değiştirmek için bir eyleme uzun basın</string>
+    <string name="menu_fan_inner_ring">İç halka: %1$s</string>
+    <string name="menu_fan_item_description">Konum %1$d, %2$s: %3$s</string>
+    <string name="menu_fan_outer_ring">Dış halka: %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">Ana menü için parıldayan hale efektinin rengini seçin</string>
     <string name="menu_glowing_halo_effect_color_title">Parıldayan hale efekti rengi</string>
     <string name="menu_glowing_halo_effect_strength_summary">Ana menü için parıldayan hale efektinin gücünü ayarlayın</string>
@@ -840,7 +859,6 @@ Android 12 ve sonrası diğer cihazlar: root veya root ile başlatılan Shizuku.
     <string name="no_data_available">Veri yok</string>
     <string name="no_destination_selected">Hedef seçilmedi</string>
     <string name="no_events_could_be_recorded">Hiçbir olay kaydedilemedi</string>
-    <string name="no_events_could_be_recorded_please_try_again">Hiçbir olay kaydedilemedi, lütfen tekrar deneyin.</string>
     <string name="no_events_could_be_recorded_select_current_application">Hiçbir olay kaydedilemedi. Odağı vermek için mevcut uygulamayı seçin ve tekrar deneyin.</string>
     <string name="no_favorite_apps_data">Hiç favori uygulama ayarlanmadı</string>
     <string name="no_files_currently_available">Şu anda hiçbir dosya mevcut değil</string>
@@ -946,6 +964,10 @@ Sağ tetikleyici pasta ile"</string>
     <string name="previous_app_native">Önceki Uygulama (Yerel)</string>
     <string name="previous_app_root">Önceki uygulama (Root)</string>
     <string name="previous_app_shizuku">Önceki uygulama (Shizuku)</string>
+    <string name="priority_order_app_actions">Uygulamanın özel eylemleri</string>
+    <string name="priority_order_app_default">Uygulamanın varsayılan eylemi</string>
+    <string name="priority_order_summary">Her uygulamada hangi eylemin çalıştığı</string>
+    <string name="priority_order_title">Öncelik sırası</string>
     <string name="privacy_description">"Gizliliğiniz bizim için çok önemlidir ve kişisel bilgileri yeniden satma işinde değiliz.
 
 "<b>UbikiTouch</b>" reklam göstermez, kullanım istatistikleri veya kişisel veri toplamaz.
@@ -994,6 +1016,7 @@ Sağ tetikleyici pasta ile"</string>
     <string name="pro_trial_remaining">%2$d imleç hareketinden %1$d tanesi kaldı</string>
     <string name="pro_trial_title">Pro sürümü deneyin</string>
     <string name="pro_version">Pro sürüm</string>
+    <string name="pro_version_not_available_for_purchase">Pro sürüm şu anda satın alınamıyor. Lütfen daha sonra tekrar deneyin.</string>
     <string name="progress_bar_color_and_transparency_summary">İlerleme çubuğunun rengini ve şeffaflığını ayarla</string>
     <string name="progress_bar_color_and_transparency_title">İlerleme çubuğu rengi ve şeffaflığı</string>
     <string name="purchase_pro_advantage">Tüm özelliklerin kilidini açar ve geliştirmeyi desteklersiniz</string>
@@ -1005,7 +1028,6 @@ Sağ tetikleyici pasta ile"</string>
     <string name="question_accessibility_disabled">Erişilebilirlik zaman zaman kendisini devre dışı bırakıyor</string>
     <string name="question_accessibility_lag">Erişilebilirlik hizmeti cihazımda yavaşlamalara neden oluyor</string>
     <string name="question_action_app_launch_is_not_working">Başka bir uygulamayı başlatmaya çalıştığımda, her zaman çalışmıyor</string>
-    <string name="question_app_limited_android_version_prior_nougat">Uygulama, Android sürümüm için çok sınırlı</string>
     <string name="question_could_not_find_answers_to_my_questions">Sorularımın cevaplarını bulamadım</string>
     <string name="question_cursor_not_working">İmleğe tıklamak çalışmıyor veya belirli bir süre sonra çalışmayı durduruyor</string>
     <string name="question_custom_actions_stopped_working_app_update">Uygulama güncellemesinden sonra özel eylemlerim aniden çalışmayı durdurdu</string>
@@ -1032,9 +1054,29 @@ Sağ tetikleyici pasta ile"</string>
     <string name="record_action_1">"Eylem 1'i kaydet"</string>
     <string name="record_action_2">"Eylem 2'yi kaydet"</string>
     <string name="record_action_3">"Eylem 3'ü kaydet"</string>
-    <string name="record_an_action_click_on_item">"Kayda hazır.
-İlgili öğeye tıklayın."</string>
-    <string name="record_touch_action">Bir dokunma eylemi kaydet</string>
+    <string name="record_detected_gesture">Hareket</string>
+    <string name="record_detected_list">Liste</string>
+    <string name="record_detected_message">Kaydedilecek olana dokunun</string>
+    <string name="record_detected_selected">Seçildi</string>
+    <string name="record_detected_type_button">Düğme</string>
+    <string name="record_detected_type_checkbox">Onay kutusu</string>
+    <string name="record_detected_type_dropdown">Açılır liste</string>
+    <string name="record_detected_type_field">Metin alanı</string>
+    <string name="record_detected_type_image">Görsel</string>
+    <string name="record_detected_type_item">Öğe</string>
+    <string name="record_detected_type_radio">Seçenek</string>
+    <string name="record_detected_type_slider">Kaydırıcı</string>
+    <string name="record_detected_type_switch">Anahtar</string>
+    <string name="record_last_click">Son tıklama</string>
+    <string name="record_last_click_message">Uygulamadaki son tıklamanızın konumu. Değiştirmek için bir hareket yapın.</string>
+    <string name="record_nothing_found_message">Bunun yerine bir hareket yapın: herhangi bir yere tıklayın veya kaydırın. Engel oluyorsa bu çubuğu taşıyın.</string>
+    <string name="record_nothing_found_title">Eylem bulunamadı</string>
+    <string name="record_touch_redo_message">Değiştirmek için hareketi tekrar yapın</string>
+    <string name="record_touch_start_message">Herhangi bir yere tıklayın veya kaydırın. Engel oluyorsa bu çubuğu taşıyın.</string>
+    <string name="record_touch_start_title">Kaydedilecek hareketi yapın</string>
+    <string name="record_use_app">Uygulamayı kullan</string>
+    <string name="record_use_app_message">Kaydedilecek öğeye gidin. Eylemler, son dokunuşunuzdan birkaç saniye sonra gösterilir.</string>
+    <string name="record_use_app_show">Eylemleri gör</string>
     <string name="rectangle">Dikdörtgen</string>
     <string name="rectangle_with_round_corners">Yuvarlak köşeli dikdörtgen</string>
     <string name="recurring_bronze_price">Aylık x,xx €</string>
@@ -1065,7 +1107,6 @@ Sağ tetikleyici pasta ile"</string>
     <string name="reset">Sıfırla</string>
     <string name="reset_calibration">Kalibrasyon sıfırlanıyor</string>
     <string name="resource_name">Kaynak adı</string>
-    <string name="resource_name_x">Kaynak adı: %1$s</string>
     <string name="response_accessibility_disabled">"Bu durum bazı cihazlarda gözlemlenebilir ve bize bağlı değildir. UbikiTouch için pil optimizasyonunu devre dışı bırakmayı deneyebilirsiniz.
 
 Ayarlar > Pil > Menü > Pil optimizasyonu (veya aşağıdaki bağlantı).
@@ -1076,7 +1117,6 @@ Son olarak, \"Gerekli izinler\" menüsünde bulunan \"Erişilebilirlik çalışm
     <string name="response_accessibility_lag">Bu, sınırlı sayıda cihazı etkileyen Android sistemiyle ilgili bilinen bir sorundur. Sizinki de etkileniyorsa, şu anda düzeltmek için bir çözüm yok. Bunun için üzgünüz.</string>
     <string name="response_action_app_launch_is_not_working">"Xiaomi cihazlarında, menüden bir uygulama açmak için ek yetkilendirme verilmelidir.
 Bunu başarmak için: Ayarlar > Uygulamaları yönet > UbikiTouch seç > Diğer izinler > Arka planda çalışırken açılır pencere görüntüle."</string>
-    <string name="response_app_limited_android_version_prior_nougat">"UbikiTouch özelliklerinin çoğu Android 7 Nougat veya sonraki bir sürüm gerektirir. Önceki sürümlerde pencere adlarını almak mümkün olmadığından ekranı tanımlamak daha zordur ve bir hareketi simüle etmek mümkün olmadığından bazı özel eylemler imkansızdır. Uygulama geri tuşu, son uygulamalar, bluetooth'u aç/kapat vb. \"normal\" eylemler için işlevsel kalır."</string>
     <string name="response_could_not_find_answers_to_my_questions">Aşağıdaki adreste bir SSS bulabilirsiniz</string>
     <string name="response_cursor_not_working">"Aşağıdaki çözümleri deneyebilirsiniz:
 - Erişilebilirlik hizmetini yeniden başlatın
@@ -1120,7 +1160,6 @@ Bu durumda, en iyi çözüm eylemlerinizi yeniden kaydetmektir."</string>
     <string name="screen_text_edit">Dikkatli kullanın! Kaynağı tanımlamak için kullanılan değeri değiştirebilirsiniz. Düzenli ifadeler kullanılabilir.</string>
     <string name="screen_title">Ekran başlığı</string>
     <string name="screen_title_edit">Dikkatli kullanın! Ekranı bulmak için kullanılan değeri değiştirebilirsiniz. Düzenli ifadeler kullanılabilir.</string>
-    <string name="screen_title_x">Ekran başlığı: %1$s</string>
     <string name="scroll_backward">Geriye kaydır</string>
     <string name="scroll_forward">İleriye kaydır</string>
     <string name="search">Ara</string>
@@ -1150,10 +1189,8 @@ Bu durumda, en iyi çözüm eylemlerinizi yeniden kaydetmektir."</string>
     <string name="section_toggles">Aç/kapat düğmeleri</string>
     <string name="section_volume">Ses düzeyi</string>
     <string name="secure_settings_title">Güvenli Ayarları Yaz</string>
-    <string name="select_action_below">Aşağıda listelenen eylemi seçin</string>
     <string name="select_an_icon">Bir simge seçin</string>
     <string name="select_input_method">Giriş yöntemini seçin</string>
-    <string name="select_one_of_x_actions_below">Aşağıda listelenen {0} eylemden birini seçin</string>
     <string name="selected">Seçili</string>
     <string name="selected_menu">Seçilen menü</string>
     <string name="send_log_body">Katılımınız için teşekkür ederiz. E-posta adresinizi hiçbir şekilde kullanmamayı taahhüt ediyoruz.</string>
@@ -1299,14 +1336,6 @@ Simge konumu: %1$s"</string>
     <string name="text_action_x">Metin eylemi: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">Adres panoya kopyalandı</string>
     <string name="the_command_has_been_copied_to_the_clipboard">Komut panoya kopyalandı</string>
-    <string name="the_following_action_has_been_found">"Aşağıdaki eylem bulundu:
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"Aşağıdaki eylem bulundu:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">Otomatik tetikleme eylem mesafesi, tetikleyici ikincil eylem mesafesinden düşük olduğu için ikincil eylem devre dışıdır</string>
     <string name="the_service_is_not_yet_available_please_try_again">Hizmet henüz kullanılamıyor. Lütfen daha sonra tekrar deneyin.</string>
     <string name="the_tile_has_been_successfully_added">Karo başarıyla eklendi</string>
@@ -1319,8 +1348,6 @@ Simge konumu: %1$s"</string>
     <string name="this_option_is_unavailable_because_keep_accessibility_running">Bu seçenek, gerekli izinler sayfasında \"Erişilebilirliği çalışır durumda tut\" seçeneği etkinleştirildiği için kullanılamıyor</string>
     <string name="this_procedure_will_adjust_the_brightness">Bu işlem, kaydırıcınızı sistemin kaydırıcısıyla karşılaştırmak için ekranınızın parlaklığını art arda birkaç kez ayarlayacak. “Başlat”a bastığınız anda %10 hedefiyle başlar.</string>
     <string name="this_rotation_is_not_available_on_your_system">Bu döndürme sisteminizde kullanılamıyor</string>
-    <string name="thumb_color_and_transparency_summary">Kaydırıcı başparmağının rengini ve şeffaflığını ayarla</string>
-    <string name="thumb_color_and_transparency_title">Kaydırıcı başparmak rengi ve şeffaflığı</string>
     <string name="tip_billing_unavailable">Google Play faturalandırması bu cihazda kullanılamıyor.</string>
     <string name="tip_bronze_title">Bronz</string>
     <string name="tip_desc">UbikiTouch uygulamasını dilediğiniz sıklıkta destekleyin!</string>
@@ -1343,10 +1370,11 @@ Simge konumu: %1$s"</string>
     <string name="toggle_brightness_mode">Parlaklık Modunu değiştir</string>
     <string name="toggle_flashlight">El Fenerini aç/kapat</string>
     <string name="toggle_gps">"GPS'i aç/kapat"</string>
+    <string name="toggle_media_sound">Medya sesi aç/kapat</string>
     <string name="toggle_navigation_bar">Gezinme çubuğunu aç/kapat</string>
     <string name="toggle_screen_autorotate">Ekran Otomatik Döndürmeyi aç/kapat</string>
-    <string name="toggle_sound">Sesi aç/kapat</string>
-    <string name="toggle_sound_vibrate">Sesi aç/titreşimi aç</string>
+    <string name="toggle_sound">Zil açık/sessiz</string>
+    <string name="toggle_sound_vibrate">Zil açık/titreşim</string>
     <string name="toggle_split_screen">Bölünmüş Ekranı aç/kapat</string>
     <string name="toggle_wifi">"Wifi'ı aç/kapat"</string>
     <string name="top">Üst</string>
@@ -1386,6 +1414,8 @@ Simge konumu: %1$s"</string>
     <string name="tracker_fling_effect_none">Yok</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Fling effect</string>
+    <string name="tracker_fling_sensitivity_summary">Yüksek değerler izleyiciyi daha yavaş veya kısa bir hareketle fırlatır</string>
+    <string name="tracker_fling_sensitivity_title">Fırlatma hassasiyeti</string>
     <string name="tracker_glowing_halo_effect_category_title">İzleyici parıldayan hale efekti</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">Otomatik tıklama etkinleştirildiğinde izleyici üzerindeki parıldayan hale efekti için rengi seçin</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">Otomatik tıklama etkinleştirildiğinde izleyici parıldayan hale efekti rengi</string>
@@ -1403,6 +1433,17 @@ Simge konumu: %1$s"</string>
     <string name="tracker_glowing_halo_effect_strength_long_click_title">Uzun tıklandığında izleyici parıldayan hale efekti gücü</string>
     <string name="tracker_glowing_halo_effect_strength_summary">İzleyici üzerindeki parıldayan hale efekti için gücü ayarlayın</string>
     <string name="tracker_glowing_halo_effect_strength_title">İzleyici parıldayan hale efekti gücü</string>
+    <string name="tracker_limit_screen_left_lower">Sol, alt yarı</string>
+    <string name="tracker_limit_screen_left_upper">Sol, üst yarı</string>
+    <string name="tracker_limit_screen_mode_title">Eylemi tetikleme koşulu: imleç</string>
+    <string name="tracker_limit_screen_mode_touch">Ekranın kenarına dokunduğunda</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">Ekranın kenarına dokunup tıklandığında</string>
+    <string name="tracker_limit_screen_right_lower">Sağ, alt yarı</string>
+    <string name="tracker_limit_screen_right_upper">Sağ, üst yarı</string>
+    <string name="tracker_limit_screen_summary">İmleç bir kenara veya köşeye dokunduğunda çalışan eylemler</string>
+    <string name="tracker_limit_screen_title">Ekran kenarı eylemleri</string>
+    <string name="tracker_limit_screen_zones_summary">Eylemini seçmek için ekranın bir kenarına veya köşesine dokunun</string>
+    <string name="tracker_limit_screen_zones_title">Her bölgenin eylemi</string>
     <string name="tracker_long_click_and_drag_drag">Sürükle</string>
     <string name="tracker_long_click_and_drag_none">Yok</string>
     <string name="tracker_long_click_and_drag_title">Uzun tıklama &amp; sürükleme eylemi</string>
@@ -1461,6 +1502,7 @@ UbikiTouch uygulamasının çevrilmesine yardımcı olan kişiler.
     <string name="trigger_click_title">Tıklamada ses ve titreşim</string>
     <string name="trigger_delete_title">Tetikleyiciyi sil</string>
     <string name="trigger_double_click_title">Çift tıklamada ses ve titreşim</string>
+    <string name="trigger_gestures_hint">Eylemini değiştirmek için bir harekete dokunun</string>
     <string name="trigger_left_status_summary_disable">Sol tetikleyici devre dışı</string>
     <string name="trigger_left_status_summary_enable">Sol tetikleyici etkin</string>
     <string name="trigger_left_status_title">Sol tetikleyici durumu</string>
@@ -1525,26 +1567,30 @@ Bir iletişim kutusu bu eylemi kaydetmenizi önermelidir."</string>
     <string name="tuto5_description">"Harika ! Şimdi &lt;b>Eylem 1&lt;/b> $'ı basit tıklamayla tetikleyin"</string>
     <string name="tuto5_description_2">Kaydedilen eylem, ayarlarda bu şekilde görünecektir. Belirli bir eylemi silebilir, düzenleyebilir veya yeniden adlandırabilirsiniz.</string>
     <string name="tuto5_title">Bir eylem kaydet</string>
-    <string name="tuto6_description">"Bu eyleme bir &lt;b>Metin eylemi&lt;/b> denir.
+    <string name="tuto6_switch_description">Bu eyleme <b>Metin eylemi</b>" denir.
 
-Belirli bir ekran için birden fazla eylem kaydedebilirsiniz, bulunan ilk eylem yürütülür ve diğerleri yoksayılır.
-Bu, &lt;b>Okundu işaretle&lt;/b> / &lt;b>Okunmadı işaretle&lt;/b> gibi açma/kapama eylemleri için yararlı olabilir…
+Belirli bir ekran için birden fazla eylem kaydedebilirsiniz: bulunan ilk eylem yürütülür ve diğerleri yok sayılır. Bu, "<b>Okundu işaretle</b> / <b>Okunmadı işaretle</b>" gibi açma/kapama eylemleri için yararlı olabilir…
 
-Aşağıdaki anahtar için iki alternatif eylem kaydederek ve yürüterek bu işlevselliği test edebilirsiniz"</string>
+Bu işlevi aşağıdaki anahtarla test edin:
+1. Mevcut durumunu kaydedin
+2. Durumunu değiştirmek için anahtara dokunun
+3. Yeni durumunu kaydedin
+
+Ardından eylemi birkaç kez yürütün: anahtar her seferinde durum değiştirir."</string>
     <string name="tuto6_title">Bir eylem kaydet</string>
     <string name="tuto7_description">"Tamamlandı !
 
 Artık bu eylemi basit tıklamayla koordinatıyla tanımlanan şekilde tetikleyebilirsiniz."</string>
-    <string name="tuto7_description_alt">Bazı öğeler bir metinle tanımlanamaz. Bu durumda, birkaç saniye sonra <b>UbikiTouch</b>" koordinatıyla tanımlanan bir eylem olan konumsal bir eylem kaydetmeyi önerecektir.
+    <string name="tuto7_gesture_description">"Bazı öğeler bir metinle tanımlanamaz. Bu durumda eylem bulunamaz ve bunun yerine bir hareket yapabilirsiniz: eylem, koordinatlarıyla tanımlanır.
 
-Aşağıdaki görsel üzerine bir eylem kaydederek bu işlevselliği test edin."</string>
+Bu işlevi test edin: kaydı tetikleyin, aşağıdaki görsele tıklayın ve kaydedin."</string>
     <string name="tuto7_title">Bir eylem kaydet</string>
-    <string name="tuto8_description">"Bazı durumlarda, ekrandaki öğelere tıklamak yerine penceredeki mevcut öğelerin listesine sahip olmak daha iyi olabilir.
+    <string name="tuto8_title">Bir eylem kaydet</string>
+    <string name="tuto8_use_app_description">Birden fazla eylem bulunduğunda, kaydedilecek olana dokunun veya <b>Liste</b> içinden seçin. <b>Hareket</b>", ekranın herhangi bir yerindeki bir tıklamayı veya kaydırmayı kaydeder.
 
-Bunu yapmak için, kaydı tetikleyin ve ekranla etkileşime girmeden birkaç saniye bekleyin: Bir pencere size mevcut tüm tıklanabilir öğeleri gösterecek ve ayrıca bir &lt;b>Koordinat eylemi&lt;/b> kaydetme olanağı sunacaktır.
+Kaydedilecek öğe henüz görüntülenmiyorsa (bir menüde, başka bir ekranda…), "<b>Uygulamayı kullan</b> seçeneğini seçin ve bu öğeye gidin: eylemler son dokunuşunuzdan birkaç saniye sonra veya <b>Eylemleri gör</b> ile hemen gösterilir. Tıkladığınız son öğenin metni yoksa <b>Son tıklama</b>" onun konumunu kaydeder.
 
 Bu eğitim sona erdikten sonra bu özelliği test etmekten çekinmeyin."</string>
-    <string name="tuto8_title">Bir eylem kaydet</string>
     <string name="tuto9_description">"Neredeyse hazırız. Sadece bir şey daha: her ekran ve eylem kümesi için eylemler arasında bağımlılık tanımlayabilirsiniz. Başka bir deyişle, bir eylemi diğerinden sonra gerçekleştirebilirsiniz.
 
 Örneğin, bu eylemler Gmail'de tek bir hareketle hesap değiştirmenizi sağlar:"</string>
@@ -1591,6 +1637,7 @@ Bu eğitim sona erdikten sonra bu özelliği test etmekten çekinmeyin."</string
     <string name="use_web_adb">"&lt;b>Neredeyse bitti: Tarayıcınız sayesinde herhangi bir şey yüklemeden ADB'yi kullanabilirsiniz.&lt;/b>&lt;br/>&lt;br/>Bunu yapmak için bilgisayarınızla aşağıdaki adrese gidin:&lt;br/>https://ubikitouch.toneiv.eu/adb"</string>
     <string name="used_by_action">\"Eylem tarafından kullanılıyor:\"</string>
     <string name="used_by_actions">Eylemler tarafından kullanılıyor:</string>
+    <string name="user_denied_shizuku_authorisation">Kullanıcı Shizuku yetkilendirmesini reddetti</string>
     <string name="v7_preference_off">KAPALI</string>
     <string name="v7_preference_on">AÇIK</string>
     <string name="variant_group_collapsed">Daraltıldı</string>

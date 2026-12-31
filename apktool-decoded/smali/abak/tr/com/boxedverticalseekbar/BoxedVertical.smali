@@ -1,6 +1,6 @@
 .class public Labak/tr/com/boxedverticalseekbar/BoxedVertical;
 .super Landroid/view/View;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -26,9 +26,9 @@
 
 .field public I:I
 
-.field public final J:Lis;
+.field public final J:Lls;
 
-.field public final K:Lis;
+.field public final K:Lls;
 
 .field public final L:I
 
@@ -74,7 +74,7 @@
 
 .field public q:I
 
-.field public r:Ljs;
+.field public r:Lms;
 
 .field public final s:I
 
@@ -249,29 +249,29 @@
 
     .line 75
     .line 76
-    new-instance v3, Lis;
+    new-instance v3, Lls;
 
     .line 77
     .line 78
-    invoke-direct {v3, p0, v0}, Lis;-><init>(Labak/tr/com/boxedverticalseekbar/BoxedVertical;I)V
+    invoke-direct {v3, p0, v0}, Lls;-><init>(Labak/tr/com/boxedverticalseekbar/BoxedVertical;I)V
 
     .line 79
     .line 80
     .line 81
-    iput-object v3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lis;
+    iput-object v3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lls;
 
     .line 82
     .line 83
-    new-instance v3, Lis;
+    new-instance v3, Lls;
 
     .line 84
     .line 85
-    invoke-direct {v3, p0, v1}, Lis;-><init>(Labak/tr/com/boxedverticalseekbar/BoxedVertical;I)V
+    invoke-direct {v3, p0, v1}, Lls;-><init>(Labak/tr/com/boxedverticalseekbar/BoxedVertical;I)V
 
     .line 86
     .line 87
     .line 88
-    iput-object v3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->K:Lis;
+    iput-object v3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->K:Lls;
 
     .line 89
     .line 90
@@ -335,7 +335,7 @@
 
     .line 119
     .line 120
-    sget v3, Lm92;->color_progress:I
+    sget v3, Lja2;->color_progress:I
 
     .line 121
     .line 122
@@ -347,7 +347,7 @@
     move-result v3
 
     .line 126
-    sget v4, Lm92;->color_background:I
+    sget v4, Lja2;->color_background:I
 
     .line 127
     .line 128
@@ -363,7 +363,7 @@
 
     .line 133
     .line 134
-    sget v4, Lm92;->color_background:I
+    sget v4, Lja2;->color_background:I
 
     .line 135
     .line 136
@@ -379,7 +379,7 @@
 
     .line 141
     .line 142
-    sget v4, Lm92;->color_text:I
+    sget v4, Lja2;->color_text:I
 
     .line 143
     .line 144
@@ -428,7 +428,7 @@
 
     .line 164
     .line 165
-    sget-object v2, Lgd2;->BoxedVertical:[I
+    sget-object v2, Lbe2;->BoxedVertical:[I
 
     .line 166
     .line 167
@@ -440,7 +440,7 @@
     move-result-object p2
 
     .line 171
-    sget v0, Lgd2;->BoxedVertical_points:I
+    sget v0, Lbe2;->BoxedVertical_points:I
 
     .line 172
     .line 173
@@ -460,7 +460,7 @@
 
     .line 180
     .line 181
-    sget v0, Lgd2;->BoxedVertical_max:I
+    sget v0, Lbe2;->BoxedVertical_max:I
 
     .line 182
     .line 183
@@ -480,7 +480,7 @@
 
     .line 190
     .line 191
-    sget v0, Lgd2;->BoxedVertical_min:I
+    sget v0, Lbe2;->BoxedVertical_min:I
 
     .line 192
     .line 193
@@ -500,7 +500,7 @@
 
     .line 200
     .line 201
-    sget v0, Lgd2;->BoxedVertical_step:I
+    sget v0, Lbe2;->BoxedVertical_step:I
 
     .line 202
     .line 203
@@ -520,7 +520,7 @@
 
     .line 210
     .line 211
-    sget v0, Lgd2;->BoxedVertical_defaultVal:I
+    sget v0, Lbe2;->BoxedVertical_defaultVal:I
 
     .line 212
     .line 213
@@ -540,7 +540,7 @@
 
     .line 220
     .line 221
-    sget v0, Lgd2;->BoxedVertical_libCornerRadius:I
+    sget v0, Lbe2;->BoxedVertical_libCornerRadius:I
 
     .line 222
     .line 223
@@ -560,7 +560,7 @@
 
     .line 230
     .line 231
-    sget v0, Lgd2;->BoxedVertical_textBottomPadding:I
+    sget v0, Lbe2;->BoxedVertical_textBottomPadding:I
 
     .line 232
     .line 233
@@ -580,7 +580,7 @@
 
     .line 240
     .line 241
-    sget v0, Lgd2;->BoxedVertical_imageEnabled:I
+    sget v0, Lbe2;->BoxedVertical_imageEnabled:I
 
     .line 242
     .line 243
@@ -604,7 +604,7 @@
 
     .line 252
     .line 253
-    sget v0, Lgd2;->BoxedVertical_defaultImage:I
+    sget v0, Lbe2;->BoxedVertical_defaultImage:I
 
     .line 254
     .line 255
@@ -628,7 +628,7 @@
 
     .line 264
     .line 265
-    sget v0, Lgd2;->BoxedVertical_minImage:I
+    sget v0, Lbe2;->BoxedVertical_minImage:I
 
     .line 266
     .line 267
@@ -652,7 +652,7 @@
 
     .line 276
     .line 277
-    sget v0, Lgd2;->BoxedVertical_maxImage:I
+    sget v0, Lbe2;->BoxedVertical_maxImage:I
 
     .line 278
     .line 279
@@ -677,7 +677,7 @@
     .line 288
     .line 289
     :cond_0
-    sget v0, Lgd2;->BoxedVertical_progressColor:I
+    sget v0, Lbe2;->BoxedVertical_progressColor:I
 
     .line 290
     .line 291
@@ -689,7 +689,7 @@
     move-result v3
 
     .line 295
-    sget v0, Lgd2;->BoxedVertical_backgroundColor:I
+    sget v0, Lbe2;->BoxedVertical_backgroundColor:I
 
     .line 296
     .line 297
@@ -709,7 +709,7 @@
 
     .line 304
     .line 305
-    sget v0, Lgd2;->BoxedVertical_textSize:I
+    sget v0, Lbe2;->BoxedVertical_textSize:I
 
     .line 306
     .line 307
@@ -735,7 +735,7 @@
 
     .line 316
     .line 317
-    sget v0, Lgd2;->BoxedVertical_textColor:I
+    sget v0, Lbe2;->BoxedVertical_textColor:I
 
     .line 318
     .line 319
@@ -755,7 +755,7 @@
 
     .line 326
     .line 327
-    sget v0, Lgd2;->BoxedVertical_enabled:I
+    sget v0, Lbe2;->BoxedVertical_enabled:I
 
     .line 328
     .line 329
@@ -775,7 +775,7 @@
 
     .line 336
     .line 337
-    sget v0, Lgd2;->BoxedVertical_touchDisabled:I
+    sget v0, Lbe2;->BoxedVertical_touchDisabled:I
 
     .line 338
     .line 339
@@ -795,7 +795,7 @@
 
     .line 346
     .line 347
-    sget v0, Lgd2;->BoxedVertical_textEnabled:I
+    sget v0, Lbe2;->BoxedVertical_textEnabled:I
 
     .line 348
     .line 349
@@ -815,7 +815,7 @@
 
     .line 356
     .line 357
-    sget v0, Lgd2;->BoxedVertical_horizontal:I
+    sget v0, Lbe2;->BoxedVertical_horizontal:I
 
     .line 358
     .line 359
@@ -1204,7 +1204,7 @@
 
     .line 18
     .line 19
-    iget-object v1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lis;
+    iget-object v1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lls;
 
     .line 20
     .line 21
@@ -1224,7 +1224,7 @@
     .line 27
     .line 28
     .line 29
-    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->K:Lis;
+    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->K:Lls;
 
     .line 30
     .line 31
@@ -1381,14 +1381,14 @@
 
     .line 51
     .line 52
-    new-instance v0, Lhs;
+    new-instance v0, Lks;
 
     .line 53
     .line 54
     const/4 v1, 0x0
 
     .line 55
-    invoke-direct {v0, v1, p0}, Lhs;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lks;-><init>(ILjava/lang/Object;)V
 
     .line 56
     .line 57
@@ -1770,7 +1770,7 @@
     .line 107
     .line 108
     :cond_8
-    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Ljs;
+    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Lms;
 
     .line 109
     .line 110
@@ -1782,11 +1782,11 @@
 
     .line 113
     .line 114
-    check-cast p1, Lkv2;
+    check-cast p1, Lpw2;
 
     .line 115
     .line 116
-    invoke-virtual {p1, v0}, Lkv2;->rqym(I)V
+    invoke-virtual {p1, v0}, Lpw2;->rqym(I)V
 
     .line 117
     .line 118
@@ -1805,11 +1805,11 @@
     return-void
 .end method
 
-.method public final nvkl(Landroid/graphics/Canvas;ZI)V
+.method public final nvkl(Landroid/graphics/Canvas;IZ)V
     .locals 2
 
     .line 1
-    if-gtz p3, :cond_0
+    if-gtz p2, :cond_0
 
     .line 2
     .line 3
@@ -1821,37 +1821,37 @@
 
     .line 5
     .line 6
-    if-eqz p2, :cond_1
+    if-eqz p3, :cond_1
 
     .line 7
     .line 8
-    iget-object p2, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->m:Landroid/graphics/Paint;
+    iget-object p3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->m:Landroid/graphics/Paint;
 
     .line 9
     .line 10
-    invoke-virtual {p2, p3}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {p3, p2}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 11
     .line 12
     .line 13
-    iget p3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->e:I
+    iget p2, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->e:I
 
     .line 14
     .line 15
-    invoke-static {p3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     .line 16
     .line 17
     .line 18
-    move-result-object p3
+    move-result-object p2
 
     .line 19
-    invoke-virtual {p0, p1, p2, p3}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->rqym(Landroid/graphics/Canvas;Landroid/graphics/Paint;Ljava/lang/String;)V
+    invoke-virtual {p0, p1, p3, p2}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->rqym(Landroid/graphics/Canvas;Landroid/graphics/Paint;Ljava/lang/String;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-virtual {p2, v0}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {p3, v0}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 23
     .line 24
@@ -1860,7 +1860,7 @@
 
     .line 26
     :cond_1
-    iget p2, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->e:I
+    iget p3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->e:I
 
     .line 27
     .line 28
@@ -1868,11 +1868,11 @@
 
     .line 29
     .line 30
-    if-ne p2, v1, :cond_2
+    if-ne p3, v1, :cond_2
 
     .line 31
     .line 32
-    iget-object p2, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->w:Landroid/graphics/Bitmap;
+    iget-object p3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->w:Landroid/graphics/Bitmap;
 
     .line 33
     .line 34
@@ -1884,11 +1884,11 @@
 
     .line 36
     .line 37
-    if-ne p2, v1, :cond_3
+    if-ne p3, v1, :cond_3
 
     .line 38
     .line 39
-    iget-object p2, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->v:Landroid/graphics/Bitmap;
+    iget-object p3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->v:Landroid/graphics/Bitmap;
 
     .line 40
     .line 41
@@ -1896,7 +1896,7 @@
 
     .line 42
     :cond_3
-    iget-object p2, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->u:Landroid/graphics/Bitmap;
+    iget-object p3, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->u:Landroid/graphics/Bitmap;
 
     .line 43
     .line 44
@@ -1905,12 +1905,12 @@
 
     .line 45
     .line 46
-    invoke-virtual {v1, p3}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {v1, p2}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 47
     .line 48
     .line 49
-    invoke-virtual {p0, p2, p1}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->xwzp(Landroid/graphics/Bitmap;Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p3, p1}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->xwzp(Landroid/graphics/Bitmap;Landroid/graphics/Canvas;)V
 
     .line 50
     .line 51
@@ -1932,7 +1932,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lis;
+    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lls;
 
     .line 5
     .line 6
@@ -1941,7 +1941,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->K:Lis;
+    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->K:Lls;
 
     .line 10
     .line 11
@@ -2271,7 +2271,7 @@
     float-to-int v0, v0
 
     .line 143
-    invoke-virtual {p0, v7, p1, v0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->nvkl(Landroid/graphics/Canvas;ZI)V
+    invoke-virtual {p0, v7, v0, p1}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->nvkl(Landroid/graphics/Canvas;IZ)V
 
     .line 144
     .line 145
@@ -2290,7 +2290,7 @@
     float-to-int v0, v0
 
     .line 152
-    invoke-virtual {p0, v7, p1, v0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->nvkl(Landroid/graphics/Canvas;ZI)V
+    invoke-virtual {p0, v7, v0, p1}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->nvkl(Landroid/graphics/Canvas;IZ)V
 
     .line 153
     .line 154
@@ -2307,7 +2307,7 @@
 
     .line 159
     .line 160
-    invoke-virtual {p0, v7, p1, v0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->nvkl(Landroid/graphics/Canvas;ZI)V
+    invoke-virtual {p0, v7, v0, p1}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->nvkl(Landroid/graphics/Canvas;IZ)V
 
     .line 161
     .line 162
@@ -2576,7 +2576,7 @@
 
     .line 31
     :cond_0
-    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Ljs;
+    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Lms;
 
     .line 32
     .line 33
@@ -2584,15 +2584,15 @@
 
     .line 34
     .line 35
-    check-cast p1, Lkv2;
+    check-cast p1, Lpw2;
 
     .line 36
     .line 37
-    iget-object p1, p1, Lkv2;->xwzp:Lzh3;
+    iget-object p1, p1, Lpw2;->xwzp:Lcj3;
 
     .line 38
     .line 39
-    iget-object v0, p1, Lzh3;->s:Ljava/lang/Boolean;
+    iget-object v0, p1, Lcj3;->s:Ljava/lang/Boolean;
 
     .line 40
     .line 41
@@ -2608,11 +2608,11 @@
 
     .line 46
     .line 47
-    iget-object v0, p1, Lzh3;->A:Landroid/os/Handler;
+    iget-object v0, p1, Lcj3;->A:Landroid/os/Handler;
 
     .line 48
     .line 49
-    iget-object v4, p1, Lzh3;->E:Lwh3;
+    iget-object v4, p1, Lcj3;->E:Lzi3;
 
     .line 50
     .line 51
@@ -2621,15 +2621,15 @@
     .line 52
     .line 53
     .line 54
-    iput v3, p1, Lzh3;->I:F
+    iput v3, p1, Lcj3;->I:F
 
     .line 55
     .line 56
-    iput v3, p1, Lzh3;->J:F
+    iput v3, p1, Lcj3;->J:F
 
     .line 57
     .line 58
-    invoke-virtual {p1}, Lzh3;->mpow()V
+    invoke-virtual {p1}, Lcj3;->mpow()V
 
     .line 59
     .line 60
@@ -2666,7 +2666,7 @@
 
     .line 76
     :cond_3
-    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Ljs;
+    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Lms;
 
     .line 77
     .line 78
@@ -2674,15 +2674,15 @@
 
     .line 79
     .line 80
-    check-cast p1, Lkv2;
+    check-cast p1, Lpw2;
 
     .line 81
     .line 82
-    iget-object p1, p1, Lkv2;->xwzp:Lzh3;
+    iget-object p1, p1, Lpw2;->xwzp:Lcj3;
 
     .line 83
     .line 84
-    iget-object v0, p1, Lzh3;->s:Ljava/lang/Boolean;
+    iget-object v0, p1, Lcj3;->s:Ljava/lang/Boolean;
 
     .line 85
     .line 86
@@ -2698,11 +2698,11 @@
 
     .line 91
     .line 92
-    iget-object v0, p1, Lzh3;->A:Landroid/os/Handler;
+    iget-object v0, p1, Lcj3;->A:Landroid/os/Handler;
 
     .line 93
     .line 94
-    iget-object v4, p1, Lzh3;->E:Lwh3;
+    iget-object v4, p1, Lcj3;->E:Lzi3;
 
     .line 95
     .line 96
@@ -2711,15 +2711,15 @@
     .line 97
     .line 98
     .line 99
-    iput v3, p1, Lzh3;->I:F
+    iput v3, p1, Lcj3;->I:F
 
     .line 100
     .line 101
-    iput v3, p1, Lzh3;->J:F
+    iput v3, p1, Lcj3;->J:F
 
     .line 102
     .line 103
-    invoke-virtual {p1}, Lzh3;->mpow()V
+    invoke-virtual {p1}, Lcj3;->mpow()V
 
     .line 104
     .line 105
@@ -3060,7 +3060,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -3157,7 +3157,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -3176,11 +3176,11 @@
     return-void
 .end method
 
-.method public setOnBoxedPointsChangeListener(Ljs;)V
+.method public setOnBoxedPointsChangeListener(Lms;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Ljs;
+    iput-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Lms;
 
     .line 2
     .line 3
@@ -3215,7 +3215,7 @@
 
     .line 4
     .line 5
-    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lis;
+    iget-object p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->J:Lls;
 
     .line 6
     .line 7
@@ -3419,7 +3419,7 @@
     .line 46
     .line 47
     :cond_5
-    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Ljs;
+    iget-object v0, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->r:Lms;
 
     .line 48
     .line 49
@@ -3427,11 +3427,11 @@
 
     .line 50
     .line 51
-    check-cast v0, Lkv2;
+    check-cast v0, Lpw2;
 
     .line 52
     .line 53
-    invoke-virtual {v0, p1}, Lkv2;->rqym(I)V
+    invoke-virtual {v0, p1}, Lpw2;->rqym(I)V
 
     .line 54
     .line 55

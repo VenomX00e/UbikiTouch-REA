@@ -1,163 +1,140 @@
-.class public final synthetic Lnk0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/function/Consumer;
+.class public final Lnk0;
+.super Lh1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic nvkl:Ljava/util/List;
-
-.field public final synthetic rqym:I
-
-.field public final synthetic tfhs:I
-
-.field public final synthetic xwzp:Lsk0;
+.field public final synthetic rqym:Lok0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsk0;ILjava/util/List;I)V
+.method public constructor <init>(Lok0;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lnk0;->rqym:Lok0;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lnk0;->xwzp:Lsk0;
+    invoke-direct {p0}, Lh1;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput p2, p0, Lnk0;->rqym:I
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lnk0;->nvkl:Ljava/util/List;
-
-    .line 9
-    .line 10
-    iput p4, p0, Lnk0;->tfhs:I
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 3
+.method public final nvkl(I)Le1;
+    .locals 2
 
     .line 1
-    check-cast p1, Ljava/util/List;
+    const/4 v0, 0x2
 
     .line 2
+    iget-object v1, p0, Lnk0;->rqym:Lok0;
+
     .line 3
-    iget-object v0, p0, Lnk0;->xwzp:Lsk0;
-
     .line 4
+    if-ne p1, v0, :cond_0
+
     .line 5
-    iget v1, v0, Lsk0;->s:I
-
     .line 6
-    .line 7
-    iget v2, p0, Lnk0;->rqym:I
+    iget p1, v1, Lok0;->mAccessibilityFocusedVirtualViewId:I
 
+    .line 7
     .line 8
+    goto :goto_0
+
     .line 9
-    if-eq v2, v1, :cond_0
+    :cond_0
+    iget p1, v1, Lok0;->mKeyboardFocusedVirtualViewId:I
 
     .line 10
     .line 11
-    goto :goto_0
+    :goto_0
+    const/high16 v0, -0x80000000
 
     .line 12
-    :cond_0
-    iget-object v1, p0, Lnk0;->nvkl:Ljava/util/List;
-
     .line 13
-    .line 14
-    if-nez v1, :cond_1
+    if-ne p1, v0, :cond_1
 
+    .line 14
     .line 15
+    const/4 p0, 0x0
+
     .line 16
-    iget p0, p0, Lnk0;->tfhs:I
+    return-object p0
 
     .line 17
-    .line 18
-    invoke-virtual {v0, p1, v2, p0}, Lsk0;->cjea(Ljava/util/List;II)V
+    :cond_1
+    invoke-virtual {p0, p1}, Lnk0;->rqym(I)Le1;
 
+    .line 18
     .line 19
     .line 20
+    move-result-object p0
+
     .line 21
-    return-void
+    return-object p0
+.end method
 
-    .line 22
-    :cond_1
-    invoke-interface {p1, v1}, Ljava/util/List;->equals(Ljava/lang/Object;)Z
+.method public final rqym(I)Le1;
+    .locals 0
 
-    .line 23
-    .line 24
-    .line 25
+    .line 1
+    iget-object p0, p0, Lnk0;->rqym:Lok0;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lok0;->obtainAccessibilityNodeInfo(I)Le1;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 8
+    .line 9
+    invoke-static {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->obtain(Landroid/view/accessibility/AccessibilityNodeInfo;)Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    new-instance p1, Le1;
+
+    .line 14
+    .line 15
+    invoke-direct {p1, p0}, Le1;-><init>(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-object p1
+.end method
+
+.method public final tfhs(IILandroid/os/Bundle;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lnk0;->rqym:Lok0;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Lok0;->performAction(IILandroid/os/Bundle;)Z
+
+    .line 4
+    .line 5
+    .line 6
     move-result p0
 
-    .line 26
-    if-nez p0, :cond_2
-
-    .line 27
-    .line 28
-    invoke-virtual {v0, p1}, Lsk0;->mpow(Ljava/util/List;)Ljava/util/concurrent/CompletableFuture;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    new-instance p1, Lp60;
-
-    .line 33
-    .line 34
-    const/4 v1, 0x1
-
-    .line 35
-    invoke-direct {p1, v2, v1, v0}, Lp60;-><init>(IILjava/lang/Object;)V
-
-    .line 36
-    .line 37
-    .line 38
-    sget-object v0, Lo2;->tfhs:Lm2;
-
-    .line 39
-    .line 40
-    invoke-virtual {p0, p1, v0}, Ljava/util/concurrent/CompletableFuture;->thenAcceptAsync(Ljava/util/function/Consumer;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p0
-
-    .line 44
-    new-instance p1, Lea;
-
-    .line 45
-    .line 46
-    const/4 v0, 0x6
-
-    .line 47
-    invoke-direct {p1, v0}, Lea;-><init>(I)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/CompletableFuture;->exceptionally(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
-
-    .line 51
-    .line 52
-    .line 53
-    :cond_2
-    :goto_0
-    return-void
+    .line 7
+    return p0
 .end method

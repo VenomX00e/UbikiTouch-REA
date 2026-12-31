@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/internal/CustomFontCache;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -46,7 +46,7 @@
 
     .line 11
     .line 12
-    invoke-static {v1}, Ldg2;->xwzp(Ljava/lang/Class;)Lnx;
+    invoke-static {v1}, Lgh2;->xwzp(Ljava/lang/Class;)Lqx;
 
     .line 13
     .line 14
@@ -54,7 +54,7 @@
     move-result-object v1
 
     .line 16
-    invoke-virtual {v0, v1}, Lcom/github/appintro/internal/LogHelper;->makeLogTag(Lba1;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/github/appintro/internal/LogHelper;->makeLogTag(Lza1;)Ljava/lang/String;
 
     .line 17
     .line 18
@@ -96,7 +96,7 @@
 
 
 # virtual methods
-.method public final getFont(Landroid/content/Context;Ljava/lang/String;Lvh2;)V
+.method public final getFont(Landroid/content/Context;Ljava/lang/String;Lyi2;)V
     .locals 2
 
     .line 1
@@ -153,12 +153,12 @@
 
     .line 26
     .line 27
-    invoke-virtual {p3, v1}, Lvh2;->onFontRetrieved(Landroid/graphics/Typeface;)V
+    invoke-virtual {p3, v1}, Lyi2;->onFontRetrieved(Landroid/graphics/Typeface;)V
 
     .line 28
     .line 29
     .line 30
-    sget-object p0, Ltb3;->xwzp:Ltb3;
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     .line 31
     .line 32
@@ -193,7 +193,7 @@
     .line 46
     .line 47
     .line 48
-    invoke-virtual {p3, p0}, Lvh2;->onFontRetrieved(Landroid/graphics/Typeface;)V
+    invoke-virtual {p3, p0}, Lyi2;->onFontRetrieved(Landroid/graphics/Typeface;)V
 
     .line 49
     .line 50

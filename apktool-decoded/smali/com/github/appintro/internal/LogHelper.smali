@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/internal/LogHelper;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -220,7 +220,7 @@
     const-string v0, "Log: "
 
     .line 28
-    invoke-static {v0, p0}, Lrw2;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, Lwx2;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -380,12 +380,12 @@
 
 
 # virtual methods
-.method public final makeLogTag(Lba1;)Ljava/lang/String;
+.method public final makeLogTag(Lza1;)Ljava/lang/String;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lba1;",
+            "Lza1;",
             ")",
             "Ljava/lang/String;"
         }
@@ -397,11 +397,11 @@
     .line 2
     .line 3
     .line 4
-    check-cast p1, Lnx;
+    check-cast p1, Lqx;
 
     .line 5
     .line 6
-    invoke-virtual {p1}, Lnx;->nvkl()Ljava/lang/String;
+    invoke-virtual {p1}, Lqx;->nvkl()Ljava/lang/String;
 
     .line 7
     .line 8
@@ -434,7 +434,7 @@
 
     .line 21
     .line 22
-    invoke-static {p1, p0}, Lrw2;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lwx2;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 23
     .line 24

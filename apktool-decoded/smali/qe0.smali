@@ -1,17 +1,6 @@
-.class public abstract Lqe0;
+.class public final Lqe0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# direct methods
-.method public static xwzp(Landroid/graphics/Outline;Landroid/graphics/Path;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/Outline;->setConvexPath(Landroid/graphics/Path;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+# interfaces
+.implements Lk81;

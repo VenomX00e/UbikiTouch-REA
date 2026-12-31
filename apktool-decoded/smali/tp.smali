@@ -1,27 +1,27 @@
 .class public final Ltp;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic rqym:Laq;
+.field public final synthetic cjea:I
 
-.field public final synthetic xwzp:I
+.field public final synthetic mpow:Lcom/google/android/material/progressindicator/xwzp;
 
 
 # direct methods
-.method public synthetic constructor <init>(Laq;I)V
+.method public synthetic constructor <init>(Lcom/google/android/material/progressindicator/xwzp;I)V
     .locals 0
 
     .line 1
-    iput p2, p0, Ltp;->xwzp:I
+    iput p2, p0, Ltp;->cjea:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Ltp;->rqym:Laq;
+    iput-object p1, p0, Ltp;->mpow:Lcom/google/android/material/progressindicator/xwzp;
 
     .line 4
     .line 5
@@ -35,169 +35,167 @@
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+.method public final run()V
+    .locals 4
 
     .line 1
-    iget v0, p0, Ltp;->xwzp:I
+    iget v0, p0, Ltp;->cjea:I
 
     .line 2
     .line 3
-    iget-object p0, p0, Ltp;->rqym:Laq;
+    const/4 v1, 0x0
 
     .line 4
+    iget-object p0, p0, Ltp;->mpow:Lcom/google/android/material/progressindicator/xwzp;
+
     .line 5
+    .line 6
     packed-switch v0, :pswitch_data_0
 
-    .line 6
     .line 7
     .line 8
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 9
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/xwzp;->getCurrentDrawable()Landroid/graphics/drawable/Drawable;
+
     .line 10
     .line 11
-    move-result-object p1
-
     .line 12
-    check-cast p1, Ljava/lang/Integer;
+    move-result-object v0
 
     .line 13
+    check-cast v0, Lmf0;
+
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
     .line 15
+    const/4 v2, 0x1
+
     .line 16
+    invoke-virtual {v0, v1, v1, v2}, Lmf0;->tfhs(ZZZ)Z
+
     .line 17
-    move-result p1
-
     .line 18
-    iget-object p0, p0, Laq;->b:Lzp;
-
     .line 19
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/xwzp;->getProgressDrawable()Lxa0;
+
     .line 20
-    int-to-float p1, p1
-
     .line 21
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
-
     .line 22
-    .line 23
-    .line 24
-    return-void
+    move-result-object v0
 
+    .line 23
+    if-eqz v0, :cond_0
+
+    .line 24
     .line 25
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/xwzp;->getProgressDrawable()Lxa0;
 
     .line 26
     .line 27
     .line 28
-    move-result-object p1
+    move-result-object v0
 
     .line 29
-    check-cast p1, Ljava/lang/Integer;
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->isVisible()Z
 
     .line 30
     .line 31
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
     .line 32
-    .line 33
-    .line 34
-    move-result p1
+    move-result v0
 
+    .line 33
+    if-nez v0, :cond_2
+
+    .line 34
     .line 35
-    iget-object p0, p0, Laq;->b:Lzp;
+    :cond_0
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/xwzp;->getIndeterminateDrawable()Lv51;
 
     .line 36
     .line 37
-    int-to-float p1, p1
-
     .line 38
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
+    move-result-object v0
 
     .line 39
+    if-eqz v0, :cond_1
+
     .line 40
     .line 41
-    return-void
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/xwzp;->getIndeterminateDrawable()Lv51;
 
     .line 42
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 43
     .line 44
+    move-result-object v0
+
     .line 45
-    move-result-object p1
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->isVisible()Z
 
     .line 46
-    check-cast p1, Ljava/lang/Float;
-
     .line 47
     .line 48
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    move-result v0
 
     .line 49
+    if-nez v0, :cond_2
+
     .line 50
     .line 51
-    move-result p1
+    :cond_1
+    const/4 v0, 0x4
 
     .line 52
-    iget-object p0, p0, Laq;->b:Lzp;
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
     .line 53
     .line 54
-    invoke-virtual {p0, p1}, Landroid/view/View;->setScaleX(F)V
-
     .line 55
+    :cond_2
+    const-wide/16 v0, -0x1
+
     .line 56
     .line 57
-    invoke-virtual {p0, p1}, Landroid/view/View;->setScaleY(F)V
+    iput-wide v0, p0, Lcom/google/android/material/progressindicator/xwzp;->d:J
 
     .line 58
     .line 59
-    .line 60
     return-void
+
+    .line 60
+    :pswitch_0
+    iget v0, p0, Lcom/google/android/material/progressindicator/xwzp;->c:I
 
     .line 61
-    :pswitch_2
-    iget-object p0, p0, Laq;->b:Lzp;
-
     .line 62
-    .line 63
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    if-lez v0, :cond_3
 
+    .line 63
     .line 64
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
     .line 65
     .line 66
-    move-result-object p1
-
     .line 67
-    check-cast p1, Ljava/lang/Float;
+    move-result-wide v2
 
     .line 68
-    .line 69
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    iput-wide v2, p0, Lcom/google/android/material/progressindicator/xwzp;->d:J
 
+    .line 69
     .line 70
+    :cond_3
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 71
     .line 72
-    move-result p1
-
     .line 73
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 74
-    .line 75
-    .line 76
     return-void
 
-    .line 77
+    .line 74
+    nop
+
+    .line 75
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

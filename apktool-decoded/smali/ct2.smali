@@ -1,122 +1,90 @@
-.class public final Lct2;
-.super Landroid/view/ViewOutlineProvider;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final synthetic rqym:Lcom/google/android/material/imageview/ShapeableImageView;
-
-.field public final xwzp:Landroid/graphics/Rect;
-
-
-# direct methods
-.method public constructor <init>(Lcom/google/android/material/imageview/ShapeableImageView;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lct2;->rqym:Lcom/google/android/material/imageview/ShapeableImageView;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Landroid/view/ViewOutlineProvider;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance p1, Landroid/graphics/Rect;
-
-    .line 7
-    .line 8
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
-
-    .line 9
-    .line 10
-    .line 11
-    iput-object p1, p0, Lct2;->xwzp:Landroid/graphics/Rect;
-
-    .line 12
-    .line 13
-    return-void
-.end method
+.class public final enum Lct2;
+.super Lit2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
-    .locals 2
+.method public final xwzp(Landroid/content/Context;)Lxx0;
+    .locals 4
 
     .line 1
-    iget-object p1, p0, Lct2;->rqym:Lcom/google/android/material/imageview/ShapeableImageView;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 2
     .line 3
-    iget-object v0, p1, Lcom/google/android/material/imageview/ShapeableImageView;->j:Lns2;
-
     .line 4
+    move-result-object v0
+
     .line 5
-    if-nez v0, :cond_0
+    invoke-virtual {p0, p1}, Lit2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
 
     .line 6
     .line 7
-    return-void
-
     .line 8
-    :cond_0
-    iget-object v0, p1, Lcom/google/android/material/imageview/ShapeableImageView;->i:Lpl1;
+    move-result-object p1
 
     .line 9
+    new-instance v1, Landroid/os/Bundle;
+
     .line 10
-    if-nez v0, :cond_1
-
     .line 11
-    .line 12
-    new-instance v0, Lpl1;
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
+    .line 12
     .line 13
     .line 14
-    iget-object v1, p1, Lcom/google/android/material/imageview/ShapeableImageView;->j:Lns2;
+    const-string v2, "PREFERENCES_RES_ID"
 
     .line 15
     .line 16
-    invoke-direct {v0, v1}, Lpl1;-><init>(Lns2;)V
+    iget v3, p0, Lit2;->cjea:I
 
     .line 17
     .line 18
-    .line 19
-    iput-object v0, p1, Lcom/google/android/material/imageview/ShapeableImageView;->i:Lpl1;
+    invoke-virtual {v1, v2, v3}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
 
+    .line 19
     .line 20
     .line 21
-    :cond_1
-    iget-object v0, p1, Lcom/google/android/material/imageview/ShapeableImageView;->c:Landroid/graphics/RectF;
+    const-string v2, "PREFERENCES_ROOT_KEY"
 
     .line 22
     .line 23
-    iget-object p0, p0, Lct2;->xwzp:Landroid/graphics/Rect;
+    iget-object p0, p0, Lit2;->a:Ljava/lang/String;
 
     .line 24
     .line 25
-    invoke-virtual {v0, p0}, Landroid/graphics/RectF;->round(Landroid/graphics/Rect;)V
+    invoke-virtual {v1, v2, p0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
-    iget-object v0, p1, Lcom/google/android/material/imageview/ShapeableImageView;->i:Lpl1;
+    const-string p0, "PREFERENCES_NAME"
 
     .line 29
     .line 30
-    invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+    invoke-virtual {v1, p0, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 31
     .line 32
     .line 33
-    iget-object p0, p1, Lcom/google/android/material/imageview/ShapeableImageView;->i:Lpl1;
+    new-instance p0, Ltt0;
 
     .line 34
     .line 35
-    invoke-virtual {p0, p2}, Lpl1;->getOutline(Landroid/graphics/Outline;)V
+    invoke-direct {p0}, Ltt0;-><init>()V
 
     .line 36
     .line 37
     .line 38
-    return-void
+    iput-object p1, p0, Lxx0;->l:Ljava/lang/String;
+
+    .line 39
+    .line 40
+    invoke-virtual {p0, v1}, Landroidx/fragment/app/e;->setArguments(Landroid/os/Bundle;)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-object p0
 .end method

@@ -1,69 +1,33 @@
 .class public final Lmr0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lmr0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public cjea:Ljava/lang/String;
+.field public final synthetic cjea:I
 
-.field public mpow:I
+.field public final synthetic mpow:Lnr0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Le4;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x12
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Le4;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lmr0;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;I)V
+.method public synthetic constructor <init>(Lnr0;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lmr0;->cjea:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lmr0;->mpow:Lnr0;
+
     .line 4
-    iput-object p1, p0, Lmr0;->cjea:Ljava/lang/String;
-
     .line 5
-    .line 6
-    iput p2, p0, Lmr0;->mpow:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
     return-void
@@ -71,37 +35,138 @@
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
+.method public final onClick(Landroid/view/View;)V
+    .locals 3
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget-object p2, p0, Lmr0;->cjea:Ljava/lang/String;
+    iget p1, p0, Lmr0;->cjea:I
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    iget-object p0, p0, Lmr0;->mpow:Lnr0;
 
     .line 4
     .line 5
-    .line 6
-    iget p0, p0, Lmr0;->mpow:I
+    packed-switch p1, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
 
     .line 9
     .line 10
     .line 11
+    move-result-object p0
+
+    .line 12
+    check-cast p0, Leu/toneiv/ubktouch/ui/adb/ActivityAdb;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/adb/ActivityAdb;->a()V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
+
+    .line 18
+    :pswitch_0
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    const-class v0, Landroid/content/ClipboardManager;
+
+    .line 23
+    .line 24
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    check-cast p1, Landroid/content/ClipboardManager;
+
+    .line 29
+    .line 30
+    const-string v0, "https://ubikitouch.toneiv.eu/adb"
+
+    .line 31
+    .line 32
+    const-string v1, "url"
+
+    .line 33
+    .line 34
+    invoke-static {v1, v0}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    sget-boolean v2, Leu/toneiv/preference/UbikiTouchUtil;->FLAVOR_CURSOR:Z
+
+    .line 39
+    .line 40
+    if-eqz v2, :cond_0
+
+    .line 41
+    .line 42
+    const-string v0, "https://autocursor.toneiv.eu/adb"
+
+    .line 43
+    .line 44
+    invoke-static {v1, v0}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v0
+
+    .line 48
+    :cond_0
+    invoke-virtual {p1, v0}, Landroid/content/ClipboardManager;->setPrimaryClip(Landroid/content/ClipData;)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p0
+
+    .line 55
+    sget p1, Lqc2;->the_address_has_been_copied_to_the_clipboard:I
+
+    .line 56
+    .line 57
+    const/4 v0, 0x0
+
+    .line 58
+    invoke-static {p0, p1, v0}, Ltk1;->W(Landroid/content/Context;II)V
+
+    .line 59
+    .line 60
+    .line 61
+    return-void
+
+    .line 62
+    nop
+
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

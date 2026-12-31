@@ -1,10 +1,10 @@
 .class public final Lkotlin/collections/MapAccessorsKt;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method private static final getValue(Ljava/util/Map;Ljava/lang/Object;Lha1;)Ljava/lang/Object;
+.method private static final getValue(Ljava/util/Map;Ljava/lang/Object;Lfb1;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -16,7 +16,7 @@
             "Ljava/lang/String;",
             "+TV;>;",
             "Ljava/lang/Object;",
-            "Lha1;",
+            "Lfb1;",
             ")TV1;"
         }
     .end annotation
@@ -32,11 +32,11 @@
     .line 5
     .line 6
     .line 7
-    check-cast p2, Lfu;
+    check-cast p2, Liu;
 
     .line 8
     .line 9
-    iget-object p1, p2, Lfu;->b:Ljava/lang/String;
+    iget-object p1, p2, Liu;->b:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -51,7 +51,7 @@
     return-object p0
 .end method
 
-.method private static final getVar(Ljava/util/Map;Ljava/lang/Object;Lha1;)Ljava/lang/Object;
+.method private static final getVar(Ljava/util/Map;Ljava/lang/Object;Lfb1;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -63,7 +63,7 @@
             "Ljava/lang/String;",
             "+TV;>;",
             "Ljava/lang/Object;",
-            "Lha1;",
+            "Lfb1;",
             ")TV1;"
         }
     .end annotation
@@ -79,11 +79,11 @@
     .line 5
     .line 6
     .line 7
-    check-cast p2, Lfu;
+    check-cast p2, Liu;
 
     .line 8
     .line 9
-    iget-object p1, p2, Lfu;->b:Ljava/lang/String;
+    iget-object p1, p2, Liu;->b:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -98,7 +98,7 @@
     return-object p0
 .end method
 
-.method private static final setValue(Ljava/util/Map;Ljava/lang/Object;Lha1;Ljava/lang/Object;)V
+.method private static final setValue(Ljava/util/Map;Ljava/lang/Object;Lfb1;Ljava/lang/Object;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -110,7 +110,7 @@
             "Ljava/lang/String;",
             "-TV;>;",
             "Ljava/lang/Object;",
-            "Lha1;",
+            "Lfb1;",
             "TV;)V"
         }
     .end annotation
@@ -126,11 +126,11 @@
     .line 5
     .line 6
     .line 7
-    check-cast p2, Lfu;
+    check-cast p2, Liu;
 
     .line 8
     .line 9
-    iget-object p1, p2, Lfu;->b:Ljava/lang/String;
+    iget-object p1, p2, Liu;->b:Ljava/lang/String;
 
     .line 10
     .line 11

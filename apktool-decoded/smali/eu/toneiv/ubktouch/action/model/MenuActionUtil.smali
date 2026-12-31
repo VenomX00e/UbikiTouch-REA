@@ -1,12 +1,14 @@
 .class public final Leu/toneiv/ubktouch/action/model/MenuActionUtil;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
 .field public static final APPLICATION_INFO_PREFIX:Ljava/lang/String; = "APP_INFO_"
 
 .field public static final BROADCAST_INFO_PREFIX:Ljava/lang/String; = "BROADCAST_INFO_"
+
+.field public static final PROFILE_APPLICATION_INFO_PREFIX:Ljava/lang/String; = "PROFILE_APP_INFO_"
 
 .field public static final ROOT_COMMAND_INFO_PREFIX:Ljava/lang/String; = "ROOT_CMD_INFO_"
 
@@ -38,7 +40,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lqk;->H(Leu/toneiv/ubktouch/action/model/MenuAction;I)Z
+    invoke-static {p1, v0}, Ltk;->F(Leu/toneiv/ubktouch/action/model/MenuAction;I)Z
 
     .line 4
     .line 5
@@ -53,11 +55,11 @@
 
     .line 9
     .line 10
-    sget p1, Lub2;->feature_not_available_for_your_android_version:I
+    sget p1, Lqc2;->feature_not_available_for_your_android_version:I
 
     .line 11
     .line 12
-    invoke-static {p0, p1, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p0, p1, v0}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 13
     .line 14
@@ -161,7 +163,7 @@
 
     .line 12
     :cond_0
-    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionApp;
+    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionProfileApp;
 
     .line 13
     .line 14
@@ -169,45 +171,48 @@
 
     .line 15
     .line 16
-    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionApp;
+    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionProfileApp;
 
     .line 17
     .line 18
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-static {p0}, Lq82;->xwzp(Leu/toneiv/ubktouch/action/model/MenuActionProfileApp;)Ljava/lang/String;
 
     .line 19
     .line 20
-    const-string v1, "APP_INFO_"
-
     .line 21
+    move-result-object p0
+
     .line 22
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return-object p0
 
     .line 23
+    :cond_1
+    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionApp;
+
     .line 24
     .line 25
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->getComponentName()Landroid/content/ComponentName;
+    if-eqz v0, :cond_2
 
     .line 26
     .line 27
-    .line 28
-    move-result-object p0
+    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
+    .line 28
     .line 29
-    invoke-virtual {p0}, Landroid/content/ComponentName;->flattenToString()Ljava/lang/String;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 30
     .line 31
-    .line 32
-    move-result-object p0
+    const-string v1, "APP_INFO_"
 
+    .line 32
     .line 33
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 34
     .line 35
     .line 36
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->getComponentName()Landroid/content/ComponentName;
 
     .line 37
     .line 38
@@ -215,187 +220,208 @@
     move-result-object p0
 
     .line 40
-    return-object p0
+    invoke-virtual {p0}, Landroid/content/ComponentName;->flattenToString()Ljava/lang/String;
 
     .line 41
-    :cond_1
-    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
-
     .line 42
     .line 43
-    if-eqz v0, :cond_2
+    move-result-object p0
 
     .line 44
-    .line 45
-    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 45
     .line 46
     .line 47
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 48
     .line 49
-    const-string v1, "SHORTCUT_INFO_"
-
     .line 50
+    move-result-object p0
+
     .line 51
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return-object p0
 
     .line 52
+    :cond_2
+    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
+
     .line 53
     .line 54
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->getLaunchIntent()Landroid/content/Intent;
+    if-eqz v0, :cond_3
 
     .line 55
     .line 56
-    .line 57
-    move-result-object p0
+    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
 
+    .line 57
     .line 58
-    const/4 v1, 0x0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 59
-    invoke-virtual {p0, v1}, Landroid/content/Intent;->toUri(I)Ljava/lang/String;
-
     .line 60
+    const-string v1, "SHORTCUT_INFO_"
+
     .line 61
     .line 62
-    move-result-object p0
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 63
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 64
     .line 65
-    .line 66
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->getLaunchIntent()Landroid/content/Intent;
 
+    .line 66
     .line 67
     .line 68
-    .line 69
     move-result-object p0
 
+    .line 69
+    const/4 v1, 0x0
+
     .line 70
-    return-object p0
+    invoke-virtual {p0, v1}, Landroid/content/Intent;->toUri(I)Ljava/lang/String;
 
     .line 71
-    :cond_2
-    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
-
     .line 72
     .line 73
-    if-eqz v0, :cond_3
+    move-result-object p0
 
     .line 74
-    .line 75
-    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 75
     .line 76
     .line 77
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 78
     .line 79
-    const-string v1, "BROADCAST_INFO_"
-
     .line 80
+    move-result-object p0
+
     .line 81
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return-object p0
 
     .line 82
+    :cond_3
+    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
+
     .line 83
     .line 84
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;->getId()Ljava/lang/String;
+    if-eqz v0, :cond_4
 
     .line 85
     .line 86
-    .line 87
-    move-result-object p0
+    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
 
+    .line 87
     .line 88
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 89
     .line 90
-    .line 91
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v1, "BROADCAST_INFO_"
 
+    .line 91
     .line 92
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 93
     .line 94
-    move-result-object p0
-
     .line 95
-    return-object p0
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;->getId()Ljava/lang/String;
 
     .line 96
-    :cond_3
-    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionCommand;
-
     .line 97
     .line 98
-    if-eqz v0, :cond_4
+    move-result-object p0
 
     .line 99
-    .line 100
-    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionCommand;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 100
     .line 101
     .line 102
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 103
     .line 104
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
     .line 105
+    move-result-object p0
+
     .line 106
+    return-object p0
+
     .line 107
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getKind()Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+    :cond_4
+    instance-of v0, p0, Leu/toneiv/ubktouch/action/model/MenuActionCommand;
 
     .line 108
     .line 109
-    .line 110
-    move-result-object v1
+    if-eqz v0, :cond_5
 
+    .line 110
     .line 111
-    iget-object v1, v1, Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;->flattenPrefix:Ljava/lang/String;
+    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionCommand;
 
     .line 112
     .line 113
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 114
     .line 115
-    .line 116
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getId()Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
+    .line 116
     .line 117
     .line 118
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getKind()Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+
     .line 119
-    move-result-object p0
-
     .line 120
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 121
-    .line 122
-    .line 123
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v1
 
+    .line 122
+    iget-object v1, v1, Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;->flattenPrefix:Ljava/lang/String;
+
+    .line 123
     .line 124
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 125
     .line 126
-    move-result-object p0
-
     .line 127
-    return-object p0
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getId()Ljava/lang/String;
 
     .line 128
-    :cond_4
+    .line 129
+    .line 130
+    move-result-object p0
+
+    .line 131
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 132
+    .line 133
+    .line 134
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 135
+    .line 136
+    .line 137
+    move-result-object p0
+
+    .line 138
+    return-object p0
+
+    .line 139
+    :cond_5
     const/4 p0, 0x0
 
-    .line 129
+    .line 140
     return-object p0
 .end method
 
@@ -422,7 +448,22 @@
     return-object p0
 .end method
 
-.method private static synthetic lambda$unflattenMenuActionCompletable$0(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;)Leu/toneiv/ubktouch/action/model/MenuAction;
+.method private static synthetic lambda$unflattenMenuActionCompletable$0(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuAction;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lq82;->xwzp:Landroid/os/Handler;
+
+    .line 2
+    .line 3
+    sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+
+    .line 4
+    .line 5
+    return-object p0
+.end method
+
+.method private static synthetic lambda$unflattenMenuActionCompletable$1(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;)Leu/toneiv/ubktouch/action/model/MenuAction;
     .locals 2
 
     .line 1
@@ -442,7 +483,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0}, Lqk;->d(I)I
+    invoke-static {v0}, Ltk;->c(I)I
 
     .line 9
     .line 10
@@ -453,7 +494,7 @@
     const/4 v1, 0x1
 
     .line 13
-    invoke-static {p0, p1, v0, v1}, Ld01;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
+    invoke-static {p0, p1, v0, v1}, Lc11;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
     .line 14
     .line 15
@@ -469,7 +510,7 @@
     return-object p0
 .end method
 
-.method private static synthetic lambda$unflattenMenuActionCompletable$1(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;)Leu/toneiv/ubktouch/action/model/MenuAction;
+.method private static synthetic lambda$unflattenMenuActionCompletable$2(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;)Leu/toneiv/ubktouch/action/model/MenuAction;
     .locals 0
 
     .line 1
@@ -488,11 +529,26 @@
     return-object p0
 .end method
 
-.method public static synthetic rqym(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;)Leu/toneiv/ubktouch/action/model/MenuAction;
+.method public static synthetic nvkl(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuAction;
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->lambda$unflattenMenuActionCompletable$0(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;)Leu/toneiv/ubktouch/action/model/MenuAction;
+    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->lambda$unflattenMenuActionCompletable$0(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuAction;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic rqym(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;)Leu/toneiv/ubktouch/action/model/MenuAction;
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->lambda$unflattenMenuActionCompletable$2(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;)Leu/toneiv/ubktouch/action/model/MenuAction;
 
     .line 2
     .line 3
@@ -519,7 +575,7 @@
 
     .line 6
     :cond_0
-    const-string v0, "APP_INFO_"
+    const-string v0, "PROFILE_APP_INFO_"
 
     .line 7
     .line 8
@@ -528,198 +584,197 @@
     .line 9
     .line 10
     .line 11
-    move-result v1
+    move-result v0
 
     .line 12
-    const-string v2, ""
+    if-eqz v0, :cond_1
 
     .line 13
     .line 14
-    if-eqz v1, :cond_3
+    sget-object p0, Lq82;->xwzp:Landroid/os/Handler;
 
     .line 15
     .line 16
-    invoke-virtual {p1, v0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+    sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 17
     .line 18
+    return-object p0
+
     .line 19
-    move-result-object p1
+    :cond_1
+    const-string v0, "APP_INFO_"
 
     .line 20
-    invoke-static {p1}, Landroid/content/ComponentName;->unflattenFromString(Ljava/lang/String;)Landroid/content/ComponentName;
-
     .line 21
+    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
     .line 22
     .line 23
-    move-result-object p1
-
     .line 24
-    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;->getFromCache(Landroid/content/ComponentName;)Leu/toneiv/ubktouch/action/model/MenuActionApp;
+    move-result v1
 
     .line 25
+    const-string v2, ""
+
     .line 26
     .line 27
-    move-result-object v0
+    if-eqz v1, :cond_4
 
     .line 28
-    if-nez v0, :cond_1
-
     .line 29
-    .line 30
-    invoke-virtual {p1}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
+    invoke-virtual {p1, v0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
+    .line 30
     .line 31
     .line 32
-    .line 33
     move-result-object p1
+
+    .line 33
+    invoke-static {p1}, Landroid/content/ComponentName;->unflattenFromString(Ljava/lang/String;)Landroid/content/ComponentName;
 
     .line 34
-    invoke-static {p0, p1}, Lqk;->k(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/model/CustomApplicationInfo;
-
     .line 35
     .line 36
-    .line 37
     move-result-object p1
 
-    .line 38
-    if-eqz p1, :cond_1
+    .line 37
+    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;->getFromCache(Landroid/content/ComponentName;)Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
+    .line 38
     .line 39
     .line 40
-    const/16 v0, 0x80
-
-    .line 41
-    .line 42
-    invoke-static {v0}, Lqk;->d(I)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v0
-
-    .line 46
-    invoke-static {p0, p1, v0, p2}, Ld01;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
-
-    .line 47
-    .line 48
-    .line 49
     move-result-object v0
 
+    .line 41
+    if-nez v0, :cond_2
+
+    .line 42
+    .line 43
+    invoke-virtual {p1}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p1
+
+    .line 47
+    invoke-static {p0, p1}, Ltk;->j(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/model/CustomApplicationInfo;
+
+    .line 48
+    .line 49
     .line 50
-    invoke-static {v0}, Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;->addToCache(Leu/toneiv/ubktouch/action/model/MenuActionApp;)V
+    move-result-object p1
 
     .line 51
+    if-eqz p1, :cond_2
+
     .line 52
     .line 53
-    :cond_1
-    if-nez v0, :cond_2
+    const/16 v0, 0x80
 
     .line 54
     .line 55
-    sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-static {v0}, Ltk;->c(I)I
 
     .line 56
     .line 57
-    return-object p0
-
     .line 58
-    :cond_2
-    return-object v0
+    move-result v0
 
     .line 59
-    :cond_3
-    const-string p2, "SHORTCUT_INFO_"
+    invoke-static {p0, p1, v0, p2}, Lc11;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
     .line 60
     .line 61
-    invoke-virtual {p1, p2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
     .line 62
+    move-result-object v0
+
     .line 63
+    invoke-static {v0}, Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;->addToCache(Leu/toneiv/ubktouch/action/model/MenuActionApp;)V
+
     .line 64
-    move-result v0
-
     .line 65
-    if-eqz v0, :cond_5
-
     .line 66
+    :cond_2
+    if-nez v0, :cond_3
+
     .line 67
-    invoke-virtual {p1, p2, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
-
     .line 68
-    .line 69
-    .line 70
-    move-result-object p1
-
-    .line 71
-    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut$ShortcutsCache;->getFromCache(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object p0
-
-    .line 75
-    if-nez p0, :cond_4
-
-    .line 76
-    .line 77
     sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
-    .line 78
-    .line 79
-    :cond_4
+    .line 69
+    .line 70
     return-object p0
 
+    .line 71
+    :cond_3
+    return-object v0
+
+    .line 72
+    :cond_4
+    const-string p2, "SHORTCUT_INFO_"
+
+    .line 73
+    .line 74
+    invoke-virtual {p1, p2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 75
+    .line 76
+    .line 77
+    move-result v0
+
+    .line 78
+    if-eqz v0, :cond_6
+
+    .line 79
     .line 80
-    :cond_5
-    const-string p0, "BROADCAST_INFO_"
+    invoke-virtual {p1, p2, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     .line 81
     .line 82
-    invoke-virtual {p1, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
     .line 83
+    move-result-object p1
+
     .line 84
+    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut$ShortcutsCache;->getFromCache(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
+
     .line 85
-    move-result p2
-
     .line 86
-    if-eqz p2, :cond_7
-
     .line 87
+    move-result-object p0
+
     .line 88
-    invoke-virtual {p1, p0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+    if-nez p0, :cond_5
 
     .line 89
     .line 90
-    .line 91
-    move-result-object p0
-
-    .line 92
-    invoke-static {p0}, Lra3;->z(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
-
-    .line 93
-    .line 94
-    .line 95
-    move-result-object p0
-
-    .line 96
-    if-nez p0, :cond_6
-
-    .line 97
-    .line 98
     sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
-    .line 99
-    .line 100
-    :cond_6
+    .line 91
+    .line 92
+    :cond_5
     return-object p0
 
+    .line 93
+    :cond_6
+    const-string p0, "BROADCAST_INFO_"
+
+    .line 94
+    .line 95
+    invoke-virtual {p1, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 96
+    .line 97
+    .line 98
+    move-result p2
+
+    .line 99
+    if-eqz p2, :cond_8
+
+    .line 100
     .line 101
-    :cond_7
-    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->commandKindOf(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+    invoke-virtual {p1, p0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     .line 102
     .line 103
@@ -727,41 +782,70 @@
     move-result-object p0
 
     .line 105
-    if-eqz p0, :cond_8
+    invoke-static {p0}, Lub3;->z(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
 
     .line 106
     .line 107
-    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->unflattenMenuActionCommand(Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuAction;
-
     .line 108
-    .line 109
-    .line 110
     move-result-object p0
 
+    .line 109
+    if-nez p0, :cond_7
+
+    .line 110
     .line 111
-    return-object p0
+    sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 112
+    .line 113
+    :cond_7
+    return-object p0
+
+    .line 114
     :cond_8
+    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->commandKindOf(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+
+    .line 115
+    .line 116
+    .line 117
+    move-result-object p0
+
+    .line 118
+    if-eqz p0, :cond_9
+
+    .line 119
+    .line 120
+    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->unflattenMenuActionCommand(Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuAction;
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-object p0
+
+    .line 124
+    return-object p0
+
+    .line 125
+    :cond_9
     :try_start_0
     invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionNative;->valueOf(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
-    .line 113
-    .line 114
-    .line 115
+    .line 126
+    .line 127
+    .line 128
     move-result-object p0
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 116
+    .line 129
     return-object p0
 
-    .line 117
+    .line 130
     :catch_0
     sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
-    .line 118
-    .line 119
+    .line 131
+    .line 132
     return-object p0
 .end method
 
@@ -789,7 +873,7 @@
     move-result-object p1
 
     .line 11
-    invoke-static {p0, p1}, Llm1;->nvkl(Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionCommand;
+    invoke-static {p0, p1}, Lln1;->nvkl(Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionCommand;
 
     .line 12
     .line 13
@@ -847,7 +931,7 @@
 
     .line 10
     :cond_0
-    const-string v0, "APP_INFO_"
+    const-string v0, "PROFILE_APP_INFO_"
 
     .line 11
     .line 12
@@ -856,232 +940,231 @@
     .line 13
     .line 14
     .line 15
-    move-result v1
+    move-result v0
 
     .line 16
-    const-string v2, ""
+    if-eqz v0, :cond_1
 
     .line 17
     .line 18
-    if-eqz v1, :cond_2
+    new-instance v0, Lok;
 
     .line 19
     .line 20
-    invoke-virtual {p1, v0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+    const/4 v1, 0x3
 
     .line 21
+    invoke-direct {v0, v1, p0, p1}, Lok;-><init>(ILandroid/content/Context;Ljava/lang/String;)V
+
     .line 22
     .line 23
-    move-result-object p1
-
     .line 24
-    invoke-static {p1}, Landroid/content/ComponentName;->unflattenFromString(Ljava/lang/String;)Landroid/content/ComponentName;
+    sget-object p0, Lq2;->rqym:Ljava/util/concurrent/ExecutorService;
 
     .line 25
     .line 26
+    invoke-static {v0, p0}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
+
     .line 27
-    move-result-object p1
-
     .line 28
-    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;->getFromCache(Landroid/content/ComponentName;)Leu/toneiv/ubktouch/action/model/MenuActionApp;
-
     .line 29
-    .line 30
-    .line 31
-    move-result-object v0
-
-    .line 32
-    if-eqz v0, :cond_1
-
-    .line 33
-    .line 34
-    invoke-static {v0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
-
-    .line 35
-    .line 36
-    .line 37
     move-result-object p0
 
-    .line 38
+    .line 30
     return-object p0
 
-    .line 39
+    .line 31
     :cond_1
-    invoke-virtual {p1}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
+    const-string v0, "APP_INFO_"
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v1
+
+    .line 37
+    const-string v2, ""
+
+    .line 38
+    .line 39
+    if-eqz v1, :cond_3
 
     .line 40
     .line 41
+    invoke-virtual {p1, v0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
     .line 42
+    .line 43
+    .line 44
     move-result-object p1
 
-    .line 43
-    new-instance v0, Lmk;
-
-    .line 44
     .line 45
-    const/4 v1, 0x1
+    invoke-static {p1}, Landroid/content/ComponentName;->unflattenFromString(Ljava/lang/String;)Landroid/content/ComponentName;
 
     .line 46
-    invoke-direct {v0, v1, p0, p1}, Lmk;-><init>(ILandroid/content/Context;Ljava/lang/String;)V
-
     .line 47
     .line 48
+    move-result-object p1
+
     .line 49
-    sget-object p1, Lo2;->rqym:Ljava/util/concurrent/ExecutorService;
+    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;->getFromCache(Landroid/content/ComponentName;)Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
     .line 50
     .line 51
-    invoke-static {v0, p1}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
-
     .line 52
-    .line 53
-    .line 54
-    move-result-object p1
+    move-result-object v0
 
+    .line 53
+    if-eqz v0, :cond_2
+
+    .line 54
     .line 55
-    new-instance v0, Ls81;
+    invoke-static {v0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
 
     .line 56
     .line 57
-    invoke-direct {v0, v1, p0}, Ls81;-><init>(ILjava/lang/Object;)V
-
     .line 58
+    move-result-object p0
+
     .line 59
+    return-object p0
+
     .line 60
-    invoke-virtual {p1, v0}, Ljava/util/concurrent/CompletableFuture;->thenApply(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
+    :cond_2
+    invoke-virtual {p1}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
 
     .line 61
     .line 62
     .line 63
-    move-result-object p0
+    move-result-object p1
 
     .line 64
-    return-object p0
+    new-instance v0, Lok;
 
     .line 65
-    :cond_2
-    const-string v0, "SHORTCUT_INFO_"
-
     .line 66
+    const/4 v1, 0x0
+
     .line 67
-    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    invoke-direct {v0, v1, p0, p1}, Lok;-><init>(ILandroid/content/Context;Ljava/lang/String;)V
 
     .line 68
     .line 69
     .line 70
-    move-result v1
+    sget-object p1, Lq2;->rqym:Ljava/util/concurrent/ExecutorService;
 
     .line 71
-    if-eqz v1, :cond_3
-
     .line 72
-    .line 73
-    invoke-virtual {p1, v0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+    invoke-static {v0, p1}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
 
+    .line 73
     .line 74
     .line 75
-    .line 76
     move-result-object p1
 
+    .line 76
+    new-instance v0, Lg70;
+
     .line 77
-    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut$ShortcutsCache;->getFromCacheCompletable(Landroid/content/Context;Ljava/lang/String;)Ljava/util/concurrent/CompletableFuture;
-
     .line 78
+    const/4 v1, 0x2
+
     .line 79
+    invoke-direct {v0, v1, p0}, Lg70;-><init>(ILjava/lang/Object;)V
+
     .line 80
-    move-result-object p0
-
     .line 81
-    new-instance p1, Lea;
-
     .line 82
-    .line 83
-    const/16 v0, 0xa
+    invoke-virtual {p1, v0}, Ljava/util/concurrent/CompletableFuture;->thenApply(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
 
+    .line 83
     .line 84
     .line 85
-    invoke-direct {p1, v0}, Lea;-><init>(I)V
-
-    .line 86
-    .line 87
-    .line 88
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/CompletableFuture;->thenApply(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
-
-    .line 89
-    .line 90
-    .line 91
     move-result-object p0
 
-    .line 92
+    .line 86
     return-object p0
 
-    .line 93
+    .line 87
     :cond_3
-    const-string p0, "BROADCAST_INFO_"
+    const-string v0, "SHORTCUT_INFO_"
+
+    .line 88
+    .line 89
+    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v1
+
+    .line 93
+    if-eqz v1, :cond_4
 
     .line 94
     .line 95
-    invoke-virtual {p1, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    invoke-virtual {p1, v0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     .line 96
     .line 97
     .line 98
-    move-result v0
+    move-result-object p1
 
     .line 99
-    if-eqz v0, :cond_5
+    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut$ShortcutsCache;->getFromCacheCompletable(Landroid/content/Context;Ljava/lang/String;)Ljava/util/concurrent/CompletableFuture;
 
     .line 100
     .line 101
-    invoke-virtual {p1, p0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
-
     .line 102
-    .line 103
-    .line 104
     move-result-object p0
 
+    .line 103
+    new-instance p1, Lga;
+
+    .line 104
     .line 105
-    invoke-static {p0}, Lra3;->z(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
+    const/16 v0, 0xc
 
     .line 106
     .line 107
+    invoke-direct {p1, v0}, Lga;-><init>(I)V
+
     .line 108
-    move-result-object p0
-
     .line 109
-    if-nez p0, :cond_4
-
     .line 110
-    .line 111
-    sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/CompletableFuture;->thenApply(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
 
+    .line 111
     .line 112
     .line 113
-    invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+    move-result-object p0
 
     .line 114
-    .line 115
-    .line 116
-    move-result-object p0
-
-    .line 117
     return-object p0
+
+    .line 115
+    :cond_4
+    const-string p0, "BROADCAST_INFO_"
+
+    .line 116
+    .line 117
+    invoke-virtual {p1, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 118
-    :cond_4
-    invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
-
     .line 119
     .line 120
+    move-result v0
+
     .line 121
-    move-result-object p0
+    if-eqz v0, :cond_6
 
     .line 122
-    return-object p0
-
     .line 123
-    :cond_5
-    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->commandKindOf(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+    invoke-virtual {p1, p0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     .line 124
     .line 125
@@ -1089,73 +1172,121 @@
     move-result-object p0
 
     .line 127
-    if-eqz p0, :cond_6
+    invoke-static {p0}, Lub3;->z(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionBroadcast;
 
     .line 128
     .line 129
-    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->unflattenMenuActionCommand(Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuAction;
-
     .line 130
-    .line 131
-    .line 132
     move-result-object p0
 
+    .line 131
+    if-nez p0, :cond_5
+
+    .line 132
     .line 133
-    invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+    sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
     .line 134
     .line 135
+    invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+
     .line 136
+    .line 137
+    .line 138
     move-result-object p0
 
-    .line 137
+    .line 139
     return-object p0
 
-    .line 138
+    .line 140
+    :cond_5
+    invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+
+    .line 141
+    .line 142
+    .line 143
+    move-result-object p0
+
+    .line 144
+    return-object p0
+
+    .line 145
     :cond_6
+    invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->commandKindOf(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object p0
+
+    .line 149
+    if-eqz p0, :cond_7
+
+    .line 150
+    .line 151
+    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->unflattenMenuActionCommand(Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuAction;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object p0
+
+    .line 155
+    invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object p0
+
+    .line 159
+    return-object p0
+
+    .line 160
+    :cond_7
     :try_start_0
     invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionNative;->valueOf(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
-    .line 139
-    .line 140
-    .line 141
+    .line 161
+    .line 162
+    .line 163
     move-result-object p0
 
-    .line 142
+    .line 164
     invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
 
-    .line 143
-    .line 144
-    .line 145
+    .line 165
+    .line 166
+    .line 167
     move-result-object p0
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 146
+    .line 168
     return-object p0
 
-    .line 147
+    .line 169
     :catch_0
     sget-object p0, Leu/toneiv/ubktouch/action/model/MenuActionNative;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
 
-    .line 148
-    .line 149
+    .line 170
+    .line 171
     invoke-static {p0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
 
-    .line 150
-    .line 151
-    .line 152
+    .line 172
+    .line 173
+    .line 174
     move-result-object p0
 
-    .line 153
+    .line 175
     return-object p0
 .end method
 
-.method public static synthetic xwzp(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;)Leu/toneiv/ubktouch/action/model/MenuAction;
+.method public static synthetic xwzp(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;)Leu/toneiv/ubktouch/action/model/MenuAction;
     .locals 0
 
     .line 1
-    invoke-static {p0}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->lambda$unflattenMenuActionCompletable$1(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;)Leu/toneiv/ubktouch/action/model/MenuAction;
+    invoke-static {p0, p1}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->lambda$unflattenMenuActionCompletable$1(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;)Leu/toneiv/ubktouch/action/model/MenuAction;
 
     .line 2
     .line 3

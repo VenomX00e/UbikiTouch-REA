@@ -1,9 +1,9 @@
 .class public Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;
-.super Lkp;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lop;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lno2;
+.implements Lrp2;
 
 
 # static fields
@@ -11,7 +11,7 @@
 
 
 # instance fields
-.field public cjea:Lj8;
+.field public cjea:Ll8;
 
 
 # direct methods
@@ -19,7 +19,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
@@ -33,7 +33,7 @@
     .locals 2
 
     .line 1
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;->cjea:Lj8;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;->cjea:Ll8;
 
     .line 2
     .line 3
@@ -41,14 +41,14 @@
 
     .line 4
     .line 5
-    new-instance v0, Lh8;
+    new-instance v0, Lj8;
 
     .line 6
     .line 7
     const/4 v1, 0x2
 
     .line 8
-    invoke-direct {v0, p0, v1}, Lh8;-><init>(Landroid/widget/Filterable;I)V
+    invoke-direct {v0, p0, v1}, Lj8;-><init>(Landroid/widget/Filterable;I)V
 
     .line 9
     .line 10
@@ -102,7 +102,7 @@
 
     .line 17
     .line 18
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;->cjea:Lj8;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;->cjea:Ll8;
 
     .line 19
     .line 20
@@ -120,25 +120,25 @@
     .locals 4
 
     .line 1
-    sget v0, Llc2;->AppTheme:I
+    sget v0, Lhd2;->AppTheme:I
 
     .line 2
     .line 3
-    invoke-virtual {p0, v0}, Lph;->setTheme(I)V
+    invoke-virtual {p0, v0}, Lrh;->setTheme(I)V
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, Lkp;->onCreate(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lop;->onCreate(Landroid/os/Bundle;)V
 
     .line 7
     .line 8
     .line 9
-    sget p1, Lmb2;->activity_settings_choose_apps_default_action:I
+    sget p1, Lic2;->activity_settings_choose_apps_default_action:I
 
     .line 10
     .line 11
-    invoke-static {p0, p1}, Ls70;->nvkl(Landroid/app/Activity;I)Lef3;
+    invoke-static {p0, p1}, Lz70;->nvkl(Landroid/app/Activity;I)Lhg3;
 
     .line 12
     .line 13
@@ -146,19 +146,19 @@
     move-result-object p1
 
     .line 15
-    check-cast p1, Ln8;
+    check-cast p1, Lp8;
 
     .line 16
     .line 17
-    iget-object v0, p1, Ln8;->e:Li63;
+    iget-object v0, p1, Lp8;->e:Ln73;
 
     .line 18
     .line 19
-    iget-object v1, p1, Ln8;->g:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p1, Lp8;->g:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 20
     .line 21
-    iget-object v0, v0, Li63;->e:Landroidx/appcompat/widget/Toolbar;
+    iget-object v0, v0, Ln73;->e:Landroidx/appcompat/widget/Toolbar;
 
     .line 22
     .line 23
@@ -167,7 +167,7 @@
     .line 24
     .line 25
     .line 26
-    sget v2, Lub2;->add_favorite_app_title:I
+    sget v2, Lqc2;->add_favorite_app_title:I
 
     .line 27
     .line 28
@@ -176,7 +176,7 @@
     .line 29
     .line 30
     .line 31
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 32
     .line 33
@@ -184,7 +184,7 @@
     move-result-object v2
 
     .line 35
-    sget v3, Lub2;->add_favorite_app_subtitle:I
+    sget v3, Lqc2;->add_favorite_app_subtitle:I
 
     .line 36
     .line 37
@@ -196,17 +196,17 @@
     move-result-object v3
 
     .line 41
-    invoke-static {v2, v0, v3}, Lqk;->a(Lw2;Landroidx/appcompat/widget/Toolbar;Ljava/lang/String;)V
+    invoke-static {v2, v0, v3}, Ltk;->a(Ly2;Landroidx/appcompat/widget/Toolbar;Ljava/lang/String;)V
 
     .line 42
     .line 43
     .line 44
-    invoke-virtual {p0, v0}, Lph;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-virtual {p0, v0}, Lrh;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 45
     .line 46
     .line 47
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 48
     .line 49
@@ -221,7 +221,7 @@
 
     .line 53
     .line 54
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 55
     .line 56
@@ -229,12 +229,12 @@
     move-result-object v2
 
     .line 58
-    invoke-virtual {v2, v3}, Lw2;->g(Z)V
+    invoke-virtual {v2, v3}, Ly2;->g(Z)V
 
     .line 59
     .line 60
     .line 61
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 62
     .line 63
@@ -242,49 +242,49 @@
     move-result-object v2
 
     .line 65
-    invoke-virtual {v2}, Lw2;->h()V
+    invoke-virtual {v2}, Ly2;->h()V
 
     .line 66
     .line 67
     .line 68
     :cond_0
-    invoke-static {v0}, Lqk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-static {v0}, Ltk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 69
     .line 70
     .line 71
-    iget-object v0, p1, Ln8;->e:Li63;
+    iget-object v0, p1, Lp8;->e:Ln73;
 
     .line 72
     .line 73
-    iget-object v0, v0, Lef3;->nvkl:Landroid/view/View;
+    iget-object v0, v0, Lhg3;->nvkl:Landroid/view/View;
 
     .line 74
     .line 75
-    invoke-static {v0}, Lqk;->T(Landroid/view/View;)V
+    invoke-static {v0}, Ltk;->U(Landroid/view/View;)V
 
     .line 76
     .line 77
     .line 78
-    invoke-static {v1}, Lqk;->V(Landroid/view/View;)V
+    invoke-static {v1}, Ltk;->W(Landroid/view/View;)V
 
     .line 79
     .line 80
     .line 81
-    iget-object p1, p1, Ln8;->f:Landroid/view/View;
+    iget-object p1, p1, Lp8;->f:Landroid/view/View;
 
     .line 82
     .line 83
-    invoke-static {p1}, Lqk;->U(Landroid/view/View;)V
+    invoke-static {p1}, Ltk;->V(Landroid/view/View;)V
 
     .line 84
     .line 85
     .line 86
-    new-instance p1, Lsc0;
+    new-instance p1, Lkd0;
 
     .line 87
     .line 88
-    invoke-direct {p1, p0}, Lsc0;-><init>(Lkp;)V
+    invoke-direct {p1, p0}, Lkd0;-><init>(Lop;)V
 
     .line 89
     .line 90
@@ -307,11 +307,11 @@
     .line 99
     .line 100
     .line 101
-    iput-object v0, p1, Lsc0;->xwzp:Landroid/graphics/drawable/Drawable;
+    iput-object v0, p1, Lkd0;->xwzp:Landroid/graphics/drawable/Drawable;
 
     .line 102
     .line 103
-    invoke-virtual {v1, p1}, Landroidx/recyclerview/widget/RecyclerView;->b(Lef2;)V
+    invoke-virtual {v1, p1}, Landroidx/recyclerview/widget/RecyclerView;->b(Lhg2;)V
 
     .line 104
     .line 105
@@ -348,16 +348,16 @@
     .line 122
     .line 123
     .line 124
-    new-instance v0, Lj8;
+    new-instance v0, Ll8;
 
     .line 125
     .line 126
-    invoke-direct {v0, p0, p1}, Lj8;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;Ljava/util/ArrayList;)V
+    invoke-direct {v0, p0, p1}, Ll8;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;Ljava/util/ArrayList;)V
 
     .line 127
     .line 128
     .line 129
-    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;->cjea:Lj8;
+    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;->cjea:Ll8;
 
     .line 130
     .line 131
@@ -393,11 +393,11 @@
     .line 147
     .line 148
     .line 149
-    sget p1, Lta2;->bottom_sheet:I
+    sget p1, Lpb2;->bottom_sheet:I
 
     .line 150
     .line 151
-    invoke-virtual {p0, p1}, Lph;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Lrh;->findViewById(I)Landroid/view/View;
 
     .line 152
     .line 153
@@ -405,7 +405,7 @@
     move-result-object p1
 
     .line 155
-    invoke-static {p0, p1}, Ld01;->j(Lkp;Landroid/view/View;)V
+    invoke-static {p0, p1}, Lc11;->j(Lop;Landroid/view/View;)V
 
     .line 156
     .line 157
@@ -417,7 +417,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lph;->getMenuInflater()Landroid/view/MenuInflater;
+    invoke-virtual {p0}, Lrh;->getMenuInflater()Landroid/view/MenuInflater;
 
     .line 2
     .line 3
@@ -425,7 +425,7 @@
     move-result-object v0
 
     .line 5
-    sget v1, Lob2;->menu_search:I
+    sget v1, Lkc2;->menu_search:I
 
     .line 6
     .line 7
@@ -434,7 +434,7 @@
     .line 8
     .line 9
     .line 10
-    sget v0, Lta2;->action_search:I
+    sget v0, Lpb2;->action_search:I
 
     .line 11
     .line 12
@@ -468,7 +468,7 @@
     .line 26
     .line 27
     .line 28
-    sget v0, Lta2;->search_button:I
+    sget v0, Lpb2;->search_button:I
 
     .line 29
     .line 30
@@ -484,7 +484,7 @@
 
     .line 35
     .line 36
-    sget v1, Lda2;->baseline_filter_list_24:I
+    sget v1, Lza2;->baseline_filter_list_24:I
 
     .line 37
     .line 38
@@ -493,7 +493,7 @@
     .line 39
     .line 40
     .line 41
-    sget v0, Lta2;->search_edit_frame:I
+    sget v0, Lpb2;->search_edit_frame:I
 
     .line 42
     .line 43
@@ -529,7 +529,7 @@
 
     .line 58
     .line 59
-    invoke-virtual {p1, p0}, Landroidx/appcompat/widget/SearchView;->setOnQueryTextListener(Lno2;)V
+    invoke-virtual {p1, p0}, Landroidx/appcompat/widget/SearchView;->setOnQueryTextListener(Lrp2;)V
 
     .line 60
     .line 61
@@ -544,7 +544,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, La10;->onNewIntent(Landroid/content/Intent;)V
+    invoke-super {p0, p1}, Ld10;->onNewIntent(Landroid/content/Intent;)V
 
     .line 2
     .line 3
@@ -561,7 +561,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 2
     .line 3
@@ -569,7 +569,7 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0}, Lkx1;->rqym()V
+    invoke-virtual {p0}, Lhy1;->rqym()V
 
     .line 6
     .line 7

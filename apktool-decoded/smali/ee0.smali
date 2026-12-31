@@ -1,23 +1,15 @@
 .class public final Lee0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lge0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final bgdu:Lyu;
-
-.field public nvkl:J
-
-.field public rqym:Lnb;
-
-.field public tfhs:I
-
-.field public xwzp:Lnd;
+.field public final xwzp:J
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(J)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -25,37 +17,9 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Ldb1;->cjea:Ldb1;
+    iput-wide p1, p0, Lee0;->xwzp:J
 
     .line 5
     .line 6
-    const-wide/16 v0, 0x0
-
-    .line 7
-    .line 8
-    iput-wide v0, p0, Lee0;->nvkl:J
-
-    .line 9
-    .line 10
-    const/4 v0, 0x0
-
-    .line 11
-    iput v0, p0, Lee0;->tfhs:I
-
-    .line 12
-    .line 13
-    new-instance v0, Lyu;
-
-    .line 14
-    .line 15
-    invoke-direct {v0}, Lyu;-><init>()V
-
-    .line 16
-    .line 17
-    .line 18
-    iput-object v0, p0, Lee0;->bgdu:Lyu;
-
-    .line 19
-    .line 20
     return-void
 .end method

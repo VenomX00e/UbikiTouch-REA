@@ -1,10 +1,10 @@
 .class public final Landroidx/viewpager2/widget/ViewPager2;
 .super Landroid/view/ViewGroup;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final a:Lq7;
+.field public final a:Ls7;
 
 .field public b:I
 
@@ -12,25 +12,25 @@
 
 .field public final cjea:Landroid/graphics/Rect;
 
-.field public final d:Llg3;
+.field public final d:Loh3;
 
-.field public final e:Log3;
+.field public final e:Lrh3;
 
 .field public f:I
 
 .field public g:Landroid/os/Parcelable;
 
-.field public final h:Ltg3;
+.field public final h:Lwh3;
 
-.field public final i:Lsg3;
+.field public final i:Lvh3;
 
-.field public final j:Lcn2;
+.field public final j:Lgo2;
 
-.field public final k:Lq7;
+.field public final k:Ls7;
 
-.field public final l:Lwa0;
+.field public final l:Lfb0;
 
-.field public final m:Lj02;
+.field public final m:Lg12;
 
 .field public final mpow:Landroid/graphics/Rect;
 
@@ -42,7 +42,7 @@
 
 .field public q:I
 
-.field public final r:Ley;
+.field public final r:Lhy;
 
 
 # direct methods
@@ -81,16 +81,16 @@
 
     .line 17
     .line 18
-    new-instance v0, Lq7;
+    new-instance v0, Ls7;
 
     .line 19
     .line 20
-    invoke-direct {v0}, Lq7;-><init>()V
+    invoke-direct {v0}, Ls7;-><init>()V
 
     .line 21
     .line 22
     .line 23
-    iput-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->a:Lq7;
+    iput-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->a:Ls7;
 
     .line 24
     .line 25
@@ -101,16 +101,16 @@
 
     .line 27
     .line 28
-    new-instance v2, Llg3;
+    new-instance v2, Loh3;
 
     .line 29
     .line 30
-    invoke-direct {v2, v1, p0}, Llg3;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v1, p0}, Loh3;-><init>(ILjava/lang/Object;)V
 
     .line 31
     .line 32
     .line 33
-    iput-object v2, p0, Landroidx/viewpager2/widget/ViewPager2;->d:Llg3;
+    iput-object v2, p0, Landroidx/viewpager2/widget/ViewPager2;->d:Loh3;
 
     .line 34
     .line 35
@@ -143,486 +143,515 @@
 
     .line 47
     .line 48
-    new-instance v4, Ley;
+    new-instance v4, Lhy;
 
     .line 49
     .line 50
-    invoke-direct {v4, p0}, Ley;-><init>(Landroidx/viewpager2/widget/ViewPager2;)V
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
     .line 51
     .line 52
     .line 53
-    iput-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iput-object p0, v4, Lhy;->cjea:Ljava/lang/Object;
 
     .line 54
     .line 55
-    new-instance v4, Ltg3;
+    new-instance v5, Lth3;
 
     .line 56
     .line 57
-    invoke-direct {v4, p0, p1}, Ltg3;-><init>(Landroidx/viewpager2/widget/ViewPager2;Landroid/content/Context;)V
+    invoke-direct {v5, v4, v1}, Lth3;-><init>(Lhy;I)V
 
     .line 58
     .line 59
     .line 60
-    iput-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iput-object v5, v4, Lhy;->mpow:Ljava/lang/Object;
 
     .line 61
     .line 62
-    sget-object v5, Lxe3;->xwzp:Ljava/util/WeakHashMap;
+    new-instance v5, Lth3;
 
     .line 63
     .line 64
-    invoke-static {}, Landroid/view/View;->generateViewId()I
+    invoke-direct {v5, v4, v3}, Lth3;-><init>(Lhy;I)V
 
     .line 65
     .line 66
     .line 67
-    move-result v5
+    iput-object v5, v4, Lhy;->a:Ljava/lang/Object;
 
     .line 68
-    invoke-virtual {v4, v5}, Landroid/view/View;->setId(I)V
-
     .line 69
+    iput-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
+
     .line 70
     .line 71
-    iget-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    new-instance v4, Lwh3;
 
     .line 72
     .line 73
-    const/high16 v5, 0x20000
+    invoke-direct {v4, p0, p1}, Lwh3;-><init>(Landroidx/viewpager2/widget/ViewPager2;Landroid/content/Context;)V
 
     .line 74
     .line 75
-    invoke-virtual {v4, v5}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
-
     .line 76
+    iput-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
+
     .line 77
     .line 78
-    new-instance v4, Log3;
+    sget-object v5, Lag3;->xwzp:Ljava/util/WeakHashMap;
 
     .line 79
     .line 80
-    invoke-direct {v4, p0}, Log3;-><init>(Landroidx/viewpager2/widget/ViewPager2;)V
+    invoke-static {}, Landroid/view/View;->generateViewId()I
 
     .line 81
     .line 82
     .line 83
-    iput-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Log3;
+    move-result v5
 
     .line 84
-    .line 85
-    iget-object v5, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    invoke-virtual {v4, v5}, Landroid/view/View;->setId(I)V
 
+    .line 85
     .line 86
     .line 87
-    invoke-virtual {v5, v4}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/bgdu;)V
+    iget-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 88
     .line 89
+    const/high16 v5, 0x20000
+
     .line 90
-    iget-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
-
     .line 91
-    .line 92
-    invoke-virtual {v4, v3}, Landroidx/recyclerview/widget/RecyclerView;->setScrollingTouchSlop(I)V
+    invoke-virtual {v4, v5}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
 
+    .line 92
     .line 93
     .line 94
+    new-instance v4, Lrh3;
+
     .line 95
-    sget-object v4, Lnc2;->ViewPager2:[I
-
     .line 96
-    .line 97
-    invoke-virtual {p1, p2, v4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+    invoke-direct {v4, p0}, Lrh3;-><init>(Landroidx/viewpager2/widget/ViewPager2;)V
 
+    .line 97
     .line 98
     .line 99
-    .line 100
-    move-result-object v9
+    iput-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Lrh3;
 
+    .line 100
     .line 101
-    sget-object v7, Lnc2;->ViewPager2:[I
+    iget-object v5, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 102
     .line 103
-    const/4 v10, 0x0
+    invoke-virtual {v5, v4}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/bgdu;)V
 
     .line 104
-    move-object v5, p0
-
     .line 105
-    move-object v6, p1
-
     .line 106
-    move-object v8, p2
+    iget-object v4, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 107
-    invoke-static/range {v5 .. v10}, Lxe3;->f(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
-
     .line 108
+    invoke-virtual {v4, v3}, Landroidx/recyclerview/widget/RecyclerView;->setScrollingTouchSlop(I)V
+
     .line 109
     .line 110
-    :try_start_0
-    sget p0, Lnc2;->ViewPager2_android_orientation:I
-
     .line 111
-    .line 112
-    invoke-virtual {v9, p0, v1}, Landroid/content/res/TypedArray;->getInt(II)I
+    sget-object v4, Ljd2;->ViewPager2:[I
 
+    .line 112
     .line 113
+    invoke-virtual {p1, p2, v4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
     .line 114
     .line 115
+    .line 116
+    move-result-object v9
+
+    .line 117
+    sget-object v7, Ljd2;->ViewPager2:[I
+
+    .line 118
+    .line 119
+    const/4 v10, 0x0
+
+    .line 120
+    move-object v5, p0
+
+    .line 121
+    move-object v6, p1
+
+    .line 122
+    move-object v8, p2
+
+    .line 123
+    invoke-static/range {v5 .. v10}, Lag3;->f(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+
+    .line 124
+    .line 125
+    .line 126
+    :try_start_0
+    sget p0, Ljd2;->ViewPager2_android_orientation:I
+
+    .line 127
+    .line 128
+    invoke-virtual {v9, p0, v1}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    .line 129
+    .line 130
+    .line 131
     move-result p0
 
-    .line 116
+    .line 132
     invoke-virtual {v5, p0}, Landroidx/viewpager2/widget/ViewPager2;->setOrientation(I)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 117
-    .line 118
-    .line 119
-    invoke-virtual {v9}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 120
-    .line 121
-    .line 122
-    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
-
-    .line 123
-    .line 124
-    new-instance p1, Landroid/view/ViewGroup$LayoutParams;
-
-    .line 125
-    .line 126
-    invoke-direct {p1, v2, v2}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
-
-    .line 127
-    .line 128
-    .line 129
-    invoke-virtual {p0, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 130
-    .line 131
-    .line 132
-    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
-
     .line 133
     .line 134
-    new-instance p1, Lng3;
-
     .line 135
-    .line 136
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {v9}, Landroid/content/res/TypedArray;->recycle()V
 
+    .line 136
     .line 137
     .line 138
+    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
+
     .line 139
-    iget-object p2, p0, Landroidx/recyclerview/widget/RecyclerView;->A:Ljava/util/ArrayList;
-
     .line 140
+    new-instance p1, Landroid/view/ViewGroup$LayoutParams;
+
     .line 141
-    if-nez p2, :cond_0
-
     .line 142
-    .line 143
-    new-instance p2, Ljava/util/ArrayList;
+    invoke-direct {p1, v2, v2}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
 
+    .line 143
     .line 144
     .line 145
-    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 146
     .line 147
     .line 148
-    iput-object p2, p0, Landroidx/recyclerview/widget/RecyclerView;->A:Ljava/util/ArrayList;
+    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 149
     .line 150
-    :cond_0
-    iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView;->A:Ljava/util/ArrayList;
+    new-instance p1, Lqh3;
 
     .line 151
     .line 152
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     .line 153
     .line 154
     .line 155
-    new-instance p0, Lcn2;
+    iget-object p2, p0, Landroidx/recyclerview/widget/RecyclerView;->A:Ljava/util/ArrayList;
 
     .line 156
     .line 157
-    invoke-direct {p0, v5}, Lcn2;-><init>(Landroidx/viewpager2/widget/ViewPager2;)V
+    if-nez p2, :cond_0
 
     .line 158
     .line 159
+    new-instance p2, Ljava/util/ArrayList;
+
     .line 160
-    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->j:Lcn2;
-
     .line 161
-    .line 162
-    new-instance p1, Lwa0;
+    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
 
+    .line 162
     .line 163
     .line 164
-    const/16 p2, 0x8
+    iput-object p2, p0, Landroidx/recyclerview/widget/RecyclerView;->A:Ljava/util/ArrayList;
 
     .line 165
     .line 166
-    invoke-direct {p1, p2, p0}, Lwa0;-><init>(ILjava/lang/Object;)V
+    :cond_0
+    iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView;->A:Ljava/util/ArrayList;
 
     .line 167
     .line 168
-    .line 169
-    iput-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->l:Lwa0;
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 169
     .line 170
     .line 171
-    new-instance p0, Lsg3;
+    new-instance p0, Lgo2;
 
     .line 172
     .line 173
-    invoke-direct {p0, v5}, Lsg3;-><init>(Landroidx/viewpager2/widget/ViewPager2;)V
+    invoke-direct {p0, v5}, Lgo2;-><init>(Landroidx/viewpager2/widget/ViewPager2;)V
 
     .line 174
     .line 175
     .line 176
-    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->i:Lsg3;
+    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->j:Lgo2;
 
     .line 177
     .line 178
-    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    new-instance p1, Lfb0;
 
     .line 179
     .line 180
-    invoke-virtual {p0, p1}, Lm02;->xwzp(Landroidx/recyclerview/widget/RecyclerView;)V
+    const/4 p2, 0x7
 
     .line 181
+    invoke-direct {p1, p2, p0}, Lfb0;-><init>(ILjava/lang/Object;)V
+
     .line 182
     .line 183
-    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
-
     .line 184
+    iput-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->l:Lfb0;
+
     .line 185
-    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->j:Lcn2;
-
     .line 186
-    .line 187
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->c(Llf2;)V
+    new-instance p0, Lvh3;
 
+    .line 187
     .line 188
+    invoke-direct {p0, v5}, Lvh3;-><init>(Landroidx/viewpager2/widget/ViewPager2;)V
+
     .line 189
     .line 190
-    new-instance p0, Lq7;
-
     .line 191
-    .line 192
-    invoke-direct {p0}, Lq7;-><init>()V
+    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->i:Lvh3;
 
+    .line 192
     .line 193
+    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
+
     .line 194
     .line 195
-    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Lq7;
+    invoke-virtual {p0, p1}, Lj12;->xwzp(Landroidx/recyclerview/widget/RecyclerView;)V
 
     .line 196
     .line 197
-    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->j:Lcn2;
-
     .line 198
+    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
+
     .line 199
-    iput-object p0, p1, Lcn2;->xwzp:Lq7;
-
     .line 200
+    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->j:Lgo2;
+
     .line 201
-    new-instance p1, Lmg3;
-
     .line 202
-    .line 203
-    invoke-direct {p1, v5, v1}, Lmg3;-><init>(Landroidx/viewpager2/widget/ViewPager2;I)V
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->c(Log2;)V
 
+    .line 203
     .line 204
     .line 205
+    new-instance p0, Ls7;
+
     .line 206
-    new-instance p2, Lmg3;
-
     .line 207
-    .line 208
-    invoke-direct {p2, v5, v3}, Lmg3;-><init>(Landroidx/viewpager2/widget/ViewPager2;I)V
+    invoke-direct {p0}, Ls7;-><init>()V
 
+    .line 208
     .line 209
     .line 210
+    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Ls7;
+
     .line 211
-    iget-object p0, p0, Lq7;->rqym:Ljava/lang/Object;
-
     .line 212
+    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->j:Lgo2;
+
     .line 213
-    check-cast p0, Ljava/util/ArrayList;
-
     .line 214
-    .line 215
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iput-object p0, p1, Lgo2;->xwzp:Ls7;
 
+    .line 215
     .line 216
+    new-instance p1, Lph3;
+
     .line 217
     .line 218
-    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Lq7;
+    invoke-direct {p1, v5, v1}, Lph3;-><init>(Landroidx/viewpager2/widget/ViewPager2;I)V
 
     .line 219
     .line 220
-    iget-object p0, p0, Lq7;->rqym:Ljava/lang/Object;
-
     .line 221
+    new-instance p2, Lph3;
+
     .line 222
-    check-cast p0, Ljava/util/ArrayList;
-
     .line 223
-    .line 224
-    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-direct {p2, v5, v3}, Lph3;-><init>(Landroidx/viewpager2/widget/ViewPager2;I)V
 
+    .line 224
     .line 225
     .line 226
+    iget-object p0, p0, Ls7;->rqym:Ljava/lang/Object;
+
     .line 227
-    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
-
     .line 228
+    check-cast p0, Ljava/util/ArrayList;
+
     .line 229
-    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
-
     .line 230
-    .line 231
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 231
     .line 232
     .line 233
-    .line 234
-    const/4 p2, 0x2
+    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Ls7;
 
+    .line 234
     .line 235
-    invoke-virtual {p1, p2}, Landroid/view/View;->setImportantForAccessibility(I)V
+    iget-object p0, p0, Ls7;->rqym:Ljava/lang/Object;
 
     .line 236
     .line 237
+    check-cast p0, Ljava/util/ArrayList;
+
     .line 238
-    new-instance p1, Llg3;
-
     .line 239
-    .line 240
-    invoke-direct {p1, v3, p0}, Llg3;-><init>(ILjava/lang/Object;)V
+    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 240
     .line 241
     .line 242
+    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
+
     .line 243
-    iput-object p1, p0, Ley;->b:Ljava/lang/Object;
-
     .line 244
+    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
+
     .line 245
-    iget-object p0, p0, Ley;->c:Ljava/lang/Object;
-
     .line 246
-    .line 247
-    check-cast p0, Landroidx/viewpager2/widget/ViewPager2;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 247
     .line 248
     .line 249
-    invoke-virtual {p0}, Landroid/view/View;->getImportantForAccessibility()I
+    const/4 p2, 0x2
 
     .line 250
+    invoke-virtual {p1, p2}, Landroid/view/View;->setImportantForAccessibility(I)V
+
     .line 251
     .line 252
-    move-result p1
-
     .line 253
-    if-nez p1, :cond_1
+    new-instance p1, Loh3;
 
     .line 254
     .line 255
-    invoke-virtual {p0, v3}, Landroid/view/View;->setImportantForAccessibility(I)V
+    invoke-direct {p1, v3, p0}, Loh3;-><init>(ILjava/lang/Object;)V
 
     .line 256
     .line 257
     .line 258
-    :cond_1
-    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Lq7;
+    iput-object p1, p0, Lhy;->b:Ljava/lang/Object;
 
     .line 259
     .line 260
-    iget-object p0, p0, Lq7;->rqym:Ljava/lang/Object;
+    iget-object p0, p0, Lhy;->cjea:Ljava/lang/Object;
 
     .line 261
     .line 262
-    check-cast p0, Ljava/util/ArrayList;
+    check-cast p0, Landroidx/viewpager2/widget/ViewPager2;
 
     .line 263
     .line 264
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0}, Landroid/view/View;->getImportantForAccessibility()I
 
     .line 265
     .line 266
     .line 267
-    new-instance p0, Lj02;
+    move-result p1
 
     .line 268
-    .line 269
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    if-nez p1, :cond_1
 
+    .line 269
     .line 270
+    invoke-virtual {p0, v3}, Landroid/view/View;->setImportantForAccessibility(I)V
+
     .line 271
     .line 272
-    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->m:Lj02;
-
     .line 273
+    :cond_1
+    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Ls7;
+
     .line 274
-    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Lq7;
-
     .line 275
+    iget-object p0, p0, Ls7;->rqym:Ljava/lang/Object;
+
     .line 276
-    iget-object p1, p1, Lq7;->rqym:Ljava/lang/Object;
-
     .line 277
+    check-cast p0, Ljava/util/ArrayList;
+
     .line 278
-    check-cast p1, Ljava/util/ArrayList;
-
     .line 279
-    .line 280
-    invoke-virtual {p1, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 280
     .line 281
     .line 282
+    new-instance p0, Lg12;
+
     .line 283
-    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
-
     .line 284
-    .line 285
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 285
     .line 286
     .line 287
-    .line 288
-    move-result-object p1
+    iput-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->m:Lg12;
 
+    .line 288
     .line 289
-    invoke-virtual {v5, p0, v1, p1}, Landroid/view/ViewGroup;->attachViewToParent(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+    iget-object p1, v5, Landroidx/viewpager2/widget/ViewPager2;->k:Ls7;
 
     .line 290
     .line 291
-    .line 292
-    return-void
+    iget-object p1, p1, Ls7;->rqym:Ljava/lang/Object;
 
+    .line 292
     .line 293
-    :catchall_0
-    move-exception v0
+    check-cast p1, Ljava/util/ArrayList;
 
     .line 294
-    move-object p0, v0
-
     .line 295
-    invoke-virtual {v9}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p1, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 296
     .line 297
     .line 298
+    iget-object p0, v5, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
+
+    .line 299
+    .line 300
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 301
+    .line 302
+    .line 303
+    move-result-object p1
+
+    .line 304
+    invoke-virtual {v5, p0, v1, p1}, Landroid/view/ViewGroup;->attachViewToParent(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+
+    .line 305
+    .line 306
+    .line 307
+    return-void
+
+    .line 308
+    :catchall_0
+    move-exception v0
+
+    .line 309
+    move-object p0, v0
+
+    .line 310
+    invoke-virtual {v9}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 311
+    .line 312
+    .line 313
     throw p0
 .end method
 
@@ -632,7 +661,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 2
     .line 3
@@ -651,7 +680,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 2
     .line 3
@@ -690,7 +719,7 @@
 
     .line 10
     .line 11
-    instance-of v1, v0, Lug3;
+    instance-of v1, v0, Lxh3;
 
     .line 12
     .line 13
@@ -698,15 +727,15 @@
 
     .line 14
     .line 15
-    check-cast v0, Lug3;
+    check-cast v0, Lxh3;
 
     .line 16
     .line 17
-    iget v0, v0, Lug3;->cjea:I
+    iget v0, v0, Lxh3;->cjea:I
 
     .line 18
     .line 19
-    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 20
     .line 21
@@ -758,7 +787,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 2
     .line 3
@@ -767,7 +796,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 7
     .line 8
@@ -787,7 +816,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 2
     .line 3
@@ -817,7 +846,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 2
     .line 3
@@ -847,7 +876,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Log3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Lrh3;
 
     .line 2
     .line 3
@@ -884,7 +913,7 @@
     move-result v0
 
     .line 5
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 6
     .line 7
@@ -961,11 +990,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->j:Lcn2;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->j:Lgo2;
 
     .line 2
     .line 3
-    iget p0, p0, Lcn2;->cjea:I
+    iget p0, p0, Lgo2;->cjea:I
 
     .line 4
     .line 5
@@ -1068,7 +1097,7 @@
 
     .line 42
     .line 43
-    iget-object v3, p0, Landroidx/viewpager2/widget/ViewPager2;->j:Lcn2;
+    iget-object v3, p0, Landroidx/viewpager2/widget/ViewPager2;->j:Lgo2;
 
     .line 44
     .line 45
@@ -1076,7 +1105,7 @@
 
     .line 46
     .line 47
-    iget v4, v3, Lcn2;->cjea:I
+    iget v4, v3, Lgo2;->cjea:I
 
     .line 48
     .line 49
@@ -1109,16 +1138,16 @@
 
     .line 59
     .line 60
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 61
     .line 62
-    invoke-virtual {v0}, Ley;->A()V
+    invoke-virtual {v0}, Lhy;->A()V
 
     .line 63
     .line 64
     .line 65
-    iget v0, v3, Lcn2;->cjea:I
+    iget v0, v3, Lgo2;->cjea:I
 
     .line 66
     .line 67
@@ -1130,23 +1159,23 @@
 
     .line 70
     :cond_5
-    invoke-virtual {v3}, Lcn2;->bgdu()V
+    invoke-virtual {v3}, Lgo2;->bgdu()V
 
     .line 71
     .line 72
     .line 73
-    iget-object v0, v3, Lcn2;->mpow:Lbn2;
+    iget-object v0, v3, Lgo2;->mpow:Lfo2;
 
     .line 74
     .line 75
-    iget v4, v0, Lbn2;->xwzp:I
+    iget v4, v0, Lfo2;->xwzp:I
 
     .line 76
     .line 77
     int-to-double v4, v4
 
     .line 78
-    iget v0, v0, Lbn2;->rqym:F
+    iget v0, v0, Lfo2;->rqym:F
 
     .line 79
     .line 80
@@ -1180,11 +1209,11 @@
 
     .line 91
     :goto_2
-    iput v6, v3, Lcn2;->bgdu:I
+    iput v6, v3, Lgo2;->bgdu:I
 
     .line 92
     .line 93
-    iget v6, v3, Lcn2;->b:I
+    iget v6, v3, Lgo2;->b:I
 
     .line 94
     .line 95
@@ -1196,11 +1225,11 @@
 
     .line 98
     :cond_7
-    iput p1, v3, Lcn2;->b:I
+    iput p1, v3, Lgo2;->b:I
 
     .line 99
     .line 100
-    invoke-virtual {v3, v0}, Lcn2;->nvkl(I)V
+    invoke-virtual {v3, v0}, Lgo2;->nvkl(I)V
 
     .line 101
     .line 102
@@ -1209,7 +1238,7 @@
 
     .line 104
     .line 105
-    iget-object v0, v3, Lcn2;->xwzp:Lq7;
+    iget-object v0, v3, Lgo2;->xwzp:Ls7;
 
     .line 106
     .line 107
@@ -1217,13 +1246,13 @@
 
     .line 108
     .line 109
-    invoke-virtual {v0, p1}, Lq7;->nvkl(I)V
+    invoke-virtual {v0, p1}, Ls7;->nvkl(I)V
 
     .line 110
     .line 111
     .line 112
     :cond_8
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 113
     .line 114
@@ -1293,11 +1322,11 @@
     .line 143
     .line 144
     .line 145
-    new-instance p2, Lgu;
+    new-instance p2, Lju;
 
     .line 146
     .line 147
-    invoke-direct {p2, p1, p0}, Lgu;-><init>(ILtg3;)V
+    invoke-direct {p2, p1, p0}, Lju;-><init>(ILwh3;)V
 
     .line 148
     .line 149
@@ -1328,11 +1357,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 5
     .line 6
-    iget-object p0, p0, Ley;->c:Ljava/lang/Object;
+    iget-object p0, p0, Lhy;->cjea:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -1540,7 +1569,7 @@
     .locals 4
 
     .line 1
-    iget-object p1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 2
     .line 3
@@ -1680,7 +1709,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 2
     .line 3
@@ -1689,7 +1718,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 7
     .line 8
@@ -1701,7 +1730,7 @@
     move-result v0
 
     .line 12
-    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 13
     .line 14
@@ -1713,7 +1742,7 @@
     move-result v1
 
     .line 18
-    iget-object v2, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v2, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 19
     .line 20
@@ -1833,7 +1862,7 @@
     .locals 1
 
     .line 1
-    instance-of v0, p1, Lug3;
+    instance-of v0, p1, Lxh3;
 
     .line 2
     .line 3
@@ -1850,7 +1879,7 @@
 
     .line 9
     :cond_0
-    check-cast p1, Lug3;
+    check-cast p1, Lxh3;
 
     .line 10
     .line 11
@@ -1867,7 +1896,7 @@
     .line 16
     .line 17
     .line 18
-    iget v0, p1, Lug3;->mpow:I
+    iget v0, p1, Lxh3;->mpow:I
 
     .line 19
     .line 20
@@ -1875,7 +1904,7 @@
 
     .line 21
     .line 22
-    iget-object p1, p1, Lug3;->a:Landroid/os/Parcelable;
+    iget-object p1, p1, Lxh3;->a:Landroid/os/Parcelable;
 
     .line 23
     .line 24
@@ -1898,7 +1927,7 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lug3;
+    new-instance v1, Lxh3;
 
     .line 6
     .line 7
@@ -1907,7 +1936,7 @@
     .line 8
     .line 9
     .line 10
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 11
     .line 12
@@ -1919,7 +1948,7 @@
     move-result v2
 
     .line 16
-    iput v2, v1, Lug3;->cjea:I
+    iput v2, v1, Lxh3;->cjea:I
 
     .line 17
     .line 18
@@ -1939,7 +1968,7 @@
     .line 24
     .line 25
     :cond_0
-    iput v2, v1, Lug3;->mpow:I
+    iput v2, v1, Lxh3;->mpow:I
 
     .line 26
     .line 27
@@ -1951,7 +1980,7 @@
 
     .line 30
     .line 31
-    iput-object p0, v1, Lug3;->a:Landroid/os/Parcelable;
+    iput-object p0, v1, Lxh3;->a:Landroid/os/Parcelable;
 
     .line 32
     .line 33
@@ -1967,7 +1996,7 @@
     move-result-object p0
 
     .line 38
-    instance-of v0, p0, Lqu0;
+    instance-of v0, p0, Lmv0;
 
     .line 39
     .line 40
@@ -1975,7 +2004,7 @@
 
     .line 41
     .line 42
-    check-cast p0, Lqu0;
+    check-cast p0, Lmv0;
 
     .line 43
     .line 44
@@ -1983,11 +2012,11 @@
 
     .line 45
     .line 46
-    iget-object v2, p0, Lqu0;->a:Lxi1;
+    iget-object v2, p0, Lmv0;->a:Lvj1;
 
     .line 47
     .line 48
-    invoke-virtual {v2}, Lxi1;->a()I
+    invoke-virtual {v2}, Lvj1;->a()I
 
     .line 49
     .line 50
@@ -1995,11 +2024,11 @@
     move-result v3
 
     .line 52
-    iget-object v4, p0, Lqu0;->b:Lxi1;
+    iget-object v4, p0, Lmv0;->b:Lvj1;
 
     .line 53
     .line 54
-    invoke-virtual {v4}, Lxi1;->a()I
+    invoke-virtual {v4}, Lvj1;->a()I
 
     .line 55
     .line 56
@@ -2022,7 +2051,7 @@
 
     .line 64
     :goto_0
-    invoke-virtual {v2}, Lxi1;->a()I
+    invoke-virtual {v2}, Lvj1;->a()I
 
     .line 65
     .line 66
@@ -2034,7 +2063,7 @@
 
     .line 69
     .line 70
-    invoke-virtual {v2, v5}, Lxi1;->bgdu(I)J
+    invoke-virtual {v2, v5}, Lvj1;->bgdu(I)J
 
     .line 71
     .line 72
@@ -2042,7 +2071,7 @@
     move-result-wide v6
 
     .line 74
-    invoke-virtual {v2, v6, v7}, Lxi1;->rqym(J)Ljava/lang/Object;
+    invoke-virtual {v2, v6, v7}, Lvj1;->rqym(J)Ljava/lang/Object;
 
     .line 75
     .line 76
@@ -2096,7 +2125,7 @@
     move-result-object v6
 
     .line 102
-    iget-object v7, p0, Lqu0;->mpow:Landroidx/fragment/app/m;
+    iget-object v7, p0, Lmv0;->mpow:Landroidx/fragment/app/m;
 
     .line 103
     .line 104
@@ -2115,7 +2144,7 @@
     .line 110
     :cond_3
     :goto_1
-    invoke-virtual {v4}, Lxi1;->a()I
+    invoke-virtual {v4}, Lvj1;->a()I
 
     .line 111
     .line 112
@@ -2127,7 +2156,7 @@
 
     .line 115
     .line 116
-    invoke-virtual {v4, v3}, Lxi1;->bgdu(I)J
+    invoke-virtual {v4, v3}, Lvj1;->bgdu(I)J
 
     .line 117
     .line 118
@@ -2135,7 +2164,7 @@
     move-result-wide v5
 
     .line 120
-    invoke-virtual {p0, v5, v6}, Lqu0;->rqym(J)Z
+    invoke-virtual {p0, v5, v6}, Lmv0;->rqym(J)Z
 
     .line 121
     .line 122
@@ -2173,7 +2202,7 @@
     move-result-object v2
 
     .line 140
-    invoke-virtual {v4, v5, v6}, Lxi1;->rqym(J)Ljava/lang/Object;
+    invoke-virtual {v4, v5, v6}, Lvj1;->rqym(J)Ljava/lang/Object;
 
     .line 141
     .line 142
@@ -2199,7 +2228,7 @@
 
     .line 152
     :cond_5
-    iput-object v0, v1, Lug3;->a:Landroid/os/Parcelable;
+    iput-object v0, v1, Lxh3;->a:Landroid/os/Parcelable;
 
     .line 153
     .line 154
@@ -2231,7 +2260,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 2
     .line 3
@@ -2278,7 +2307,7 @@
     .line 21
     .line 22
     .line 23
-    iget-object p0, v0, Ley;->c:Ljava/lang/Object;
+    iget-object p0, v0, Lhy;->cjea:Ljava/lang/Object;
 
     .line 24
     .line 25
@@ -2367,11 +2396,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->l:Lwa0;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->l:Lfb0;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lwa0;->mpow:Ljava/lang/Object;
+    iget-object v0, v0, Lfb0;->mpow:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -2387,7 +2416,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 2
     .line 3
@@ -2399,7 +2428,7 @@
     move-result-object v1
 
     .line 7
-    iget-object v2, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object v2, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 8
     .line 9
@@ -2407,15 +2436,15 @@
 
     .line 10
     .line 11
-    iget-object v3, v2, Ley;->b:Ljava/lang/Object;
+    iget-object v3, v2, Lhy;->b:Ljava/lang/Object;
 
     .line 12
     .line 13
-    check-cast v3, Llg3;
+    check-cast v3, Loh3;
 
     .line 14
     .line 15
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/nvkl;->unregisterAdapterDataObserver(Laf2;)V
+    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/nvkl;->unregisterAdapterDataObserver(Ldg2;)V
 
     .line 16
     .line 17
@@ -2430,7 +2459,7 @@
     .line 21
     .line 22
     :goto_0
-    iget-object v3, p0, Landroidx/viewpager2/widget/ViewPager2;->d:Llg3;
+    iget-object v3, p0, Landroidx/viewpager2/widget/ViewPager2;->d:Loh3;
 
     .line 23
     .line 24
@@ -2438,7 +2467,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/nvkl;->unregisterAdapterDataObserver(Laf2;)V
+    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/nvkl;->unregisterAdapterDataObserver(Ldg2;)V
 
     .line 27
     .line 28
@@ -2461,7 +2490,7 @@
     .line 36
     .line 37
     .line 38
-    invoke-virtual {v2}, Ley;->A()V
+    invoke-virtual {v2}, Lhy;->A()V
 
     .line 39
     .line 40
@@ -2470,15 +2499,15 @@
 
     .line 42
     .line 43
-    iget-object p0, v2, Ley;->b:Ljava/lang/Object;
+    iget-object p0, v2, Lhy;->b:Ljava/lang/Object;
 
     .line 44
     .line 45
-    check-cast p0, Llg3;
+    check-cast p0, Loh3;
 
     .line 46
     .line 47
-    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/nvkl;->registerAdapterDataObserver(Laf2;)V
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/nvkl;->registerAdapterDataObserver(Ldg2;)V
 
     .line 48
     .line 49
@@ -2488,7 +2517,7 @@
 
     .line 51
     .line 52
-    invoke-virtual {p1, v3}, Landroidx/recyclerview/widget/nvkl;->registerAdapterDataObserver(Laf2;)V
+    invoke-virtual {p1, v3}, Landroidx/recyclerview/widget/nvkl;->registerAdapterDataObserver(Ldg2;)V
 
     .line 53
     .line 54
@@ -2521,11 +2550,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 5
     .line 6
-    invoke-virtual {p0}, Ley;->A()V
+    invoke-virtual {p0}, Lhy;->A()V
 
     .line 7
     .line 8
@@ -2559,7 +2588,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -2573,7 +2602,7 @@
 
     .line 15
     .line 16
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 17
     .line 18
@@ -2589,7 +2618,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Log3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Lrh3;
 
     .line 2
     .line 3
@@ -2598,11 +2627,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Ley;->A()V
+    invoke-virtual {p0}, Lhy;->A()V
 
     .line 9
     .line 10
@@ -2610,7 +2639,7 @@
     return-void
 .end method
 
-.method public setPageTransformer(Lrg3;)V
+.method public setPageTransformer(Luh3;)V
     .locals 3
 
     .line 1
@@ -2629,7 +2658,7 @@
 
     .line 7
     .line 8
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 9
     .line 10
@@ -2653,7 +2682,7 @@
     .line 18
     .line 19
     :cond_0
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 20
     .line 21
@@ -2670,7 +2699,7 @@
 
     .line 26
     .line 27
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 28
     .line 29
@@ -2696,7 +2725,7 @@
     .line 39
     :cond_2
     :goto_0
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->m:Lj02;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->m:Lg12;
 
     .line 40
     .line 41
@@ -2713,7 +2742,7 @@
 
     .line 47
     :cond_3
-    iget-object p1, p0, Landroidx/viewpager2/widget/ViewPager2;->m:Lj02;
+    iget-object p1, p0, Landroidx/viewpager2/widget/ViewPager2;->m:Lg12;
 
     .line 48
     .line 49
@@ -2722,7 +2751,7 @@
     .line 50
     .line 51
     .line 52
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->m:Lj02;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->m:Lg12;
 
     .line 53
     .line 54
@@ -2742,11 +2771,11 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Ley;->A()V
+    invoke-virtual {p0}, Lhy;->A()V
 
     .line 6
     .line 7
@@ -2758,7 +2787,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->i:Lsg3;
+    iget-object v0, p0, Landroidx/viewpager2/widget/ViewPager2;->i:Lvh3;
 
     .line 2
     .line 3
@@ -2766,11 +2795,11 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Log3;
+    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Lrh3;
 
     .line 6
     .line 7
-    invoke-virtual {v0, v1}, Lsg3;->bgdu(Landroidx/recyclerview/widget/bgdu;)Landroid/view/View;
+    invoke-virtual {v0, v1}, Lvh3;->bgdu(Landroidx/recyclerview/widget/bgdu;)Landroid/view/View;
 
     .line 8
     .line 9
@@ -2819,11 +2848,11 @@
 
     .line 30
     .line 31
-    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->k:Lq7;
+    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->k:Ls7;
 
     .line 32
     .line 33
-    invoke-virtual {v1, v0}, Lq7;->nvkl(I)V
+    invoke-virtual {v1, v0}, Ls7;->nvkl(I)V
 
     .line 34
     .line 35
@@ -2844,7 +2873,7 @@
 
     .line 41
     .line 42
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 43
     .line 44
@@ -2899,7 +2928,7 @@
 
     .line 18
     .line 19
-    instance-of v4, v0, Lqu0;
+    instance-of v4, v0, Lmv0;
 
     .line 20
     .line 21
@@ -2910,19 +2939,19 @@
     move-object v4, v0
 
     .line 24
-    check-cast v4, Lqu0;
+    check-cast v4, Lmv0;
 
     .line 25
     .line 26
-    iget-object v5, v4, Lqu0;->a:Lxi1;
+    iget-object v5, v4, Lmv0;->a:Lvj1;
 
     .line 27
     .line 28
-    iget-object v6, v4, Lqu0;->b:Lxi1;
+    iget-object v6, v4, Lmv0;->b:Lvj1;
 
     .line 29
     .line 30
-    invoke-virtual {v6}, Lxi1;->tfhs()Z
+    invoke-virtual {v6}, Lvj1;->tfhs()Z
 
     .line 31
     .line 32
@@ -2934,7 +2963,7 @@
 
     .line 35
     .line 36
-    invoke-virtual {v5}, Lxi1;->tfhs()Z
+    invoke-virtual {v5}, Lvj1;->tfhs()Z
 
     .line 37
     .line 38
@@ -3073,7 +3102,7 @@
     move-result-wide v9
 
     .line 104
-    iget-object v11, v4, Lqu0;->mpow:Landroidx/fragment/app/m;
+    iget-object v11, v4, Lmv0;->mpow:Landroidx/fragment/app/m;
 
     .line 105
     .line 106
@@ -3085,7 +3114,7 @@
     move-result-object v8
 
     .line 110
-    invoke-virtual {v5, v9, v10, v8}, Lxi1;->cjea(JLjava/lang/Object;)V
+    invoke-virtual {v5, v9, v10, v8}, Lvj1;->cjea(JLjava/lang/Object;)V
 
     .line 111
     .line 112
@@ -3146,11 +3175,11 @@
     move-result-object v8
 
     .line 140
-    check-cast v8, Lqq0;
+    check-cast v8, Ljr0;
 
     .line 141
     .line 142
-    invoke-virtual {v4, v9, v10}, Lqu0;->rqym(J)Z
+    invoke-virtual {v4, v9, v10}, Lmv0;->rqym(J)Z
 
     .line 143
     .line 144
@@ -3162,7 +3191,7 @@
 
     .line 147
     .line 148
-    invoke-virtual {v6, v9, v10, v8}, Lxi1;->cjea(JLjava/lang/Object;)V
+    invoke-virtual {v6, v9, v10, v8}, Lvj1;->cjea(JLjava/lang/Object;)V
 
     .line 149
     .line 150
@@ -3183,7 +3212,7 @@
     move-result-object p0
 
     .line 158
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 159
     .line 160
@@ -3192,7 +3221,7 @@
 
     .line 162
     :cond_6
-    invoke-virtual {v5}, Lxi1;->tfhs()Z
+    invoke-virtual {v5}, Lvj1;->tfhs()Z
 
     .line 163
     .line 164
@@ -3204,15 +3233,15 @@
 
     .line 167
     .line 168
-    iput-boolean v3, v4, Lqu0;->g:Z
+    iput-boolean v3, v4, Lmv0;->g:Z
 
     .line 169
     .line 170
-    iput-boolean v3, v4, Lqu0;->f:Z
+    iput-boolean v3, v4, Lmv0;->f:Z
 
     .line 171
     .line 172
-    invoke-virtual {v4}, Lqu0;->nvkl()V
+    invoke-virtual {v4}, Lmv0;->nvkl()V
 
     .line 173
     .line 174
@@ -3234,7 +3263,7 @@
     .line 182
     .line 183
     .line 184
-    new-instance v5, Lac;
+    new-instance v5, Lcc;
 
     .line 185
     .line 186
@@ -3242,25 +3271,25 @@
 
     .line 187
     .line 188
-    invoke-direct {v5, v6, v4}, Lac;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v5, v6, v4}, Lcc;-><init>(ILjava/lang/Object;)V
 
     .line 189
     .line 190
     .line 191
-    iget-object v4, v4, Lqu0;->cjea:Lve1;
+    iget-object v4, v4, Lmv0;->cjea:Ltf1;
 
     .line 192
     .line 193
-    new-instance v6, Li90;
+    new-instance v6, Lp90;
 
     .line 194
     .line 195
-    invoke-direct {v6, v2, v9, v5}, Li90;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v6, v2, v9, v5}, Lp90;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 196
     .line 197
     .line 198
-    invoke-virtual {v4, v6}, Lve1;->xwzp(Laf1;)V
+    invoke-virtual {v4, v6}, Ltf1;->xwzp(Lyf1;)V
 
     .line 199
     .line 200
@@ -3282,7 +3311,7 @@
 
     .line 208
     .line 209
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 210
     .line 211
@@ -3342,7 +3371,7 @@
 
     .line 235
     .line 236
-    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    iget-object v1, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Lwh3;
 
     .line 237
     .line 238
@@ -3351,11 +3380,11 @@
     .line 239
     .line 240
     .line 241
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 242
     .line 243
-    invoke-virtual {p0}, Ley;->A()V
+    invoke-virtual {p0}, Lhy;->A()V
 
     .line 244
     .line 245

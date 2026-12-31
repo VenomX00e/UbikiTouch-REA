@@ -1,130 +1,180 @@
 .class public final Lhv;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic nvkl:Lcom/google/android/material/carousel/CarouselLayoutManager;
+.field public bgdu:[F
 
-.field public final synthetic rqym:I
+.field public final cjea:Lev;
 
-.field public final xwzp:I
+.field public final nvkl:[Lgv;
+
+.field public rqym:F
+
+.field public tfhs:I
+
+.field public xwzp:F
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 0
-
-    .line 21
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 22
-    iput p1, p0, Lhv;->xwzp:I
-
-    return-void
-.end method
-
-.method public constructor <init>(Lcom/google/android/material/carousel/CarouselLayoutManager;I)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 5
 
     .line 1
-    iput p2, p0, Lhv;->rqym:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    packed-switch p2, :pswitch_data_0
-
     .line 4
+    const/high16 v0, 0x40400000    # 3.0f
+
     .line 5
     .line 6
-    iput-object p1, p0, Lhv;->nvkl:Lcom/google/android/material/carousel/CarouselLayoutManager;
+    iput v0, p0, Lhv;->xwzp:F
 
     .line 7
     .line 8
-    const/4 p1, 0x1
+    const/high16 v0, 0x41a00000    # 20.0f
 
     .line 9
-    invoke-direct {p0, p1}, Lhv;-><init>(I)V
-
     .line 10
+    iput v0, p0, Lhv;->rqym:F
+
     .line 11
     .line 12
-    return-void
+    const/16 v0, 0x40
 
     .line 13
-    :pswitch_0
-    iput-object p1, p0, Lhv;->nvkl:Lcom/google/android/material/carousel/CarouselLayoutManager;
-
     .line 14
-    .line 15
-    const/4 p1, 0x0
+    new-array v1, v0, [Lgv;
 
+    .line 15
     .line 16
-    invoke-direct {p0, p1}, Lhv;-><init>(I)V
+    iput-object v1, p0, Lhv;->nvkl:[Lgv;
 
     .line 17
     .line 18
+    const/4 v1, 0x0
+
     .line 19
-    return-void
+    iput v1, p0, Lhv;->tfhs:I
 
     .line 20
-    nop
-
     .line 21
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    const/16 v2, 0xa00
+
+    .line 22
+    .line 23
+    new-array v2, v2, [F
+
+    .line 24
+    .line 25
+    iput-object v2, p0, Lhv;->bgdu:[F
+
+    .line 26
+    .line 27
+    new-instance v2, Lev;
+
+    .line 28
+    .line 29
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    .line 30
+    .line 31
+    .line 32
+    iput-object v2, p0, Lhv;->cjea:Lev;
+
+    .line 33
+    .line 34
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 35
+    .line 36
+    iget-object v2, p0, Lhv;->nvkl:[Lgv;
+
+    .line 37
+    .line 38
+    new-instance v3, Lgv;
+
+    .line 39
+    .line 40
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    .line 41
+    .line 42
+    .line 43
+    const/4 v4, 0x1
+
+    .line 44
+    iput-boolean v4, v3, Lgv;->c:Z
+
+    .line 45
+    .line 46
+    aput-object v3, v2, v1
+
+    .line 47
+    .line 48
+    add-int/lit8 v1, v1, 0x1
+
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp()I
-    .locals 2
+.method public final xwzp(I)Lgv;
+    .locals 1
 
     .line 1
-    iget v0, p0, Lhv;->rqym:I
+    iget-object v0, p0, Lhv;->nvkl:[Lgv;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    if-gez p1, :cond_0
 
     .line 4
-    packed-switch v0, :pswitch_data_0
-
     .line 5
-    .line 6
-    .line 7
-    iget-object p0, p0, Lhv;->nvkl:Lcom/google/android/material/carousel/CarouselLayoutManager;
+    const/4 p0, 0x0
 
+    .line 6
+    aget-object p0, v0, p0
+
+    .line 7
     .line 8
+    return-object p0
+
     .line 9
-    invoke-virtual {p0}, Lcom/google/android/material/carousel/CarouselLayoutManager;->L0()Z
+    :cond_0
+    iget p0, p0, Lhv;->tfhs:I
 
     .line 10
     .line 11
-    .line 12
-    move-result v0
+    if-lt p1, p0, :cond_1
 
+    .line 12
     .line 13
-    if-eqz v0, :cond_0
+    add-int/lit8 p0, p0, -0x1
 
     .line 14
     .line 15
-    iget v1, p0, Landroidx/recyclerview/widget/bgdu;->l:I
+    aget-object p0, v0, p0
 
     .line 16
     .line 17
-    :cond_0
-    :pswitch_0
-    return v1
+    return-object p0
 
     .line 18
-    nop
+    :cond_1
+    aget-object p0, v0, p1
 
     .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 20
+    return-object p0
 .end method

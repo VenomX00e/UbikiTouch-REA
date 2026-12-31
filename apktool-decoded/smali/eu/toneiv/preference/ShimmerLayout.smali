@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/ShimmerLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -82,7 +82,7 @@
     .line 24
     .line 25
     .line 26
-    sget p2, Ll92;->status_loading_highlight:I
+    sget p2, Lia2;->status_loading_highlight:I
 
     .line 27
     .line 28
@@ -255,14 +255,14 @@
 
     .line 56
     .line 57
-    new-instance v1, Lhs;
+    new-instance v1, Lks;
 
     .line 58
     .line 59
     const/4 v2, 0x5
 
     .line 60
-    invoke-direct {v1, v2, p0}, Lhs;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, Lks;-><init>(ILjava/lang/Object;)V
 
     .line 61
     .line 62

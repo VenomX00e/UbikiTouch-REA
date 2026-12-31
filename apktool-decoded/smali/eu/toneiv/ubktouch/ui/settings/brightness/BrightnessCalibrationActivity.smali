@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;
-.super Lph;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lrh;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -12,9 +12,9 @@
 
 .field public b:Ljava/lang/Float;
 
-.field public cjea:Lv6;
+.field public cjea:Lx6;
 
-.field public mpow:Lms;
+.field public mpow:Lps;
 
 
 # direct methods
@@ -58,21 +58,21 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lms;
+    new-instance v0, Lps;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Lms;-><init>()V
+    invoke-direct {v0}, Lps;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lms;
+    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lps;
 
     .line 10
     .line 11
@@ -105,7 +105,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lph;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p0}, Lrh;->getResources()Landroid/content/res/Resources;
 
     .line 2
     .line 3
@@ -146,11 +146,11 @@
     .locals 11
 
     .line 1
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lv6;->k:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->k:Landroid/widget/LinearLayout;
 
     .line 4
     .line 5
@@ -159,11 +159,11 @@
     .line 6
     .line 7
     .line 8
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lms;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lps;
 
     .line 9
     .line 10
-    iget-object v0, v0, Lms;->xwzp:Ljava/util/ArrayList;
+    iget-object v0, v0, Lps;->xwzp:Ljava/util/ArrayList;
 
     .line 11
     .line 12
@@ -204,15 +204,15 @@
     move-result-object v1
 
     .line 30
-    check-cast v1, Lls;
+    check-cast v1, Los;
 
     .line 31
     .line 32
-    iget-object v2, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v2, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 33
     .line 34
-    iget-object v2, v2, Lv6;->k:Landroid/widget/LinearLayout;
+    iget-object v2, v2, Lx6;->k:Landroid/widget/LinearLayout;
 
     .line 35
     .line 36
@@ -325,7 +325,7 @@
     move-result-object v6
 
     .line 93
-    iget v9, v1, Lls;->xwzp:F
+    iget v9, v1, Los;->xwzp:F
 
     .line 94
     .line 95
@@ -393,7 +393,7 @@
     move-result-object v7
 
     .line 129
-    iget v8, v1, Lls;->rqym:F
+    iget v8, v1, Los;->rqym:F
 
     .line 130
     .line 131
@@ -474,7 +474,7 @@
     .line 170
     .line 171
     .line 172
-    sget v8, Lda2;->ic_delete_36dp:I
+    sget v8, Lza2;->ic_delete_36dp:I
 
     .line 173
     .line 174
@@ -488,7 +488,7 @@
     .line 178
     .line 179
     .line 180
-    sget v4, Lub2;->delete_this_point:I
+    sget v4, Lqc2;->delete_this_point:I
 
     .line 181
     .line 182
@@ -505,14 +505,14 @@
     .line 187
     .line 188
     .line 189
-    new-instance v4, Lk3;
+    new-instance v4, Lm3;
 
     .line 190
     .line 191
     const/4 v8, 0x5
 
     .line 192
-    invoke-direct {v4, p0, v8, v1}, Lk3;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v4, p0, v8, v1}, Lm3;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 193
     .line 194
@@ -554,11 +554,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lv6;->h:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->h:Landroid/widget/LinearLayout;
 
     .line 4
     .line 5
@@ -570,11 +570,11 @@
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 10
     .line 11
-    iget-object v0, v0, Lv6;->v:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->v:Landroid/widget/LinearLayout;
 
     .line 12
     .line 13
@@ -587,11 +587,11 @@
     .line 16
     .line 17
     .line 18
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 19
     .line 20
-    iget-object v0, v0, Lv6;->l:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->l:Landroid/widget/LinearLayout;
 
     .line 21
     .line 22
@@ -600,11 +600,11 @@
     .line 23
     .line 24
     .line 25
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 26
     .line 27
-    iget-object v0, v0, Lv6;->m:Landroid/widget/Button;
+    iget-object v0, v0, Lx6;->m:Landroid/widget/Button;
 
     .line 28
     .line 29
@@ -613,11 +613,11 @@
     .line 30
     .line 31
     .line 32
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 33
     .line 34
-    iget-object p0, p0, Lv6;->f:Landroid/widget/Button;
+    iget-object p0, p0, Lx6;->f:Landroid/widget/Button;
 
     .line 35
     .line 36
@@ -633,11 +633,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lv6;->h:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->h:Landroid/widget/LinearLayout;
 
     .line 4
     .line 5
@@ -650,11 +650,11 @@
     .line 8
     .line 9
     .line 10
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 11
     .line 12
-    iget-object v0, v0, Lv6;->v:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->v:Landroid/widget/LinearLayout;
 
     .line 13
     .line 14
@@ -663,11 +663,11 @@
     .line 15
     .line 16
     .line 17
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 18
     .line 19
-    iget-object v0, v0, Lv6;->l:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->l:Landroid/widget/LinearLayout;
 
     .line 20
     .line 21
@@ -679,11 +679,11 @@
     .line 23
     .line 24
     .line 25
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 26
     .line 27
-    iget-object v0, v0, Lv6;->m:Landroid/widget/Button;
+    iget-object v0, v0, Lx6;->m:Landroid/widget/Button;
 
     .line 28
     .line 29
@@ -692,11 +692,11 @@
     .line 30
     .line 31
     .line 32
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 33
     .line 34
-    iget-object v0, v0, Lv6;->f:Landroid/widget/Button;
+    iget-object v0, v0, Lx6;->f:Landroid/widget/Button;
 
     .line 35
     .line 36
@@ -705,11 +705,11 @@
     .line 37
     .line 38
     .line 39
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 40
     .line 41
-    iget-object v0, v0, Lv6;->g:Landroid/widget/EditText;
+    iget-object v0, v0, Lx6;->g:Landroid/widget/EditText;
 
     .line 42
     .line 43
@@ -722,11 +722,11 @@
     .line 46
     .line 47
     .line 48
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 49
     .line 50
-    iget-object v0, v0, Lv6;->g:Landroid/widget/EditText;
+    iget-object v0, v0, Lx6;->g:Landroid/widget/EditText;
 
     .line 51
     .line 52
@@ -750,11 +750,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lms;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lps;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lms;->xwzp()Z
+    invoke-virtual {v0}, Lps;->xwzp()Z
 
     .line 4
     .line 5
@@ -762,7 +762,7 @@
     move-result v0
 
     .line 7
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 8
     .line 9
@@ -770,7 +770,7 @@
 
     .line 10
     .line 11
-    iget-object p0, p0, Lv6;->u:Landroid/widget/TextView;
+    iget-object p0, p0, Lx6;->u:Landroid/widget/TextView;
 
     .line 12
     .line 13
@@ -787,7 +787,7 @@
 
     .line 19
     :cond_0
-    iget-object p0, p0, Lv6;->u:Landroid/widget/TextView;
+    iget-object p0, p0, Lx6;->u:Landroid/widget/TextView;
 
     .line 20
     .line 21
@@ -855,7 +855,7 @@
     move-result v0
 
     .line 25
-    invoke-static {v0}, Lqc;->H(F)I
+    invoke-static {v0}, Lsc;->I(F)I
 
     .line 26
     .line 27
@@ -863,7 +863,7 @@
     move-result v0
 
     .line 29
-    new-instance v1, Lq22;
+    new-instance v1, Ln32;
 
     .line 30
     .line 31
@@ -880,16 +880,16 @@
     move-result-object v2
 
     .line 38
-    invoke-virtual {v1, v2}, Lq22;->xwzp(Landroid/content/Context;)V
+    invoke-virtual {v1, v2}, Ln32;->xwzp(Landroid/content/Context;)V
 
     .line 39
     .line 40
     .line 41
-    new-instance v2, Lr22;
+    new-instance v2, Lo32;
 
     .line 42
     .line 43
-    invoke-direct {v2, v1}, Lr22;-><init>(Lq22;)V
+    invoke-direct {v2, v1}, Lo32;-><init>(Ln32;)V
 
     .line 44
     .line 45
@@ -903,11 +903,11 @@
     .line 49
     .line 50
     .line 51
-    new-instance v3, Lbr1;
+    new-instance v3, Lyr1;
 
     .line 52
     .line 53
-    invoke-direct {v3, v2}, Lnh1;-><init>(Lr22;)V
+    invoke-direct {v3, v2}, Lki1;-><init>(Lo32;)V
 
     .line 54
     .line 55
@@ -920,7 +920,7 @@
     move-result-object v1
 
     .line 60
-    check-cast v1, Lr22;
+    check-cast v1, Lo32;
 
     .line 61
     .line 62
@@ -928,16 +928,16 @@
 
     .line 63
     .line 64
-    invoke-static {v1, p0, v2, v0}, Lan2;->k(Lr22;Landroid/content/Context;Ljava/lang/String;I)V
+    invoke-static {v1, p0, v2, v0}, Leo2;->k(Lo32;Landroid/content/Context;Ljava/lang/String;I)V
 
     .line 65
     .line 66
     .line 67
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 68
     .line 69
-    iget-object v0, v0, Lv6;->h:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->h:Landroid/widget/LinearLayout;
 
     .line 70
     .line 71
@@ -950,11 +950,11 @@
     .line 74
     .line 75
     .line 76
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 77
     .line 78
-    iget-object v0, v0, Lv6;->v:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->v:Landroid/widget/LinearLayout;
 
     .line 79
     .line 80
@@ -966,11 +966,11 @@
     .line 82
     .line 83
     .line 84
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 85
     .line 86
-    iget-object v0, v0, Lv6;->l:Landroid/widget/LinearLayout;
+    iget-object v0, v0, Lx6;->l:Landroid/widget/LinearLayout;
 
     .line 87
     .line 88
@@ -979,11 +979,11 @@
     .line 89
     .line 90
     .line 91
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 92
     .line 93
-    iget-object v0, v0, Lv6;->m:Landroid/widget/Button;
+    iget-object v0, v0, Lx6;->m:Landroid/widget/Button;
 
     .line 94
     .line 95
@@ -992,11 +992,11 @@
     .line 96
     .line 97
     .line 98
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 99
     .line 100
-    iget-object v0, v0, Lv6;->f:Landroid/widget/Button;
+    iget-object v0, v0, Lx6;->f:Landroid/widget/Button;
 
     .line 101
     .line 102
@@ -1005,15 +1005,15 @@
     .line 103
     .line 104
     .line 105
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 106
     .line 107
-    iget-object v0, v0, Lv6;->p:Landroid/widget/TextView;
+    iget-object v0, v0, Lx6;->p:Landroid/widget/TextView;
 
     .line 108
     .line 109
-    sget v1, Lub2;->current_point:I
+    sget v1, Lqc2;->current_point:I
 
     .line 110
     .line 111
@@ -1022,19 +1022,19 @@
     .line 112
     .line 113
     .line 114
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 115
     .line 116
-    iget-object v0, v0, Lv6;->q:Landroid/widget/TextView;
+    iget-object v0, v0, Lx6;->q:Landroid/widget/TextView;
 
     .line 117
     .line 118
-    sget v1, Lub2;->target_sent_x:I
+    sget v1, Lqc2;->target_sent_x:I
 
     .line 119
     .line 120
-    invoke-static {p0, v1}, Lqk;->B(Landroid/content/Context;I)Ljava/lang/String;
+    invoke-static {p0, v1}, Ltk;->A(Landroid/content/Context;I)Ljava/lang/String;
 
     .line 121
     .line 122
@@ -1091,11 +1091,11 @@
     .line 147
     .line 148
     .line 149
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 150
     .line 151
-    iget-object v0, v0, Lv6;->i:Landroid/widget/EditText;
+    iget-object v0, v0, Lx6;->i:Landroid/widget/EditText;
 
     .line 152
     .line 153
@@ -1108,11 +1108,11 @@
     .line 156
     .line 157
     .line 158
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 159
     .line 160
-    iget-object v0, v0, Lv6;->i:Landroid/widget/EditText;
+    iget-object v0, v0, Lx6;->i:Landroid/widget/EditText;
 
     .line 161
     .line 162
@@ -1124,11 +1124,11 @@
     .line 164
     .line 165
     .line 166
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 167
     .line 168
-    iget-object p0, p0, Lv6;->i:Landroid/widget/EditText;
+    iget-object p0, p0, Lx6;->i:Landroid/widget/EditText;
 
     .line 169
     .line 170
@@ -1149,11 +1149,11 @@
     .line 2
     .line 3
     .line 4
-    sget p1, Lmb2;->activity_brightness_calibration:I
+    sget p1, Lic2;->activity_brightness_calibration:I
 
     .line 5
     .line 6
-    invoke-static {p0, p1}, Ls70;->nvkl(Landroid/app/Activity;I)Lef3;
+    invoke-static {p0, p1}, Lz70;->nvkl(Landroid/app/Activity;I)Lhg3;
 
     .line 7
     .line 8
@@ -1161,50 +1161,50 @@
     move-result-object p1
 
     .line 10
-    check-cast p1, Lv6;
+    check-cast p1, Lx6;
 
     .line 11
     .line 12
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 13
     .line 14
-    iget-object p1, p1, Lv6;->e:Lcom/google/android/material/appbar/AppBarLayout;
+    iget-object p1, p1, Lx6;->e:Lcom/google/android/material/appbar/AppBarLayout;
 
     .line 15
     .line 16
-    invoke-static {p1}, Lqk;->T(Landroid/view/View;)V
+    invoke-static {p1}, Ltk;->U(Landroid/view/View;)V
 
     .line 17
     .line 18
     .line 19
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 20
     .line 21
-    iget-object p1, p1, Lv6;->n:Landroid/widget/ScrollView;
+    iget-object p1, p1, Lx6;->n:Landroid/widget/ScrollView;
 
     .line 22
     .line 23
-    invoke-static {p1}, Lqk;->V(Landroid/view/View;)V
+    invoke-static {p1}, Ltk;->W(Landroid/view/View;)V
 
     .line 24
     .line 25
     .line 26
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 27
     .line 28
-    iget-object p1, p1, Lv6;->s:Landroidx/appcompat/widget/Toolbar;
+    iget-object p1, p1, Lx6;->s:Landroidx/appcompat/widget/Toolbar;
 
     .line 29
     .line 30
-    invoke-virtual {p0, p1}, Lph;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-virtual {p0, p1}, Lrh;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 31
     .line 32
     .line 33
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 34
     .line 35
@@ -1219,7 +1219,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 41
     .line 42
@@ -1227,16 +1227,16 @@
     move-result-object p1
 
     .line 44
-    sget v1, Lub2;->brightness_slider_calibration_title:I
+    sget v1, Lqc2;->brightness_slider_calibration_title:I
 
     .line 45
     .line 46
-    invoke-virtual {p1, v1}, Lw2;->n(I)V
+    invoke-virtual {p1, v1}, Ly2;->n(I)V
 
     .line 47
     .line 48
     .line 49
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 50
     .line 51
@@ -1244,28 +1244,28 @@
     move-result-object p1
 
     .line 53
-    invoke-virtual {p1, v0}, Lw2;->g(Z)V
+    invoke-virtual {p1, v0}, Ly2;->g(Z)V
 
     .line 54
     .line 55
     .line 56
     :cond_0
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 57
     .line 58
-    iget-object p1, p1, Lv6;->o:Landroid/widget/Button;
+    iget-object p1, p1, Lx6;->o:Landroid/widget/Button;
 
     .line 59
     .line 60
-    new-instance v1, Lks;
+    new-instance v1, Lns;
 
     .line 61
     .line 62
     const/4 v2, 0x0
 
     .line 63
-    invoke-direct {v1, p0, v2}, Lks;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
+    invoke-direct {v1, p0, v2}, Lns;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
 
     .line 64
     .line 65
@@ -1275,19 +1275,19 @@
     .line 67
     .line 68
     .line 69
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 70
     .line 71
-    iget-object p1, p1, Lv6;->j:Landroid/widget/Button;
+    iget-object p1, p1, Lx6;->j:Landroid/widget/Button;
 
     .line 72
     .line 73
-    new-instance v1, Lks;
+    new-instance v1, Lns;
 
     .line 74
     .line 75
-    invoke-direct {v1, p0, v0}, Lks;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
+    invoke-direct {v1, p0, v0}, Lns;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
 
     .line 76
     .line 77
@@ -1297,22 +1297,22 @@
     .line 79
     .line 80
     .line 81
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 82
     .line 83
-    iget-object p1, p1, Lv6;->t:Landroid/widget/Button;
+    iget-object p1, p1, Lx6;->t:Landroid/widget/Button;
 
     .line 84
     .line 85
-    new-instance v1, Lks;
+    new-instance v1, Lns;
 
     .line 86
     .line 87
     const/4 v2, 0x2
 
     .line 88
-    invoke-direct {v1, p0, v2}, Lks;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
+    invoke-direct {v1, p0, v2}, Lns;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
 
     .line 89
     .line 90
@@ -1322,22 +1322,22 @@
     .line 92
     .line 93
     .line 94
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 95
     .line 96
-    iget-object p1, p1, Lv6;->r:Landroid/widget/Button;
+    iget-object p1, p1, Lx6;->r:Landroid/widget/Button;
 
     .line 97
     .line 98
-    new-instance v1, Lks;
+    new-instance v1, Lns;
 
     .line 99
     .line 100
     const/4 v2, 0x3
 
     .line 101
-    invoke-direct {v1, p0, v2}, Lks;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
+    invoke-direct {v1, p0, v2}, Lns;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
 
     .line 102
     .line 103
@@ -1347,22 +1347,22 @@
     .line 105
     .line 106
     .line 107
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 108
     .line 109
-    iget-object p1, p1, Lv6;->m:Landroid/widget/Button;
+    iget-object p1, p1, Lx6;->m:Landroid/widget/Button;
 
     .line 110
     .line 111
-    new-instance v1, Lks;
+    new-instance v1, Lns;
 
     .line 112
     .line 113
     const/4 v2, 0x4
 
     .line 114
-    invoke-direct {v1, p0, v2}, Lks;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
+    invoke-direct {v1, p0, v2}, Lns;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
 
     .line 115
     .line 116
@@ -1372,22 +1372,22 @@
     .line 118
     .line 119
     .line 120
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lx6;
 
     .line 121
     .line 122
-    iget-object p1, p1, Lv6;->f:Landroid/widget/Button;
+    iget-object p1, p1, Lx6;->f:Landroid/widget/Button;
 
     .line 123
     .line 124
-    new-instance v1, Lks;
+    new-instance v1, Lns;
 
     .line 125
     .line 126
     const/4 v2, 0x5
 
     .line 127
-    invoke-direct {v1, p0, v2}, Lks;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
+    invoke-direct {v1, p0, v2}, Lns;-><init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
 
     .line 128
     .line 129
@@ -1409,7 +1409,7 @@
 
     .line 138
     .line 139
-    sget p1, Lub2;->permission_changed_settings_is_required:I
+    sget p1, Lqc2;->permission_changed_settings_is_required:I
 
     .line 140
     .line 141
@@ -1461,7 +1461,7 @@
 
     .line 166
     :cond_1
-    invoke-static {}, Lvl1;->v()Lms;
+    invoke-static {}, Lum1;->v()Lps;
 
     .line 167
     .line 168
@@ -1469,7 +1469,7 @@
     move-result-object p1
 
     .line 170
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lms;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lps;
 
     .line 171
     .line 172
@@ -1489,7 +1489,7 @@
     move-result-object p1
 
     .line 180
-    sget-object v0, Lqj1;->rqym:Lcom/tencent/mmkv/MMKV;
+    sget-object v0, Lpk1;->rqym:Lcom/tencent/mmkv/MMKV;
 
     .line 181
     .line 182

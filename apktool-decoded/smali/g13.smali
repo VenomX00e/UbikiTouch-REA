@@ -1,8 +1,133 @@
-.class public interface abstract Lg13;
+.class public final Lg13;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract tfhs()Ljava/lang/Object;
+# instance fields
+.field public final bgdu:Landroid/widget/ImageView;
+
+.field public final nvkl:Landroid/widget/ImageView;
+
+.field public final rqym:Landroid/widget/TextView;
+
+.field public final tfhs:Landroid/widget/ImageView;
+
+.field public final xwzp:Landroid/widget/TextView;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const v0, 0x1020014
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    check-cast v0, Landroid/widget/TextView;
+
+    .line 12
+    .line 13
+    iput-object v0, p0, Lg13;->xwzp:Landroid/widget/TextView;
+
+    .line 14
+    .line 15
+    const v0, 0x1020015
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    check-cast v0, Landroid/widget/TextView;
+
+    .line 23
+    .line 24
+    iput-object v0, p0, Lg13;->rqym:Landroid/widget/TextView;
+
+    .line 25
+    .line 26
+    const v0, 0x1020007
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    check-cast v0, Landroid/widget/ImageView;
+
+    .line 34
+    .line 35
+    iput-object v0, p0, Lg13;->nvkl:Landroid/widget/ImageView;
+
+    .line 36
+    .line 37
+    const v0, 0x1020008
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v0
+
+    .line 44
+    check-cast v0, Landroid/widget/ImageView;
+
+    .line 45
+    .line 46
+    iput-object v0, p0, Lg13;->tfhs:Landroid/widget/ImageView;
+
+    .line 47
+    .line 48
+    sget v0, Llb2;->edit_query:I
+
+    .line 49
+    .line 50
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    check-cast p1, Landroid/widget/ImageView;
+
+    .line 55
+    .line 56
+    iput-object p1, p0, Lg13;->bgdu:Landroid/widget/ImageView;
+
+    .line 57
+    .line 58
+    return-void
 .end method

@@ -1,46 +1,44 @@
-.class public final Ldh;
+.class public interface abstract Ldh;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final xwzp:Ldh;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ldh;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Ldh;->xwzp:Ldh;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final xwzp(IZ)I
-    .locals 0
+.method public abstract a(Lqp;)V
+.end method
 
-    .line 1
-    invoke-static {p1, p2}, Landroid/view/SoundEffectConstants;->getConstantForFocusDirection(IZ)I
+.method public abstract b()Ljava/lang/String;
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+.method public abstract bgdu()Z
+.end method
 
-    .line 5
-    return p0
+.method public abstract c()Z
+.end method
+
+.method public abstract cjea()[Lvl0;
+.end method
+
+.method public abstract disconnect()V
+.end method
+
+.method public abstract e(Lea3;)V
+.end method
+
+.method public abstract isConnected()Z
+.end method
+
+.method public abstract mpow()V
+.end method
+
+.method public abstract nvkl(Ljava/lang/String;)V
+.end method
+
+.method public abstract rqym(Lcom/google/android/gms/common/internal/IAccountAccessor;Ljava/util/Set;)V
+.end method
+
+.method public abstract tfhs()I
+.end method
+
+.method public abstract xwzp()Ljava/util/Set;
 .end method

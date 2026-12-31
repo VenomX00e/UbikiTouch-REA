@@ -1,27 +1,14 @@
-.class public final synthetic Lua1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lua1;
+.super Lpa1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:Landroid/widget/LinearLayout;
-
-.field public final synthetic b:Landroid/content/Context;
-
-.field public final synthetic c:Ljava/util/ArrayList;
-
-.field public final synthetic cjea:Leu/toneiv/ubktouch/service/LauncherShortcuts;
-
-.field public final synthetic d:[Landroidx/core/graphics/drawable/IconCompat;
-
-.field public final synthetic mpow:Lh9;
+.field public final cjea:Ljava/io/Serializable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Leu/toneiv/ubktouch/service/LauncherShortcuts;Lh9;Landroid/widget/LinearLayout;Landroid/content/Context;Ljava/util/ArrayList;[Landroidx/core/graphics/drawable/IconCompat;)V
+.method public constructor <init>(Ljava/lang/Boolean;)V
     .locals 0
 
     .line 1
@@ -30,250 +17,952 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lua1;->cjea:Leu/toneiv/ubktouch/service/LauncherShortcuts;
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lua1;->mpow:Lh9;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lua1;->a:Landroid/widget/LinearLayout;
+    iput-object p1, p0, Lua1;->cjea:Ljava/io/Serializable;
 
+    .line 8
     .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Number;)V
+    .locals 0
+
     .line 10
-    iput-object p4, p0, Lua1;->b:Landroid/content/Context;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object p1, p0, Lua1;->cjea:Ljava/io/Serializable;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
     .line 12
-    iput-object p5, p0, Lua1;->c:Ljava/util/ArrayList;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 13
-    .line 14
-    iput-object p6, p0, Lua1;->d:[Landroidx/core/graphics/drawable/IconCompat;
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 15
-    .line 16
+    iput-object p1, p0, Lua1;->cjea:Ljava/io/Serializable;
+
     return-void
+.end method
+
+.method public static bgdu(Lua1;)Z
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lua1;->cjea:Ljava/io/Serializable;
+
+    .line 2
+    .line 3
+    instance-of v0, p0, Ljava/lang/Number;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    check-cast p0, Ljava/lang/Number;
+
+    .line 8
+    .line 9
+    instance-of v0, p0, Ljava/math/BigInteger;
+
+    .line 10
+    .line 11
+    if-nez v0, :cond_0
+
+    .line 12
+    .line 13
+    instance-of v0, p0, Ljava/lang/Long;
+
+    .line 14
+    .line 15
+    if-nez v0, :cond_0
+
+    .line 16
+    .line 17
+    instance-of v0, p0, Ljava/lang/Integer;
+
+    .line 18
+    .line 19
+    if-nez v0, :cond_0
+
+    .line 20
+    .line 21
+    instance-of v0, p0, Ljava/lang/Short;
+
+    .line 22
+    .line 23
+    if-nez v0, :cond_0
+
+    .line 24
+    .line 25
+    instance-of p0, p0, Ljava/lang/Byte;
+
+    .line 26
+    .line 27
+    if-eqz p0, :cond_1
+
+    .line 28
+    .line 29
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 30
+    return p0
+
+    .line 31
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 32
+    return p0
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 10
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lua1;->mpow:Lh9;
+    if-ne p0, p1, :cond_0
 
     .line 2
     .line 3
-    iget-object v0, v0, Lh9;->f:Landroid/widget/FrameLayout;
+    goto/16 :goto_5
 
     .line 4
     .line 5
-    sget v1, Leu/toneiv/ubktouch/service/LauncherShortcuts;->b:I
+    :cond_0
+    if-eqz p1, :cond_d
 
     .line 6
     .line 7
-    iget-object v1, p0, Lua1;->cjea:Leu/toneiv/ubktouch/service/LauncherShortcuts;
+    const-class v0, Lua1;
 
     .line 8
     .line 9
-    invoke-virtual {v1}, Landroid/app/Activity;->isFinishing()Z
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 10
     .line 11
     .line 12
-    move-result v2
+    move-result-object v1
 
     .line 13
-    if-nez v2, :cond_1
+    if-eq v0, v1, :cond_1
 
     .line 14
     .line 15
-    invoke-virtual {v1}, Landroid/app/Activity;->isDestroyed()Z
+    goto/16 :goto_6
 
     .line 16
     .line 17
-    .line 18
-    move-result v2
+    :cond_1
+    check-cast p1, Lua1;
 
+    .line 18
     .line 19
-    if-eqz v2, :cond_0
+    iget-object v0, p1, Lua1;->cjea:Ljava/io/Serializable;
 
     .line 20
     .line 21
-    goto :goto_0
+    iget-object v1, p0, Lua1;->cjea:Ljava/io/Serializable;
 
     .line 22
-    :cond_0
-    iget-object v2, p0, Lua1;->a:Landroid/widget/LinearLayout;
-
     .line 23
-    .line 24
-    invoke-virtual {v0, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    if-nez v1, :cond_2
 
+    .line 24
     .line 25
+    if-nez v0, :cond_d
+
     .line 26
     .line 27
-    new-instance v3, Lq2;
+    goto/16 :goto_5
 
     .line 28
     .line 29
-    const/4 v9, 0x1
+    :cond_2
+    invoke-static {p0}, Lua1;->bgdu(Lua1;)Z
 
     .line 30
-    iget-object v4, p0, Lua1;->b:Landroid/content/Context;
-
     .line 31
     .line 32
-    iget-object v5, p0, Lua1;->c:Ljava/util/ArrayList;
+    move-result v2
 
     .line 33
+    if-eqz v2, :cond_5
+
     .line 34
-    iget-object v8, p0, Lua1;->d:[Landroidx/core/graphics/drawable/IconCompat;
-
     .line 35
+    invoke-static {p1}, Lua1;->bgdu(Lua1;)Z
+
     .line 36
-    move-object v6, v4
-
     .line 37
-    move-object v7, v5
-
     .line 38
-    invoke-direct/range {v3 .. v9}, Lq2;-><init>(Landroid/content/Context;Ljava/util/ArrayList;Landroid/content/Context;Ljava/lang/Object;[Ljava/lang/Object;I)V
+    move-result v2
 
     .line 39
+    if-eqz v2, :cond_5
+
     .line 40
     .line 41
-    const-string p0, "layout_inflater"
+    instance-of v1, v1, Ljava/math/BigInteger;
 
     .line 42
     .line 43
-    invoke-virtual {v4, p0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    if-nez v1, :cond_4
 
     .line 44
     .line 45
-    .line 46
-    move-result-object p0
+    instance-of v0, v0, Ljava/math/BigInteger;
 
+    .line 46
     .line 47
-    check-cast p0, Landroid/view/LayoutInflater;
+    if-eqz v0, :cond_3
 
     .line 48
     .line 49
-    sget v2, Lmb2;->dialog_list_shortcuts:I
+    goto :goto_0
 
     .line 50
+    :cond_3
+    invoke-virtual {p0}, Lua1;->rqym()Ljava/lang/Number;
+
     .line 51
-    const/4 v4, 0x0
-
     .line 52
-    invoke-virtual {p0, v2, v4}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
-
     .line 53
-    .line 54
-    .line 55
     move-result-object p0
 
-    .line 56
-    sget v2, Lta2;->lv_shortcuts:I
+    .line 54
+    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
 
+    .line 55
+    .line 56
     .line 57
+    move-result-wide v0
+
     .line 58
-    invoke-virtual {p0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1}, Lua1;->rqym()Ljava/lang/Number;
 
     .line 59
     .line 60
     .line 61
-    move-result-object v2
+    move-result-object p0
 
     .line 62
-    check-cast v2, Landroid/widget/ListView;
+    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
 
     .line 63
     .line 64
-    const/4 v4, 0x1
-
     .line 65
-    invoke-virtual {v2, v4}, Landroid/view/View;->setNestedScrollingEnabled(Z)V
+    move-result-wide p0
 
     .line 66
+    cmp-long p0, v0, p0
+
     .line 67
     .line 68
-    invoke-virtual {v2, v3}, Landroid/widget/ListView;->setAdapter(Landroid/widget/ListAdapter;)V
+    if-nez p0, :cond_d
 
     .line 69
     .line 70
-    .line 71
-    invoke-virtual {v2, v4}, Landroid/widget/AbsListView;->setChoiceMode(I)V
+    goto/16 :goto_5
 
+    .line 71
     .line 72
+    :cond_4
+    :goto_0
+    invoke-virtual {p0}, Lua1;->xwzp()Ljava/math/BigInteger;
+
     .line 73
     .line 74
-    new-instance v3, Lva1;
-
     .line 75
+    move-result-object p0
+
     .line 76
-    invoke-direct {v3, v1, v5}, Lva1;-><init>(Leu/toneiv/ubktouch/service/LauncherShortcuts;Ljava/util/ArrayList;)V
+    invoke-virtual {p1}, Lua1;->xwzp()Ljava/math/BigInteger;
 
     .line 77
     .line 78
     .line 79
-    invoke-virtual {v2, v3}, Landroid/widget/AdapterView;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
+    move-result-object p1
 
     .line 80
+    invoke-virtual {p0, p1}, Ljava/math/BigInteger;->equals(Ljava/lang/Object;)Z
+
     .line 81
     .line 82
-    new-instance v3, Landroid/graphics/drawable/ColorDrawable;
-
     .line 83
+    move-result p0
+
     .line 84
-    sget v5, Ll92;->icons_tint:I
+    return p0
 
     .line 85
-    .line 86
-    invoke-virtual {v1, v5}, Landroid/content/Context;->getColor(I)I
+    :cond_5
+    instance-of v2, v1, Ljava/lang/Number;
 
+    .line 86
     .line 87
+    if-eqz v2, :cond_c
+
     .line 88
     .line 89
-    move-result v1
+    instance-of v2, v0, Ljava/lang/Number;
 
     .line 90
-    invoke-direct {v3, v1}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
-
     .line 91
+    if-eqz v2, :cond_c
+
     .line 92
     .line 93
-    invoke-virtual {v2, v3}, Landroid/widget/ListView;->setDivider(Landroid/graphics/drawable/Drawable;)V
+    instance-of v2, v1, Ljava/math/BigDecimal;
 
     .line 94
     .line 95
-    .line 96
-    invoke-virtual {v2, v4}, Landroid/widget/ListView;->setDividerHeight(I)V
+    if-eqz v2, :cond_8
 
+    .line 96
     .line 97
+    instance-of v2, v0, Ljava/math/BigDecimal;
+
     .line 98
     .line 99
-    new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
+    if-eqz v2, :cond_8
 
     .line 100
     .line 101
-    const/4 v2, -0x1
+    instance-of v2, v1, Ljava/math/BigDecimal;
 
     .line 102
-    invoke-direct {v1, v2, v2}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
-
     .line 103
+    if-eqz v2, :cond_6
+
     .line 104
     .line 105
-    invoke-virtual {v0, p0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    check-cast v1, Ljava/math/BigDecimal;
 
     .line 106
     .line 107
+    goto :goto_1
+
     .line 108
-    :cond_1
+    :cond_6
+    invoke-virtual {p0}, Lua1;->tfhs()Ljava/lang/String;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object p0
+
+    .line 112
+    invoke-static {p0}, Lub3;->N(Ljava/lang/String;)Ljava/math/BigDecimal;
+
+    .line 113
+    .line 114
+    .line 115
+    move-result-object v1
+
+    .line 116
+    :goto_1
+    instance-of p0, v0, Ljava/math/BigDecimal;
+
+    .line 117
+    .line 118
+    if-eqz p0, :cond_7
+
+    .line 119
+    .line 120
+    check-cast v0, Ljava/math/BigDecimal;
+
+    .line 121
+    .line 122
+    goto :goto_2
+
+    .line 123
+    :cond_7
+    invoke-virtual {p1}, Lua1;->tfhs()Ljava/lang/String;
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-object p0
+
+    .line 127
+    invoke-static {p0}, Lub3;->N(Ljava/lang/String;)Ljava/math/BigDecimal;
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-object v0
+
+    .line 131
+    :goto_2
+    invoke-virtual {v1, v0}, Ljava/math/BigDecimal;->compareTo(Ljava/math/BigDecimal;)I
+
+    .line 132
+    .line 133
+    .line 134
+    move-result p0
+
+    .line 135
+    if-nez p0, :cond_d
+
+    .line 136
+    .line 137
+    goto :goto_5
+
+    .line 138
+    :cond_8
+    instance-of v1, v1, Ljava/lang/Number;
+
+    .line 139
+    .line 140
+    if-eqz v1, :cond_9
+
+    .line 141
+    .line 142
+    invoke-virtual {p0}, Lua1;->rqym()Ljava/lang/Number;
+
+    .line 143
+    .line 144
+    .line 145
+    move-result-object p0
+
+    .line 146
+    invoke-virtual {p0}, Ljava/lang/Number;->doubleValue()D
+
+    .line 147
+    .line 148
+    .line 149
+    move-result-wide v1
+
+    .line 150
+    goto :goto_3
+
+    .line 151
+    :cond_9
+    invoke-virtual {p0}, Lua1;->tfhs()Ljava/lang/String;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object p0
+
+    .line 155
+    invoke-static {p0}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-wide v1
+
+    .line 159
+    :goto_3
+    instance-of p0, v0, Ljava/lang/Number;
+
+    .line 160
+    .line 161
+    if-eqz p0, :cond_a
+
+    .line 162
+    .line 163
+    invoke-virtual {p1}, Lua1;->rqym()Ljava/lang/Number;
+
+    .line 164
+    .line 165
+    .line 166
+    move-result-object p0
+
+    .line 167
+    invoke-virtual {p0}, Ljava/lang/Number;->doubleValue()D
+
+    .line 168
+    .line 169
+    .line 170
+    move-result-wide p0
+
+    .line 171
+    goto :goto_4
+
+    .line 172
+    :cond_a
+    invoke-virtual {p1}, Lua1;->tfhs()Ljava/lang/String;
+
+    .line 173
+    .line 174
+    .line 175
+    move-result-object p0
+
+    .line 176
+    invoke-static {p0}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
+
+    .line 177
+    .line 178
+    .line 179
+    move-result-wide p0
+
+    .line 180
+    :goto_4
+    cmpl-double v0, v1, p0
+
+    .line 181
+    .line 182
+    if-eqz v0, :cond_b
+
+    .line 183
+    .line 184
+    invoke-static {v1, v2}, Ljava/lang/Double;->isNaN(D)Z
+
+    .line 185
+    .line 186
+    .line 187
+    move-result v0
+
+    .line 188
+    if-eqz v0, :cond_d
+
+    .line 189
+    .line 190
+    invoke-static {p0, p1}, Ljava/lang/Double;->isNaN(D)Z
+
+    .line 191
+    .line 192
+    .line 193
+    move-result p0
+
+    .line 194
+    if-eqz p0, :cond_d
+
+    .line 195
+    .line 196
+    :cond_b
+    :goto_5
+    const/4 p0, 0x1
+
+    .line 197
+    return p0
+
+    .line 198
+    :cond_c
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 199
+    .line 200
+    .line 201
+    move-result p0
+
+    .line 202
+    return p0
+
+    .line 203
+    :cond_d
+    :goto_6
+    const/4 p0, 0x0
+
+    .line 204
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lua1;->cjea:Ljava/io/Serializable;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/16 p0, 0x1f
+
+    .line 6
+    .line 7
+    return p0
+
+    .line 8
+    :cond_0
+    invoke-static {p0}, Lua1;->bgdu(Lua1;)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v1
+
+    .line 12
+    const/16 v2, 0x20
+
+    .line 13
+    .line 14
+    if-eqz v1, :cond_1
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lua1;->rqym()Ljava/lang/Number;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p0
+
+    .line 20
+    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-wide v0
+
+    .line 24
     :goto_0
-    return-void
+    ushr-long v2, v0, v2
+
+    .line 25
+    .line 26
+    xor-long/2addr v0, v2
+
+    .line 27
+    long-to-int p0, v0
+
+    .line 28
+    return p0
+
+    .line 29
+    :cond_1
+    instance-of v1, v0, Ljava/lang/Number;
+
+    .line 30
+    .line 31
+    if-eqz v1, :cond_2
+
+    .line 32
+    .line 33
+    invoke-virtual {p0}, Lua1;->rqym()Ljava/lang/Number;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    invoke-virtual {p0}, Ljava/lang/Number;->doubleValue()D
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-wide v0
+
+    .line 41
+    invoke-static {v0, v1}, Ljava/lang/Double;->doubleToLongBits(D)J
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-wide v0
+
+    .line 45
+    goto :goto_0
+
+    .line 46
+    :cond_2
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p0
+
+    .line 50
+    return p0
+.end method
+
+.method public final rqym()Ljava/lang/Number;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lua1;->cjea:Ljava/io/Serializable;
+
+    .line 2
+    .line 3
+    instance-of v0, p0, Ljava/lang/Number;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p0, Ljava/lang/Number;
+
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    instance-of v0, p0, Ljava/lang/String;
+
+    .line 11
+    .line 12
+    if-eqz v0, :cond_1
+
+    .line 13
+    .line 14
+    new-instance v0, Lhd1;
+
+    .line 15
+    .line 16
+    check-cast p0, Ljava/lang/String;
+
+    .line 17
+    .line 18
+    invoke-direct {v0, p0}, Lhd1;-><init>(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-object v0
+
+    .line 22
+    :cond_1
+    const-string p0, "Primitive is neither a number nor a string"
+
+    .line 23
+    .line 24
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    const/4 p0, 0x0
+
+    .line 28
+    return-object p0
+.end method
+
+.method public final tfhs()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lua1;->cjea:Ljava/io/Serializable;
+
+    .line 2
+    .line 3
+    instance-of v1, v0, Ljava/lang/String;
+
+    .line 4
+    .line 5
+    if-eqz v1, :cond_0
+
+    .line 6
+    .line 7
+    check-cast v0, Ljava/lang/String;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    instance-of v1, v0, Ljava/lang/Number;
+
+    .line 11
+    .line 12
+    if-eqz v1, :cond_1
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Lua1;->rqym()Ljava/lang/Number;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    return-object p0
+
+    .line 23
+    :cond_1
+    instance-of p0, v0, Ljava/lang/Boolean;
+
+    .line 24
+    .line 25
+    if-eqz p0, :cond_2
+
+    .line 26
+    .line 27
+    check-cast v0, Ljava/lang/Boolean;
+
+    .line 28
+    .line 29
+    invoke-virtual {v0}, Ljava/lang/Boolean;->toString()Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    return-object p0
+
+    .line 34
+    :cond_2
+    new-instance p0, Ljava/lang/AssertionError;
+
+    .line 35
+    .line 36
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v0
+
+    .line 40
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    const-string v2, "Unexpected value type: "
+
+    .line 43
+    .line 44
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v0
+
+    .line 54
+    invoke-direct {p0, v0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    .line 55
+    .line 56
+    .line 57
+    throw p0
+.end method
+
+.method public final xwzp()Ljava/math/BigInteger;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lua1;->cjea:Ljava/io/Serializable;
+
+    .line 2
+    .line 3
+    instance-of v1, v0, Ljava/math/BigInteger;
+
+    .line 4
+    .line 5
+    if-eqz v1, :cond_0
+
+    .line 6
+    .line 7
+    check-cast v0, Ljava/math/BigInteger;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    invoke-static {p0}, Lua1;->bgdu(Lua1;)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    if-eqz v0, :cond_1
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lua1;->rqym()Ljava/lang/Number;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p0
+
+    .line 20
+    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-wide v0
+
+    .line 24
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p0
+
+    .line 28
+    return-object p0
+
+    .line 29
+    :cond_1
+    invoke-virtual {p0}, Lua1;->tfhs()Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    invoke-static {p0}, Lub3;->k(Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    new-instance v0, Ljava/math/BigInteger;
+
+    .line 37
+    .line 38
+    invoke-direct {v0, p0}, Ljava/math/BigInteger;-><init>(Ljava/lang/String;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-object v0
 .end method

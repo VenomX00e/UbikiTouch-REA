@@ -1,15 +1,106 @@
-.class public abstract synthetic Lnp3;
+.class public abstract Lnp3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final synthetic xwzp:I
 
 
 # direct methods
-.method public static synthetic xwzp(Lsun/misc/Unsafe;Llp3;JLjava/lang/Object;Ljava/lang/Object;)Z
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
+    const-class v0, Lnp3;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static nvkl(Landroid/os/Parcel;Landroid/os/IInterface;)V
+    .locals 0
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
     :cond_0
-    invoke-static/range {p0 .. p5}, Lmp3;->xwzp(Lsun/misc/Unsafe;Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {p1}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public static rqym(Landroid/os/Parcel;Landroid/os/Parcelable;)V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    if-nez p1, :cond_0
+
+    .line 3
+    .line 4
+    invoke-virtual {p0, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    const/4 v1, 0x1
+
+    .line 9
+    invoke-virtual {p0, v1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-interface {p1, p0, v0}, Landroid/os/Parcelable;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public static xwzp(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
 
     .line 2
     .line 3
@@ -17,31 +108,28 @@
     move-result v0
 
     .line 5
-    if-eqz v0, :cond_1
+    if-nez v0, :cond_0
 
     .line 6
     .line 7
-    const/4 p0, 0x1
+    const/4 p0, 0x0
 
     .line 8
-    return p0
+    return-object p0
 
     .line 9
-    :cond_1
-    invoke-virtual {p0, p1, p2, p3}, Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object;
+    :cond_0
+    invoke-interface {p1, p0}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
     .line 10
     .line 11
     .line 12
-    move-result-object v0
+    move-result-object p0
 
     .line 13
-    if-eq v0, p4, :cond_0
+    check-cast p0, Landroid/os/Parcelable;
 
     .line 14
     .line 15
-    const/4 p0, 0x0
-
-    .line 16
-    return p0
+    return-object p0
 .end method

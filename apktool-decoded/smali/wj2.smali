@@ -1,195 +1,195 @@
-.class public final Lwj2;
-.super La0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lwj2;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lwj2;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:Z
+.field public final synthetic a:Ljava/lang/String;
 
-.field public final b:I
+.field public final synthetic cjea:I
 
-.field public final c:I
-
-.field public final cjea:I
-
-.field public final mpow:Z
+.field public final synthetic mpow:Leu/toneiv/ubktouch/service/controller/xwzp;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lpm3;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x3
-
-    .line 4
-    invoke-direct {v0, v1}, Lpm3;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lwj2;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(IZZII)V
+.method public synthetic constructor <init>(Leu/toneiv/ubktouch/service/controller/xwzp;Ljava/lang/String;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Lwj2;->cjea:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lwj2;->mpow:Leu/toneiv/ubktouch/service/controller/xwzp;
+
     .line 4
-    iput p1, p0, Lwj2;->cjea:I
-
     .line 5
+    iput-object p2, p0, Lwj2;->a:Ljava/lang/String;
+
     .line 6
-    iput-boolean p2, p0, Lwj2;->mpow:Z
-
     .line 7
-    .line 8
-    iput-boolean p3, p0, Lwj2;->a:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    iput p4, p0, Lwj2;->b:I
-
-    .line 11
-    .line 12
-    iput p5, p0, Lwj2;->c:I
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public final run()V
     .locals 2
 
     .line 1
-    const/16 p2, 0x4f45
+    iget v0, p0, Lwj2;->cjea:I
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lel2;->l(Landroid/os/Parcel;I)I
+    iget-object v1, p0, Lwj2;->a:Ljava/lang/String;
 
     .line 4
     .line 5
-    .line 6
-    move-result p2
+    iget-object p0, p0, Lwj2;->mpow:Leu/toneiv/ubktouch/service/controller/xwzp;
 
+    .line 6
     .line 7
-    const/4 v0, 0x1
+    packed-switch v0, :pswitch_data_0
 
     .line 8
-    const/4 v1, 0x4
-
     .line 9
-    invoke-static {p1, v0, v1}, Lel2;->k(Landroid/os/Parcel;II)V
-
     .line 10
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/xwzp;->nvkl:Leu/toneiv/ubktouch/service/AccessibleService;
+
     .line 11
     .line 12
-    iget v0, p0, Lwj2;->cjea:I
+    invoke-static {p0}, Lrk2;->b(Landroid/content/Context;)Z
 
     .line 13
     .line 14
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 15
-    .line 16
-    .line 17
-    const/4 v0, 0x2
+    move-result p0
 
+    .line 16
+    if-eqz p0, :cond_0
+
+    .line 17
     .line 18
-    invoke-static {p1, v0, v1}, Lel2;->k(Landroid/os/Parcel;II)V
+    goto :goto_0
 
     .line 19
+    :cond_0
+    new-instance p0, Lb9;
+
     .line 20
     .line 21
-    iget-boolean v0, p0, Lwj2;->mpow:Z
+    const/4 v0, 0x4
 
     .line 22
-    .line 23
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-direct {p0, v1, v0}, Lb9;-><init>(Ljava/lang/String;I)V
 
+    .line 23
     .line 24
     .line 25
+    invoke-static {p0}, Lrk2;->tfhs(Lnk2;)V
+
     .line 26
-    const/4 v0, 0x3
-
     .line 27
-    invoke-static {p1, v0, v1}, Lel2;->k(Landroid/os/Parcel;II)V
-
     .line 28
+    :goto_0
+    return-void
+
     .line 29
+    :pswitch_0
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/xwzp;->nvkl:Leu/toneiv/ubktouch/service/AccessibleService;
+
     .line 30
-    iget-boolean v0, p0, Lwj2;->a:Z
-
     .line 31
-    .line 32
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-static {p0}, Lrk2;->b(Landroid/content/Context;)Z
 
+    .line 32
     .line 33
     .line 34
+    move-result p0
+
     .line 35
-    invoke-static {p1, v1, v1}, Lel2;->k(Landroid/os/Parcel;II)V
+    if-eqz p0, :cond_1
 
     .line 36
     .line 37
+    goto :goto_1
+
     .line 38
-    iget v0, p0, Lwj2;->b:I
+    :cond_1
+    new-instance p0, Lb9;
 
     .line 39
     .line 40
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    const/4 v0, 0x3
 
     .line 41
+    invoke-direct {p0, v1, v0}, Lb9;-><init>(Ljava/lang/String;I)V
+
     .line 42
     .line 43
-    const/4 v0, 0x5
-
     .line 44
-    invoke-static {p1, v0, v1}, Lel2;->k(Landroid/os/Parcel;II)V
+    invoke-static {p0}, Lrk2;->tfhs(Lnk2;)V
 
     .line 45
     .line 46
     .line 47
-    iget p0, p0, Lwj2;->c:I
+    :goto_1
+    return-void
 
     .line 48
-    .line 49
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    :pswitch_1
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/xwzp;->nvkl:Leu/toneiv/ubktouch/service/AccessibleService;
 
+    .line 49
     .line 50
+    invoke-static {p0}, Lrk2;->b(Landroid/content/Context;)Z
+
     .line 51
     .line 52
-    invoke-static {p1, p2}, Lel2;->o(Landroid/os/Parcel;I)V
-
     .line 53
+    move-result p0
+
     .line 54
+    if-eqz p0, :cond_2
+
     .line 55
+    .line 56
+    goto :goto_2
+
+    .line 57
+    :cond_2
+    new-instance p0, Lb9;
+
+    .line 58
+    .line 59
+    const/4 v0, 0x6
+
+    .line 60
+    invoke-direct {p0, v1, v0}, Lb9;-><init>(Ljava/lang/String;I)V
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-static {p0}, Lrk2;->tfhs(Lnk2;)V
+
+    .line 64
+    .line 65
+    .line 66
+    :goto_2
     return-void
+
+    .line 67
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,23 +1,48 @@
-.class public interface abstract Lls2;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final enum Lls2;
+.super Lit2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public abstract bgdu(Lpg2;)Lns2;
-.end method
+.method public final xwzp(Landroid/content/Context;)Lxx0;
+    .locals 3
 
-.method public abstract cjea()Z
-.end method
+    .line 1
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-.method public abstract nvkl()[Lns2;
-.end method
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
 
-.method public abstract rqym([I)Lns2;
-.end method
+    .line 5
+    invoke-virtual {p0, p1}, Lit2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
 
-.method public abstract tfhs()Lns2;
-.end method
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
 
-.method public abstract xwzp(F)Lns2;
+    .line 9
+    iget v1, p0, Lit2;->b:I
+
+    .line 10
+    .line 11
+    iget v2, p0, Lit2;->cjea:I
+
+    .line 12
+    .line 13
+    iget-object p0, p0, Lit2;->a:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    invoke-static {v2, v0, v1, p0, p1}, Lot0;->n(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Lot0;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    return-object p0
 .end method

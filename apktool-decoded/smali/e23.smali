@@ -1,69 +1,78 @@
 .class public final Le23;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/view/View$OnLayoutChangeListener;
+.super Lu40;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic rqym:Lf23;
+.field public a:Lgz2;
 
-.field public final synthetic xwzp:Landroid/view/View;
+.field public synthetic b:Ljava/lang/Object;
+
+.field public final synthetic c:Lg23;
+
+.field public d:I
 
 
 # direct methods
-.method public constructor <init>(Lf23;Landroid/view/View;)V
+.method public constructor <init>(Lg23;Lu40;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Le23;->c:Lg23;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Le23;->rqym:Lf23;
+    invoke-direct {p0, p2}, Lu40;-><init>(Lt40;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Le23;->xwzp:Landroid/view/View;
-
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
-    .locals 0
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-object p1, p0, Le23;->xwzp:Landroid/view/View;
+    iput-object p1, p0, Le23;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+    iget p1, p0, Le23;->d:I
 
     .line 4
     .line 5
-    .line 6
-    move-result p2
+    const/high16 v0, -0x80000000
 
+    .line 6
     .line 7
-    if-nez p2, :cond_0
+    or-int/2addr p1, v0
 
     .line 8
+    iput p1, p0, Le23;->d:I
+
     .line 9
-    iget-object p0, p0, Le23;->rqym:Lf23;
-
     .line 10
-    .line 11
-    invoke-virtual {p0, p1}, Lf23;->nvkl(Landroid/view/View;)V
+    const-wide/16 v0, 0x0
 
+    .line 11
     .line 12
+    const/4 p1, 0x0
+
     .line 13
+    iget-object v2, p0, Le23;->c:Lg23;
+
     .line 14
-    :cond_0
-    return-void
+    .line 15
+    invoke-virtual {v2, v0, v1, p1, p0}, Lg23;->cjea(JLqy0;Lu40;)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    return-object p0
 .end method

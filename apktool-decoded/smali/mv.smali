@@ -1,18 +1,18 @@
 .class public final Lmv;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final nvkl:J
+.field public final nvkl:I
 
-.field public final rqym:Ljava/net/URL;
+.field public final rqym:Lun1;
 
-.field public final xwzp:I
+.field public final xwzp:Lfp1;
 
 
 # direct methods
-.method public constructor <init>(ILjava/net/URL;J)V
+.method public constructor <init>(Lfp1;Lun1;I)V
     .locals 0
 
     .line 1
@@ -21,15 +21,15 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lmv;->xwzp:I
+    iput-object p1, p0, Lmv;->xwzp:Lfp1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lmv;->rqym:Ljava/net/URL;
+    iput-object p2, p0, Lmv;->rqym:Lun1;
 
     .line 7
     .line 8
-    iput-wide p3, p0, Lmv;->nvkl:J
+    iput p3, p0, Lmv;->nvkl:I
 
     .line 9
     .line 10

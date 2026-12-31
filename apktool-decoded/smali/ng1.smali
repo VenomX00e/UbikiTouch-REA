@@ -1,293 +1,383 @@
 .class public final Lng1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Ljava/util/Iterator;
+
+# static fields
+.field public static final tfhs:Lng1;
 
 
 # instance fields
-.field public a:I
+.field public final nvkl:I
 
-.field public final synthetic b:Lqg1;
+.field public final rqym:I
 
-.field public final synthetic c:I
-
-.field public cjea:Lpg1;
-
-.field public mpow:Lpg1;
+.field public final xwzp:F
 
 
 # direct methods
-.method public constructor <init>(Lqg1;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput p2, p0, Lng1;->c:I
+    new-instance v0, Lng1;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget v1, Lkg1;->nvkl:F
 
     .line 4
     .line 5
-    .line 6
-    iput-object p1, p0, Lng1;->b:Lqg1;
+    const/16 v2, 0x11
 
+    .line 6
     .line 7
+    const/4 v3, 0x0
+
     .line 8
-    iget-object p2, p1, Lqg1;->d:Lpg1;
+    invoke-direct {v0, v2, v1, v3}, Lng1;-><init>(IFI)V
 
     .line 9
     .line 10
-    iget-object p2, p2, Lpg1;->b:Lpg1;
-
     .line 11
+    sput-object v0, Lng1;->tfhs:Lng1;
+
     .line 12
-    iput-object p2, p0, Lng1;->cjea:Lpg1;
-
     .line 13
-    .line 14
-    const/4 p2, 0x0
+    return-void
+.end method
 
-    .line 15
-    iput-object p2, p0, Lng1;->mpow:Lpg1;
+.method public constructor <init>(IFI)V
+    .locals 0
 
-    .line 16
-    .line 17
-    iget p1, p1, Lqg1;->c:I
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 18
-    .line 19
-    iput p1, p0, Lng1;->a:I
+    .line 2
+    .line 3
+    .line 4
+    iput p2, p0, Lng1;->xwzp:F
 
-    .line 20
-    .line 21
+    .line 5
+    .line 6
+    iput p1, p0, Lng1;->rqym:I
+
+    .line 7
+    .line 8
+    iput p3, p0, Lng1;->nvkl:I
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final hasNext()Z
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lng1;->cjea:Lpg1;
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
-    iget-object p0, p0, Lng1;->b:Lqg1;
-
     .line 4
+    return v0
+
     .line 5
-    iget-object p0, p0, Lqg1;->d:Lpg1;
-
-    .line 6
-    .line 7
-    if-eq v0, p0, :cond_0
-
-    .line 8
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
     :cond_0
-    const/4 p0, 0x0
+    instance-of v1, p1, Lng1;
 
-    .line 12
-    return p0
-.end method
-
-.method public next()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lng1;->c:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
     .line 6
-    invoke-virtual {p0}, Lng1;->xwzp()Ljava/lang/Object;
-
     .line 7
-    .line 8
-    .line 9
-    move-result-object p0
+    const/4 v2, 0x0
 
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
     .line 10
-    return-object p0
+    return v2
 
     .line 11
-    :pswitch_0
-    invoke-virtual {p0}, Lng1;->rqym()Lpg1;
+    :cond_1
+    check-cast p1, Lng1;
 
     .line 12
     .line 13
-    .line 14
-    move-result-object p0
+    iget v1, p1, Lng1;->xwzp:F
 
+    .line 14
     .line 15
-    iget-object p0, p0, Lpg1;->d:Ljava/lang/Object;
+    sget v3, Lkg1;->rqym:F
 
     .line 16
     .line 17
-    return-object p0
+    iget v3, p0, Lng1;->xwzp:F
 
     .line 18
-    nop
-
     .line 19
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final remove()V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lng1;->mpow:Lpg1;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 v1, 0x1
-
-    .line 6
-    iget-object v2, p0, Lng1;->b:Lqg1;
-
-    .line 7
-    .line 8
-    invoke-virtual {v2, v0, v1}, Lqg1;->nvkl(Lpg1;Z)V
-
-    .line 9
-    .line 10
-    .line 11
-    const/4 v0, 0x0
-
-    .line 12
-    iput-object v0, p0, Lng1;->mpow:Lpg1;
-
-    .line 13
-    .line 14
-    iget v0, v2, Lqg1;->c:I
-
-    .line 15
-    .line 16
-    iput v0, p0, Lng1;->a:I
-
-    .line 17
-    .line 18
-    return-void
-
-    .line 19
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
+    invoke-static {v3, v1}, Ljava/lang/Float;->compare(FF)I
 
     .line 20
     .line 21
-    invoke-direct {p0}, Ljava/lang/IllegalStateException;-><init>()V
-
     .line 22
+    move-result v1
+
     .line 23
+    if-nez v1, :cond_2
+
     .line 24
-    throw p0
+    .line 25
+    iget v1, p0, Lng1;->rqym:I
+
+    .line 26
+    .line 27
+    iget v3, p1, Lng1;->rqym:I
+
+    .line 28
+    .line 29
+    if-ne v1, v3, :cond_2
+
+    .line 30
+    .line 31
+    iget p0, p0, Lng1;->nvkl:I
+
+    .line 32
+    .line 33
+    iget p1, p1, Lng1;->nvkl:I
+
+    .line 34
+    .line 35
+    if-ne p0, p1, :cond_2
+
+    .line 36
+    .line 37
+    return v0
+
+    .line 38
+    :cond_2
+    return v2
 .end method
 
-.method public final rqym()Lpg1;
+.method public final hashCode()I
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lng1;->cjea:Lpg1;
+    sget v0, Lkg1;->rqym:F
 
     .line 2
     .line 3
-    iget-object v1, p0, Lng1;->b:Lqg1;
+    iget v0, p0, Lng1;->xwzp:F
 
     .line 4
     .line 5
-    iget-object v2, v1, Lqg1;->d:Lpg1;
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
 
     .line 6
     .line 7
-    if-eq v0, v2, :cond_1
-
     .line 8
+    move-result v0
+
     .line 9
-    iget v1, v1, Lqg1;->c:I
+    const/16 v1, 0x1f
 
     .line 10
     .line 11
-    iget v2, p0, Lng1;->a:I
+    mul-int/2addr v0, v1
 
     .line 12
+    iget v2, p0, Lng1;->rqym:I
+
     .line 13
-    if-ne v1, v2, :cond_0
-
     .line 14
-    .line 15
-    iget-object v1, v0, Lpg1;->b:Lpg1;
+    invoke-static {v2, v0, v1}, Lwx2;->bgdu(III)I
 
+    .line 15
     .line 16
     .line 17
-    iput-object v1, p0, Lng1;->cjea:Lpg1;
+    move-result v0
+
+    .line 18
+    iget p0, p0, Lng1;->nvkl:I
+
+    .line 19
+    .line 20
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p0
+
+    .line 24
+    add-int/2addr p0, v0
+
+    .line 25
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    iget v0, p0, Lng1;->xwzp:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lkg1;->rqym(F)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const-string v1, "Invalid"
+
+    .line 8
+    .line 9
+    iget v2, p0, Lng1;->rqym:I
+
+    .line 10
+    .line 11
+    const/4 v3, 0x1
+
+    .line 12
+    if-ne v2, v3, :cond_0
+
+    .line 13
+    .line 14
+    const-string v2, "LineHeightStyle.Trim.FirstLineTop"
+
+    .line 15
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    const/16 v4, 0x10
 
     .line 18
     .line 19
-    iput-object v0, p0, Lng1;->mpow:Lpg1;
+    if-ne v2, v4, :cond_1
 
     .line 20
     .line 21
-    return-object v0
+    const-string v2, "LineHeightStyle.Trim.LastLineBottom"
 
     .line 22
-    :cond_0
-    new-instance p0, Ljava/util/ConcurrentModificationException;
-
     .line 23
+    goto :goto_0
+
     .line 24
-    invoke-direct {p0}, Ljava/util/ConcurrentModificationException;-><init>()V
+    :cond_1
+    const/16 v4, 0x11
 
     .line 25
     .line 26
-    .line 27
-    throw p0
+    if-ne v2, v4, :cond_2
 
+    .line 27
     .line 28
-    :cond_1
-    invoke-static {}, Ls30;->m()V
+    const-string v2, "LineHeightStyle.Trim.Both"
 
     .line 29
     .line 30
+    goto :goto_0
+
     .line 31
-    const/4 p0, 0x0
+    :cond_2
+    if-nez v2, :cond_3
 
     .line 32
-    return-object p0
-.end method
+    .line 33
+    const-string v2, "LineHeightStyle.Trim.None"
 
-.method public final xwzp()Ljava/lang/Object;
-    .locals 0
+    .line 34
+    .line 35
+    goto :goto_0
 
-    .line 1
-    invoke-virtual {p0}, Lng1;->rqym()Lpg1;
+    .line 36
+    :cond_3
+    move-object v2, v1
 
-    .line 2
-    .line 3
-    .line 4
+    .line 37
+    :goto_0
+    iget p0, p0, Lng1;->nvkl:I
+
+    .line 38
+    .line 39
+    if-nez p0, :cond_4
+
+    .line 40
+    .line 41
+    const-string v1, "LineHeightStyle.Mode.Fixed"
+
+    .line 42
+    .line 43
+    goto :goto_1
+
+    .line 44
+    :cond_4
+    if-ne p0, v3, :cond_5
+
+    .line 45
+    .line 46
+    const-string v1, "LineHeightStyle.Mode.Minimum"
+
+    .line 47
+    .line 48
+    goto :goto_1
+
+    .line 49
+    :cond_5
+    const/4 v3, 0x2
+
+    .line 50
+    if-ne p0, v3, :cond_6
+
+    .line 51
+    .line 52
+    const-string v1, "LineHeightStyle.Mode.Tight"
+
+    .line 53
+    .line 54
+    :cond_6
+    :goto_1
+    const-string p0, ", trim="
+
+    .line 55
+    .line 56
+    const-string v3, ",mode="
+
+    .line 57
+    .line 58
+    const-string v4, "LineHeightStyle(alignment="
+
+    .line 59
+    .line 60
+    invoke-static {v4, v0, p0, v2, v3}, Lwx2;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 61
+    .line 62
+    .line 63
     move-result-object p0
 
-    .line 5
+    .line 64
+    const-string v0, ")"
+
+    .line 65
+    .line 66
+    invoke-static {p0, v1, v0}, Lvw1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object p0
+
+    .line 70
     return-object p0
 .end method

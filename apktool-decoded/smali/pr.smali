@@ -1,275 +1,202 @@
-.class public final Lpr;
+.class public final synthetic Lpr;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/view/View$OnLayoutChangeListener;
+.implements Lcy0;
 
 
 # instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
+.field public final synthetic a:J
 
-.field public final synthetic xwzp:I
+.field public final synthetic b:Lgr;
+
+.field public final synthetic cjea:Lwf2;
+
+.field public final synthetic mpow:Lfh2;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public synthetic constructor <init>(Lwf2;Lfh2;JLgr;)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lpr;->xwzp:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lpr;->rqym:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lpr;->cjea:Lwf2;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lpr;->mpow:Lfh2;
+
     .line 7
     .line 8
+    iput-wide p3, p0, Lpr;->a:J
+
+    .line 9
+    .line 10
+    iput-object p5, p0, Lpr;->b:Lgr;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
-    .locals 0
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 12
 
     .line 1
-    iget p1, p0, Lpr;->xwzp:I
+    iget-object v0, p0, Lpr;->mpow:Lfh2;
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
+    iget-wide v3, p0, Lpr;->a:J
 
     .line 4
     .line 5
-    .line 6
-    iget-object p0, p0, Lpr;->rqym:Ljava/lang/Object;
+    iget-object v8, p0, Lpr;->b:Lgr;
 
+    .line 6
     .line 7
+    move-object v1, p1
+
     .line 8
-    check-cast p0, Landroidx/appcompat/widget/SearchView;
+    check-cast v1, Lqc1;
 
     .line 9
     .line 10
-    iget-object p1, p0, Landroidx/appcompat/widget/SearchView;->n:Landroidx/appcompat/widget/SearchView$SearchAutoComplete;
+    invoke-virtual {v1}, Lqc1;->xwzp()V
 
     .line 11
     .line 12
-    iget-object p2, p0, Landroidx/appcompat/widget/SearchView;->v:Landroid/view/View;
-
     .line 13
-    .line 14
-    invoke-virtual {p2}, Landroid/view/View;->getWidth()I
+    iget-object p0, p0, Lpr;->cjea:Lwf2;
 
+    .line 14
     .line 15
+    iget p1, p0, Lwf2;->xwzp:F
+
     .line 16
     .line 17
-    move-result p3
+    iget p0, p0, Lwf2;->rqym:F
 
     .line 18
-    const/4 p4, 0x1
-
     .line 19
-    if-le p3, p4, :cond_3
+    iget-object v11, v1, Lqc1;->cjea:Lbv;
 
     .line 20
     .line 21
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    iget-object v2, v11, Lbv;->mpow:Lz3;
 
     .line 22
     .line 23
-    .line 24
-    move-result-object p3
+    iget-object v2, v2, Lz3;->mpow:Ljava/lang/Object;
 
+    .line 24
     .line 25
-    invoke-virtual {p3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    check-cast v2, Ll2;
 
     .line 26
     .line 27
+    invoke-virtual {v2, p1, p0}, Ll2;->B(FF)V
+
     .line 28
-    move-result-object p3
-
     .line 29
-    iget-object p5, p0, Landroidx/appcompat/widget/SearchView;->p:Landroid/view/View;
-
     .line 30
+    :try_start_0
+    iget-object v0, v0, Lfh2;->mpow:Ljava/lang/Object;
+
     .line 31
-    invoke-virtual {p5}, Landroid/view/View;->getPaddingLeft()I
-
     .line 32
-    .line 33
-    .line 34
-    move-result p5
+    move-object v2, v0
 
+    .line 33
+    check-cast v2, Lpd;
+
+    .line 34
     .line 35
-    new-instance p6, Landroid/graphics/Rect;
+    const/4 v9, 0x0
 
     .line 36
-    .line 37
-    invoke-direct {p6}, Landroid/graphics/Rect;-><init>()V
+    const/16 v10, 0x37a
 
+    .line 37
     .line 38
+    const-wide/16 v5, 0x0
+
     .line 39
     .line 40
-    sget-boolean p7, Lhh3;->xwzp:Z
+    const/4 v7, 0x0
 
     .line 41
-    .line 42
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
+    invoke-static/range {v1 .. v10}, Lze0;->E(Lze0;Lpd;JJFLgr;II)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 42
     .line 43
     .line 44
-    .line 45
-    move-result p7
+    iget-object v0, v11, Lbv;->mpow:Lz3;
 
+    .line 45
     .line 46
-    const/4 p8, 0x0
+    iget-object v0, v0, Lz3;->mpow:Ljava/lang/Object;
 
     .line 47
-    if-ne p7, p4, :cond_0
-
     .line 48
-    .line 49
-    goto :goto_0
+    check-cast v0, Ll2;
 
+    .line 49
     .line 50
-    :cond_0
-    move p4, p8
+    neg-float p1, p1
 
     .line 51
-    :goto_0
-    iget-boolean p0, p0, Landroidx/appcompat/widget/SearchView;->L:Z
+    neg-float p0, p0
 
     .line 52
-    .line 53
-    if-eqz p0, :cond_1
+    invoke-virtual {v0, p1, p0}, Ll2;->B(FF)V
 
+    .line 53
     .line 54
     .line 55
-    sget p0, Lt92;->abc_dropdownitem_icon_width:I
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     .line 56
     .line 57
-    invoke-virtual {p3, p0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    return-object p0
 
     .line 58
-    .line 59
-    .line 60
-    move-result p0
+    :catchall_0
+    move-exception v0
 
+    .line 59
+    iget-object v1, v11, Lbv;->mpow:Lz3;
+
+    .line 60
     .line 61
-    sget p7, Lt92;->abc_dropdownitem_text_padding_left:I
+    iget-object v1, v1, Lz3;->mpow:Ljava/lang/Object;
 
     .line 62
     .line 63
-    invoke-virtual {p3, p7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    check-cast v1, Ll2;
 
     .line 64
     .line 65
+    neg-float p1, p1
+
     .line 66
-    move-result p3
+    neg-float p0, p0
 
     .line 67
-    add-int p8, p3, p0
+    invoke-virtual {v1, p1, p0}, Ll2;->B(FF)V
 
     .line 68
     .line 69
-    :cond_1
-    invoke-virtual {p1}, Landroid/widget/AutoCompleteTextView;->getDropDownBackground()Landroid/graphics/drawable/Drawable;
-
     .line 70
-    .line 71
-    .line 72
-    move-result-object p0
-
-    .line 73
-    invoke-virtual {p0, p6}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
-
-    .line 74
-    .line 75
-    .line 76
-    iget p0, p6, Landroid/graphics/Rect;->left:I
-
-    .line 77
-    .line 78
-    if-eqz p4, :cond_2
-
-    .line 79
-    .line 80
-    neg-int p0, p0
-
-    .line 81
-    goto :goto_1
-
-    .line 82
-    :cond_2
-    add-int/2addr p0, p8
-
-    .line 83
-    sub-int p0, p5, p0
-
-    .line 84
-    .line 85
-    :goto_1
-    invoke-virtual {p1, p0}, Landroid/widget/AutoCompleteTextView;->setDropDownHorizontalOffset(I)V
-
-    .line 86
-    .line 87
-    .line 88
-    invoke-virtual {p2}, Landroid/view/View;->getWidth()I
-
-    .line 89
-    .line 90
-    .line 91
-    move-result p0
-
-    .line 92
-    iget p2, p6, Landroid/graphics/Rect;->left:I
-
-    .line 93
-    .line 94
-    add-int/2addr p0, p2
-
-    .line 95
-    iget p2, p6, Landroid/graphics/Rect;->right:I
-
-    .line 96
-    .line 97
-    add-int/2addr p0, p2
-
-    .line 98
-    add-int/2addr p0, p8
-
-    .line 99
-    sub-int/2addr p0, p5
-
-    .line 100
-    invoke-virtual {p1, p0}, Landroid/widget/AutoCompleteTextView;->setDropDownWidth(I)V
-
-    .line 101
-    .line 102
-    .line 103
-    :cond_3
-    return-void
-
-    .line 104
-    :pswitch_0
-    const/4 p0, 0x0
-
-    .line 105
-    throw p0
-
-    .line 106
-    nop
-
-    .line 107
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    throw v0
 .end method

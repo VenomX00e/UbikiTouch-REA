@@ -1,132 +1,144 @@
-.class public abstract Ltm3;
+.class public final Ltm3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lqp;
+.implements Lan3;
 
 
-# static fields
-.field public static final rqym:Ljava/util/HashMap;
+# instance fields
+.field public a:Lcom/google/android/gms/common/internal/IAccountAccessor;
 
-.field public static final xwzp:Ljava/util/HashMap;
+.field public b:Ljava/util/Set;
+
+.field public c:Z
+
+.field public final cjea:Ldh;
+
+.field public final synthetic d:Lu01;
+
+.field public final mpow:Llh;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(Lu01;Ldh;Llh;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/util/HashMap;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    .line 4
+    iput-object p1, p0, Ltm3;->d:Lu01;
+
+    .line 5
+    .line 6
+    const/4 p1, 0x0
+
+    .line 7
+    iput-object p1, p0, Ltm3;->a:Lcom/google/android/gms/common/internal/IAccountAccessor;
+
+    .line 8
+    .line 9
+    iput-object p1, p0, Ltm3;->b:Ljava/util/Set;
+
+    .line 10
+    .line 11
+    const/4 p1, 0x0
+
+    .line 12
+    iput-boolean p1, p0, Ltm3;->c:Z
+
+    .line 13
+    .line 14
+    iput-object p2, p0, Ltm3;->cjea:Ldh;
+
+    .line 15
+    .line 16
+    iput-object p3, p0, Ltm3;->mpow:Llh;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+
+# virtual methods
+.method public final mpow(Lv20;)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Ltm3;->d:Lu01;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lu01;->f:Lqn3;
 
     .line 4
     .line 5
+    new-instance v1, Lyq3;
+
     .line 6
-    sput-object v0, Ltm3;->xwzp:Ljava/util/HashMap;
-
     .line 7
-    .line 8
-    new-instance v1, Ljava/util/HashMap;
+    const/16 v2, 0x10
 
+    .line 8
     .line 9
+    const/4 v3, 0x0
+
     .line 10
-    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v1, p0, p1, v3, v2}, Lyq3;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZI)V
 
     .line 11
     .line 12
     .line 13
-    sput-object v1, Ltm3;->rqym:Ljava/util/HashMap;
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     .line 14
     .line 15
-    const/4 v2, -0x1
+    .line 16
+    return-void
+.end method
+
+.method public final xwzp(Lv20;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ltm3;->d:Lu01;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lu01;->c:Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Ltm3;->mpow:Llh;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    check-cast p0, Lrm3;
+
+    .line 12
+    .line 13
+    if-eqz p0, :cond_0
+
+    .line 14
+    .line 15
+    invoke-virtual {p0, p1}, Lrm3;->f(Lv20;)V
 
     .line 16
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 17
     .line 18
-    .line 19
-    move-result-object v2
-
-    .line 20
-    const-string v3, "The Play Store app is either not installed or not the official version."
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    .line 25
-    const/4 v3, -0x2
-
-    .line 26
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v3
-
-    .line 30
-    const-string v4, "Call first requestReviewFlow to get the ReviewInfo."
-
-    .line 31
-    .line 32
-    invoke-virtual {v0, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 33
-    .line 34
-    .line 35
-    const/16 v4, -0x64
-
-    .line 36
-    .line 37
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v4
-
-    .line 41
-    const-string v5, "Retry with an exponential backoff. Consider filing a bug if fails consistently."
-
-    .line 42
-    .line 43
-    invoke-virtual {v0, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 44
-    .line 45
-    .line 46
-    const-string v0, "PLAY_STORE_NOT_FOUND"
-
-    .line 47
-    .line 48
-    invoke-virtual {v1, v2, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 49
-    .line 50
-    .line 51
-    const-string v0, "INVALID_REQUEST"
-
-    .line 52
-    .line 53
-    invoke-virtual {v1, v3, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 54
-    .line 55
-    .line 56
-    const-string v0, "INTERNAL_ERROR"
-
-    .line 57
-    .line 58
-    invoke-virtual {v1, v4, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 59
-    .line 60
-    .line 61
+    :cond_0
     return-void
 .end method

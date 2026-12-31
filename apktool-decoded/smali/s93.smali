@@ -1,145 +1,142 @@
-.class public Ls93;
-.super Lj93;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Ls93;
+.super Lr93;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final synthetic b:I
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Ls93;->b:I
 
     .line 2
     .line 3
+    invoke-direct {p0}, Lr93;-><init>()V
+
     .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl(Lz91;Ljava/lang/Object;)V
-    .locals 0
+.method public final next()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    check-cast p2, Ljava/math/BigDecimal;
+    iget v0, p0, Ls93;->b:I
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Lz91;->h(Ljava/lang/Number;)V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
+    iget v0, p0, Lr93;->a:I
 
-.method public final rqym(Lx91;)Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    invoke-virtual {p1}, Lx91;->o()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    const/16 v0, 0x9
-
-    .line 6
     .line 7
-    if-ne p0, v0, :cond_0
-
     .line 8
-    .line 9
-    invoke-virtual {p1}, Lx91;->k()V
+    add-int/lit8 v1, v0, 0x2
 
+    .line 9
     .line 10
+    iput v1, p0, Lr93;->a:I
+
     .line 11
     .line 12
-    const/4 p0, 0x0
+    iget-object p0, p0, Lr93;->cjea:[Ljava/lang/Object;
 
     .line 13
-    return-object p0
-
     .line 14
-    :cond_0
-    invoke-virtual {p1}, Lx91;->m()Ljava/lang/String;
+    add-int/lit8 v0, v0, 0x1
 
     .line 15
     .line 16
+    aget-object p0, p0, v0
+
     .line 17
-    move-result-object p0
-
     .line 18
-    :try_start_0
-    invoke-static {p0}, Lra3;->N(Ljava/lang/String;)Ljava/math/BigDecimal;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-    :try_end_0
-    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 22
     return-object p0
 
+    .line 19
+    :pswitch_0
+    iget v0, p0, Lr93;->a:I
+
+    .line 20
+    .line 21
+    add-int/lit8 v1, v0, 0x2
+
+    .line 22
     .line 23
-    :catch_0
-    move-exception v0
+    iput v1, p0, Lr93;->a:I
 
     .line 24
-    new-instance v1, Lt91;
-
     .line 25
+    iget-object p0, p0, Lr93;->cjea:[Ljava/lang/Object;
+
     .line 26
-    const-string v2, "Failed parsing \'"
-
     .line 27
-    .line 28
-    const-string v3, "\' as BigDecimal; at path "
+    aget-object p0, p0, v0
 
+    .line 28
     .line 29
+    return-object p0
+
     .line 30
-    invoke-static {v2, p0, v3}, Lrw2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :pswitch_1
+    iget v0, p0, Lr93;->a:I
 
     .line 31
     .line 32
-    .line 33
-    move-result-object p0
+    add-int/lit8 v1, v0, 0x2
 
+    .line 33
     .line 34
-    const/4 v2, 0x1
+    iput v1, p0, Lr93;->a:I
 
     .line 35
-    invoke-virtual {p1, v2}, Lx91;->a(Z)Ljava/lang/String;
-
     .line 36
+    new-instance v1, Lcl1;
+
     .line 37
     .line 38
-    move-result-object p1
+    iget-object p0, p0, Lr93;->cjea:[Ljava/lang/Object;
 
     .line 39
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 40
+    aget-object v2, p0, v0
+
     .line 41
     .line 42
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    add-int/lit8 v0, v0, 0x1
 
     .line 43
     .line 44
-    .line 45
-    move-result-object p0
+    aget-object p0, p0, v0
 
+    .line 45
     .line 46
-    invoke-direct {v1, p0, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    const/4 v0, 0x0
 
     .line 47
+    invoke-direct {v1, v2, v0, p0}, Lcl1;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+
     .line 48
     .line 49
-    throw v1
+    .line 50
+    return-object v1
+
+    .line 51
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

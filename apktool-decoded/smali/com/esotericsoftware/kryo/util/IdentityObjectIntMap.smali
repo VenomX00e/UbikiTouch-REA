@@ -1,6 +1,6 @@
 .class public Lcom/esotericsoftware/kryo/util/IdentityObjectIntMap;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -323,7 +323,7 @@
 
     .line 111
     .line 112
-    invoke-static {p0, p2}, Ls30;->a(Ljava/lang/String;F)V
+    invoke-static {p0, p2}, Lv30;->a(Ljava/lang/String;F)V
 
     .line 113
     .line 114
@@ -339,7 +339,7 @@
 
     .line 118
     .line 119
-    invoke-static {p1, p0}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 120
     .line 121
@@ -347,7 +347,7 @@
     move-result-object p0
 
     .line 123
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 124
     .line 125
@@ -363,7 +363,7 @@
 
     .line 129
     .line 130
-    invoke-static {p1, p0}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 131
     .line 132
@@ -371,7 +371,7 @@
     move-result-object p0
 
     .line 134
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 135
     .line 136
@@ -3006,7 +3006,7 @@
 
     .line 208
     .line 209
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 210
     .line 211
@@ -3429,7 +3429,7 @@
 
     .line 22
     .line 23
-    invoke-static {p1, p0}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 24
     .line 25
@@ -3437,7 +3437,7 @@
     move-result-object p0
 
     .line 27
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 28
     .line 29

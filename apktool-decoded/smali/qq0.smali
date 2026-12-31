@@ -1,64 +1,14 @@
 .class public final Lqq0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lqq0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final cjea:Landroid/os/Bundle;
+.field public final xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Liw2;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x3
-
-    .line 4
-    invoke-direct {v0, v1}, Liw2;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lqq0;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 18
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 19
-    iput-object p1, p0, Lqq0;->cjea:Landroid/os/Bundle;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -67,59 +17,118 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readBundle()Landroid/os/Bundle;
+    iput p1, p0, Lqq0;->xwzp:I
 
     .line 5
     .line 6
-    .line 7
-    move-result-object p1
-
-    .line 8
-    iput-object p1, p0, Lqq0;->cjea:Landroid/os/Bundle;
-
-    .line 9
-    .line 10
-    if-eqz p2, :cond_0
-
-    .line 11
-    .line 12
-    if-eqz p1, :cond_0
-
-    .line 13
-    .line 14
-    invoke-virtual {p1, p2}, Landroid/os/Bundle;->setClassLoader(Ljava/lang/ClassLoader;)V
-
-    .line 15
-    .line 16
-    .line 17
-    :cond_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lqq0;->cjea:Landroid/os/Bundle;
+    instance-of v0, p1, Lqq0;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeBundle(Landroid/os/Bundle;)V
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    check-cast p1, Lqq0;
+
+    .line 7
+    .line 8
+    iget p1, p1, Lqq0;->xwzp:I
+
+    .line 9
+    .line 10
+    iget p0, p0, Lqq0;->xwzp:I
+
+    .line 11
+    .line 12
+    if-eq p0, p1, :cond_1
+
+    .line 13
+    .line 14
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 15
+    return p0
+
+    .line 16
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 17
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lqq0;->xwzp:I
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
     .line 5
     .line 6
-    return-void
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget p0, p0, Lqq0;->xwzp:I
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const-string p0, "Normal"
+
+    .line 6
+    .line 7
+    return-object p0
+
+    .line 8
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 9
+    if-ne p0, v0, :cond_1
+
+    .line 10
+    .line 11
+    const-string p0, "Italic"
+
+    .line 12
+    .line 13
+    return-object p0
+
+    .line 14
+    :cond_1
+    const-string p0, "Invalid"
+
+    .line 15
+    .line 16
+    return-object p0
 .end method

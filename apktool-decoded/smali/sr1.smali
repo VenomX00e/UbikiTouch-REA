@@ -1,11 +1,25 @@
-.class public interface abstract Lsr1;
+.class public final Lsr1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Liy2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract setValue(Ljava/lang/Object;)V
+# instance fields
+.field public final xwzp:Z
+
+
+# direct methods
+.method public constructor <init>(Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-boolean p1, p0, Lsr1;->xwzp:Z
+
+    .line 5
+    .line 6
+    return-void
 .end method

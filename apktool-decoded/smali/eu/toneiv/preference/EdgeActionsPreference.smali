@@ -1,20 +1,140 @@
 .class public Leu/toneiv/preference/EdgeActionsPreference;
 .super Leu/toneiv/preference/AdvancedPreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
+.field private gesturesView:Leu/toneiv/preference/TriggerGesturesView;
+
+.field private gravity:I
+
+.field private hint:Ljava/lang/CharSequence;
+
 .field private indexEdge:I
 
+.field private items:[Leu/toneiv/preference/MenuFanView$Item;
+
+.field private longClickDelay:I
+
 .field private menuEdgeMenusListener:Leu/toneiv/preference/MenuActionsListener;
+
+.field private names:[Ljava/lang/CharSequence;
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;)V
     .locals 2
 
-    .line 1
+    .line 39
     invoke-direct {p0, p1}, Leu/toneiv/preference/AdvancedPreference;-><init>(Landroid/content/Context;)V
+
+    const/4 v0, 0x0
+
+    .line 40
+    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+
+    const/4 v1, 0x5
+
+    .line 41
+    iput v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gravity:I
+
+    const/4 v1, 0x0
+
+    .line 42
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->names:[Ljava/lang/CharSequence;
+
+    .line 43
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->items:[Leu/toneiv/preference/MenuFanView$Item;
+
+    .line 44
+    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->longClickDelay:I
+
+    .line 45
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->hint:Ljava/lang/CharSequence;
+
+    .line 46
+    invoke-virtual {p0, p1, v1, v0, v0}, Leu/toneiv/preference/EdgeActionsPreference;->init(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 2
+
+    .line 31
+    invoke-direct {p0, p1, p2}, Leu/toneiv/preference/AdvancedPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    const/4 v0, 0x0
+
+    .line 32
+    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+
+    const/4 v1, 0x5
+
+    .line 33
+    iput v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gravity:I
+
+    const/4 v1, 0x0
+
+    .line 34
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->names:[Ljava/lang/CharSequence;
+
+    .line 35
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->items:[Leu/toneiv/preference/MenuFanView$Item;
+
+    .line 36
+    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->longClickDelay:I
+
+    .line 37
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->hint:Ljava/lang/CharSequence;
+
+    .line 38
+    invoke-virtual {p0, p1, p2, v0, v0}, Leu/toneiv/preference/EdgeActionsPreference;->init(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 2
+
+    .line 23
+    invoke-direct {p0, p1, p2}, Leu/toneiv/preference/AdvancedPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    const/4 v0, 0x0
+
+    .line 24
+    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+
+    const/4 v1, 0x5
+
+    .line 25
+    iput v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gravity:I
+
+    const/4 v1, 0x0
+
+    .line 26
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->names:[Ljava/lang/CharSequence;
+
+    .line 27
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->items:[Leu/toneiv/preference/MenuFanView$Item;
+
+    .line 28
+    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->longClickDelay:I
+
+    .line 29
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->hint:Ljava/lang/CharSequence;
+
+    .line 30
+    invoke-virtual {p0, p1, p2, p3, v0}, Leu/toneiv/preference/EdgeActionsPreference;->init(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3, p4}, Leu/toneiv/preference/AdvancedPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 2
     .line 3
@@ -26,69 +146,52 @@
 
     .line 6
     .line 7
-    const/4 v1, 0x0
+    const/4 v1, 0x5
 
     .line 8
-    invoke-virtual {p0, p1, v1, v0, v0}, Leu/toneiv/preference/EdgeActionsPreference;->init(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    iput v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gravity:I
 
     .line 9
     .line 10
+    const/4 v1, 0x0
+
     .line 11
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
-
-    .line 15
-    invoke-direct {p0, p1, p2}, Leu/toneiv/preference/AdvancedPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-
-    const/4 v0, 0x0
-
-    .line 16
-    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
-
-    .line 17
-    invoke-virtual {p0, p1, p2, v0, v0}, Leu/toneiv/preference/EdgeActionsPreference;->init(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 1
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->names:[Ljava/lang/CharSequence;
 
     .line 12
-    invoke-direct {p0, p1, p2}, Leu/toneiv/preference/AdvancedPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-
-    const/4 v0, 0x0
-
     .line 13
-    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->items:[Leu/toneiv/preference/MenuFanView$Item;
 
     .line 14
-    invoke-virtual {p0, p1, p2, p3, v0}, Leu/toneiv/preference/EdgeActionsPreference;->init(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .line 15
+    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->longClickDelay:I
 
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-    .locals 1
+    .line 16
+    .line 17
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->hint:Ljava/lang/CharSequence;
 
     .line 18
-    invoke-direct {p0, p1, p2, p3, p4}, Leu/toneiv/preference/AdvancedPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-
-    const/4 v0, 0x0
-
     .line 19
-    iput v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
-
-    .line 20
     invoke-virtual {p0, p1, p2, p3, p4}, Leu/toneiv/preference/EdgeActionsPreference;->init(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
+    .line 20
+    .line 21
+    .line 22
     return-void
 .end method
 
-.method public static bridge synthetic bgdu(Leu/toneiv/preference/EdgeActionsPreference;)Leu/toneiv/preference/MenuActionsListener;
+.method public static bridge synthetic bgdu(Leu/toneiv/preference/EdgeActionsPreference;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static bridge synthetic cjea(Leu/toneiv/preference/EdgeActionsPreference;)Leu/toneiv/preference/MenuActionsListener;
     .locals 0
 
     .line 1
@@ -96,6 +199,86 @@
 
     .line 2
     .line 3
+    return-object p0
+.end method
+
+.method private getGesturePref(I)Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    const/4 v1, 0x0
+
+    .line 3
+    if-eq p1, v0, :cond_1
+
+    .line 4
+    .line 5
+    const/4 v0, 0x2
+
+    .line 6
+    if-eq p1, v0, :cond_0
+
+    .line 7
+    .line 8
+    sget-object p1, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->CLICK_IDENTIFIER:Leu/toneiv/preference/PreferenceConstants$PreferenceKey;
+
+    .line 9
+    .line 10
+    iget p0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0, v1}, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->getPrefKey(II)Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    return-object p0
+
+    .line 17
+    :cond_0
+    sget-object p1, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->DOUBLE_CLICK_IDENTIFIER:Leu/toneiv/preference/PreferenceConstants$PreferenceKey;
+
+    .line 18
+    .line 19
+    iget p0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+
+    .line 20
+    .line 21
+    invoke-virtual {p1, p0, v1}, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->getPrefKey(II)Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    return-object p0
+
+    .line 26
+    :cond_1
+    sget-object p1, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->LONG_CLICK_IDENTIFIER:Leu/toneiv/preference/PreferenceConstants$PreferenceKey;
+
+    .line 27
+    .line 28
+    iget p0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+
+    .line 29
+    .line 30
+    invoke-virtual {p1, p0, v1}, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->getPrefKey(II)Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p0
+
+    .line 34
     return-object p0
 .end method
 
@@ -181,385 +364,19 @@
     return-object p0
 .end method
 
-.method private setListeners(Landroid/view/View;Ljava/lang/String;ILjava/lang/String;)V
-    .locals 6
+.method public static bridge synthetic mpow(Leu/toneiv/preference/EdgeActionsPreference;I)Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-direct {p0, p1}, Leu/toneiv/preference/EdgeActionsPreference;->getGesturePref(I)Ljava/lang/String;
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    move-result-object p0
 
     .line 5
-    sget v1, Leu/toneiv/preference/R$string;->app_package:I
-
-    .line 6
-    .line 7
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v3, "0_container"
-
-    .line 24
-    .line 25
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v2
-
-    .line 32
-    const-string v3, "id"
-
-    .line 33
-    .line 34
-    invoke-virtual {v1, v2, v3, v0}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v0
-
-    .line 38
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v1
-
-    .line 42
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 43
-    .line 44
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 45
-    .line 46
-    .line 47
-    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 48
-    .line 49
-    .line 50
-    const/4 v4, 0x0
-
-    .line 51
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 52
-    .line 53
-    .line 54
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object v2
-
-    .line 58
-    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object v5
-
-    .line 62
-    invoke-virtual {v5}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object v5
-
-    .line 66
-    invoke-virtual {v1, v2, v3, v5}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 67
-    .line 68
-    .line 69
-    move-result v1
-
-    .line 70
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object v2
-
-    .line 74
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    .line 75
-    .line 76
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v5, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 80
-    .line 81
-    .line 82
-    const-string p2, "0_label"
-
-    .line 83
-    .line 84
-    invoke-virtual {v5, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 85
-    .line 86
-    .line 87
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object p2
-
-    .line 91
-    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object v5
-
-    .line 95
-    invoke-virtual {v5}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object v5
-
-    .line 99
-    invoke-virtual {v2, p2, v3, v5}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 100
-    .line 101
-    .line 102
-    move-result p2
-
-    .line 103
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 104
-    .line 105
-    .line 106
-    move-result-object v0
-
-    .line 107
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 108
-    .line 109
-    .line 110
-    move-result-object v1
-
-    .line 111
-    check-cast v1, Landroid/widget/ImageView;
-
-    .line 112
-    .line 113
-    new-instance v2, Leu/toneiv/preference/EdgeActionsPreference$1;
-
-    .line 114
-    .line 115
-    invoke-direct {v2, p0, p3, p4}, Leu/toneiv/preference/EdgeActionsPreference$1;-><init>(Leu/toneiv/preference/EdgeActionsPreference;ILjava/lang/String;)V
-
-    .line 116
-    .line 117
-    .line 118
-    invoke-virtual {v0, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 119
-    .line 120
-    .line 121
-    new-instance v0, Leu/toneiv/preference/EdgeActionsPreference$2;
-
-    .line 122
-    .line 123
-    invoke-direct {v0, p0, p3, p4}, Leu/toneiv/preference/EdgeActionsPreference$2;-><init>(Leu/toneiv/preference/EdgeActionsPreference;ILjava/lang/String;)V
-
-    .line 124
-    .line 125
-    .line 126
-    invoke-virtual {v1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 127
-    .line 128
-    .line 129
-    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 130
-    .line 131
-    .line 132
-    move-result-object p2
-
-    .line 133
-    check-cast p2, Landroid/widget/TextView;
-
-    .line 134
-    .line 135
-    iget-object v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->menuEdgeMenusListener:Leu/toneiv/preference/MenuActionsListener;
-
-    .line 136
-    .line 137
-    if-eqz v0, :cond_0
-
-    .line 138
-    .line 139
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 140
-    .line 141
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 142
-    .line 143
-    .line 144
-    invoke-virtual {v2, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 145
-    .line 146
-    .line 147
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 148
-    .line 149
-    .line 150
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 151
-    .line 152
-    .line 153
-    move-result-object p4
-
-    .line 154
-    invoke-interface {v0, p4, p3, v1, p2}, Leu/toneiv/preference/MenuActionsListener;->onBind(Ljava/lang/String;ILandroid/widget/ImageView;Landroid/widget/TextView;)V
-
-    .line 155
-    .line 156
-    .line 157
-    :cond_0
-    invoke-virtual {p0}, Landroidx/preference/Preference;->isEnabled()Z
-
-    .line 158
-    .line 159
-    .line 160
-    move-result p2
-
-    .line 161
-    if-nez p2, :cond_1
-
-    .line 162
-    .line 163
-    const/16 p2, 0x64
-
-    .line 164
-    .line 165
-    invoke-virtual {v1, p2}, Landroid/widget/ImageView;->setImageAlpha(I)V
-
-    .line 166
-    .line 167
-    .line 168
-    goto :goto_0
-
-    .line 169
-    :cond_1
-    const/16 p2, 0xff
-
-    .line 170
-    .line 171
-    invoke-virtual {v1, p2}, Landroid/widget/ImageView;->setImageAlpha(I)V
-
-    .line 172
-    .line 173
-    .line 174
-    :goto_0
-    sget p2, Leu/toneiv/preference/R$id;->long_click_0_container:I
-
-    .line 175
-    .line 176
-    sget p3, Leu/toneiv/preference/R$id;->textView0_1:I
-
-    .line 177
-    .line 178
-    iget-boolean p4, p0, Leu/toneiv/preference/AdvancedPreference;->activate:Z
-
-    .line 179
-    .line 180
-    xor-int/lit8 p4, p4, 0x1
-
-    .line 181
-    .line 182
-    invoke-static {p1, p2, p3, p4}, Leu/toneiv/preference/MenuActionsPreference;->lockCard(Landroid/view/View;IIZ)V
-
-    .line 183
-    .line 184
-    .line 185
-    sget p2, Leu/toneiv/preference/R$id;->double_click_0_container:I
-
-    .line 186
-    .line 187
-    sget p3, Leu/toneiv/preference/R$id;->textView0_2:I
-
-    .line 188
-    .line 189
-    iget-boolean p0, p0, Leu/toneiv/preference/AdvancedPreference;->activate:Z
-
-    .line 190
-    .line 191
-    xor-int/lit8 p0, p0, 0x1
-
-    .line 192
-    .line 193
-    invoke-static {p1, p2, p3, p0}, Leu/toneiv/preference/MenuActionsPreference;->lockCard(Landroid/view/View;IIZ)V
-
-    .line 194
-    .line 195
-    .line 196
-    return-void
+    return-object p0
 .end method
 
 
@@ -612,7 +429,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0}, Ls30;->q(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->q(Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -653,11 +470,11 @@
     return-void
 .end method
 
-.method public onBindViewHolder(Lp62;)V
-    .locals 3
+.method public onBindViewHolder(Lm72;)V
+    .locals 5
 
     .line 1
-    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
@@ -699,174 +516,188 @@
     .line 21
     .line 22
     .line 23
-    iget v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+    invoke-virtual {p0}, Landroidx/preference/Preference;->isEnabled()Z
 
     .line 24
     .line 25
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 26
+    move-result v1
+
     .line 27
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    const/4 v2, 0x1
 
     .line 28
-    .line 29
-    .line 30
-    iget v2, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+    const/4 v3, 0x0
 
+    .line 29
+    invoke-static {p1, v3, v1, v0, v2}, Leu/toneiv/preference/PreferenceStyle;->applyState(Landroid/view/View;Landroid/view/View;ZZZ)V
+
+    .line 30
     .line 31
     .line 32
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    sget v1, Leu/toneiv/preference/R$id;->tp_trigger_gestures:I
 
     .line 33
     .line 34
-    .line 35
-    sget-object v2, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->CLICK_IDENTIFIER:Leu/toneiv/preference/PreferenceConstants$PreferenceKey;
+    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 35
     .line 36
     .line 37
-    invoke-virtual {v2}, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->getKey()Ljava/lang/String;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v2
-
-    .line 41
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 45
-    .line 46
-    .line 47
     move-result-object v1
 
+    .line 38
+    check-cast v1, Leu/toneiv/preference/TriggerGesturesView;
+
+    .line 39
+    .line 40
+    iput-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gesturesView:Leu/toneiv/preference/TriggerGesturesView;
+
+    .line 41
+    .line 42
+    invoke-virtual {p0}, Landroidx/preference/Preference;->isEnabled()Z
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v2
+
+    .line 46
+    invoke-virtual {v1, v2}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 47
     .line 48
-    const-string v2, "click_"
-
     .line 49
-    .line 50
-    invoke-direct {p0, p1, v2, v0, v1}, Leu/toneiv/preference/EdgeActionsPreference;->setListeners(Landroid/view/View;Ljava/lang/String;ILjava/lang/String;)V
+    iget-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gesturesView:Leu/toneiv/preference/TriggerGesturesView;
 
+    .line 50
     .line 51
+    invoke-virtual {p0}, Landroidx/preference/Preference;->isEnabled()Z
+
     .line 52
     .line 53
-    iget v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
-
     .line 54
+    move-result v2
+
     .line 55
-    new-instance v1, Ljava/lang/StringBuilder;
+    if-eqz v2, :cond_0
 
     .line 56
     .line 57
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    const/high16 v2, 0x3f800000    # 1.0f
 
     .line 58
     .line 59
+    goto :goto_0
+
     .line 60
-    iget v2, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
+    :cond_0
+    const v2, 0x3ecccccd    # 0.4f
 
     .line 61
     .line 62
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 63
+    :goto_0
+    invoke-virtual {v1, v2}, Landroid/view/View;->setAlpha(F)V
+
     .line 64
     .line 65
-    sget-object v2, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->LONG_CLICK_IDENTIFIER:Leu/toneiv/preference/PreferenceConstants$PreferenceKey;
-
     .line 66
-    .line 67
-    invoke-virtual {v2}, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->getKey()Ljava/lang/String;
+    iget-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gesturesView:Leu/toneiv/preference/TriggerGesturesView;
 
+    .line 67
     .line 68
+    iget v2, p0, Leu/toneiv/preference/EdgeActionsPreference;->gravity:I
+
     .line 69
     .line 70
-    move-result-object v2
+    iget-object v3, p0, Leu/toneiv/preference/EdgeActionsPreference;->names:[Ljava/lang/CharSequence;
 
     .line 71
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 72
+    iget-object v4, p0, Leu/toneiv/preference/EdgeActionsPreference;->items:[Leu/toneiv/preference/MenuFanView$Item;
+
     .line 73
     .line 74
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1, v2, v3, v4}, Leu/toneiv/preference/TriggerGesturesView;->setGestures(I[Ljava/lang/CharSequence;[Leu/toneiv/preference/MenuFanView$Item;)V
 
     .line 75
     .line 76
     .line 77
-    move-result-object v1
+    iget-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gesturesView:Leu/toneiv/preference/TriggerGesturesView;
 
     .line 78
-    const-string v2, "long_click_"
-
     .line 79
-    .line 80
-    invoke-direct {p0, p1, v2, v0, v1}, Leu/toneiv/preference/EdgeActionsPreference;->setListeners(Landroid/view/View;Ljava/lang/String;ILjava/lang/String;)V
+    iget v2, p0, Leu/toneiv/preference/EdgeActionsPreference;->longClickDelay:I
 
+    .line 80
     .line 81
+    invoke-virtual {v1, v2}, Leu/toneiv/preference/TriggerGesturesView;->setLongClickDelay(I)V
+
     .line 82
     .line 83
-    iget v0, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
-
     .line 84
+    iget-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gesturesView:Leu/toneiv/preference/TriggerGesturesView;
+
     .line 85
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 86
-    .line 87
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    new-instance v2, Leu/toneiv/preference/EdgeActionsPreference$1;
 
+    .line 87
     .line 88
+    invoke-direct {v2, p0}, Leu/toneiv/preference/EdgeActionsPreference$1;-><init>(Leu/toneiv/preference/EdgeActionsPreference;)V
+
     .line 89
     .line 90
-    iget v2, p0, Leu/toneiv/preference/EdgeActionsPreference;->indexEdge:I
-
     .line 91
-    .line 92
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Leu/toneiv/preference/TriggerGesturesView;->setOnGestureListener(Leu/toneiv/preference/TriggerGesturesView$OnGestureListener;)V
 
+    .line 92
     .line 93
     .line 94
+    sget v1, Leu/toneiv/preference/R$id;->tp_trigger_gestures_hint:I
+
     .line 95
-    sget-object v2, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->DOUBLE_CLICK_IDENTIFIER:Leu/toneiv/preference/PreferenceConstants$PreferenceKey;
-
     .line 96
-    .line 97
-    invoke-virtual {v2}, Leu/toneiv/preference/PreferenceConstants$PreferenceKey;->getKey()Ljava/lang/String;
+    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 97
     .line 98
     .line 99
+    move-result-object p1
+
     .line 100
-    move-result-object v2
+    check-cast p1, Landroid/widget/TextView;
 
     .line 101
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 102
+    iget-object v1, p0, Leu/toneiv/preference/EdgeActionsPreference;->hint:Ljava/lang/CharSequence;
+
     .line 103
     .line 104
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p1, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 105
     .line 106
     .line 107
-    move-result-object v1
+    iget-object p0, p0, Leu/toneiv/preference/EdgeActionsPreference;->hint:Ljava/lang/CharSequence;
 
     .line 108
-    const-string v2, "double_click_"
-
     .line 109
-    .line 110
-    invoke-direct {p0, p1, v2, v0, v1}, Leu/toneiv/preference/EdgeActionsPreference;->setListeners(Landroid/view/View;Ljava/lang/String;ILjava/lang/String;)V
+    if-nez p0, :cond_1
 
+    .line 110
     .line 111
+    const/16 v0, 0x8
+
     .line 112
     .line 113
+    :cond_1
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 114
+    .line 115
+    .line 116
     return-void
 .end method
 
@@ -879,6 +710,63 @@
     .line 2
     .line 3
     .line 4
+    return-void
+.end method
+
+.method public setGestures(I[Ljava/lang/CharSequence;[Leu/toneiv/preference/MenuFanView$Item;ILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Leu/toneiv/preference/EdgeActionsPreference;->gravity:I
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Leu/toneiv/preference/EdgeActionsPreference;->names:[Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Leu/toneiv/preference/EdgeActionsPreference;->items:[Leu/toneiv/preference/MenuFanView$Item;
+
+    .line 6
+    .line 7
+    iput p4, p0, Leu/toneiv/preference/EdgeActionsPreference;->longClickDelay:I
+
+    .line 8
+    .line 9
+    iput-object p5, p0, Leu/toneiv/preference/EdgeActionsPreference;->hint:Ljava/lang/CharSequence;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroidx/preference/Preference;->notifyChanged()V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public setLongClickDelay(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Leu/toneiv/preference/EdgeActionsPreference;->longClickDelay:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Leu/toneiv/preference/EdgeActionsPreference;->gesturesView:Leu/toneiv/preference/TriggerGesturesView;
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Leu/toneiv/preference/TriggerGesturesView;->setLongClickDelay(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
     return-void
 .end method
 

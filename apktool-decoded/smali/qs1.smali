@@ -1,109 +1,65 @@
-.class public final synthetic Lqs1;
+.class public final Lqs1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:Z
+.field public final nvkl:Lz12;
 
-.field public final synthetic b:Lts1;
+.field public final rqym:Lz12;
 
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lps1;
+.field public final xwzp:Lz12;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lps1;ZLts1;I)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/Object;)V
+    .locals 1
 
     .line 1
-    iput p4, p0, Lqs1;->cjea:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lqs1;->mpow:Lps1;
-
-    .line 4
-    .line 5
-    iput-boolean p2, p0, Lqs1;->a:Z
-
-    .line 6
-    .line 7
-    iput-object p3, p0, Lqs1;->b:Lts1;
-
-    .line 8
-    .line 9
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lqs1;->cjea:I
-
     .line 2
     .line 3
-    iget-object v1, p0, Lqs1;->b:Lts1;
-
     .line 4
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
     .line 5
-    iget-boolean v2, p0, Lqs1;->a:Z
-
     .line 6
-    .line 7
-    iget-object p0, p0, Lqs1;->mpow:Lps1;
+    invoke-static {v0}, Lxm2;->c(Ljava/lang/Object;)Lz12;
 
+    .line 7
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
+    move-result-object v0
 
     .line 10
+    iput-object v0, p0, Lqs1;->xwzp:Lz12;
+
     .line 11
     .line 12
-    invoke-virtual {p0, v2, v1}, Lps1;->xwzp(ZLts1;)V
+    invoke-static {p1}, Lxm2;->c(Ljava/lang/Object;)Lz12;
 
     .line 13
     .line 14
     .line 15
-    return-void
+    move-result-object v0
 
     .line 16
-    :pswitch_0
-    invoke-virtual {p0, v2, v1}, Lps1;->xwzp(ZLts1;)V
+    iput-object v0, p0, Lqs1;->rqym:Lz12;
 
     .line 17
     .line 18
+    invoke-static {p1}, Lxm2;->c(Ljava/lang/Object;)Lz12;
+
     .line 19
-    return-void
-
     .line 20
-    :pswitch_1
-    invoke-virtual {p0, v2, v1}, Lps1;->xwzp(ZLts1;)V
-
     .line 21
+    move-result-object p1
+
     .line 22
+    iput-object p1, p0, Lqs1;->nvkl:Lz12;
+
     .line 23
-    return-void
-
     .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

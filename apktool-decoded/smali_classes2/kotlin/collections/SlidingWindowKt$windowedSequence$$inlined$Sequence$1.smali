@@ -1,14 +1,14 @@
 .class public final Lkotlin/collections/SlidingWindowKt$windowedSequence$$inlined$Sequence$1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lrp2;
+.implements Lvq2;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lkotlin/collections/SlidingWindowKt;->windowedSequence(Lrp2;IIZZ)Lrp2;
+    value = Lkotlin/collections/SlidingWindowKt;->windowedSequence(Lvq2;IIZZ)Lvq2;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lrp2;"
+        "Lvq2;"
     }
 .end annotation
 
@@ -33,15 +33,15 @@
 
 .field final synthetic $step$inlined:I
 
-.field final synthetic $this_windowedSequence$inlined:Lrp2;
+.field final synthetic $this_windowedSequence$inlined:Lvq2;
 
 
 # direct methods
-.method public constructor <init>(Lrp2;IIZZ)V
+.method public constructor <init>(Lvq2;IIZZ)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lkotlin/collections/SlidingWindowKt$windowedSequence$$inlined$Sequence$1;->$this_windowedSequence$inlined:Lrp2;
+    iput-object p1, p0, Lkotlin/collections/SlidingWindowKt$windowedSequence$$inlined$Sequence$1;->$this_windowedSequence$inlined:Lvq2;
 
     .line 2
     .line 3
@@ -83,11 +83,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lkotlin/collections/SlidingWindowKt$windowedSequence$$inlined$Sequence$1;->$this_windowedSequence$inlined:Lrp2;
+    iget-object v0, p0, Lkotlin/collections/SlidingWindowKt$windowedSequence$$inlined$Sequence$1;->$this_windowedSequence$inlined:Lvq2;
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lrp2;->iterator()Ljava/util/Iterator;
+    invoke-interface {v0}, Lvq2;->iterator()Ljava/util/Iterator;
 
     .line 4
     .line 5

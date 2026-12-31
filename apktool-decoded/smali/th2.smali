@@ -1,18 +1,16 @@
 .class public final Lth2;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Leo2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final nvkl:I
+.field public final rqym:I
 
-.field public final rqym:Landroid/content/res/Configuration;
-
-.field public final xwzp:Landroid/content/res/ColorStateList;
+.field public final xwzp:Leo2;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/res/ColorStateList;Landroid/content/res/Configuration;Landroid/content/res/Resources$Theme;)V
+.method public constructor <init>(Leo2;I)V
     .locals 0
 
     .line 1
@@ -21,37 +19,106 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lth2;->xwzp:Landroid/content/res/ColorStateList;
+    iput-object p1, p0, Lth2;->xwzp:Leo2;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lth2;->rqym:Landroid/content/res/Configuration;
+    iput p2, p0, Lth2;->rqym:I
 
     .line 7
     .line 8
-    if-nez p3, :cond_0
+    return-void
+.end method
 
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, Lth2;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Lth2;
+
+    .line 6
+    .line 7
+    iget-object v0, p1, Lth2;->xwzp:Leo2;
+
+    .line 8
     .line 9
-    .line 10
-    const/4 p1, 0x0
+    iget-object v1, p0, Lth2;->xwzp:Leo2;
 
+    .line 10
     .line 11
-    goto :goto_0
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 12
-    :cond_0
-    invoke-virtual {p3}, Landroid/content/res/Resources$Theme;->hashCode()I
-
     .line 13
     .line 14
+    move-result v0
+
     .line 15
-    move-result p1
+    if-eqz v0, :cond_0
 
     .line 16
-    :goto_0
-    iput p1, p0, Lth2;->nvkl:I
-
     .line 17
+    iget p1, p1, Lth2;->rqym:I
+
     .line 18
-    return-void
+    .line 19
+    iget p0, p0, Lth2;->rqym:I
+
+    .line 20
+    .line 21
+    if-ne p1, p0, :cond_0
+
+    .line 22
+    .line 23
+    const/4 p0, 0x1
+
+    .line 24
+    return p0
+
+    .line 25
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 26
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lth2;->rqym:I
+
+    .line 2
+    .line 3
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lth2;->xwzp:Leo2;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    add-int/2addr p0, v0
+
+    .line 12
+    return p0
 .end method

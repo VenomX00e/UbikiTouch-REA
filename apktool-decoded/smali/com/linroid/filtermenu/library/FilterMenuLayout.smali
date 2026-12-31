@@ -1,6 +1,6 @@
 .class public Lcom/linroid/filtermenu/library/FilterMenuLayout;
 .super Landroid/view/ViewGroup;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 .field public b:Z
 
-.field public c:Lwl0;
+.field public c:Lom0;
 
 .field public cjea:D
 
@@ -30,7 +30,7 @@
 
 .field public final l:Landroid/graphics/Paint;
 
-.field public final m:Lax;
+.field public final m:Ldx;
 
 .field public mpow:D
 
@@ -50,13 +50,13 @@
 
 .field public u:F
 
-.field public final v:Lzl0;
+.field public final v:Lrm0;
 
 .field public final w:Landroid/animation/ObjectAnimator;
 
 .field public final x:Landroid/animation/ValueAnimator;
 
-.field public y:Lyl0;
+.field public y:Lqm0;
 
 
 # direct methods
@@ -127,7 +127,7 @@
 
     .line 31
     .line 32
-    sget-object v4, Ltc2;->FilterMenuLayout:[I
+    sget-object v4, Lpd2;->FilterMenuLayout:[I
 
     .line 33
     .line 34
@@ -175,7 +175,7 @@
     double-to-int v3, v3
 
     .line 52
-    sget v4, Ltc2;->FilterMenuLayout_fm_collapsedRadius:I
+    sget v4, Lpd2;->FilterMenuLayout_fm_collapsedRadius:I
 
     .line 53
     .line 54
@@ -191,7 +191,7 @@
 
     .line 59
     .line 60
-    sget p2, Ltc2;->FilterMenuLayout_fm_expandedRadius:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_expandedRadius:I
 
     .line 61
     .line 62
@@ -207,7 +207,7 @@
 
     .line 67
     .line 68
-    sget p2, Ltc2;->FilterMenuLayout_fm_centerLeft:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_centerLeft:I
 
     .line 69
     .line 70
@@ -223,7 +223,7 @@
 
     .line 75
     .line 76
-    sget p2, Ltc2;->FilterMenuLayout_fm_centerRight:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_centerRight:I
 
     .line 77
     .line 78
@@ -239,7 +239,7 @@
 
     .line 83
     .line 84
-    sget p2, Ltc2;->FilterMenuLayout_fm_centerTop:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_centerTop:I
 
     .line 85
     .line 86
@@ -255,7 +255,7 @@
 
     .line 91
     .line 92
-    sget p2, Ltc2;->FilterMenuLayout_fm_centerBottom:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_centerBottom:I
 
     .line 93
     .line 94
@@ -271,7 +271,7 @@
 
     .line 99
     .line 100
-    sget p2, Ltc2;->FilterMenuLayout_fm_centerHorizontal:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_centerHorizontal:I
 
     .line 101
     .line 102
@@ -287,7 +287,7 @@
 
     .line 107
     .line 108
-    sget p2, Ltc2;->FilterMenuLayout_fm_centerVertical:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_centerVertical:I
 
     .line 109
     .line 110
@@ -303,7 +303,7 @@
 
     .line 115
     .line 116
-    sget p2, Ltc2;->FilterMenuLayout_fm_primaryColor:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_primaryColor:I
 
     .line 117
     .line 118
@@ -340,7 +340,7 @@
 
     .line 134
     .line 135
-    sget p2, Ltc2;->FilterMenuLayout_fm_primaryDarkColor:I
+    sget p2, Lpd2;->FilterMenuLayout_fm_primaryDarkColor:I
 
     .line 136
     .line 137
@@ -637,20 +637,20 @@
     .line 282
     .line 283
     .line 284
-    new-instance p1, Lax;
+    new-instance p1, Ldx;
 
     .line 285
     .line 286
-    invoke-direct {p1, v1, p0}, Lax;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v1, p0}, Ldx;-><init>(ILjava/lang/Object;)V
 
     .line 287
     .line 288
     .line 289
-    iput-object p1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->m:Lax;
+    iput-object p1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->m:Ldx;
 
     .line 290
     .line 291
-    new-instance p1, Lzl0;
+    new-instance p1, Lrm0;
 
     .line 292
     .line 293
@@ -663,11 +663,11 @@
     .line 296
     .line 297
     .line 298
-    iput v2, p1, Lzl0;->nvkl:F
+    iput v2, p1, Lrm0;->nvkl:F
 
     .line 299
     .line 300
-    iput p2, p1, Lzl0;->rqym:I
+    iput p2, p1, Lrm0;->rqym:I
 
     .line 301
     .line 302
@@ -680,7 +680,7 @@
     .line 305
     .line 306
     .line 307
-    iput-object p2, p1, Lzl0;->xwzp:Landroid/graphics/Paint;
+    iput-object p2, p1, Lrm0;->xwzp:Landroid/graphics/Paint;
 
     .line 308
     .line 309
@@ -706,7 +706,7 @@
     .line 319
     .line 320
     .line 321
-    iput-object p1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iput-object p1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 322
     .line 323
@@ -840,14 +840,14 @@
 
     .line 390
     .line 391
-    new-instance p2, Llg;
+    new-instance p2, Lng;
 
     .line 392
     .line 393
     const/4 v0, 0x3
 
     .line 394
-    invoke-direct {p2, v0, p0}, Llg;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p2, v0, p0}, Lng;-><init>(ILjava/lang/Object;)V
 
     .line 395
     .line 396
@@ -870,7 +870,7 @@
 
     .line 405
     .line 406
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 407
     .line 408
@@ -1496,11 +1496,11 @@
     .line 54
     .line 55
     .line 56
-    iget-object p0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iget-object p0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 57
     .line 58
-    invoke-virtual {p0, p1}, Lzl0;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lrm0;->draw(Landroid/graphics/Canvas;)V
 
     .line 59
     .line 60
@@ -1537,7 +1537,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -1602,29 +1602,29 @@
     move-result-object p4
 
     .line 26
-    check-cast p4, Lwl0;
+    check-cast p4, Lom0;
 
     .line 27
     .line 28
-    iget p5, p4, Lwl0;->rqym:I
+    iget p5, p4, Lom0;->rqym:I
 
     .line 29
     .line 30
-    iget-object v0, p4, Lwl0;->bgdu:Landroid/graphics/Rect;
+    iget-object v0, p4, Lom0;->bgdu:Landroid/graphics/Rect;
 
     .line 31
     .line 32
     add-int/2addr p5, p2
 
     .line 33
-    iget v1, p4, Lwl0;->nvkl:I
+    iget v1, p4, Lom0;->nvkl:I
 
     .line 34
     .line 35
     add-int/2addr v1, p3
 
     .line 36
-    iget-object v2, p4, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object v2, p4, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 37
     .line 38
@@ -1639,14 +1639,14 @@
     add-int/2addr v2, p5
 
     .line 43
-    iget v3, p4, Lwl0;->nvkl:I
+    iget v3, p4, Lom0;->nvkl:I
 
     .line 44
     .line 45
     add-int/2addr v3, p3
 
     .line 46
-    iget-object v4, p4, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object v4, p4, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 47
     .line 48
@@ -1666,7 +1666,7 @@
     .line 54
     .line 55
     .line 56
-    iget-object p4, p4, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object p4, p4, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 57
     .line 58
@@ -1755,7 +1755,7 @@
     .locals 2
 
     .line 1
-    check-cast p1, Lam0;
+    check-cast p1, Lsm0;
 
     .line 2
     .line 3
@@ -1772,7 +1772,7 @@
     .line 8
     .line 9
     .line 10
-    iget v0, p1, Lam0;->cjea:F
+    iget v0, p1, Lsm0;->cjea:F
 
     .line 11
     .line 12
@@ -1781,7 +1781,7 @@
     .line 13
     .line 14
     .line 15
-    iget v0, p1, Lam0;->mpow:I
+    iget v0, p1, Lsm0;->mpow:I
 
     .line 16
     .line 17
@@ -1790,7 +1790,7 @@
     .line 18
     .line 19
     .line 20
-    iget v0, p1, Lam0;->a:I
+    iget v0, p1, Lsm0;->a:I
 
     .line 21
     .line 22
@@ -1799,7 +1799,7 @@
     .line 23
     .line 24
     .line 25
-    iget v0, p1, Lam0;->b:I
+    iget v0, p1, Lsm0;->b:I
 
     .line 26
     .line 27
@@ -1808,7 +1808,7 @@
     .line 28
     .line 29
     .line 30
-    iget v0, p1, Lam0;->c:I
+    iget v0, p1, Lsm0;->c:I
 
     .line 31
     .line 32
@@ -1817,7 +1817,7 @@
     .line 33
     .line 34
     .line 35
-    iget p1, p1, Lam0;->d:I
+    iget p1, p1, Lsm0;->d:I
 
     .line 36
     .line 37
@@ -1852,7 +1852,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lam0;
+    new-instance v0, Lsm0;
 
     .line 2
     .line 3
@@ -1877,7 +1877,7 @@
     move-result v1
 
     .line 14
-    iput v1, v0, Lam0;->cjea:F
+    iput v1, v0, Lsm0;->cjea:F
 
     .line 15
     .line 16
@@ -1889,7 +1889,7 @@
     move-result v1
 
     .line 20
-    iput v1, v0, Lam0;->mpow:I
+    iput v1, v0, Lsm0;->mpow:I
 
     .line 21
     .line 22
@@ -1901,7 +1901,7 @@
     move-result v1
 
     .line 26
-    iput v1, v0, Lam0;->a:I
+    iput v1, v0, Lsm0;->a:I
 
     .line 27
     .line 28
@@ -1913,7 +1913,7 @@
     move-result v1
 
     .line 32
-    iput v1, v0, Lam0;->b:I
+    iput v1, v0, Lsm0;->b:I
 
     .line 33
     .line 34
@@ -1925,7 +1925,7 @@
     move-result v1
 
     .line 38
-    iput v1, v0, Lam0;->c:I
+    iput v1, v0, Lsm0;->c:I
 
     .line 39
     .line 40
@@ -1937,7 +1937,7 @@
     move-result p0
 
     .line 44
-    iput p0, v0, Lam0;->d:I
+    iput p0, v0, Lsm0;->d:I
 
     .line 45
     .line 46
@@ -1953,7 +1953,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p3, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->m:Lax;
+    iget-object p3, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->m:Ldx;
 
     .line 5
     .line 6
@@ -2220,11 +2220,11 @@
 
     .line 126
     .line 127
-    iget-object p2, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iget-object p2, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 128
     .line 129
-    invoke-virtual {p2}, Lzl0;->getIntrinsicWidth()I
+    invoke-virtual {p2}, Lrm0;->getIntrinsicWidth()I
 
     .line 130
     .line 131
@@ -2247,11 +2247,11 @@
 
     .line 139
     .line 140
-    iget-object p4, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iget-object p4, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 141
     .line 142
-    invoke-virtual {p4}, Lzl0;->getIntrinsicHeight()I
+    invoke-virtual {p4}, Lrm0;->getIntrinsicHeight()I
 
     .line 143
     .line 144
@@ -2274,11 +2274,11 @@
 
     .line 152
     .line 153
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 154
     .line 155
-    invoke-virtual {v0}, Lzl0;->getIntrinsicWidth()I
+    invoke-virtual {v0}, Lrm0;->getIntrinsicWidth()I
 
     .line 156
     .line 157
@@ -2301,11 +2301,11 @@
 
     .line 165
     .line 166
-    iget-object p0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iget-object p0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 167
     .line 168
-    invoke-virtual {p0}, Lzl0;->getIntrinsicHeight()I
+    invoke-virtual {p0}, Lrm0;->getIntrinsicHeight()I
 
     .line 169
     .line 170
@@ -2409,11 +2409,11 @@
 
     .line 36
     .line 37
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lwl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lom0;
 
     .line 38
     .line 39
-    iget-object v0, v0, Lwl0;->bgdu:Landroid/graphics/Rect;
+    iget-object v0, v0, Lom0;->bgdu:Landroid/graphics/Rect;
 
     .line 40
     .line 41
@@ -2429,11 +2429,11 @@
 
     .line 46
     .line 47
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lwl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lom0;
 
     .line 48
     .line 49
-    iget-object v0, v0, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object v0, v0, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 50
     .line 51
@@ -2488,11 +2488,11 @@
     move-result-object v1
 
     .line 76
-    check-cast v1, Lwl0;
+    check-cast v1, Lom0;
 
     .line 77
     .line 78
-    iget-object v3, v1, Lwl0;->bgdu:Landroid/graphics/Rect;
+    iget-object v3, v1, Lom0;->bgdu:Landroid/graphics/Rect;
 
     .line 79
     .line 80
@@ -2508,7 +2508,7 @@
 
     .line 85
     .line 86
-    iput-object v1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lwl0;
+    iput-object v1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lom0;
 
     .line 87
     .line 88
@@ -2546,7 +2546,7 @@
 
     .line 103
     .line 104
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lyl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lqm0;
 
     .line 105
     .line 106
@@ -2554,7 +2554,7 @@
 
     .line 107
     .line 108
-    iget-object v0, v0, Lyl0;->rqym:Lxl0;
+    iget-object v0, v0, Lqm0;->rqym:Lpm0;
 
     .line 109
     .line 110
@@ -2567,37 +2567,37 @@
     .line 113
     .line 114
     .line 115
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lyl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lqm0;
 
     .line 116
     .line 117
-    iget-object v0, v0, Lyl0;->rqym:Lxl0;
+    iget-object v0, v0, Lqm0;->rqym:Lpm0;
 
     .line 118
     .line 119
-    iget-object v3, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lwl0;
+    iget-object v3, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lom0;
 
     .line 120
     .line 121
-    iget-object v6, v3, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object v6, v3, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 122
     .line 123
-    iget v3, v3, Lwl0;->tfhs:I
+    iget v3, v3, Lom0;->tfhs:I
 
     .line 124
     .line 125
-    invoke-interface {v0, v3}, Lxl0;->xwzp(I)V
+    invoke-interface {v0, v3}, Lpm0;->xwzp(I)V
 
     .line 126
     .line 127
     .line 128
     :cond_4
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lwl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->c:Lom0;
 
     .line 129
     .line 130
-    iget-object v0, v0, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object v0, v0, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 131
     .line 132
@@ -2912,7 +2912,7 @@
     .line 25
     .line 26
     .line 27
-    iget-object v2, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lyl0;
+    iget-object v2, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lqm0;
 
     .line 28
     .line 29
@@ -2920,7 +2920,7 @@
 
     .line 30
     .line 31
-    iget-object v2, v2, Lyl0;->rqym:Lxl0;
+    iget-object v2, v2, Lqm0;->rqym:Lpm0;
 
     .line 32
     .line 33
@@ -2928,7 +2928,7 @@
 
     .line 34
     .line 35
-    invoke-interface {v2}, Lxl0;->nvkl()V
+    invoke-interface {v2}, Lpm0;->nvkl()V
 
     .line 36
     .line 37
@@ -3160,7 +3160,7 @@
     .line 146
     .line 147
     .line 148
-    new-instance v0, Lac;
+    new-instance v0, Lcc;
 
     .line 149
     .line 150
@@ -3168,7 +3168,7 @@
 
     .line 151
     .line 152
-    invoke-direct {v0, v1, p0}, Lac;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lcc;-><init>(ILjava/lang/Object;)V
 
     .line 153
     .line 154
@@ -3182,7 +3182,7 @@
 
     .line 159
     :cond_4
-    iget-object p0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lyl0;
+    iget-object p0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lqm0;
 
     .line 160
     .line 161
@@ -3190,7 +3190,7 @@
 
     .line 162
     .line 163
-    iget-object p0, p0, Lyl0;->rqym:Lxl0;
+    iget-object p0, p0, Lqm0;->rqym:Lpm0;
 
     .line 164
     .line 165
@@ -3198,7 +3198,7 @@
 
     .line 166
     .line 167
-    invoke-interface {p0}, Lxl0;->rqym()V
+    invoke-interface {p0}, Lpm0;->rqym()V
 
     .line 168
     .line 169
@@ -3267,11 +3267,11 @@
     .line 19
     .line 20
     .line 21
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 22
     .line 23
-    iput p1, v0, Lzl0;->nvkl:F
+    iput p1, v0, Lrm0;->nvkl:F
 
     .line 24
     .line 25
@@ -3348,11 +3348,11 @@
     return-void
 .end method
 
-.method public setMenu(Lyl0;)V
+.method public setMenu(Lqm0;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lyl0;
+    iput-object p1, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->y:Lqm0;
 
     .line 2
     .line 3
@@ -3413,7 +3413,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lzl0;
+    iget-object v0, p0, Lcom/linroid/filtermenu/library/FilterMenuLayout;->v:Lrm0;
 
     .line 2
     .line 3
@@ -3641,7 +3641,7 @@
     move-result-object v6
 
     .line 86
-    check-cast v6, Lwl0;
+    check-cast v6, Lom0;
 
     .line 87
     .line 88
@@ -3652,7 +3652,7 @@
     float-to-int v7, v7
 
     .line 91
-    iget-object v8, v6, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object v8, v6, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 92
     .line 93
@@ -3670,7 +3670,7 @@
     sub-int/2addr v7, v8
 
     .line 99
-    iput v7, v6, Lwl0;->rqym:I
+    iput v7, v6, Lom0;->rqym:I
 
     .line 100
     .line 101
@@ -3684,7 +3684,7 @@
     float-to-int v5, v5
 
     .line 105
-    iget-object v7, v6, Lwl0;->xwzp:Landroid/widget/ImageButton;
+    iget-object v7, v6, Lom0;->xwzp:Landroid/widget/ImageButton;
 
     .line 106
     .line 107
@@ -3702,7 +3702,7 @@
     sub-int/2addr v5, v7
 
     .line 113
-    iput v5, v6, Lwl0;->nvkl:I
+    iput v5, v6, Lom0;->nvkl:I
 
     .line 114
     .line 115

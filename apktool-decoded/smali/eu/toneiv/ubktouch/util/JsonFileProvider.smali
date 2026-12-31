@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/util/JsonFileProvider;
-.super Lsl0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lkm0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -8,7 +8,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lsl0;-><init>()V
+    invoke-direct {p0}, Lkm0;-><init>()V
 
     .line 2
     .line 3

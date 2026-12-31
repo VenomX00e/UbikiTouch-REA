@@ -1,3 +1,36 @@
-.class public interface abstract Lx10;
+.class public final Lx10;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final xwzp:Lyk2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lyk2;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x1b
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    invoke-direct {v0, v1, v2}, Lyk2;-><init>(IZ)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Lx10;->xwzp:Lyk2;
+
+    .line 10
+    .line 11
+    return-void
+.end method

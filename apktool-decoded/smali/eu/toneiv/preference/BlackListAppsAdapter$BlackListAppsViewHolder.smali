@@ -1,6 +1,6 @@
 .class Leu/toneiv/preference/BlackListAppsAdapter$BlackListAppsViewHolder;
 .super Landroidx/recyclerview/widget/mpow;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -18,6 +18,8 @@
 .field final appIcon:Landroid/widget/ImageView;
 
 .field final appTitle:Landroid/widget/TextView;
+
+.field final hiddenTriggers:Landroid/widget/TextView;
 
 .field final removeIcon:Landroid/widget/ImageView;
 
@@ -81,16 +83,36 @@
     .line 27
     .line 28
     .line 29
-    move-result-object p1
+    move-result-object v0
 
     .line 30
-    check-cast p1, Landroid/widget/ImageView;
+    check-cast v0, Landroid/widget/ImageView;
 
     .line 31
     .line 32
-    iput-object p1, p0, Leu/toneiv/preference/BlackListAppsAdapter$BlackListAppsViewHolder;->removeIcon:Landroid/widget/ImageView;
+    iput-object v0, p0, Leu/toneiv/preference/BlackListAppsAdapter$BlackListAppsViewHolder;->removeIcon:Landroid/widget/ImageView;
 
     .line 33
     .line 34
+    sget v0, Leu/toneiv/preference/R$id;->hidden_triggers:I
+
+    .line 35
+    .line 36
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    check-cast p1, Landroid/widget/TextView;
+
+    .line 41
+    .line 42
+    iput-object p1, p0, Leu/toneiv/preference/BlackListAppsAdapter$BlackListAppsViewHolder;->hiddenTriggers:Landroid/widget/TextView;
+
+    .line 43
+    .line 44
     return-void
 .end method

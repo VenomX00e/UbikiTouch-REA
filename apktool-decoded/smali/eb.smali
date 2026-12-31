@@ -1,32 +1,99 @@
-.class public interface abstract Leb;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Leb;
+.super Laz0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lwl1;
+.implements Lqy0;
+
+
+# static fields
+.field public static final f:Leb;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 6
+
+    .line 1
+    new-instance v0, Leb;
+
+    .line 2
+    .line 3
+    const-string v4, "max(II)I"
+
+    .line 4
+    .line 5
+    const/4 v5, 0x1
+
+    .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    const-class v2, Lum1;
+
+    .line 8
+    .line 9
+    const-string v3, "max"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Laz0;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Leb;->f:Leb;
+
+    .line 15
+    .line 16
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract F()I
-.end method
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-.method public abstract G()V
-.end method
+    .line 1
+    check-cast p1, Ljava/lang/Number;
 
-.method public abstract f()Lb61;
-.end method
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
 
-.method public abstract h()Leb;
-.end method
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-.method public abstract m()V
-.end method
+    .line 7
+    check-cast p2, Ljava/lang/Number;
 
-.method public abstract mpow(Li;)V
-.end method
+    .line 8
+    .line 9
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
-.method public abstract nvkl()Lrb1;
-.end method
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
 
-.method public abstract requestLayout()V
+    .line 13
+    invoke-static {p0, p1}, Ljava/lang/Math;->max(II)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p0
+
+    .line 21
+    return-object p0
 .end method

@@ -1,161 +1,309 @@
-.class public final Lgc1;
+.class public interface abstract Lgc1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# instance fields
-.field public a:Z
-
-.field public b:Z
-
-.field public bgdu:I
-
-.field public cjea:I
-
-.field public mpow:I
-
-.field public nvkl:I
-
-.field public rqym:I
-
-.field public tfhs:I
-
-.field public xwzp:Z
+# interfaces
+.implements Lda0;
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public D(Lzj1;Lvm1;I)I
+    .locals 4
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v0, Ld90;
 
     .line 2
     .line 3
-    const-string v1, "LayoutState{mAvailable="
+    sget-object v1, Llw1;->cjea:Llw1;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    sget-object v2, Lmw1;->cjea:Lmw1;
 
     .line 6
     .line 7
+    const/4 v3, 0x1
+
     .line 8
-    iget v1, p0, Lgc1;->rqym:I
+    invoke-direct {v0, p2, v1, v2, v3}, Ld90;-><init>(Lvm1;Ljava/lang/Enum;Ljava/lang/Enum;I)V
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 11
+    const/4 p2, 0x0
+
     .line 12
+    const/4 v1, 0x7
+
     .line 13
-    const-string v1, ", mCurrentPosition="
+    invoke-static {p2, p3, v1}, Lu30;->rqym(III)J
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 16
+    move-result-wide p2
+
     .line 17
+    new-instance v1, Lw81;
+
     .line 18
-    iget v1, p0, Lgc1;->nvkl:I
-
     .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-interface {p1}, Lm81;->getLayoutDirection()Lbc1;
 
+    .line 20
     .line 21
     .line 22
+    move-result-object v2
+
     .line 23
-    const-string v1, ", mItemDirection="
+    invoke-direct {v1, p1, v2}, Lw81;-><init>(Lm81;Lbc1;)V
 
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 26
+    invoke-interface {p0, v1, v0, p2, p3}, Lgc1;->W(Lcn1;Lvm1;J)Lbn1;
+
     .line 27
     .line 28
-    iget v1, p0, Lgc1;->tfhs:I
-
     .line 29
+    move-result-object p0
+
     .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-interface {p0}, Lbn1;->rqym()I
 
     .line 31
     .line 32
     .line 33
-    const-string v1, ", mLayoutDirection="
+    move-result p0
 
     .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return p0
+.end method
 
-    .line 36
-    .line 37
-    .line 38
-    iget v1, p0, Lgc1;->bgdu:I
+.method public abstract W(Lcn1;Lvm1;J)Lbn1;
+.end method
 
-    .line 39
-    .line 40
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+.method public bgdu(Lzj1;Lvm1;I)I
+    .locals 4
 
-    .line 41
-    .line 42
-    .line 43
-    const-string v1, ", mStartLine="
+    .line 1
+    new-instance v0, Ld90;
 
-    .line 44
-    .line 45
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 2
+    .line 3
+    sget-object v1, Llw1;->mpow:Llw1;
 
-    .line 46
-    .line 47
-    .line 48
-    iget v1, p0, Lgc1;->cjea:I
+    .line 4
+    .line 5
+    sget-object v2, Lmw1;->cjea:Lmw1;
 
-    .line 49
-    .line 50
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 6
+    .line 7
+    const/4 v3, 0x1
 
-    .line 51
-    .line 52
-    .line 53
-    const-string v1, ", mEndLine="
+    .line 8
+    invoke-direct {v0, p2, v1, v2, v3}, Ld90;-><init>(Lvm1;Ljava/lang/Enum;Ljava/lang/Enum;I)V
 
-    .line 54
-    .line 55
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 9
+    .line 10
+    .line 11
+    const/4 p2, 0x0
 
-    .line 56
-    .line 57
-    .line 58
-    iget p0, p0, Lgc1;->mpow:I
+    .line 12
+    const/4 v1, 0x7
 
-    .line 59
-    .line 60
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 13
+    invoke-static {p2, p3, v1}, Lu30;->rqym(III)J
 
-    .line 61
-    .line 62
-    .line 63
-    const/16 p0, 0x7d
+    .line 14
+    .line 15
+    .line 16
+    move-result-wide p2
 
-    .line 64
-    .line 65
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    .line 17
+    new-instance v1, Lw81;
 
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 18
+    .line 19
+    invoke-interface {p1}, Lm81;->getLayoutDirection()Lbc1;
 
-    .line 69
-    .line 70
-    .line 71
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v2
+
+    .line 23
+    invoke-direct {v1, p1, v2}, Lw81;-><init>(Lm81;Lbc1;)V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-interface {p0, v1, v0, p2, p3}, Lgc1;->W(Lcn1;Lvm1;J)Lbn1;
+
+    .line 27
+    .line 28
+    .line 29
     move-result-object p0
 
-    .line 72
-    return-object p0
+    .line 30
+    invoke-interface {p0}, Lbn1;->rqym()I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p0
+
+    .line 34
+    return p0
+.end method
+
+.method public d(Lzj1;Lvm1;I)I
+    .locals 4
+
+    .line 1
+    new-instance v0, Ld90;
+
+    .line 2
+    .line 3
+    sget-object v1, Llw1;->mpow:Llw1;
+
+    .line 4
+    .line 5
+    sget-object v2, Lmw1;->mpow:Lmw1;
+
+    .line 6
+    .line 7
+    const/4 v3, 0x1
+
+    .line 8
+    invoke-direct {v0, p2, v1, v2, v3}, Ld90;-><init>(Lvm1;Ljava/lang/Enum;Ljava/lang/Enum;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    const/4 p2, 0x0
+
+    .line 12
+    const/16 v1, 0xd
+
+    .line 13
+    .line 14
+    invoke-static {p3, p2, v1}, Lu30;->rqym(III)J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide p2
+
+    .line 18
+    new-instance v1, Lw81;
+
+    .line 19
+    .line 20
+    invoke-interface {p1}, Lm81;->getLayoutDirection()Lbc1;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v2
+
+    .line 24
+    invoke-direct {v1, p1, v2}, Lw81;-><init>(Lm81;Lbc1;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-interface {p0, v1, v0, p2, p3}, Lgc1;->W(Lcn1;Lvm1;J)Lbn1;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    invoke-interface {p0}, Lbn1;->xwzp()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    return p0
+.end method
+
+.method public n(Lzj1;Lvm1;I)I
+    .locals 4
+
+    .line 1
+    new-instance v0, Ld90;
+
+    .line 2
+    .line 3
+    sget-object v1, Llw1;->cjea:Llw1;
+
+    .line 4
+    .line 5
+    sget-object v2, Lmw1;->mpow:Lmw1;
+
+    .line 6
+    .line 7
+    const/4 v3, 0x1
+
+    .line 8
+    invoke-direct {v0, p2, v1, v2, v3}, Ld90;-><init>(Lvm1;Ljava/lang/Enum;Ljava/lang/Enum;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    const/4 p2, 0x0
+
+    .line 12
+    const/16 v1, 0xd
+
+    .line 13
+    .line 14
+    invoke-static {p3, p2, v1}, Lu30;->rqym(III)J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide p2
+
+    .line 18
+    new-instance v1, Lw81;
+
+    .line 19
+    .line 20
+    invoke-interface {p1}, Lm81;->getLayoutDirection()Lbc1;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v2
+
+    .line 24
+    invoke-direct {v1, p1, v2}, Lw81;-><init>(Lm81;Lbc1;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-interface {p0, v1, v0, p2, p3}, Lgc1;->W(Lcn1;Lvm1;J)Lbn1;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    invoke-interface {p0}, Lbn1;->xwzp()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    return p0
 .end method

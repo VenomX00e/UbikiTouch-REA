@@ -1,9 +1,9 @@
 .class final Lkotlin/collections/SlidingWindowKt$windowedIterator$1;
-.super Lzh2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lcj2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lux0;
+.implements Lqy0;
 
 
 # annotations
@@ -18,12 +18,12 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lzh2;",
-        "Lux0;"
+        "Lcj2;",
+        "Lqy0;"
     }
 .end annotation
 
-.annotation runtime Ly70;
+.annotation runtime Lf80;
     c = "kotlin.collections.SlidingWindowKt$windowedIterator$1"
     f = "SlidingWindow.kt"
     l = {
@@ -74,14 +74,14 @@
 
 
 # direct methods
-.method public constructor <init>(IILjava/util/Iterator;ZZLq40;)V
+.method public constructor <init>(IILjava/util/Iterator;ZZLt40;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
             "Ljava/util/Iterator<",
             "+TT;>;ZZ",
-            "Lq40;",
+            "Lt40;",
             ")V"
         }
     .end annotation
@@ -107,7 +107,7 @@
 
     .line 10
     .line 11
-    invoke-direct {p0, p6}, Lzh2;-><init>(Lq40;)V
+    invoke-direct {p0, p6}, Lcj2;-><init>(Lt40;)V
 
     .line 12
     .line 13
@@ -117,15 +117,15 @@
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lq40;)Lq40;
+.method public final create(Ljava/lang/Object;Lt40;)Lt40;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lq40;",
+            "Lt40;",
             ")",
-            "Lq40;"
+            "Lt40;"
         }
     .end annotation
 
@@ -157,7 +157,7 @@
     move-object v6, p2
 
     .line 14
-    invoke-direct/range {v0 .. v6}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;-><init>(IILjava/util/Iterator;ZZLq40;)V
+    invoke-direct/range {v0 .. v6}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;-><init>(IILjava/util/Iterator;ZZLt40;)V
 
     .line 15
     .line 16
@@ -173,31 +173,31 @@
     .locals 0
 
     .line 14
-    check-cast p1, Ltp2;
+    check-cast p1, Lxq2;
 
-    check-cast p2, Lq40;
+    check-cast p2, Lt40;
 
-    invoke-virtual {p0, p1, p2}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->invoke(Ltp2;Lq40;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->invoke(Lxq2;Lt40;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final invoke(Ltp2;Lq40;)Ljava/lang/Object;
+.method public final invoke(Lxq2;Lt40;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ltp2;",
-            "Lq40;",
+            "Lxq2;",
+            "Lt40;",
             ")",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->create(Ljava/lang/Object;Lq40;)Lq40;
+    invoke-virtual {p0, p1, p2}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->create(Ljava/lang/Object;Lt40;)Lt40;
 
     .line 2
     .line 3
@@ -209,7 +209,7 @@
 
     .line 6
     .line 7
-    sget-object p1, Ltb3;->xwzp:Ltb3;
+    sget-object p1, Lwc3;->xwzp:Lwc3;
 
     .line 8
     .line 9
@@ -229,10 +229,10 @@
 
     iget-object v0, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->L$0:Ljava/lang/Object;
 
-    check-cast v0, Ltp2;
+    check-cast v0, Lxq2;
 
     .line 1
-    sget-object v1, Lq50;->cjea:Lq50;
+    sget-object v1, Lt50;->cjea:Lt50;
 
     .line 2
     iget v2, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->label:I
@@ -266,14 +266,14 @@
     check-cast p0, Lkotlin/collections/RingBuffer;
 
     :goto_0
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
 
     goto/16 :goto_8
 
     :cond_0
     const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
 
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     return-object v8
 
@@ -286,7 +286,7 @@
 
     check-cast v6, Lkotlin/collections/RingBuffer;
 
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
 
     .line 3
     iget p1, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->$step:I
@@ -309,7 +309,7 @@
 
     check-cast v9, Lkotlin/collections/RingBuffer;
 
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
 
     .line 5
     iget p1, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->$step:I
@@ -339,7 +339,7 @@
 
     check-cast v5, Ljava/util/ArrayList;
 
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
 
     .line 7
     iget-boolean p1, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->$reuseBuffer:Z
@@ -364,7 +364,7 @@
 
     .line 8
     :cond_6
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
 
     .line 9
     iget p1, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->$size:I
@@ -450,9 +450,9 @@
 
     iput v7, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->label:I
 
-    invoke-virtual {v0, p0, v5}, Ltp2;->xwzp(Lq40;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v5}, Lxq2;->xwzp(Lt40;Ljava/lang/Object;)V
 
-    sget-object p0, Lq50;->cjea:Lq50;
+    sget-object p0, Lt50;->cjea:Lt50;
 
     return-object v1
 
@@ -494,9 +494,9 @@
 
     iput v6, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->label:I
 
-    invoke-virtual {v0, p0, v5}, Ltp2;->xwzp(Lq40;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v5}, Lxq2;->xwzp(Lt40;Ljava/lang/Object;)V
 
-    sget-object p0, Lq50;->cjea:Lq50;
+    sget-object p0, Lt50;->cjea:Lt50;
 
     return-object v1
 
@@ -582,9 +582,9 @@
 
     iput v5, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->label:I
 
-    invoke-virtual {v0, p0, p1}, Ltp2;->xwzp(Lq40;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, p1}, Lxq2;->xwzp(Lt40;Ljava/lang/Object;)V
 
-    sget-object p0, Lq50;->cjea:Lq50;
+    sget-object p0, Lt50;->cjea:Lt50;
 
     return-object v1
 
@@ -637,9 +637,9 @@
 
     iput v4, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->label:I
 
-    invoke-virtual {v0, p0, p1}, Ltp2;->xwzp(Lq40;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, p1}, Lxq2;->xwzp(Lt40;Ljava/lang/Object;)V
 
-    sget-object p0, Lq50;->cjea:Lq50;
+    sget-object p0, Lt50;->cjea:Lt50;
 
     return-object v1
 
@@ -665,16 +665,16 @@
 
     iput v3, p0, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;->label:I
 
-    invoke-virtual {v0, p0, v6}, Ltp2;->xwzp(Lq40;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v6}, Lxq2;->xwzp(Lt40;Ljava/lang/Object;)V
 
-    sget-object p0, Lq50;->cjea:Lq50;
+    sget-object p0, Lt50;->cjea:Lt50;
 
     return-object v1
 
     .line 28
     :cond_13
     :goto_8
-    sget-object p0, Ltb3;->xwzp:Ltb3;
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     return-object p0
 .end method

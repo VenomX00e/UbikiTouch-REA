@@ -1,35 +1,127 @@
-.class public final Lp70;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/io/Closeable;
+.class public final enum Lp70;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public a:Li82;
+# static fields
+.field public static final enum a:Lp70;
 
-.field public b:Loj0;
+.field public static final synthetic b:[Lp70;
 
-.field public c:Li82;
+.field public static final enum cjea:Lp70;
 
-.field public cjea:Li82;
-
-.field public d:Li82;
-
-.field public mpow:Ld1;
+.field public static final enum mpow:Lp70;
 
 
-# virtual methods
-.method public final close()V
-    .locals 0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iget-object p0, p0, Lp70;->c:Li82;
+    new-instance v0, Lp70;
 
     .line 2
     .line 3
-    invoke-interface {p0}, Li82;->get()Ljava/lang/Object;
+    const-string v1, "None"
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Lp70;->cjea:Lp70;
+
+    .line 10
+    .line 11
+    new-instance v1, Lp70;
+
+    .line 12
+    .line 13
+    const-string v2, "Cancelled"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lp70;->mpow:Lp70;
+
+    .line 20
+    .line 21
+    new-instance v2, Lp70;
+
+    .line 22
+    .line 23
+    const-string v3, "Redirected"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lp70;->a:Lp70;
+
+    .line 30
+    .line 31
+    new-instance v3, Lp70;
+
+    .line 32
+    .line 33
+    const-string v4, "RedirectCancelled"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    filled-new-array {v0, v1, v2, v3}, [Lp70;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    sput-object v0, Lp70;->b:[Lp70;
+
+    .line 44
+    .line 45
+    new-instance v0, Lxj0;
+
+    .line 46
+    .line 47
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lp70;
+    .locals 1
+
+    .line 1
+    const-class v0, Lp70;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
@@ -37,14 +129,32 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, Lsk2;
+    check-cast p0, Lp70;
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lsk2;->close()V
+    return-object p0
+.end method
 
-    .line 10
-    .line 11
-    .line 12
-    return-void
+.method public static values()[Lp70;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lp70;->b:[Lp70;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lp70;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

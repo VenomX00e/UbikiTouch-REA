@@ -1,210 +1,140 @@
-.class public final Lin1;
-.super Ljm1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final enum Lin1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final P()V
-    .locals 0
+# static fields
+.field public static final enum a:Lin1;
+
+.field public static final synthetic b:[Lin1;
+
+.field public static final enum cjea:Lin1;
+
+.field public static final enum mpow:Lin1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    return-void
-.end method
-
-.method public final bgdu(Landroid/view/MotionEvent;)Z
-    .locals 2
-
-    .line 1
-    iget-boolean p1, p0, Ljm1;->c:Z
+    new-instance v0, Lin1;
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    const-string v1, "CLOSED"
 
     .line 4
-    if-eqz p1, :cond_0
-
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    return v0
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
-    :cond_0
-    iget-boolean p1, p0, Ljm1;->n0:Z
-
     .line 8
     .line 9
-    const/4 v1, 0x0
+    sput-object v0, Lin1;->cjea:Lin1;
 
     .line 10
-    if-nez p1, :cond_2
-
     .line 11
-    .line 12
-    invoke-virtual {p0}, Ljm1;->Q()Z
+    new-instance v1, Lin1;
 
+    .line 12
     .line 13
+    const-string v2, "OPEN"
+
     .line 14
     .line 15
-    move-result p1
+    const/4 v3, 0x1
 
     .line 16
-    if-eqz p1, :cond_1
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Ljm1;->M()V
-
     .line 19
+    sput-object v1, Lin1;->mpow:Lin1;
+
     .line 20
     .line 21
-    invoke-virtual {p0}, Ljm1;->B()V
+    new-instance v2, Lin1;
 
     .line 22
     .line 23
+    const-string v3, "RELEASED"
+
     .line 24
-    invoke-virtual {p0}, Ljm1;->L()V
-
     .line 25
-    .line 26
-    .line 27
-    iput-boolean v0, p0, Ljm1;->n0:Z
+    const/4 v4, 0x2
 
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
     .line 28
     .line 29
-    goto :goto_0
+    sput-object v2, Lin1;->a:Lin1;
 
     .line 30
-    :cond_1
-    return v1
-
     .line 31
-    :cond_2
-    :goto_0
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+    filled-new-array {v0, v1, v2}, [Lin1;
 
     .line 32
     .line 33
     .line 34
-    return v1
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lin1;->b:[Lin1;
+
+    .line 36
+    .line 37
+    return-void
 .end method
 
-.method public final cjea(Lu63;)V
+.method public static valueOf(Ljava/lang/String;)Lin1;
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Ljm1;->M()V
+    const-class v0, Lin1;
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p0}, Ljm1;->B()V
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
+    .line 4
     .line 5
     .line 6
+    move-result-object p0
+
     .line 7
-    iget-boolean v0, p0, Ljm1;->c:Z
+    check-cast p0, Lin1;
 
     .line 8
     .line 9
-    if-eqz v0, :cond_0
-
-    .line 10
-    .line 11
-    return-void
-
-    .line 12
-    :cond_0
-    iget-boolean v0, p0, Ljm1;->n0:Z
-
-    .line 13
-    .line 14
-    if-nez v0, :cond_1
-
-    .line 15
-    .line 16
-    invoke-virtual {p0, p1}, Ljm1;->y(Lu63;)V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    :cond_1
-    invoke-virtual {p0}, Ljm1;->L()V
-
-    .line 21
-    .line 22
-    .line 23
-    const/4 p1, 0x0
-
-    .line 24
-    iput-boolean p1, p0, Ljm1;->a0:Z
-
-    .line 25
-    .line 26
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
-
-    .line 27
-    .line 28
-    .line 29
-    return-void
+    return-object p0
 .end method
 
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final tfhs(Landroid/view/MotionEvent;)V
+.method public static values()[Lin1;
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Ljm1;->J()V
+    sget-object v0, Lin1;->b:[Lin1;
 
     .line 2
     .line 3
+    invoke-virtual {v0}, [Lin1;->clone()Ljava/lang/Object;
+
     .line 4
-    const/4 v0, 0x0
-
     .line 5
-    iput-boolean v0, p0, Ljm1;->c:Z
-
     .line 6
+    move-result-object v0
+
     .line 7
-    iget-object v0, p0, Ljm1;->l:Leu/toneiv/ubktouch/model/preferences/MenuPref;
+    check-cast v0, [Lin1;
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Leu/toneiv/ubktouch/model/preferences/MenuPref;->hasLongTriggerActions()Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v0
-
-    .line 13
-    if-eqz v0, :cond_0
-
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Ljm1;->I()V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    iget-object p0, p0, Ljm1;->h0:Lu63;
-
-    .line 19
-    .line 20
-    invoke-virtual {p0, p1}, Lu63;->xwzp(Landroid/view/MotionEvent;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
+    return-object v0
 .end method

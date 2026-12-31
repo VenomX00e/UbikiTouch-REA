@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/bottomnavigation/BottomNavigationView;
-.super Lkt1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lhu1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -8,15 +8,15 @@
     .locals 6
 
     .line 1
-    sget v3, Lf92;->bottomNavigationStyle:I
+    sget v3, Lca2;->bottomNavigationStyle:I
 
     .line 2
     .line 3
-    sget v4, Lic2;->Widget_Design_BottomNavigationView:I
+    sget v4, Led2;->Widget_Design_BottomNavigationView:I
 
     .line 4
     .line 5
-    invoke-direct {p0, p1, p2, v3, v4}, Lkt1;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-direct {p0, p1, p2, v3, v4}, Lhu1;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 6
     .line 7
@@ -29,7 +29,7 @@
     move-result-object v0
 
     .line 12
-    sget-object v2, Lqc2;->BottomNavigationView:[I
+    sget-object v2, Lmd2;->BottomNavigationView:[I
 
     .line 13
     .line 14
@@ -43,7 +43,7 @@
     move-object v1, p2
 
     .line 18
-    invoke-static/range {v0 .. v5}, Ls43;->bgdu(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Ld82;
+    invoke-static/range {v0 .. v5}, Lz53;->bgdu(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Lr72;
 
     .line 19
     .line 20
@@ -51,11 +51,11 @@
     move-result-object p2
 
     .line 22
-    sget v0, Lqc2;->BottomNavigationView_itemHorizontalTranslationEnabled:I
+    sget v0, Lmd2;->BottomNavigationView_itemHorizontalTranslationEnabled:I
 
     .line 23
     .line 24
-    iget-object v1, p2, Ld82;->a:Ljava/lang/Object;
+    iget-object v1, p2, Lr72;->a:Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -79,7 +79,7 @@
     .line 34
     .line 35
     .line 36
-    sget v0, Lqc2;->BottomNavigationView_android_minHeight:I
+    sget v0, Lmd2;->BottomNavigationView_android_minHeight:I
 
     .line 37
     .line 38
@@ -95,7 +95,7 @@
 
     .line 43
     .line 44
-    sget v0, Lqc2;->BottomNavigationView_android_minHeight:I
+    sget v0, Lmd2;->BottomNavigationView_android_minHeight:I
 
     .line 45
     .line 46
@@ -113,12 +113,12 @@
     .line 52
     .line 53
     :cond_0
-    invoke-virtual {p2}, Ld82;->f()V
+    invoke-virtual {p2}, Lr72;->f()V
 
     .line 54
     .line 55
     .line 56
-    new-instance p2, Lvj2;
+    new-instance p2, Lyk2;
 
     .line 57
     .line 58
@@ -126,12 +126,12 @@
 
     .line 59
     .line 60
-    invoke-direct {p2, v0, p1}, Lvj2;-><init>(IZ)V
+    invoke-direct {p2, v0, p1}, Lyk2;-><init>(IZ)V
 
     .line 61
     .line 62
     .line 63
-    invoke-static {p0, p2}, Lnm2;->cjea(Landroid/view/View;Leh3;)V
+    invoke-static {p0, p2}, Lqn2;->cjea(Landroid/view/View;Lhi3;)V
 
     .line 64
     .line 65
@@ -340,7 +340,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lkt1;->getMenuView()Ljo1;
+    invoke-virtual {p0}, Lhu1;->getMenuView()Lkp1;
 
     .line 2
     .line 3
@@ -348,11 +348,11 @@
     move-result-object v0
 
     .line 5
-    check-cast v0, Lrr;
+    check-cast v0, Lur;
 
     .line 6
     .line 7
-    iget-boolean v1, v0, Lrr;->d0:Z
+    iget-boolean v1, v0, Lur;->d0:Z
 
     .line 8
     .line 9
@@ -360,12 +360,12 @@
 
     .line 10
     .line 11
-    invoke-virtual {v0, p1}, Lrr;->setItemHorizontalTranslationEnabled(Z)V
+    invoke-virtual {v0, p1}, Lur;->setItemHorizontalTranslationEnabled(Z)V
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {p0}, Lkt1;->getPresenter()Lft1;
+    invoke-virtual {p0}, Lhu1;->getPresenter()Lcu1;
 
     .line 15
     .line 16
@@ -376,7 +376,7 @@
     const/4 p1, 0x0
 
     .line 19
-    invoke-virtual {p0, p1}, Lft1;->c(Z)V
+    invoke-virtual {p0, p1}, Lcu1;->c(Z)V
 
     .line 20
     .line 21
@@ -385,13 +385,13 @@
     return-void
 .end method
 
-.method public setOnNavigationItemReselectedListener(Lsr;)V
+.method public setOnNavigationItemReselectedListener(Lvr;)V
     .locals 0
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1}, Lkt1;->setOnItemReselectedListener(Lht1;)V
+    invoke-virtual {p0, p1}, Lhu1;->setOnItemReselectedListener(Leu1;)V
 
     .line 2
     .line 3
@@ -399,13 +399,13 @@
     return-void
 .end method
 
-.method public setOnNavigationItemSelectedListener(Ltr;)V
+.method public setOnNavigationItemSelectedListener(Lwr;)V
     .locals 0
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1}, Lkt1;->setOnItemSelectedListener(Lit1;)V
+    invoke-virtual {p0, p1}, Lhu1;->setOnItemSelectedListener(Lfu1;)V
 
     .line 2
     .line 3

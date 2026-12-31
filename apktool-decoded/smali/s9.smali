@@ -1,33 +1,66 @@
 .class public final Ls9;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super La0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Ls9;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final cjea:I
 
-.field public final synthetic mpow:Leu/toneiv/ubktouch/ui/intro/ActivityTuto;
+.field public final mpow:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/intro/ActivityTuto;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p2, p0, Ls9;->cjea:I
+    new-instance v0, Ltn3;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ls9;->mpow:Leu/toneiv/ubktouch/ui/intro/ActivityTuto;
+    const/16 v1, 0x1a
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v1}, Ltn3;-><init>(I)V
 
     .line 6
+    .line 7
+    .line 8
+    sput-object v0, Ls9;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(II)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Ls9;->cjea:I
+
+    .line 5
+    .line 6
+    iput p2, p0, Ls9;->mpow:I
+
     .line 7
     .line 8
     return-void
@@ -35,73 +68,253 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget p2, p0, Ls9;->cjea:I
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    iget-object p0, p0, Ls9;->mpow:Leu/toneiv/ubktouch/ui/intro/ActivityTuto;
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    packed-switch p2, :pswitch_data_0
+    :cond_0
+    instance-of v1, p1, Ls9;
 
     .line 6
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    iget-object p2, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->cjea:Landroid/content/SharedPreferences$Editor;
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    invoke-static {p2}, Lr62;->L(Landroid/content/SharedPreferences$Editor;)V
+    return v2
 
     .line 11
+    :cond_1
+    check-cast p1, Ls9;
+
     .line 12
     .line 13
-    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+    iget v1, p0, Ls9;->cjea:I
+
+    .line 14
+    .line 15
+    iget v3, p1, Ls9;->cjea:I
+
+    .line 16
+    .line 17
+    if-ne v1, v3, :cond_2
+
+    .line 18
+    .line 19
+    iget p0, p0, Ls9;->mpow:I
+
+    .line 20
+    .line 21
+    iget p1, p1, Ls9;->mpow:I
+
+    .line 22
+    .line 23
+    if-ne p0, p1, :cond_2
+
+    .line 24
+    .line 25
+    return v0
+
+    .line 26
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ls9;->cjea:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget p0, p0, Ls9;->mpow:I
+
+    .line 8
+    .line 9
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    filled-new-array {v0, p0}, [Ljava/lang/Object;
 
     .line 14
     .line 15
     .line 16
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    move-result-object p0
 
     .line 17
+    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
     .line 18
     .line 19
-    return-void
-
     .line 20
-    :pswitch_0
-    iget-object p2, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->cjea:Landroid/content/SharedPreferences$Editor;
+    move-result p0
+
+    .line 21
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x4b
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v1, "ActivityTransition [mActivityType="
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    iget v1, p0, Ls9;->cjea:I
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    const-string v1, ", mTransitionType="
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
-    invoke-static {p2}, Lr62;->L(Landroid/content/SharedPreferences$Editor;)V
-
     .line 23
+    iget p0, p0, Ls9;->mpow:I
+
     .line 24
     .line 25
-    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 26
     .line 27
     .line 28
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    const/16 p0, 0x5d
 
     .line 29
     .line 30
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
     .line 31
-    return-void
-
     .line 32
-    nop
-
     .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    return-object p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
+
+    .line 1
+    invoke-static {p1}, Lub3;->i(Ljava/lang/Object;)V
+
+    .line 2
+    .line 3
+    .line 4
+    const/16 p2, 0x4f45
+
+    .line 5
+    .line 6
+    invoke-static {p1, p2}, Lhm2;->l(Landroid/os/Parcel;I)I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p2
+
+    .line 10
+    const/4 v0, 0x1
+
+    .line 11
+    const/4 v1, 0x4
+
+    .line 12
+    invoke-static {p1, v0, v1}, Lhm2;->k(Landroid/os/Parcel;II)V
+
+    .line 13
+    .line 14
+    .line 15
+    iget v0, p0, Ls9;->cjea:I
+
+    .line 16
+    .line 17
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 v0, 0x2
+
+    .line 21
+    invoke-static {p1, v0, v1}, Lhm2;->k(Landroid/os/Parcel;II)V
+
+    .line 22
+    .line 23
+    .line 24
+    iget p0, p0, Ls9;->mpow:I
+
+    .line 25
+    .line 26
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-static {p1, p2}, Lhm2;->o(Landroid/os/Parcel;I)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
 .end method

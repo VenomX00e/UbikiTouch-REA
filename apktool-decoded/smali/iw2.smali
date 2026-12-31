@@ -1,472 +1,451 @@
 .class public final Liw2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/os/Parcelable$ClassLoaderCreator;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic xwzp:I
+.field public final xwzp:J
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(J)V
     .locals 0
 
     .line 1
-    iput p1, p0, Liw2;->xwzp:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-wide p1, p0, Liw2;->xwzp:J
+
     .line 5
     .line 6
     return-void
 .end method
 
-.method public static xwzp(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Ljw2;
-    .locals 4
+.method public static final nvkl(J)Z
+    .locals 7
 
     .line 1
-    if-nez p1, :cond_0
+    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
 
     .line 2
     .line 3
-    const-class p1, Liw2;
+    .line 4
+    .line 5
+    .line 6
+    cmp-long v0, p0, v0
+
+    .line 7
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    const/4 v2, 0x1
+
+    .line 10
+    if-nez v0, :cond_0
+
+    .line 11
+    .line 12
+    move v0, v2
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    move v0, v1
+
+    .line 15
+    :goto_0
+    const/16 v3, 0x20
+
+    .line 16
+    .line 17
+    shr-long v3, p0, v3
+
+    .line 18
+    .line 19
+    long-to-int v3, v3
+
+    .line 20
+    invoke-static {v3}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v3
+
+    .line 24
+    const/4 v4, 0x0
+
+    .line 25
+    cmpg-float v3, v3, v4
+
+    .line 26
+    .line 27
+    if-gtz v3, :cond_1
+
+    .line 28
+    .line 29
+    move v3, v2
+
+    .line 30
+    goto :goto_1
+
+    .line 31
+    :cond_1
+    move v3, v1
+
+    .line 32
+    :goto_1
+    or-int/2addr v0, v3
+
+    .line 33
+    const-wide v5, 0xffffffffL
+
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    and-long/2addr p0, v5
+
+    .line 39
+    long-to-int p0, p0
+
+    .line 40
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 41
+    .line 42
+    .line 43
+    move-result p0
+
+    .line 44
+    cmpg-float p0, p0, v4
+
+    .line 45
+    .line 46
+    if-gtz p0, :cond_2
+
+    .line 47
+    .line 48
+    move v1, v2
+
+    .line 49
+    :cond_2
+    or-int p0, v0, v1
+
+    .line 50
+    .line 51
+    return p0
+.end method
+
+.method public static final rqym(J)F
+    .locals 4
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v0, p0, v0
 
     .line 4
     .line 5
-    invoke-virtual {p1}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+    const-wide/32 v2, 0x7fffffff
 
     .line 6
     .line 7
     .line 8
-    move-result-object p1
+    and-long/2addr v0, v2
 
     .line 9
-    :cond_0
-    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
+    long-to-int v0, v0
 
     .line 10
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
     .line 11
     .line 12
+    .line 13
     move-result v0
 
-    .line 13
-    if-nez v0, :cond_1
-
     .line 14
+    and-long/2addr p0, v2
+
     .line 15
-    new-instance p0, Ljw2;
+    long-to-int p0, p0
+
+    .line 16
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p0
+
+    .line 20
+    invoke-static {v0, p0}, Ljava/lang/Math;->min(FF)F
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p0
+
+    .line 24
+    return p0
+.end method
+
+.method public static tfhs(J)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
+
+    .line 2
+    .line 3
+    .line 4
+    .line 5
+    .line 6
+    cmp-long v0, p0, v0
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    const/16 v0, 0x20
+
+    .line 11
+    .line 12
+    shr-long v0, p0, v0
+
+    .line 13
+    .line 14
+    long-to-int v0, v0
+
+    .line 15
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 16
     .line 17
-    invoke-direct {p0}, Ljw2;-><init>()V
-
     .line 18
+    move-result v0
+
     .line 19
+    invoke-static {v0}, Lum1;->L(F)Ljava/lang/String;
+
     .line 20
-    return-object p0
-
     .line 21
-    :cond_1
-    sget-object v1, Lqv2;->mpow:Lqv2;
-
     .line 22
+    move-result-object v0
+
     .line 23
-    invoke-virtual {v1}, Lqv2;->cjea()Li32;
+    const-wide v1, 0xffffffffL
 
     .line 24
     .line 25
     .line 26
-    move-result-object v1
-
     .line 27
-    const/4 v2, 0x0
-
     .line 28
-    :goto_0
-    if-ge v2, v0, :cond_2
+    and-long/2addr p0, v1
 
     .line 29
+    long-to-int p0, p0
+
     .line 30
-    invoke-virtual {p0, p1}, Landroid/os/Parcel;->readValue(Ljava/lang/ClassLoader;)Ljava/lang/Object;
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 31
     .line 32
     .line 33
-    move-result-object v3
+    move-result p0
 
     .line 34
-    invoke-virtual {v1, v3}, Li32;->add(Ljava/lang/Object;)Z
+    invoke-static {p0}, Lum1;->L(F)Ljava/lang/String;
 
     .line 35
     .line 36
     .line 37
-    add-int/lit8 v2, v2, 0x1
+    move-result-object p0
 
     .line 38
-    .line 39
-    goto :goto_0
+    new-instance p1, Ljava/lang/StringBuilder;
 
+    .line 39
     .line 40
-    :cond_2
-    new-instance p0, Ljw2;
+    const-string v1, "Size("
 
     .line 41
     .line 42
-    invoke-virtual {v1}, Li32;->xwzp()Lr;
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 43
     .line 44
     .line 45
-    move-result-object p1
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 46
-    invoke-direct {p0, p1}, Ljw2;-><init>(Lr;)V
-
     .line 47
     .line 48
+    const-string v0, ", "
+
     .line 49
+    .line 50
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 54
+    .line 55
+    .line 56
+    const-string p0, ")"
+
+    .line 57
+    .line 58
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p0
+
+    .line 65
     return-object p0
+
+    .line 66
+    :cond_0
+    const-string p0, "Size.Unspecified"
+
+    .line 67
+    .line 68
+    return-object p0
+.end method
+
+.method public static final xwzp(JJ)Z
+    .locals 0
+
+    .line 1
+    cmp-long p0, p0, p2
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
 .end method
 
 
 # virtual methods
-.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget p0, p0, Liw2;->xwzp:I
+    instance-of v0, p1, Liw2;
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    if-nez v0, :cond_0
 
     .line 4
-    packed-switch p0, :pswitch_data_0
-
     .line 5
+    goto :goto_0
+
     .line 6
+    :cond_0
+    check-cast p1, Liw2;
+
     .line 7
-    new-instance p0, Ljg3;
-
     .line 8
-    .line 9
-    invoke-direct {p0, p1, v0}, Ljg3;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    iget-wide v0, p1, Liw2;->xwzp:J
 
+    .line 9
     .line 10
+    iget-wide p0, p0, Liw2;->xwzp:J
+
     .line 11
     .line 12
-    return-object p0
+    cmp-long p0, p0, v0
 
     .line 13
-    :pswitch_0
-    new-instance p0, Lt33;
-
     .line 14
-    .line 15
-    invoke-direct {p0, p1, v0}, Lt33;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    if-eqz p0, :cond_1
 
+    .line 15
     .line 16
+    :goto_0
+    const/4 p0, 0x0
+
     .line 17
+    return p0
+
     .line 18
-    return-object p0
+    :cond_1
+    const/4 p0, 0x1
 
     .line 19
-    :pswitch_1
-    new-instance p0, Lpo2;
-
-    .line 20
-    .line 21
-    invoke-direct {p0, p1, v0}, Lpo2;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-object p0
-
-    .line 25
-    :pswitch_2
-    new-instance p0, Ld12;
-
-    .line 26
-    .line 27
-    invoke-direct {p0, p1, v0}, Ld12;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 28
-    .line 29
-    .line 30
-    return-object p0
-
-    .line 31
-    :pswitch_3
-    new-instance p0, Ljt1;
-
-    .line 32
-    .line 33
-    invoke-direct {p0, p1, v0}, Ljt1;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 34
-    .line 35
-    .line 36
-    return-object p0
-
-    .line 37
-    :pswitch_4
-    new-instance p0, Lqq0;
-
-    .line 38
-    .line 39
-    invoke-direct {p0, p1, v0}, Lqq0;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 40
-    .line 41
-    .line 42
-    return-object p0
-
-    .line 43
-    :pswitch_5
-    new-instance p0, Lz40;
-
-    .line 44
-    .line 45
-    invoke-direct {p0, p1, v0}, Lz40;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 46
-    .line 47
-    .line 48
-    return-object p0
-
-    .line 49
-    :pswitch_6
-    new-instance p0, Lwr;
-
-    .line 50
-    .line 51
-    invoke-direct {p0, p1, v0}, Lwr;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 52
-    .line 53
-    .line 54
-    return-object p0
-
-    .line 55
-    :pswitch_7
-    invoke-static {p1, v0}, Liw2;->xwzp(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Ljw2;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object p0
-
-    .line 59
-    return-object p0
-
-    .line 60
-    nop
-
-    .line 61
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method
 
-.method public final createFromParcel(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Ljava/lang/Object;
-    .locals 0
-
-    iget p0, p0, Liw2;->xwzp:I
-
-    packed-switch p0, :pswitch_data_0
-
-    .line 61
-    new-instance p0, Ljg3;
-
-    invoke-direct {p0, p1, p2}, Ljg3;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 62
-    :pswitch_0
-    new-instance p0, Lt33;
-
-    invoke-direct {p0, p1, p2}, Lt33;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 63
-    :pswitch_1
-    new-instance p0, Lpo2;
-
-    invoke-direct {p0, p1, p2}, Lpo2;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 64
-    :pswitch_2
-    new-instance p0, Ld12;
-
-    invoke-direct {p0, p1, p2}, Ld12;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 65
-    :pswitch_3
-    new-instance p0, Ljt1;
-
-    invoke-direct {p0, p1, p2}, Ljt1;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 66
-    :pswitch_4
-    new-instance p0, Lqq0;
-
-    invoke-direct {p0, p1, p2}, Lqq0;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 67
-    :pswitch_5
-    new-instance p0, Lz40;
-
-    invoke-direct {p0, p1, p2}, Lz40;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 68
-    :pswitch_6
-    new-instance p0, Lwr;
-
-    invoke-direct {p0, p1, p2}, Lwr;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object p0
-
-    .line 69
-    :pswitch_7
-    invoke-static {p1, p2}, Liw2;->xwzp(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Ljw2;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final newArray(I)[Ljava/lang/Object;
-    .locals 0
+.method public final hashCode()I
+    .locals 2
 
     .line 1
-    iget p0, p0, Liw2;->xwzp:I
+    iget-wide v0, p0, Liw2;->xwzp:J
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
 
     .line 4
     .line 5
     .line 6
-    new-array p0, p1, [Ljg3;
+    move-result p0
 
     .line 7
-    .line 8
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Liw2;->xwzp:J
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Liw2;->tfhs(J)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
     return-object p0
-
-    .line 9
-    :pswitch_0
-    new-array p0, p1, [Lt33;
-
-    .line 10
-    .line 11
-    return-object p0
-
-    .line 12
-    :pswitch_1
-    new-array p0, p1, [Lpo2;
-
-    .line 13
-    .line 14
-    return-object p0
-
-    .line 15
-    :pswitch_2
-    new-array p0, p1, [Ld12;
-
-    .line 16
-    .line 17
-    return-object p0
-
-    .line 18
-    :pswitch_3
-    new-array p0, p1, [Ljt1;
-
-    .line 19
-    .line 20
-    return-object p0
-
-    .line 21
-    :pswitch_4
-    new-array p0, p1, [Lqq0;
-
-    .line 22
-    .line 23
-    return-object p0
-
-    .line 24
-    :pswitch_5
-    new-array p0, p1, [Lz40;
-
-    .line 25
-    .line 26
-    return-object p0
-
-    .line 27
-    :pswitch_6
-    new-array p0, p1, [Lwr;
-
-    .line 28
-    .line 29
-    return-object p0
-
-    .line 30
-    :pswitch_7
-    new-array p0, p1, [Ljw2;
-
-    .line 31
-    .line 32
-    return-object p0
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

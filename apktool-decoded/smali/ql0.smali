@@ -1,723 +1,475 @@
 .class public final Lql0;
-.super Lc53;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Landroidx/recyclerview/widget/nvkl;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static c:Lkl0;
 
 
 # instance fields
-.field public final bgdu:Ljava/util/ArrayList;
+.field public a:I
 
-.field public final nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
+.field public b:Landroid/content/Context;
 
-.field public final rqym:Ljava/io/File;
+.field public cjea:Ljava/util/List;
 
-.field public volatile tfhs:Ljava/io/PrintWriter;
-
-
-# direct methods
-.method public constructor <init>(Ljava/io/File;)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Lc53;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 5
-    .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 11
-    .line 12
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 13
-    .line 14
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 15
-    .line 16
-    .line 17
-    iput-object v0, p0, Lql0;->bgdu:Ljava/util/ArrayList;
-
-    .line 18
-    .line 19
-    iput-object p1, p0, Lql0;->rqym:Ljava/io/File;
-
-    .line 20
-    .line 21
-    const-string p0, "SENSITIVE"
-
-    .line 22
-    .line 23
-    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    return-void
-.end method
+.field public mpow:I
 
 
 # virtual methods
-.method public final cjea(Ljava/lang/String;)Z
+.method public final getItemCount()I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lql0;->bgdu:Ljava/util/ArrayList;
+    iget v0, p0, Lql0;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+    iget-object p0, p0, Lql0;->cjea:Ljava/util/List;
 
     .line 4
     .line 5
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
     .line 6
-    move-result p1
-
     .line 7
-    if-eqz p1, :cond_0
-
     .line 8
-    .line 9
-    goto :goto_0
-
-    .line 10
-    :cond_0
-    iget-object p1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-
-    .line 11
-    .line 12
-    if-nez p1, :cond_1
-
-    .line 13
-    .line 14
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 15
-    return p0
-
-    .line 16
-    :cond_1
-    iget-object p0, p0, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 19
-    .line 20
-    .line 21
     move-result p0
 
-    .line 22
+    .line 9
+    invoke-static {v0, p0}, Ljava/lang/Math;->min(II)I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
     return p0
 .end method
 
-.method public final declared-synchronized f()V
-    .locals 4
+.method public final onBindViewHolder(Landroidx/recyclerview/widget/mpow;I)V
+    .locals 7
 
     .line 1
-    monitor-enter p0
-
-    .line 2
-    :try_start_0
-    iget-object v0, p0, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 3
-    .line 4
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v0
-
-    .line 8
-    iget-object v1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-
-    .line 9
-    .line 10
-    if-eqz v1, :cond_0
-
-    .line 11
-    .line 12
-    iget-object v1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-
-    .line 13
-    .line 14
-    invoke-virtual {v1}, Ljava/io/PrintWriter;->flush()V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object v1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-
-    .line 18
-    .line 19
-    invoke-virtual {v1}, Ljava/io/PrintWriter;->close()V
-
-    .line 20
-    .line 21
-    .line 22
-    const/4 v1, 0x0
-
-    .line 23
-    iput-object v1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 24
-    .line 25
-    :cond_0
-    :try_start_1
-    new-instance v1, Ljava/io/FileWriter;
-
-    .line 26
-    .line 27
-    iget-object v2, p0, Lql0;->rqym:Ljava/io/File;
-
-    .line 28
-    .line 29
-    const/4 v3, 0x0
-
-    .line 30
-    invoke-direct {v1, v2, v3}, Ljava/io/FileWriter;-><init>(Ljava/io/File;Z)V
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {v1}, Ljava/io/Writer;->close()V
-    :try_end_1
-    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 34
-    .line 35
-    .line 36
-    goto :goto_0
-
-    .line 37
-    :catchall_0
-    move-exception v0
-
-    .line 38
-    goto :goto_1
-
-    .line 39
-    :catch_0
-    :goto_0
-    if-eqz v0, :cond_1
-
-    .line 40
-    .line 41
-    :try_start_2
-    invoke-virtual {p0}, Lql0;->g()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_1
-    monitor-exit p0
-
-    .line 45
-    return-void
-
-    .line 46
-    :goto_1
-    :try_start_3
-    monitor-exit p0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 47
-    throw v0
-.end method
-
-.method public final g()V
-    .locals 6
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :try_start_0
-    new-instance v1, Ljava/io/PrintWriter;
-
-    .line 3
-    .line 4
-    new-instance v2, Ljava/io/BufferedWriter;
-
-    .line 5
-    .line 6
-    new-instance v3, Ljava/io/FileWriter;
-
-    .line 7
-    .line 8
-    iget-object v4, p0, Lql0;->rqym:Ljava/io/File;
-
-    .line 9
-    .line 10
-    const/4 v5, 0x1
-
-    .line 11
-    invoke-direct {v3, v4, v5}, Ljava/io/FileWriter;-><init>(Ljava/io/File;Z)V
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-direct {v2, v3}, Ljava/io/BufferedWriter;-><init>(Ljava/io/Writer;)V
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-direct {v1, v2, v0}, Ljava/io/PrintWriter;-><init>(Ljava/io/Writer;Z)V
-
-    .line 18
-    .line 19
-    .line 20
-    iput-object v1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 21
-    .line 22
-    return-void
-
-    .line 23
-    :catch_0
-    iget-object p0, p0, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 24
-    .line 25
-    invoke-virtual {p0, v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-.end method
-
-.method public final declared-synchronized h(Z)V
-    .locals 1
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    :try_start_0
-    iget-object v0, p0, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 3
-    .line 4
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 8
-    if-ne p1, v0, :cond_0
-
-    .line 9
-    .line 10
-    monitor-exit p0
-
-    .line 11
-    return-void
-
-    .line 12
-    :cond_0
-    :try_start_1
-    iget-object v0, p0, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
-
-    .line 15
-    .line 16
-    .line 17
-    if-eqz p1, :cond_1
-
-    .line 18
-    .line 19
-    invoke-virtual {p0}, Lql0;->g()V
-
-    .line 20
-    .line 21
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :catchall_0
-    move-exception p1
-
-    .line 24
-    goto :goto_1
-
-    .line 25
-    :cond_1
-    iget-object p1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-
-    .line 26
-    .line 27
-    if-eqz p1, :cond_2
-
-    .line 28
-    .line 29
-    iget-object p1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-
-    .line 30
-    .line 31
-    invoke-virtual {p1}, Ljava/io/PrintWriter;->flush()V
-
-    .line 32
-    .line 33
-    .line 34
-    iget-object p1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-
-    .line 35
-    .line 36
-    invoke-virtual {p1}, Ljava/io/PrintWriter;->close()V
-
-    .line 37
-    .line 38
-    .line 39
-    const/4 p1, 0x0
-
-    .line 40
-    iput-object p1, p0, Lql0;->tfhs:Ljava/io/PrintWriter;
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 41
-    .line 42
-    :cond_2
-    :goto_0
-    monitor-exit p0
-
-    .line 43
-    return-void
-
-    .line 44
-    :goto_1
-    :try_start_2
-    monitor-exit p0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 45
-    throw p1
-.end method
-
-.method public final mpow(ILjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 5
-
-    .line 1
-    new-instance v0, Ljava/text/SimpleDateFormat;
+    iget-object v0, p0, Lql0;->cjea:Ljava/util/List;
 
     .line 2
     .line 3
-    const-string v1, "yyyy-MM-dd HH:mm:ss.SSS"
+    invoke-interface {v0, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
-
     .line 6
-    .line 7
-    .line 8
-    move-result-object v2
-
-    .line 9
-    invoke-direct {v0, v1, v2}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
-
-    .line 10
-    .line 11
-    .line 12
-    new-instance v1, Ljava/util/Date;
-
-    .line 13
-    .line 14
-    invoke-direct {v1}, Ljava/util/Date;-><init>()V
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-virtual {v0, v1}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
-
-    .line 18
-    .line 19
-    .line 20
     move-result-object v0
 
+    .line 7
+    check-cast v0, Leu/toneiv/ubktouch/model/FavoriteAppsApp;
+
+    .line 8
+    .line 9
+    check-cast p1, Lpl0;
+
+    .line 10
+    .line 11
+    iget-object v1, p1, Lpl0;->cjea:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 12
+    .line 13
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    iget v2, p0, Lql0;->mpow:I
+
+    .line 18
+    .line 19
+    iput v2, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    .line 20
     .line 21
-    :try_start_0
-    new-instance v1, Ljava/io/PrintWriter;
+    iget-object v1, p1, Lpl0;->cjea:Landroidx/appcompat/widget/AppCompatImageView;
 
     .line 22
     .line 23
-    new-instance v2, Ljava/io/BufferedWriter;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     .line 24
     .line 25
-    new-instance v3, Ljava/io/FileWriter;
-
     .line 26
+    move-result-object v2
+
     .line 27
-    iget-object p0, p0, Lql0;->rqym:Ljava/io/File;
+    iget v3, p0, Lql0;->mpow:I
 
     .line 28
     .line 29
-    const/4 v4, 0x1
+    iput v3, v2, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     .line 30
-    invoke-direct {v3, p0, v4}, Ljava/io/FileWriter;-><init>(Ljava/io/File;Z)V
-
     .line 31
+    iget-object v2, p1, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
+
     .line 32
     .line 33
-    invoke-direct {v2, v3}, Ljava/io/BufferedWriter;-><init>(Ljava/io/Writer;)V
+    const/4 v3, 0x0
 
     .line 34
+    if-nez v0, :cond_0
+
     .line 35
     .line 36
-    invoke-direct {v1, v2}, Ljava/io/PrintWriter;-><init>(Ljava/io/Writer;)V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-virtual {v2, v3}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
     .line 37
     .line 38
     .line 39
-    :try_start_1
-    new-instance p0, Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/AppCompatImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 40
     .line 41
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
-
     .line 42
+    iget-object p0, p1, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
+
     .line 43
     .line 44
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 p1, 0x4
 
     .line 45
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
+
     .line 46
     .line 47
-    const-string v0, " "
-
     .line 48
+    return-void
+
     .line 49
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_0
+    const/4 v4, 0x0
 
     .line 50
+    invoke-virtual {v2, v4}, Landroid/view/View;->setVisibility(I)V
+
     .line 51
     .line 52
-    const/4 v0, 0x2
-
     .line 53
-    if-eq p1, v0, :cond_4
+    new-instance v2, Ljava/lang/StringBuilder;
 
     .line 54
     .line 55
-    const/4 v0, 0x3
+    const-string v5, "cell:"
 
     .line 56
-    if-eq p1, v0, :cond_3
-
     .line 57
+    invoke-direct {v2, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 58
-    const/4 v0, 0x4
-
     .line 59
-    if-eq p1, v0, :cond_2
-
     .line 60
+    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 61
-    const/4 v0, 0x5
-
     .line 62
-    if-eq p1, v0, :cond_1
-
     .line 63
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 64
-    const/4 v0, 0x6
-
     .line 65
-    if-eq p1, v0, :cond_0
-
     .line 66
+    move-result-object p2
+
     .line 67
-    const-string p1, "?"
+    iget-object v2, p1, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
 
     .line 68
     .line 69
-    goto :goto_0
+    invoke-virtual {v2, p2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
     .line 70
-    :cond_0
-    const-string p1, "E"
-
     .line 71
     .line 72
-    goto :goto_0
+    const-string v2, "FavoriteAppsAdapter"
 
     .line 73
-    :cond_1
-    const-string p1, "W"
-
     .line 74
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
     .line 75
-    goto :goto_0
-
     .line 76
-    :cond_2
-    const-string p1, "I"
-
     .line 77
+    move-result-object v2
+
     .line 78
-    goto :goto_0
+    iget-object v5, v0, Leu/toneiv/ubktouch/model/FavoriteAppsApp;->drawable:Landroid/graphics/drawable/Drawable;
 
     .line 79
-    :cond_3
-    const-string p1, "D"
-
     .line 80
+    invoke-static {v5}, Ltk;->N(Landroid/graphics/drawable/Drawable;)Ljava/lang/String;
+
     .line 81
-    goto :goto_0
-
     .line 82
-    :cond_4
-    const-string p1, "V"
-
     .line 83
+    move-result-object v6
+
     .line 84
-    :goto_0
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    filled-new-array {v5, v6}, [Ljava/lang/Object;
 
     .line 85
     .line 86
     .line 87
-    const-string p1, "/"
+    move-result-object v5
 
     .line 88
-    .line 89
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v6, "onBindViewHolder %s %s"
 
+    .line 89
     .line 90
+    invoke-virtual {v2, v6, v5}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
     .line 91
     .line 92
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 93
+    iget-object v2, v0, Leu/toneiv/ubktouch/model/FavoriteAppsApp;->drawable:Landroid/graphics/drawable/Drawable;
+
     .line 94
     .line 95
-    const-string p1, ": "
+    if-eqz v2, :cond_3
 
     .line 96
     .line 97
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    instance-of v5, v2, Landroid/graphics/drawable/BitmapDrawable;
 
     .line 98
     .line 99
-    .line 100
-    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eqz v5, :cond_1
 
+    .line 100
     .line 101
+    check-cast v2, Landroid/graphics/drawable/BitmapDrawable;
+
     .line 102
     .line 103
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Landroid/graphics/drawable/BitmapDrawable;->getBitmap()Landroid/graphics/Bitmap;
 
     .line 104
     .line 105
     .line 106
-    move-result-object p0
+    move-result-object v2
 
     .line 107
-    invoke-virtual {v1, p0}, Ljava/io/PrintWriter;->println(Ljava/lang/String;)V
+    if-eqz v2, :cond_1
 
     .line 108
     .line 109
-    .line 110
-    if-eqz p4, :cond_5
+    invoke-virtual {v2}, Landroid/graphics/Bitmap;->isRecycled()Z
 
+    .line 110
     .line 111
     .line 112
-    invoke-virtual {p4, v1}, Ljava/lang/Throwable;->printStackTrace(Ljava/io/PrintWriter;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    move-result v2
 
     .line 113
+    goto :goto_0
+
     .line 114
+    :cond_1
+    move v2, v4
+
     .line 115
-    goto :goto_1
+    :goto_0
+    if-eqz v2, :cond_2
 
     .line 116
-    :catchall_0
-    move-exception p0
-
     .line 117
-    goto :goto_2
+    goto :goto_1
 
     .line 118
-    :cond_5
-    :goto_1
-    :try_start_2
-    invoke-virtual {v1}, Ljava/io/PrintWriter;->close()V
-    :try_end_2
-    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
+    :cond_2
+    iget-object p0, v0, Leu/toneiv/ubktouch/model/FavoriteAppsApp;->drawable:Landroid/graphics/drawable/Drawable;
 
     .line 119
     .line 120
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/AppCompatImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
     .line 121
+    .line 122
+    .line 123
     return-void
 
-    .line 122
-    :goto_2
-    :try_start_3
-    invoke-virtual {v1}, Ljava/io/PrintWriter;->close()V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 123
     .line 124
-    .line 125
-    goto :goto_3
+    :cond_3
+    :goto_1
+    iget-object v2, v0, Leu/toneiv/ubktouch/model/FavoriteAppsApp;->app:Lmk;
 
+    .line 125
     .line 126
-    :catchall_1
-    move-exception p1
+    invoke-virtual {v2}, Lmk;->getHash()Ljava/lang/String;
 
     .line 127
-    :try_start_4
-    invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
-
     .line 128
     .line 129
+    move-result-object v2
+
     .line 130
-    :goto_3
-    throw p0
-    :try_end_4
-    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
+    iget-object v5, p0, Lql0;->b:Landroid/content/Context;
 
     .line 131
-    :catch_0
+    .line 132
+    invoke-static {v2}, Lff0;->tfhs(Ljava/lang/String;)V
+
+    .line 133
+    .line 134
+    .line 135
+    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/AppCompatImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 136
+    .line 137
+    .line 138
+    new-instance v1, Lel0;
+
+    .line 139
+    .line 140
+    const/4 v3, 0x1
+
+    .line 141
+    invoke-direct {v1, p0, v5, v0, v3}, Lel0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 142
+    .line 143
+    .line 144
+    sget-object p0, Lq2;->nvkl:Ljava/util/concurrent/ExecutorService;
+
+    .line 145
+    .line 146
+    invoke-static {v1, p0}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
+
+    .line 147
+    .line 148
+    .line 149
+    move-result-object p0
+
+    .line 150
+    new-instance v0, Lnl0;
+
+    .line 151
+    .line 152
+    invoke-direct {v0, p2, v4, p1}, Lnl0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+
+    .line 153
+    .line 154
+    .line 155
+    sget-object p1, Lq2;->tfhs:Lo2;
+
+    .line 156
+    .line 157
+    invoke-virtual {p0, v0, p1}, Ljava/util/concurrent/CompletableFuture;->thenAcceptAsync(Ljava/util/function/Consumer;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
+
+    .line 158
+    .line 159
+    .line 160
+    move-result-object p0
+
+    .line 161
+    new-instance p1, Lol0;
+
+    .line 162
+    .line 163
+    invoke-direct {p1, v2, v4}, Lol0;-><init>(Ljava/lang/String;I)V
+
+    .line 164
+    .line 165
+    .line 166
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/CompletableFuture;->exceptionally(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
+
+    .line 167
+    .line 168
+    .line 169
     return-void
+.end method
+
+.method public final onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/mpow;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p2
+
+    .line 5
+    iput-object p2, p0, Lql0;->b:Landroid/content/Context;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    const-string p2, "layout_inflater"
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    check-cast p0, Landroid/view/LayoutInflater;
+
+    .line 18
+    .line 19
+    sget p2, Lmg3;->g:I
+
+    .line 20
+    .line 21
+    sget-object p2, Lz70;->xwzp:Landroidx/databinding/DataBinderMapperImpl;
+
+    .line 22
+    .line 23
+    const/4 p2, 0x0
+
+    .line 24
+    sget v0, Lic2;->view_favorite_apps_item:I
+
+    .line 25
+    .line 26
+    const/4 v1, 0x0
+
+    .line 27
+    invoke-static {p0, v0, p1, v1, p2}, Lhg3;->bgdu(Landroid/view/LayoutInflater;ILandroid/view/ViewGroup;ZLjava/lang/Object;)Lhg3;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    check-cast p0, Lmg3;
+
+    .line 32
+    .line 33
+    new-instance p1, Lpl0;
+
+    .line 34
+    .line 35
+    invoke-direct {p1, p0}, Lpl0;-><init>(Lmg3;)V
+
+    .line 36
+    .line 37
+    .line 38
+    return-object p1
 .end method

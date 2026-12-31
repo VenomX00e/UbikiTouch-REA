@@ -1,17 +1,59 @@
-.class public abstract Llh3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Llh3;
+.super Landroid/database/DataSetObserver;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final synthetic xwzp:Landroidx/viewpager/widget/ViewPager;
 
 
 # direct methods
-.method public static xwzp(Landroid/view/View;I)V
+.method public constructor <init>(Landroidx/viewpager/widget/ViewPager;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lta3;->i(Landroid/view/View;I)V
+    iput-object p1, p0, Llh3;->xwzp:Landroidx/viewpager/widget/ViewPager;
 
     .line 2
     .line 3
+    invoke-direct {p0}, Landroid/database/DataSetObserver;-><init>()V
+
     .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChanged()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Llh3;->xwzp:Landroidx/viewpager/widget/ViewPager;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroidx/viewpager/widget/ViewPager;->dataSetChanged()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final onInvalidated()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Llh3;->xwzp:Landroidx/viewpager/widget/ViewPager;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroidx/viewpager/widget/ViewPager;->dataSetChanged()V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

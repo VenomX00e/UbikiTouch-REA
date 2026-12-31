@@ -1,6 +1,6 @@
 .class public Lcom/jaredrummler/android/colorpicker/ColorPanelView;
 .super Landroid/view/View;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -10,7 +10,7 @@
 
 .field public final c:Landroid/graphics/Paint;
 
-.field public cjea:Lgb;
+.field public cjea:Lib;
 
 .field public d:Landroid/graphics/Rect;
 
@@ -82,7 +82,7 @@
     move-result-object v2
 
     .line 25
-    sget-object v3, Lsc2;->ColorPanelView:[I
+    sget-object v3, Lod2;->ColorPanelView:[I
 
     .line 26
     .line 27
@@ -94,7 +94,7 @@
     move-result-object p2
 
     .line 31
-    sget v2, Lsc2;->ColorPanelView_cpv_colorShape:I
+    sget v2, Lod2;->ColorPanelView_cpv_colorShape:I
 
     .line 32
     .line 33
@@ -113,7 +113,7 @@
 
     .line 39
     .line 40
-    sget v2, Lsc2;->ColorPanelView_cpv_showOldColor:I
+    sget v2, Lod2;->ColorPanelView_cpv_showOldColor:I
 
     .line 41
     .line 42
@@ -149,7 +149,7 @@
 
     .line 56
     .line 57
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 58
     .line 59
@@ -162,7 +162,7 @@
     .line 62
     :cond_1
     :goto_0
-    sget v2, Lsc2;->ColorPanelView_cpv_borderColor:I
+    sget v2, Lod2;->ColorPanelView_cpv_borderColor:I
 
     .line 63
     .line 64
@@ -251,7 +251,7 @@
 
     .line 107
     .line 108
-    invoke-static {p1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 109
     .line 110
@@ -337,7 +337,7 @@
     move-result-object p1
 
     .line 153
-    sget p2, Laa2;->cpv_alpha:I
+    sget p2, Lwa2;->cpv_alpha:I
 
     .line 154
     .line 155
@@ -496,7 +496,7 @@
     .line 27
     .line 28
     :cond_0
-    iget-object v2, p0, Lcom/jaredrummler/android/colorpicker/ColorPanelView;->cjea:Lgb;
+    iget-object v2, p0, Lcom/jaredrummler/android/colorpicker/ColorPanelView;->cjea:Lib;
 
     .line 29
     .line 30
@@ -504,7 +504,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v2, p1}, Lgb;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v2, p1}, Lib;->draw(Landroid/graphics/Canvas;)V
 
     .line 33
     .line 34
@@ -1167,7 +1167,7 @@
 
     .line 101
     .line 102
-    new-instance p1, Lgb;
+    new-instance p1, Lib;
 
     .line 103
     .line 104
@@ -1183,7 +1183,7 @@
 
     .line 109
     .line 110
-    invoke-static {p2, p3}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p2, p3}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 111
     .line 112
@@ -1191,12 +1191,12 @@
     move-result p2
 
     .line 114
-    invoke-direct {p1, p2}, Lgb;-><init>(I)V
+    invoke-direct {p1, p2}, Lib;-><init>(I)V
 
     .line 115
     .line 116
     .line 117
-    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPanelView;->cjea:Lgb;
+    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPanelView;->cjea:Lib;
 
     .line 118
     .line 119
@@ -1434,7 +1434,7 @@
     add-int/2addr v4, v9
 
     .line 38
-    sget-object v0, Lxe3;->xwzp:Ljava/util/WeakHashMap;
+    sget-object v0, Lag3;->xwzp:Ljava/util/WeakHashMap;
 
     .line 39
     .line 40

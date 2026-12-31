@@ -1,6 +1,6 @@
 .class Lkotlin/collections/MapsKt___MapsJvmKt;
 .super Lkotlin/collections/MapsKt__MapsKt;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -16,7 +16,7 @@
     return-void
 .end method
 
-.method private static final synthetic maxBy(Ljava/util/Map;Lgx0;)Ljava/util/Map$Entry;
+.method private static final synthetic maxBy(Ljava/util/Map;Lcy0;)Ljava/util/Map$Entry;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -29,14 +29,14 @@
             "-TR;>;>(",
             "Ljava/util/Map<",
             "+TK;+TV;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")",
             "Ljava/util/Map$Entry<",
             "TK;TV;>;"
         }
     .end annotation
 
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -117,7 +117,7 @@
 
     .line 37
     :cond_1
-    invoke-interface {p1, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 38
     .line 39
@@ -138,7 +138,7 @@
     move-result-object v2
 
     .line 47
-    invoke-interface {p1, v2}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -212,7 +212,7 @@
         }
     .end annotation
 
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -253,7 +253,7 @@
     return-object p0
 .end method
 
-.method public static final synthetic minBy(Ljava/util/Map;Lgx0;)Ljava/util/Map$Entry;
+.method public static final synthetic minBy(Ljava/util/Map;Lcy0;)Ljava/util/Map$Entry;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -266,14 +266,14 @@
             "-TR;>;>(",
             "Ljava/util/Map<",
             "+TK;+TV;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")",
             "Ljava/util/Map$Entry<",
             "TK;TV;>;"
         }
     .end annotation
 
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -354,7 +354,7 @@
 
     .line 37
     :cond_1
-    invoke-interface {p1, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 38
     .line 39
@@ -375,7 +375,7 @@
     move-result-object v2
 
     .line 47
-    invoke-interface {p1, v2}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -431,7 +431,7 @@
 
 .method public static final synthetic minWith(Ljava/util/Map;Ljava/util/Comparator;)Ljava/util/Map$Entry;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1

@@ -1,301 +1,417 @@
 .class public final Lqt0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lx52;
+.implements Lu62;
+.implements Leu/toneiv/preference/AddFavoritelistAppListener;
+.implements Lt62;
 
 
 # instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lac;
+.field public final synthetic cjea:Lrt0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lac;I)V
+.method public synthetic constructor <init>(Lrt0;)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lqt0;->cjea:I
+    iput-object p1, p0, Lqt0;->cjea:Lrt0;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lqt0;->mpow:Lac;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(Landroidx/preference/Preference;)Z
-    .locals 14
+.method public bgdu(Landroidx/preference/Preference;)Z
+    .locals 3
 
     .line 1
-    iget p1, p0, Lqt0;->cjea:I
+    iget-object p0, p0, Lqt0;->cjea:Lrt0;
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    iget-object v0, p0, Lrt0;->t:Leu/toneiv/preference/FavoriteListAppsPreference;
 
     .line 4
-    iget-object v1, p0, Lqt0;->mpow:Lac;
-
     .line 5
+    const/4 v1, 0x0
+
     .line 6
-    packed-switch p1, :pswitch_data_0
+    if-eqz v0, :cond_0
 
     .line 7
     .line 8
+    iget v2, p0, Lrt0;->w:I
+
     .line 9
-    iget-object p0, v1, Lac;->mpow:Ljava/lang/Object;
+    .line 10
+    iget-object p0, p0, Lrt0;->v:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v2, p0}, Leu/toneiv/preference/FavoriteListAppsPreference;->restore(ILjava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p1, v1}, Landroidx/preference/Preference;->setVisible(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return v1
+.end method
+
+.method public onClick(I)V
+    .locals 3
+
+    .line 1
+    new-instance v0, Landroid/content/Intent;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lqt0;->cjea:Lrt0;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    const-class v2, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseFavoriteAppsList;
 
     .line 10
     .line 11
-    check-cast p0, Lxt0;
+    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
-
     .line 14
+    const-string v1, "eu.toneiv.ubktouch.EXTRA_FAVORITE_CELL"
+
     .line 15
     .line 16
-    move-result-object p0
+    invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
     .line 17
-    check-cast p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
-
     .line 18
     .line 19
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->e()V
+    const/16 p1, 0x254
 
     .line 20
     .line 21
-    .line 22
-    return v0
+    invoke-virtual {p0, v0, p1}, Landroidx/fragment/app/e;->startActivityForResult(Landroid/content/Intent;I)V
 
+    .line 22
     .line 23
-    :pswitch_0
-    iget-object p1, v1, Lac;->mpow:Ljava/lang/Object;
+    .line 24
+    return-void
+.end method
+
+.method public onPreferenceChange(Landroidx/preference/Preference;Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    iget-object p0, p0, Lqt0;->cjea:Lrt0;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lrt0;->u:Landroidx/preference/Preference;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, v2}, Landroidx/preference/Preference;->setVisible(Z)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object v1, p0, Lrt0;->v:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    const/4 v0, -0x1
+
+    .line 15
+    iput v0, p0, Lrt0;->w:I
+
+    .line 16
+    .line 17
+    :cond_0
+    invoke-virtual {p1}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    sget-object v3, Leu/toneiv/preference/AppSettings;->FAVORITE_APPS_SHORT_PRESS_VIBRATE_FOLLOW_SYSTEM:Leu/toneiv/preference/AppSettings;
+
+    .line 22
+    .line 23
+    invoke-virtual {v3}, Leu/toneiv/preference/AppSettings;->getKey()Ljava/lang/String;
 
     .line 24
     .line 25
-    check-cast p1, Lxt0;
-
     .line 26
+    move-result-object v3
+
     .line 27
-    invoke-virtual {p1}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
+    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 28
     .line 29
     .line 30
-    move-result-object v1
+    move-result v0
 
     .line 31
-    sget v2, Lir;->xwzp:I
+    if-eqz v0, :cond_2
 
     .line 32
     .line 33
-    const v2, 0x1020002
+    sget-object v0, Leu/toneiv/preference/AppSettings;->FAVORITE_APPS_SHORT_PRESS_VIBRATE_PERIOD:Leu/toneiv/preference/AppSettings;
 
     .line 34
     .line 35
-    .line 36
-    invoke-virtual {v1, v2}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0}, Leu/toneiv/preference/AppSettings;->getKey()Ljava/lang/String;
 
+    .line 36
     .line 37
     .line 38
+    move-result-object v0
+
     .line 39
-    move-result-object v2
+    invoke-virtual {p0, v0}, Ld72;->cjea(Ljava/lang/CharSequence;)Landroidx/preference/Preference;
 
     .line 40
-    check-cast v2, Landroid/view/ViewGroup;
-
     .line 41
     .line 42
-    sget v3, Lir;->xwzp:I
+    move-result-object v0
 
     .line 43
-    .line 44
-    invoke-virtual {v2, v3}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+    check-cast v0, Leu/toneiv/preference/IndicatorSeekBarPreference;
 
+    .line 44
     .line 45
+    if-eqz v0, :cond_2
+
     .line 46
     .line 47
-    move-result-object v4
+    instance-of v3, p2, Ljava/lang/Boolean;
 
     .line 48
-    if-eqz v4, :cond_0
-
     .line 49
-    .line 50
-    goto :goto_0
+    if-eqz v3, :cond_2
 
+    .line 50
     .line 51
-    :cond_0
-    new-instance v4, Landroid/widget/FrameLayout;
+    move-object v3, p2
 
     .line 52
-    .line 53
-    invoke-direct {v4, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    check-cast v3, Ljava/lang/Boolean;
 
+    .line 53
     .line 54
+    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+
     .line 55
     .line 56
-    new-instance v5, Landroid/widget/FrameLayout$LayoutParams;
-
     .line 57
+    move-result v3
+
     .line 58
-    const/4 v6, -0x1
+    if-eqz v3, :cond_1
 
     .line 59
-    invoke-direct {v5, v6, v6}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
-
     .line 60
+    invoke-virtual {v0, v1}, Leu/toneiv/preference/IndicatorSeekBarPreference;->deactivate(Landroid/view/View$OnClickListener;)V
+
     .line 61
     .line 62
-    invoke-virtual {v4, v5}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 63
-    .line 64
-    .line 65
-    const/high16 v5, 0x66000000
+    goto :goto_0
 
+    .line 64
+    :cond_1
+    invoke-virtual {v0}, Leu/toneiv/preference/IndicatorSeekBarPreference;->activate()V
+
+    .line 65
     .line 66
     .line 67
-    invoke-virtual {v4, v5}, Landroid/view/View;->setBackgroundColor(I)V
+    :goto_0
+    invoke-virtual {v0, v2}, Leu/toneiv/preference/AdvancedPreference;->setShowProBadge(Z)V
 
     .line 68
     .line 69
     .line 70
-    const/4 v5, 0x1
+    :cond_2
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
 
     .line 71
-    invoke-virtual {v4, v5}, Landroid/view/View;->setClickable(Z)V
-
     .line 72
     .line 73
+    move-result-object v0
+
     .line 74
-    invoke-virtual {v4, v5}, Landroid/view/View;->setFocusable(Z)V
+    invoke-static {v0, p1, p2}, Lp81;->M(Landroidx/fragment/app/j;Landroidx/preference/Preference;Ljava/lang/Object;)Z
 
     .line 75
     .line 76
     .line 77
-    const/high16 v6, 0x42c80000    # 100.0f
+    move-result p2
 
     .line 78
-    .line 79
-    invoke-virtual {v4, v6}, Landroid/view/View;->setElevation(F)V
+    if-eqz p2, :cond_4
 
+    .line 79
     .line 80
+    invoke-virtual {p1}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
+
     .line 81
     .line 82
-    new-instance v6, Lcom/google/android/material/progressindicator/rqym;
-
     .line 83
+    move-result-object v0
+
     .line 84
-    invoke-direct {v6, v1}, Lcom/google/android/material/progressindicator/rqym;-><init>(Landroidx/fragment/app/j;)V
+    sget-object v1, Leu/toneiv/preference/AppSettings;->FAVORITE_APPS_ROWS_COUNT:Leu/toneiv/preference/AppSettings;
 
     .line 85
     .line 86
-    .line 87
-    invoke-virtual {v6, v5}, Lcom/google/android/material/progressindicator/xwzp;->setIndeterminate(Z)V
+    invoke-virtual {v1}, Leu/toneiv/preference/AppSettings;->getKey()Ljava/lang/String;
 
+    .line 87
     .line 88
     .line 89
+    move-result-object v1
+
     .line 90
-    new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 91
     .line 92
-    const/16 v5, 0x11
-
     .line 93
+    move-result v0
+
     .line 94
-    const/4 v7, -0x2
+    if-nez v0, :cond_3
 
     .line 95
-    invoke-direct {v1, v7, v7, v5}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
-
     .line 96
+    invoke-virtual {p1}, Landroidx/preference/Preference;->getKey()Ljava/lang/String;
+
     .line 97
     .line 98
-    invoke-virtual {v4, v6, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 99
-    .line 100
-    .line 101
-    invoke-virtual {v2, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    move-result-object p1
 
+    .line 100
+    sget-object v0, Leu/toneiv/preference/AppSettings;->FAVORITE_APPS_COLS_COUNT:Leu/toneiv/preference/AppSettings;
+
+    .line 101
     .line 102
+    invoke-virtual {v0}, Leu/toneiv/preference/AppSettings;->getKey()Ljava/lang/String;
+
     .line 103
     .line 104
-    invoke-virtual {v4}, Landroid/view/View;->requestFocus()Z
-
     .line 105
-    .line 106
-    .line 107
-    invoke-virtual {v2, v3, v4}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+    move-result-object v0
 
+    .line 106
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 107
     .line 108
     .line 109
+    move-result p1
+
     .line 110
-    :goto_0
-    invoke-virtual {p1}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
+    if-eqz p1, :cond_4
 
     .line 111
     .line 112
-    .line 113
-    move-result-object v8
+    :cond_3
+    iget-object p0, p0, Lrt0;->t:Leu/toneiv/preference/FavoriteListAppsPreference;
 
+    .line 113
     .line 114
-    iget-object v9, p1, Lxt0;->v:Lr22;
+    if-eqz p0, :cond_4
 
     .line 115
     .line 116
-    iget v11, p1, Lxt0;->y:I
+    invoke-virtual {p0}, Leu/toneiv/preference/FavoriteListAppsPreference;->refresh()V
 
     .line 117
     .line 118
-    new-instance v12, Lpt0;
-
     .line 119
-    .line 120
-    invoke-direct {v12, p0}, Lpt0;-><init>(Lqt0;)V
+    :cond_4
+    return p2
+.end method
 
-    .line 121
-    .line 122
-    .line 123
-    new-instance v13, Lpt0;
+.method public onRemove(ILjava/lang/String;Ljava/lang/String;)V
+    .locals 1
 
-    .line 124
-    .line 125
-    invoke-direct {v13, p0}, Lpt0;-><init>(Lqt0;)V
+    .line 1
+    iget-object p0, p0, Lqt0;->cjea:Lrt0;
 
-    .line 126
-    .line 127
-    .line 128
-    const/4 v10, 0x5
+    .line 2
+    .line 3
+    iget-object v0, p0, Lrt0;->u:Landroidx/preference/Preference;
 
-    .line 129
-    invoke-static/range {v8 .. v13}, Lgl3;->x(Landroidx/fragment/app/j;Lr22;IILrx1;Lti2;)V
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
 
-    .line 130
-    .line 131
-    .line 132
-    return v0
+    .line 6
+    .line 7
+    invoke-virtual {v0, p2}, Landroidx/preference/Preference;->setSummary(Ljava/lang/CharSequence;)V
 
-    .line 133
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    .line 9
+    .line 10
+    iget-object p2, p0, Lrt0;->u:Landroidx/preference/Preference;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x1
+
+    .line 13
+    invoke-virtual {p2, v0}, Landroidx/preference/Preference;->setVisible(Z)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput p1, p0, Lrt0;->w:I
+
+    .line 17
+    .line 18
+    iput-object p3, p0, Lrt0;->v:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    :cond_0
+    return-void
 .end method

@@ -1,64 +1,67 @@
 .class public final Lbe;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public rqym:J
-
-.field public xwzp:Z
+.field public final xwzp:Landroid/graphics/PathMeasure;
 
 
-# virtual methods
-.method public xwzp()J
-    .locals 4
+# direct methods
+.method public constructor <init>(Landroid/graphics/PathMeasure;)V
+    .locals 0
 
     .line 1
-    iget-boolean v0, p0, Lbe;->xwzp:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    .line 4
+    iput-object p1, p0, Lbe;->xwzp:Landroid/graphics/PathMeasure;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final xwzp(FFLzd;)V
+    .locals 1
+
+    .line 1
+    if-eqz p3, :cond_0
+
+    .line 2
+    .line 3
+    iget-object p3, p3, Lzd;->xwzp:Landroid/graphics/Path;
 
     .line 4
     .line 5
-    const-wide v0, 0x7fffffffffffffffL
+    iget-object p0, p0, Lbe;->xwzp:Landroid/graphics/PathMeasure;
 
     .line 6
     .line 7
+    const/4 v0, 0x1
+
     .line 8
+    invoke-virtual {p0, p1, p2, p3, v0}, Landroid/graphics/PathMeasure;->getSegment(FFLandroid/graphics/Path;Z)Z
+
     .line 9
     .line 10
-    return-wide v0
-
     .line 11
-    :cond_0
-    iget-wide v0, p0, Lbe;->rqym:J
+    return-void
 
     .line 12
-    .line 13
-    invoke-static {}, Ljava/lang/System;->nanoTime()J
+    :cond_0
+    const-string p0, "Unable to obtain android.graphics.Path"
 
+    .line 13
     .line 14
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
+
     .line 15
     .line 16
-    move-result-wide v2
-
     .line 17
-    sub-long/2addr v0, v2
-
-    .line 18
-    const-wide/16 v2, 0x0
-
-    .line 19
-    .line 20
-    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->max(JJ)J
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-wide v0
-
-    .line 24
-    return-wide v0
+    return-void
 .end method

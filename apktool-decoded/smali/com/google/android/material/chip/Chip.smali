@@ -1,19 +1,19 @@
 .class public Lcom/google/android/material/chip/Chip;
-.super Lsh;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Luh;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lcx;
-.implements Lys2;
+.implements Lfx;
+.implements Leu2;
 .implements Landroid/widget/Checkable;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lsh;",
-        "Lcx;",
-        "Lys2;",
+        "Luh;",
+        "Lfx;",
+        "Leu2;",
         "Landroid/widget/Checkable;"
     }
 .end annotation
@@ -30,7 +30,7 @@
 
 
 # instance fields
-.field public c:Ldx;
+.field public c:Lgx;
 
 .field public d:Landroid/graphics/drawable/InsetDrawable;
 
@@ -56,7 +56,7 @@
 
 .field public o:Ljava/lang/CharSequence;
 
-.field public final p:Lbx;
+.field public final p:Lex;
 
 .field public q:Z
 
@@ -64,7 +64,7 @@
 
 .field public final s:Landroid/graphics/RectF;
 
-.field public final t:Lzw;
+.field public final t:Lcx;
 
 
 # direct methods
@@ -72,7 +72,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lic2;->Widget_MaterialComponents_Chip_Action:I
+    sget v0, Led2;->Widget_MaterialComponents_Chip_Action:I
 
     .line 2
     .line 3
@@ -142,7 +142,7 @@
 
     .line 4
     .line 5
-    sget v4, Lf92;->chipStyle:I
+    sget v4, Lca2;->chipStyle:I
 
     .line 6
     .line 7
@@ -154,7 +154,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1, v2, v4, v5}, Lul1;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {v1, v2, v4, v5}, Ltm1;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 12
     .line 13
@@ -162,7 +162,7 @@
     move-result-object v1
 
     .line 15
-    invoke-direct {v0, v1, v2, v4}, Lsh;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v0, v1, v2, v4}, Luh;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 16
     .line 17
@@ -193,19 +193,19 @@
 
     .line 31
     .line 32
-    new-instance v1, Lzw;
+    new-instance v1, Lcx;
 
     .line 33
     .line 34
     const/4 v7, 0x0
 
     .line 35
-    invoke-direct {v1, v7, v0}, Lzw;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v7, v0}, Lcx;-><init>(ILjava/lang/Object;)V
 
     .line 36
     .line 37
     .line 38
-    iput-object v1, v0, Lcom/google/android/material/chip/Chip;->t:Lzw;
+    iput-object v1, v0, Lcom/google/android/material/chip/Chip;->t:Lcx;
 
     .line 39
     .line 40
@@ -388,16 +388,16 @@
     .line 128
     .line 129
     :goto_0
-    new-instance v12, Ldx;
+    new-instance v12, Lgx;
 
     .line 130
     .line 131
-    invoke-direct {v12, v8, v2, v4}, Ldx;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v12, v8, v2, v4}, Lgx;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 132
     .line 133
     .line 134
-    sget-object v3, Lqc2;->Chip:[I
+    sget-object v3, Lmd2;->Chip:[I
 
     .line 135
     .line 136
@@ -405,11 +405,11 @@
 
     .line 137
     .line 138
-    iget-object v1, v12, Ldx;->m0:Landroid/content/Context;
+    iget-object v1, v12, Lgx;->m0:Landroid/content/Context;
 
     .line 139
     .line 140
-    invoke-static/range {v1 .. v6}, Ls43;->tfhs(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+    invoke-static/range {v1 .. v6}, Lz53;->tfhs(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
     .line 141
     .line 142
@@ -417,7 +417,7 @@
     move-result-object v1
 
     .line 144
-    sget v3, Lqc2;->Chip_shapeAppearance:I
+    sget v3, Lmd2;->Chip_shapeAppearance:I
 
     .line 145
     .line 146
@@ -429,19 +429,19 @@
     move-result v3
 
     .line 150
-    iput-boolean v3, v12, Ldx;->M0:Z
+    iput-boolean v3, v12, Lgx;->M0:Z
 
     .line 151
     .line 152
-    sget v3, Lqc2;->Chip_chipSurfaceColor:I
+    sget v3, Lmd2;->Chip_chipSurfaceColor:I
 
     .line 153
     .line 154
-    iget-object v6, v12, Ldx;->m0:Landroid/content/Context;
+    iget-object v6, v12, Lgx;->m0:Landroid/content/Context;
 
     .line 155
     .line 156
-    invoke-static {v6, v1, v3}, Lqc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v6, v1, v3}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 157
     .line 158
@@ -449,7 +449,7 @@
     move-result-object v3
 
     .line 160
-    iget-object v13, v12, Ldx;->F:Landroid/content/res/ColorStateList;
+    iget-object v13, v12, Lgx;->F:Landroid/content/res/ColorStateList;
 
     .line 161
     .line 162
@@ -457,7 +457,7 @@
 
     .line 163
     .line 164
-    iput-object v3, v12, Ldx;->F:Landroid/content/res/ColorStateList;
+    iput-object v3, v12, Lgx;->F:Landroid/content/res/ColorStateList;
 
     .line 165
     .line 166
@@ -469,17 +469,17 @@
     move-result-object v3
 
     .line 170
-    invoke-virtual {v12, v3}, Ldx;->onStateChange([I)Z
+    invoke-virtual {v12, v3}, Lgx;->onStateChange([I)Z
 
     .line 171
     .line 172
     .line 173
     :cond_1
-    sget v3, Lqc2;->Chip_chipBackgroundColor:I
+    sget v3, Lmd2;->Chip_chipBackgroundColor:I
 
     .line 174
     .line 175
-    invoke-static {v6, v1, v3}, Lqc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v6, v1, v3}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 176
     .line 177
@@ -487,7 +487,7 @@
     move-result-object v3
 
     .line 179
-    iget-object v13, v12, Ldx;->G:Landroid/content/res/ColorStateList;
+    iget-object v13, v12, Lgx;->G:Landroid/content/res/ColorStateList;
 
     .line 180
     .line 181
@@ -495,7 +495,7 @@
 
     .line 182
     .line 183
-    iput-object v3, v12, Ldx;->G:Landroid/content/res/ColorStateList;
+    iput-object v3, v12, Lgx;->G:Landroid/content/res/ColorStateList;
 
     .line 184
     .line 185
@@ -507,13 +507,13 @@
     move-result-object v3
 
     .line 189
-    invoke-virtual {v12, v3}, Ldx;->onStateChange([I)Z
+    invoke-virtual {v12, v3}, Lgx;->onStateChange([I)Z
 
     .line 190
     .line 191
     .line 192
     :cond_2
-    sget v3, Lqc2;->Chip_chipMinHeight:I
+    sget v3, Lmd2;->Chip_chipMinHeight:I
 
     .line 193
     .line 194
@@ -528,7 +528,7 @@
     move-result v3
 
     .line 199
-    iget v14, v12, Ldx;->H:F
+    iget v14, v12, Lgx;->H:F
 
     .line 200
     .line 201
@@ -540,22 +540,22 @@
 
     .line 204
     .line 205
-    iput v3, v12, Ldx;->H:F
+    iput v3, v12, Lgx;->H:F
 
     .line 206
     .line 207
-    invoke-virtual {v12}, Lpl1;->invalidateSelf()V
+    invoke-virtual {v12}, Lom1;->invalidateSelf()V
 
     .line 208
     .line 209
     .line 210
-    invoke-virtual {v12}, Ldx;->A()V
+    invoke-virtual {v12}, Lgx;->A()V
 
     .line 211
     .line 212
     .line 213
     :cond_3
-    sget v3, Lqc2;->Chip_chipCornerRadius:I
+    sget v3, Lmd2;->Chip_chipCornerRadius:I
 
     .line 214
     .line 215
@@ -571,7 +571,7 @@
 
     .line 220
     .line 221
-    sget v3, Lqc2;->Chip_chipCornerRadius:I
+    sget v3, Lmd2;->Chip_chipCornerRadius:I
 
     .line 222
     .line 223
@@ -583,17 +583,17 @@
     move-result v3
 
     .line 227
-    invoke-virtual {v12, v3}, Ldx;->G(F)V
+    invoke-virtual {v12, v3}, Lgx;->G(F)V
 
     .line 228
     .line 229
     .line 230
     :cond_4
-    sget v3, Lqc2;->Chip_chipStrokeColor:I
+    sget v3, Lmd2;->Chip_chipStrokeColor:I
 
     .line 231
     .line 232
-    invoke-static {v6, v1, v3}, Lqc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v6, v1, v3}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 233
     .line 234
@@ -601,12 +601,12 @@
     move-result-object v3
 
     .line 236
-    invoke-virtual {v12, v3}, Ldx;->L(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v12, v3}, Lgx;->L(Landroid/content/res/ColorStateList;)V
 
     .line 237
     .line 238
     .line 239
-    sget v3, Lqc2;->Chip_chipStrokeWidth:I
+    sget v3, Lmd2;->Chip_chipStrokeWidth:I
 
     .line 240
     .line 241
@@ -618,16 +618,16 @@
     move-result v3
 
     .line 245
-    invoke-virtual {v12, v3}, Ldx;->M(F)V
+    invoke-virtual {v12, v3}, Lgx;->M(F)V
 
     .line 246
     .line 247
     .line 248
-    sget v3, Lqc2;->Chip_rippleColor:I
+    sget v3, Lmd2;->Chip_rippleColor:I
 
     .line 249
     .line 250
-    invoke-static {v6, v1, v3}, Lqc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v6, v1, v3}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 251
     .line 252
@@ -635,12 +635,12 @@
     move-result-object v3
 
     .line 254
-    invoke-virtual {v12, v3}, Ldx;->W(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v12, v3}, Lgx;->W(Landroid/content/res/ColorStateList;)V
 
     .line 255
     .line 256
     .line 257
-    sget v3, Lqc2;->Chip_android_text:I
+    sget v3, Lmd2;->Chip_android_text:I
 
     .line 258
     .line 259
@@ -661,7 +661,7 @@
     .line 266
     .line 267
     :cond_5
-    iget-object v14, v12, Ldx;->M:Ljava/lang/CharSequence;
+    iget-object v14, v12, Lgx;->M:Ljava/lang/CharSequence;
 
     .line 268
     .line 269
@@ -673,7 +673,7 @@
     move-result v14
 
     .line 273
-    iget-object v15, v12, Ldx;->s0:Lm33;
+    iget-object v15, v12, Lgx;->s0:Ls43;
 
     .line 274
     .line 275
@@ -681,26 +681,26 @@
 
     .line 276
     .line 277
-    iput-object v3, v12, Ldx;->M:Ljava/lang/CharSequence;
+    iput-object v3, v12, Lgx;->M:Ljava/lang/CharSequence;
 
     .line 278
     .line 279
-    iput-boolean v11, v15, Lm33;->bgdu:Z
+    iput-boolean v11, v15, Ls43;->bgdu:Z
 
     .line 280
     .line 281
-    invoke-virtual {v12}, Lpl1;->invalidateSelf()V
+    invoke-virtual {v12}, Lom1;->invalidateSelf()V
 
     .line 282
     .line 283
     .line 284
-    invoke-virtual {v12}, Ldx;->A()V
+    invoke-virtual {v12}, Lgx;->A()V
 
     .line 285
     .line 286
     .line 287
     :cond_6
-    sget v3, Lqc2;->Chip_android_textAppearance:I
+    sget v3, Lmd2;->Chip_android_textAppearance:I
 
     .line 288
     .line 289
@@ -728,11 +728,11 @@
 
     .line 300
     .line 301
-    new-instance v14, Lg33;
+    new-instance v14, Lm43;
 
     .line 302
     .line 303
-    invoke-direct {v14, v6, v3}, Lg33;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v14, v6, v3}, Lm43;-><init>(Landroid/content/Context;I)V
 
     .line 304
     .line 305
@@ -745,7 +745,7 @@
 
     .line 308
     :goto_1
-    sget v3, Lqc2;->Chip_android_textSize:I
+    sget v3, Lmd2;->Chip_android_textSize:I
 
     .line 309
     .line 310
@@ -753,7 +753,7 @@
 
     .line 311
     .line 312
-    iget v9, v14, Lg33;->e:F
+    iget v9, v14, Lm43;->e:F
 
     .line 313
     .line 314
@@ -765,7 +765,7 @@
     move-result v3
 
     .line 318
-    iput v3, v14, Lg33;->e:F
+    iput v3, v14, Lm43;->e:F
 
     .line 319
     .line 320
@@ -781,11 +781,11 @@
 
     .line 325
     .line 326
-    sget v3, Lqc2;->Chip_fontVariationSettings:I
+    sget v3, Lmd2;->Chip_fontVariationSettings:I
 
     .line 327
     .line 328
-    sget v9, Lqc2;->Chip_android_fontVariationSettings:I
+    sget v9, Lmd2;->Chip_android_fontVariationSettings:I
 
     .line 329
     .line 330
@@ -829,17 +829,17 @@
     move-result-object v3
 
     .line 348
-    iput-object v3, v14, Lg33;->nvkl:Ljava/lang/String;
+    iput-object v3, v14, Lm43;->nvkl:Ljava/lang/String;
 
     .line 349
     .line 350
     :cond_9
-    invoke-virtual {v15, v14, v6}, Lm33;->rqym(Lg33;Landroid/content/Context;)V
+    invoke-virtual {v15, v14, v6}, Ls43;->rqym(Lm43;Landroid/content/Context;)V
 
     .line 351
     .line 352
     .line 353
-    sget v3, Lqc2;->Chip_android_ellipsize:I
+    sget v3, Lmd2;->Chip_android_ellipsize:I
 
     .line 354
     .line 355
@@ -877,7 +877,7 @@
 
     .line 369
     .line 370
-    iput-object v3, v12, Ldx;->J0:Landroid/text/TextUtils$TruncateAt;
+    iput-object v3, v12, Lgx;->J0:Landroid/text/TextUtils$TruncateAt;
 
     .line 371
     .line 372
@@ -889,7 +889,7 @@
 
     .line 374
     .line 375
-    iput-object v3, v12, Ldx;->J0:Landroid/text/TextUtils$TruncateAt;
+    iput-object v3, v12, Lgx;->J0:Landroid/text/TextUtils$TruncateAt;
 
     .line 376
     .line 377
@@ -901,12 +901,12 @@
 
     .line 379
     .line 380
-    iput-object v3, v12, Ldx;->J0:Landroid/text/TextUtils$TruncateAt;
+    iput-object v3, v12, Lgx;->J0:Landroid/text/TextUtils$TruncateAt;
 
     .line 381
     .line 382
     :goto_3
-    sget v3, Lqc2;->Chip_chipIconVisible:I
+    sget v3, Lmd2;->Chip_chipIconVisible:I
 
     .line 383
     .line 384
@@ -918,7 +918,7 @@
     move-result v3
 
     .line 388
-    invoke-virtual {v12, v3}, Ldx;->K(Z)V
+    invoke-virtual {v12, v3}, Lgx;->K(Z)V
 
     .line 389
     .line 390
@@ -963,7 +963,7 @@
 
     .line 410
     .line 411
-    sget v9, Lqc2;->Chip_chipIconEnabled:I
+    sget v9, Lmd2;->Chip_chipIconEnabled:I
 
     .line 412
     .line 413
@@ -975,17 +975,17 @@
     move-result v9
 
     .line 417
-    invoke-virtual {v12, v9}, Ldx;->K(Z)V
+    invoke-virtual {v12, v9}, Lgx;->K(Z)V
 
     .line 418
     .line 419
     .line 420
     :cond_d
-    sget v9, Lqc2;->Chip_chipIcon:I
+    sget v9, Lmd2;->Chip_chipIcon:I
 
     .line 421
     .line 422
-    invoke-static {v6, v1, v9}, Lqc;->r(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v6, v1, v9}, Lsc;->r(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
     .line 423
     .line 424
@@ -993,12 +993,12 @@
     move-result-object v9
 
     .line 426
-    invoke-virtual {v12, v9}, Ldx;->H(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v12, v9}, Lgx;->H(Landroid/graphics/drawable/Drawable;)V
 
     .line 427
     .line 428
     .line 429
-    sget v9, Lqc2;->Chip_chipIconTint:I
+    sget v9, Lmd2;->Chip_chipIconTint:I
 
     .line 430
     .line 431
@@ -1014,11 +1014,11 @@
 
     .line 436
     .line 437
-    sget v9, Lqc2;->Chip_chipIconTint:I
+    sget v9, Lmd2;->Chip_chipIconTint:I
 
     .line 438
     .line 439
-    invoke-static {v6, v1, v9}, Lqc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v6, v1, v9}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 440
     .line 441
@@ -1026,13 +1026,13 @@
     move-result-object v9
 
     .line 443
-    invoke-virtual {v12, v9}, Ldx;->J(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v12, v9}, Lgx;->J(Landroid/content/res/ColorStateList;)V
 
     .line 444
     .line 445
     .line 446
     :cond_e
-    sget v9, Lqc2;->Chip_chipIconSize:I
+    sget v9, Lmd2;->Chip_chipIconSize:I
 
     .line 447
     .line 448
@@ -1048,12 +1048,12 @@
     move-result v9
 
     .line 454
-    invoke-virtual {v12, v9}, Ldx;->I(F)V
+    invoke-virtual {v12, v9}, Lgx;->I(F)V
 
     .line 455
     .line 456
     .line 457
-    sget v9, Lqc2;->Chip_closeIconVisible:I
+    sget v9, Lmd2;->Chip_closeIconVisible:I
 
     .line 458
     .line 459
@@ -1065,7 +1065,7 @@
     move-result v9
 
     .line 463
-    invoke-virtual {v12, v9}, Ldx;->T(Z)V
+    invoke-virtual {v12, v9}, Lgx;->T(Z)V
 
     .line 464
     .line 465
@@ -1106,7 +1106,7 @@
 
     .line 483
     .line 484
-    sget v9, Lqc2;->Chip_closeIconEnabled:I
+    sget v9, Lmd2;->Chip_closeIconEnabled:I
 
     .line 485
     .line 486
@@ -1118,17 +1118,17 @@
     move-result v9
 
     .line 490
-    invoke-virtual {v12, v9}, Ldx;->T(Z)V
+    invoke-virtual {v12, v9}, Lgx;->T(Z)V
 
     .line 491
     .line 492
     .line 493
     :cond_f
-    sget v9, Lqc2;->Chip_closeIcon:I
+    sget v9, Lmd2;->Chip_closeIcon:I
 
     .line 494
     .line 495
-    invoke-static {v6, v1, v9}, Lqc;->r(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v6, v1, v9}, Lsc;->r(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
     .line 496
     .line 497
@@ -1136,16 +1136,16 @@
     move-result-object v9
 
     .line 499
-    invoke-virtual {v12, v9}, Ldx;->N(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v12, v9}, Lgx;->N(Landroid/graphics/drawable/Drawable;)V
 
     .line 500
     .line 501
     .line 502
-    sget v9, Lqc2;->Chip_closeIconTint:I
+    sget v9, Lmd2;->Chip_closeIconTint:I
 
     .line 503
     .line 504
-    invoke-static {v6, v1, v9}, Lqc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v6, v1, v9}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 505
     .line 506
@@ -1153,12 +1153,12 @@
     move-result-object v9
 
     .line 508
-    invoke-virtual {v12, v9}, Ldx;->S(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v12, v9}, Lgx;->S(Landroid/content/res/ColorStateList;)V
 
     .line 509
     .line 510
     .line 511
-    sget v9, Lqc2;->Chip_closeIconSize:I
+    sget v9, Lmd2;->Chip_closeIconSize:I
 
     .line 512
     .line 513
@@ -1170,12 +1170,12 @@
     move-result v9
 
     .line 517
-    invoke-virtual {v12, v9}, Ldx;->P(F)V
+    invoke-virtual {v12, v9}, Lgx;->P(F)V
 
     .line 518
     .line 519
     .line 520
-    sget v9, Lqc2;->Chip_android_checkable:I
+    sget v9, Lmd2;->Chip_android_checkable:I
 
     .line 521
     .line 522
@@ -1187,12 +1187,12 @@
     move-result v9
 
     .line 526
-    invoke-virtual {v12, v9}, Ldx;->C(Z)V
+    invoke-virtual {v12, v9}, Lgx;->C(Z)V
 
     .line 527
     .line 528
     .line 529
-    sget v9, Lqc2;->Chip_checkedIconVisible:I
+    sget v9, Lmd2;->Chip_checkedIconVisible:I
 
     .line 530
     .line 531
@@ -1204,7 +1204,7 @@
     move-result v9
 
     .line 535
-    invoke-virtual {v12, v9}, Ldx;->F(Z)V
+    invoke-virtual {v12, v9}, Lgx;->F(Z)V
 
     .line 536
     .line 537
@@ -1245,7 +1245,7 @@
 
     .line 555
     .line 556
-    sget v3, Lqc2;->Chip_checkedIconEnabled:I
+    sget v3, Lmd2;->Chip_checkedIconEnabled:I
 
     .line 557
     .line 558
@@ -1257,17 +1257,17 @@
     move-result v3
 
     .line 562
-    invoke-virtual {v12, v3}, Ldx;->F(Z)V
+    invoke-virtual {v12, v3}, Lgx;->F(Z)V
 
     .line 563
     .line 564
     .line 565
     :cond_10
-    sget v3, Lqc2;->Chip_checkedIcon:I
+    sget v3, Lmd2;->Chip_checkedIcon:I
 
     .line 566
     .line 567
-    invoke-static {v6, v1, v3}, Lqc;->r(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v6, v1, v3}, Lsc;->r(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
     .line 568
     .line 569
@@ -1275,12 +1275,12 @@
     move-result-object v3
 
     .line 571
-    invoke-virtual {v12, v3}, Ldx;->D(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v12, v3}, Lgx;->D(Landroid/graphics/drawable/Drawable;)V
 
     .line 572
     .line 573
     .line 574
-    sget v3, Lqc2;->Chip_checkedIconTint:I
+    sget v3, Lmd2;->Chip_checkedIconTint:I
 
     .line 575
     .line 576
@@ -1296,11 +1296,11 @@
 
     .line 581
     .line 582
-    sget v3, Lqc2;->Chip_checkedIconTint:I
+    sget v3, Lmd2;->Chip_checkedIconTint:I
 
     .line 583
     .line 584
-    invoke-static {v6, v1, v3}, Lqc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v6, v1, v3}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     .line 585
     .line 586
@@ -1308,13 +1308,13 @@
     move-result-object v3
 
     .line 588
-    invoke-virtual {v12, v3}, Ldx;->E(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v12, v3}, Lgx;->E(Landroid/content/res/ColorStateList;)V
 
     .line 589
     .line 590
     .line 591
     :cond_11
-    sget v3, Lqc2;->Chip_showMotionSpec:I
+    sget v3, Lmd2;->Chip_showMotionSpec:I
 
     .line 592
     .line 593
@@ -1342,7 +1342,7 @@
 
     .line 604
     .line 605
-    invoke-static {v6, v3}, Lwp1;->xwzp(Landroid/content/Context;I)Lwp1;
+    invoke-static {v6, v3}, Lxq1;->xwzp(Landroid/content/Context;I)Lxq1;
 
     .line 606
     .line 607
@@ -1359,11 +1359,11 @@
     .line 611
     .line 612
     :goto_4
-    iput-object v3, v12, Ldx;->c0:Lwp1;
+    iput-object v3, v12, Lgx;->c0:Lxq1;
 
     .line 613
     .line 614
-    sget v3, Lqc2;->Chip_hideMotionSpec:I
+    sget v3, Lmd2;->Chip_hideMotionSpec:I
 
     .line 615
     .line 616
@@ -1391,7 +1391,7 @@
 
     .line 627
     .line 628
-    invoke-static {v6, v3}, Lwp1;->xwzp(Landroid/content/Context;I)Lwp1;
+    invoke-static {v6, v3}, Lxq1;->xwzp(Landroid/content/Context;I)Lxq1;
 
     .line 629
     .line 630
@@ -1408,11 +1408,11 @@
     .line 634
     .line 635
     :goto_5
-    iput-object v9, v12, Ldx;->d0:Lwp1;
+    iput-object v9, v12, Lgx;->d0:Lxq1;
 
     .line 636
     .line 637
-    sget v3, Lqc2;->Chip_chipStartPadding:I
+    sget v3, Lmd2;->Chip_chipStartPadding:I
 
     .line 638
     .line 639
@@ -1424,7 +1424,7 @@
     move-result v3
 
     .line 643
-    iget v6, v12, Ldx;->e0:F
+    iget v6, v12, Lgx;->e0:F
 
     .line 644
     .line 645
@@ -1436,22 +1436,22 @@
 
     .line 648
     .line 649
-    iput v3, v12, Ldx;->e0:F
+    iput v3, v12, Lgx;->e0:F
 
     .line 650
     .line 651
-    invoke-virtual {v12}, Lpl1;->invalidateSelf()V
+    invoke-virtual {v12}, Lom1;->invalidateSelf()V
 
     .line 652
     .line 653
     .line 654
-    invoke-virtual {v12}, Ldx;->A()V
+    invoke-virtual {v12}, Lgx;->A()V
 
     .line 655
     .line 656
     .line 657
     :cond_14
-    sget v3, Lqc2;->Chip_iconStartPadding:I
+    sget v3, Lmd2;->Chip_iconStartPadding:I
 
     .line 658
     .line 659
@@ -1463,12 +1463,12 @@
     move-result v3
 
     .line 663
-    invoke-virtual {v12, v3}, Ldx;->V(F)V
+    invoke-virtual {v12, v3}, Lgx;->V(F)V
 
     .line 664
     .line 665
     .line 666
-    sget v3, Lqc2;->Chip_iconEndPadding:I
+    sget v3, Lmd2;->Chip_iconEndPadding:I
 
     .line 667
     .line 668
@@ -1480,12 +1480,12 @@
     move-result v3
 
     .line 672
-    invoke-virtual {v12, v3}, Ldx;->U(F)V
+    invoke-virtual {v12, v3}, Lgx;->U(F)V
 
     .line 673
     .line 674
     .line 675
-    sget v3, Lqc2;->Chip_textStartPadding:I
+    sget v3, Lmd2;->Chip_textStartPadding:I
 
     .line 676
     .line 677
@@ -1497,7 +1497,7 @@
     move-result v3
 
     .line 681
-    iget v6, v12, Ldx;->h0:F
+    iget v6, v12, Lgx;->h0:F
 
     .line 682
     .line 683
@@ -1509,22 +1509,22 @@
 
     .line 686
     .line 687
-    iput v3, v12, Ldx;->h0:F
+    iput v3, v12, Lgx;->h0:F
 
     .line 688
     .line 689
-    invoke-virtual {v12}, Lpl1;->invalidateSelf()V
+    invoke-virtual {v12}, Lom1;->invalidateSelf()V
 
     .line 690
     .line 691
     .line 692
-    invoke-virtual {v12}, Ldx;->A()V
+    invoke-virtual {v12}, Lgx;->A()V
 
     .line 693
     .line 694
     .line 695
     :cond_15
-    sget v3, Lqc2;->Chip_textEndPadding:I
+    sget v3, Lmd2;->Chip_textEndPadding:I
 
     .line 696
     .line 697
@@ -1536,7 +1536,7 @@
     move-result v3
 
     .line 701
-    iget v6, v12, Ldx;->i0:F
+    iget v6, v12, Lgx;->i0:F
 
     .line 702
     .line 703
@@ -1548,22 +1548,22 @@
 
     .line 706
     .line 707
-    iput v3, v12, Ldx;->i0:F
+    iput v3, v12, Lgx;->i0:F
 
     .line 708
     .line 709
-    invoke-virtual {v12}, Lpl1;->invalidateSelf()V
+    invoke-virtual {v12}, Lom1;->invalidateSelf()V
 
     .line 710
     .line 711
     .line 712
-    invoke-virtual {v12}, Ldx;->A()V
+    invoke-virtual {v12}, Lgx;->A()V
 
     .line 713
     .line 714
     .line 715
     :cond_16
-    sget v3, Lqc2;->Chip_closeIconStartPadding:I
+    sget v3, Lmd2;->Chip_closeIconStartPadding:I
 
     .line 716
     .line 717
@@ -1575,12 +1575,12 @@
     move-result v3
 
     .line 721
-    invoke-virtual {v12, v3}, Ldx;->Q(F)V
+    invoke-virtual {v12, v3}, Lgx;->Q(F)V
 
     .line 722
     .line 723
     .line 724
-    sget v3, Lqc2;->Chip_closeIconEndPadding:I
+    sget v3, Lmd2;->Chip_closeIconEndPadding:I
 
     .line 725
     .line 726
@@ -1592,12 +1592,12 @@
     move-result v3
 
     .line 730
-    invoke-virtual {v12, v3}, Ldx;->O(F)V
+    invoke-virtual {v12, v3}, Lgx;->O(F)V
 
     .line 731
     .line 732
     .line 733
-    sget v3, Lqc2;->Chip_chipEndPadding:I
+    sget v3, Lmd2;->Chip_chipEndPadding:I
 
     .line 734
     .line 735
@@ -1609,7 +1609,7 @@
     move-result v3
 
     .line 739
-    iget v6, v12, Ldx;->l0:F
+    iget v6, v12, Lgx;->l0:F
 
     .line 740
     .line 741
@@ -1621,22 +1621,22 @@
 
     .line 744
     .line 745
-    iput v3, v12, Ldx;->l0:F
+    iput v3, v12, Lgx;->l0:F
 
     .line 746
     .line 747
-    invoke-virtual {v12}, Lpl1;->invalidateSelf()V
+    invoke-virtual {v12}, Lom1;->invalidateSelf()V
 
     .line 748
     .line 749
     .line 750
-    invoke-virtual {v12}, Ldx;->A()V
+    invoke-virtual {v12}, Lgx;->A()V
 
     .line 751
     .line 752
     .line 753
     :cond_17
-    sget v3, Lqc2;->Chip_android_maxWidth:I
+    sget v3, Lmd2;->Chip_android_maxWidth:I
 
     .line 754
     .line 755
@@ -1653,7 +1653,7 @@
     move-result v3
 
     .line 762
-    iput v3, v12, Ldx;->L0:I
+    iput v3, v12, Lgx;->L0:I
 
     .line 763
     .line 764
@@ -1662,7 +1662,7 @@
     .line 765
     .line 766
     .line 767
-    sget-object v3, Lqc2;->Chip:[I
+    sget-object v3, Lmd2;->Chip:[I
 
     .line 768
     .line 769
@@ -1670,7 +1670,7 @@
 
     .line 770
     .line 771
-    invoke-static {v8, v2, v4, v5}, Ls43;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-static {v8, v2, v4, v5}, Lz53;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 772
     .line 773
@@ -1678,7 +1678,7 @@
     move-object v1, v8
 
     .line 775
-    invoke-static/range {v1 .. v6}, Ls43;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
+    invoke-static/range {v1 .. v6}, Lz53;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 776
     .line 777
@@ -1691,7 +1691,7 @@
     move-result-object v3
 
     .line 782
-    sget v6, Lqc2;->Chip_ensureMinTouchTargetSize:I
+    sget v6, Lmd2;->Chip_ensureMinTouchTargetSize:I
 
     .line 783
     .line 784
@@ -1707,11 +1707,11 @@
 
     .line 789
     .line 790
-    sget v6, Lf92;->minTouchTargetSize:I
+    sget v6, Lca2;->minTouchTargetSize:I
 
     .line 791
     .line 792
-    sget v8, Lp92;->mtrl_min_touch_target_size:I
+    sget v8, Lma2;->mtrl_min_touch_target_size:I
 
     .line 793
     .line 794
@@ -1723,7 +1723,7 @@
     move-result-object v9
 
     .line 798
-    invoke-static {v9, v6}, Lgl3;->a0(Landroid/content/res/Resources$Theme;I)Landroid/util/TypedValue;
+    invoke-static {v9, v6}, Llm3;->b0(Landroid/content/res/Resources$Theme;I)Landroid/util/TypedValue;
 
     .line 799
     .line 800
@@ -1819,7 +1819,7 @@
     int-to-float v6, v6
 
     .line 841
-    sget v8, Lqc2;->Chip_chipMinTouchTargetSize:I
+    sget v8, Lmd2;->Chip_chipMinTouchTargetSize:I
 
     .line 842
     .line 843
@@ -1854,7 +1854,7 @@
     .line 856
     .line 857
     .line 858
-    invoke-virtual {v0, v12}, Lcom/google/android/material/chip/Chip;->setChipDrawable(Ldx;)V
+    invoke-virtual {v0, v12}, Lcom/google/android/material/chip/Chip;->setChipDrawable(Lgx;)V
 
     .line 859
     .line 860
@@ -1867,12 +1867,12 @@
     move-result v3
 
     .line 865
-    invoke-virtual {v12, v3}, Lpl1;->k(F)V
+    invoke-virtual {v12, v3}, Lom1;->k(F)V
 
     .line 866
     .line 867
     .line 868
-    sget-object v3, Lqc2;->Chip:[I
+    sget-object v3, Lmd2;->Chip:[I
 
     .line 869
     .line 870
@@ -1880,12 +1880,12 @@
 
     .line 871
     .line 872
-    invoke-static {v1, v2, v4, v5}, Ls43;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-static {v1, v2, v4, v5}, Lz53;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 873
     .line 874
     .line 875
-    invoke-static/range {v1 .. v6}, Ls43;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
+    invoke-static/range {v1 .. v6}, Lz53;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 876
     .line 877
@@ -1898,7 +1898,7 @@
     move-result-object v1
 
     .line 882
-    sget v2, Lqc2;->Chip_shapeAppearance:I
+    sget v2, Lmd2;->Chip_shapeAppearance:I
 
     .line 883
     .line 884
@@ -1915,20 +1915,20 @@
     .line 889
     .line 890
     .line 891
-    new-instance v1, Lbx;
+    new-instance v1, Lex;
 
     .line 892
     .line 893
-    invoke-direct {v1, v0, v0}, Lbx;-><init>(Lcom/google/android/material/chip/Chip;Lcom/google/android/material/chip/Chip;)V
+    invoke-direct {v1, v0, v0}, Lex;-><init>(Lcom/google/android/material/chip/Chip;Lcom/google/android/material/chip/Chip;)V
 
     .line 894
     .line 895
     .line 896
-    iput-object v1, v0, Lcom/google/android/material/chip/Chip;->p:Lbx;
+    iput-object v1, v0, Lcom/google/android/material/chip/Chip;->p:Lex;
 
     .line 897
     .line 898
-    invoke-virtual {v0}, Lcom/google/android/material/chip/Chip;->tfhs()V
+    invoke-virtual {v0}, Lcom/google/android/material/chip/Chip;->bgdu()V
 
     .line 899
     .line 900
@@ -1937,11 +1937,11 @@
 
     .line 902
     .line 903
-    new-instance v1, Lax;
+    new-instance v1, Ldx;
 
     .line 904
     .line 905
-    invoke-direct {v1, v7, v0}, Lax;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v7, v0}, Ldx;-><init>(ILjava/lang/Object;)V
 
     .line 906
     .line 907
@@ -1961,7 +1961,7 @@
     .line 914
     .line 915
     .line 916
-    iget-object v1, v12, Ldx;->M:Ljava/lang/CharSequence;
+    iget-object v1, v12, Lgx;->M:Ljava/lang/CharSequence;
 
     .line 917
     .line 918
@@ -1970,7 +1970,7 @@
     .line 919
     .line 920
     .line 921
-    iget-object v1, v12, Ldx;->J0:Landroid/text/TextUtils$TruncateAt;
+    iget-object v1, v12, Lgx;->J0:Landroid/text/TextUtils$TruncateAt;
 
     .line 922
     .line 923
@@ -1979,16 +1979,16 @@
     .line 924
     .line 925
     .line 926
-    invoke-virtual {v0}, Lcom/google/android/material/chip/Chip;->mpow()V
+    invoke-virtual {v0}, Lcom/google/android/material/chip/Chip;->a()V
 
     .line 927
     .line 928
     .line 929
-    iget-object v1, v0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v1, v0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 930
     .line 931
-    iget-boolean v1, v1, Ldx;->K0:Z
+    iget-boolean v1, v1, Lgx;->K0:Z
 
     .line 932
     .line 933
@@ -2012,7 +2012,7 @@
     .line 942
     .line 943
     .line 944
-    invoke-virtual {v0}, Lcom/google/android/material/chip/Chip;->cjea()V
+    invoke-virtual {v0}, Lcom/google/android/material/chip/Chip;->mpow()V
 
     .line 945
     .line 946
@@ -2047,11 +2047,11 @@
 
     .line 961
     .line 962
-    new-instance v1, Lyw;
+    new-instance v1, Lbx;
 
     .line 963
     .line 964
-    invoke-direct {v1, v7, v0}, Lyw;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v7, v0}, Lbx;-><init>(ILjava/lang/Object;)V
 
     .line 965
     .line 966
@@ -2073,7 +2073,7 @@
 
     .line 974
     .line 975
-    invoke-static {v0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 976
     .line 977
@@ -2086,7 +2086,7 @@
 
     .line 980
     .line 981
-    invoke-static {v6}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {v6}, Lv30;->k(Ljava/lang/String;)V
 
     .line 982
     .line 983
@@ -2099,7 +2099,7 @@
 
     .line 986
     .line 987
-    invoke-static {v6}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {v6}, Lv30;->k(Ljava/lang/String;)V
 
     .line 988
     .line 989
@@ -2116,7 +2116,7 @@
 
     .line 994
     .line 995
-    invoke-static {v0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 996
     .line 997
@@ -2133,7 +2133,7 @@
 
     .line 1002
     .line 1003
-    invoke-static {v0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 1004
     .line 1005
@@ -2154,7 +2154,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->nvkl()Z
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->tfhs()Z
 
     .line 7
     .line 8
@@ -2174,7 +2174,7 @@
 
     .line 15
     .line 16
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 17
     .line 18
@@ -2191,7 +2191,7 @@
     .line 23
     .line 24
     .line 25
-    invoke-virtual {p0}, Ldx;->Z()Z
+    invoke-virtual {p0}, Lgx;->Z()Z
 
     .line 26
     .line 27
@@ -2203,32 +2203,32 @@
 
     .line 30
     .line 31
-    iget v2, p0, Ldx;->l0:F
+    iget v2, p0, Lgx;->l0:F
 
     .line 32
     .line 33
-    iget v3, p0, Ldx;->k0:F
+    iget v3, p0, Lgx;->k0:F
 
     .line 34
     .line 35
     add-float/2addr v2, v3
 
     .line 36
-    iget v3, p0, Ldx;->W:F
+    iget v3, p0, Lgx;->W:F
 
     .line 37
     .line 38
     add-float/2addr v2, v3
 
     .line 39
-    iget v3, p0, Ldx;->j0:F
+    iget v3, p0, Lgx;->j0:F
 
     .line 40
     .line 41
     add-float/2addr v2, v3
 
     .line 42
-    iget v3, p0, Ldx;->i0:F
+    iget v3, p0, Lgx;->i0:F
 
     .line 43
     .line 44
@@ -2366,11 +2366,11 @@
     return-object p0
 .end method
 
-.method private getTextAppearance()Lg33;
+.method private getTextAppearance()Lm43;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -2378,11 +2378,11 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->s0:Lm33;
+    iget-object p0, p0, Lgx;->s0:Ls43;
 
     .line 6
     .line 7
-    iget-object p0, p0, Lm33;->mpow:Lg33;
+    iget-object p0, p0, Ls43;->mpow:Lm43;
 
     .line 8
     .line 9
@@ -2393,6 +2393,21 @@
     const/4 p0, 0x0
 
     .line 11
+    return-object p0
+.end method
+
+.method public static synthetic rqym(Lcom/google/android/material/chip/Chip;)Landroid/graphics/Rect;
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBoundsInt()Landroid/graphics/Rect;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
     return-object p0
 .end method
 
@@ -2446,11 +2461,11 @@
     return-void
 .end method
 
-.method public static synthetic xwzp(Lcom/google/android/material/chip/Chip;)Landroid/graphics/Rect;
+.method public static synthetic xwzp(Lcom/google/android/material/chip/Chip;)Landroid/graphics/RectF;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBoundsInt()Landroid/graphics/Rect;
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBounds()Landroid/graphics/RectF;
 
     .line 2
     .line 3
@@ -2463,7 +2478,151 @@
 
 
 # virtual methods
+.method public final a()V
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {v1}, Landroid/graphics/drawable/Drawable;->getState()[I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    iput-object v1, v0, Landroid/text/TextPaint;->drawableState:[I
+
+    .line 14
+    .line 15
+    :cond_0
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getTextAppearance()Lm43;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v1
+
+    .line 19
+    if-eqz v1, :cond_1
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v2
+
+    .line 25
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->t:Lcx;
+
+    .line 26
+    .line 27
+    invoke-virtual {v1, v2, v0, p0}, Lm43;->tfhs(Landroid/content/Context;Landroid/text/TextPaint;Lpl2;)V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_1
+    return-void
+.end method
+
 .method public final bgdu()V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->tfhs()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    iget-boolean v0, v0, Lgx;->S:Z
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_0
+
+    .line 14
+    .line 15
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->f:Landroid/view/View$OnClickListener;
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lex;
+
+    .line 20
+    .line 21
+    invoke-static {p0, v0}, Lag3;->g(Landroid/view/View;Lj0;)V
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 v0, 0x1
+
+    .line 25
+    iput-boolean v0, p0, Lcom/google/android/material/chip/Chip;->q:Z
+
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 29
+    invoke-static {p0, v0}, Lag3;->g(Landroid/view/View;Lj0;)V
+
+    .line 30
+    .line 31
+    .line 32
+    const/4 v0, 0x0
+
+    .line 33
+    iput-boolean v0, p0, Lcom/google/android/material/chip/Chip;->q:Z
+
+    .line 34
+    .line 35
+    return-void
+.end method
+
+.method public final cjea()V
     .locals 4
 
     .line 1
@@ -2471,15 +2630,15 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 4
     .line 5
-    iget-object v1, v1, Ldx;->L:Landroid/content/res/ColorStateList;
+    iget-object v1, v1, Lgx;->L:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
-    invoke-static {v1}, Lr71;->D(Landroid/content/res/ColorStateList;)Landroid/content/res/ColorStateList;
+    invoke-static {v1}, Lq81;->D(Landroid/content/res/ColorStateList;)Landroid/content/res/ColorStateList;
 
     .line 8
     .line 9
@@ -2511,11 +2670,11 @@
     move-result-object v1
 
     .line 23
-    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 24
     .line 25
-    invoke-static {v1, v0, v2}, Lcom/google/android/material/focus/FocusRingDrawable;->bgdu(Landroid/content/Context;Landroid/graphics/drawable/LayerDrawable;Lpl1;)Lcom/google/android/material/focus/FocusRingDrawable;
+    invoke-static {v1, v0, v2}, Lcom/google/android/material/focus/FocusRingDrawable;->bgdu(Landroid/content/Context;Landroid/graphics/drawable/LayerDrawable;Lom1;)Lcom/google/android/material/focus/FocusRingDrawable;
 
     .line 26
     .line 27
@@ -2524,7 +2683,7 @@
 
     .line 29
     .line 30
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 31
     .line 32
@@ -2542,173 +2701,16 @@
     .line 38
     .line 39
     .line 40
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->mpow()V
 
     .line 41
     .line 42
     .line 43
-    return-void
-.end method
-
-.method public final cjea()V
-    .locals 4
-
-    .line 1
-    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    if-nez v0, :cond_2
-
-    .line 10
-    .line 11
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
-
-    .line 12
-    .line 13
-    if-nez v0, :cond_0
-
-    .line 14
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :cond_0
-    iget v1, v0, Ldx;->l0:F
-
-    .line 17
-    .line 18
-    iget v2, v0, Ldx;->i0:F
-
-    .line 19
-    .line 20
-    add-float/2addr v1, v2
-
-    .line 21
-    invoke-virtual {v0}, Ldx;->w()F
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v0
-
-    .line 25
-    add-float/2addr v0, v1
-
-    .line 26
-    float-to-int v0, v0
-
-    .line 27
-    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
-
-    .line 28
-    .line 29
-    iget v2, v1, Ldx;->e0:F
-
-    .line 30
-    .line 31
-    iget v3, v1, Ldx;->h0:F
-
-    .line 32
-    .line 33
-    add-float/2addr v2, v3
-
-    .line 34
-    invoke-virtual {v1}, Ldx;->v()F
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v1
-
-    .line 38
-    add-float/2addr v1, v2
-
-    .line 39
-    float-to-int v1, v1
-
-    .line 40
-    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 41
-    .line 42
-    if-eqz v2, :cond_1
-
-    .line 43
-    .line 44
-    new-instance v2, Landroid/graphics/Rect;
-
-    .line 45
-    .line 46
-    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
-
-    .line 47
-    .line 48
-    .line 49
-    iget-object v3, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 50
-    .line 51
-    invoke-virtual {v3, v2}, Landroid/graphics/drawable/InsetDrawable;->getPadding(Landroid/graphics/Rect;)Z
-
-    .line 52
-    .line 53
-    .line 54
-    iget v3, v2, Landroid/graphics/Rect;->left:I
-
-    .line 55
-    .line 56
-    add-int/2addr v1, v3
-
-    .line 57
-    iget v2, v2, Landroid/graphics/Rect;->right:I
-
-    .line 58
-    .line 59
-    add-int/2addr v0, v2
-
-    .line 60
-    :cond_1
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    .line 61
-    .line 62
-    .line 63
-    move-result v2
-
-    .line 64
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
-    .line 65
-    .line 66
-    .line 67
-    move-result v3
-
-    .line 68
-    invoke-virtual {p0, v1, v2, v0, v3}, Landroid/view/View;->setPaddingRelative(IIII)V
-
-    .line 69
-    .line 70
-    .line 71
-    :cond_2
-    :goto_0
     return-void
 .end method
 
 .method public final dispatchHoverEvent(Landroid/view/MotionEvent;)Z
-    .locals 7
+    .locals 1
 
     .line 1
     iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->q:Z
@@ -2731,238 +2733,54 @@
 
     .line 10
     :cond_0
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lbx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lex;
 
     .line 11
     .line 12
-    iget-object v1, v0, Lbx;->f:Landroid/view/accessibility/AccessibilityManager;
+    invoke-virtual {v0, p1}, Lok0;->dispatchHoverEvent(Landroid/view/MotionEvent;)Z
 
     .line 13
     .line 14
-    invoke-virtual {v1}, Landroid/view/accessibility/AccessibilityManager;->isEnabled()Z
-
     .line 15
-    .line 16
-    .line 17
-    move-result v2
+    move-result v0
 
+    .line 16
+    if-nez v0, :cond_2
+
+    .line 17
     .line 18
-    const/4 v3, 0x0
+    invoke-super {p0, p1}, Landroid/view/View;->dispatchHoverEvent(Landroid/view/MotionEvent;)Z
 
     .line 19
-    const/4 v4, 0x1
-
     .line 20
-    if-eqz v2, :cond_7
-
     .line 21
+    move-result p0
+
     .line 22
-    invoke-virtual {v1}, Landroid/view/accessibility/AccessibilityManager;->isTouchExplorationEnabled()Z
+    if-eqz p0, :cond_1
 
     .line 23
     .line 24
+    goto :goto_0
+
     .line 25
-    move-result v1
+    :cond_1
+    const/4 p0, 0x0
 
     .line 26
-    if-nez v1, :cond_1
+    return p0
 
     .line 27
-    .line 28
-    goto :goto_0
-
-    .line 29
-    :cond_1
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v1
-
-    .line 33
-    const/4 v2, 0x7
-
-    .line 34
-    const/16 v5, 0x100
-
-    .line 35
-    .line 36
-    const/16 v6, 0x80
-
-    .line 37
-    .line 38
-    if-eq v1, v2, :cond_4
-
-    .line 39
-    .line 40
-    const/16 v2, 0x9
-
-    .line 41
-    .line 42
-    if-eq v1, v2, :cond_4
-
-    .line 43
-    .line 44
-    const/16 v2, 0xa
-
-    .line 45
-    .line 46
-    if-eq v1, v2, :cond_2
-
-    .line 47
-    .line 48
-    goto :goto_0
-
-    .line 49
     :cond_2
-    iget v1, v0, Lbx;->k:I
-
-    .line 50
-    .line 51
-    const/high16 v2, -0x80000000
-
-    .line 52
-    .line 53
-    if-eq v1, v2, :cond_7
-
-    .line 54
-    .line 55
-    if-ne v1, v2, :cond_3
-
-    .line 56
-    .line 57
-    goto :goto_1
-
-    .line 58
-    :cond_3
-    iput v2, v0, Lbx;->k:I
-
-    .line 59
-    .line 60
-    invoke-virtual {v0, v2, v6}, Lbx;->k(II)V
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-virtual {v0, v1, v5}, Lbx;->k(II)V
-
-    .line 64
-    .line 65
-    .line 66
-    return v4
-
-    .line 67
-    :cond_4
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
-
-    .line 68
-    .line 69
-    .line 70
-    move-result p0
-
-    .line 71
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
-
-    .line 72
-    .line 73
-    .line 74
-    move-result p1
-
-    .line 75
-    iget-object v1, v0, Lbx;->l:Lcom/google/android/material/chip/Chip;
-
-    .line 76
-    .line 77
-    invoke-virtual {v1}, Lcom/google/android/material/chip/Chip;->nvkl()Z
-
-    .line 78
-    .line 79
-    .line 80
-    move-result v2
-
-    .line 81
-    if-eqz v2, :cond_5
-
-    .line 82
-    .line 83
-    invoke-direct {v1}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBounds()Landroid/graphics/RectF;
-
-    .line 84
-    .line 85
-    .line 86
-    move-result-object v1
-
-    .line 87
-    invoke-virtual {v1, p0, p1}, Landroid/graphics/RectF;->contains(FF)Z
-
-    .line 88
-    .line 89
-    .line 90
-    move-result p0
-
-    .line 91
-    if-eqz p0, :cond_5
-
-    .line 92
-    .line 93
-    move v3, v4
-
-    .line 94
-    :cond_5
-    iget p0, v0, Lbx;->k:I
-
-    .line 95
-    .line 96
-    if-ne p0, v3, :cond_6
-
-    .line 97
-    .line 98
-    goto :goto_1
-
-    .line 99
-    :cond_6
-    iput v3, v0, Lbx;->k:I
-
-    .line 100
-    .line 101
-    invoke-virtual {v0, v3, v6}, Lbx;->k(II)V
-
-    .line 102
-    .line 103
-    .line 104
-    invoke-virtual {v0, p0, v5}, Lbx;->k(II)V
-
-    .line 105
-    .line 106
-    .line 107
-    return v4
-
-    .line 108
-    :cond_7
     :goto_0
-    invoke-super {p0, p1}, Landroid/view/View;->dispatchHoverEvent(Landroid/view/MotionEvent;)Z
+    const/4 p0, 0x1
 
-    .line 109
-    .line 110
-    .line 111
-    move-result p0
-
-    .line 112
-    if-eqz p0, :cond_8
-
-    .line 113
-    .line 114
-    :goto_1
-    return v4
-
-    .line 115
-    :cond_8
-    return v3
+    .line 28
+    return p0
 .end method
 
 .method public final dispatchKeyEvent(Landroid/view/KeyEvent;)Z
-    .locals 9
+    .locals 2
 
     .line 1
     iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->q:Z
@@ -2985,379 +2803,66 @@
 
     .line 10
     :cond_0
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lbx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lex;
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0, p1}, Lok0;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
 
     .line 13
     .line 14
     .line 15
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->getAction()I
+    move-result v1
 
     .line 16
+    if-eqz v1, :cond_1
+
     .line 17
     .line 18
-    move-result v1
+    invoke-virtual {v0}, Lok0;->getKeyboardFocusedVirtualViewId()I
 
     .line 19
-    const/4 v2, 0x0
-
     .line 20
-    const/high16 v3, -0x80000000
-
     .line 21
+    move-result v0
+
     .line 22
-    const/4 v4, 0x1
+    const/high16 v1, -0x80000000
 
     .line 23
-    if-eq v1, v4, :cond_b
-
     .line 24
+    if-eq v0, v1, :cond_1
+
     .line 25
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->getKeyCode()I
-
     .line 26
+    const/4 p0, 0x1
+
     .line 27
-    .line 28
-    move-result v1
-
-    .line 29
-    const/16 v5, 0x3d
-
-    .line 30
-    .line 31
-    const/4 v6, 0x0
-
-    .line 32
-    if-eq v1, v5, :cond_9
-
-    .line 33
-    .line 34
-    const/16 v5, 0x42
-
-    .line 35
-    .line 36
-    if-eq v1, v5, :cond_5
-
-    .line 37
-    .line 38
-    packed-switch v1, :pswitch_data_0
-
-    .line 39
-    .line 40
-    .line 41
-    goto/16 :goto_3
-
-    .line 42
-    .line 43
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->hasNoModifiers()Z
-
-    .line 44
-    .line 45
-    .line 46
-    move-result v7
-
-    .line 47
-    if-eqz v7, :cond_b
-
-    .line 48
-    .line 49
-    const/16 v7, 0x13
-
-    .line 50
-    .line 51
-    if-eq v1, v7, :cond_2
-
-    .line 52
-    .line 53
-    const/16 v7, 0x15
-
-    .line 54
-    .line 55
-    if-eq v1, v7, :cond_1
-
-    .line 56
-    .line 57
-    const/16 v7, 0x16
-
-    .line 58
-    .line 59
-    if-eq v1, v7, :cond_3
-
-    .line 60
-    .line 61
-    const/16 v5, 0x82
-
-    .line 62
-    .line 63
-    goto :goto_0
-
-    .line 64
-    :cond_1
-    const/16 v5, 0x11
-
-    .line 65
-    .line 66
-    goto :goto_0
-
-    .line 67
-    :cond_2
-    const/16 v5, 0x21
-
-    .line 68
-    .line 69
-    :cond_3
-    :goto_0
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->getRepeatCount()I
-
-    .line 70
-    .line 71
-    .line 72
-    move-result v1
-
-    .line 73
-    add-int/2addr v1, v4
-
-    .line 74
-    move v7, v2
-
-    .line 75
-    :goto_1
-    if-ge v2, v1, :cond_4
-
-    .line 76
-    .line 77
-    invoke-virtual {v0, v5, v6}, Lbx;->f(ILandroid/graphics/Rect;)Z
-
-    .line 78
-    .line 79
-    .line 80
-    move-result v8
-
-    .line 81
-    if-eqz v8, :cond_4
-
-    .line 82
-    .line 83
-    add-int/lit8 v2, v2, 0x1
-
-    .line 84
-    .line 85
-    move v7, v4
-
-    .line 86
-    goto :goto_1
-
-    .line 87
-    :cond_4
-    move v2, v7
-
-    .line 88
-    goto :goto_3
-
-    .line 89
-    :cond_5
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->hasNoModifiers()Z
-
-    .line 90
-    .line 91
-    .line 92
-    move-result v1
-
-    .line 93
-    if-eqz v1, :cond_b
-
-    .line 94
-    .line 95
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->getRepeatCount()I
-
-    .line 96
-    .line 97
-    .line 98
-    move-result v1
-
-    .line 99
-    if-nez v1, :cond_b
-
-    .line 100
-    .line 101
-    iget v1, v0, Lbx;->j:I
-
-    .line 102
-    .line 103
-    if-eq v1, v3, :cond_8
-
-    .line 104
-    .line 105
-    iget-object v5, v0, Lbx;->l:Lcom/google/android/material/chip/Chip;
-
-    .line 106
-    .line 107
-    if-nez v1, :cond_6
-
-    .line 108
-    .line 109
-    invoke-virtual {v5}, Landroid/view/View;->performClick()Z
-
-    .line 110
-    .line 111
-    .line 112
-    goto :goto_2
-
-    .line 113
-    :cond_6
-    if-ne v1, v4, :cond_8
-
-    .line 114
-    .line 115
-    invoke-virtual {v5, v2}, Landroid/view/View;->playSoundEffect(I)V
-
-    .line 116
-    .line 117
-    .line 118
-    iget-object v1, v5, Lcom/google/android/material/chip/Chip;->f:Landroid/view/View$OnClickListener;
-
-    .line 119
-    .line 120
-    if-eqz v1, :cond_7
-
-    .line 121
-    .line 122
-    invoke-interface {v1, v5}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
-
-    .line 123
-    .line 124
-    .line 125
-    :cond_7
-    iget-boolean v1, v5, Lcom/google/android/material/chip/Chip;->q:Z
-
-    .line 126
-    .line 127
-    if-eqz v1, :cond_8
-
-    .line 128
-    .line 129
-    iget-object v1, v5, Lcom/google/android/material/chip/Chip;->p:Lbx;
-
-    .line 130
-    .line 131
-    invoke-virtual {v1, v4, v4}, Lbx;->k(II)V
-
-    .line 132
-    .line 133
-    .line 134
-    :cond_8
-    :goto_2
-    move v2, v4
-
-    .line 135
-    goto :goto_3
-
-    .line 136
-    :cond_9
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->hasNoModifiers()Z
-
-    .line 137
-    .line 138
-    .line 139
-    move-result v1
-
-    .line 140
-    if-eqz v1, :cond_a
-
-    .line 141
-    .line 142
-    const/4 v1, 0x2
-
-    .line 143
-    invoke-virtual {v0, v1, v6}, Lbx;->f(ILandroid/graphics/Rect;)Z
-
-    .line 144
-    .line 145
-    .line 146
-    move-result v2
-
-    .line 147
-    goto :goto_3
-
-    .line 148
-    :cond_a
-    invoke-virtual {p1, v4}, Landroid/view/KeyEvent;->hasModifiers(I)Z
-
-    .line 149
-    .line 150
-    .line 151
-    move-result v1
-
-    .line 152
-    if-eqz v1, :cond_b
-
-    .line 153
-    .line 154
-    invoke-virtual {v0, v4, v6}, Lbx;->f(ILandroid/graphics/Rect;)Z
-
-    .line 155
-    .line 156
-    .line 157
-    move-result v2
-
-    .line 158
-    :cond_b
-    :goto_3
-    if-eqz v2, :cond_c
-
-    .line 159
-    .line 160
-    iget v0, v0, Lbx;->j:I
-
-    .line 161
-    .line 162
-    if-eq v0, v3, :cond_c
-
-    .line 163
-    .line 164
-    return v4
-
-    .line 165
-    :cond_c
-    invoke-super {p0, p1}, Landroid/view/View;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
-
-    .line 166
-    .line 167
-    .line 168
-    move-result p0
-
-    .line 169
     return p0
 
-    .line 170
-    nop
+    .line 28
+    :cond_1
+    invoke-super {p0, p1}, Landroid/view/View;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
 
-    .line 171
-    :pswitch_data_0
-    .packed-switch 0x13
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_1
-    .end packed-switch
+    .line 29
+    .line 30
+    .line 31
+    move-result p0
+
+    .line 32
+    return p0
 .end method
 
 .method public final drawableStateChanged()V
     .locals 4
 
     .line 1
-    invoke-super {p0}, Lsh;->drawableStateChanged()V
+    invoke-super {p0}, Luh;->drawableStateChanged()V
 
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 5
     .line 6
@@ -3368,11 +2873,11 @@
 
     .line 8
     .line 9
-    iget-object v0, v0, Ldx;->T:Landroid/graphics/drawable/Drawable;
+    iget-object v0, v0, Lgx;->T:Landroid/graphics/drawable/Drawable;
 
     .line 10
     .line 11
-    invoke-static {v0}, Ldx;->z(Landroid/graphics/drawable/Drawable;)Z
+    invoke-static {v0}, Lgx;->z(Landroid/graphics/drawable/Drawable;)Z
 
     .line 12
     .line 13
@@ -3384,7 +2889,7 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 18
     .line 19
@@ -3569,7 +3074,7 @@
     .line 106
     .line 107
     :cond_8
-    invoke-virtual {v0, v2}, Ldx;->R([I)Z
+    invoke-virtual {v0, v2}, Lgx;->R([I)Z
 
     .line 108
     .line 109
@@ -3619,7 +3124,7 @@
 
     .line 12
     :cond_0
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 13
     .line 14
@@ -3631,7 +3136,7 @@
 
     .line 17
     .line 18
-    iget-boolean v0, v0, Ldx;->Y:Z
+    iget-boolean v0, v0, Lgx;->Y:Z
 
     .line 19
     .line 20
@@ -3683,7 +3188,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 6
     .line 7
@@ -3698,7 +3203,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3706,7 +3211,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->a0:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Lgx;->a0:Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
@@ -3724,7 +3229,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3732,7 +3237,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->b0:Landroid/content/res/ColorStateList;
+    iget-object p0, p0, Lgx;->b0:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -3750,7 +3255,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3758,7 +3263,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->G:Landroid/content/res/ColorStateList;
+    iget-object p0, p0, Lgx;->G:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -3776,7 +3281,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3787,7 +3292,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {p0}, Ldx;->x()F
+    invoke-virtual {p0}, Lgx;->x()F
 
     .line 7
     .line 8
@@ -3814,7 +3319,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3825,7 +3330,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3833,7 +3338,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->l0:F
+    iget p0, p0, Lgx;->l0:F
 
     .line 6
     .line 7
@@ -3851,7 +3356,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3862,7 +3367,7 @@
 
     .line 5
     .line 6
-    iget-object p0, p0, Ldx;->O:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Lgx;->O:Landroid/graphics/drawable/Drawable;
 
     .line 7
     .line 8
@@ -3881,7 +3386,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3889,7 +3394,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->Q:F
+    iget p0, p0, Lgx;->Q:F
 
     .line 6
     .line 7
@@ -3907,7 +3412,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3915,7 +3420,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->P:Landroid/content/res/ColorStateList;
+    iget-object p0, p0, Lgx;->P:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -3933,7 +3438,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3941,7 +3446,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->H:F
+    iget p0, p0, Lgx;->H:F
 
     .line 6
     .line 7
@@ -3959,7 +3464,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3967,7 +3472,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->e0:F
+    iget p0, p0, Lgx;->e0:F
 
     .line 6
     .line 7
@@ -3985,7 +3490,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -3993,7 +3498,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->J:Landroid/content/res/ColorStateList;
+    iget-object p0, p0, Lgx;->J:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -4011,7 +3516,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4019,7 +3524,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->K:F
+    iget p0, p0, Lgx;->K:F
 
     .line 6
     .line 7
@@ -4054,7 +3559,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4065,7 +3570,7 @@
 
     .line 5
     .line 6
-    iget-object p0, p0, Ldx;->T:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Lgx;->T:Landroid/graphics/drawable/Drawable;
 
     .line 7
     .line 8
@@ -4084,7 +3589,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4092,7 +3597,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->X:Landroid/text/SpannableStringBuilder;
+    iget-object p0, p0, Lgx;->X:Landroid/text/SpannableStringBuilder;
 
     .line 6
     .line 7
@@ -4110,7 +3615,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4118,7 +3623,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->k0:F
+    iget p0, p0, Lgx;->k0:F
 
     .line 6
     .line 7
@@ -4136,7 +3641,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4144,7 +3649,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->W:F
+    iget p0, p0, Lgx;->W:F
 
     .line 6
     .line 7
@@ -4162,7 +3667,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4170,7 +3675,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->j0:F
+    iget p0, p0, Lgx;->j0:F
 
     .line 6
     .line 7
@@ -4188,7 +3693,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4196,7 +3701,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->V:Landroid/content/res/ColorStateList;
+    iget-object p0, p0, Lgx;->V:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -4214,7 +3719,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4222,7 +3727,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->J0:Landroid/text/TextUtils$TruncateAt;
+    iget-object p0, p0, Lgx;->J0:Landroid/text/TextUtils$TruncateAt;
 
     .line 6
     .line 7
@@ -4248,52 +3753,60 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lbx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lex;
 
     .line 6
     .line 7
-    iget v1, v0, Lbx;->j:I
+    invoke-virtual {v0}, Lok0;->getKeyboardFocusedVirtualViewId()I
 
     .line 8
     .line 9
-    const/4 v2, 0x1
-
     .line 10
-    if-eq v1, v2, :cond_0
+    move-result v1
 
     .line 11
+    const/4 v2, 0x1
+
     .line 12
-    iget v0, v0, Lbx;->i:I
+    if-eq v1, v2, :cond_0
 
     .line 13
     .line 14
-    if-ne v0, v2, :cond_1
+    invoke-virtual {v0}, Lok0;->getAccessibilityFocusedVirtualViewId()I
 
     .line 15
     .line 16
+    .line 17
+    move-result v0
+
+    .line 18
+    if-ne v0, v2, :cond_1
+
+    .line 19
+    .line 20
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBoundsInt()Landroid/graphics/Rect;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p0
-
-    .line 20
-    invoke-virtual {p1, p0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
 
     .line 21
     .line 22
     .line 23
-    return-void
+    move-result-object p0
 
     .line 24
-    :cond_1
-    invoke-super {p0, p1}, Landroid/view/View;->getFocusedRect(Landroid/graphics/Rect;)V
+    invoke-virtual {p1, p0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
 
     .line 25
     .line 26
     .line 27
+    return-void
+
+    .line 28
+    :cond_1
+    invoke-super {p0, p1}, Landroid/view/View;->getFocusedRect(Landroid/graphics/Rect;)V
+
+    .line 29
+    .line 30
+    .line 31
     return-void
 .end method
 
@@ -4301,7 +3814,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4309,11 +3822,11 @@
 
     .line 4
     .line 5
-    iget-object p0, v0, Ldx;->s0:Lm33;
+    iget-object p0, v0, Lgx;->s0:Ls43;
 
     .line 6
     .line 7
-    iget-object p0, p0, Lm33;->mpow:Lg33;
+    iget-object p0, p0, Ls43;->mpow:Lm43;
 
     .line 8
     .line 9
@@ -4333,7 +3846,7 @@
 
     .line 16
     .line 17
-    iget-object p0, p0, Lg33;->nvkl:Ljava/lang/String;
+    iget-object p0, p0, Lm43;->nvkl:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -4359,11 +3872,11 @@
     return-object p0
 .end method
 
-.method public getHideMotionSpec()Lwp1;
+.method public getHideMotionSpec()Lxq1;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4371,7 +3884,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->d0:Lwp1;
+    iget-object p0, p0, Lgx;->d0:Lxq1;
 
     .line 6
     .line 7
@@ -4389,7 +3902,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4397,7 +3910,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->g0:F
+    iget p0, p0, Lgx;->g0:F
 
     .line 6
     .line 7
@@ -4415,7 +3928,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4423,7 +3936,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->f0:F
+    iget p0, p0, Lgx;->f0:F
 
     .line 6
     .line 7
@@ -4441,7 +3954,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4449,7 +3962,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->L:Landroid/content/res/ColorStateList;
+    iget-object p0, p0, Lgx;->L:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -4463,15 +3976,15 @@
     return-object p0
 .end method
 
-.method public getShapeAppearanceModel()Lns2;
+.method public getShapeAppearanceModel()Ltt2;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lpl1;->c()Lns2;
+    invoke-virtual {p0}, Lom1;->c()Ltt2;
 
     .line 4
     .line 5
@@ -4482,11 +3995,11 @@
     return-object p0
 .end method
 
-.method public getShowMotionSpec()Lwp1;
+.method public getShowMotionSpec()Lxq1;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4494,7 +4007,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->c0:Lwp1;
+    iget-object p0, p0, Lgx;->c0:Lxq1;
 
     .line 6
     .line 7
@@ -4512,7 +4025,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4520,7 +4033,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->i0:F
+    iget p0, p0, Lgx;->i0:F
 
     .line 6
     .line 7
@@ -4538,7 +4051,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -4546,7 +4059,7 @@
 
     .line 4
     .line 5
-    iget p0, p0, Ldx;->h0:F
+    iget p0, p0, Lgx;->h0:F
 
     .line 6
     .line 7
@@ -4561,10 +4074,10 @@
 .end method
 
 .method public final mpow()V
-    .locals 3
+    .locals 4
 
     .line 1
-    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
     .line 2
     .line 3
@@ -4572,103 +4085,502 @@
     move-result-object v0
 
     .line 5
-    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     .line 6
     .line 7
-    if-eqz v1, :cond_0
-
     .line 8
+    move-result v0
+
     .line 9
-    invoke-virtual {v1}, Landroid/graphics/drawable/Drawable;->getState()[I
+    if-nez v0, :cond_2
 
     .line 10
     .line 11
-    .line 12
-    move-result-object v1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
+    .line 12
     .line 13
-    iput-object v1, v0, Landroid/text/TextPaint;->drawableState:[I
+    if-nez v0, :cond_0
 
     .line 14
     .line 15
-    :cond_0
-    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getTextAppearance()Lg33;
+    goto :goto_0
 
     .line 16
+    :cond_0
+    iget v1, v0, Lgx;->l0:F
+
     .line 17
     .line 18
-    move-result-object v1
+    iget v2, v0, Lgx;->i0:F
 
     .line 19
-    if-eqz v1, :cond_1
-
     .line 20
+    add-float/2addr v1, v2
+
     .line 21
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Lgx;->w()F
 
     .line 22
     .line 23
     .line 24
-    move-result-object v2
+    move-result v0
 
     .line 25
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->t:Lzw;
+    add-float/2addr v0, v1
 
     .line 26
+    float-to-int v0, v0
+
     .line 27
-    invoke-virtual {v1, v2, v0, p0}, Lg33;->tfhs(Landroid/content/Context;Landroid/text/TextPaint;Lmk2;)V
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 28
     .line 29
+    iget v2, v1, Lgx;->e0:F
+
     .line 30
+    .line 31
+    iget v3, v1, Lgx;->h0:F
+
+    .line 32
+    .line 33
+    add-float/2addr v2, v3
+
+    .line 34
+    invoke-virtual {v1}, Lgx;->v()F
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v1
+
+    .line 38
+    add-float/2addr v1, v2
+
+    .line 39
+    float-to-int v1, v1
+
+    .line 40
+    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 41
+    .line 42
+    if-eqz v2, :cond_1
+
+    .line 43
+    .line 44
+    new-instance v2, Landroid/graphics/Rect;
+
+    .line 45
+    .line 46
+    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
+
+    .line 47
+    .line 48
+    .line 49
+    iget-object v3, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 50
+    .line 51
+    invoke-virtual {v3, v2}, Landroid/graphics/drawable/InsetDrawable;->getPadding(Landroid/graphics/Rect;)Z
+
+    .line 52
+    .line 53
+    .line 54
+    iget v3, v2, Landroid/graphics/Rect;->left:I
+
+    .line 55
+    .line 56
+    add-int/2addr v1, v3
+
+    .line 57
+    iget v2, v2, Landroid/graphics/Rect;->right:I
+
+    .line 58
+    .line 59
+    add-int/2addr v0, v2
+
+    .line 60
     :cond_1
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 61
+    .line 62
+    .line 63
+    move-result v2
+
+    .line 64
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v3
+
+    .line 68
+    invoke-virtual {p0, v1, v2, v0, v3}, Landroid/view/View;->setPaddingRelative(IIII)V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_2
+    :goto_0
     return-void
 .end method
 
-.method public final nvkl()Z
-    .locals 0
+.method public final nvkl(I)V
+    .locals 10
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iput p1, p0, Lcom/google/android/material/chip/Chip;->n:I
 
     .line 2
     .line 3
-    if-eqz p0, :cond_1
+    iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->l:Z
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldx;->T:Landroid/graphics/drawable/Drawable;
+    const/4 v1, 0x0
 
     .line 6
+    const/4 v2, 0x0
+
     .line 7
-    if-eqz p0, :cond_0
+    if-nez v0, :cond_1
 
     .line 8
     .line 9
-    goto :goto_0
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
 
     .line 10
-    :cond_0
-    const/4 p0, 0x0
-
     .line 11
-    :goto_0
-    if-eqz p0, :cond_1
+    if-eqz p1, :cond_0
 
     .line 12
     .line 13
-    const/4 p0, 0x1
+    if-eqz p1, :cond_2
 
     .line 14
-    return p0
-
     .line 15
-    :cond_1
-    const/4 p0, 0x0
+    iput-object v1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
 
     .line 16
-    return p0
+    .line 17
+    invoke-virtual {p0, v2}, Landroid/widget/TextView;->setMinWidth(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getChipMinHeight()F
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p1
+
+    .line 24
+    float-to-int p1, p1
+
+    .line 25
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+
+    .line 29
+    .line 30
+    .line 31
+    return-void
+
+    .line 32
+    :cond_0
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
+
+    .line 36
+    :cond_1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
+
+    .line 37
+    .line 38
+    iget v0, v0, Lgx;->H:F
+
+    .line 39
+    .line 40
+    float-to-int v0, v0
+
+    .line 41
+    sub-int v0, p1, v0
+
+    .line 42
+    .line 43
+    invoke-static {v2, v0}, Ljava/lang/Math;->max(II)I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v0
+
+    .line 47
+    iget-object v3, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
+
+    .line 48
+    .line 49
+    invoke-virtual {v3}, Lgx;->getIntrinsicWidth()I
+
+    .line 50
+    .line 51
+    .line 52
+    move-result v3
+
+    .line 53
+    sub-int v3, p1, v3
+
+    .line 54
+    .line 55
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v3
+
+    .line 59
+    if-gtz v3, :cond_4
+
+    .line 60
+    .line 61
+    if-gtz v0, :cond_4
+
+    .line 62
+    .line 63
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 64
+    .line 65
+    if-eqz p1, :cond_3
+
+    .line 66
+    .line 67
+    if-eqz p1, :cond_2
+
+    .line 68
+    .line 69
+    iput-object v1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 70
+    .line 71
+    invoke-virtual {p0, v2}, Landroid/widget/TextView;->setMinWidth(I)V
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getChipMinHeight()F
+
+    .line 75
+    .line 76
+    .line 77
+    move-result p1
+
+    .line 78
+    float-to-int p1, p1
+
+    .line 79
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+
+    .line 83
+    .line 84
+    .line 85
+    :cond_2
+    return-void
+
+    .line 86
+    :cond_3
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+
+    .line 87
+    .line 88
+    .line 89
+    return-void
+
+    .line 90
+    :cond_4
+    if-lez v3, :cond_5
+
+    .line 91
+    .line 92
+    div-int/lit8 v3, v3, 0x2
+
+    .line 93
+    .line 94
+    move v6, v3
+
+    .line 95
+    goto :goto_0
+
+    .line 96
+    :cond_5
+    move v6, v2
+
+    .line 97
+    :goto_0
+    if-lez v0, :cond_6
+
+    .line 98
+    .line 99
+    div-int/lit8 v2, v0, 0x2
+
+    .line 100
+    .line 101
+    :cond_6
+    move v7, v2
+
+    .line 102
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 103
+    .line 104
+    if-eqz v0, :cond_7
+
+    .line 105
+    .line 106
+    new-instance v0, Landroid/graphics/Rect;
+
+    .line 107
+    .line 108
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    .line 109
+    .line 110
+    .line 111
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 112
+    .line 113
+    invoke-virtual {v1, v0}, Landroid/graphics/drawable/InsetDrawable;->getPadding(Landroid/graphics/Rect;)Z
+
+    .line 114
+    .line 115
+    .line 116
+    iget v1, v0, Landroid/graphics/Rect;->top:I
+
+    .line 117
+    .line 118
+    if-ne v1, v7, :cond_7
+
+    .line 119
+    .line 120
+    iget v1, v0, Landroid/graphics/Rect;->bottom:I
+
+    .line 121
+    .line 122
+    if-ne v1, v7, :cond_7
+
+    .line 123
+    .line 124
+    iget v1, v0, Landroid/graphics/Rect;->left:I
+
+    .line 125
+    .line 126
+    if-ne v1, v6, :cond_7
+
+    .line 127
+    .line 128
+    iget v0, v0, Landroid/graphics/Rect;->right:I
+
+    .line 129
+    .line 130
+    if-ne v0, v6, :cond_7
+
+    .line 131
+    .line 132
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+
+    .line 133
+    .line 134
+    .line 135
+    return-void
+
+    .line 136
+    :cond_7
+    invoke-virtual {p0}, Landroid/widget/TextView;->getMinHeight()I
+
+    .line 137
+    .line 138
+    .line 139
+    move-result v0
+
+    .line 140
+    if-eq v0, p1, :cond_8
+
+    .line 141
+    .line 142
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
+
+    .line 143
+    .line 144
+    .line 145
+    :cond_8
+    invoke-virtual {p0}, Landroid/widget/TextView;->getMinWidth()I
+
+    .line 146
+    .line 147
+    .line 148
+    move-result v0
+
+    .line 149
+    if-eq v0, p1, :cond_9
+
+    .line 150
+    .line 151
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinWidth(I)V
+
+    .line 152
+    .line 153
+    .line 154
+    :cond_9
+    new-instance v4, Landroid/graphics/drawable/InsetDrawable;
+
+    .line 155
+    .line 156
+    iget-object v5, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
+
+    .line 157
+    .line 158
+    move v8, v6
+
+    .line 159
+    move v9, v7
+
+    .line 160
+    invoke-direct/range {v4 .. v9}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
+
+    .line 161
+    .line 162
+    .line 163
+    iput-object v4, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 164
+    .line 165
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+
+    .line 166
+    .line 167
+    .line 168
+    return-void
 .end method
 
 .method public final onAttachedToWindow()V
@@ -4680,11 +4592,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lvj1;->P(Landroid/view/View;Lpl1;)V
+    invoke-static {p0, v0}, Ltk1;->P(Landroid/view/View;Lom1;)V
 
     .line 7
     .line 8
@@ -4730,7 +4642,7 @@
     .line 17
     .line 18
     :cond_0
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 19
     .line 20
@@ -4738,7 +4650,7 @@
 
     .line 21
     .line 22
-    iget-boolean p0, p0, Ldx;->Y:Z
+    iget-boolean p0, p0, Lgx;->Y:Z
 
     .line 23
     .line 24
@@ -4760,7 +4672,7 @@
 .end method
 
 .method public final onFocusChanged(ZILandroid/graphics/Rect;)V
-    .locals 2
+    .locals 1
 
     .line 1
     invoke-super {p0, p1, p2, p3}, Landroid/view/View;->onFocusChanged(ZILandroid/graphics/Rect;)V
@@ -4772,42 +4684,20 @@
 
     .line 5
     .line 6
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     .line 7
     .line 8
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->p:Lbx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->p:Lex;
 
     .line 9
     .line 10
-    iget v0, p0, Lbx;->j:I
+    invoke-virtual {p0, p1, p2, p3}, Lok0;->onFocusChanged(ZILandroid/graphics/Rect;)V
 
     .line 11
     .line 12
-    const/high16 v1, -0x80000000
-
     .line 13
-    .line 14
-    if-eq v0, v1, :cond_0
-
-    .line 15
-    .line 16
-    invoke-virtual {p0, v0}, Lbx;->c(I)Z
-
-    .line 17
-    .line 18
-    .line 19
     :cond_0
-    if-eqz p1, :cond_1
-
-    .line 20
-    .line 21
-    invoke-virtual {p0, p2, p3}, Lbx;->f(ILandroid/graphics/Rect;)Z
-
-    .line 22
-    .line 23
-    .line 24
-    :cond_1
     return-void
 .end method
 
@@ -4925,7 +4815,7 @@
     .line 9
     .line 10
     .line 11
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 12
     .line 13
@@ -4933,7 +4823,7 @@
 
     .line 14
     .line 15
-    iget-boolean v0, v0, Ldx;->Y:Z
+    iget-boolean v0, v0, Lgx;->Y:Z
 
     .line 16
     .line 17
@@ -5086,7 +4976,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->mpow()V
 
     .line 11
     .line 12
@@ -5232,11 +5122,11 @@
 
     .line 62
     .line 63
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lbx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lex;
 
     .line 64
     .line 65
-    invoke-virtual {v0, v2, v2}, Lbx;->k(II)V
+    invoke-virtual {v0, v2, v2}, Lok0;->sendEventForVirtualView(II)Z
 
     .line 66
     .line 67
@@ -5306,359 +5196,6 @@
     :cond_9
     :goto_4
     return v2
-.end method
-
-.method public final rqym(I)V
-    .locals 10
-
-    .line 1
-    iput p1, p0, Lcom/google/android/material/chip/Chip;->n:I
-
-    .line 2
-    .line 3
-    iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->l:Z
-
-    .line 4
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    const/4 v2, 0x0
-
-    .line 7
-    if-nez v0, :cond_1
-
-    .line 8
-    .line 9
-    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 10
-    .line 11
-    if-eqz p1, :cond_0
-
-    .line 12
-    .line 13
-    if-eqz p1, :cond_2
-
-    .line 14
-    .line 15
-    iput-object v1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, v2}, Landroid/widget/TextView;->setMinWidth(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getChipMinHeight()F
-
-    .line 21
-    .line 22
-    .line 23
-    move-result p1
-
-    .line 24
-    float-to-int p1, p1
-
-    .line 25
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
-
-    .line 29
-    .line 30
-    .line 31
-    return-void
-
-    .line 32
-    :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
-
-    .line 33
-    .line 34
-    .line 35
-    return-void
-
-    .line 36
-    :cond_1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
-
-    .line 37
-    .line 38
-    iget v0, v0, Ldx;->H:F
-
-    .line 39
-    .line 40
-    float-to-int v0, v0
-
-    .line 41
-    sub-int v0, p1, v0
-
-    .line 42
-    .line 43
-    invoke-static {v2, v0}, Ljava/lang/Math;->max(II)I
-
-    .line 44
-    .line 45
-    .line 46
-    move-result v0
-
-    .line 47
-    iget-object v3, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
-
-    .line 48
-    .line 49
-    invoke-virtual {v3}, Ldx;->getIntrinsicWidth()I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result v3
-
-    .line 53
-    sub-int v3, p1, v3
-
-    .line 54
-    .line 55
-    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result v3
-
-    .line 59
-    if-gtz v3, :cond_4
-
-    .line 60
-    .line 61
-    if-gtz v0, :cond_4
-
-    .line 62
-    .line 63
-    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 64
-    .line 65
-    if-eqz p1, :cond_3
-
-    .line 66
-    .line 67
-    if-eqz p1, :cond_2
-
-    .line 68
-    .line 69
-    iput-object v1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 70
-    .line 71
-    invoke-virtual {p0, v2}, Landroid/widget/TextView;->setMinWidth(I)V
-
-    .line 72
-    .line 73
-    .line 74
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getChipMinHeight()F
-
-    .line 75
-    .line 76
-    .line 77
-    move-result p1
-
-    .line 78
-    float-to-int p1, p1
-
-    .line 79
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
-
-    .line 80
-    .line 81
-    .line 82
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
-
-    .line 83
-    .line 84
-    .line 85
-    :cond_2
-    return-void
-
-    .line 86
-    :cond_3
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
-
-    .line 87
-    .line 88
-    .line 89
-    return-void
-
-    .line 90
-    :cond_4
-    if-lez v3, :cond_5
-
-    .line 91
-    .line 92
-    div-int/lit8 v3, v3, 0x2
-
-    .line 93
-    .line 94
-    move v6, v3
-
-    .line 95
-    goto :goto_0
-
-    .line 96
-    :cond_5
-    move v6, v2
-
-    .line 97
-    :goto_0
-    if-lez v0, :cond_6
-
-    .line 98
-    .line 99
-    div-int/lit8 v2, v0, 0x2
-
-    .line 100
-    .line 101
-    :cond_6
-    move v7, v2
-
-    .line 102
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 103
-    .line 104
-    if-eqz v0, :cond_7
-
-    .line 105
-    .line 106
-    new-instance v0, Landroid/graphics/Rect;
-
-    .line 107
-    .line 108
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
-
-    .line 109
-    .line 110
-    .line 111
-    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 112
-    .line 113
-    invoke-virtual {v1, v0}, Landroid/graphics/drawable/InsetDrawable;->getPadding(Landroid/graphics/Rect;)Z
-
-    .line 114
-    .line 115
-    .line 116
-    iget v1, v0, Landroid/graphics/Rect;->top:I
-
-    .line 117
-    .line 118
-    if-ne v1, v7, :cond_7
-
-    .line 119
-    .line 120
-    iget v1, v0, Landroid/graphics/Rect;->bottom:I
-
-    .line 121
-    .line 122
-    if-ne v1, v7, :cond_7
-
-    .line 123
-    .line 124
-    iget v1, v0, Landroid/graphics/Rect;->left:I
-
-    .line 125
-    .line 126
-    if-ne v1, v6, :cond_7
-
-    .line 127
-    .line 128
-    iget v0, v0, Landroid/graphics/Rect;->right:I
-
-    .line 129
-    .line 130
-    if-ne v0, v6, :cond_7
-
-    .line 131
-    .line 132
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
-
-    .line 133
-    .line 134
-    .line 135
-    return-void
-
-    .line 136
-    :cond_7
-    invoke-virtual {p0}, Landroid/widget/TextView;->getMinHeight()I
-
-    .line 137
-    .line 138
-    .line 139
-    move-result v0
-
-    .line 140
-    if-eq v0, p1, :cond_8
-
-    .line 141
-    .line 142
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
-
-    .line 143
-    .line 144
-    .line 145
-    :cond_8
-    invoke-virtual {p0}, Landroid/widget/TextView;->getMinWidth()I
-
-    .line 146
-    .line 147
-    .line 148
-    move-result v0
-
-    .line 149
-    if-eq v0, p1, :cond_9
-
-    .line 150
-    .line 151
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinWidth(I)V
-
-    .line 152
-    .line 153
-    .line 154
-    :cond_9
-    new-instance v4, Landroid/graphics/drawable/InsetDrawable;
-
-    .line 155
-    .line 156
-    iget-object v5, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
-
-    .line 157
-    .line 158
-    move v8, v6
-
-    .line 159
-    move v9, v7
-
-    .line 160
-    invoke-direct/range {v4 .. v9}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
-
-    .line 161
-    .line 162
-    .line 163
-    iput-object v4, p0, Lcom/google/android/material/chip/Chip;->d:Landroid/graphics/drawable/InsetDrawable;
-
-    .line 164
-    .line 165
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
-
-    .line 166
-    .line 167
-    .line 168
-    return-void
 .end method
 
 .method public setAccessibilityClassName(Ljava/lang/CharSequence;)V
@@ -5743,7 +5280,7 @@
 
     .line 12
     :cond_0
-    invoke-super {p0, p1}, Lsh;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-super {p0, p1}, Luh;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 13
     .line 14
@@ -5776,7 +5313,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -5784,7 +5321,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->C(Z)V
+    invoke-virtual {p0, p1}, Lgx;->C(Z)V
 
     .line 6
     .line 7
@@ -5797,7 +5334,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -5805,7 +5342,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -5825,7 +5362,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->C(Z)V
+    invoke-virtual {p0, p1}, Lgx;->C(Z)V
 
     .line 16
     .line 17
@@ -5838,7 +5375,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -5854,7 +5391,7 @@
 
     .line 8
     :cond_0
-    iget-boolean v0, v0, Ldx;->Y:Z
+    iget-boolean v0, v0, Lgx;->Y:Z
 
     .line 9
     .line 10
@@ -5875,7 +5412,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -5883,7 +5420,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->D(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p1}, Lgx;->D(Landroid/graphics/drawable/Drawable;)V
 
     .line 6
     .line 7
@@ -5924,7 +5461,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -5932,11 +5469,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lqc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 8
     .line 9
@@ -5944,7 +5481,7 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {p0, p1}, Ldx;->D(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p1}, Lgx;->D(Landroid/graphics/drawable/Drawable;)V
 
     .line 12
     .line 13
@@ -5957,7 +5494,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -5965,7 +5502,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->E(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->E(Landroid/content/res/ColorStateList;)V
 
     .line 6
     .line 7
@@ -5978,7 +5515,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -5986,11 +5523,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lu61;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1}, Lt71;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     .line 8
     .line 9
@@ -5998,7 +5535,7 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {p0, p1}, Ldx;->E(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->E(Landroid/content/res/ColorStateList;)V
 
     .line 12
     .line 13
@@ -6011,7 +5548,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6019,7 +5556,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6039,7 +5576,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->F(Z)V
+    invoke-virtual {p0, p1}, Lgx;->F(Z)V
 
     .line 16
     .line 17
@@ -6052,12 +5589,12 @@
     .locals 0
 
     .line 19
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     if-eqz p0, :cond_0
 
     .line 20
-    invoke-virtual {p0, p1}, Ldx;->F(Z)V
+    invoke-virtual {p0, p1}, Lgx;->F(Z)V
 
     :cond_0
     return-void
@@ -6067,7 +5604,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6075,7 +5612,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->G:Landroid/content/res/ColorStateList;
+    iget-object v0, p0, Lgx;->G:Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -6083,7 +5620,7 @@
 
     .line 8
     .line 9
-    iput-object p1, p0, Ldx;->G:Landroid/content/res/ColorStateList;
+    iput-object p1, p0, Lgx;->G:Landroid/content/res/ColorStateList;
 
     .line 10
     .line 11
@@ -6095,7 +5632,7 @@
     move-result-object p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->onStateChange([I)Z
+    invoke-virtual {p0, p1}, Lgx;->onStateChange([I)Z
 
     .line 16
     .line 17
@@ -6108,7 +5645,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6116,11 +5653,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lu61;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1}, Lt71;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     .line 8
     .line 9
@@ -6128,7 +5665,7 @@
     move-result-object p1
 
     .line 11
-    iget-object v0, p0, Ldx;->G:Landroid/content/res/ColorStateList;
+    iget-object v0, p0, Lgx;->G:Landroid/content/res/ColorStateList;
 
     .line 12
     .line 13
@@ -6136,7 +5673,7 @@
 
     .line 14
     .line 15
-    iput-object p1, p0, Ldx;->G:Landroid/content/res/ColorStateList;
+    iput-object p1, p0, Lgx;->G:Landroid/content/res/ColorStateList;
 
     .line 16
     .line 17
@@ -6148,7 +5685,7 @@
     move-result-object p1
 
     .line 21
-    invoke-virtual {p0, p1}, Ldx;->onStateChange([I)Z
+    invoke-virtual {p0, p1}, Lgx;->onStateChange([I)Z
 
     .line 22
     .line 23
@@ -6163,7 +5700,7 @@
     .end annotation
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6171,7 +5708,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->G(F)V
+    invoke-virtual {p0, p1}, Lgx;->G(F)V
 
     .line 6
     .line 7
@@ -6186,7 +5723,7 @@
     .end annotation
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6194,7 +5731,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6214,7 +5751,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->G(F)V
+    invoke-virtual {p0, p1}, Lgx;->G(F)V
 
     .line 16
     .line 17
@@ -6223,11 +5760,11 @@
     return-void
 .end method
 
-.method public setChipDrawable(Ldx;)V
+.method public setChipDrawable(Lgx;)V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6251,19 +5788,19 @@
     .line 11
     .line 12
     .line 13
-    iput-object v1, v0, Ldx;->I0:Ljava/lang/ref/WeakReference;
+    iput-object v1, v0, Lgx;->I0:Ljava/lang/ref/WeakReference;
 
     .line 14
     .line 15
     :cond_0
-    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 16
     .line 17
     const/4 v0, 0x0
 
     .line 18
-    iput-boolean v0, p1, Ldx;->K0:Z
+    iput-boolean v0, p1, Lgx;->K0:Z
 
     .line 19
     .line 20
@@ -6276,7 +5813,7 @@
     .line 23
     .line 24
     .line 25
-    iput-object v0, p1, Ldx;->I0:Ljava/lang/ref/WeakReference;
+    iput-object v0, p1, Lgx;->I0:Ljava/lang/ref/WeakReference;
 
     .line 26
     .line 27
@@ -6284,7 +5821,7 @@
 
     .line 28
     .line 29
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->rqym(I)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->nvkl(I)V
 
     .line 30
     .line 31
@@ -6297,7 +5834,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6305,7 +5842,7 @@
 
     .line 4
     .line 5
-    iget v0, p0, Ldx;->l0:F
+    iget v0, p0, Lgx;->l0:F
 
     .line 6
     .line 7
@@ -6317,16 +5854,16 @@
 
     .line 10
     .line 11
-    iput p1, p0, Ldx;->l0:F
+    iput p1, p0, Lgx;->l0:F
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 14
     .line 15
     .line 16
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 17
     .line 18
@@ -6339,7 +5876,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6347,7 +5884,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6367,7 +5904,7 @@
     move-result p1
 
     .line 15
-    iget v0, p0, Ldx;->l0:F
+    iget v0, p0, Lgx;->l0:F
 
     .line 16
     .line 17
@@ -6379,16 +5916,16 @@
 
     .line 20
     .line 21
-    iput p1, p0, Ldx;->l0:F
+    iput p1, p0, Lgx;->l0:F
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 27
     .line 28
@@ -6401,7 +5938,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6409,7 +5946,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->H(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p1}, Lgx;->H(Landroid/graphics/drawable/Drawable;)V
 
     .line 6
     .line 7
@@ -6450,7 +5987,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6458,11 +5995,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lqc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 8
     .line 9
@@ -6470,7 +6007,7 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {p0, p1}, Ldx;->H(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p1}, Lgx;->H(Landroid/graphics/drawable/Drawable;)V
 
     .line 12
     .line 13
@@ -6483,7 +6020,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6491,7 +6028,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->I(F)V
+    invoke-virtual {p0, p1}, Lgx;->I(F)V
 
     .line 6
     .line 7
@@ -6504,7 +6041,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6512,7 +6049,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6532,7 +6069,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->I(F)V
+    invoke-virtual {p0, p1}, Lgx;->I(F)V
 
     .line 16
     .line 17
@@ -6545,7 +6082,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6553,7 +6090,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->J(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->J(Landroid/content/res/ColorStateList;)V
 
     .line 6
     .line 7
@@ -6566,7 +6103,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6574,11 +6111,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lu61;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1}, Lt71;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     .line 8
     .line 9
@@ -6586,7 +6123,7 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {p0, p1}, Ldx;->J(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->J(Landroid/content/res/ColorStateList;)V
 
     .line 12
     .line 13
@@ -6599,7 +6136,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6607,7 +6144,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6627,7 +6164,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->K(Z)V
+    invoke-virtual {p0, p1}, Lgx;->K(Z)V
 
     .line 16
     .line 17
@@ -6640,12 +6177,12 @@
     .locals 0
 
     .line 19
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     if-eqz p0, :cond_0
 
     .line 20
-    invoke-virtual {p0, p1}, Ldx;->K(Z)V
+    invoke-virtual {p0, p1}, Lgx;->K(Z)V
 
     :cond_0
     return-void
@@ -6655,7 +6192,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6663,7 +6200,7 @@
 
     .line 4
     .line 5
-    iget v0, p0, Ldx;->H:F
+    iget v0, p0, Lgx;->H:F
 
     .line 6
     .line 7
@@ -6675,16 +6212,16 @@
 
     .line 10
     .line 11
-    iput p1, p0, Ldx;->H:F
+    iput p1, p0, Lgx;->H:F
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 14
     .line 15
     .line 16
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 17
     .line 18
@@ -6697,7 +6234,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6705,7 +6242,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6725,7 +6262,7 @@
     move-result p1
 
     .line 15
-    iget v0, p0, Ldx;->H:F
+    iget v0, p0, Lgx;->H:F
 
     .line 16
     .line 17
@@ -6737,16 +6274,16 @@
 
     .line 20
     .line 21
-    iput p1, p0, Ldx;->H:F
+    iput p1, p0, Lgx;->H:F
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 27
     .line 28
@@ -6759,7 +6296,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6767,7 +6304,7 @@
 
     .line 4
     .line 5
-    iget v0, p0, Ldx;->e0:F
+    iget v0, p0, Lgx;->e0:F
 
     .line 6
     .line 7
@@ -6779,16 +6316,16 @@
 
     .line 10
     .line 11
-    iput p1, p0, Ldx;->e0:F
+    iput p1, p0, Lgx;->e0:F
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 14
     .line 15
     .line 16
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 17
     .line 18
@@ -6801,7 +6338,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6809,7 +6346,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6829,7 +6366,7 @@
     move-result p1
 
     .line 15
-    iget v0, p0, Ldx;->e0:F
+    iget v0, p0, Lgx;->e0:F
 
     .line 16
     .line 17
@@ -6841,16 +6378,16 @@
 
     .line 20
     .line 21
-    iput p1, p0, Ldx;->e0:F
+    iput p1, p0, Lgx;->e0:F
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 27
     .line 28
@@ -6863,7 +6400,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6871,7 +6408,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->L(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->L(Landroid/content/res/ColorStateList;)V
 
     .line 6
     .line 7
@@ -6884,7 +6421,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6892,11 +6429,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lu61;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1}, Lt71;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     .line 8
     .line 9
@@ -6904,7 +6441,7 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {p0, p1}, Ldx;->L(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->L(Landroid/content/res/ColorStateList;)V
 
     .line 12
     .line 13
@@ -6917,7 +6454,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6925,7 +6462,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->M(F)V
+    invoke-virtual {p0, p1}, Lgx;->M(F)V
 
     .line 6
     .line 7
@@ -6938,7 +6475,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -6946,7 +6483,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -6966,7 +6503,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->M(F)V
+    invoke-virtual {p0, p1}, Lgx;->M(F)V
 
     .line 16
     .line 17
@@ -7023,7 +6560,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7031,13 +6568,13 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Ldx;->N(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, p1}, Lgx;->N(Landroid/graphics/drawable/Drawable;)V
 
     .line 6
     .line 7
     .line 8
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->tfhs()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
 
     .line 9
     .line 10
@@ -7049,7 +6586,7 @@
     .locals 2
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7057,7 +6594,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->X:Landroid/text/SpannableStringBuilder;
+    iget-object v0, p0, Lgx;->X:Landroid/text/SpannableStringBuilder;
 
     .line 6
     .line 7
@@ -7065,7 +6602,7 @@
 
     .line 8
     .line 9
-    sget-object v0, Lnq;->rqym:Ljava/lang/String;
+    sget-object v0, Lrq;->rqym:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -7092,7 +6629,7 @@
 
     .line 21
     .line 22
-    sget-object v0, Lnq;->bgdu:Lnq;
+    sget-object v0, Lrq;->bgdu:Lrq;
 
     .line 23
     .line 24
@@ -7100,7 +6637,7 @@
 
     .line 25
     :cond_0
-    sget-object v0, Lnq;->tfhs:Lnq;
+    sget-object v0, Lrq;->tfhs:Lrq;
 
     .line 26
     .line 27
@@ -7110,11 +6647,11 @@
     .line 28
     .line 29
     .line 30
-    sget-object v1, Lk33;->xwzp:Lur;
+    sget-object v1, Lq43;->xwzp:Lxr;
 
     .line 31
     .line 32
-    invoke-virtual {v0, p1}, Lnq;->nvkl(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-virtual {v0, p1}, Lrq;->nvkl(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     .line 33
     .line 34
@@ -7122,11 +6659,11 @@
     move-result-object p1
 
     .line 36
-    iput-object p1, p0, Ldx;->X:Landroid/text/SpannableStringBuilder;
+    iput-object p1, p0, Lgx;->X:Landroid/text/SpannableStringBuilder;
 
     .line 37
     .line 38
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 39
     .line 40
@@ -7167,7 +6704,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7175,7 +6712,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->O(F)V
+    invoke-virtual {p0, p1}, Lgx;->O(F)V
 
     .line 6
     .line 7
@@ -7188,7 +6725,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7196,7 +6733,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -7216,7 +6753,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->O(F)V
+    invoke-virtual {p0, p1}, Lgx;->O(F)V
 
     .line 16
     .line 17
@@ -7229,7 +6766,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7237,11 +6774,11 @@
 
     .line 4
     .line 5
-    iget-object v1, v0, Ldx;->m0:Landroid/content/Context;
+    iget-object v1, v0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v1, p1}, Lqc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v1, p1}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 8
     .line 9
@@ -7249,13 +6786,13 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {v0, p1}, Ldx;->N(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, p1}, Lgx;->N(Landroid/graphics/drawable/Drawable;)V
 
     .line 12
     .line 13
     .line 14
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->tfhs()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
 
     .line 15
     .line 16
@@ -7267,7 +6804,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7275,7 +6812,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->P(F)V
+    invoke-virtual {p0, p1}, Lgx;->P(F)V
 
     .line 6
     .line 7
@@ -7288,7 +6825,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7296,7 +6833,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -7316,7 +6853,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->P(F)V
+    invoke-virtual {p0, p1}, Lgx;->P(F)V
 
     .line 16
     .line 17
@@ -7329,7 +6866,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7337,7 +6874,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->Q(F)V
+    invoke-virtual {p0, p1}, Lgx;->Q(F)V
 
     .line 6
     .line 7
@@ -7350,7 +6887,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7358,7 +6895,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -7378,7 +6915,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->Q(F)V
+    invoke-virtual {p0, p1}, Lgx;->Q(F)V
 
     .line 16
     .line 17
@@ -7391,7 +6928,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7399,7 +6936,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->S(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->S(Landroid/content/res/ColorStateList;)V
 
     .line 6
     .line 7
@@ -7412,7 +6949,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7420,11 +6957,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lu61;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1}, Lt71;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     .line 8
     .line 9
@@ -7432,7 +6969,7 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {p0, p1}, Ldx;->S(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lgx;->S(Landroid/content/res/ColorStateList;)V
 
     .line 12
     .line 13
@@ -7473,16 +7010,16 @@
     .locals 1
 
     .line 13
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     if-eqz v0, :cond_0
 
     .line 14
-    invoke-virtual {v0, p1}, Ldx;->T(Z)V
+    invoke-virtual {v0, p1}, Lgx;->T(Z)V
 
     .line 15
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->tfhs()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
 
     return-void
 .end method
@@ -7499,7 +7036,7 @@
 
     .line 4
     .line 5
-    invoke-super {p0, p1, p2, p3, p4}, Lsh;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    invoke-super {p0, p1, p2, p3, p4}, Luh;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     .line 6
     .line 7
@@ -7512,7 +7049,7 @@
 
     .line 10
     .line 11
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -7525,7 +7062,7 @@
 
     .line 16
     .line 17
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -7545,7 +7082,7 @@
 
     .line 4
     .line 5
-    invoke-super {p0, p1, p2, p3, p4}, Lsh;->setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    invoke-super {p0, p1, p2, p3, p4}, Luh;->setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     .line 6
     .line 7
@@ -7558,7 +7095,7 @@
 
     .line 10
     .line 11
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -7571,7 +7108,7 @@
 
     .line 16
     .line 17
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -7604,7 +7141,7 @@
 
     .line 10
     .line 11
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -7617,7 +7154,7 @@
 
     .line 16
     .line 17
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -7641,7 +7178,7 @@
     :cond_0
     const-string p0, "Please set end drawable using R.attr#closeIcon."
 
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     return-void
 
@@ -7649,7 +7186,7 @@
     :cond_1
     const-string p0, "Please set start drawable using R.attr#chipIcon."
 
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -7679,7 +7216,7 @@
 
     .line 10
     .line 11
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -7692,7 +7229,7 @@
 
     .line 16
     .line 17
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -7716,7 +7253,7 @@
     :cond_0
     const-string p0, "Please set right drawable using R.attr#closeIcon."
 
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     return-void
 
@@ -7724,7 +7261,7 @@
     :cond_1
     const-string p0, "Please set left drawable using R.attr#chipIcon."
 
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -7738,7 +7275,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 5
     .line 6
@@ -7746,7 +7283,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0, p1}, Lpl1;->k(F)V
+    invoke-virtual {p0, p1}, Lom1;->k(F)V
 
     .line 9
     .line 10
@@ -7759,7 +7296,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7784,7 +7321,7 @@
     .line 11
     .line 12
     .line 13
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 14
     .line 15
@@ -7792,7 +7329,7 @@
 
     .line 16
     .line 17
-    iput-object p1, p0, Ldx;->J0:Landroid/text/TextUtils$TruncateAt;
+    iput-object p1, p0, Lgx;->J0:Landroid/text/TextUtils$TruncateAt;
 
     .line 18
     .line 19
@@ -7806,7 +7343,7 @@
 
     .line 21
     .line 22
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -7826,7 +7363,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->rqym(I)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->nvkl(I)V
 
     .line 6
     .line 7
@@ -7843,7 +7380,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 5
     .line 6
@@ -7851,11 +7388,11 @@
 
     .line 7
     .line 8
-    iget-object v0, v0, Ldx;->s0:Lm33;
+    iget-object v0, v0, Lgx;->s0:Ls43;
 
     .line 9
     .line 10
-    iget-object v0, v0, Lm33;->mpow:Lg33;
+    iget-object v0, v0, Ls43;->mpow:Lm43;
 
     .line 11
     .line 12
@@ -7875,12 +7412,12 @@
 
     .line 19
     .line 20
-    iput-object p1, v0, Lg33;->nvkl:Ljava/lang/String;
+    iput-object p1, v0, Lm43;->nvkl:Ljava/lang/String;
 
     .line 21
     .line 22
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->mpow()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->a()V
 
     .line 23
     .line 24
@@ -7923,11 +7460,11 @@
     return-void
 .end method
 
-.method public setHideMotionSpec(Lwp1;)V
+.method public setHideMotionSpec(Lxq1;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7935,7 +7472,7 @@
 
     .line 4
     .line 5
-    iput-object p1, p0, Ldx;->d0:Lwp1;
+    iput-object p1, p0, Lgx;->d0:Lxq1;
 
     .line 6
     .line 7
@@ -7947,7 +7484,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7955,11 +7492,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lwp1;->xwzp(Landroid/content/Context;I)Lwp1;
+    invoke-static {v0, p1}, Lxq1;->xwzp(Landroid/content/Context;I)Lxq1;
 
     .line 8
     .line 9
@@ -7967,7 +7504,7 @@
     move-result-object p1
 
     .line 11
-    iput-object p1, p0, Ldx;->d0:Lwp1;
+    iput-object p1, p0, Lgx;->d0:Lxq1;
 
     .line 12
     .line 13
@@ -7979,7 +7516,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -7987,7 +7524,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->U(F)V
+    invoke-virtual {p0, p1}, Lgx;->U(F)V
 
     .line 6
     .line 7
@@ -8000,7 +7537,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8008,7 +7545,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -8028,7 +7565,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->U(F)V
+    invoke-virtual {p0, p1}, Lgx;->U(F)V
 
     .line 16
     .line 17
@@ -8041,7 +7578,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8049,7 +7586,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Ldx;->V(F)V
+    invoke-virtual {p0, p1}, Lgx;->V(F)V
 
     .line 6
     .line 7
@@ -8062,7 +7599,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8070,7 +7607,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -8090,7 +7627,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {p0, p1}, Ldx;->V(F)V
+    invoke-virtual {p0, p1}, Lgx;->V(F)V
 
     .line 16
     .line 17
@@ -8099,12 +7636,12 @@
     return-void
 .end method
 
-.method public setInternalOnCheckedChangeListener(Lil1;)V
+.method public setInternalOnCheckedChangeListener(Lhm1;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lil1;",
+            "Lhm1;",
             ")V"
         }
     .end annotation
@@ -8117,7 +7654,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8161,7 +7698,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -8193,7 +7730,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -8210,7 +7747,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 5
     .line 6
@@ -8218,7 +7755,7 @@
 
     .line 7
     .line 8
-    iput p1, p0, Ldx;->L0:I
+    iput p1, p0, Lgx;->L0:I
 
     .line 9
     .line 10
@@ -8250,7 +7787,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -8277,7 +7814,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->tfhs()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
 
     .line 4
     .line 5
@@ -8289,7 +7826,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8297,13 +7834,13 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Ldx;->W(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, p1}, Lgx;->W(Landroid/content/res/ColorStateList;)V
 
     .line 6
     .line 7
     .line 8
     :cond_0
-    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 9
     .line 10
@@ -8312,7 +7849,7 @@
     .line 11
     .line 12
     .line 13
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
 
     .line 14
     .line 15
@@ -8324,7 +7861,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8332,11 +7869,11 @@
 
     .line 4
     .line 5
-    iget-object v1, v0, Ldx;->m0:Landroid/content/Context;
+    iget-object v1, v0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v1, p1}, Lu61;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v1, p1}, Lt71;->d(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     .line 8
     .line 9
@@ -8344,12 +7881,12 @@
     move-result-object p1
 
     .line 11
-    invoke-virtual {v0, p1}, Ldx;->W(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, p1}, Lgx;->W(Landroid/content/res/ColorStateList;)V
 
     .line 12
     .line 13
     .line 14
-    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 15
     .line 16
@@ -8358,7 +7895,7 @@
     .line 17
     .line 18
     .line 19
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->bgdu()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->cjea()V
 
     .line 20
     .line 21
@@ -8367,15 +7904,15 @@
     return-void
 .end method
 
-.method public setShapeAppearanceModel(Lns2;)V
+.method public setShapeAppearanceModel(Ltt2;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lpl1;->setShapeAppearanceModel(Lns2;)V
+    invoke-virtual {p0, p1}, Lom1;->setShapeAppearanceModel(Ltt2;)V
 
     .line 4
     .line 5
@@ -8383,11 +7920,11 @@
     return-void
 .end method
 
-.method public setShowMotionSpec(Lwp1;)V
+.method public setShowMotionSpec(Lxq1;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8395,7 +7932,7 @@
 
     .line 4
     .line 5
-    iput-object p1, p0, Ldx;->c0:Lwp1;
+    iput-object p1, p0, Lgx;->c0:Lxq1;
 
     .line 6
     .line 7
@@ -8407,7 +7944,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8415,11 +7952,11 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
-    invoke-static {v0, p1}, Lwp1;->xwzp(Landroid/content/Context;I)Lwp1;
+    invoke-static {v0, p1}, Lxq1;->xwzp(Landroid/content/Context;I)Lxq1;
 
     .line 8
     .line 9
@@ -8427,7 +7964,7 @@
     move-result-object p1
 
     .line 11
-    iput-object p1, p0, Ldx;->c0:Lwp1;
+    iput-object p1, p0, Lgx;->c0:Lxq1;
 
     .line 12
     .line 13
@@ -8456,7 +7993,7 @@
 
     .line 8
     .line 9
-    invoke-static {p0}, Ls30;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -8468,7 +8005,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8489,7 +8026,7 @@
     .line 9
     .line 10
     :cond_1
-    iget-boolean v0, v0, Ldx;->K0:Z
+    iget-boolean v0, v0, Lgx;->K0:Z
 
     .line 11
     .line 12
@@ -8513,7 +8050,7 @@
     .line 18
     .line 19
     .line 20
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 21
     .line 22
@@ -8521,7 +8058,7 @@
 
     .line 23
     .line 24
-    iget-object p2, p0, Ldx;->M:Ljava/lang/CharSequence;
+    iget-object p2, p0, Lgx;->M:Ljava/lang/CharSequence;
 
     .line 25
     .line 26
@@ -8537,27 +8074,27 @@
 
     .line 31
     .line 32
-    iput-object p1, p0, Ldx;->M:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lgx;->M:Ljava/lang/CharSequence;
 
     .line 33
     .line 34
-    iget-object p1, p0, Ldx;->s0:Lm33;
+    iget-object p1, p0, Lgx;->s0:Ls43;
 
     .line 35
     .line 36
     const/4 p2, 0x1
 
     .line 37
-    iput-boolean p2, p1, Lm33;->bgdu:Z
+    iput-boolean p2, p1, Ls43;->bgdu:Z
 
     .line 38
     .line 39
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 40
     .line 41
     .line 42
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 43
     .line 44
@@ -8574,25 +8111,25 @@
     invoke-super {p0, p1}, Landroid/widget/TextView;->setTextAppearance(I)V
 
     .line 28
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     if-eqz v0, :cond_0
 
     .line 29
-    new-instance v1, Lg33;
+    new-instance v1, Lm43;
 
-    iget-object v2, v0, Ldx;->m0:Landroid/content/Context;
+    iget-object v2, v0, Lgx;->m0:Landroid/content/Context;
 
-    invoke-direct {v1, v2, p1}, Lg33;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v1, v2, p1}, Lm43;-><init>(Landroid/content/Context;I)V
 
     .line 30
-    iget-object p1, v0, Ldx;->s0:Lm33;
+    iget-object p1, v0, Lgx;->s0:Ls43;
 
-    invoke-virtual {p1, v1, v2}, Lm33;->rqym(Lg33;Landroid/content/Context;)V
+    invoke-virtual {p1, v1, v2}, Ls43;->rqym(Lm43;Landroid/content/Context;)V
 
     .line 31
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->mpow()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->a()V
 
     return-void
 .end method
@@ -8606,7 +8143,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 5
     .line 6
@@ -8614,30 +8151,30 @@
 
     .line 7
     .line 8
-    new-instance v0, Lg33;
+    new-instance v0, Lm43;
 
     .line 9
     .line 10
-    iget-object v1, p1, Ldx;->m0:Landroid/content/Context;
+    iget-object v1, p1, Lgx;->m0:Landroid/content/Context;
 
     .line 11
     .line 12
-    invoke-direct {v0, v1, p2}, Lg33;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, v1, p2}, Lm43;-><init>(Landroid/content/Context;I)V
 
     .line 13
     .line 14
     .line 15
-    iget-object p1, p1, Ldx;->s0:Lm33;
+    iget-object p1, p1, Lgx;->s0:Ls43;
 
     .line 16
     .line 17
-    invoke-virtual {p1, v0, v1}, Lm33;->rqym(Lg33;Landroid/content/Context;)V
+    invoke-virtual {p1, v0, v1}, Ls43;->rqym(Lm43;Landroid/content/Context;)V
 
     .line 18
     .line 19
     .line 20
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->mpow()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->a()V
 
     .line 21
     .line 22
@@ -8645,24 +8182,24 @@
     return-void
 .end method
 
-.method public setTextAppearance(Lg33;)V
+.method public setTextAppearance(Lm43;)V
     .locals 2
 
     .line 24
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     if-eqz v0, :cond_0
 
     .line 25
-    iget-object v1, v0, Ldx;->s0:Lm33;
+    iget-object v1, v0, Lgx;->s0:Ls43;
 
-    iget-object v0, v0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, v0, Lgx;->m0:Landroid/content/Context;
 
-    invoke-virtual {v1, p1, v0}, Lm33;->rqym(Lg33;Landroid/content/Context;)V
+    invoke-virtual {v1, p1, v0}, Ls43;->rqym(Lm43;Landroid/content/Context;)V
 
     .line 26
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->mpow()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->a()V
 
     return-void
 .end method
@@ -8691,7 +8228,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8699,7 +8236,7 @@
 
     .line 4
     .line 5
-    iget v0, p0, Ldx;->i0:F
+    iget v0, p0, Lgx;->i0:F
 
     .line 6
     .line 7
@@ -8711,16 +8248,16 @@
 
     .line 10
     .line 11
-    iput p1, p0, Ldx;->i0:F
+    iput p1, p0, Lgx;->i0:F
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 14
     .line 15
     .line 16
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 17
     .line 18
@@ -8733,7 +8270,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8741,7 +8278,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -8761,7 +8298,7 @@
     move-result p1
 
     .line 15
-    iget v0, p0, Ldx;->i0:F
+    iget v0, p0, Lgx;->i0:F
 
     .line 16
     .line 17
@@ -8773,16 +8310,16 @@
 
     .line 20
     .line 21
-    iput p1, p0, Ldx;->i0:F
+    iput p1, p0, Lgx;->i0:F
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 27
     .line 28
@@ -8800,7 +8337,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 5
     .line 6
@@ -8832,11 +8369,11 @@
     move-result p1
 
     .line 20
-    iget-object p2, v0, Ldx;->s0:Lm33;
+    iget-object p2, v0, Lgx;->s0:Ls43;
 
     .line 21
     .line 22
-    iget-object v1, p2, Lm33;->mpow:Lg33;
+    iget-object v1, p2, Ls43;->mpow:Lm43;
 
     .line 23
     .line 24
@@ -8844,11 +8381,11 @@
 
     .line 25
     .line 26
-    iput p1, v1, Lg33;->e:F
+    iput p1, v1, Lm43;->e:F
 
     .line 27
     .line 28
-    iget-object p2, p2, Lm33;->xwzp:Landroid/text/TextPaint;
+    iget-object p2, p2, Ls43;->xwzp:Landroid/text/TextPaint;
 
     .line 29
     .line 30
@@ -8857,13 +8394,13 @@
     .line 31
     .line 32
     .line 33
-    invoke-virtual {v0}, Ldx;->xwzp()V
+    invoke-virtual {v0}, Lgx;->xwzp()V
 
     .line 34
     .line 35
     .line 36
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->mpow()V
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->a()V
 
     .line 37
     .line 38
@@ -8875,7 +8412,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8883,7 +8420,7 @@
 
     .line 4
     .line 5
-    iget v0, p0, Ldx;->h0:F
+    iget v0, p0, Lgx;->h0:F
 
     .line 6
     .line 7
@@ -8895,16 +8432,16 @@
 
     .line 10
     .line 11
-    iput p1, p0, Ldx;->h0:F
+    iput p1, p0, Lgx;->h0:F
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 14
     .line 15
     .line 16
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 17
     .line 18
@@ -8917,7 +8454,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
@@ -8925,7 +8462,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldx;->m0:Landroid/content/Context;
+    iget-object v0, p0, Lgx;->m0:Landroid/content/Context;
 
     .line 6
     .line 7
@@ -8945,7 +8482,7 @@
     move-result p1
 
     .line 15
-    iget v0, p0, Ldx;->h0:F
+    iget v0, p0, Lgx;->h0:F
 
     .line 16
     .line 17
@@ -8957,16 +8494,16 @@
 
     .line 20
     .line 21
-    iput p1, p0, Ldx;->h0:F
+    iput p1, p0, Lgx;->h0:F
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Lpl1;->invalidateSelf()V
+    invoke-virtual {p0}, Lom1;->invalidateSelf()V
 
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0}, Ldx;->A()V
+    invoke-virtual {p0}, Lgx;->A()V
 
     .line 27
     .line 28
@@ -8975,80 +8512,47 @@
     return-void
 .end method
 
-.method public final tfhs()V
-    .locals 1
+.method public final tfhs()Z
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->nvkl()Z
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->c:Lgx;
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    if-eqz p0, :cond_1
 
+    .line 4
     .line 5
-    if-eqz v0, :cond_0
+    iget-object p0, p0, Lgx;->T:Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->c:Ldx;
+    if-eqz p0, :cond_0
 
     .line 8
     .line 9
-    if-eqz v0, :cond_0
+    goto :goto_0
 
     .line 10
+    :cond_0
+    const/4 p0, 0x0
+
     .line 11
-    iget-boolean v0, v0, Ldx;->S:Z
+    :goto_0
+    if-eqz p0, :cond_1
 
     .line 12
     .line 13
-    if-eqz v0, :cond_0
+    const/4 p0, 0x1
 
     .line 14
+    return p0
+
     .line 15
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->f:Landroid/view/View$OnClickListener;
+    :cond_1
+    const/4 p0, 0x0
 
     .line 16
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->p:Lbx;
-
-    .line 20
-    .line 21
-    invoke-static {p0, v0}, Lxe3;->g(Landroid/view/View;Lj0;)V
-
-    .line 22
-    .line 23
-    .line 24
-    const/4 v0, 0x1
-
-    .line 25
-    iput-boolean v0, p0, Lcom/google/android/material/chip/Chip;->q:Z
-
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 29
-    invoke-static {p0, v0}, Lxe3;->g(Landroid/view/View;Lj0;)V
-
-    .line 30
-    .line 31
-    .line 32
-    const/4 v0, 0x0
-
-    .line 33
-    iput-boolean v0, p0, Lcom/google/android/material/chip/Chip;->q:Z
-
-    .line 34
-    .line 35
-    return-void
+    return p0
 .end method

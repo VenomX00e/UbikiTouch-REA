@@ -1,212 +1,150 @@
-.class public final La60;
-.super Landroid/database/ContentObserver;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract La60;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
-
-.field public final synthetic xwzp:I
+.field public final xwzp:Ljava/util/LinkedHashMap;
 
 
 # direct methods
-.method public constructor <init>(Lc03;)V
+.method public constructor <init>()V
     .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput v0, p0, La60;->xwzp:I
-
     .line 3
     .line 4
-    iput-object p1, p0, La60;->rqym:Ljava/lang/Object;
+    new-instance v0, Ljava/util/LinkedHashMap;
 
     .line 5
     .line 6
-    new-instance p1, Landroid/os/Handler;
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
     .line 7
     .line 8
-    invoke-direct {p1}, Landroid/os/Handler;-><init>()V
-
     .line 9
+    iput-object v0, p0, La60;->xwzp:Ljava/util/LinkedHashMap;
+
     .line 10
     .line 11
-    invoke-direct {p0, p1}, Landroid/database/ContentObserver;-><init>(Landroid/os/Handler;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public constructor <init>(Lot;Landroid/os/Handler;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, La60;->xwzp:I
-
-    iput-object p1, p0, La60;->rqym:Ljava/lang/Object;
-
-    .line 15
-    invoke-direct {p0, p2}, Landroid/database/ContentObserver;-><init>(Landroid/os/Handler;)V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public deliverSelfNotifications()Z
+.method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
     .line 1
-    iget v0, p0, La60;->xwzp:I
+    instance-of v0, p1, La60;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    .line 6
-    invoke-super {p0}, Landroid/database/ContentObserver;->deliverSelfNotifications()Z
+    check-cast p1, La60;
 
+    .line 6
     .line 7
+    iget-object p1, p1, La60;->xwzp:Ljava/util/LinkedHashMap;
+
     .line 8
     .line 9
-    move-result p0
+    iget-object p0, p0, La60;->xwzp:Ljava/util/LinkedHashMap;
 
     .line 10
-    return p0
-
     .line 11
-    :pswitch_0
-    const/4 p0, 0x1
+    invoke-static {p0, p1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 12
-    return p0
-
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public onChange(Z)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, La60;->xwzp:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/database/ContentObserver;->onChange(Z)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p0, p0, La60;->rqym:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast p0, Lc03;
-
     .line 13
     .line 14
-    iget-boolean p1, p0, Lc60;->mpow:Z
+    move-result p0
 
     .line 15
-    .line 16
-    if-eqz p1, :cond_0
+    if-eqz p0, :cond_0
 
+    .line 16
+    .line 17
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+
+    .line 19
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, La60;->xwzp:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "CreationExtras(extras="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p0, p0, La60;->xwzp:Ljava/util/LinkedHashMap;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const/16 p0, 0x29
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 16
     .line 17
     .line 18
-    iget-object p1, p0, Lc60;->a:Landroid/database/Cursor;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 19
     .line 20
-    if-eqz p1, :cond_0
-
     .line 21
+    move-result-object p0
+
     .line 22
-    invoke-interface {p1}, Landroid/database/Cursor;->isClosed()Z
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p1
-
-    .line 26
-    if-nez p1, :cond_0
-
-    .line 27
-    .line 28
-    iget-object p1, p0, Lc60;->a:Landroid/database/Cursor;
-
-    .line 29
-    .line 30
-    invoke-interface {p1}, Landroid/database/Cursor;->requery()Z
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p1
-
-    .line 34
-    iput-boolean p1, p0, Lc60;->cjea:Z
-
-    .line 35
-    .line 36
-    :cond_0
-    return-void
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public onChange(ZLandroid/net/Uri;)V
-    .locals 1
-
-    iget v0, p0, La60;->xwzp:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-super {p0, p1, p2}, Landroid/database/ContentObserver;->onChange(ZLandroid/net/Uri;)V
-
-    return-void
-
-    .line 37
-    :pswitch_0
-    iget-object p0, p0, La60;->rqym:Ljava/lang/Object;
-
-    check-cast p0, Lot;
-
-    sget-object p1, Ltb3;->xwzp:Ltb3;
-
-    invoke-interface {p0, p1}, Lpp2;->h(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

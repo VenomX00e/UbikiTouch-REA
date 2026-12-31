@@ -1,242 +1,343 @@
 .class public final synthetic Lkn1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lye1;
+.implements Ljava/util/function/Function;
 
 
 # instance fields
-.field public final synthetic a:Lho1;
+.field public final synthetic bgdu:Ljava/lang/Object;
 
-.field public final synthetic cjea:Lnn1;
+.field public final synthetic cjea:Ljava/lang/Object;
 
-.field public final synthetic mpow:Lue1;
+.field public final synthetic mpow:Ljava/lang/Object;
+
+.field public final synthetic nvkl:I
+
+.field public final synthetic rqym:Ljava/lang/Object;
+
+.field public final synthetic tfhs:I
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lnn1;Lue1;Lho1;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;IILjava/lang/Object;Ljava/lang/Object;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p7, p0, Lkn1;->xwzp:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lkn1;->mpow:Ljava/lang/Object;
+
     .line 4
-    iput-object p1, p0, Lkn1;->cjea:Lnn1;
-
     .line 5
+    iput-object p2, p0, Lkn1;->rqym:Ljava/lang/Object;
+
     .line 6
-    iput-object p2, p0, Lkn1;->mpow:Lue1;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lkn1;->a:Lho1;
+    iput p3, p0, Lkn1;->nvkl:I
 
+    .line 8
     .line 9
+    iput p4, p0, Lkn1;->tfhs:I
+
     .line 10
+    .line 11
+    iput-object p5, p0, Lkn1;->bgdu:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    iput-object p6, p0, Lkn1;->cjea:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final cjea(Lbf1;Lte1;)V
-    .locals 8
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    iget-object p1, p0, Lkn1;->cjea:Lnn1;
+    iget v0, p0, Lkn1;->xwzp:I
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v1, p0, Lkn1;->cjea:Ljava/lang/Object;
 
     .line 4
     .line 5
+    iget-object v2, p0, Lkn1;->bgdu:Ljava/lang/Object;
+
     .line 6
-    iget-object v0, p1, Lnn1;->xwzp:Ljava/lang/Runnable;
-
     .line 7
+    iget-object v3, p0, Lkn1;->rqym:Ljava/lang/Object;
+
     .line 8
-    iget-object v1, p1, Lnn1;->rqym:Ljava/util/concurrent/CopyOnWriteArrayList;
-
     .line 9
+    iget-object v4, p0, Lkn1;->mpow:Ljava/lang/Object;
+
     .line 10
-    sget-object v2, Lte1;->Companion:Lre1;
-
     .line 11
-    .line 12
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    packed-switch v0, :pswitch_data_0
 
+    .line 12
     .line 13
     .line 14
+    check-cast v4, Lba3;
+
     .line 15
-    iget-object v2, p0, Lkn1;->mpow:Lue1;
-
     .line 16
-    .line 17
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    check-cast v3, Ljava/lang/String;
 
+    .line 17
     .line 18
+    check-cast v2, Ljava/lang/String;
+
     .line 19
     .line 20
-    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+    check-cast v1, Lpo1;
 
     .line 21
     .line 22
-    .line 23
-    move-result v3
+    check-cast p1, Leu/toneiv/ubktouch/action/model/MenuAction;
 
+    .line 23
     .line 24
-    const/4 v4, 0x0
+    invoke-interface {p1, v3}, Leu/toneiv/ubktouch/action/model/MenuAction;->setPackage(Ljava/lang/String;)V
 
     .line 25
-    const/4 v5, 0x4
-
     .line 26
-    const/4 v6, 0x3
-
     .line 27
-    const/4 v7, 0x2
+    iget-object v0, v4, Lca3;->rqym:Landroid/content/Context;
 
     .line 28
-    if-eq v3, v7, :cond_2
-
     .line 29
+    iget-object v3, v4, Lca3;->a:Leu/toneiv/ubktouch/model/preferences/AllPref;
+
     .line 30
-    if-eq v3, v6, :cond_1
-
     .line 31
+    iget v5, p0, Lkn1;->nvkl:I
+
     .line 32
-    if-eq v3, v5, :cond_0
-
     .line 33
-    .line 34
-    move-object v3, v4
+    iget p0, p0, Lkn1;->tfhs:I
 
+    .line 34
     .line 35
-    goto :goto_0
+    invoke-interface {p1, v0, v5, p0, v3}, Leu/toneiv/ubktouch/action/model/MenuAction;->getPieItemCompletable(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;)Ljava/util/concurrent/CompletableFuture;
 
     .line 36
-    :cond_0
-    sget-object v3, Lte1;->ON_RESUME:Lte1;
-
     .line 37
     .line 38
-    goto :goto_0
+    move-result-object p0
 
     .line 39
-    :cond_1
-    sget-object v3, Lte1;->ON_START:Lte1;
+    new-instance p1, Lt60;
 
     .line 40
     .line 41
-    goto :goto_0
+    invoke-direct {p1, v4, v2, v1, v5}, Lt60;-><init>(Lba3;Ljava/lang/String;Lpo1;I)V
 
     .line 42
-    :cond_2
-    sget-object v3, Lte1;->ON_CREATE:Lte1;
-
     .line 43
     .line 44
-    :goto_0
-    iget-object p0, p0, Lkn1;->a:Lho1;
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/CompletableFuture;->thenAccept(Ljava/util/function/Consumer;)Ljava/util/concurrent/CompletableFuture;
 
     .line 45
     .line 46
-    if-ne p2, v3, :cond_3
-
     .line 47
+    move-result-object p0
+
     .line 48
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
+    return-object p0
 
     .line 49
-    .line 50
-    .line 51
-    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+    :pswitch_0
+    move-object v0, v4
 
+    .line 50
+    check-cast v0, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
+
+    .line 51
     .line 52
+    check-cast v3, Landroid/content/Context;
+
     .line 53
     .line 54
-    return-void
+    move-object v4, v2
 
     .line 55
-    :cond_3
-    sget-object v3, Lte1;->ON_DESTROY:Lte1;
+    check-cast v4, Leu/toneiv/ubktouch/model/preferences/AllPref;
 
     .line 56
     .line 57
-    if-ne p2, v3, :cond_4
+    move-object v5, v1
 
     .line 58
+    check-cast v5, Landroid/graphics/drawable/Drawable;
+
     .line 59
-    invoke-virtual {p1, p0}, Lnn1;->rqym(Lho1;)V
-
     .line 60
-    .line 61
-    .line 62
-    return-void
+    move-object v6, p1
 
+    .line 61
+    check-cast v6, Landroid/graphics/drawable/Drawable;
+
+    .line 62
     .line 63
-    :cond_4
-    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+    iget v2, p0, Lkn1;->nvkl:I
 
     .line 64
     .line 65
+    move-object v1, v3
+
     .line 66
-    move-result p1
+    iget v3, p0, Lkn1;->tfhs:I
 
     .line 67
-    if-eq p1, v7, :cond_7
-
     .line 68
-    .line 69
-    if-eq p1, v6, :cond_6
+    invoke-static/range {v0 .. v6}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->tfhs(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lpo1;
 
+    .line 69
     .line 70
     .line 71
-    if-eq p1, v5, :cond_5
+    move-result-object p0
 
     .line 72
+    return-object p0
+
     .line 73
-    goto :goto_1
+    :pswitch_1
+    move-object v0, v4
 
     .line 74
-    :cond_5
-    sget-object v4, Lte1;->ON_PAUSE:Lte1;
+    check-cast v0, Leu/toneiv/ubktouch/action/model/MenuActionCommand;
 
     .line 75
     .line 76
-    goto :goto_1
+    check-cast v3, Landroid/content/Context;
 
     .line 77
-    :cond_6
-    sget-object v4, Lte1;->ON_STOP:Lte1;
-
     .line 78
+    move-object v4, v2
+
     .line 79
-    goto :goto_1
+    check-cast v4, Leu/toneiv/ubktouch/model/preferences/AllPref;
 
     .line 80
-    :cond_7
-    move-object v4, v3
-
     .line 81
-    :goto_1
-    if-ne p2, v4, :cond_8
+    move-object v5, v1
 
     .line 82
+    check-cast v5, Landroid/graphics/drawable/Drawable;
+
     .line 83
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
-
     .line 84
-    .line 85
-    .line 86
-    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+    move-object v6, p1
 
+    .line 85
+    check-cast v6, Landroid/graphics/drawable/Drawable;
+
+    .line 86
     .line 87
+    iget v2, p0, Lkn1;->nvkl:I
+
     .line 88
     .line 89
-    :cond_8
-    return-void
+    move-object v1, v3
+
+    .line 90
+    iget v3, p0, Lkn1;->tfhs:I
+
+    .line 91
+    .line 92
+    invoke-static/range {v0 .. v6}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->nvkl(Leu/toneiv/ubktouch/action/model/MenuActionCommand;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lpo1;
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-object p0
+
+    .line 96
+    return-object p0
+
+    .line 97
+    :pswitch_2
+    move-object v0, v4
+
+    .line 98
+    check-cast v0, Leu/toneiv/ubktouch/action/model/MenuActionApp;
+
+    .line 99
+    .line 100
+    check-cast v3, Landroid/content/Context;
+
+    .line 101
+    .line 102
+    move-object v4, v2
+
+    .line 103
+    check-cast v4, Leu/toneiv/ubktouch/model/preferences/AllPref;
+
+    .line 104
+    .line 105
+    move-object v5, v1
+
+    .line 106
+    check-cast v5, Landroid/graphics/drawable/Drawable;
+
+    .line 107
+    .line 108
+    move-object v6, p1
+
+    .line 109
+    check-cast v6, Landroid/graphics/drawable/Drawable;
+
+    .line 110
+    .line 111
+    iget v2, p0, Lkn1;->nvkl:I
+
+    .line 112
+    .line 113
+    iget p0, p0, Lkn1;->tfhs:I
+
+    .line 114
+    .line 115
+    move-object v1, v3
+
+    .line 116
+    move v3, p0
+
+    .line 117
+    invoke-static/range {v0 .. v6}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->rqym(Leu/toneiv/ubktouch/action/model/MenuActionApp;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lpo1;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object p0
+
+    .line 121
+    return-object p0
+
+    .line 122
+    nop
+
+    .line 123
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

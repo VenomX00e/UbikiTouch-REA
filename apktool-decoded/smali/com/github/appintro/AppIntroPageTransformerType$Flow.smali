@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/AppIntroPageTransformerType$Flow;
 .super Lcom/github/appintro/AppIntroPageTransformerType;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -46,7 +46,7 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-direct {p0, v0}, Lcom/github/appintro/AppIntroPageTransformerType;-><init>(Le80;)V
+    invoke-direct {p0, v0}, Lcom/github/appintro/AppIntroPageTransformerType;-><init>(Ll80;)V
 
     .line 3
     .line 4

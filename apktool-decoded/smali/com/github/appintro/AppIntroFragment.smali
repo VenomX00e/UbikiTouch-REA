@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/AppIntroFragment;
 .super Lcom/github/appintro/AppIntroBaseFragment;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -27,7 +27,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/github/appintro/AppIntroFragment$Companion;-><init>(Le80;)V
+    invoke-direct {v0, v1}, Lcom/github/appintro/AppIntroFragment$Companion;-><init>(Ll80;)V
 
     .line 5
     .line 6
@@ -284,7 +284,7 @@
 
 .method public static final newInstance()Lcom/github/appintro/AppIntroFragment;
     .locals 1
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 29
@@ -299,7 +299,7 @@
 
 .method public static final newInstance(Lcom/github/appintro/model/SliderPage;)Lcom/github/appintro/AppIntroFragment;
     .locals 1
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 20
@@ -314,7 +314,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;)Lcom/github/appintro/AppIntroFragment;
     .locals 1
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 21
@@ -329,7 +329,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Lcom/github/appintro/AppIntroFragment;
     .locals 1
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 22
@@ -344,7 +344,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;I)Lcom/github/appintro/AppIntroFragment;
     .locals 1
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 23
@@ -359,7 +359,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;II)Lcom/github/appintro/AppIntroFragment;
     .locals 1
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 24
@@ -374,7 +374,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;III)Lcom/github/appintro/AppIntroFragment;
     .locals 6
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 25
@@ -399,7 +399,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIII)Lcom/github/appintro/AppIntroFragment;
     .locals 7
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 26
@@ -426,7 +426,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIII)Lcom/github/appintro/AppIntroFragment;
     .locals 8
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 27
@@ -455,7 +455,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIII)Lcom/github/appintro/AppIntroFragment;
     .locals 9
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 28
@@ -486,7 +486,7 @@
 
 .method public static final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIII)Lcom/github/appintro/AppIntroFragment;
     .locals 10
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1

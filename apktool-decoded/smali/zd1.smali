@@ -1,76 +1,118 @@
-.class public final Lzd1;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lzd1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lqy0;
 
 
 # instance fields
-.field public a:Lzr1;
+.field public final synthetic a:Lae1;
 
-.field public b:Lv03;
+.field public final synthetic b:Lh10;
 
-.field public synthetic c:Ljava/lang/Object;
+.field public final synthetic c:I
 
-.field public final synthetic d:Lae1;
+.field public final synthetic cjea:Ljava/lang/Object;
 
-.field public e:I
+.field public final synthetic mpow:I
 
 
 # direct methods
-.method public constructor <init>(Lae1;Lr40;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;ILae1;Lh10;I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lzd1;->d:Lae1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lr40;-><init>(Lq40;)V
-
     .line 4
+    iput-object p1, p0, Lzd1;->cjea:Ljava/lang/Object;
+
     .line 5
     .line 6
+    iput p2, p0, Lzd1;->mpow:I
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lzd1;->a:Lae1;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lzd1;->b:Lh10;
+
+    .line 11
+    .line 12
+    iput p5, p0, Lzd1;->c:I
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    iput-object p1, p0, Lzd1;->c:Ljava/lang/Object;
+    move-object v4, p1
 
     .line 2
+    check-cast v4, Liz0;
+
     .line 3
-    iget p1, p0, Lzd1;->e:I
-
     .line 4
+    check-cast p2, Ljava/lang/Integer;
+
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lzd1;->e:I
-
     .line 9
+    iget p1, p0, Lzd1;->c:I
+
     .line 10
-    iget-object p1, p0, Lzd1;->d:Lae1;
-
     .line 11
-    .line 12
-    const/4 v0, 0x0
+    or-int/lit8 p1, p1, 0x1
 
+    .line 12
     .line 13
-    invoke-virtual {p1, v0, v0, p0}, Lae1;->tfhs(Lzr1;Lux0;Lr40;)Ljava/lang/Object;
+    invoke-static {p1}, Lt71;->B(I)I
 
     .line 14
     .line 15
     .line 16
-    move-result-object p0
+    move-result v5
 
     .line 17
+    iget-object v0, p0, Lzd1;->cjea:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    iget v1, p0, Lzd1;->mpow:I
+
+    .line 20
+    .line 21
+    iget-object v2, p0, Lzd1;->a:Lae1;
+
+    .line 22
+    .line 23
+    iget-object v3, p0, Lzd1;->b:Lh10;
+
+    .line 24
+    .line 25
+    invoke-static/range {v0 .. v5}, Llm3;->mpow(Ljava/lang/Object;ILae1;Lh10;Liz0;I)V
+
+    .line 26
+    .line 27
+    .line 28
+    sget-object p0, Lwc3;->xwzp:Lwc3;
+
+    .line 29
+    .line 30
     return-object p0
 .end method

@@ -1,89 +1,43 @@
-.class public Lma3;
-.super Lj93;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+.class public abstract Lma3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final nvkl(Lz91;Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    check-cast p2, Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 2
-    .line 3
-    invoke-virtual {p2}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    int-to-long v0, p0
-
-    .line 8
-    invoke-virtual {p1, v0, v1}, Lz91;->g(J)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
+.method public abstract nvkl(Lxa1;Ljava/lang/Object;)V
 .end method
 
-.method public final rqym(Lx91;)Ljava/lang/Object;
-    .locals 0
+.method public abstract rqym(Lva1;)Ljava/lang/Object;
+.end method
+
+.method public final xwzp()Lla3;
+    .locals 1
 
     .line 1
-    :try_start_0
-    new-instance p0, Ljava/util/concurrent/atomic/AtomicInteger;
+    instance-of v0, p0, Lla3;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Lx91;->g()I
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    .line 6
-    move-result p1
+    new-instance v0, Lla3;
 
+    .line 6
     .line 7
-    invoke-direct {p0, p1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-    :try_end_0
-    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-direct {v0, p0}, Lla3;-><init>(Lma3;)V
 
     .line 8
     .line 9
     .line 10
-    return-object p0
+    return-object v0
 
     .line 11
-    :catch_0
-    move-exception p0
+    :cond_0
+    check-cast p0, Lla3;
 
     .line 12
-    new-instance p1, Lt91;
-
     .line 13
-    .line 14
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    .line 15
-    .line 16
-    .line 17
-    throw p1
+    return-object p0
 .end method

@@ -1,22 +1,89 @@
 .class public final Ltt1;
-.super Lxf2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lzt1;
 
 
 # instance fields
-.field public final synthetic d:Lwt1;
+.field public a:Z
+
+.field public cjea:Z
+
+.field public mpow:Z
 
 
-# direct methods
-.method public constructor <init>(Lwt1;Lcom/google/android/material/internal/NavigationMenuView;)V
+# virtual methods
+.method public getItemData()Lro1;
     .locals 0
 
     .line 1
-    iput-object p1, p0, Ltt1;->d:Lwt1;
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final nvkl(Lro1;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Ltt1;->xwzp()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lxf2;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    .line 4
+    return-void
+.end method
+
+.method public final onLayout(ZIIII)V
+    .locals 0
+
+    .line 1
+    invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final onMeasure(II)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public setCheckable(Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public setChecked(Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public setDividersEnabled(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Ltt1;->a:Z
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ltt1;->xwzp()V
 
     .line 4
     .line 5
@@ -24,112 +91,104 @@
     return-void
 .end method
 
-
-# virtual methods
-.method public final tfhs(Landroid/view/View;Le1;)V
-    .locals 4
+.method public setEnabled(Z)V
+    .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2}, Lxf2;->tfhs(Landroid/view/View;Le1;)V
+    return-void
+.end method
+
+.method public setExpanded(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Ltt1;->cjea:Z
 
     .line 2
     .line 3
-    .line 4
-    iget-object p0, p0, Ltt1;->d:Lwt1;
+    invoke-virtual {p0}, Ltt1;->xwzp()V
 
+    .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lwt1;->c:Lot1;
+    return-void
+.end method
 
+.method public setIcon(Landroid/graphics/drawable/Drawable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public setOnlyShowWhenExpanded(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Ltt1;->mpow:Z
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ltt1;->xwzp()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public setTitle(Ljava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final xwzp()V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Ltt1;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-boolean v0, p0, Ltt1;->cjea:Z
+
+    .line 6
     .line 7
+    if-nez v0, :cond_0
+
     .line 8
-    iget-object p0, p0, Lot1;->b:Lwt1;
-
     .line 9
-    .line 10
-    const/4 p1, 0x0
+    iget-boolean v0, p0, Ltt1;->mpow:Z
 
+    .line 10
     .line 11
-    move v0, p1
+    if-nez v0, :cond_1
 
     .line 12
-    move v1, v0
-
     .line 13
-    :goto_0
-    iget-object v2, p0, Lwt1;->c:Lot1;
+    :cond_0
+    const/4 v0, 0x0
 
     .line 14
+    goto :goto_0
+
     .line 15
-    iget-object v2, v2, Lot1;->cjea:Ljava/util/ArrayList;
+    :cond_1
+    const/16 v0, 0x8
 
     .line 16
     .line 17
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    :goto_0
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
     .line 18
     .line 19
     .line 20
-    move-result v2
-
-    .line 21
-    const/4 v3, 0x1
-
-    .line 22
-    if-ge v0, v2, :cond_2
-
-    .line 23
-    .line 24
-    iget-object v2, p0, Lwt1;->c:Lot1;
-
-    .line 25
-    .line 26
-    invoke-virtual {v2, v0}, Lot1;->getItemViewType(I)I
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v2
-
-    .line 30
-    if-eqz v2, :cond_0
-
-    .line 31
-    .line 32
-    if-ne v2, v3, :cond_1
-
-    .line 33
-    .line 34
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    .line 35
-    .line 36
-    :cond_1
-    add-int/lit8 v0, v0, 0x1
-
-    .line 37
-    .line 38
-    goto :goto_0
-
-    .line 39
-    :cond_2
-    invoke-static {v1, v3, p1}, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;->obtain(IIZ)Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object p0
-
-    .line 43
-    iget-object p1, p2, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    .line 44
-    .line 45
-    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setCollectionInfo(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;)V
-
-    .line 46
-    .line 47
-    .line 48
     return-void
 .end method

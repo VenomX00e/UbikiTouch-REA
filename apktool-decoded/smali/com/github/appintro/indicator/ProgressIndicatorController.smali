@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/indicator/ProgressIndicatorController;
 .super Landroid/widget/ProgressBar;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Lcom/github/appintro/indicator/IndicatorController;
@@ -31,7 +31,7 @@
 
     move-object v1, p1
 
-    invoke-direct/range {v0 .. v5}, Lcom/github/appintro/indicator/ProgressIndicatorController;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;IILe80;)V
+    invoke-direct/range {v0 .. v5}, Lcom/github/appintro/indicator/ProgressIndicatorController;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;IILl80;)V
 
     return-void
 .end method
@@ -54,7 +54,7 @@
 
     move-object v2, p2
 
-    invoke-direct/range {v0 .. v5}, Lcom/github/appintro/indicator/ProgressIndicatorController;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;IILe80;)V
+    invoke-direct/range {v0 .. v5}, Lcom/github/appintro/indicator/ProgressIndicatorController;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;IILl80;)V
 
     return-void
 .end method
@@ -78,7 +78,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;IILe80;)V
+.method public synthetic constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;IILl80;)V
     .locals 0
 
     .line 1
@@ -310,7 +310,7 @@
     move-result-object p0
 
     .line 7
-    invoke-static {p1}, Lgl3;->u(I)Landroid/graphics/ColorFilter;
+    invoke-static {p1}, Llm3;->v(I)Landroid/graphics/ColorFilter;
 
     .line 8
     .line 9
@@ -342,7 +342,7 @@
     move-result-object p0
 
     .line 7
-    invoke-static {p1}, Lgl3;->u(I)Landroid/graphics/ColorFilter;
+    invoke-static {p1}, Llm3;->v(I)Landroid/graphics/ColorFilter;
 
     .line 8
     .line 9

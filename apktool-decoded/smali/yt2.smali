@@ -1,467 +1,334 @@
 .class public final Lyt2;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lnu2;
+.super Lcu2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
+.field public final bgdu:F
 
-.field public final synthetic xwzp:I
+.field public final nvkl:Lau2;
+
+.field public final tfhs:F
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public constructor <init>(Lau2;FF)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lyt2;->xwzp:I
+    invoke-direct {p0}, Lcu2;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lyt2;->rqym:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lyt2;->nvkl:Lau2;
 
+    .line 5
     .line 6
+    iput p2, p0, Lyt2;->tfhs:F
+
     .line 7
     .line 8
-    return-void
-.end method
+    iput p3, p0, Lyt2;->bgdu:F
 
-.method private final nvkl(Leu/toneiv/ubktouch/IUserService;)V
-    .locals 0
-
-    .line 1
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final rqym()V
-    .locals 5
+.method public final rqym()F
+    .locals 3
 
     .line 1
-    iget v0, p0, Lyt2;->xwzp:I
+    iget-object v0, p0, Lyt2;->nvkl:Lau2;
 
     .line 2
     .line 3
-    const-string v1, "The Bridge is not connected. No action can be taken."
+    iget v1, v0, Lau2;->nvkl:F
 
     .line 4
     .line 5
-    const-string v2, "ShizukuController"
+    iget v2, p0, Lyt2;->bgdu:F
 
     .line 6
     .line 7
-    const/4 v3, 0x0
+    sub-float/2addr v1, v2
 
     .line 8
-    iget-object v4, p0, Lyt2;->rqym:Ljava/lang/Object;
+    iget v0, v0, Lau2;->rqym:F
 
     .line 9
     .line 10
-    packed-switch v0, :pswitch_data_0
+    iget p0, p0, Lyt2;->tfhs:F
 
     .line 11
     .line 12
+    sub-float/2addr v0, p0
+
     .line 13
-    new-instance v0, Landroid/os/Handler;
+    div-float/2addr v1, v0
 
     .line 14
+    float-to-double v0, v1
+
     .line 15
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+    invoke-static {v0, v1}, Ljava/lang/Math;->atan(D)D
 
     .line 16
     .line 17
     .line 18
-    move-result-object v1
+    move-result-wide v0
 
     .line 19
-    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    invoke-static {v0, v1}, Ljava/lang/Math;->toDegrees(D)D
 
     .line 20
     .line 21
     .line 22
-    new-instance v1, Lk;
+    move-result-wide v0
 
     .line 23
+    double-to-float p0, v0
+
     .line 24
-    const/16 v2, 0x16
-
-    .line 25
-    .line 26
-    invoke-direct {v1, v2, p0}, Lk;-><init>(ILjava/lang/Object;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :pswitch_0
-    check-cast v4, Leu2;
-
-    .line 34
-    .line 35
-    iget-object p0, v4, Leu2;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
-
-    .line 36
-    .line 37
-    sget v0, Lub2;->shizuku_cannot_be_reached:I
-
-    .line 38
-    .line 39
-    invoke-static {p0, v0, v3}, Lvj1;->W(Landroid/content/Context;II)V
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object p0
-
-    .line 46
-    new-array v0, v3, [Ljava/lang/Object;
-
-    .line 47
-    .line 48
-    invoke-virtual {p0, v1, v0}, Lb53;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    :pswitch_1
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object p0
-
-    .line 56
-    new-array v0, v3, [Ljava/lang/Object;
-
-    .line 57
-    .line 58
-    invoke-virtual {p0, v1, v0}, Lb53;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 59
-    .line 60
-    .line 61
-    check-cast v4, Leu2;
-
-    .line 62
-    .line 63
-    iget-object p0, v4, Leu2;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
-
-    .line 64
-    .line 65
-    sget v0, Lub2;->shizuku_cannot_be_reached:I
-
-    .line 66
-    .line 67
-    invoke-static {p0, v0, v3}, Lvj1;->W(Landroid/content/Context;II)V
-
-    .line 68
-    .line 69
-    .line 70
-    return-void
-
-    .line 71
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method
 
-.method public final xwzp(Leu/toneiv/ubktouch/IUserService;)V
-    .locals 5
+.method public final xwzp(Landroid/graphics/Matrix;Lot2;ILandroid/graphics/Canvas;)V
+    .locals 17
 
     .line 1
-    iget v0, p0, Lyt2;->xwzp:I
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object p0, p0, Lyt2;->rqym:Ljava/lang/Object;
+    move-object/from16 v1, p2
 
     .line 4
     .line 5
-    const-string v1, "ShizukuController"
+    move/from16 v2, p3
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    move-object/from16 v3, p4
 
     .line 8
     .line 9
-    .line 10
-    return-void
+    iget-object v4, v0, Lyt2;->nvkl:Lau2;
 
+    .line 10
     .line 11
-    :pswitch_0
-    new-instance v0, Landroid/content/Intent;
+    iget v5, v4, Lau2;->nvkl:F
 
     .line 12
     .line 13
-    const-string v2, "android.intent.action.MAIN"
+    iget v6, v0, Lyt2;->bgdu:F
 
     .line 14
     .line 15
-    invoke-direct {v0, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    sub-float/2addr v5, v6
 
     .line 16
+    iget v4, v4, Lau2;->rqym:F
+
     .line 17
     .line 18
-    const-string v2, "android.intent.category.HOME"
+    iget v7, v0, Lyt2;->tfhs:F
 
     .line 19
     .line 20
-    invoke-virtual {v0, v2}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
+    sub-float/2addr v4, v7
 
     .line 21
+    new-instance v8, Landroid/graphics/RectF;
+
     .line 22
     .line 23
-    check-cast p0, Leu2;
+    float-to-double v9, v5
 
     .line 24
+    float-to-double v4, v4
+
     .line 25
-    iget-object v2, p0, Leu2;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
+    invoke-static {v9, v10, v4, v5}, Ljava/lang/Math;->hypot(DD)D
 
     .line 26
     .line 27
-    iget-object v3, p0, Leu2;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
-
     .line 28
+    move-result-wide v4
+
     .line 29
-    invoke-virtual {v2}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+    double-to-float v4, v4
 
     .line 30
+    const/4 v5, 0x0
+
     .line 31
+    invoke-direct {v8, v5, v5, v4, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
+
     .line 32
-    move-result-object v2
-
     .line 33
-    const/high16 v4, 0x10000
-
     .line 34
-    .line 35
-    invoke-virtual {v2, v0, v4}, Landroid/content/pm/PackageManager;->resolveActivity(Landroid/content/Intent;I)Landroid/content/pm/ResolveInfo;
+    iget-object v4, v0, Lcu2;->xwzp:Landroid/graphics/Matrix;
 
+    .line 35
     .line 36
+    move-object/from16 v9, p1
+
     .line 37
     .line 38
-    move-result-object v0
+    invoke-virtual {v4, v9}, Landroid/graphics/Matrix;->set(Landroid/graphics/Matrix;)V
 
     .line 39
-    if-eqz v0, :cond_0
-
     .line 40
     .line 41
-    iget-object v0, v0, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
+    invoke-virtual {v4, v7, v6}, Landroid/graphics/Matrix;->preTranslate(FF)Z
 
     .line 42
     .line 43
-    if-eqz v0, :cond_0
-
     .line 44
-    .line 45
-    iget-object v0, v0, Landroid/content/pm/ActivityInfo;->packageName:Ljava/lang/String;
+    invoke-virtual {v0}, Lyt2;->rqym()F
 
+    .line 45
     .line 46
     .line 47
-    invoke-static {v1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    move-result v0
 
     .line 48
+    invoke-virtual {v4, v0}, Landroid/graphics/Matrix;->preRotate(F)Z
+
     .line 49
     .line 50
-    move-result-object v2
-
     .line 51
-    const-string v4, "previousAppShizuku launcherPackage %s"
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 52
     .line 53
-    filled-new-array {v0}, [Ljava/lang/Object;
-
     .line 54
+    iget v0, v8, Landroid/graphics/RectF;->bottom:F
+
     .line 55
     .line 56
-    move-result-object v0
+    int-to-float v6, v2
 
     .line 57
-    invoke-virtual {v2, v4, v0}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    add-float/2addr v0, v6
 
     .line 58
+    iput v0, v8, Landroid/graphics/RectF;->bottom:F
+
     .line 59
     .line 60
-    :cond_0
-    invoke-interface {p1}, Leu/toneiv/ubktouch/IUserService;->previousApp()Lkk;
+    neg-int v0, v2
 
     .line 61
+    int-to-float v0, v0
+
     .line 62
+    invoke-virtual {v8, v5, v0}, Landroid/graphics/RectF;->offset(FF)V
+
     .line 63
-    move-result-object p1
-
     .line 64
-    invoke-static {v1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
     .line 65
-    .line 66
-    .line 67
-    move-result-object v0
+    const/4 v0, 0x0
 
+    .line 66
+    iget v2, v1, Lot2;->cjea:I
+
+    .line 67
     .line 68
-    const-string v1, "previousAppShizuku appOpps %s"
+    sget-object v14, Lot2;->b:[I
 
     .line 69
     .line 70
-    filled-new-array {p1}, [Ljava/lang/Object;
+    aput v2, v14, v0
 
     .line 71
     .line 72
+    const/4 v0, 0x1
+
     .line 73
-    move-result-object v2
+    iget v2, v1, Lot2;->bgdu:I
 
     .line 74
-    invoke-virtual {v0, v1, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
-
     .line 75
+    aput v2, v14, v0
+
     .line 76
     .line 77
-    if-eqz p1, :cond_2
+    const/4 v0, 0x2
 
     .line 78
+    iget v2, v1, Lot2;->tfhs:I
+
     .line 79
-    iget-object v0, p1, Lkk;->cjea:Ljava/lang/String;
-
     .line 80
+    aput v2, v14, v0
+
     .line 81
-    const-string v1, "android.home"
-
     .line 82
-    .line 83
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget-object v0, v1, Lot2;->nvkl:Landroid/graphics/Paint;
 
+    .line 83
     .line 84
+    new-instance v9, Landroid/graphics/LinearGradient;
+
     .line 85
     .line 86
-    move-result v0
+    iget v10, v8, Landroid/graphics/RectF;->left:F
 
     .line 87
-    if-eqz v0, :cond_1
-
     .line 88
+    iget v11, v8, Landroid/graphics/RectF;->top:F
+
     .line 89
-    iget-object p0, p0, Leu2;->b:Leu/toneiv/ubktouch/service/AccessibleService;
-
     .line 90
-    .line 91
-    const/4 p1, 0x2
+    iget v13, v8, Landroid/graphics/RectF;->bottom:F
 
+    .line 91
     .line 92
-    invoke-virtual {p0, p1}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    sget-object v15, Lot2;->c:[F
 
     .line 93
     .line 94
-    .line 95
-    goto :goto_0
+    sget-object v16, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
+    .line 95
     .line 96
-    :cond_1
-    const/4 p0, 0x0
+    move v12, v10
 
     .line 97
-    invoke-static {v3, p1, p0}, Lqk;->f0(Landroid/content/Context;Lkk;Z)V
+    invoke-direct/range {v9 .. v16}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
     .line 98
     .line 99
     .line 100
-    goto :goto_0
+    invoke-virtual {v0, v9}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     .line 101
-    :cond_2
-    sget p0, Lub2;->no_recent_data:I
-
     .line 102
     .line 103
-    const/4 p1, 0x1
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
 
     .line 104
-    invoke-static {v3, p0, p1}, Lvj1;->W(Landroid/content/Context;II)V
-
     .line 105
     .line 106
+    invoke-virtual {v3, v4}, Landroid/graphics/Canvas;->concat(Landroid/graphics/Matrix;)V
+
     .line 107
-    :goto_0
-    return-void
-
     .line 108
-    :pswitch_1
-    invoke-static {v1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
     .line 109
+    invoke-virtual {v3, v8, v0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
     .line 110
     .line 111
-    move-result-object v0
-
     .line 112
-    check-cast p0, Leu2;
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->restore()V
 
     .line 113
     .line 114
-    iget-object v1, p0, Leu2;->d:Ljava/lang/String;
-
     .line 115
-    .line 116
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    .line 117
-    .line 118
-    .line 119
-    move-result-object v1
-
-    .line 120
-    const-string v2, "Request for a forced stop for foreground app. Launcher: %s"
-
-    .line 121
-    .line 122
-    invoke-virtual {v0, v2, v1}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 123
-    .line 124
-    .line 125
-    iget-object p0, p0, Leu2;->d:Ljava/lang/String;
-
-    .line 126
-    .line 127
-    invoke-interface {p1, p0}, Leu/toneiv/ubktouch/IUserService;->rootStopForegroundApp(Ljava/lang/String;)V
-
-    .line 128
-    .line 129
-    .line 130
     return-void
-
-    .line 131
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

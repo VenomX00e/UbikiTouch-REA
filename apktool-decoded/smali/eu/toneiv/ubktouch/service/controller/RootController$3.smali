@@ -1,6 +1,6 @@
 .class Leu/toneiv/ubktouch/service/controller/RootController$3;
 .super Leu/toneiv/ubktouch/IRootServiceCallback$Stub;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -52,7 +52,7 @@
 
     .line 12
     .line 13
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/xwzp;->xwzp:Lu22;
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/xwzp;->xwzp:Lr32;
 
     .line 14
     .line 15
@@ -61,19 +61,19 @@
     .line 16
     .line 17
     .line 18
-    new-instance p2, Ls22;
+    new-instance p2, Lp32;
 
     .line 19
     .line 20
     const/4 v0, 0x1
 
     .line 21
-    invoke-direct {p2, p1, v0}, Ls22;-><init>(ZI)V
+    invoke-direct {p2, p1, v0}, Lp32;-><init>(ZI)V
 
     .line 22
     .line 23
     .line 24
-    invoke-virtual {p0, p2}, Lu22;->rqym(Ljava/util/function/UnaryOperator;)V
+    invoke-virtual {p0, p2}, Lr32;->rqym(Ljava/util/function/UnaryOperator;)V
 
     .line 25
     .line 26

@@ -1,427 +1,247 @@
-.class public abstract synthetic Lk53;
+.class public final Lk53;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final nvkl:Lk53;
+
+.field public static final tfhs:Lk53;
+
+
+# instance fields
+.field public final rqym:Z
+
+.field public final xwzp:I
 
 
 # direct methods
-.method public static bridge synthetic a(Ljava/lang/Object;)Ljava/time/Instant;
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    check-cast p0, Ljava/time/Instant;
+    new-instance v0, Lk53;
 
     .line 2
     .line 3
-    return-object p0
-.end method
+    const/4 v1, 0x2
 
-.method public static bridge synthetic b(III)Ljava/time/LocalDate;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p2}, Ljava/time/LocalDate;->of(III)Ljava/time/LocalDate;
-
-    .line 2
-    .line 3
     .line 4
-    move-result-object p0
+    const/4 v2, 0x0
 
     .line 5
-    return-object p0
+    invoke-direct {v0, v1, v2}, Lk53;-><init>(IZ)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lk53;->nvkl:Lk53;
+
+    .line 9
+    .line 10
+    new-instance v0, Lk53;
+
+    .line 11
+    .line 12
+    const/4 v1, 0x1
+
+    .line 13
+    invoke-direct {v0, v1, v1}, Lk53;-><init>(IZ)V
+
+    .line 14
+    .line 15
+    .line 16
+    sput-object v0, Lk53;->tfhs:Lk53;
+
+    .line 17
+    .line 18
+    return-void
 .end method
 
-.method public static bridge synthetic bgdu(Ljava/time/Instant;)J
-    .locals 2
+.method public constructor <init>(IZ)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Ljava/time/Instant;->getEpochSecond()J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-wide v0
+    iput p1, p0, Lk53;->xwzp:I
 
     .line 5
-    return-wide v0
+    .line 6
+    iput-boolean p2, p0, Lk53;->rqym:Z
+
+    .line 7
+    .line 8
+    return-void
 .end method
 
-.method public static bridge synthetic c(Ljava/lang/Object;)Ljava/time/LocalDate;
-    .locals 0
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    check-cast p0, Ljava/time/LocalDate;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    return-object p0
-.end method
+    if-ne p0, p1, :cond_0
 
-.method public static bridge synthetic cjea(Ljava/lang/Object;)Ljava/time/Duration;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/Duration;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic d(Ljava/time/LocalDateTime;)Ljava/time/LocalDate;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalDateTime;->toLocalDate()Ljava/time/LocalDate;
-
-    .line 2
     .line 3
     .line 4
-    move-result-object p0
+    return v0
 
     .line 5
-    return-object p0
+    :cond_0
+    instance-of v1, p1, Lk53;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lk53;
+
+    .line 12
+    .line 13
+    iget v1, p1, Lk53;->xwzp:I
+
+    .line 14
+    .line 15
+    iget v3, p0, Lk53;->xwzp:I
+
+    .line 16
+    .line 17
+    if-ne v3, v1, :cond_3
+
+    .line 18
+    .line 19
+    iget-boolean p0, p0, Lk53;->rqym:Z
+
+    .line 20
+    .line 21
+    iget-boolean p1, p1, Lk53;->rqym:Z
+
+    .line 22
+    .line 23
+    if-eq p0, p1, :cond_2
+
+    .line 24
+    .line 25
+    return v2
+
+    .line 26
+    :cond_2
+    return v0
+
+    .line 27
+    :cond_3
+    return v2
 .end method
 
-.method public static bridge synthetic e(Ljava/time/OffsetDateTime;)Ljava/time/LocalDate;
-    .locals 0
+.method public final hashCode()I
+    .locals 1
 
     .line 1
-    invoke-virtual {p0}, Ljava/time/OffsetDateTime;->toLocalDate()Ljava/time/LocalDate;
+    iget v0, p0, Lk53;->xwzp:I
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
+    .line 4
     .line 5
-    return-object p0
-.end method
+    .line 6
+    move-result v0
 
-.method public static bridge synthetic f(Ljava/lang/Object;)Ljava/time/LocalDateTime;
-    .locals 0
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
 
-    .line 1
-    check-cast p0, Ljava/time/LocalDateTime;
+    .line 8
+    .line 9
+    iget-boolean p0, p0, Lk53;->rqym:Z
 
-    .line 2
-    .line 3
-    return-object p0
-.end method
+    .line 10
+    .line 11
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
 
-.method public static bridge synthetic g(Ljava/time/LocalDate;Ljava/time/LocalTime;)Ljava/time/LocalDateTime;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Ljava/time/LocalDateTime;->of(Ljava/time/LocalDate;Ljava/time/LocalTime;)Ljava/time/LocalDateTime;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic h(IIII)Ljava/time/LocalTime;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p2, p3}, Ljava/time/LocalTime;->of(IIII)Ljava/time/LocalTime;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic i(Ljava/lang/Object;)Ljava/time/LocalTime;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/LocalTime;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic j(Ljava/time/LocalDateTime;)Ljava/time/LocalTime;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalDateTime;->toLocalTime()Ljava/time/LocalTime;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic k(Ljava/time/OffsetDateTime;)Ljava/time/LocalTime;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/OffsetDateTime;->toLocalTime()Ljava/time/LocalTime;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic l(II)Ljava/time/MonthDay;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Ljava/time/MonthDay;->of(II)Ljava/time/MonthDay;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic m(Ljava/lang/Object;)Ljava/time/MonthDay;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/MonthDay;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic mpow(JJ)Ljava/time/Instant;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p2, p3}, Ljava/time/Instant;->ofEpochSecond(JJ)Ljava/time/Instant;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic n(Ljava/lang/Object;)Ljava/time/OffsetDateTime;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/OffsetDateTime;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic nvkl(Ljava/time/LocalTime;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalTime;->getNano()I
-
-    .line 2
-    .line 3
-    .line 4
+    .line 12
+    .line 13
+    .line 14
     move-result p0
 
-    .line 5
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
     return p0
 .end method
 
-.method public static bridge synthetic o(Ljava/time/LocalDate;Ljava/time/LocalTime;Ljava/time/ZoneOffset;)Ljava/time/OffsetDateTime;
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 1
 
     .line 1
-    invoke-static {p0, p1, p2}, Ljava/time/OffsetDateTime;->of(Ljava/time/LocalDate;Ljava/time/LocalTime;Ljava/time/ZoneOffset;)Ljava/time/OffsetDateTime;
+    sget-object v0, Lk53;->nvkl:Lk53;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
+    invoke-virtual {p0, v0}, Lk53;->equals(Ljava/lang/Object;)Z
 
+    .line 4
     .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    const-string p0, "TextMotion.Static"
+
+    .line 10
+    .line 11
     return-object p0
-.end method
 
-.method public static bridge synthetic p(Ljava/time/OffsetDateTime;)Ljava/time/ZoneOffset;
-    .locals 0
+    .line 12
+    :cond_0
+    sget-object v0, Lk53;->tfhs:Lk53;
 
-    .line 1
-    invoke-virtual {p0}, Ljava/time/OffsetDateTime;->getOffset()Ljava/time/ZoneOffset;
+    .line 13
+    .line 14
+    invoke-virtual {p0, v0}, Lk53;->equals(Ljava/lang/Object;)Z
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
 
-    .line 5
+    .line 18
+    if-eqz p0, :cond_1
+
+    .line 19
+    .line 20
+    const-string p0, "TextMotion.Animated"
+
+    .line 21
+    .line 22
     return-object p0
-.end method
 
-.method public static bridge synthetic q(Ljava/time/LocalDate;)I
-    .locals 0
+    .line 23
+    :cond_1
+    const-string p0, "Invalid"
 
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalDate;->getMonthValue()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic r(Ljava/time/LocalTime;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalTime;->getMinute()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic rqym(Ljava/time/LocalDate;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalDate;->getYear()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic s(Ljava/time/MonthDay;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/MonthDay;->getDayOfMonth()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic t(Ljava/time/LocalDate;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalDate;->getDayOfMonth()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic tfhs(Ljava/time/MonthDay;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/MonthDay;->getMonthValue()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic u(Ljava/time/LocalTime;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalTime;->getSecond()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic v(Ljava/time/LocalTime;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalTime;->getNano()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic w(Ljava/time/LocalTime;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/LocalTime;->getHour()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic xwzp(Ljava/time/Instant;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/Instant;->getNano()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
+    .line 24
+    .line 25
+    return-object p0
 .end method

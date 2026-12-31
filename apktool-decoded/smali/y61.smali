@@ -1,10 +1,12 @@
 .class public abstract Ly61;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final xwzp:Lyq1;
+.field public static final synthetic rqym:I
+
+.field public static final xwzp:J
 
 
 # direct methods
@@ -12,21 +14,166 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lyq1;
+    const/high16 v0, 0x7fc00000    # Float.NaN
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-static {v0, v0}, Ly61;->xwzp(FF)J
 
     .line 4
-    invoke-direct {v0, v1}, Lyq1;-><init>(I)V
-
     .line 5
     .line 6
+    move-result-wide v0
+
     .line 7
-    sput-object v0, Ly61;->xwzp:Lyq1;
+    sput-wide v0, Ly61;->xwzp:J
 
     .line 8
     .line 9
     return-void
+.end method
+
+.method public static rqym(J)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v0, p0, v0
+
+    .line 4
+    .line 5
+    long-to-int v0, v0
+
+    .line 6
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
+
+    .line 10
+    const-wide v1, 0xffffffffL
+
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    and-long/2addr p0, v1
+
+    .line 16
+    long-to-int p0, p0
+
+    .line 17
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 22
+    .line 23
+    const-string v1, "InlineDensity(density="
+
+    .line 24
+    .line 25
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    .line 31
+    const-string v0, ", fontScale="
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 37
+    .line 38
+    .line 39
+    const-string p0, ")"
+
+    .line 40
+    .line 41
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p0
+
+    .line 48
+    return-object p0
+.end method
+
+.method public static xwzp(FF)J
+    .locals 4
+
+    .line 1
+    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    int-to-long v0, p0
+
+    .line 6
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    int-to-long p0, p0
+
+    .line 11
+    const/16 v2, 0x20
+
+    .line 12
+    .line 13
+    shl-long/2addr v0, v2
+
+    .line 14
+    const-wide v2, 0xffffffffL
+
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    and-long/2addr p0, v2
+
+    .line 20
+    or-long/2addr p0, v0
+
+    .line 21
+    return-wide p0
 .end method

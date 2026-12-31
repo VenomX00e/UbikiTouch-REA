@@ -1,158 +1,129 @@
 .class public final Lmg3;
-.super Lpg3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lhg3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final synthetic g:I
 
 
 # instance fields
-.field public final synthetic rqym:Landroidx/viewpager2/widget/ViewPager2;
+.field public final e:Landroidx/appcompat/widget/AppCompatImageView;
 
-.field public final synthetic xwzp:I
+.field public f:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/viewpager2/widget/ViewPager2;I)V
-    .locals 0
+.method public constructor <init>(Ly70;Landroid/view/View;Landroidx/appcompat/widget/AppCompatImageView;)V
+    .locals 1
 
     .line 1
-    iput p2, p0, Lmg3;->xwzp:I
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    iput-object p1, p0, Lmg3;->rqym:Landroidx/viewpager2/widget/ViewPager2;
+    invoke-direct {p0, p2, v0, p1}, Lhg3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
 
+    .line 3
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Lmg3;->e:Landroidx/appcompat/widget/AppCompatImageView;
 
     .line 6
     .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl(I)V
-    .locals 1
+.method public final tfhs()Z
+    .locals 4
 
     .line 1
-    iget v0, p0, Lmg3;->xwzp:I
+    monitor-enter p0
 
     .line 2
+    :try_start_0
+    iget-wide v0, p0, Lmg3;->f:J
+
     .line 3
-    iget-object p0, p0, Lmg3;->rqym:Landroidx/viewpager2/widget/ViewPager2;
-
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    const-wide/16 v2, 0x0
 
+    .line 5
     .line 6
+    cmp-long v0, v0, v2
+
     .line 7
     .line 8
-    invoke-virtual {p0}, Landroid/view/View;->clearFocus()V
+    if-eqz v0, :cond_0
 
     .line 9
     .line 10
+    const/4 v0, 0x1
+
     .line 11
-    invoke-virtual {p0}, Landroid/view/View;->hasFocus()Z
+    monitor-exit p0
 
     .line 12
+    return v0
+
     .line 13
+    :catchall_0
+    move-exception v0
+
     .line 14
-    move-result p1
+    goto :goto_0
 
     .line 15
-    if-eqz p1, :cond_0
+    :cond_0
+    monitor-exit p0
 
     .line 16
+    const/4 p0, 0x0
+
     .line 17
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->h:Ltg3;
+    return p0
 
     .line 18
+    :goto_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 19
-    const/4 p1, 0x2
-
-    .line 20
-    invoke-virtual {p0, p1}, Landroid/view/View;->requestFocus(I)Z
-
-    .line 21
-    .line 22
-    .line 23
-    :cond_0
-    return-void
-
-    .line 24
-    :pswitch_0
-    iget v0, p0, Landroidx/viewpager2/widget/ViewPager2;->b:I
-
-    .line 25
-    .line 26
-    if-eq v0, p1, :cond_1
-
-    .line 27
-    .line 28
-    iput p1, p0, Landroidx/viewpager2/widget/ViewPager2;->b:I
-
-    .line 29
-    .line 30
-    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Ley;
-
-    .line 31
-    .line 32
-    invoke-virtual {p0}, Ley;->A()V
-
-    .line 33
-    .line 34
-    .line 35
-    :cond_1
-    return-void
-
-    .line 36
-    nop
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    throw v0
 .end method
 
-.method public xwzp(I)V
-    .locals 1
+.method public final xwzp()V
+    .locals 2
 
     .line 1
-    iget v0, p0, Lmg3;->xwzp:I
+    monitor-enter p0
 
     .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    const-wide/16 v0, 0x0
 
+    .line 3
     .line 4
+    :try_start_0
+    iput-wide v0, p0, Lmg3;->f:J
+
     .line 5
     .line 6
-    return-void
+    monitor-exit p0
 
     .line 7
-    :pswitch_0
-    if-nez p1, :cond_0
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lmg3;->rqym:Landroidx/viewpager2/widget/ViewPager2;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Landroidx/viewpager2/widget/ViewPager2;->tfhs()V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
     return-void
 
-    .line 15
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    :catchall_0
+    move-exception v0
+
+    .line 9
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 10
+    throw v0
 .end method

@@ -1,89 +1,56 @@
 .class public final synthetic Leu/toneiv/preference/xwzp;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Leu/toneiv/preference/BlacklistTriggersDialog$OnCloseListener;
 
 
 # instance fields
-.field public final synthetic a:Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;
+.field public final synthetic rqym:Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Leu/toneiv/preference/ListFavoriteAppsAdapter;
+.field public final synthetic xwzp:Leu/toneiv/preference/BlackListAppsPreference;
 
 
 # direct methods
-.method public synthetic constructor <init>(Leu/toneiv/preference/ListFavoriteAppsAdapter;Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;I)V
+.method public synthetic constructor <init>(Leu/toneiv/preference/BlackListAppsPreference;Leu/toneiv/ubktouch/action/model/MenuActionApp;)V
     .locals 0
 
     .line 1
-    iput p3, p0, Leu/toneiv/preference/xwzp;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Leu/toneiv/preference/xwzp;->mpow:Leu/toneiv/preference/ListFavoriteAppsAdapter;
-
     .line 4
+    iput-object p1, p0, Leu/toneiv/preference/xwzp;->xwzp:Leu/toneiv/preference/BlackListAppsPreference;
+
     .line 5
-    iput-object p2, p0, Leu/toneiv/preference/xwzp;->a:Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Leu/toneiv/preference/xwzp;->rqym:Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
+    .line 7
     .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final onClose(Leu/toneiv/ubktouch/model/preferences/TriggerBlacklist$Selection;Leu/toneiv/ubktouch/model/preferences/TriggerBlacklist$Selection;)V
+    .locals 1
 
     .line 1
-    iget v0, p0, Leu/toneiv/preference/xwzp;->cjea:I
+    iget-object v0, p0, Leu/toneiv/preference/xwzp;->xwzp:Leu/toneiv/preference/BlackListAppsPreference;
 
     .line 2
     .line 3
-    iget-object v1, p0, Leu/toneiv/preference/xwzp;->a:Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;
+    iget-object p0, p0, Leu/toneiv/preference/xwzp;->rqym:Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
     .line 4
     .line 5
-    iget-object p0, p0, Leu/toneiv/preference/xwzp;->mpow:Leu/toneiv/preference/ListFavoriteAppsAdapter;
+    invoke-static {v0, p0, p1, p2}, Leu/toneiv/preference/BlackListAppsPreference;->bgdu(Leu/toneiv/preference/BlackListAppsPreference;Leu/toneiv/ubktouch/action/model/MenuActionApp;Leu/toneiv/ubktouch/model/preferences/TriggerBlacklist$Selection;Leu/toneiv/ubktouch/model/preferences/TriggerBlacklist$Selection;)V
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
-
     .line 8
-    .line 9
-    .line 10
-    invoke-static {p0, v1, p1}, Leu/toneiv/preference/ListFavoriteAppsAdapter;->xwzp(Leu/toneiv/preference/ListFavoriteAppsAdapter;Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;Landroid/view/View;)V
-
-    .line 11
-    .line 12
-    .line 13
     return-void
-
-    .line 14
-    :pswitch_0
-    invoke-static {p0, v1, p1}, Leu/toneiv/preference/ListFavoriteAppsAdapter;->nvkl(Leu/toneiv/preference/ListFavoriteAppsAdapter;Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;Landroid/view/View;)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

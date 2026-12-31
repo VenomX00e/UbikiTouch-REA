@@ -1,75 +1,97 @@
 .class public final Lie0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lu40;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public xwzp:Z
+.field public a:Ljava/lang/Object;
+
+.field public b:Ljava/lang/Object;
+
+.field public c:Lmy0;
+
+.field public d:Ljava/lang/Object;
+
+.field public e:Ljava/lang/Object;
+
+.field public f:Ljava/lang/Object;
+
+.field public g:Ljava/lang/Object;
+
+.field public h:Ljava/lang/Object;
+
+.field public i:Ljava/lang/Object;
+
+.field public j:Leh2;
+
+.field public k:Lzw;
+
+.field public l:Lu52;
+
+.field public m:Z
+
+.field public n:F
+
+.field public synthetic o:Ljava/lang/Object;
+
+.field public p:I
 
 
 # virtual methods
-.method public declared-synchronized rqym(Z)V
-    .locals 0
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
 
     .line 1
-    monitor-enter p0
+    iput-object p1, p0, Lie0;->o:Ljava/lang/Object;
 
     .line 2
-    :try_start_0
-    iput-boolean p1, p0, Lie0;->xwzp:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 3
-    .line 4
-    monitor-exit p0
+    iget p1, p0, Lie0;->p:I
 
+    .line 4
     .line 5
-    return-void
+    const/high16 v0, -0x80000000
 
     .line 6
-    :catchall_0
-    move-exception p1
-
     .line 7
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    or-int/2addr p1, v0
 
     .line 8
-    throw p1
-.end method
+    iput p1, p0, Lie0;->p:I
 
-.method public declared-synchronized xwzp()Z
-    .locals 1
+    .line 9
+    .line 10
+    const/4 v5, 0x0
 
-    .line 1
-    monitor-enter p0
+    .line 11
+    const/4 v6, 0x0
 
-    .line 2
-    :try_start_0
-    iget-boolean v0, p0, Lie0;->xwzp:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 12
+    const/4 v0, 0x0
 
-    .line 3
-    .line 4
-    monitor-exit p0
+    .line 13
+    const/4 v1, 0x0
 
-    .line 5
-    return v0
+    .line 14
+    const/4 v2, 0x0
 
-    .line 6
-    :catchall_0
-    move-exception v0
+    .line 15
+    const/4 v3, 0x0
 
-    .line 7
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .line 16
+    const/4 v4, 0x0
 
-    .line 8
-    throw v0
+    .line 17
+    move-object v7, p0
+
+    .line 18
+    invoke-static/range {v0 .. v7}, Lje0;->tfhs(Lg23;Lu52;Lm20;Lr5;Lqy0;Lay0;Li;Lpp;)Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    return-object p0
 .end method

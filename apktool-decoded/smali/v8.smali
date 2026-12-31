@@ -1,9 +1,9 @@
 .class public final Lv8;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
@@ -35,110 +35,302 @@
 
 
 # virtual methods
-.method public final run()V
+.method public final onClick(Landroid/view/View;)V
     .locals 3
 
     .line 1
-    iget v0, p0, Lv8;->cjea:I
+    iget p1, p0, Lv8;->cjea:I
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
-    .line 4
     iget-object p0, p0, Lv8;->mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
 
+    .line 4
     .line 5
-    .line 6
-    packed-switch v0, :pswitch_data_0
+    packed-switch p1, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->o:Landroidx/appcompat/widget/SwitchCompat;
+
     .line 9
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->o:La3;
-
     .line 10
-    .line 11
-    iget-object v2, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->h:Landroid/graphics/drawable/Animatable;
+    invoke-virtual {p1}, Landroid/widget/CompoundButton;->isChecked()Z
 
+    .line 11
     .line 12
     .line 13
-    check-cast v2, Landroid/graphics/drawable/Drawable;
+    move-result p1
 
     .line 14
+    if-eqz p1, :cond_0
+
     .line 15
-    if-nez v2, :cond_0
-
     .line 16
-    .line 17
-    iget-object v2, v0, La3;->xwzp:Lz2;
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->e()V
 
+    .line 17
     .line 18
     .line 19
-    invoke-interface {v2}, Lz2;->cjea()Landroid/graphics/drawable/Drawable;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v2
-
-    .line 23
-    iput-object v2, v0, La3;->tfhs:Landroid/graphics/drawable/Drawable;
-
-    .line 24
-    .line 25
     goto :goto_0
 
-    .line 26
+    .line 20
     :cond_0
-    iput-object v2, v0, La3;->tfhs:Landroid/graphics/drawable/Drawable;
+    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
+    .line 21
+    .line 22
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->cjea:Ljava/lang/Boolean;
+
+    .line 23
+    .line 24
+    const/4 v0, 0x0
+
+    .line 25
+    iput-boolean v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->mpow:Z
+
+    .line 26
     .line 27
-    .line 28
-    :goto_0
-    iget-boolean v2, v0, La3;->bgdu:Z
+    const-string v1, "APP_START_USER_CHOICE"
 
+    .line 28
     .line 29
+    const/4 v2, 0x0
+
     .line 30
-    if-nez v2, :cond_1
+    invoke-static {v2, v1, p1, v0}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 31
     .line 32
-    iget-object v2, v0, La3;->tfhs:Landroid/graphics/drawable/Drawable;
-
     .line 33
-    .line 34
-    invoke-virtual {v0, v1, v2}, La3;->bgdu(ILandroid/graphics/drawable/Drawable;)V
+    invoke-static {p0, v0}, Llm3;->k(Landroid/content/Context;Z)V
 
+    .line 34
     .line 35
     .line 36
+    :goto_0
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
+
     .line 37
-    :cond_1
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->h:Landroid/graphics/drawable/Animatable;
-
     .line 38
-    .line 39
-    invoke-interface {p0}, Landroid/graphics/drawable/Animatable;->start()V
+    invoke-virtual {p0}, Lvf0;->tfhs()V
 
+    .line 39
     .line 40
     .line 41
-    .line 42
     return-void
+
+    .line 42
+    :pswitch_0
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->j()V
 
     .line 43
-    :pswitch_0
-    iput-boolean v1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->r:Z
-
     .line 44
     .line 45
-    return-void
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
 
     .line 46
+    .line 47
+    invoke-virtual {p0}, Lvf0;->tfhs()V
+
+    .line 48
+    .line 49
+    .line 50
+    return-void
+
+    .line 51
+    :pswitch_1
+    invoke-virtual {p0}, Lrh;->getResources()Landroid/content/res/Resources;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p1
+
+    .line 59
+    iget p1, p1, Landroid/content/res/Configuration;->uiMode:I
+
+    .line 60
+    .line 61
+    and-int/lit8 p1, p1, 0x30
+
+    .line 62
+    .line 63
+    sget-object v0, Ltk;->xwzp:Ljava/util/Map;
+
+    .line 64
+    .line 65
+    const/16 v0, 0x10
+
+    .line 66
+    .line 67
+    if-eq p1, v0, :cond_2
+
+    .line 68
+    .line 69
+    const/16 v0, 0x20
+
+    .line 70
+    .line 71
+    if-eq p1, v0, :cond_1
+
+    .line 72
+    .line 73
+    goto :goto_1
+
+    .line 74
+    :cond_1
+    sget-object p1, Leu/toneiv/preference/AppSettings;->THEME_UI:Leu/toneiv/preference/AppSettings;
+
+    .line 75
+    .line 76
+    const/4 v0, 0x1
+
+    .line 77
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object v1
+
+    .line 81
+    invoke-static {p0, p1, v1}, Lo72;->P(Landroid/content/Context;Leu/toneiv/preference/AppSettings;Ljava/lang/Object;)V
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-static {v0}, Ltk;->k0(I)V
+
+    .line 85
+    .line 86
+    .line 87
+    goto :goto_1
+
+    .line 88
+    :cond_2
+    sget-object p1, Leu/toneiv/preference/AppSettings;->THEME_UI:Leu/toneiv/preference/AppSettings;
+
+    .line 89
+    .line 90
+    const/4 v0, 0x2
+
+    .line 91
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object v1
+
+    .line 95
+    invoke-static {p0, p1, v1}, Lo72;->P(Landroid/content/Context;Leu/toneiv/preference/AppSettings;Ljava/lang/Object;)V
+
+    .line 96
+    .line 97
+    .line 98
+    invoke-static {v0}, Ltk;->k0(I)V
+
+    .line 99
+    .line 100
+    .line 101
+    :goto_1
+    return-void
+
+    .line 102
+    :pswitch_2
+    sget-object p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->G:Ljava/util/EnumSet;
+
+    .line 103
+    .line 104
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->c()V
+
+    .line 105
+    .line 106
+    .line 107
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->d:Ljv0;
+
+    .line 108
+    .line 109
+    invoke-virtual {p1}, Ljv0;->xwzp()V
+
+    .line 110
+    .line 111
+    .line 112
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
+
+    .line 113
+    .line 114
+    invoke-virtual {p0}, Lvf0;->tfhs()V
+
+    .line 115
+    .line 116
+    .line 117
+    return-void
+
+    .line 118
+    :pswitch_3
+    sget-object p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->G:Ljava/util/EnumSet;
+
+    .line 119
+    .line 120
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->c()V
+
+    .line 121
+    .line 122
+    .line 123
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->d:Ljv0;
+
+    .line 124
+    .line 125
+    invoke-virtual {p1}, Ljv0;->xwzp()V
+
+    .line 126
+    .line 127
+    .line 128
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
+
+    .line 129
+    .line 130
+    invoke-virtual {p0}, Lvf0;->tfhs()V
+
+    .line 131
+    .line 132
+    .line 133
+    return-void
+
+    .line 134
+    :pswitch_4
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
+
+    .line 135
+    .line 136
+    invoke-virtual {p0}, Lvf0;->j()V
+
+    .line 137
+    .line 138
+    .line 139
+    return-void
+
+    .line 140
     nop
 
-    .line 47
+    .line 141
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

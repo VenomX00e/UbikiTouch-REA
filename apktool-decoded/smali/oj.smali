@@ -1,56 +1,44 @@
-.class public abstract Loj;
+.class public interface abstract Loj;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# direct methods
-.method public static xwzp(Landroid/widget/TextView;)Landroid/view/textclassifier/TextClassifier;
-    .locals 1
+# virtual methods
+.method public abstract c(I)V
+.end method
 
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+.method public abstract cjea(Ljava/lang/CharSequence;)V
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+.method public abstract d(I)V
+.end method
 
-    .line 5
-    const-class v0, Landroid/view/textclassifier/TextClassificationManager;
+.method public abstract dismiss()V
+.end method
 
-    .line 6
-    .line 7
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
+.method public abstract e(I)V
+.end method
 
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
+.method public abstract f(II)V
+.end method
 
-    .line 11
-    check-cast p0, Landroid/view/textclassifier/TextClassificationManager;
+.method public abstract g()I
+.end method
 
-    .line 12
-    .line 13
-    if-eqz p0, :cond_0
+.method public abstract h()Ljava/lang/CharSequence;
+.end method
 
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Landroid/view/textclassifier/TextClassificationManager;->getTextClassifier()Landroid/view/textclassifier/TextClassifier;
+.method public abstract i(Landroid/widget/ListAdapter;)V
+.end method
 
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p0
+.method public abstract mpow(Landroid/graphics/drawable/Drawable;)V
+.end method
 
-    .line 19
-    return-object p0
+.method public abstract rqym()I
+.end method
 
-    .line 20
-    :cond_0
-    sget-object p0, Landroid/view/textclassifier/TextClassifier;->NO_OP:Landroid/view/textclassifier/TextClassifier;
+.method public abstract tfhs()Landroid/graphics/drawable/Drawable;
+.end method
 
-    .line 21
-    .line 22
-    return-object p0
+.method public abstract xwzp()Z
 .end method

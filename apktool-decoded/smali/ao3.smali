@@ -1,187 +1,75 @@
 .class public final Lao3;
-.super Lbo3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super La0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lao3;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final transient a:I
-
-.field public final transient b:I
-
-.field public final synthetic c:Lbo3;
+.field public final cjea:Lcom/google/android/gms/common/api/Status;
 
 
 # direct methods
-.method public constructor <init>(Lbo3;II)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lao3;->c:Lbo3;
+    new-instance v0, Ltn3;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+    const/4 v1, 0x2
 
     .line 4
+    invoke-direct {v0, v1}, Ltn3;-><init>(I)V
+
     .line 5
     .line 6
-    iput p2, p0, Lao3;->a:I
-
     .line 7
-    .line 8
-    iput p3, p0, Lao3;->b:I
+    sput-object v0, Lao3;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 8
     .line 9
-    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/google/android/gms/common/api/Status;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lao3;->cjea:Lcom/google/android/gms/common/api/Status;
+
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final get(I)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lao3;->b:I
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lel2;->j(II)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget v0, p0, Lao3;->a:I
-
-    .line 7
-    .line 8
-    add-int/2addr p1, v0
-
-    .line 9
-    iget-object p0, p0, Lao3;->c:Lbo3;
-
-    .line 10
-    .line 11
-    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-.end method
-
-.method public final mpow(II)Lbo3;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lao3;->b:I
-
-    .line 2
-    .line 3
-    invoke-static {p1, p2, v0}, Lel2;->n(III)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget v0, p0, Lao3;->a:I
-
-    .line 7
-    .line 8
-    add-int/2addr p1, v0
-
-    .line 9
-    add-int/2addr p2, v0
-
-    .line 10
-    iget-object p0, p0, Lao3;->c:Lbo3;
-
-    .line 11
-    .line 12
-    invoke-virtual {p0, p1, p2}, Lbo3;->mpow(II)Lbo3;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p0
-
-    .line 16
-    return-object p0
-.end method
-
-.method public final rqym()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lao3;->c:Lbo3;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lxn3;->rqym()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    iget p0, p0, Lao3;->a:I
-
-    .line 8
-    .line 9
-    add-int/2addr v0, p0
-
-    .line 10
-    return v0
-.end method
-
-.method public final size()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lao3;->b:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final bridge synthetic subList(II)Ljava/util/List;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Lao3;->mpow(II)Lbo3;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final tfhs()I
+.method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lao3;->c:Lbo3;
+    const/16 v0, 0x4f45
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lxn3;->rqym()I
+    invoke-static {p1, v0}, Lhm2;->l(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
@@ -189,38 +77,22 @@
     move-result v0
 
     .line 7
-    iget v1, p0, Lao3;->a:I
+    const/4 v1, 0x1
 
     .line 8
-    .line 9
-    add-int/2addr v0, v1
+    iget-object p0, p0, Lao3;->cjea:Lcom/google/android/gms/common/api/Status;
 
+    .line 9
     .line 10
-    iget p0, p0, Lao3;->b:I
+    invoke-static {p1, v1, p0, p2}, Lhm2;->e(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
 
     .line 11
     .line 12
-    add-int/2addr v0, p0
-
     .line 13
-    return v0
-.end method
+    invoke-static {p1, v0}, Lhm2;->o(Landroid/os/Parcel;I)V
 
-.method public final xwzp()[Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lao3;->c:Lbo3;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lxn3;->xwzp()[Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
+    .line 14
+    .line 15
+    .line 16
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;
 .super Landroidx/recyclerview/widget/mpow;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -32,7 +32,7 @@
     .line 2
     .line 3
     .line 4
-    sget v0, Lta2;->favorite_grid_title:I
+    sget v0, Lpb2;->favorite_grid_title:I
 
     .line 5
     .line 6
@@ -52,7 +52,7 @@
 
     .line 13
     .line 14
-    sget v0, Lta2;->favorite_grid_icon:I
+    sget v0, Lpb2;->favorite_grid_icon:I
 
     .line 15
     .line 16
@@ -72,7 +72,7 @@
 
     .line 23
     .line 24
-    sget v0, Lta2;->favorite_grid_remove:I
+    sget v0, Lpb2;->favorite_grid_remove:I
 
     .line 25
     .line 26

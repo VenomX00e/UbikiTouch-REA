@@ -1,37 +1,16 @@
 .class public final Lvl;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Llw1;
+.super Lma3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final a:Lol0;
+.field public static final nvkl:Lul;
 
-.field public static final b:Lol0;
 
-.field public static final bgdu:Lol0;
+# instance fields
+.field public final rqym:Lv91;
 
-.field public static final c:Lol0;
-
-.field public static final cjea:Lol0;
-
-.field public static final d:Lol0;
-
-.field public static final e:Lol0;
-
-.field public static final f:Lol0;
-
-.field public static final mpow:Lol0;
-
-.field public static final nvkl:Lol0;
-
-.field public static final rqym:Lol0;
-
-.field public static final tfhs:Lol0;
-
-.field public static final xwzp:Lvl;
+.field public final xwzp:Ljava/lang/Class;
 
 
 # direct methods
@@ -39,394 +18,300 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lvl;
+    new-instance v0, Lul;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Lul;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lvl;->xwzp:Lvl;
+    sput-object v0, Lvl;->nvkl:Lul;
 
     .line 7
     .line 8
-    const-string v0, "sdkVersion"
+    return-void
+.end method
 
+.method public constructor <init>(Lv11;Lma3;Ljava/lang/Class;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lv91;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    invoke-direct {v0, p1, p2, p3, v1}, Lv91;-><init>(Ljava/lang/Object;Lma3;Ljava/lang/Object;I)V
+
+    .line 8
     .line 9
     .line 10
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
+    iput-object v0, p0, Lvl;->rqym:Lv91;
 
     .line 11
     .line 12
+    iput-object p3, p0, Lvl;->xwzp:Ljava/lang/Class;
+
     .line 13
-    move-result-object v0
-
     .line 14
-    sput-object v0, Lvl;->rqym:Lol0;
-
-    .line 15
-    .line 16
-    const-string v0, "model"
-
-    .line 17
-    .line 18
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    sput-object v0, Lvl;->nvkl:Lol0;
-
-    .line 23
-    .line 24
-    const-string v0, "hardware"
-
-    .line 25
-    .line 26
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v0
-
-    .line 30
-    sput-object v0, Lvl;->tfhs:Lol0;
-
-    .line 31
-    .line 32
-    const-string v0, "device"
-
-    .line 33
-    .line 34
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    sput-object v0, Lvl;->bgdu:Lol0;
-
-    .line 39
-    .line 40
-    const-string v0, "product"
-
-    .line 41
-    .line 42
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    sput-object v0, Lvl;->cjea:Lol0;
-
-    .line 47
-    .line 48
-    const-string v0, "osBuild"
-
-    .line 49
-    .line 50
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object v0
-
-    .line 54
-    sput-object v0, Lvl;->mpow:Lol0;
-
-    .line 55
-    .line 56
-    const-string v0, "manufacturer"
-
-    .line 57
-    .line 58
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object v0
-
-    .line 62
-    sput-object v0, Lvl;->a:Lol0;
-
-    .line 63
-    .line 64
-    const-string v0, "fingerprint"
-
-    .line 65
-    .line 66
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v0
-
-    .line 70
-    sput-object v0, Lvl;->b:Lol0;
-
-    .line 71
-    .line 72
-    const-string v0, "locale"
-
-    .line 73
-    .line 74
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object v0
-
-    .line 78
-    sput-object v0, Lvl;->c:Lol0;
-
-    .line 79
-    .line 80
-    const-string v0, "country"
-
-    .line 81
-    .line 82
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object v0
-
-    .line 86
-    sput-object v0, Lvl;->d:Lol0;
-
-    .line 87
-    .line 88
-    const-string v0, "mccMnc"
-
-    .line 89
-    .line 90
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 91
-    .line 92
-    .line 93
-    move-result-object v0
-
-    .line 94
-    sput-object v0, Lvl;->e:Lol0;
-
-    .line 95
-    .line 96
-    const-string v0, "applicationBuild"
-
-    .line 97
-    .line 98
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object v0
-
-    .line 102
-    sput-object v0, Lvl;->f:Lol0;
-
-    .line 103
-    .line 104
     return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+.method public final nvkl(Lxa1;Ljava/lang/Object;)V
+    .locals 4
 
     .line 1
-    check-cast p1, Lpb;
+    if-nez p2, :cond_0
 
     .line 2
     .line 3
-    check-cast p2, Lmw1;
+    invoke-virtual {p1}, Lxa1;->b()Lxa1;
 
     .line 4
     .line 5
-    move-object p0, p1
-
     .line 6
-    check-cast p0, Lwm;
+    return-void
 
     .line 7
-    .line 8
-    iget-object p0, p0, Lwm;->xwzp:Ljava/lang/Integer;
+    :cond_0
+    invoke-virtual {p1}, Lxa1;->rqym()V
 
+    .line 8
     .line 9
     .line 10
-    sget-object v0, Lvl;->rqym:Lol0;
+    invoke-static {p2}, Ljava/lang/reflect/Array;->getLength(Ljava/lang/Object;)I
 
     .line 11
     .line 12
-    invoke-interface {p2, v0, p0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
-
     .line 13
+    move-result v0
+
     .line 14
+    const/4 v1, 0x0
+
     .line 15
-    check-cast p1, Lwm;
+    :goto_0
+    if-ge v1, v0, :cond_1
 
     .line 16
     .line 17
-    iget-object p0, p1, Lwm;->rqym:Ljava/lang/String;
+    invoke-static {p2, v1}, Ljava/lang/reflect/Array;->get(Ljava/lang/Object;I)Ljava/lang/Object;
 
     .line 18
     .line 19
-    sget-object v0, Lvl;->nvkl:Lol0;
-
     .line 20
+    move-result-object v2
+
     .line 21
-    invoke-interface {p2, v0, p0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    iget-object v3, p0, Lvl;->rqym:Lv91;
 
     .line 22
     .line 23
-    .line 24
-    sget-object p0, Lvl;->tfhs:Lol0;
+    invoke-virtual {v3, p1, v2}, Lv91;->nvkl(Lxa1;Ljava/lang/Object;)V
 
+    .line 24
     .line 25
     .line 26
-    iget-object v0, p1, Lwm;->nvkl:Ljava/lang/String;
+    add-int/lit8 v1, v1, 0x1
 
     .line 27
     .line 28
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    goto :goto_0
+
+    .line 29
+    :cond_1
+    invoke-virtual {p1}, Lxa1;->bgdu()V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+.end method
+
+.method public final rqym(Lva1;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Lva1;->o()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/16 v1, 0x9
+
+    .line 6
+    .line 7
+    if-ne v0, v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Lva1;->k()V
+
+    .line 10
+    .line 11
+    .line 12
+    const/4 p0, 0x0
+
+    .line 13
+    return-object p0
+
+    .line 14
+    :cond_0
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Lva1;->xwzp()V
+
+    .line 20
+    .line 21
+    .line 22
+    :goto_0
+    invoke-virtual {p1}, Lva1;->b()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-eqz v1, :cond_1
+
+    .line 27
+    .line 28
+    iget-object v1, p0, Lvl;->rqym:Lv91;
 
     .line 29
     .line 30
+    iget-object v1, v1, Lv91;->nvkl:Lma3;
+
     .line 31
-    sget-object p0, Lvl;->bgdu:Lol0;
-
     .line 32
-    .line 33
-    iget-object v0, p1, Lwm;->tfhs:Ljava/lang/String;
+    invoke-virtual {v1, p1}, Lma3;->rqym(Lva1;)Ljava/lang/Object;
 
+    .line 33
     .line 34
     .line 35
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    move-result-object v1
 
     .line 36
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 37
     .line 38
-    sget-object p0, Lvl;->cjea:Lol0;
-
     .line 39
+    goto :goto_0
+
     .line 40
-    iget-object v0, p1, Lwm;->bgdu:Ljava/lang/String;
+    :cond_1
+    invoke-virtual {p1}, Lva1;->bgdu()V
 
     .line 41
     .line 42
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
-
     .line 43
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
     .line 44
     .line 45
-    sget-object p0, Lvl;->mpow:Lol0;
-
     .line 46
+    move-result p1
+
     .line 47
-    iget-object v0, p1, Lwm;->cjea:Ljava/lang/String;
+    iget-object p0, p0, Lvl;->xwzp:Ljava/lang/Class;
 
     .line 48
     .line 49
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    invoke-virtual {p0}, Ljava/lang/Class;->isPrimitive()Z
 
     .line 50
     .line 51
     .line 52
-    sget-object p0, Lvl;->a:Lol0;
+    move-result v1
 
     .line 53
+    if-eqz v1, :cond_3
+
     .line 54
-    iget-object v0, p1, Lwm;->mpow:Ljava/lang/String;
-
     .line 55
-    .line 56
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    invoke-static {p0, p1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
 
+    .line 56
     .line 57
     .line 58
+    move-result-object p0
+
     .line 59
-    sget-object p0, Lvl;->b:Lol0;
+    const/4 v1, 0x0
 
     .line 60
+    :goto_1
+    if-ge v1, p1, :cond_2
+
     .line 61
-    iget-object v0, p1, Lwm;->a:Ljava/lang/String;
-
     .line 62
-    .line 63
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
+    .line 63
     .line 64
     .line 65
+    move-result-object v2
+
     .line 66
-    sget-object p0, Lvl;->c:Lol0;
+    invoke-static {p0, v1, v2}, Ljava/lang/reflect/Array;->set(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 67
     .line 68
-    iget-object v0, p1, Lwm;->b:Ljava/lang/String;
-
     .line 69
-    .line 70
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    add-int/lit8 v1, v1, 0x1
 
+    .line 70
     .line 71
+    goto :goto_1
+
     .line 72
+    :cond_2
+    return-object p0
+
     .line 73
-    sget-object p0, Lvl;->d:Lol0;
+    :cond_3
+    invoke-static {p0, p1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
 
     .line 74
     .line 75
-    iget-object v0, p1, Lwm;->c:Ljava/lang/String;
-
     .line 76
+    move-result-object p0
+
     .line 77
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    check-cast p0, [Ljava/lang/Object;
 
     .line 78
     .line 79
-    .line 80
-    sget-object p0, Lvl;->e:Lol0;
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
+    .line 80
     .line 81
     .line 82
-    iget-object v0, p1, Lwm;->d:Ljava/lang/String;
+    move-result-object p0
 
     .line 83
-    .line 84
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
-
-    .line 85
-    .line 86
-    .line 87
-    sget-object p0, Lvl;->f:Lol0;
-
-    .line 88
-    .line 89
-    iget-object p1, p1, Lwm;->e:Ljava/lang/String;
-
-    .line 90
-    .line 91
-    invoke-interface {p2, p0, p1}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
-
-    .line 92
-    .line 93
-    .line 94
-    return-void
+    return-object p0
 .end method

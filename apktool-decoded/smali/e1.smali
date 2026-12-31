@@ -1,6 +1,6 @@
 .class public final Le1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -709,7 +709,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setBoundsInScreen(Landroid/graphics/Rect;)V
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setBoundsInParent(Landroid/graphics/Rect;)V
 
     .line 4
     .line 5
@@ -774,7 +774,7 @@
     return v0
 .end method
 
-.method public final c(Ljava/lang/CharSequence;)V
+.method public final c(Landroid/graphics/Rect;)V
     .locals 0
 
     .line 1
@@ -782,7 +782,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClassName(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setBoundsInScreen(Landroid/graphics/Rect;)V
 
     .line 4
     .line 5
@@ -806,7 +806,23 @@
     return-void
 .end method
 
-.method public final d(Ld1;)V
+.method public final d(Ljava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClassName(Ljava/lang/CharSequence;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final e(Ld1;)V
     .locals 0
 
     .line 1
@@ -839,30 +855,6 @@
     .line 12
     .line 13
     .line 14
-    return-void
-.end method
-
-.method public final e(Ld1;)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p1, Ld1;->cjea:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast p1, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setCollectionItemInfo(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;)V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
@@ -979,7 +971,93 @@
     return v0
 .end method
 
-.method public final f(Ljava/lang/CharSequence;)V
+.method public final f(Ld1;)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p1, Ld1;->cjea:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast p1, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setCollectionItemInfo(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final g(Ljava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final h(Z)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setEnabled(Z)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->hashCode()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final i(Ljava/lang/CharSequence;)V
     .locals 2
 
     .line 1
@@ -1028,7 +1106,7 @@
     return-void
 .end method
 
-.method public final g(Z)V
+.method public final j(Z)V
     .locals 0
 
     .line 1
@@ -1044,7 +1122,7 @@
     return-void
 .end method
 
-.method public final h(Ljava/lang/CharSequence;)V
+.method public final k(Ljava/lang/CharSequence;)V
     .locals 0
 
     .line 1
@@ -1058,36 +1136,6 @@
     .line 5
     .line 6
     return-void
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x0
-
-    .line 6
-    return p0
-
-    .line 7
-    :cond_0
-    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->hashCode()I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    return p0
 .end method
 
 .method public final mpow()Ljava/lang/CharSequence;
@@ -1915,7 +1963,7 @@
 
     .line 248
     .line 249
-    invoke-static {v3}, Ls0;->f(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/CharSequence;
+    invoke-static {v3}, Ls0;->e(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/CharSequence;
 
     .line 250
     .line 251

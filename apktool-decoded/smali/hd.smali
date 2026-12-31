@@ -1,29 +1,30 @@
 .class public final Lhd;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ln;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lm50;
 
 
 # instance fields
-.field public final rqym:F
-
-.field public final xwzp:F
+.field private volatile _preHandler:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(FF)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Leh0;->y:Leh0;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lhd;->xwzp:F
+    invoke-direct {p0, v0}, Ln;-><init>(Li50;)V
 
+    .line 4
     .line 5
     .line 6
-    iput p2, p0, Lhd;->rqym:F
+    iput-object p0, p0, Lhd;->_preHandler:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -32,189 +33,175 @@
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lhd;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Lhd;
-
-    .line 12
-    .line 13
-    iget v1, p0, Lhd;->xwzp:F
-
-    .line 14
-    .line 15
-    iget v3, p1, Lhd;->xwzp:F
-
-    .line 16
-    .line 17
-    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    if-eqz v1, :cond_2
-
-    .line 22
-    .line 23
-    return v2
-
-    .line 24
-    :cond_2
-    iget p0, p0, Lhd;->rqym:F
-
-    .line 25
-    .line 26
-    iget p1, p1, Lhd;->rqym:F
-
-    .line 27
-    .line 28
-    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p0
-
-    .line 32
-    if-eqz p0, :cond_3
-
-    .line 33
-    .line 34
-    return v2
-
-    .line 35
-    :cond_3
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lhd;->xwzp:F
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget p0, p0, Lhd;->rqym:F
-
-    .line 10
-    .line 11
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
+.method public final d(Lj50;Ljava/lang/Throwable;)V
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    const-string v1, "FlingResult(distanceCoefficient="
+    const/16 v0, 0x1a
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-gt v0, p1, :cond_4
 
     .line 6
     .line 7
+    const/16 v0, 0x1c
+
     .line 8
-    iget v1, p0, Lhd;->xwzp:F
-
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    if-ge p1, v0, :cond_4
 
+    .line 10
     .line 11
+    iget-object p1, p0, Lhd;->_preHandler:Ljava/lang/Object;
+
     .line 12
     .line 13
-    const-string v1, ", velocityCoefficient="
+    const/4 v0, 0x0
 
     .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eq p1, p0, :cond_0
 
+    .line 15
     .line 16
+    check-cast p1, Ljava/lang/reflect/Method;
+
     .line 17
     .line 18
-    iget p0, p0, Lhd;->rqym:F
+    goto :goto_1
 
     .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    :cond_0
+    :try_start_0
+    const-class p1, Ljava/lang/Thread;
 
+    .line 20
     .line 21
+    const-string v1, "getUncaughtExceptionPreHandler"
+
     .line 22
     .line 23
-    const-string p0, ")"
+    invoke-virtual {p1, v1, v0}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 24
     .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object p1
 
+    .line 27
+    invoke-virtual {p1}, Ljava/lang/reflect/Method;->getModifiers()I
+
+    .line 28
     .line 29
     .line 30
+    move-result v1
+
     .line 31
-    move-result-object p0
+    invoke-static {v1}, Ljava/lang/reflect/Modifier;->isPublic(I)Z
 
     .line 32
-    return-object p0
+    .line 33
+    .line 34
+    move-result v1
+
+    .line 35
+    if-eqz v1, :cond_1
+
+    .line 36
+    .line 37
+    invoke-virtual {p1}, Ljava/lang/reflect/Method;->getModifiers()I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    invoke-static {v1}, Ljava/lang/reflect/Modifier;->isStatic(I)Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 45
+    if-eqz v1, :cond_1
+
+    .line 46
+    .line 47
+    goto :goto_0
+
+    .line 48
+    :catchall_0
+    :cond_1
+    move-object p1, v0
+
+    .line 49
+    :goto_0
+    iput-object p1, p0, Lhd;->_preHandler:Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    :goto_1
+    if-eqz p1, :cond_2
+
+    .line 52
+    .line 53
+    invoke-virtual {p1, v0, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p0
+
+    .line 57
+    goto :goto_2
+
+    .line 58
+    :cond_2
+    move-object p0, v0
+
+    .line 59
+    :goto_2
+    instance-of p1, p0, Ljava/lang/Thread$UncaughtExceptionHandler;
+
+    .line 60
+    .line 61
+    if-eqz p1, :cond_3
+
+    .line 62
+    .line 63
+    move-object v0, p0
+
+    .line 64
+    check-cast v0, Ljava/lang/Thread$UncaughtExceptionHandler;
+
+    .line 65
+    .line 66
+    :cond_3
+    if-eqz v0, :cond_4
+
+    .line 67
+    .line 68
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object p0
+
+    .line 72
+    invoke-interface {v0, p0, p2}, Ljava/lang/Thread$UncaughtExceptionHandler;->uncaughtException(Ljava/lang/Thread;Ljava/lang/Throwable;)V
+
+    .line 73
+    .line 74
+    .line 75
+    :cond_4
+    return-void
 .end method

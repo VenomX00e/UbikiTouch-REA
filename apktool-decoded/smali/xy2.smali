@@ -1,58 +1,90 @@
 .class public final Lxy2;
-.super Lf82;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lo80;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final xwzp(Ljava/lang/Object;)Lh82;
-    .locals 7
+# instance fields
+.field public final synthetic nvkl:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Class;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lh82;
+    iput p2, p0, Lxy2;->nvkl:I
 
     .line 2
     .line 3
-    if-nez p1, :cond_0
+    invoke-direct {p0, p1}, Lo80;-><init>(Ljava/lang/Class;)V
 
     .line 4
     .line 5
-    const/4 v1, 0x1
-
     .line 6
-    :goto_0
-    move v3, v1
+    return-void
+.end method
+
+
+# virtual methods
+.method public final xwzp(Ljava/util/Date;)Ljava/util/Date;
+    .locals 2
+
+    .line 1
+    iget p0, p0, Lxy2;->nvkl:I
+
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Ljava/sql/Timestamp;
 
     .line 7
-    goto :goto_1
-
     .line 8
-    :cond_0
-    const/4 v1, 0x0
+    invoke-virtual {p1}, Ljava/util/Date;->getTime()J
 
     .line 9
-    goto :goto_0
-
     .line 10
-    :goto_1
-    const/4 v5, 0x0
-
     .line 11
-    const/4 v6, 0x0
+    move-result-wide v0
 
     .line 12
-    const/4 v4, 0x0
+    invoke-direct {p0, v0, v1}, Ljava/sql/Timestamp;-><init>(J)V
 
     .line 13
-    move-object v1, p0
-
     .line 14
-    move-object v2, p1
-
     .line 15
-    invoke-direct/range {v0 .. v6}, Lh82;-><init>(Lf82;Ljava/lang/Object;ZLvj2;Lgx0;Z)V
+    return-object p0
 
     .line 16
+    :pswitch_0
+    new-instance p0, Ljava/sql/Date;
+
     .line 17
     .line 18
-    return-object v0
+    invoke-virtual {p1}, Ljava/util/Date;->getTime()J
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-wide v0
+
+    .line 22
+    invoke-direct {p0, v0, v1}, Ljava/sql/Date;-><init>(J)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-object p0
+
+    .line 26
+    nop
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

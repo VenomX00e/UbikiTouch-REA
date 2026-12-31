@@ -1,307 +1,158 @@
-.class public abstract Lkg2;
-.super Lj93;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public Lkg2;
+.super Landroid/view/ViewGroup$MarginLayoutParams;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:Lmg2;
+.field public a:Z
+
+.field public b:Z
+
+.field public cjea:Landroidx/recyclerview/widget/mpow;
+
+.field public final mpow:Landroid/graphics/Rect;
 
 
 # direct methods
-.method public constructor <init>(Lmg2;)V
+.method public constructor <init>(II)V
+    .locals 0
+
+    .line 18
+    invoke-direct {p0, p1, p2}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(II)V
+
+    .line 19
+    new-instance p1, Landroid/graphics/Rect;
+
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object p1, p0, Lkg2;->mpow:Landroid/graphics/Rect;
+
+    const/4 p1, 0x1
+
+    .line 20
+    iput-boolean p1, p0, Lkg2;->a:Z
+
+    const/4 p1, 0x0
+
+    .line 21
+    iput-boolean p1, p0, Lkg2;->b:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lkg2;->xwzp:Lmg2;
+    new-instance p1, Landroid/graphics/Rect;
 
     .line 5
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public abstract bgdu(Ljava/lang/Object;)Ljava/lang/Object;
-.end method
-
-.method public abstract cjea(Ljava/lang/Object;Lx91;Ljg2;)V
-.end method
-
-.method public final nvkl(Lz91;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    if-nez p2, :cond_0
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Lz91;->b()Lz91;
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
 
     .line 7
-    :cond_0
-    invoke-virtual {p1}, Lz91;->nvkl()V
-
     .line 8
     .line 9
-    .line 10
-    :try_start_0
-    iget-object p0, p0, Lkg2;->xwzp:Lmg2;
+    iput-object p1, p0, Lkg2;->mpow:Landroid/graphics/Rect;
 
+    .line 10
     .line 11
+    const/4 p1, 0x1
+
     .line 12
-    iget-object p0, p0, Lmg2;->rqym:Ljava/util/List;
+    iput-boolean p1, p0, Lkg2;->a:Z
 
     .line 13
     .line 14
-    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    const/4 p1, 0x0
 
     .line 15
+    iput-boolean p1, p0, Lkg2;->b:Z
+
     .line 16
     .line 17
-    move-result-object p0
-
-    .line 18
-    :goto_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    if-eqz v0, :cond_1
-
-    .line 23
-    .line 24
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v0
-
-    .line 28
-    check-cast v0, Ljg2;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, p1, p2}, Ljg2;->xwzp(Lz91;Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 31
-    .line 32
-    .line 33
-    goto :goto_0
-
-    .line 34
-    :cond_1
-    invoke-virtual {p1}, Lz91;->cjea()V
-
-    .line 35
-    .line 36
-    .line 37
-    return-void
-
-    .line 38
-    :catch_0
-    move-exception p0
-
-    .line 39
-    sget-object p1, Lhg2;->xwzp:Lsu2;
-
-    .line 40
-    .line 41
-    const-string p1, "Unexpected IllegalAccessException occurred (Gson 2.14.0). Certain ReflectionAccessFilter features require Java >= 9 to work correctly. If you are not using ReflectionAccessFilter, report this to the Gson maintainers."
-
-    .line 42
-    .line 43
-    invoke-static {p1, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 44
-    .line 45
-    .line 46
     return-void
 .end method
 
-.method public final rqym(Lx91;)Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    invoke-virtual {p1}, Lx91;->o()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/16 v1, 0x9
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-ne v0, v1, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {p1}, Lx91;->k()V
-
-    .line 11
-    .line 12
-    .line 13
-    return-object v2
-
-    .line 14
-    :cond_0
-    invoke-virtual {p0}, Lkg2;->tfhs()Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    iget-object v1, p0, Lkg2;->xwzp:Lmg2;
-
-    .line 19
-    .line 20
-    iget-object v1, v1, Lmg2;->xwzp:Ljava/util/Map;
-
-    .line 21
-    .line 22
-    :try_start_0
-    invoke-virtual {p1}, Lx91;->rqym()V
-
-    .line 23
-    .line 24
-    .line 25
-    :goto_0
-    invoke-virtual {p1}, Lx91;->b()Z
+.method public constructor <init>(Landroid/view/ViewGroup$LayoutParams;)V
+    .locals 0
 
     .line 26
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
+
     .line 27
+    new-instance p1, Landroid/graphics/Rect;
+
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object p1, p0, Lkg2;->mpow:Landroid/graphics/Rect;
+
+    const/4 p1, 0x1
+
     .line 28
-    move-result v3
+    iput-boolean p1, p0, Lkg2;->a:Z
+
+    const/4 p1, 0x0
 
     .line 29
-    if-eqz v3, :cond_2
+    iput-boolean p1, p0, Lkg2;->b:Z
 
-    .line 30
-    .line 31
-    invoke-virtual {p1}, Lx91;->i()Ljava/lang/String;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v3
-
-    .line 35
-    invoke-interface {v1, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v3
-
-    .line 39
-    check-cast v3, Ljg2;
-
-    .line 40
-    .line 41
-    if-nez v3, :cond_1
-
-    .line 42
-    .line 43
-    invoke-virtual {p1}, Lx91;->u()V
-
-    .line 44
-    .line 45
-    .line 46
-    goto :goto_0
-
-    .line 47
-    :catch_0
-    move-exception p0
-
-    .line 48
-    goto :goto_1
-
-    .line 49
-    :cond_1
-    invoke-virtual {p0, v0, p1, v3}, Lkg2;->cjea(Ljava/lang/Object;Lx91;Ljg2;)V
-    :try_end_0
-    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 50
-    .line 51
-    .line 52
-    goto :goto_0
-
-    .line 53
-    :cond_2
-    invoke-virtual {p1}, Lx91;->cjea()V
-
-    .line 54
-    .line 55
-    .line 56
-    invoke-virtual {p0, v0}, Lkg2;->bgdu(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object p0
-
-    .line 60
-    return-object p0
-
-    .line 61
-    :goto_1
-    sget-object p1, Lhg2;->xwzp:Lsu2;
-
-    .line 62
-    .line 63
-    const-string p1, "Unexpected IllegalAccessException occurred (Gson 2.14.0). Certain ReflectionAccessFilter features require Java >= 9 to work correctly. If you are not using ReflectionAccessFilter, report this to the Gson maintainers."
-
-    .line 64
-    .line 65
-    invoke-static {p1, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 66
-    .line 67
-    .line 68
-    return-object v2
-
-    .line 69
-    :catch_1
-    move-exception p0
-
-    .line 70
-    new-instance p1, Lt91;
-
-    .line 71
-    .line 72
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    .line 73
-    .line 74
-    .line 75
-    throw p1
+    return-void
 .end method
 
-.method public abstract tfhs()Ljava/lang/Object;
+.method public constructor <init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
+    .locals 0
+
+    .line 22
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
+
+    .line 23
+    new-instance p1, Landroid/graphics/Rect;
+
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object p1, p0, Lkg2;->mpow:Landroid/graphics/Rect;
+
+    const/4 p1, 0x1
+
+    .line 24
+    iput-boolean p1, p0, Lkg2;->a:Z
+
+    const/4 p1, 0x0
+
+    .line 25
+    iput-boolean p1, p0, Lkg2;->b:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Lkg2;)V
+    .locals 0
+
+    .line 30
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 31
+    new-instance p1, Landroid/graphics/Rect;
+
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object p1, p0, Lkg2;->mpow:Landroid/graphics/Rect;
+
+    const/4 p1, 0x1
+
+    .line 32
+    iput-boolean p1, p0, Lkg2;->a:Z
+
+    const/4 p1, 0x0
+
+    .line 33
+    iput-boolean p1, p0, Lkg2;->b:Z
+
+    return-void
 .end method

@@ -1,10 +1,20 @@
-.class public abstract Lw3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final enum Lw3;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final xwzp:Ljava/util/EnumMap;
+.field public static final enum b:Lw3;
+
+.field public static final synthetic c:[Lw3;
+
+
+# instance fields
+.field public final a:[Lx3;
+
+.field public final cjea:I
+
+.field public final mpow:I
 
 
 # direct methods
@@ -12,417 +22,313 @@
     .locals 12
 
     .line 1
-    new-instance v0, Ljava/util/EnumMap;
+    new-instance v0, Lw3;
 
     .line 2
     .line 3
-    const-class v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget v3, Lqc2;->group_system:I
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/util/EnumMap;-><init>(Ljava/lang/Class;)V
+    sget v4, Lza2;->ic_group_system_24dp:I
 
     .line 6
     .line 7
+    sget-object v5, Lx3;->c:Lx3;
+
     .line 8
-    sput-object v0, Lw3;->xwzp:Ljava/util/EnumMap;
-
     .line 9
+    sget-object v6, Lx3;->d:Lx3;
+
     .line 10
-    sget-object v0, Lv3;->c:Lv3;
-
     .line 11
+    sget-object v7, Lx3;->e:Lx3;
+
     .line 12
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->BACK:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 13
+    sget-object v8, Lx3;->f:Lx3;
+
     .line 14
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->HOME:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 15
+    sget-object v9, Lx3;->g:Lx3;
+
     .line 16
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 17
+    sget-object v10, Lx3;->h:Lx3;
+
     .line 18
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 19
+    sget-object v11, Lx3;->i:Lx3;
+
     .line 20
-    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 21
-    .line 22
-    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP_:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    filled-new-array/range {v5 .. v11}, [Lx3;
 
+    .line 22
     .line 23
     .line 24
-    sget-object v7, Leu/toneiv/ubktouch/action/model/MenuActionNative;->FAVORITE_APPS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    move-result-object v5
 
     .line 25
-    .line 26
-    sget-object v8, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_ROOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    const-string v1, "SYSTEM"
 
+    .line 26
     .line 27
+    const/4 v2, 0x0
+
     .line 28
-    sget-object v9, Leu/toneiv/ubktouch/action/model/MenuActionNative;->RECENT_APPS_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-direct/range {v0 .. v5}, Lw3;-><init>(Ljava/lang/String;III[Lx3;)V
 
     .line 29
     .line 30
-    sget-object v10, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP_ROOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 31
+    sput-object v0, Lw3;->b:Lw3;
+
     .line 32
-    sget-object v11, Leu/toneiv/ubktouch/action/model/MenuActionNative;->PREVIOUS_APP_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 33
-    .line 34
-    filled-new-array/range {v1 .. v11}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    new-instance v1, Lw3;
 
+    .line 34
     .line 35
+    sget v4, Lqc2;->group_settings:I
+
     .line 36
     .line 37
-    move-result-object v1
+    sget v5, Lza2;->ic_group_settings_24dp:I
 
     .line 38
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
     .line 39
+    sget-object v2, Lx3;->j:Lx3;
+
     .line 40
     .line 41
-    sget-object v0, Lv3;->d:Lv3;
+    sget-object v3, Lx3;->k:Lx3;
 
     .line 42
     .line 43
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->OPEN_NOTIFICATIONS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget-object v6, Lx3;->l:Lx3;
 
     .line 44
     .line 45
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->QUICK_SETTINGS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    filled-new-array {v2, v3, v6}, [Lx3;
 
     .line 46
     .line 47
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SYSTEM_SETTINGS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 48
+    move-result-object v6
+
     .line 49
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SHUTDOWN_DIALOG:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    const-string v2, "SETTINGS"
 
     .line 50
     .line 51
-    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->LOCK_SCREEN:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    const/4 v3, 0x1
 
     .line 52
-    .line 53
-    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TURN_OFF_SCREEN:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-direct/range {v1 .. v6}, Lw3;-><init>(Ljava/lang/String;III[Lx3;)V
 
+    .line 53
     .line 54
     .line 55
-    sget-object v7, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREENSHOT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    new-instance v2, Lw3;
 
     .line 56
     .line 57
-    sget-object v8, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TOGGLE_NAVBAR:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget v5, Lqc2;->group_media:I
 
     .line 58
     .line 59
-    sget-object v9, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REACHABILITY_WINDOW:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget v6, Lza2;->ic_group_media_24dp:I
 
     .line 60
     .line 61
-    filled-new-array/range {v1 .. v9}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget-object v3, Lx3;->m:Lx3;
 
     .line 62
     .line 63
-    .line 64
-    move-result-object v1
+    sget-object v4, Lx3;->n:Lx3;
 
+    .line 64
     .line 65
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+    filled-new-array {v3, v4}, [Lx3;
 
     .line 66
     .line 67
     .line 68
-    sget-object v0, Lv3;->e:Lv3;
+    move-result-object v7
 
     .line 69
-    .line 70
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_PASTE:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    const-string v3, "MEDIA"
 
+    .line 70
     .line 71
+    const/4 v4, 0x2
+
     .line 72
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_COPY:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    invoke-direct/range {v2 .. v7}, Lw3;-><init>(Ljava/lang/String;III[Lx3;)V
 
     .line 73
     .line 74
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_CUT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 75
+    new-instance v3, Lw3;
+
     .line 76
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->CLIPBOARD_SELECT_ALL:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 77
+    sget v6, Lqc2;->group_apps:I
+
     .line 78
-    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->MOVE_CURSOR_START:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 79
+    sget v7, Lza2;->ic_group_apps_24dp:I
+
     .line 80
-    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->MOVE_CURSOR_END:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 81
+    sget-object v4, Lx3;->o:Lx3;
+
     .line 82
-    sget-object v7, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCROLL_BACKWARD:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 83
+    sget-object v5, Lx3;->p:Lx3;
+
     .line 84
-    sget-object v8, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCROLL_FORWARD:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 85
-    .line 86
-    filled-new-array/range {v1 .. v8}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    filled-new-array {v4, v5}, [Lx3;
 
+    .line 86
     .line 87
     .line 88
+    move-result-object v8
+
     .line 89
-    move-result-object v1
+    const-string v4, "APPS"
 
     .line 90
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
     .line 91
-    .line 92
-    .line 93
-    sget-object v0, Lv3;->f:Lv3;
+    const/4 v5, 0x3
 
+    .line 92
+    invoke-direct/range {v3 .. v8}, Lw3;-><init>(Ljava/lang/String;III[Lx3;)V
+
+    .line 93
     .line 94
     .line 95
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->MARKET:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    new-instance v4, Lw3;
 
     .line 96
     .line 97
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SEARCH:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget v7, Lqc2;->group_my_actions:I
 
     .line 98
     .line 99
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->VOICE_ASSISTANT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget v8, Lza2;->ic_group_my_actions_24dp:I
 
     .line 100
     .line 101
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ASSISTANT:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget-object v5, Lx3;->q:Lx3;
 
     .line 102
     .line 103
-    filled-new-array {v1, v2, v3, v4}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sget-object v6, Lx3;->r:Lx3;
 
     .line 104
     .line 105
-    .line 106
-    move-result-object v1
+    sget-object v9, Lx3;->s:Lx3;
 
+    .line 106
     .line 107
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
+    sget-object v10, Lx3;->t:Lx3;
 
     .line 108
     .line 109
-    .line 110
-    sget-object v0, Lv3;->g:Lv3;
+    filled-new-array {v5, v6, v9, v10}, [Lx3;
 
+    .line 110
     .line 111
     .line 112
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOTE_CURSOR:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    move-result-object v9
 
     .line 113
+    const-string v5, "MY_ACTIONS"
+
     .line 114
-    filled-new-array {v1}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
     .line 115
+    const/4 v6, 0x4
+
     .line 116
+    invoke-direct/range {v4 .. v9}, Lw3;-><init>(Ljava/lang/String;III[Lx3;)V
+
     .line 117
-    move-result-object v1
-
     .line 118
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
     .line 119
+    filled-new-array {v0, v1, v2, v3, v4}, [Lw3;
+
     .line 120
     .line 121
-    sget-object v0, Lv3;->i:Lv3;
-
     .line 122
+    move-result-object v0
+
     .line 123
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS_5:Leu/toneiv/ubktouch/action/model/MenuActionNative;
+    sput-object v0, Lw3;->c:[Lw3;
 
     .line 124
     .line 125
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS_10:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 126
-    .line 127
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS_30:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 128
-    .line 129
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->TEMPORARILY_DISABLE_TRIGGERS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 130
-    .line 131
-    filled-new-array {v1, v2, v3, v4}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 132
-    .line 133
-    .line 134
-    move-result-object v1
-
-    .line 135
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
-    .line 136
-    .line 137
-    .line 138
-    sget-object v0, Lv3;->h:Lv3;
-
-    .line 139
-    .line 140
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->KILL_FOREGROUND_APP:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 141
-    .line 142
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_CURRENT_FROM_RECENTS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 143
-    .line 144
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_ALL_FROM_RECENTS:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 145
-    .line 146
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->KILL_FOREGROUND_APP_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 147
-    .line 148
-    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_CURRENT_FROM_RECENTS_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 149
-    .line 150
-    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionNative;->REMOVE_ALL_FROM_RECENTS_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 151
-    .line 152
-    filled-new-array/range {v1 .. v6}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 153
-    .line 154
-    .line 155
-    move-result-object v1
-
-    .line 156
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
-    .line 157
-    .line 158
-    .line 159
-    sget-object v0, Lv3;->k:Lv3;
-
-    .line 160
-    .line 161
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_BRIGHTNESS_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 162
-    .line 163
-    filled-new-array {v1}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 164
-    .line 165
-    .line 166
-    move-result-object v1
-
-    .line 167
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
-    .line 168
-    .line 169
-    .line 170
-    sget-object v0, Lv3;->l:Lv3;
-
-    .line 171
-    .line 172
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_0:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 173
-    .line 174
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_90:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 175
-    .line 176
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_180:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 177
-    .line 178
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->SCREEN_ROTATION_270:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 179
-    .line 180
-    filled-new-array {v1, v2, v3, v4}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 181
-    .line 182
-    .line 183
-    move-result-object v1
-
-    .line 184
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
-    .line 185
-    .line 186
-    .line 187
-    sget-object v0, Lv3;->n:Lv3;
-
-    .line 188
-    .line 189
-    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_SYSTEM_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 190
-    .line 191
-    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_MEDIA_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 192
-    .line 193
-    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_ALARM_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 194
-    .line 195
-    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_RINGTONE_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 196
-    .line 197
-    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionNative;->ADJUST_NOTIFICATION_VOLUME_WITH_SLIDER:Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 198
-    .line 199
-    filled-new-array {v1, v2, v3, v4, v5}, [Leu/toneiv/ubktouch/action/model/MenuActionNative;
-
-    .line 200
-    .line 201
-    .line 202
-    move-result-object v1
-
-    .line 203
-    invoke-static {v0, v1}, Lw3;->xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-
-    .line 204
-    .line 205
-    .line 206
     return-void
 .end method
 
-.method public static rqym(Leu/toneiv/ubktouch/action/model/MenuActionNative;)Lv3;
-    .locals 1
+.method public varargs constructor <init>(Ljava/lang/String;III[Lx3;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lw3;->xwzp:Ljava/util/EnumMap;
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 2
     .line 3
-    invoke-virtual {v0, p0}, Ljava/util/EnumMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 4
+    iput p3, p0, Lw3;->cjea:I
+
+    .line 5
+    .line 6
+    iput p4, p0, Lw3;->mpow:I
+
+    .line 7
+    .line 8
+    iput-object p5, p0, Lw3;->a:[Lx3;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lw3;
+    .locals 1
+
+    .line 1
+    const-class v0, Lw3;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lw3;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lw3;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lw3;->c:[Lw3;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lw3;->clone()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -430,139 +336,63 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lv3;
+    check-cast v0, [Lw3;
 
     .line 8
     .line 9
-    if-eqz v0, :cond_0
-
-    .line 10
-    .line 11
     return-object v0
-
-    .line 12
-    :cond_0
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/MenuActionNative;->getType()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result p0
-
-    .line 16
-    if-eqz p0, :cond_5
-
-    .line 17
-    .line 18
-    const/4 v0, 0x1
-
-    .line 19
-    if-eq p0, v0, :cond_4
-
-    .line 20
-    .line 21
-    const/4 v0, 0x2
-
-    .line 22
-    if-eq p0, v0, :cond_3
-
-    .line 23
-    .line 24
-    const/4 v0, 0x3
-
-    .line 25
-    if-eq p0, v0, :cond_2
-
-    .line 26
-    .line 27
-    const/4 v0, 0x4
-
-    .line 28
-    if-eq p0, v0, :cond_1
-
-    .line 29
-    .line 30
-    const/4 p0, 0x0
-
-    .line 31
-    return-object p0
-
-    .line 32
-    :cond_1
-    sget-object p0, Lv3;->g:Lv3;
-
-    .line 33
-    .line 34
-    return-object p0
-
-    .line 35
-    :cond_2
-    sget-object p0, Lv3;->m:Lv3;
-
-    .line 36
-    .line 37
-    return-object p0
-
-    .line 38
-    :cond_3
-    sget-object p0, Lv3;->j:Lv3;
-
-    .line 39
-    .line 40
-    return-object p0
-
-    .line 41
-    :cond_4
-    sget-object p0, Lv3;->d:Lv3;
-
-    .line 42
-    .line 43
-    return-object p0
-
-    .line 44
-    :cond_5
-    sget-object p0, Lv3;->q:Lv3;
-
-    .line 45
-    .line 46
-    return-object p0
 .end method
 
-.method public static varargs xwzp(Lv3;[Leu/toneiv/ubktouch/action/model/MenuActionNative;)V
-    .locals 4
+
+# virtual methods
+.method public final xwzp()Ljava/util/ArrayList;
+    .locals 1
 
     .line 1
-    array-length v0, p1
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 2
-    const/4 v1, 0x0
-
     .line 3
-    :goto_0
-    if-ge v1, v0, :cond_0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 4
     .line 5
-    aget-object v2, p1, v1
-
     .line 6
+    iget-object p0, p0, Lw3;->a:[Lx3;
+
     .line 7
-    sget-object v3, Lw3;->xwzp:Ljava/util/EnumMap;
-
     .line 8
-    .line 9
-    invoke-virtual {v3, v2, p0}, Ljava/util/EnumMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0, p0}, Ljava/util/Collections;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
 
+    .line 9
     .line 10
     .line 11
+    sget-boolean p0, Leu/toneiv/preference/UbikiTouchUtil;->FLAVOR_CURSOR:Z
+
     .line 12
-    add-int/lit8 v1, v1, 0x1
-
     .line 13
-    .line 14
-    goto :goto_0
+    if-eqz p0, :cond_0
 
+    .line 14
     .line 15
+    sget-object p0, Lx3;->q:Lx3;
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    sget-object p0, Lx3;->g:Lx3;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 23
+    .line 24
+    .line 25
     :cond_0
-    return-void
+    return-object v0
 .end method

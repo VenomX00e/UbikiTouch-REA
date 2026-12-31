@@ -1,123 +1,80 @@
 .class public final Lm90;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic bgdu:Landroidx/fragment/app/tfhs;
+.field public bgdu:F
 
-.field public final synthetic nvkl:Z
+.field public nvkl:Z
 
-.field public final synthetic rqym:Landroid/view/View;
+.field public rqym:Lce1;
 
-.field public final synthetic tfhs:Landroidx/fragment/app/r;
+.field public tfhs:I
 
-.field public final synthetic xwzp:Landroid/view/ViewGroup;
+.field public xwzp:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/ViewGroup;Landroid/view/View;ZLandroidx/fragment/app/r;Landroidx/fragment/app/tfhs;)V
+.method public static xwzp(Lue1;Z)I
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lm90;->xwzp:Landroid/view/ViewGroup;
-
-    .line 2
-    .line 3
-    iput-object p2, p0, Lm90;->rqym:Landroid/view/View;
-
-    .line 4
-    .line 5
-    iput-boolean p3, p0, Lm90;->nvkl:Z
-
-    .line 6
-    .line 7
-    iput-object p4, p0, Lm90;->tfhs:Landroidx/fragment/app/r;
-
-    .line 8
-    .line 9
-    iput-object p5, p0, Lm90;->bgdu:Landroidx/fragment/app/tfhs;
-
-    .line 10
-    .line 11
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 2
-
-    .line 1
-    iget-object p1, p0, Lm90;->xwzp:Landroid/view/ViewGroup;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lm90;->rqym:Landroid/view/View;
-
-    .line 4
-    .line 5
-    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->endViewTransition(Landroid/view/View;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-boolean p1, p0, Lm90;->nvkl:Z
-
-    .line 9
-    .line 10
-    iget-object v1, p0, Lm90;->tfhs:Landroidx/fragment/app/r;
-
-    .line 11
-    .line 12
     if-eqz p1, :cond_0
 
-    .line 13
-    .line 14
-    iget p1, v1, Landroidx/fragment/app/r;->xwzp:I
+    .line 2
+    .line 3
+    iget-object p0, p0, Lue1;->e:Ljava/util/List;
 
+    .line 4
+    .line 5
+    invoke-static {p0}, Lkotlin/collections/CollectionsKt;->last(Ljava/util/List;)Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p0, Lve1;
+
+    .line 10
+    .line 11
+    iget p0, p0, Lve1;->xwzp:I
+
+    .line 12
+    .line 13
+    add-int/lit8 p0, p0, 0x1
+
+    .line 14
     .line 15
+    return p0
+
     .line 16
-    invoke-static {v0, p1}, Lyv1;->xwzp(Landroid/view/View;I)V
+    :cond_0
+    iget-object p0, p0, Lue1;->e:Ljava/util/List;
 
     .line 17
     .line 18
-    .line 19
-    :cond_0
-    iget-object p0, p0, Lm90;->bgdu:Landroidx/fragment/app/tfhs;
+    invoke-static {p0}, Lkotlin/collections/CollectionsKt;->first(Ljava/util/List;)Ljava/lang/Object;
 
+    .line 19
     .line 20
     .line 21
-    invoke-virtual {p0}, Landroidx/fragment/app/bgdu;->xwzp()V
+    move-result-object p0
 
     .line 22
+    check-cast p0, Lve1;
+
     .line 23
     .line 24
-    const/4 p0, 0x2
+    iget p0, p0, Lve1;->xwzp:I
 
     .line 25
-    invoke-static {p0}, Landroidx/fragment/app/m;->z(I)Z
-
     .line 26
+    add-int/lit8 p0, p0, -0x1
+
     .line 27
     .line 28
-    move-result p0
-
-    .line 29
-    if-eqz p0, :cond_1
-
-    .line 30
-    .line 31
-    invoke-static {v1}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 32
-    .line 33
-    .line 34
-    :cond_1
-    return-void
+    return p0
 .end method

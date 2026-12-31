@@ -1,6 +1,6 @@
 .class final enum Leu/toneiv/ubktouch/action/model/MenuActionNative$16;
 .super Leu/toneiv/ubktouch/action/model/MenuActionNative;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -94,11 +94,11 @@
     return-void
 .end method
 
-.method public static synthetic bgdu(Leu/toneiv/ubktouch/action/model/MenuActionNative$16;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Lon1;)Lon1;
+.method public static synthetic bgdu(Leu/toneiv/ubktouch/action/model/MenuActionNative$16;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Lpo1;)Lpo1;
     .locals 0
 
     .line 1
-    invoke-direct/range {p0 .. p5}, Leu/toneiv/ubktouch/action/model/MenuActionNative$16;->lambda$getPieItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Lon1;)Lon1;
+    invoke-direct/range {p0 .. p5}, Leu/toneiv/ubktouch/action/model/MenuActionNative$16;->lambda$getPieItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Lpo1;)Lpo1;
 
     .line 2
     .line 3
@@ -109,7 +109,7 @@
     return-object p0
 .end method
 
-.method private synthetic lambda$getPieItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Lon1;)Lon1;
+.method private synthetic lambda$getPieItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Lpo1;)Lpo1;
     .locals 7
 
     .line 1
@@ -117,7 +117,7 @@
 
     .line 2
     .line 3
-    new-instance v0, Lon1;
+    new-instance v0, Lpo1;
 
     .line 4
     .line 5
@@ -144,7 +144,7 @@
     move-object v5, p4
 
     .line 14
-    invoke-direct/range {v0 .. v6}, Lon1;-><init>(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;I)V
+    invoke-direct/range {v0 .. v6}, Lpo1;-><init>(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;I)V
 
     .line 15
     .line 16
@@ -174,7 +174,7 @@
 
     .line 6
     .line 7
-    new-instance p1, Lo3;
+    new-instance p1, Lq3;
 
     .line 8
     .line 9
@@ -186,12 +186,12 @@
     move-result v0
 
     .line 13
-    invoke-direct {p1, v0}, Lo3;-><init>(I)V
+    invoke-direct {p1, v0}, Lq3;-><init>(I)V
 
     .line 14
     .line 15
     .line 16
-    invoke-static {p0, p1}, Leu/toneiv/ubktouch/service/AccessibleService;->bgdu(Leu/toneiv/ubktouch/action/model/MenuAction;Lm4;)V
+    invoke-static {p0, p1}, Leu/toneiv/ubktouch/service/AccessibleService;->bgdu(Leu/toneiv/ubktouch/action/model/MenuAction;Lo4;)V
 
     .line 17
     .line 18
@@ -210,7 +210,7 @@
             "Leu/toneiv/ubktouch/model/preferences/AllPref;",
             ")",
             "Ljava/util/concurrent/CompletableFuture<",
-            "Lon1;",
+            "Lpo1;",
             ">;"
         }
     .end annotation
@@ -221,7 +221,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p0}, Lqk;->v(Leu/toneiv/ubktouch/action/model/MenuAction;)I
+    invoke-static {p0}, Ltk;->u(Leu/toneiv/ubktouch/action/model/MenuAction;)I
 
     .line 5
     .line 6

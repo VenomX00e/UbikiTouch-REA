@@ -1,17 +1,17 @@
-.class public interface abstract Lk4;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lk4;
+.super Lug1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract cjea(Ll4;Landroid/view/Menu;)Z
-.end method
+# instance fields
+.field public bgdu:Z
 
-.method public abstract mpow(Ll4;)V
-.end method
+.field public cjea:Z
 
-.method public abstract rqym(Ll4;Landroid/view/Menu;)Z
-.end method
+.field public nvkl:I
 
-.method public abstract tfhs(Ll4;Landroid/view/MenuItem;)Z
-.end method
+.field public rqym:I
+
+.field public tfhs:Z
+
+.field public xwzp:Z

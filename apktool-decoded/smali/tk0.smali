@@ -1,37 +1,97 @@
-.class public final synthetic Ltk0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Ltk0;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Lp83;
 
 
 # instance fields
-.field public final synthetic nvkl:Ljava/lang/Object;
+.field public rqym:Z
 
-.field public final synthetic rqym:Ljava/lang/Object;
-
-.field public final synthetic xwzp:I
+.field public final xwzp:Landroid/view/View;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;ILjava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    iput p2, p0, Ltk0;->xwzp:I
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ltk0;->rqym:Ljava/lang/Object;
-
     .line 4
+    const/4 v0, 0x0
+
     .line 5
-    iput-object p3, p0, Ltk0;->nvkl:Ljava/lang/Object;
+    iput-boolean v0, p0, Ltk0;->rqym:Z
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ltk0;->xwzp:Landroid/view/View;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bgdu(Ls83;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final cjea(Ls83;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final nvkl()V
+    .locals 2
+
+    .line 1
+    sget v0, Lhb2;->transition_pause_alpha:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget-object p0, p0, Ltk0;->xwzp:Landroid/view/View;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, v0, v1}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 1
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 2
+    .line 3
+    sget-object v0, Lji3;->xwzp:Lpi3;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Ltk0;->xwzp:Landroid/view/View;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p0, p1}, Lyn2;->v(Landroid/view/View;F)V
 
     .line 8
     .line 9
@@ -39,161 +99,195 @@
     return-void
 .end method
 
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
 
-# virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 2
+    const/4 v0, 0x0
+
+    .line 25
+    invoke-virtual {p0, p1, v0}, Ltk0;->onAnimationEnd(Landroid/animation/Animator;Z)V
+
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;Z)V
+    .locals 1
 
     .line 1
-    iget v0, p0, Ltk0;->xwzp:I
+    iget-boolean p1, p0, Ltk0;->rqym:Z
 
     .line 2
     .line 3
-    iget-object v1, p0, Ltk0;->nvkl:Ljava/lang/Object;
+    iget-object p0, p0, Ltk0;->xwzp:Landroid/view/View;
 
     .line 4
     .line 5
-    iget-object p0, p0, Ltk0;->rqym:Ljava/lang/Object;
+    if-eqz p1, :cond_0
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    const/4 p1, 0x0
 
     .line 8
-    .line 9
-    .line 10
-    check-cast p0, Lon1;
+    const/4 v0, 0x0
 
+    .line 9
+    invoke-virtual {p0, p1, v0}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
+
+    .line 10
     .line 11
     .line 12
-    check-cast v1, [Lon1;
+    :cond_0
+    if-nez p2, :cond_1
 
     .line 13
     .line 14
-    check-cast p1, Lon1;
+    sget-object p1, Lji3;->xwzp:Lpi3;
 
     .line 15
     .line 16
-    iput-object p1, p0, Lon1;->j:Lon1;
+    const/high16 p2, 0x3f800000    # 1.0f
 
     .line 17
     .line 18
-    const/4 p1, 0x0
+    invoke-virtual {p1, p0, p2}, Lyn2;->v(Landroid/view/View;F)V
 
     .line 19
-    aput-object p0, v1, p1
+    .line 20
+    .line 21
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_1
+    return-void
+.end method
+
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Ltk0;->xwzp:Landroid/view/View;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->hasOverlappingRendering()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Landroid/view/View;->getLayerType()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 v0, 0x1
+
+    .line 16
+    iput-boolean v0, p0, Ltk0;->rqym:Z
+
+    .line 17
+    .line 18
+    const/4 p0, 0x2
+
+    .line 19
+    const/4 v0, 0x0
+
+    .line 20
+    invoke-virtual {p1, p0, v0}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_0
+    return-void
+.end method
+
+.method public final rqym()V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Ltk0;->xwzp:Landroid/view/View;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    sget-object v0, Lji3;->xwzp:Lpi3;
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, p0}, Lyn2;->o(Landroid/view/View;)F
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 17
+    :goto_0
+    sget v1, Lhb2;->transition_pause_alpha:I
+
+    .line 18
+    .line 19
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 20
     .line 21
-    return-void
-
     .line 22
-    :pswitch_0
-    check-cast p0, Ljava/lang/String;
+    move-result-object v0
 
     .line 23
-    .line 24
-    check-cast v1, Lce2;
+    invoke-virtual {p0, v1, v0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
+    .line 24
     .line 25
     .line 26
-    check-cast p1, Landroid/graphics/drawable/Drawable;
-
-    .line 27
-    .line 28
-    iget-object v0, v1, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v0
-
-    .line 34
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 35
-    .line 36
-    .line 37
-    move-result p0
-
-    .line 38
-    if-eqz p0, :cond_0
-
-    .line 39
-    .line 40
-    iget-object p0, v1, Lce2;->d:Landroidx/appcompat/widget/AppCompatImageView;
-
-    .line 41
-    .line 42
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/AppCompatImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 43
-    .line 44
-    .line 45
-    :cond_0
     return-void
+.end method
 
-    .line 46
-    :pswitch_1
-    check-cast p0, Ljava/lang/String;
+.method public final tfhs(Ls83;)V
+    .locals 0
 
-    .line 47
-    .line 48
-    check-cast v1, Lvk0;
-
-    .line 49
-    .line 50
-    check-cast p1, Landroid/graphics/drawable/Drawable;
-
-    .line 51
-    .line 52
-    iget-object v0, v1, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
-
-    .line 53
-    .line 54
-    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object v0
-
-    .line 58
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 59
-    .line 60
-    .line 61
-    move-result p0
-
-    .line 62
-    if-eqz p0, :cond_1
-
-    .line 63
-    .line 64
-    iget-object p0, v1, Lvk0;->cjea:Landroidx/appcompat/widget/AppCompatImageView;
-
-    .line 65
-    .line 66
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/AppCompatImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 67
-    .line 68
-    .line 69
-    :cond_1
+    .line 1
     return-void
+.end method
 
-    .line 70
-    nop
+.method public final xwzp(Ls83;)V
+    .locals 0
 
-    .line 71
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 1
+    return-void
 .end method

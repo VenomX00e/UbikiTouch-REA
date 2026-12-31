@@ -1,72 +1,56 @@
 .class public final Ltv1;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
+.field public rqym:I
 
-.field public final synthetic b:Luv1;
-
-.field public c:I
-
-
-# direct methods
-.method public constructor <init>(Luv1;Lr40;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Ltv1;->b:Luv1;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p2}, Lr40;-><init>(Lq40;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public xwzp:I
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method public xwzp(Landroidx/recyclerview/widget/mpow;)V
     .locals 1
 
     .line 1
-    iput-object p1, p0, Ltv1;->a:Ljava/lang/Object;
+    iget-object p1, p1, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
 
     .line 2
     .line 3
-    iget p1, p0, Ltv1;->c:I
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
+    move-result v0
+
     .line 7
-    or-int/2addr p1, v0
+    iput v0, p0, Ltv1;->xwzp:I
 
     .line 8
-    iput p1, p0, Ltv1;->c:I
-
     .line 9
-    .line 10
-    iget-object p1, p0, Ltv1;->b:Luv1;
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
 
+    .line 10
     .line 11
     .line 12
-    const/4 v0, 0x0
+    move-result v0
 
     .line 13
-    invoke-virtual {p1, v0, p0}, Luv1;->rqym(Lux0;Lr40;)Ljava/lang/Object;
+    iput v0, p0, Ltv1;->rqym:I
 
     .line 14
     .line 15
-    .line 16
-    move-result-object p0
+    invoke-virtual {p1}, Landroid/view/View;->getRight()I
 
+    .line 16
     .line 17
-    return-object p0
+    .line 18
+    invoke-virtual {p1}, Landroid/view/View;->getBottom()I
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
 .end method

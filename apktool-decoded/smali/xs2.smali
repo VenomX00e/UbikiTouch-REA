@@ -1,390 +1,90 @@
-.class public final Lxs2;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public bgdu:F
-
-.field public final cjea:Ljava/util/ArrayList;
-
-.field public final mpow:Ljava/util/ArrayList;
-
-.field public nvkl:F
-
-.field public rqym:F
-
-.field public tfhs:F
-
-.field public xwzp:F
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lxs2;->cjea:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Lxs2;->mpow:Ljava/util/ArrayList;
-
-    .line 17
-    .line 18
-    const/4 v0, 0x0
-
-    .line 19
-    const/high16 v1, 0x43870000    # 270.0f
-
-    .line 20
-    .line 21
-    invoke-virtual {p0, v0, v1, v0}, Lxs2;->tfhs(FFF)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-void
-.end method
+.class public final enum Lxs2;
+.super Lit2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final nvkl(FF)V
+.method public final xwzp(Landroid/content/Context;)Lxx0;
     .locals 4
 
     .line 1
-    new-instance v0, Lus2;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lvs2;-><init>()V
-
     .line 4
-    .line 5
-    .line 6
-    iput p1, v0, Lus2;->rqym:F
+    move-result-object v0
 
+    .line 5
+    invoke-virtual {p0, p1}, Lit2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
+
+    .line 6
     .line 7
     .line 8
-    iput p2, v0, Lus2;->nvkl:F
+    move-result-object p1
 
     .line 9
+    new-instance v1, Landroid/os/Bundle;
+
     .line 10
-    iget-object v1, p0, Lxs2;->cjea:Ljava/util/ArrayList;
-
     .line 11
-    .line 12
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
+    .line 12
     .line 13
     .line 14
+    const-string v2, "PREFERENCES_RES_ID"
+
     .line 15
-    new-instance v1, Lss2;
-
     .line 16
+    iget v3, p0, Lit2;->cjea:I
+
     .line 17
-    iget v2, p0, Lxs2;->rqym:F
-
     .line 18
-    .line 19
-    iget v3, p0, Lxs2;->nvkl:F
+    invoke-virtual {v1, v2, v3}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
 
+    .line 19
     .line 20
     .line 21
-    invoke-direct {v1, v0, v2, v3}, Lss2;-><init>(Lus2;FF)V
+    const-string v2, "PREFERENCES_ROOT_KEY"
 
     .line 22
     .line 23
-    .line 24
-    invoke-virtual {v1}, Lss2;->rqym()F
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v0
-
-    .line 28
-    const/high16 v2, 0x43870000    # 270.0f
-
-    .line 29
-    .line 30
-    add-float/2addr v0, v2
-
-    .line 31
-    invoke-virtual {v1}, Lss2;->rqym()F
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v3
-
-    .line 35
-    add-float/2addr v3, v2
-
-    .line 36
-    invoke-virtual {p0, v0}, Lxs2;->xwzp(F)V
-
-    .line 37
-    .line 38
-    .line 39
-    iget-object v0, p0, Lxs2;->mpow:Ljava/util/ArrayList;
-
-    .line 40
-    .line 41
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    iput v3, p0, Lxs2;->tfhs:F
-
-    .line 45
-    .line 46
-    iput p1, p0, Lxs2;->rqym:F
-
-    .line 47
-    .line 48
-    iput p2, p0, Lxs2;->nvkl:F
-
-    .line 49
-    .line 50
-    return-void
-.end method
-
-.method public final rqym(Landroid/graphics/Matrix;Landroid/graphics/Path;)V
-    .locals 3
-
-    .line 1
-    iget-object p0, p0, Lxs2;->cjea:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/4 v1, 0x0
-
-    .line 8
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v2
-
-    .line 14
-    check-cast v2, Lvs2;
-
-    .line 15
-    .line 16
-    invoke-virtual {v2, p1, p2}, Lvs2;->xwzp(Landroid/graphics/Matrix;Landroid/graphics/Path;)V
-
-    .line 17
-    .line 18
-    .line 19
-    add-int/lit8 v1, v1, 0x1
-
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_0
-    return-void
-.end method
-
-.method public final tfhs(FFF)V
-    .locals 1
-
-    .line 1
-    iput p1, p0, Lxs2;->xwzp:F
-
-    .line 2
-    .line 3
-    const/4 v0, 0x0
-
-    .line 4
-    iput v0, p0, Lxs2;->rqym:F
-
-    .line 5
-    .line 6
-    iput p1, p0, Lxs2;->nvkl:F
-
-    .line 7
-    .line 8
-    iput p2, p0, Lxs2;->tfhs:F
-
-    .line 9
-    .line 10
-    add-float/2addr p2, p3
-
-    .line 11
-    const/high16 p1, 0x43b40000    # 360.0f
-
-    .line 12
-    .line 13
-    rem-float/2addr p2, p1
-
-    .line 14
-    iput p2, p0, Lxs2;->bgdu:F
-
-    .line 15
-    .line 16
-    iget-object p1, p0, Lxs2;->cjea:Ljava/util/ArrayList;
-
-    .line 17
-    .line 18
-    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
-
-    .line 19
-    .line 20
-    .line 21
-    iget-object p0, p0, Lxs2;->mpow:Ljava/util/ArrayList;
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
+    iget-object p0, p0, Lit2;->a:Ljava/lang/String;
 
     .line 24
     .line 25
-    .line 26
-    return-void
-.end method
-
-.method public final xwzp(F)V
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lxs2;->tfhs:F
-
-    .line 2
-    .line 3
-    cmpl-float v1, v0, p1
-
-    .line 4
-    .line 5
-    if-nez v1, :cond_0
-
-    .line 6
-    .line 7
-    goto :goto_0
-
-    .line 8
-    :cond_0
-    sub-float v0, p1, v0
-
-    .line 9
-    .line 10
-    const/high16 v1, 0x43b40000    # 360.0f
-
-    .line 11
-    .line 12
-    add-float/2addr v0, v1
-
-    .line 13
-    rem-float/2addr v0, v1
-
-    .line 14
-    const/high16 v1, 0x43340000    # 180.0f
-
-    .line 15
-    .line 16
-    cmpl-float v1, v0, v1
-
-    .line 17
-    .line 18
-    if-lez v1, :cond_1
-
-    .line 19
-    .line 20
-    :goto_0
-    return-void
-
-    .line 21
-    :cond_1
-    new-instance v1, Lts2;
-
-    .line 22
-    .line 23
-    iget v2, p0, Lxs2;->rqym:F
-
-    .line 24
-    .line 25
-    iget v3, p0, Lxs2;->nvkl:F
+    invoke-virtual {v1, v2, p0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 26
     .line 27
-    invoke-direct {v1, v2, v3, v2, v3}, Lts2;-><init>(FFFF)V
-
     .line 28
+    const-string p0, "PREFERENCES_NAME"
+
     .line 29
     .line 30
-    iget v2, p0, Lxs2;->tfhs:F
+    invoke-virtual {v1, p0, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 31
     .line 32
-    iput v2, v1, Lts2;->cjea:F
-
     .line 33
+    new-instance p0, Let0;
+
     .line 34
-    iput v0, v1, Lts2;->mpow:F
-
     .line 35
-    .line 36
-    new-instance v0, Lrs2;
+    invoke-direct {p0}, Let0;-><init>()V
 
+    .line 36
     .line 37
     .line 38
-    invoke-direct {v0, v1}, Lrs2;-><init>(Lts2;)V
+    iput-object p1, p0, Lxx0;->l:Ljava/lang/String;
 
     .line 39
     .line 40
-    .line 41
-    iget-object v1, p0, Lxs2;->mpow:Ljava/util/ArrayList;
+    invoke-virtual {p0, v1}, Landroidx/fragment/app/e;->setArguments(Landroid/os/Bundle;)V
 
+    .line 41
     .line 42
     .line 43
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 44
-    .line 45
-    .line 46
-    iput p1, p0, Lxs2;->tfhs:F
-
-    .line 47
-    .line 48
-    return-void
+    return-object p0
 .end method

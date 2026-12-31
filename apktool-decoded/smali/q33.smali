@@ -1,170 +1,50 @@
 .class public final Lq33;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/text/TextWatcher;
+.super Lu40;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/android/material/textfield/TextInputLayout;
+.field public a:Lg23;
 
-.field public cjea:I
+.field public synthetic b:Ljava/lang/Object;
 
-.field public final synthetic mpow:Landroid/widget/EditText;
-
-
-# direct methods
-.method public constructor <init>(Lcom/google/android/material/textfield/TextInputLayout;Landroid/widget/EditText;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lq33;->a:Lcom/google/android/material/textfield/TextInputLayout;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lq33;->mpow:Landroid/widget/EditText;
-
-    .line 7
-    .line 8
-    invoke-virtual {p2}, Landroid/widget/TextView;->getLineCount()I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p1
-
-    .line 12
-    iput p1, p0, Lq33;->cjea:I
-
-    .line 13
-    .line 14
-    return-void
-.end method
+.field public c:I
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 3
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lq33;->a:Lcom/google/android/material/textfield/TextInputLayout;
+    iput-object p1, p0, Lq33;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget-boolean v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->z0:Z
+    iget p1, p0, Lq33;->c:I
 
     .line 4
     .line 5
-    xor-int/lit8 v1, v1, 0x1
+    const/high16 v0, -0x80000000
 
     .line 6
     .line 7
-    const/4 v2, 0x0
+    or-int/2addr p1, v0
 
     .line 8
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/material/textfield/TextInputLayout;->p(ZZ)V
+    iput p1, p0, Lq33;->c:I
 
     .line 9
     .line 10
+    const/4 p1, 0x0
+
     .line 11
-    iget-boolean v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->j:Z
+    invoke-static {p1, p0}, Lx33;->nvkl(Lg23;Lu40;)Ljava/lang/Object;
 
     .line 12
     .line 13
-    if-eqz v1, :cond_0
-
     .line 14
+    move-result-object p0
+
     .line 15
-    invoke-virtual {v0, p1}, Lcom/google/android/material/textfield/TextInputLayout;->i(Landroid/text/Editable;)V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    iget-boolean v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->r:Z
-
-    .line 19
-    .line 20
-    if-eqz v1, :cond_1
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, p1}, Lcom/google/android/material/textfield/TextInputLayout;->q(Landroid/text/Editable;)V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_1
-    iget-object p1, p0, Lq33;->mpow:Landroid/widget/EditText;
-
-    .line 26
-    .line 27
-    invoke-virtual {p1}, Landroid/widget/TextView;->getLineCount()I
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v1
-
-    .line 31
-    iget v2, p0, Lq33;->cjea:I
-
-    .line 32
-    .line 33
-    if-eq v1, v2, :cond_3
-
-    .line 34
-    .line 35
-    if-ge v1, v2, :cond_2
-
-    .line 36
-    .line 37
-    invoke-virtual {p1}, Landroid/view/View;->getMinimumHeight()I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v2
-
-    .line 41
-    iget v0, v0, Lcom/google/android/material/textfield/TextInputLayout;->s0:I
-
-    .line 42
-    .line 43
-    if-eq v2, v0, :cond_2
-
-    .line 44
-    .line 45
-    invoke-virtual {p1, v0}, Landroid/view/View;->setMinimumHeight(I)V
-
-    .line 46
-    .line 47
-    .line 48
-    :cond_2
-    iput v1, p0, Lq33;->cjea:I
-
-    .line 49
-    .line 50
-    :cond_3
-    return-void
-.end method
-
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
+    return-object p0
 .end method

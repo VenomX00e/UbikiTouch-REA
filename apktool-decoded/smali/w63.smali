@@ -1,241 +1,269 @@
-.class public abstract Lw63;
+.class public final Lw63;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final rqym:Ljava/lang/reflect/Method;
+# instance fields
+.field public final nvkl:J
 
-.field public static final xwzp:J
+.field public final rqym:Ljava/lang/String;
+
+.field public final xwzp:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public constructor <init>(JLjava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    const-class v0, Ljava/lang/String;
+    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const-class v1, Landroid/os/Trace;
-
     .line 4
-    .line 5
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
-    const/16 v3, 0x1d
+    iput-object p3, p0, Lw63;->xwzp:Ljava/lang/String;
 
     .line 8
     .line 9
-    if-ge v2, v3, :cond_0
+    iput-object p4, p0, Lw63;->rqym:Ljava/lang/String;
 
     .line 10
     .line 11
-    :try_start_0
-    const-string v2, "TRACE_TAG_APP"
+    iput-wide p1, p0, Lw63;->nvkl:J
 
     .line 12
     .line 13
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v2
-
-    .line 17
-    const/4 v3, 0x0
-
-    .line 18
-    invoke-virtual {v2, v3}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-wide v2
-
-    .line 22
-    sput-wide v2, Lw63;->xwzp:J
-
-    .line 23
-    .line 24
-    const-string v2, "isTagEnabled"
-
-    .line 25
-    .line 26
-    sget-object v3, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
-    .line 27
-    .line 28
-    filled-new-array {v3}, [Ljava/lang/Class;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v4
-
-    .line 32
-    invoke-virtual {v1, v2, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object v2
-
-    .line 36
-    sput-object v2, Lw63;->rqym:Ljava/lang/reflect/Method;
-
-    .line 37
-    .line 38
-    const-string v2, "asyncTraceBegin"
-
-    .line 39
-    .line 40
-    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    .line 41
-    .line 42
-    filled-new-array {v3, v0, v4}, [Ljava/lang/Class;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v5
-
-    .line 46
-    invoke-virtual {v1, v2, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 47
-    .line 48
-    .line 49
-    const-string v2, "asyncTraceEnd"
-
-    .line 50
-    .line 51
-    filled-new-array {v3, v0, v4}, [Ljava/lang/Class;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v5
-
-    .line 55
-    invoke-virtual {v1, v2, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 56
-    .line 57
-    .line 58
-    const-string v2, "traceCounter"
-
-    .line 59
-    .line 60
-    filled-new-array {v3, v0, v4}, [Ljava/lang/Class;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object v0
-
-    .line 64
-    invoke-virtual {v1, v2, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 65
-    .line 66
-    .line 67
-    :catch_0
-    :cond_0
     return-void
 .end method
 
-.method public static xwzp()Z
-    .locals 5
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    if-ne p0, p1, :cond_0
 
     .line 2
     .line 3
-    const/16 v1, 0x1d
+    goto :goto_1
 
     .line 4
+    :cond_0
+    instance-of v0, p1, Lw63;
+
     .line 5
-    if-lt v0, v1, :cond_0
-
     .line 6
+    if-nez v0, :cond_1
+
     .line 7
-    invoke-static {}, Llk;->tfhs()Z
-
     .line 8
-    .line 9
-    .line 10
-    move-result v0
+    goto :goto_0
 
+    .line 9
+    :cond_1
+    check-cast p1, Lw63;
+
+    .line 10
     .line 11
-    return v0
+    iget-object v0, p0, Lw63;->xwzp:Ljava/lang/String;
 
     .line 12
-    :cond_0
-    const/4 v0, 0x0
-
     .line 13
-    :try_start_0
-    sget-object v1, Lw63;->rqym:Ljava/lang/reflect/Method;
+    iget-object v1, p1, Lw63;->xwzp:Ljava/lang/String;
 
     .line 14
     .line 15
-    const/4 v2, 0x1
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 16
-    new-array v2, v2, [Ljava/lang/Object;
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    if-nez v0, :cond_2
+
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_2
+    iget-object v0, p0, Lw63;->rqym:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    iget-object v1, p1, Lw63;->rqym:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    if-nez v0, :cond_3
+
+    .line 31
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_3
+    iget-wide v0, p0, Lw63;->nvkl:J
+
+    .line 34
+    .line 35
+    iget-wide p0, p1, Lw63;->nvkl:J
+
+    .line 36
+    .line 37
+    cmp-long p0, v0, p0
+
+    .line 38
+    .line 39
+    if-eqz p0, :cond_4
+
+    .line 40
+    .line 41
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 42
+    return p0
+
+    .line 43
+    :cond_4
+    :goto_1
+    const/4 p0, 0x1
+
+    .line 44
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lw63;->xwzp:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lw63;->rqym:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    add-int/2addr v1, v0
+
+    .line 16
+    mul-int/lit8 v1, v1, 0x1f
 
     .line 17
     .line 18
-    sget-wide v3, Lw63;->xwzp:J
+    iget-wide v2, p0, Lw63;->nvkl:J
 
     .line 19
     .line 20
-    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v2, v3}, Ljava/lang/Long;->hashCode(J)I
 
     .line 21
     .line 22
     .line 23
-    move-result-object v3
+    move-result p0
 
     .line 24
-    aput-object v3, v2, v0
+    add-int/2addr p0, v1
 
     .line 25
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    const-string v0, ", ownerId="
+
+    .line 2
+    .line 3
+    const-string v1, ", waitingMs="
+
+    .line 4
+    .line 5
+    const-string v2, "TimerInfo(id="
+
+    .line 6
+    .line 7
+    iget-object v3, p0, Lw63;->xwzp:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    iget-object v4, p0, Lw63;->rqym:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-static {v2, v3, v0, v4, v1}, Lwx2;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iget-wide v1, p0, Lw63;->nvkl:J
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    const-string p0, ")"
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 26
-    const/4 v3, 0x0
-
     .line 27
-    invoke-virtual {v1, v3, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 28
+    move-result-object p0
+
     .line 29
-    .line 30
-    move-result-object v1
-
-    .line 31
-    check-cast v1, Ljava/lang/Boolean;
-
-    .line 32
-    .line 33
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 37
-    :catch_0
-    return v0
+    return-object p0
 .end method

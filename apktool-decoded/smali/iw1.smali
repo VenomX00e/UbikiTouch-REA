@@ -1,223 +1,469 @@
 .class public final Liw1;
-.super Lj93;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final rqym:Lhw1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:I
+.field public final bgdu:I
+
+.field public final cjea:Landroid/graphics/drawable/Drawable;
+
+.field public final nvkl:Ljava/lang/String;
+
+.field public final rqym:Ljava/lang/String;
+
+.field public final tfhs:Z
+
+.field public final xwzp:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILandroid/graphics/drawable/Drawable;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Liw1;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    const/4 v1, 0x2
-
     .line 4
-    invoke-direct {v0, v1}, Liw1;-><init>(I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
     .line 7
-    new-instance v1, Lhw1;
+    iput-object p1, p0, Liw1;->xwzp:Ljava/lang/String;
 
     .line 8
     .line 9
-    const/4 v2, 0x0
+    iput-object p2, p0, Liw1;->rqym:Ljava/lang/String;
 
     .line 10
-    invoke-direct {v1, v0, v2}, Lhw1;-><init>(Lj93;I)V
-
     .line 11
+    iput-object p3, p0, Liw1;->nvkl:Ljava/lang/String;
+
     .line 12
     .line 13
-    sput-object v1, Liw1;->rqym:Lhw1;
+    iput-boolean p4, p0, Liw1;->tfhs:Z
 
     .line 14
     .line 15
-    return-void
-.end method
+    iput p5, p0, Liw1;->bgdu:I
 
-.method public constructor <init>(I)V
-    .locals 0
+    .line 16
+    .line 17
+    iput-object p6, p0, Liw1;->cjea:Landroid/graphics/drawable/Drawable;
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Liw1;->xwzp:I
-
-    .line 5
-    .line 6
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl(Lz91;Ljava/lang/Object;)V
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    check-cast p2, Ljava/lang/Number;
+    if-ne p0, p1, :cond_0
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Lz91;->h(Ljava/lang/Number;)V
+    goto :goto_1
 
     .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final rqym(Lx91;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    invoke-virtual {p1}, Lx91;->o()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
+    :cond_0
+    instance-of v0, p1, Liw1;
 
     .line 5
-    invoke-static {v0}, Lrw2;->r(I)I
-
     .line 6
+    if-nez v0, :cond_1
+
     .line 7
     .line 8
-    move-result v1
+    goto :goto_0
 
     .line 9
-    const/4 v2, 0x5
+    :cond_1
+    check-cast p1, Liw1;
 
     .line 10
-    if-eq v1, v2, :cond_1
-
     .line 11
-    .line 12
-    const/4 v2, 0x6
+    iget-object v0, p0, Liw1;->xwzp:Ljava/lang/String;
 
+    .line 12
     .line 13
-    if-eq v1, v2, :cond_1
+    iget-object v1, p1, Liw1;->xwzp:Ljava/lang/String;
 
     .line 14
     .line 15
-    const/16 p0, 0x8
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 16
     .line 17
-    if-ne v1, p0, :cond_0
-
     .line 18
+    move-result v0
+
     .line 19
-    invoke-virtual {p1}, Lx91;->k()V
+    if-nez v0, :cond_2
 
     .line 20
     .line 21
+    goto :goto_0
+
     .line 22
-    const/4 p0, 0x0
+    :cond_2
+    iget-object v0, p0, Liw1;->rqym:Ljava/lang/String;
 
     .line 23
-    return-object p0
-
     .line 24
-    :cond_0
-    new-instance p0, Lt91;
+    iget-object v1, p1, Liw1;->rqym:Ljava/lang/String;
 
     .line 25
     .line 26
-    invoke-static {v0}, Lrw2;->s(I)Ljava/lang/String;
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 27
     .line 28
     .line 29
-    move-result-object v0
+    move-result v0
 
     .line 30
-    const/4 v1, 0x0
+    if-nez v0, :cond_3
 
     .line 31
-    invoke-virtual {p1, v1}, Lx91;->a(Z)Ljava/lang/String;
-
     .line 32
-    .line 33
-    .line 34
-    move-result-object p1
+    goto :goto_0
 
+    .line 33
+    :cond_3
+    iget-object v0, p0, Liw1;->nvkl:Ljava/lang/String;
+
+    .line 34
     .line 35
-    new-instance v1, Ljava/lang/StringBuilder;
+    iget-object v1, p1, Liw1;->nvkl:Ljava/lang/String;
 
     .line 36
     .line 37
-    const-string v2, "Expecting number, got: "
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 38
     .line 39
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    .line 40
+    move-result v0
+
+    .line 41
+    if-nez v0, :cond_4
+
+    .line 42
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :cond_4
+    iget-boolean v0, p0, Liw1;->tfhs:Z
+
+    .line 45
+    .line 46
+    iget-boolean v1, p1, Liw1;->tfhs:Z
+
+    .line 47
+    .line 48
+    if-eq v0, v1, :cond_5
+
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_5
+    iget v0, p0, Liw1;->bgdu:I
+
+    .line 52
+    .line 53
+    iget v1, p1, Liw1;->bgdu:I
+
+    .line 54
+    .line 55
+    if-eq v0, v1, :cond_6
+
+    .line 56
+    .line 57
+    goto :goto_0
+
+    .line 58
+    :cond_6
+    iget-object p0, p0, Liw1;->cjea:Landroid/graphics/drawable/Drawable;
+
+    .line 59
+    .line 60
+    iget-object p1, p1, Liw1;->cjea:Landroid/graphics/drawable/Drawable;
+
+    .line 61
+    .line 62
+    invoke-static {p0, p1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 63
+    .line 64
+    .line 65
+    move-result p0
+
+    .line 66
+    if-nez p0, :cond_7
+
+    .line 67
+    .line 68
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 69
+    return p0
+
+    .line 70
+    :cond_7
+    :goto_1
+    const/4 p0, 0x1
+
+    .line 71
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Liw1;->xwzp:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget-object v2, p0, Liw1;->rqym:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    add-int/2addr v2, v0
+
+    .line 17
+    mul-int/2addr v2, v1
+
+    .line 18
+    const/4 v0, 0x0
+
+    .line 19
+    iget-object v3, p0, Liw1;->nvkl:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    if-nez v3, :cond_0
+
+    .line 22
+    .line 23
+    move v3, v0
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    invoke-virtual {v3}, Ljava/lang/String;->hashCode()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v3
+
+    .line 29
+    :goto_0
+    add-int/2addr v2, v3
+
+    .line 30
+    mul-int/2addr v2, v1
+
+    .line 31
+    iget-boolean v3, p0, Liw1;->tfhs:Z
+
+    .line 32
+    .line 33
+    invoke-static {v2, v1, v3}, Lvw1;->a(IIZ)I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v2
+
+    .line 37
+    iget v3, p0, Liw1;->bgdu:I
+
+    .line 38
+    .line 39
+    invoke-static {v3, v2, v1}, Lwx2;->bgdu(III)I
 
     .line 40
     .line 41
     .line 42
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result v1
+
+    .line 43
+    iget-object p0, p0, Liw1;->cjea:Landroid/graphics/drawable/Drawable;
+
+    .line 44
+    .line 45
+    if-nez p0, :cond_1
+
+    .line 46
+    .line 47
+    goto :goto_1
+
+    .line 48
+    :cond_1
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    :goto_1
+    add-int/2addr v1, v0
+
+    .line 53
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    const-string v0, ", title="
+
+    .line 2
+    .line 3
+    const-string v1, ", subtitle="
+
+    .line 4
+    .line 5
+    const-string v2, "NodeInfo(id="
+
+    .line 6
+    .line 7
+    iget-object v3, p0, Liw1;->xwzp:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    iget-object v4, p0, Liw1;->rqym:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-static {v2, v3, v0, v4, v1}, Lwx2;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iget-object v1, p0, Liw1;->nvkl:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    const-string v1, ", isRoot="
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    iget-boolean v1, p0, Liw1;->tfhs:Z
+
+    .line 26
+    .line 27
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 28
+    .line 29
+    .line 30
+    const-string v1, ", iconRes="
+
+    .line 31
+    .line 32
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 33
+    .line 34
+    .line 35
+    iget v1, p0, Liw1;->bgdu:I
+
+    .line 36
+    .line 37
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    const-string v1, ", appIcon="
+
+    .line 41
+    .line 42
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 43
     .line 44
     .line 45
-    const-string v0, "; at path "
+    iget-object p0, p0, Liw1;->cjea:Landroid/graphics/drawable/Drawable;
 
     .line 46
     .line 47
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 48
     .line 49
     .line 50
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string p0, ")"
 
     .line 51
     .line 52
-    .line 53
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 53
     .line 54
     .line 55
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 56
-    move-result-object p1
-
     .line 57
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
     .line 58
-    .line 59
-    .line 60
-    throw p0
-
-    .line 61
-    :cond_1
-    iget p0, p0, Liw1;->xwzp:I
-
-    .line 62
-    .line 63
-    invoke-static {p0, p1}, Lyv1;->rqym(ILx91;)Ljava/lang/Number;
-
-    .line 64
-    .line 65
-    .line 66
     move-result-object p0
 
-    .line 67
+    .line 59
     return-object p0
 .end method

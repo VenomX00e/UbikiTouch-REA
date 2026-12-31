@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/ListFavoriteAppsAdapter;
 .super Landroidx/recyclerview/widget/nvkl;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -85,7 +85,7 @@
     const/4 v0, 0x1
 
     .line 6
-    invoke-static {v0, p1, p0}, Lvj1;->S(ILandroid/content/Context;Ljava/lang/String;)V
+    invoke-static {v0, p1, p0}, Ltk1;->S(ILandroid/content/Context;Ljava/lang/String;)V
 
     .line 7
     .line 8
@@ -168,7 +168,7 @@
 
     .line 7
     .line 8
-    goto :goto_0
+    goto :goto_1
 
     .line 9
     :cond_0
@@ -192,7 +192,7 @@
 
     .line 18
     .line 19
-    goto :goto_0
+    goto :goto_1
 
     .line 20
     :cond_1
@@ -229,7 +229,7 @@
     move-result-object v1
 
     .line 37
-    invoke-static {v1}, Lr62;->u(Ljava/util/Comparator;)Leu/toneiv/ubktouch/model/FavoriteAppsSlots;
+    invoke-static {v1}, Lo72;->u(Ljava/util/Comparator;)Leu/toneiv/ubktouch/model/FavoriteAppsSlots;
 
     .line 38
     .line 39
@@ -242,7 +242,7 @@
     .line 42
     .line 43
     .line 44
-    invoke-static {p2, v1}, Lr62;->W(Landroid/content/Context;Leu/toneiv/ubktouch/model/FavoriteAppsSlots;)V
+    invoke-static {p2, v1}, Lo72;->W(Landroid/content/Context;Leu/toneiv/ubktouch/model/FavoriteAppsSlots;)V
 
     .line 45
     .line 46
@@ -251,7 +251,7 @@
 
     .line 48
     .line 49
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_3
 
     .line 50
     .line 51
@@ -263,29 +263,54 @@
     move-result-object p2
 
     .line 55
-    invoke-virtual {v0}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->getComponentName()Landroid/content/ComponentName;
+    instance-of v1, v0, Leu/toneiv/ubktouch/action/model/MenuActionProfileApp;
 
     .line 56
     .line 57
-    .line 58
-    move-result-object v0
+    if-eqz v1, :cond_2
 
+    .line 58
     .line 59
-    invoke-virtual {v0}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
+    check-cast v0, Leu/toneiv/ubktouch/action/model/MenuActionProfileApp;
 
     .line 60
     .line 61
+    invoke-static {v0}, Lq82;->xwzp(Leu/toneiv/ubktouch/action/model/MenuActionProfileApp;)Ljava/lang/String;
+
     .line 62
+    .line 63
+    .line 64
     move-result-object v0
 
-    .line 63
-    invoke-interface {p0, p1, p2, v0}, Leu/toneiv/preference/AddFavoritelistAppListener;->onRemove(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 64
     .line 65
+    goto :goto_0
+
     .line 66
     :cond_2
+    invoke-virtual {v0}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->getComponentName()Landroid/content/ComponentName;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v0
+
+    .line 70
+    invoke-virtual {v0}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v0
+
+    .line 74
     :goto_0
+    invoke-interface {p0, p1, p2, v0}, Leu/toneiv/preference/AddFavoritelistAppListener;->onRemove(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 75
+    .line 76
+    .line 77
+    :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -513,7 +538,7 @@
     move-result-object v2
 
     .line 77
-    sget v3, Lub2;->favorite_apps_empty_cell:I
+    sget v3, Lqc2;->favorite_apps_empty_cell:I
 
     .line 78
     .line 79
@@ -535,11 +560,11 @@
 
     .line 87
     .line 88
-    new-instance v2, Lvg1;
+    new-instance v2, Lsh1;
 
     .line 89
     .line 90
-    invoke-direct {v2, v1}, Lvg1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v1}, Lsh1;-><init>(Ljava/lang/String;)V
 
     .line 91
     .line 92
@@ -553,11 +578,11 @@
 
     .line 97
     .line 98
-    new-instance v1, Leu/toneiv/preference/xwzp;
+    new-instance v1, Leu/toneiv/preference/cjea;
 
     .line 99
     .line 100
-    invoke-direct {v1, p0, p1, v0}, Leu/toneiv/preference/xwzp;-><init>(Leu/toneiv/preference/ListFavoriteAppsAdapter;Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;I)V
+    invoke-direct {v1, p0, p1, v0}, Leu/toneiv/preference/cjea;-><init>(Landroidx/recyclerview/widget/nvkl;Landroidx/recyclerview/widget/mpow;I)V
 
     .line 101
     .line 102
@@ -571,14 +596,14 @@
 
     .line 107
     .line 108
-    new-instance v0, Leu/toneiv/preference/xwzp;
+    new-instance v0, Leu/toneiv/preference/cjea;
 
     .line 109
     .line 110
     const/4 v1, 0x1
 
     .line 111
-    invoke-direct {v0, p0, p1, v1}, Leu/toneiv/preference/xwzp;-><init>(Leu/toneiv/preference/ListFavoriteAppsAdapter;Leu/toneiv/preference/ListFavoriteAppsAdapter$FavoriteGridCellViewHolder;I)V
+    invoke-direct {v0, p0, p1, v1}, Leu/toneiv/preference/cjea;-><init>(Landroidx/recyclerview/widget/nvkl;Landroidx/recyclerview/widget/mpow;I)V
 
     .line 112
     .line 113
@@ -622,7 +647,7 @@
     move-result-object p0
 
     .line 9
-    sget p2, Lmb2;->favorite_grid_apps_item:I
+    sget p2, Lic2;->favorite_grid_apps_item:I
 
     .line 10
     .line 11

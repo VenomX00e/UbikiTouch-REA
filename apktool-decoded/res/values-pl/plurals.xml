@@ -70,6 +70,12 @@ Wesprzesz też dewelopera. Dziękuję!"</item>
 • i więcej…
 Wesprzesz też dewelopera. Dziękuję!"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="one">Znaleziono %d akcję</item>
+        <item quantity="few">Znaleziono %d akcje</item>
+        <item quantity="many">Znaleziono %d akcji</item>
+        <item quantity="other">Znaleziono %d akcji</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="one">%1$d wersja</item>
         <item quantity="few">%1$d wersje</item>

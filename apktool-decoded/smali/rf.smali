@@ -1,23 +1,26 @@
 .class public final Lrf;
-.super Landroid/graphics/drawable/Drawable$ConstantState;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/graphics/drawable/Drawable$Callback;
 
 
 # instance fields
-.field public final xwzp:Landroid/graphics/drawable/Drawable$ConstantState;
+.field public final synthetic cjea:Luf;
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/drawable/Drawable$ConstantState;)V
+.method public constructor <init>(Luf;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroid/graphics/drawable/Drawable$ConstantState;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lrf;->xwzp:Landroid/graphics/drawable/Drawable$ConstantState;
+    iput-object p1, p0, Lrf;->cjea:Luf;
 
     .line 5
     .line 6
@@ -26,140 +29,50 @@
 
 
 # virtual methods
-.method public final canApplyTheme()Z
+.method public final invalidateDrawable(Landroid/graphics/drawable/Drawable;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lrf;->xwzp:Landroid/graphics/drawable/Drawable$ConstantState;
+    iget-object p0, p0, Lrf;->cjea:Luf;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->canApplyTheme()Z
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     .line 4
     .line 5
     .line 6
-    move-result p0
-
-    .line 7
-    return p0
+    return-void
 .end method
 
-.method public final getChangingConfigurations()I
+.method public final scheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lrf;->xwzp:Landroid/graphics/drawable/Drawable$ConstantState;
+    iget-object p0, p0, Lrf;->cjea:Luf;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->getChangingConfigurations()I
+    invoke-virtual {p0, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->scheduleSelf(Ljava/lang/Runnable;J)V
 
     .line 4
     .line 5
     .line 6
-    move-result p0
-
-    .line 7
-    return p0
+    return-void
 .end method
 
-.method public final newDrawable()Landroid/graphics/drawable/Drawable;
-    .locals 2
+.method public final unscheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lsf;
+    iget-object p0, p0, Lrf;->cjea:Luf;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-virtual {p0, p2}, Landroid/graphics/drawable/Drawable;->unscheduleSelf(Ljava/lang/Runnable;)V
 
     .line 4
-    invoke-direct {v0, v1}, Lsf;-><init>(Landroid/content/Context;)V
-
     .line 5
     .line 6
-    .line 7
-    iget-object p0, p0, Lrf;->xwzp:Landroid/graphics/drawable/Drawable$ConstantState;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable()Landroid/graphics/drawable/Drawable;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    iput-object p0, v0, Lbd3;->cjea:Landroid/graphics/drawable/Drawable;
-
-    .line 14
-    .line 15
-    iget-object v1, v0, Lsf;->d:Lpf;
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-object v0
-.end method
-
-.method public final newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
-    .locals 2
-
-    .line 21
-    new-instance v0, Lsf;
-
-    const/4 v1, 0x0
-
-    .line 22
-    invoke-direct {v0, v1}, Lsf;-><init>(Landroid/content/Context;)V
-
-    .line 23
-    iget-object p0, p0, Lrf;->xwzp:Landroid/graphics/drawable/Drawable$ConstantState;
-
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p0
-
-    iput-object p0, v0, Lbd3;->cjea:Landroid/graphics/drawable/Drawable;
-
-    .line 24
-    iget-object p1, v0, Lsf;->d:Lpf;
-
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
-
-    return-object v0
-.end method
-
-.method public final newDrawable(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
-    .locals 2
-
-    .line 25
-    new-instance v0, Lsf;
-
-    const/4 v1, 0x0
-
-    .line 26
-    invoke-direct {v0, v1}, Lsf;-><init>(Landroid/content/Context;)V
-
-    .line 27
-    iget-object p0, p0, Lrf;->xwzp:Landroid/graphics/drawable/Drawable$ConstantState;
-
-    invoke-virtual {p0, p1, p2}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p0
-
-    iput-object p0, v0, Lbd3;->cjea:Landroid/graphics/drawable/Drawable;
-
-    .line 28
-    iget-object p1, v0, Lsf;->d:Lpf;
-
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
-
-    return-object v0
+    return-void
 .end method

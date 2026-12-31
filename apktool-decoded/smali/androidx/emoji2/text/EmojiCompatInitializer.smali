@@ -1,16 +1,16 @@
 .class public Landroidx/emoji2/text/EmojiCompatInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ls51;
+.implements Lr61;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Ls51;"
+        "Lr61;"
     }
 .end annotation
 
@@ -34,23 +34,23 @@
     .locals 3
 
     .line 1
-    new-instance v0, Lkp0;
+    new-instance v0, Leq0;
 
     .line 2
     .line 3
-    new-instance v1, La41;
+    new-instance v1, Lz41;
 
     .line 4
     .line 5
     const/4 v2, 0x2
 
     .line 6
-    invoke-direct {v1, p1, v2}, La41;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v1, p1, v2}, Lz41;-><init>(Landroid/content/Context;I)V
 
     .line 7
     .line 8
     .line 9
-    invoke-direct {v0, v1}, Ltg0;-><init>(Lvg0;)V
+    invoke-direct {v0, v1}, Llh0;-><init>(Lnh0;)V
 
     .line 10
     .line 11
@@ -58,11 +58,11 @@
     const/4 v1, 0x1
 
     .line 13
-    iput v1, v0, Ltg0;->xwzp:I
+    iput v1, v0, Llh0;->xwzp:I
 
     .line 14
     .line 15
-    sget-object v1, Lwg0;->d:Lwg0;
+    sget-object v1, Loh0;->d:Loh0;
 
     .line 16
     .line 17
@@ -70,7 +70,7 @@
 
     .line 18
     .line 19
-    sget-object v1, Lwg0;->c:Ljava/lang/Object;
+    sget-object v1, Loh0;->c:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -78,7 +78,7 @@
 
     .line 22
     :try_start_0
-    sget-object v2, Lwg0;->d:Lwg0;
+    sget-object v2, Loh0;->d:Loh0;
 
     .line 23
     .line 24
@@ -86,16 +86,16 @@
 
     .line 25
     .line 26
-    new-instance v2, Lwg0;
+    new-instance v2, Loh0;
 
     .line 27
     .line 28
-    invoke-direct {v2, v0}, Lwg0;-><init>(Lkp0;)V
+    invoke-direct {v2, v0}, Loh0;-><init>(Leq0;)V
 
     .line 29
     .line 30
     .line 31
-    sput-object v2, Lwg0;->d:Lwg0;
+    sput-object v2, Loh0;->d:Loh0;
 
     .line 32
     .line 33
@@ -128,7 +128,7 @@
     .line 40
     :cond_1
     :goto_2
-    invoke-static {p1}, Lx3;->s(Landroid/content/Context;)Lx3;
+    invoke-static {p1}, Lz3;->q(Landroid/content/Context;)Lz3;
 
     .line 41
     .line 42
@@ -145,7 +145,7 @@
     .line 47
     .line 48
     .line 49
-    sget-object v1, Lx3;->e:Ljava/lang/Object;
+    sget-object v1, Lz3;->e:Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -153,7 +153,7 @@
 
     .line 52
     :try_start_1
-    iget-object v2, p1, Lx3;->mpow:Ljava/lang/Object;
+    iget-object v2, p1, Lz3;->mpow:Ljava/lang/Object;
 
     .line 53
     .line 54
@@ -182,7 +182,7 @@
     .line 65
     .line 66
     .line 67
-    invoke-virtual {p1, v0, v2}, Lx3;->n(Ljava/lang/Class;Ljava/util/HashSet;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v2}, Lz3;->l(Ljava/lang/Class;Ljava/util/HashSet;)Ljava/lang/Object;
 
     .line 68
     .line 69
@@ -207,11 +207,11 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     .line 75
-    check-cast v2, Lbf1;
+    check-cast v2, Lzf1;
 
     .line 76
     .line 77
-    invoke-interface {v2}, Lbf1;->getLifecycle()Lve1;
+    invoke-interface {v2}, Lzf1;->getLifecycle()Ltf1;
 
     .line 78
     .line 79
@@ -219,16 +219,16 @@
     move-result-object p1
 
     .line 81
-    new-instance v0, Lxg0;
+    new-instance v0, Lph0;
 
     .line 82
     .line 83
-    invoke-direct {v0, p0, p1}, Lxg0;-><init>(Landroidx/emoji2/text/EmojiCompatInitializer;Lve1;)V
+    invoke-direct {v0, p0, p1}, Lph0;-><init>(Landroidx/emoji2/text/EmojiCompatInitializer;Ltf1;)V
 
     .line 84
     .line 85
     .line 86
-    invoke-virtual {p1, v0}, Lve1;->xwzp(Laf1;)V
+    invoke-virtual {p1, v0}, Ltf1;->xwzp(Lyf1;)V
 
     .line 87
     .line 88

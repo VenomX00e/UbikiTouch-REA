@@ -1,29 +1,92 @@
 .class public final Lui1;
-.super Lvi1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final xwzp:Lui1;
+# instance fields
+.field public final xwzp:Landroid/os/LocaleList;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Landroid/os/LocaleList;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lui1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    .line 4
+    iput-object p1, p0, Lui1;->xwzp:Landroid/os/LocaleList;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    check-cast p1, Lui1;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lui1;->xwzp:Landroid/os/LocaleList;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lui1;->xwzp:Landroid/os/LocaleList;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Landroid/os/LocaleList;->equals(Ljava/lang/Object;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lui1;->xwzp:Landroid/os/LocaleList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/os/LocaleList;->hashCode()I
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lui1;->xwzp:Lui1;
+    move-result p0
 
     .line 7
-    .line 8
-    return-void
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lui1;->xwzp:Landroid/os/LocaleList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/os/LocaleList;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

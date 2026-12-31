@@ -1,79 +1,72 @@
-.class public abstract Lso1;
+.class public final Lso1;
 .super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/ActionProvider$VisibilityListener;
 
 
 # instance fields
-.field public xwzp:Lto1;
+.field public final rqym:Landroid/view/ActionProvider;
+
+.field public xwzp:Lhk1;
 
 
-# virtual methods
-.method public abstract bgdu(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
-.end method
-
-.method public abstract cjea(ILjava/lang/String;)V
-.end method
-
-.method public abstract mpow(II)V
-.end method
-
-.method public abstract nvkl(II)V
-.end method
-
-.method public abstract rqym(Ljava/lang/Object;)V
-.end method
-
-.method public final tfhs(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 7
+# direct methods
+.method public constructor <init>(Lvo1;Landroid/view/ActionProvider;)V
+    .locals 0
 
     .line 1
-    const/16 v0, 0xb9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    if-ne p1, v0, :cond_0
-
     .line 4
+    iput-object p2, p0, Lso1;->rqym:Landroid/view/ActionProvider;
+
     .line 5
-    const/4 v0, 0x1
-
     .line 6
-    :goto_0
-    move-object v1, p0
-
-    .line 7
-    move v2, p1
-
-    .line 8
-    move-object v3, p2
-
-    .line 9
-    move-object v4, p3
-
-    .line 10
-    move-object v5, p4
-
-    .line 11
-    move v6, v0
-
-    .line 12
-    goto :goto_1
-
-    .line 13
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :goto_1
-    invoke-virtual/range {v1 .. v6}, Lso1;->bgdu(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
-
-    .line 16
-    .line 17
-    .line 18
     return-void
 .end method
 
-.method public abstract xwzp(I)V
+
+# virtual methods
+.method public final onActionProviderVisibilityChanged(Z)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lso1;->xwzp:Lhk1;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lhk1;->mpow:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast p0, Lro1;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lro1;->g:Lun1;
+
+    .line 10
+    .line 11
+    const/4 p1, 0x1
+
+    .line 12
+    iput-boolean p1, p0, Lun1;->a:Z
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1}, Lun1;->i(Z)V
+
+    .line 15
+    .line 16
+    .line 17
+    :cond_0
+    return-void
 .end method

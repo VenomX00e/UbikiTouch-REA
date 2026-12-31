@@ -1,26 +1,80 @@
-.class public interface abstract annotation Lj91;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/annotation/Annotation;
+.class public abstract Lj91;
+.super Lhg3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# annotations
-.annotation system Ldalvik/annotation/AnnotationDefault;
-    value = .subannotation Lj91;
-        nullSafe = true
-    .end subannotation
-.end annotation
-
-.annotation runtime Ljava/lang/annotation/Retention;
-    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
-.end annotation
+# static fields
+.field public static final synthetic n:I
 
 
-# virtual methods
-.method public abstract nullSafe()Z
-.end method
+# instance fields
+.field public final e:Landroid/widget/LinearLayout;
 
-.method public abstract value()Ljava/lang/Class;
+.field public final f:Landroid/view/View;
+
+.field public final g:Landroid/widget/TextView;
+
+.field public final h:Landroid/widget/TextView;
+
+.field public final i:Landroid/widget/TextView;
+
+.field public final j:Landroid/widget/TextView;
+
+.field public final k:Landroid/widget/TextView;
+
+.field public final l:Landroid/widget/TextView;
+
+.field public final m:Lcom/google/android/material/card/MaterialCardView;
+
+
+# direct methods
+.method public constructor <init>(Ly70;Landroid/view/View;Landroid/widget/LinearLayout;Landroid/view/View;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Lcom/google/android/material/card/MaterialCardView;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, p2, v0, p1}, Lhg3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
+
+    .line 3
+    .line 4
+    .line 5
+    iput-object p3, p0, Lj91;->e:Landroid/widget/LinearLayout;
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lj91;->f:Landroid/view/View;
+
+    .line 8
+    .line 9
+    iput-object p5, p0, Lj91;->g:Landroid/widget/TextView;
+
+    .line 10
+    .line 11
+    iput-object p6, p0, Lj91;->h:Landroid/widget/TextView;
+
+    .line 12
+    .line 13
+    iput-object p7, p0, Lj91;->i:Landroid/widget/TextView;
+
+    .line 14
+    .line 15
+    iput-object p8, p0, Lj91;->j:Landroid/widget/TextView;
+
+    .line 16
+    .line 17
+    iput-object p9, p0, Lj91;->k:Landroid/widget/TextView;
+
+    .line 18
+    .line 19
+    iput-object p10, p0, Lj91;->l:Landroid/widget/TextView;
+
+    .line 20
+    .line 21
+    iput-object p11, p0, Lj91;->m:Lcom/google/android/material/card/MaterialCardView;
+
+    .line 22
+    .line 23
+    return-void
 .end method

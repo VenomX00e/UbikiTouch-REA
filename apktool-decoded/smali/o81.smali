@@ -1,173 +1,122 @@
-.class public final Lo81;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/view/animation/Interpolator;
+.class public final enum Lo81;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic xwzp:I
+# static fields
+.field public static final synthetic a:[Lo81;
+
+.field public static final enum cjea:Lo81;
+
+.field public static final enum mpow:Lo81;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lo81;->xwzp:I
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final getInterpolation(F)F
+.method static constructor <clinit>()V
     .locals 4
 
     .line 1
-    iget p0, p0, Lo81;->xwzp:I
+    new-instance v0, Lo81;
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    const-string v1, "Width"
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Lo81;->cjea:Lo81;
+
+    .line 10
+    .line 11
+    new-instance v1, Lo81;
+
+    .line 12
+    .line 13
+    const-string v2, "Height"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lo81;->mpow:Lo81;
+
+    .line 20
+    .line 21
+    filled-new-array {v0, v1}, [Lo81;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    sput-object v0, Lo81;->a:[Lo81;
+
+    .line 26
+    .line 27
+    new-instance v0, Lxj0;
+
+    .line 28
+    .line 29
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lo81;
+    .locals 1
+
+    .line 1
+    const-class v0, Lo81;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    :pswitch_0
-    const/high16 p0, 0x3f800000    # 1.0f
+    move-result-object p0
 
     .line 7
+    check-cast p0, Lo81;
+
     .line 8
-    sub-float/2addr p1, p0
-
     .line 9
-    mul-float v0, p1, p1
+    return-object p0
+.end method
 
-    .line 10
-    .line 11
-    mul-float/2addr v0, p1
+.method public static values()[Lo81;
+    .locals 1
 
-    .line 12
-    mul-float/2addr v0, p1
+    .line 1
+    sget-object v0, Lo81;->a:[Lo81;
 
-    .line 13
-    mul-float/2addr v0, p1
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    .line 14
-    add-float/2addr v0, p0
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 15
-    return v0
+    .line 7
+    check-cast v0, [Lo81;
 
-    .line 16
-    :pswitch_1
-    neg-float p0, p1
-
-    .line 17
-    float-to-double v0, p0
-
-    .line 18
-    const-wide v2, 0x3fb999999999999aL    # 0.1
-
-    .line 19
-    .line 20
-    .line 21
-    .line 22
-    .line 23
-    div-double/2addr v0, v2
-
-    .line 24
-    const-wide v2, 0x4005bf0a8b145769L    # Math.E
-
-    .line 25
-    .line 26
-    .line 27
-    .line 28
-    .line 29
-    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->pow(DD)D
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-wide v0
-
-    .line 33
-    const-wide/high16 v2, -0x4010000000000000L    # -1.0
-
-    .line 34
-    .line 35
-    mul-double/2addr v0, v2
-
-    .line 36
-    const-wide/high16 v2, 0x402e000000000000L    # 15.0
-
-    .line 37
-    .line 38
-    float-to-double p0, p1
-
-    .line 39
-    mul-double/2addr v2, p0
-
-    .line 40
-    invoke-static {v2, v3}, Ljava/lang/Math;->cos(D)D
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-wide p0
-
-    .line 44
-    mul-double/2addr p0, v0
-
-    .line 45
-    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
-
-    .line 46
-    .line 47
-    add-double/2addr p0, v0
-
-    .line 48
-    double-to-float p0, p0
-
-    .line 49
-    return p0
-
-    .line 50
-    :pswitch_2
-    mul-float p0, p1, p1
-
-    .line 51
-    .line 52
-    mul-float/2addr p0, p1
-
-    .line 53
-    mul-float/2addr p0, p1
-
-    .line 54
-    mul-float/2addr p0, p1
-
-    .line 55
-    return p0
-
-    .line 56
-    nop
-
-    .line 57
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_0
-        :pswitch_1
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    .line 9
+    return-object v0
 .end method

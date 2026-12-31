@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/MyUserService;
 .super Leu/toneiv/ubktouch/IUserService$Stub;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -18,7 +18,7 @@
 
 .field private final deathRecipient:Landroid/os/IBinder$DeathRecipient;
 
-.field private fileLoggingTree:Lql0;
+.field private fileLoggingTree:Lim0;
 
 .field private iam:Ljava/lang/Object;
 
@@ -35,14 +35,14 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lks1;
+    new-instance v0, Lht1;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, v1, p0}, Lks1;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lht1;-><init>(ILjava/lang/Object;)V
 
     .line 8
     .line 9
@@ -78,11 +78,11 @@
     invoke-direct {p0}, Leu/toneiv/ubktouch/IUserService$Stub;-><init>()V
 
     .line 23
-    new-instance v0, Lks1;
+    new-instance v0, Lht1;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1, p0}, Lks1;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lht1;-><init>(ILjava/lang/Object;)V
 
     iput-object v0, p0, Leu/toneiv/ubktouch/MyUserService;->deathRecipient:Landroid/os/IBinder$DeathRecipient;
 
@@ -254,7 +254,7 @@
 
     .line 25
     .line 26
-    invoke-static {p0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 27
     .line 28
@@ -282,7 +282,7 @@
     move-result-object p1
 
     .line 40
-    invoke-virtual {v2, v3, p1}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v2, v3, p1}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -315,7 +315,7 @@
 
     .line 50
     :goto_0
-    invoke-static {p0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 51
     .line 52
@@ -331,7 +331,7 @@
 
     .line 57
     .line 58
-    invoke-virtual {p0, p1, v1, v2}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p0, p1, v1, v2}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 59
     .line 60
@@ -626,7 +626,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Ld53;->xwzp:Lb53;
+    sget-object v0, Lk63;->xwzp:Li63;
 
     .line 2
     .line 3
@@ -635,7 +635,7 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, Ld53;->nvkl:[Lc53;
+    sget-object v0, Lk63;->nvkl:[Lj63;
 
     .line 7
     .line 8
@@ -646,7 +646,7 @@
 
     .line 10
     .line 11
-    new-instance v0, Lql0;
+    new-instance v0, Lim0;
 
     .line 12
     .line 13
@@ -663,16 +663,16 @@
     .line 18
     .line 19
     .line 20
-    invoke-direct {v0, v1}, Lql0;-><init>(Ljava/io/File;)V
+    invoke-direct {v0, v1}, Lim0;-><init>(Ljava/io/File;)V
 
     .line 21
     .line 22
     .line 23
-    iput-object v0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lql0;
+    iput-object v0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lim0;
 
     .line 24
     .line 25
-    invoke-static {v0}, Ld53;->xwzp(Lql0;)V
+    invoke-static {v0}, Lk63;->xwzp(Lim0;)V
 
     .line 26
     .line 27
@@ -823,7 +823,7 @@
 
     .line 63
     .line 64
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 65
     .line 66
@@ -842,7 +842,7 @@
 
     .line 72
     .line 73
-    invoke-virtual {v0, p0, v2, v1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v2, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 74
     .line 75
@@ -866,7 +866,7 @@
 
     .line 6
     :try_start_0
-    invoke-static {v1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 7
     .line 8
@@ -878,7 +878,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v3, v0, v4}, Lb53;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v3, v0, v4}, Li63;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -922,7 +922,7 @@
 
     .line 33
     .line 34
-    invoke-static {p0}, Ljs1;->a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
+    invoke-static {p0}, Lgt1;->a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
 
     .line 35
     .line 36
@@ -934,7 +934,7 @@
 
     .line 39
     .line 40
-    invoke-static {p0}, Ll01;->a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
+    invoke-static {p0}, Lk11;->a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
 
     .line 41
     .line 42
@@ -961,7 +961,7 @@
 
     .line 51
     :cond_0
-    invoke-static {p0}, Ljs1;->t(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {p0}, Lgt1;->t(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
 
     .line 52
     .line 53
@@ -973,7 +973,7 @@
 
     .line 56
     .line 57
-    invoke-static {p0}, Ljs1;->t(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {p0}, Lgt1;->t(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
 
     .line 58
     .line 59
@@ -1013,7 +1013,7 @@
 
     .line 74
     :cond_2
-    invoke-static {p0}, Ll01;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {p0}, Lk11;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
 
     .line 75
     .line 76
@@ -1025,7 +1025,7 @@
 
     .line 79
     .line 80
-    invoke-static {p0}, Ljs1;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {p0}, Lgt1;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
 
     .line 81
     .line 82
@@ -1059,7 +1059,7 @@
 
     .line 94
     :goto_1
-    invoke-static {v1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 95
     .line 96
@@ -1071,12 +1071,12 @@
 
     .line 99
     .line 100
-    invoke-virtual {p1, p0, v0, v1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v0, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 101
     .line 102
     .line 103
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 104
     .line 105
@@ -1115,7 +1115,7 @@
     move-exception p0
 
     .line 6
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 7
     .line 8
@@ -1195,7 +1195,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -1215,7 +1215,7 @@
     move-result-object v3
 
     .line 13
-    invoke-virtual {v1, v2, v3}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v3}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -1282,7 +1282,7 @@
 
     .line 45
     .line 46
-    invoke-static {v2}, Ljs1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v2}, Lgt1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 47
     .line 48
@@ -1294,7 +1294,7 @@
 
     .line 51
     .line 52
-    invoke-static {v2}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v2}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 53
     .line 54
@@ -1321,7 +1321,7 @@
 
     .line 63
     :cond_1
-    invoke-static {v2}, Ljs1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {v2}, Lgt1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
 
     .line 64
     .line 65
@@ -1333,7 +1333,7 @@
 
     .line 68
     .line 69
-    invoke-static {v2}, Ljs1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {v2}, Lgt1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
 
     .line 70
     .line 71
@@ -1385,7 +1385,7 @@
 
     .line 91
     :goto_1
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 92
     .line 93
@@ -1404,7 +1404,7 @@
 
     .line 99
     .line 100
-    invoke-virtual {p1, p0, v1, v0}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v1, v0}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 101
     .line 102
@@ -1649,7 +1649,7 @@
 
     .line 75
     .line 76
-    invoke-static {p0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 77
     .line 78
@@ -1685,7 +1685,7 @@
     move-result-object p1
 
     .line 94
-    invoke-virtual {v4, v5, p1}, Lb53;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v4, v5, p1}, Li63;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 95
     .line 96
@@ -1743,7 +1743,7 @@
 
     .line 114
     :goto_3
-    invoke-static {p0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 115
     .line 116
@@ -1759,7 +1759,7 @@
 
     .line 121
     .line 122
-    invoke-virtual {p0, p1, v0, v1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p0, p1, v0, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 123
     .line 124
@@ -1793,7 +1793,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 6
     .line 7
@@ -1821,12 +1821,12 @@
 
     .line 18
     .line 19
-    invoke-virtual {v0, v2, v1}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v1}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 20
     .line 21
     .line 22
-    iget-object v0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lql0;
+    iget-object v0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lim0;
 
     .line 23
     .line 24
@@ -1834,7 +1834,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v0, p2}, Lql0;->h(Z)V
+    invoke-virtual {v0, p2}, Lim0;->h(Z)V
 
     .line 27
     .line 28
@@ -1871,7 +1871,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lql0;
+    iget-object p0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lim0;
 
     .line 2
     .line 3
@@ -1879,7 +1879,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lql0;->f()V
+    invoke-virtual {p0}, Lim0;->f()V
 
     .line 6
     .line 7
@@ -1950,11 +1950,11 @@
     move-exception p0
 
     .line 20
-    sget-object v0, Ld53;->xwzp:Lb53;
+    sget-object v0, Lk63;->xwzp:Li63;
 
     .line 21
     .line 22
-    invoke-virtual {v0, p0}, Lb53;->rqym(Ljava/lang/Exception;)V
+    invoke-virtual {v0, p0}, Li63;->rqym(Ljava/lang/Exception;)V
 
     .line 23
     .line 24
@@ -1970,7 +1970,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -1989,7 +1989,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0, v3, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v3, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -2035,7 +2035,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -2055,7 +2055,7 @@
     move-result-object v2
 
     .line 13
-    invoke-virtual {v0, v1, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -2174,7 +2174,7 @@
 
     .line 42
     .line 43
-    invoke-static {p4}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p4}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 44
     .line 45
@@ -2194,12 +2194,12 @@
     move-result-object v2
 
     .line 53
-    invoke-virtual {v0, v1, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 54
     .line 55
     .line 56
-    invoke-static {p1, p2, p3, p0}, Lan2;->l(Ljava/lang/String;JI)Ltq;
+    invoke-static {p1, p2, p3, p0}, Leo2;->l(Ljava/lang/String;JI)Lxq;
 
     .line 57
     .line 58
@@ -2207,7 +2207,7 @@
     move-result-object p0
 
     .line 60
-    invoke-static {p4}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p4}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 61
     .line 62
@@ -2215,7 +2215,7 @@
     move-result-object p1
 
     .line 64
-    iget p2, p0, Ltq;->xwzp:I
+    iget p2, p0, Lxq;->xwzp:I
 
     .line 65
     .line 66
@@ -2239,12 +2239,12 @@
 
     .line 75
     .line 76
-    invoke-virtual {p1, p3, p2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p3, p2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 77
     .line 78
     .line 79
-    invoke-static {p0}, Lh00;->nvkl(Ltq;)Ljava/lang/String;
+    invoke-static {p0}, Lk00;->nvkl(Lxq;)Ljava/lang/String;
 
     .line 80
     .line 81
@@ -2272,7 +2272,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -2292,7 +2292,7 @@
     move-result-object v3
 
     .line 13
-    invoke-virtual {v1, v2, v3}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v3}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -2375,7 +2375,7 @@
     move-exception p0
 
     .line 52
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 53
     .line 54
@@ -2391,7 +2391,7 @@
 
     .line 59
     .line 60
-    invoke-virtual {p1, p0, v0, v1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v0, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 61
     .line 62
@@ -2437,7 +2437,7 @@
 
     .line 14
     .line 15
-    invoke-static {p1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 16
     .line 17
@@ -2456,7 +2456,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p1, p0, v1, v0}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v1, v0}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 25
     .line 26
@@ -2473,7 +2473,7 @@
         value = {
             "(IZ)",
             "Ljava/util/List<",
-            "Lkk;",
+            "Lmk;",
             ">;"
         }
     .end annotation
@@ -2496,7 +2496,7 @@
 
     .line 9
     .line 10
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 11
     .line 12
@@ -2504,11 +2504,11 @@
     move-result-object v3
 
     .line 14
-    iget-object v4, v0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lql0;
+    iget-object v4, v0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lim0;
 
     .line 15
     .line 16
-    iget-object v4, v4, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v4, v4, Lim0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 17
     .line 18
@@ -2540,7 +2540,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v3, v5, v4}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v3, v5, v4}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 33
     .line 34
@@ -2608,7 +2608,7 @@
 
     .line 64
     .line 65
-    invoke-static {v0}, Ll01;->nvkl(Landroid/app/ActivityManager$RunningTaskInfo;)I
+    invoke-static {v0}, Lk11;->nvkl(Landroid/app/ActivityManager$RunningTaskInfo;)I
 
     .line 66
     .line 67
@@ -2616,7 +2616,7 @@
     move-result v5
 
     .line 69
-    invoke-static {v0}, Ll01;->a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
+    invoke-static {v0}, Lk11;->a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
 
     .line 70
     .line 71
@@ -2644,7 +2644,7 @@
     .line 80
     .line 81
     :cond_0
-    invoke-static {v0}, Ll01;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {v0}, Lk11;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
 
     .line 82
     .line 83
@@ -2656,7 +2656,7 @@
 
     .line 86
     .line 87
-    invoke-static {v0}, Ljs1;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {v0}, Lgt1;->cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
 
     .line 88
     .line 89
@@ -2728,7 +2728,7 @@
 
     .line 118
     .line 119
-    invoke-static {v10}, Ljs1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v10}, Lgt1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 120
     .line 121
@@ -2771,7 +2771,7 @@
     .line 138
     .line 139
     :try_start_1
-    invoke-static {v10}, Ljs1;->xwzp(Landroid/app/ActivityManager$RecentTaskInfo;)I
+    invoke-static {v10}, Lgt1;->xwzp(Landroid/app/ActivityManager$RecentTaskInfo;)I
 
     .line 140
     .line 141
@@ -2795,11 +2795,11 @@
 
     .line 150
     .line 151
-    new-instance v9, Lkk;
+    new-instance v9, Lmk;
 
     .line 152
     .line 153
-    invoke-direct {v9, v13}, Lkk;-><init>(Ljava/lang/String;)V
+    invoke-direct {v9, v13}, Lmk;-><init>(Ljava/lang/String;)V
 
     .line 154
     .line 155
@@ -2854,11 +2854,11 @@
 
     .line 178
     .line 179
-    new-instance v9, Lkk;
+    new-instance v9, Lmk;
 
     .line 180
     .line 181
-    invoke-direct {v9, v13}, Lkk;-><init>(Ljava/lang/String;)V
+    invoke-direct {v9, v13}, Lmk;-><init>(Ljava/lang/String;)V
 
     .line 182
     .line 183
@@ -2872,7 +2872,7 @@
 
     .line 188
     :cond_4
-    invoke-static {v10}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v10}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 189
     .line 190
@@ -2888,7 +2888,7 @@
     move-result-object v12
 
     .line 196
-    invoke-static {v10}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v10}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 197
     .line 198
@@ -2904,7 +2904,7 @@
     move-result-object v13
 
     .line 204
-    invoke-static {v10}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v10}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 205
     .line 206
@@ -2928,7 +2928,7 @@
     move-result-object v14
 
     .line 216
-    invoke-static {v10}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v10}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 217
     .line 218
@@ -2948,7 +2948,7 @@
 
     .line 225
     .line 226
-    invoke-static {v10}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v10}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 227
     .line 228
@@ -3113,7 +3113,7 @@
     move-result-object v3
 
     .line 314
-    new-instance v6, Lkk;
+    new-instance v6, Lmk;
 
     .line 315
     .line 316
@@ -3145,7 +3145,7 @@
     move-result-object v10
 
     .line 330
-    invoke-direct {v6, v7, v11, v3, v10}, Lkk;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v6, v7, v11, v3, v10}, Lmk;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 331
     .line 332
@@ -3189,7 +3189,7 @@
 
     .line 349
     :goto_4
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 350
     .line 351
@@ -3208,7 +3208,7 @@
 
     .line 357
     .line 358
-    invoke-virtual {v2, v0, v3, v4}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v2, v0, v3, v4}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 359
     .line 360
@@ -3254,7 +3254,7 @@
 
     .line 14
     .line 15
-    invoke-static {p1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 16
     .line 17
@@ -3273,7 +3273,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p1, p0, v1, v0}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v1, v0}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 25
     .line 26
@@ -3355,7 +3355,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -3375,7 +3375,7 @@
     move-result-object v2
 
     .line 13
-    invoke-virtual {v0, v1, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -3415,7 +3415,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -3435,7 +3435,7 @@
     move-result-object v2
 
     .line 13
-    invoke-virtual {v0, v1, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -3475,7 +3475,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lql0;
+    iget-object p0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lim0;
 
     .line 2
     .line 3
@@ -3483,7 +3483,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Lql0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object p0, p0, Lim0;->nvkl:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 6
     .line 7
@@ -3587,7 +3587,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1, v0}, Lgl3;->H(ILandroid/os/IBinder;)Z
+    invoke-static {p1, v0}, Llm3;->I(ILandroid/os/IBinder;)Z
 
     .line 36
     .line 37
@@ -3623,7 +3623,7 @@
 
     .line 47
     .line 48
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 49
     .line 50
@@ -3639,7 +3639,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {v0, p1, v1, v2}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, p1, v1, v2}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 57
     .line 58
@@ -3647,7 +3647,7 @@
     return p0
 .end method
 
-.method public previousApp()Lkk;
+.method public previousApp()Lmk;
     .locals 6
 
     .line 1
@@ -3673,7 +3673,7 @@
     move-result-object p0
 
     .line 10
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 11
     .line 12
@@ -3709,7 +3709,7 @@
     move-result-object v5
 
     .line 28
-    invoke-virtual {v1, v4, v5}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v4, v5}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 29
     .line 30
@@ -3734,7 +3734,7 @@
     move-result-object p0
 
     .line 41
-    check-cast p0, Lkk;
+    check-cast p0, Lmk;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3755,7 +3755,7 @@
 
     .line 47
     :goto_0
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 48
     .line 49
@@ -3771,7 +3771,7 @@
 
     .line 54
     .line 55
-    invoke-virtual {v0, p0, v1, v3}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v1, v3}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 56
     .line 57
@@ -3817,7 +3817,7 @@
 
     .line 14
     .line 15
-    invoke-static {p1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 16
     .line 17
@@ -3836,7 +3836,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p1, p0, p2, v1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, p2, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 25
     .line 26
@@ -3890,7 +3890,7 @@
 
     .line 18
     .line 19
-    invoke-static {p1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 20
     .line 21
@@ -3909,7 +3909,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {p1, p0, p2, v1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, p2, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 29
     .line 30
@@ -3978,7 +3978,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -3998,7 +3998,7 @@
     move-result-object v3
 
     .line 13
-    invoke-virtual {v1, v2, v3}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v3}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -4104,7 +4104,7 @@
 
     .line 60
     .line 61
-    invoke-static {v1}, Ljs1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v1}, Lgt1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 62
     .line 63
@@ -4116,7 +4116,7 @@
 
     .line 66
     .line 67
-    invoke-static {v1}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v1}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 68
     .line 69
@@ -4147,7 +4147,7 @@
 
     .line 80
     :goto_2
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 81
     .line 82
@@ -4166,7 +4166,7 @@
 
     .line 88
     .line 89
-    invoke-virtual {p1, p0, v0, p2}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v0, p2}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 90
     .line 91
@@ -4183,7 +4183,7 @@
     .line 2
     .line 3
     :try_start_0
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -4203,7 +4203,7 @@
     move-result-object v3
 
     .line 13
-    invoke-virtual {v1, v2, v3}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v3}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -4227,7 +4227,7 @@
     move-exception p0
 
     .line 24
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 25
     .line 26
@@ -4246,7 +4246,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {p1, p0, v1, v0}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v1, v0}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 34
     .line 35
@@ -4339,7 +4339,7 @@
     move-exception p0
 
     .line 38
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 39
     .line 40
@@ -4355,7 +4355,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -4375,7 +4375,7 @@
     move-result-object v2
 
     .line 13
-    invoke-virtual {v0, v1, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -4416,7 +4416,7 @@
     .line 2
     .line 3
     :try_start_0
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -4436,7 +4436,7 @@
     move-result-object v3
 
     .line 13
-    invoke-virtual {v1, v2, v3}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v3}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -4455,7 +4455,7 @@
     move-exception p0
 
     .line 21
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 22
     .line 23
@@ -4474,7 +4474,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {p1, p0, v1, v0}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v1, v0}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 31
     .line 32
@@ -4490,7 +4490,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -4510,7 +4510,7 @@
     move-result-object v3
 
     .line 13
-    invoke-virtual {v1, v2, v3}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v3}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -4591,7 +4591,7 @@
 
     .line 51
     .line 52
-    invoke-static {p1}, Ljs1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {p1}, Lgt1;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 53
     .line 54
@@ -4603,7 +4603,7 @@
 
     .line 57
     .line 58
-    invoke-static {p1}, Ll01;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {p1}, Lk11;->mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 59
     .line 60
@@ -4630,7 +4630,7 @@
 
     .line 69
     :cond_1
-    invoke-static {p1}, Ljs1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {p1}, Lgt1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
 
     .line 70
     .line 71
@@ -4642,7 +4642,7 @@
 
     .line 74
     .line 75
-    invoke-static {p1}, Ljs1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
+    invoke-static {p1}, Lgt1;->bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
 
     .line 76
     .line 77
@@ -4683,7 +4683,7 @@
 
     .line 91
     :goto_2
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 92
     .line 93
@@ -4702,7 +4702,7 @@
 
     .line 99
     .line 100
-    invoke-virtual {p1, p0, v1, v0}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v1, v0}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 101
     .line 102
@@ -4718,7 +4718,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -4746,12 +4746,12 @@
 
     .line 16
     .line 17
-    invoke-virtual {v1, v3, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v3, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 18
     .line 19
     .line 20
-    iget-object p0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lql0;
+    iget-object p0, p0, Leu/toneiv/ubktouch/MyUserService;->fileLoggingTree:Lim0;
 
     .line 21
     .line 22
@@ -4759,12 +4759,12 @@
 
     .line 23
     .line 24
-    invoke-virtual {p0, p1}, Lql0;->h(Z)V
+    invoke-virtual {p0, p1}, Lim0;->h(Z)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 28
     .line 29
@@ -4792,7 +4792,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {p0, v0, p1}, Lb53;->bgdu(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p0, v0, p1}, Li63;->bgdu(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 42
     .line 43
@@ -4880,7 +4880,7 @@
 
     .line 36
     .line 37
-    invoke-static {p0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 38
     .line 39
@@ -4896,7 +4896,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {p1, p2, v1}, Lb53;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p2, v1}, Li63;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -4912,7 +4912,7 @@
 
     .line 51
     :cond_0
-    invoke-static {v1, p1, p2}, Lgl3;->p(Landroid/os/IBinder;ZI)V
+    invoke-static {v1, p1, p2}, Llm3;->q(Landroid/os/IBinder;ZI)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -4926,7 +4926,7 @@
 
     .line 56
     :goto_0
-    invoke-static {p0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 57
     .line 58
@@ -4942,7 +4942,7 @@
 
     .line 63
     .line 64
-    invoke-virtual {p0, p1, p2, v1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p0, p1, p2, v1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 65
     .line 66

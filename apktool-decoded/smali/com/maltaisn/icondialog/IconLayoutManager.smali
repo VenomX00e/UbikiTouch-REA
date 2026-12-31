@@ -1,6 +1,6 @@
 .class public final Lcom/maltaisn/icondialog/IconLayoutManager;
 .super Landroidx/recyclerview/widget/GridLayoutManager;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -32,7 +32,7 @@
 
 
 # virtual methods
-.method public final i0(Landroidx/recyclerview/widget/cjea;Lsf2;)V
+.method public final i0(Landroidx/recyclerview/widget/cjea;Lvg2;)V
     .locals 3
 
     .line 1
@@ -123,7 +123,7 @@
     .line 42
     .line 43
     :cond_0
-    invoke-super {p0, p1, p2}, Landroidx/recyclerview/widget/GridLayoutManager;->i0(Landroidx/recyclerview/widget/cjea;Lsf2;)V
+    invoke-super {p0, p1, p2}, Landroidx/recyclerview/widget/GridLayoutManager;->i0(Landroidx/recyclerview/widget/cjea;Lvg2;)V
 
     .line 44
     .line 45

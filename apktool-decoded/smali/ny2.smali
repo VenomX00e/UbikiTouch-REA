@@ -1,21 +1,55 @@
 .class public final Lny2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final cjea:Landroid/os/Handler;
 
 
 # instance fields
-.field public nvkl:[[I
+.field public final bgdu:Landroid/view/View;
 
-.field public rqym:Lc50;
+.field public nvkl:I
 
-.field public tfhs:[Lc50;
+.field public rqym:Ljava/util/concurrent/CompletableFuture;
 
-.field public xwzp:I
+.field public tfhs:I
+
+.field public final xwzp:Lgf;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 2
+
+    .line 1
+    new-instance v0, Landroid/os/Handler;
+
+    .line 2
+    .line 3
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 8
+    .line 9
+    .line 10
+    sput-object v0, Lny2;->cjea:Landroid/os/Handler;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public constructor <init>(Lgf;Landroid/view/View;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,558 +57,318 @@
     .line 2
     .line 3
     .line 4
-    const/16 v0, 0xa
+    const/4 v0, 0x0
 
     .line 5
-    .line 6
-    new-array v1, v0, [[I
+    invoke-static {v0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
 
+    .line 6
     .line 7
     .line 8
-    iput-object v1, p0, Lny2;->nvkl:[[I
+    move-result-object v0
 
     .line 9
-    .line 10
-    new-array v0, v0, [Lc50;
+    iput-object v0, p0, Lny2;->rqym:Ljava/util/concurrent/CompletableFuture;
 
+    .line 10
     .line 11
+    const/4 v0, 0x0
+
     .line 12
-    iput-object v0, p0, Lny2;->tfhs:[Lc50;
+    iput v0, p0, Lny2;->nvkl:I
 
     .line 13
     .line 14
+    iput v0, p0, Lny2;->tfhs:I
+
+    .line 15
+    .line 16
+    iput-object p1, p0, Lny2;->xwzp:Lgf;
+
+    .line 17
+    .line 18
+    iput-object p2, p0, Lny2;->bgdu:Landroid/view/View;
+
+    .line 19
+    .line 20
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 21
+    .line 22
+    invoke-virtual {p1, p0}, Lgf;->e(F)V
+
+    .line 23
+    .line 24
+    .line 25
     return-void
-.end method
-
-.method public static rqym(Lc50;)Lny2;
-    .locals 2
-
-    .line 1
-    new-instance v0, Lny2;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lny2;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object v1, Landroid/util/StateSet;->WILD_CARD:[I
-
-    .line 7
-    .line 8
-    invoke-virtual {v0, v1, p0}, Lny2;->xwzp([ILc50;)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-object v0
 .end method
 
 
 # virtual methods
-.method public final nvkl([I)Lc50;
-    .locals 5
+.method public final nvkl()V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lny2;->nvkl:[[I
+    iget-object p0, p0, Lny2;->rqym:Ljava/util/concurrent/CompletableFuture;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    new-instance v0, Lga;
 
     .line 4
-    move v2, v1
-
     .line 5
-    :goto_0
-    iget v3, p0, Lny2;->xwzp:I
+    const/16 v1, 0x10
 
     .line 6
     .line 7
-    const/4 v4, -0x1
-
-    .line 8
-    if-ge v2, v3, :cond_1
-
-    .line 9
-    .line 10
-    aget-object v3, v0, v2
-
-    .line 11
-    .line 12
-    invoke-static {v3, p1}, Landroid/util/StateSet;->stateSetMatches([I[I)Z
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v3
-
-    .line 16
-    if-eqz v3, :cond_0
-
-    .line 17
-    .line 18
-    goto :goto_1
-
-    .line 19
-    :cond_0
-    add-int/lit8 v2, v2, 0x1
-
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_1
-    move v2, v4
-
-    .line 23
-    :goto_1
-    if-gez v2, :cond_4
-
-    .line 24
-    .line 25
-    sget-object p1, Landroid/util/StateSet;->WILD_CARD:[I
-
-    .line 26
-    .line 27
-    iget-object v0, p0, Lny2;->nvkl:[[I
-
-    .line 28
-    .line 29
-    :goto_2
-    iget v2, p0, Lny2;->xwzp:I
-
-    .line 30
-    .line 31
-    if-ge v1, v2, :cond_3
-
-    .line 32
-    .line 33
-    aget-object v2, v0, v1
-
-    .line 34
-    .line 35
-    invoke-static {v2, p1}, Landroid/util/StateSet;->stateSetMatches([I[I)Z
-
-    .line 36
-    .line 37
-    .line 38
-    move-result v2
-
-    .line 39
-    if-eqz v2, :cond_2
-
-    .line 40
-    .line 41
-    move v4, v1
-
-    .line 42
-    goto :goto_3
-
-    .line 43
-    :cond_2
-    add-int/lit8 v1, v1, 0x1
-
-    .line 44
-    .line 45
-    goto :goto_2
-
-    .line 46
-    :cond_3
-    :goto_3
-    move v2, v4
-
-    .line 47
-    :cond_4
-    if-gez v2, :cond_5
-
-    .line 48
-    .line 49
-    iget-object p0, p0, Lny2;->rqym:Lc50;
-
-    .line 50
-    .line 51
-    return-object p0
-
-    .line 52
-    :cond_5
-    iget-object p0, p0, Lny2;->tfhs:[Lc50;
-
-    .line 53
-    .line 54
-    aget-object p0, p0, v2
-
-    .line 55
-    .line 56
-    return-object p0
-.end method
-
-.method public final tfhs(Landroid/content/Context;Landroid/content/res/XmlResourceParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
-    .locals 11
-
-    .line 1
-    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getDepth()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/4 v1, 0x1
-
-    .line 6
-    add-int/2addr v0, v1
-
-    .line 7
-    :cond_0
-    :goto_0
-    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+    invoke-direct {v0, v1}, Lga;-><init>(I)V
 
     .line 8
     .line 9
     .line 10
-    move-result v2
+    invoke-virtual {p0, v0}, Ljava/util/concurrent/CompletableFuture;->exceptionally(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
 
     .line 11
-    if-eq v2, v1, :cond_7
-
     .line 12
     .line 13
-    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getDepth()I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v3
-
-    .line 17
-    if-ge v3, v0, :cond_1
-
-    .line 18
-    .line 19
-    const/4 v4, 0x3
-
-    .line 20
-    if-eq v2, v4, :cond_7
-
-    .line 21
-    .line 22
-    :cond_1
-    const/4 v4, 0x2
-
-    .line 23
-    if-ne v2, v4, :cond_0
-
-    .line 24
-    .line 25
-    if-gt v3, v0, :cond_0
-
-    .line 26
-    .line 27
-    invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v2
-
-    .line 31
-    const-string v3, "item"
-
-    .line 32
-    .line 33
-    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v2
-
-    .line 37
-    if-nez v2, :cond_2
-
-    .line 38
-    .line 39
-    goto :goto_0
-
-    .line 40
-    :cond_2
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v2
-
-    .line 44
-    const/4 v3, 0x0
-
-    .line 45
-    if-nez p4, :cond_3
-
-    .line 46
-    .line 47
-    sget-object v4, Lqc2;->ShapeAppearance:[I
-
-    .line 48
-    .line 49
-    invoke-virtual {v2, p3, v4}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object v2
-
-    .line 53
-    goto :goto_1
-
-    .line 54
-    :cond_3
-    sget-object v2, Lqc2;->ShapeAppearance:[I
-
-    .line 55
-    .line 56
-    invoke-virtual {p4, p3, v2, v3, v3}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object v2
-
-    .line 60
-    :goto_1
-    sget v4, Lqc2;->ShapeAppearance_cornerSize:I
-
-    .line 61
-    .line 62
-    new-instance v5, Ltfhs;
-
-    .line 63
-    .line 64
-    const/4 v6, 0x0
-
-    .line 65
-    invoke-direct {v5, v6}, Ltfhs;-><init>(F)V
-
-    .line 66
-    .line 67
-    .line 68
-    invoke-static {v2, v4, v5}, Lns2;->c(Landroid/content/res/TypedArray;ILc50;)Lc50;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v4
-
-    .line 72
-    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 73
-    .line 74
-    .line 75
-    invoke-interface {p3}, Landroid/util/AttributeSet;->getAttributeCount()I
-
-    .line 76
-    .line 77
-    .line 78
-    move-result v2
-
-    .line 79
-    new-array v5, v2, [I
-
-    .line 80
-    .line 81
-    move v6, v3
-
-    .line 82
-    move v7, v6
-
-    .line 83
-    :goto_2
-    if-ge v6, v2, :cond_6
-
-    .line 84
-    .line 85
-    invoke-interface {p3, v6}, Landroid/util/AttributeSet;->getAttributeNameResource(I)I
-
-    .line 86
-    .line 87
-    .line 88
-    move-result v8
-
-    .line 89
-    sget v9, Lf92;->cornerSize:I
-
-    .line 90
-    .line 91
-    if-eq v8, v9, :cond_5
-
-    .line 92
-    .line 93
-    add-int/lit8 v9, v7, 0x1
-
-    .line 94
-    .line 95
-    invoke-interface {p3, v6, v3}, Landroid/util/AttributeSet;->getAttributeBooleanValue(IZ)Z
-
-    .line 96
-    .line 97
-    .line 98
-    move-result v10
-
-    .line 99
-    if-eqz v10, :cond_4
-
-    .line 100
-    .line 101
-    goto :goto_3
-
-    .line 102
-    :cond_4
-    neg-int v8, v8
-
-    .line 103
-    :goto_3
-    aput v8, v5, v7
-
-    .line 104
-    .line 105
-    move v7, v9
-
-    .line 106
-    :cond_5
-    add-int/lit8 v6, v6, 0x1
-
-    .line 107
-    .line 108
-    goto :goto_2
-
-    .line 109
-    :cond_6
-    invoke-static {v5, v7}, Landroid/util/StateSet;->trimStateSet([II)[I
-
-    .line 110
-    .line 111
-    .line 112
-    move-result-object v2
-
-    .line 113
-    invoke-virtual {p0, v2, v4}, Lny2;->xwzp([ILc50;)V
-
-    .line 114
-    .line 115
-    .line 116
-    goto :goto_0
-
-    .line 117
-    :cond_7
     return-void
 .end method
 
-.method public final xwzp([ILc50;)V
-    .locals 5
+.method public final rqym()V
+    .locals 1
 
     .line 1
-    iget v0, p0, Lny2;->xwzp:I
+    iget v0, p0, Lny2;->nvkl:I
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    add-int/lit8 v0, v0, 0x1
 
     .line 4
     .line 5
-    array-length v1, p1
+    iput v0, p0, Lny2;->nvkl:I
 
     .line 6
-    if-nez v1, :cond_1
-
     .line 7
+    const/4 v0, 0x0
+
     .line 8
-    :cond_0
-    iput-object p2, p0, Lny2;->rqym:Lc50;
+    iput v0, p0, Lny2;->tfhs:I
 
     .line 9
     .line 10
-    :cond_1
-    iget-object v1, p0, Lny2;->nvkl:[[I
+    iget-object v0, p0, Lny2;->xwzp:Lgf;
 
     .line 11
     .line 12
-    array-length v2, v1
+    invoke-virtual {v0}, Lgf;->cjea()V
 
     .line 13
-    if-lt v0, v2, :cond_2
-
     .line 14
     .line 15
-    add-int/lit8 v2, v0, 0xa
+    invoke-virtual {v0}, Lgf;->a()V
 
     .line 16
     .line 17
-    new-array v3, v2, [[I
-
     .line 18
+    const/4 v0, 0x0
+
     .line 19
-    const/4 v4, 0x0
+    invoke-static {v0}, Ljava/util/concurrent/CompletableFuture;->completedFuture(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
 
     .line 20
-    invoke-static {v1, v4, v3, v4, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
     .line 21
     .line 22
+    move-result-object v0
+
     .line 23
-    iput-object v3, p0, Lny2;->nvkl:[[I
+    iput-object v0, p0, Lny2;->rqym:Ljava/util/concurrent/CompletableFuture;
 
     .line 24
     .line 25
-    new-array v1, v2, [Lc50;
+    return-void
+.end method
 
+.method public final tfhs(Lqd;)V
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lny2;->nvkl:I
+
+    .line 2
+    .line 3
+    iget v1, p0, Lny2;->tfhs:I
+
+    .line 4
+    .line 5
+    const/4 v2, 0x1
+
+    .line 6
+    add-int/2addr v1, v2
+
+    .line 7
+    iput v1, p0, Lny2;->tfhs:I
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lny2;->rqym:Ljava/util/concurrent/CompletableFuture;
+
+    .line 10
+    .line 11
+    new-instance v3, Lit0;
+
+    .line 12
+    .line 13
+    invoke-direct {v3, p0, v0, p1, v2}, Lit0;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v1, v3}, Ljava/util/concurrent/CompletableFuture;->thenCompose(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    iput-object p1, p0, Lny2;->rqym:Ljava/util/concurrent/CompletableFuture;
+
+    .line 21
+    .line 22
+    return-void
+.end method
+
+.method public final xwzp(Lqd;Z)V
+    .locals 4
+
+    .line 1
+    iget v0, p1, Lqd;->cjea:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lny2;->bgdu:Landroid/view/View;
+
+    .line 4
+    .line 5
+    instance-of v2, v1, Ln60;
+
+    .line 6
+    .line 7
+    const/4 v3, -0x1
+
+    .line 8
+    if-eqz v2, :cond_1
+
+    .line 9
+    .line 10
+    if-eq v0, v3, :cond_0
+
+    .line 11
+    .line 12
+    move-object v2, v1
+
+    .line 13
+    check-cast v2, Ln60;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2, v0}, Ln60;->setCursorState(I)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    if-eqz p2, :cond_2
+
+    .line 19
+    .line 20
+    iget-object p1, p1, Lqd;->a:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    check-cast p1, Ljava/lang/Float;
+
+    .line 23
+    .line 24
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 25
     .line 26
     .line 27
-    iget-object v2, p0, Lny2;->tfhs:[Lc50;
+    move-result p1
 
     .line 28
+    const/4 p2, 0x0
+
     .line 29
-    invoke-static {v2, v4, v1, v4, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    cmpl-float p1, p1, p2
 
     .line 30
     .line 31
+    if-nez p1, :cond_2
+
     .line 32
-    iput-object v1, p0, Lny2;->tfhs:[Lc50;
-
     .line 33
+    check-cast v1, Ln60;
+
     .line 34
-    :cond_2
-    iget-object v0, p0, Lny2;->nvkl:[[I
-
     .line 35
+    iget-object p1, v1, Ln60;->b:Ld60;
+
     .line 36
-    iget v1, p0, Lny2;->xwzp:I
-
     .line 37
+    new-instance p2, Lmt0;
+
     .line 38
-    aput-object p1, v0, v1
-
     .line 39
+    const/16 v0, 0x18
+
     .line 40
-    iget-object p1, p0, Lny2;->tfhs:[Lc50;
-
     .line 41
+    iget-object p0, p0, Lny2;->xwzp:Lgf;
+
     .line 42
-    aput-object p2, p1, v1
-
     .line 43
-    .line 44
-    add-int/lit8 v1, v1, 0x1
+    invoke-direct {p2, p0, v0, p1}, Lmt0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
+    .line 44
     .line 45
     .line 46
-    iput v1, p0, Lny2;->xwzp:I
+    sget-object p0, Lny2;->cjea:Landroid/os/Handler;
 
     .line 47
     .line 48
+    invoke-virtual {p0, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    return-void
+
+    .line 52
+    :cond_1
+    instance-of p0, v1, Ld83;
+
+    .line 53
+    .line 54
+    if-eqz p0, :cond_2
+
+    .line 55
+    .line 56
+    if-eq v0, v3, :cond_2
+
+    .line 57
+    .line 58
+    check-cast v1, Ld83;
+
+    .line 59
+    .line 60
+    invoke-virtual {v1, v0}, Ld83;->setTrackerState_(I)V
+
+    .line 61
+    .line 62
+    .line 63
+    :cond_2
     return-void
 .end method

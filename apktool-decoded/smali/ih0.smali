@@ -1,169 +1,368 @@
 .class public final Lih0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lt80;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public bgdu:I
-
-.field public cjea:I
-
-.field public nvkl:Lqo1;
-
-.field public final rqym:Lqo1;
-
-.field public tfhs:Lqo1;
-
-.field public xwzp:I
+.field public final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>(Lqo1;)V
-    .locals 1
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lih0;->c:I
 
     .line 2
     .line 3
-    .line 4
-    const/4 v0, 0x1
+    const/16 p1, 0x1a
 
+    .line 4
     .line 5
-    iput v0, p0, Lih0;->xwzp:I
+    invoke-direct {p0, p1}, Lt80;-><init>(I)V
 
     .line 6
     .line 7
-    iput-object p1, p0, Lih0;->rqym:Lqo1;
-
     .line 8
-    .line 9
-    iput-object p1, p0, Lih0;->nvkl:Lqo1;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final rqym()Z
-    .locals 4
+.method public final i(Lcom/google/android/material/tabs/TabLayout;Landroid/view/View;Landroid/view/View;FLandroid/graphics/drawable/Drawable;)V
+    .locals 6
 
     .line 1
-    iget-object v0, p0, Lih0;->nvkl:Lqo1;
+    iget p0, p0, Lih0;->c:I
 
     .line 2
     .line 3
-    iget-object v0, v0, Lqo1;->rqym:Lbb3;
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lbb3;->rqym()Loo1;
-
     .line 6
+    const/high16 p0, 0x3f000000    # 0.5f
+
     .line 7
     .line 8
-    move-result-object v0
+    cmpg-float v0, p4, p0
 
     .line 9
-    const/4 v1, 0x6
-
     .line 10
-    invoke-virtual {v0, v1}, Lak1;->xwzp(I)I
+    if-gez v0, :cond_0
 
     .line 11
     .line 12
+    goto :goto_0
+
     .line 13
-    move-result v1
+    :cond_0
+    move-object p2, p3
 
     .line 14
-    const/4 v2, 0x1
+    :goto_0
+    invoke-static {p1, p2}, Lt80;->e(Lcom/google/android/material/tabs/TabLayout;Landroid/view/View;)Landroid/graphics/RectF;
 
     .line 15
-    if-eqz v1, :cond_0
-
     .line 16
     .line 17
-    iget-object v3, v0, Lak1;->b:Ljava/lang/Object;
+    move-result-object p1
 
     .line 18
+    const/4 p2, 0x0
+
     .line 19
-    check-cast v3, Ljava/nio/ByteBuffer;
+    const/high16 p3, 0x3f800000    # 1.0f
 
     .line 20
     .line 21
-    iget v0, v0, Lak1;->cjea:I
+    if-gez v0, :cond_1
 
     .line 22
     .line 23
-    add-int/2addr v1, v0
+    invoke-static {p3, p2, p2, p0, p4}, Log;->rqym(FFFFF)F
 
     .line 24
-    invoke-virtual {v3, v1}, Ljava/nio/ByteBuffer;->get(I)B
-
     .line 25
     .line 26
+    move-result p0
+
     .line 27
-    move-result v0
+    goto :goto_1
 
     .line 28
-    if-eqz v0, :cond_0
+    :cond_1
+    invoke-static {p2, p3, p0, p3, p4}, Log;->rqym(FFFFF)F
 
     .line 29
     .line 30
-    return v2
-
     .line 31
-    :cond_0
-    iget p0, p0, Lih0;->bgdu:I
+    move-result p0
 
     .line 32
+    :goto_1
+    iget p2, p1, Landroid/graphics/RectF;->left:F
+
     .line 33
-    const v0, 0xfe0f
-
     .line 34
-    .line 35
-    .line 36
-    if-ne p0, v0, :cond_1
+    float-to-int p2, p2
 
+    .line 35
+    invoke-virtual {p5}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    .line 36
     .line 37
     .line 38
-    return v2
+    move-result-object p3
 
     .line 39
-    :cond_1
-    const/4 p0, 0x0
+    iget p3, p3, Landroid/graphics/Rect;->top:I
 
     .line 40
-    return p0
-.end method
+    .line 41
+    iget p1, p1, Landroid/graphics/RectF;->right:F
 
-.method public final xwzp()V
-    .locals 1
+    .line 42
+    .line 43
+    float-to-int p1, p1
 
-    .line 1
-    const/4 v0, 0x1
+    .line 44
+    invoke-virtual {p5}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
 
-    .line 2
-    iput v0, p0, Lih0;->xwzp:I
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p4
 
-    .line 3
-    .line 4
-    iget-object v0, p0, Lih0;->rqym:Lqo1;
+    .line 48
+    iget p4, p4, Landroid/graphics/Rect;->bottom:I
 
-    .line 5
-    .line 6
-    iput-object v0, p0, Lih0;->nvkl:Lqo1;
+    .line 49
+    .line 50
+    invoke-virtual {p5, p2, p3, p1, p4}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    .line 7
-    .line 8
-    const/4 v0, 0x0
+    .line 51
+    .line 52
+    .line 53
+    const/high16 p1, 0x437f0000    # 255.0f
 
-    .line 9
-    iput v0, p0, Lih0;->cjea:I
+    .line 54
+    .line 55
+    mul-float/2addr p0, p1
 
-    .line 10
-    .line 11
+    .line 56
+    float-to-int p0, p0
+
+    .line 57
+    invoke-virtual {p5, p0}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    .line 58
+    .line 59
+    .line 60
     return-void
+
+    .line 61
+    :pswitch_0
+    invoke-static {p1, p2}, Lt80;->e(Lcom/google/android/material/tabs/TabLayout;Landroid/view/View;)Landroid/graphics/RectF;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p0
+
+    .line 65
+    invoke-static {p1, p3}, Lt80;->e(Lcom/google/android/material/tabs/TabLayout;Landroid/view/View;)Landroid/graphics/RectF;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p1
+
+    .line 69
+    iget p2, p0, Landroid/graphics/RectF;->left:F
+
+    .line 70
+    .line 71
+    iget p3, p1, Landroid/graphics/RectF;->left:F
+
+    .line 72
+    .line 73
+    cmpg-float p2, p2, p3
+
+    .line 74
+    .line 75
+    const-wide/high16 v0, 0x4000000000000000L    # 2.0
+
+    .line 76
+    .line 77
+    const-wide v2, 0x400921fb54442d18L    # Math.PI
+
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    const-wide/high16 v4, 0x3ff0000000000000L    # 1.0
+
+    .line 83
+    .line 84
+    if-gez p2, :cond_2
+
+    .line 85
+    .line 86
+    float-to-double p2, p4
+
+    .line 87
+    mul-double/2addr p2, v2
+
+    .line 88
+    div-double/2addr p2, v0
+
+    .line 89
+    invoke-static {p2, p3}, Ljava/lang/Math;->cos(D)D
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-wide v0
+
+    .line 93
+    sub-double/2addr v4, v0
+
+    .line 94
+    double-to-float p4, v4
+
+    .line 95
+    invoke-static {p2, p3}, Ljava/lang/Math;->sin(D)D
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-wide p2
+
+    .line 99
+    double-to-float p2, p2
+
+    .line 100
+    goto :goto_2
+
+    .line 101
+    :cond_2
+    float-to-double p2, p4
+
+    .line 102
+    mul-double/2addr p2, v2
+
+    .line 103
+    div-double/2addr p2, v0
+
+    .line 104
+    invoke-static {p2, p3}, Ljava/lang/Math;->sin(D)D
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-wide v0
+
+    .line 108
+    double-to-float p4, v0
+
+    .line 109
+    invoke-static {p2, p3}, Ljava/lang/Math;->cos(D)D
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-wide p2
+
+    .line 113
+    sub-double/2addr v4, p2
+
+    .line 114
+    double-to-float p2, v4
+
+    .line 115
+    :goto_2
+    iget p3, p0, Landroid/graphics/RectF;->left:F
+
+    .line 116
+    .line 117
+    float-to-int p3, p3
+
+    .line 118
+    iget v0, p1, Landroid/graphics/RectF;->left:F
+
+    .line 119
+    .line 120
+    float-to-int v0, v0
+
+    .line 121
+    invoke-static {p3, p4, v0}, Log;->nvkl(IFI)I
+
+    .line 122
+    .line 123
+    .line 124
+    move-result p3
+
+    .line 125
+    invoke-virtual {p5}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    .line 126
+    .line 127
+    .line 128
+    move-result-object p4
+
+    .line 129
+    iget p4, p4, Landroid/graphics/Rect;->top:I
+
+    .line 130
+    .line 131
+    iget p0, p0, Landroid/graphics/RectF;->right:F
+
+    .line 132
+    .line 133
+    float-to-int p0, p0
+
+    .line 134
+    iget p1, p1, Landroid/graphics/RectF;->right:F
+
+    .line 135
+    .line 136
+    float-to-int p1, p1
+
+    .line 137
+    invoke-static {p0, p2, p1}, Log;->nvkl(IFI)I
+
+    .line 138
+    .line 139
+    .line 140
+    move-result p0
+
+    .line 141
+    invoke-virtual {p5}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    .line 142
+    .line 143
+    .line 144
+    move-result-object p1
+
+    .line 145
+    iget p1, p1, Landroid/graphics/Rect;->bottom:I
+
+    .line 146
+    .line 147
+    invoke-virtual {p5, p3, p4, p0, p1}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
+    .line 148
+    .line 149
+    .line 150
+    return-void
+
+    .line 151
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

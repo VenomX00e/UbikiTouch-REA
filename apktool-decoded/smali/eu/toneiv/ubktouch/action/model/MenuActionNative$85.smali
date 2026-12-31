@@ -1,6 +1,6 @@
 .class final enum Leu/toneiv/ubktouch/action/model/MenuActionNative$85;
 .super Leu/toneiv/ubktouch/action/model/MenuActionNative;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -23,7 +23,7 @@
 
     const/4 v11, 0x1
 
-    const-string v1, "REMOVE_CURRENT_FROM_RECENTS_SHIZUKU"
+    const-string v1, "KILL_FOREGROUND_APP_SHIZUKU"
 
     const/16 v2, 0x54
 
@@ -33,7 +33,7 @@
 
     const/4 v8, -0x1
 
-    const-string v9, "remove_current_from_recents_shizuku"
+    const-string v9, "kill_foreground_app_shizuku"
 
     move-object v0, p0
 

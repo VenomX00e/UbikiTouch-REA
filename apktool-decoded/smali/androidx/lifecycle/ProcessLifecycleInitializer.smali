@@ -1,16 +1,16 @@
 .class public final Landroidx/lifecycle/ProcessLifecycleInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ls51;
+.implements Lr61;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Ls51;"
+        "Lr61;"
     }
 .end annotation
 
@@ -39,7 +39,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p1}, Lx3;->s(Landroid/content/Context;)Lx3;
+    invoke-static {p1}, Lz3;->q(Landroid/content/Context;)Lz3;
 
     .line 5
     .line 6
@@ -52,7 +52,7 @@
     .line 9
     .line 10
     .line 11
-    iget-object p0, p0, Lx3;->a:Ljava/lang/Object;
+    iget-object p0, p0, Lz3;->a:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -76,7 +76,7 @@
 
     .line 22
     .line 23
-    sget-object p0, Lxe1;->xwzp:Ljava/util/concurrent/atomic/AtomicBoolean;
+    sget-object p0, Lvf1;->xwzp:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 24
     .line 25
@@ -116,11 +116,11 @@
 
     .line 41
     .line 42
-    new-instance v0, Lwe1;
+    new-instance v0, Luf1;
 
     .line 43
     .line 44
-    invoke-direct {v0}, Lwe1;-><init>()V
+    invoke-direct {v0}, Luf1;-><init>()V
 
     .line 45
     .line 46
@@ -131,7 +131,7 @@
     .line 49
     .line 50
     :goto_0
-    sget-object p0, Lk72;->g:Lk72;
+    sget-object p0, Li82;->g:Li82;
 
     .line 51
     .line 52
@@ -149,19 +149,19 @@
     .line 58
     .line 59
     .line 60
-    iput-object v0, p0, Lk72;->c:Landroid/os/Handler;
+    iput-object v0, p0, Li82;->c:Landroid/os/Handler;
 
     .line 61
     .line 62
-    iget-object v0, p0, Lk72;->d:Ldf1;
+    iget-object v0, p0, Li82;->d:Lbg1;
 
     .line 63
     .line 64
-    sget-object v1, Lte1;->ON_CREATE:Lte1;
+    sget-object v1, Lrf1;->ON_CREATE:Lrf1;
 
     .line 65
     .line 66
-    invoke-virtual {v0, v1}, Ldf1;->bgdu(Lte1;)V
+    invoke-virtual {v0, v1}, Lbg1;->bgdu(Lrf1;)V
 
     .line 67
     .line 68
@@ -183,11 +183,11 @@
 
     .line 77
     .line 78
-    new-instance v0, Lj72;
+    new-instance v0, Lh82;
 
     .line 79
     .line 80
-    invoke-direct {v0, p0}, Lj72;-><init>(Lk72;)V
+    invoke-direct {v0, p0}, Lh82;-><init>(Li82;)V
 
     .line 81
     .line 82
@@ -205,7 +205,7 @@
 
     .line 88
     .line 89
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 90
     .line 91

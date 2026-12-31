@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/model/SliderPage;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -72,7 +72,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -115,7 +115,7 @@
 
     move-object/from16 v1, p1
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -158,7 +158,7 @@
 
     move-object/from16 v2, p2
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -201,7 +201,7 @@
 
     move/from16 v3, p3
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -244,7 +244,7 @@
 
     move/from16 v4, p4
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -287,7 +287,7 @@
 
     move/from16 v5, p5
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -330,7 +330,7 @@
 
     move/from16 v6, p6
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -373,7 +373,7 @@
 
     move/from16 v7, p7
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -416,7 +416,7 @@
 
     move/from16 v8, p8
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -459,7 +459,7 @@
 
     move/from16 v9, p9
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -502,7 +502,7 @@
 
     move/from16 v10, p10
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -545,7 +545,7 @@
 
     move/from16 v11, p11
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -588,7 +588,7 @@
 
     move-object/from16 v12, p12
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -631,7 +631,7 @@
 
     move-object/from16 v13, p13
 
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -687,7 +687,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+.method public synthetic constructor <init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
     .locals 16
 
     move/from16 v0, p15
@@ -1115,7 +1115,7 @@
 
 .method public static synthetic getBackgroundColor$annotations()V
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -1124,7 +1124,7 @@
 
 .method public static synthetic getDescriptionColor$annotations()V
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -1133,7 +1133,7 @@
 
 .method public static synthetic getTitleColor$annotations()V
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -1354,7 +1354,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -1378,7 +1378,7 @@
 
     .line 27
     .line 28
-    invoke-static {v1, v3}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
@@ -1546,7 +1546,7 @@
 
     .line 101
     .line 102
-    invoke-static {v1, v3}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 103
     .line 104
@@ -1570,7 +1570,7 @@
 
     .line 112
     .line 113
-    invoke-static {v1, v3}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 114
     .line 115
@@ -1891,7 +1891,7 @@
 
     .line 28
     .line 29
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 30
     .line 31
@@ -1903,7 +1903,7 @@
 
     .line 34
     .line 35
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 36
     .line 37
@@ -1915,7 +1915,7 @@
 
     .line 40
     .line 41
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 42
     .line 43
@@ -1927,7 +1927,7 @@
 
     .line 46
     .line 47
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 48
     .line 49
@@ -1939,7 +1939,7 @@
 
     .line 52
     .line 53
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 54
     .line 55
@@ -1951,7 +1951,7 @@
 
     .line 58
     .line 59
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 60
     .line 61
@@ -1963,7 +1963,7 @@
 
     .line 64
     .line 65
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 66
     .line 67
@@ -1975,7 +1975,7 @@
 
     .line 70
     .line 71
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 72
     .line 73
@@ -1987,7 +1987,7 @@
 
     .line 76
     .line 77
-    invoke-static {v3, v0, v2}, Lrw2;->bgdu(III)I
+    invoke-static {v3, v0, v2}, Lwx2;->bgdu(III)I
 
     .line 78
     .line 79

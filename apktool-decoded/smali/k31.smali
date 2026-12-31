@@ -1,87 +1,240 @@
 .class public final Lk31;
-.super Landroidx/recyclerview/widget/mpow;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final cjea:Lcom/maltaisn/icondialog/IconImageView;
+.field public final a:I
 
-.field public final synthetic mpow:Ll31;
+.field public bgdu:I
+
+.field public cjea:I
+
+.field public mpow:I
+
+.field public final nvkl:F
+
+.field public rqym:F
+
+.field public final tfhs:F
+
+.field public xwzp:F
 
 
 # direct methods
-.method public constructor <init>(Ll31;Landroid/view/View;)V
+.method public constructor <init>(FFFFII)V
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lk31;->mpow:Ll31;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Landroidx/recyclerview/widget/mpow;-><init>(Landroid/view/View;)V
-
     .line 4
+    const/4 v0, -0x1
+
     .line 5
+    iput v0, p0, Lk31;->bgdu:I
+
     .line 6
-    sget p1, Lra2;->icd_imv_icon:I
-
     .line 7
-    .line 8
-    invoke-virtual {p2, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    iput v0, p0, Lk31;->mpow:I
 
+    .line 8
     .line 9
+    iput p1, p0, Lk31;->xwzp:F
+
     .line 10
     .line 11
-    move-result-object p1
+    iput p2, p0, Lk31;->rqym:F
 
     .line 12
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 13
+    iput p3, p0, Lk31;->nvkl:F
+
     .line 14
     .line 15
-    check-cast p1, Lcom/maltaisn/icondialog/IconImageView;
+    iput p4, p0, Lk31;->tfhs:F
 
     .line 16
     .line 17
-    iput-object p1, p0, Lk31;->cjea:Lcom/maltaisn/icondialog/IconImageView;
+    iput p5, p0, Lk31;->cjea:I
 
     .line 18
     .line 19
-    sget p1, Lra2;->icd_icon_foreground:I
+    iput p6, p0, Lk31;->a:I
 
     .line 20
     .line 21
-    invoke-virtual {p2, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Highlight, x: "
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lk31;->xwzp:F
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", y: "
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget v1, p0, Lk31;->rqym:F
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 21
     .line 22
     .line 23
-    .line 24
-    move-result-object p1
+    const-string v1, ", dataSetIndex: "
 
+    .line 24
     .line 25
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
     .line 27
     .line 28
-    new-instance p2, Ly2;
+    iget v1, p0, Lk31;->cjea:I
 
     .line 29
     .line 30
-    const/16 v0, 0x15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 31
     .line 32
-    invoke-direct {p2, v0, p0}, Ly2;-><init>(ILjava/lang/Object;)V
-
     .line 33
+    const-string v1, ", stackIndex (only stacked barentry): "
+
     .line 34
     .line 35
-    invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 36
     .line 37
     .line 38
-    return-void
+    iget p0, p0, Lk31;->mpow:I
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p0
+
+    .line 47
+    return-object p0
+.end method
+
+.method public final xwzp(Lk31;)Z
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    if-nez p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    iget v1, p0, Lk31;->cjea:I
+
+    .line 6
+    .line 7
+    iget v2, p1, Lk31;->cjea:I
+
+    .line 8
+    .line 9
+    if-ne v1, v2, :cond_1
+
+    .line 10
+    .line 11
+    iget v1, p0, Lk31;->xwzp:F
+
+    .line 12
+    .line 13
+    iget v2, p1, Lk31;->xwzp:F
+
+    .line 14
+    .line 15
+    cmpl-float v1, v1, v2
+
+    .line 16
+    .line 17
+    if-nez v1, :cond_1
+
+    .line 18
+    .line 19
+    iget v1, p0, Lk31;->mpow:I
+
+    .line 20
+    .line 21
+    iget v2, p1, Lk31;->mpow:I
+
+    .line 22
+    .line 23
+    if-ne v1, v2, :cond_1
+
+    .line 24
+    .line 25
+    iget p0, p0, Lk31;->bgdu:I
+
+    .line 26
+    .line 27
+    iget p1, p1, Lk31;->bgdu:I
+
+    .line 28
+    .line 29
+    if-ne p0, p1, :cond_1
+
+    .line 30
+    .line 31
+    const/4 p0, 0x1
+
+    .line 32
+    return p0
+
+    .line 33
+    :cond_1
+    return v0
 .end method

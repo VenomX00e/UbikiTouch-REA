@@ -1,307 +1,491 @@
 .class public final Lf12;
-.super Lhi0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final bgdu:I
+.field public final nvkl:F
 
-.field public cjea:Landroid/widget/EditText;
+.field public final rqym:F
 
-.field public final mpow:Li3;
+.field public final tfhs:F
+
+.field public final xwzp:F
 
 
 # direct methods
-.method public constructor <init>(Lgi0;I)V
-    .locals 1
+.method public constructor <init>(FFFF)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0, p1}, Lhi0;-><init>(Lgi0;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    sget p1, Lz92;->design_password_eye:I
+    iput p1, p0, Lf12;->xwzp:F
 
     .line 5
     .line 6
-    iput p1, p0, Lf12;->bgdu:I
+    iput p2, p0, Lf12;->rqym:F
 
     .line 7
     .line 8
-    new-instance p1, Li3;
+    iput p3, p0, Lf12;->nvkl:F
 
     .line 9
     .line 10
-    const/16 v0, 0xf
+    iput p4, p0, Lf12;->tfhs:F
 
     .line 11
     .line 12
-    invoke-direct {p1, v0, p0}, Li3;-><init>(ILjava/lang/Object;)V
+    const/4 p0, 0x0
 
     .line 13
+    cmpl-float p1, p1, p0
+
     .line 14
     .line 15
-    iput-object p1, p0, Lf12;->mpow:Li3;
+    const/4 v0, 0x0
 
     .line 16
+    const/4 v1, 0x1
+
     .line 17
-    if-eqz p2, :cond_0
+    if-ltz p1, :cond_0
 
     .line 18
     .line 19
-    iput p2, p0, Lf12;->bgdu:I
+    move p1, v1
 
     .line 20
+    goto :goto_0
+
     .line 21
     :cond_0
+    move p1, v0
+
+    .line 22
+    :goto_0
+    cmpl-float p2, p2, p0
+
+    .line 23
+    .line 24
+    if-ltz p2, :cond_1
+
+    .line 25
+    .line 26
+    move p2, v1
+
+    .line 27
+    goto :goto_1
+
+    .line 28
+    :cond_1
+    move p2, v0
+
+    .line 29
+    :goto_1
+    and-int/2addr p1, p2
+
+    .line 30
+    cmpl-float p2, p3, p0
+
+    .line 31
+    .line 32
+    if-ltz p2, :cond_2
+
+    .line 33
+    .line 34
+    move p2, v1
+
+    .line 35
+    goto :goto_2
+
+    .line 36
+    :cond_2
+    move p2, v0
+
+    .line 37
+    :goto_2
+    and-int/2addr p1, p2
+
+    .line 38
+    cmpl-float p0, p4, p0
+
+    .line 39
+    .line 40
+    if-ltz p0, :cond_3
+
+    .line 41
+    .line 42
+    move v0, v1
+
+    .line 43
+    :cond_3
+    and-int p0, p1, v0
+
+    .line 44
+    .line 45
+    if-nez p0, :cond_4
+
+    .line 46
+    .line 47
+    const-string p0, "Padding must be non-negative"
+
+    .line 48
+    .line 49
+    invoke-static {p0}, Ls61;->xwzp(Ljava/lang/String;)V
+
+    .line 50
+    .line 51
+    .line 52
+    :cond_4
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()Z
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final cjea()Landroid/view/View$OnClickListener;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lf12;->mpow:Li3;
+    instance-of v0, p1, Lf12;
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public final d()Z
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Lf12;->cjea:Landroid/widget/EditText;
-
-    .line 2
-    .line 3
-    const/4 v0, 0x1
+    if-nez v0, :cond_0
 
     .line 4
-    if-eqz p0, :cond_0
-
     .line 5
+    goto :goto_0
+
     .line 6
-    invoke-virtual {p0}, Landroid/widget/TextView;->getTransformationMethod()Landroid/text/method/TransformationMethod;
+    :cond_0
+    check-cast p1, Lf12;
 
     .line 7
     .line 8
-    .line 9
-    move-result-object p0
+    iget v0, p1, Lf12;->xwzp:F
 
+    .line 9
     .line 10
-    instance-of p0, p0, Landroid/text/method/PasswordTransformationMethod;
+    iget v1, p0, Lf12;->xwzp:F
 
     .line 11
     .line 12
-    if-eqz p0, :cond_0
+    invoke-static {v1, v0}, Lpd0;->rqym(FF)Z
 
     .line 13
     .line 14
-    move p0, v0
-
     .line 15
-    goto :goto_0
+    move-result v0
 
     .line 16
-    :cond_0
-    const/4 p0, 0x0
+    if-eqz v0, :cond_1
 
     .line 17
-    :goto_0
-    xor-int/2addr p0, v0
-
     .line 18
+    iget v0, p0, Lf12;->rqym:F
+
+    .line 19
+    .line 20
+    iget v1, p1, Lf12;->rqym:F
+
+    .line 21
+    .line 22
+    invoke-static {v0, v1}, Lpd0;->rqym(FF)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    if-eqz v0, :cond_1
+
+    .line 27
+    .line 28
+    iget v0, p0, Lf12;->nvkl:F
+
+    .line 29
+    .line 30
+    iget v1, p1, Lf12;->nvkl:F
+
+    .line 31
+    .line 32
+    invoke-static {v0, v1}, Lpd0;->rqym(FF)Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v0
+
+    .line 36
+    if-eqz v0, :cond_1
+
+    .line 37
+    .line 38
+    iget p0, p0, Lf12;->tfhs:F
+
+    .line 39
+    .line 40
+    iget p1, p1, Lf12;->tfhs:F
+
+    .line 41
+    .line 42
+    invoke-static {p0, p1}, Lpd0;->rqym(FF)Z
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p0
+
+    .line 46
+    if-eqz p0, :cond_1
+
+    .line 47
+    .line 48
+    const/4 p0, 0x1
+
+    .line 49
+    return p0
+
+    .line 50
+    :cond_1
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 51
     return p0
 .end method
 
-.method public final e(Landroid/widget/EditText;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lf12;->cjea:Landroid/widget/EditText;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lhi0;->i()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final j()V
+.method public final hashCode()I
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lf12;->cjea:Landroid/widget/EditText;
+    iget v0, p0, Lf12;->xwzp:F
 
     .line 2
     .line 3
-    if-eqz v0, :cond_1
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Landroid/widget/TextView;->getInputType()I
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget v2, p0, Lf12;->rqym:F
+
+    .line 11
+    .line 12
+    invoke-static {v0, v2, v1}, Lwx2;->tfhs(IFI)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget v2, p0, Lf12;->nvkl:F
+
+    .line 17
+    .line 18
+    invoke-static {v0, v2, v1}, Lwx2;->tfhs(IFI)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget p0, p0, Lf12;->tfhs:F
+
+    .line 23
+    .line 24
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+
+    .line 28
+    add-int/2addr p0, v0
+
+    .line 29
+    return p0
+.end method
+
+.method public final rqym(Lbc1;)F
+    .locals 1
+
+    .line 1
+    sget-object v0, Lbc1;->cjea:Lbc1;
+
+    .line 2
+    .line 3
+    if-ne p1, v0, :cond_0
+
+    .line 4
+    .line 5
+    iget p0, p0, Lf12;->nvkl:F
 
     .line 6
     .line 7
+    return p0
+
     .line 8
-    move-result v1
+    :cond_0
+    iget p0, p0, Lf12;->xwzp:F
 
     .line 9
-    const/16 v2, 0x10
+    .line 10
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 6
+
+    .line 1
+    iget v0, p0, Lf12;->xwzp:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lpd0;->nvkl(F)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget v1, p0, Lf12;->rqym:F
+
+    .line 8
+    .line 9
+    invoke-static {v1}, Lpd0;->nvkl(F)Ljava/lang/String;
 
     .line 10
     .line 11
-    if-eq v1, v2, :cond_0
-
     .line 12
+    move-result-object v1
+
     .line 13
-    invoke-virtual {v0}, Landroid/widget/TextView;->getInputType()I
+    iget v2, p0, Lf12;->nvkl:F
 
     .line 14
     .line 15
+    invoke-static {v2}, Lpd0;->nvkl(F)Ljava/lang/String;
+
     .line 16
-    move-result v1
-
     .line 17
-    const/16 v2, 0x80
-
     .line 18
+    move-result-object v2
+
     .line 19
-    if-eq v1, v2, :cond_0
+    iget p0, p0, Lf12;->tfhs:F
 
     .line 20
     .line 21
-    invoke-virtual {v0}, Landroid/widget/TextView;->getInputType()I
+    invoke-static {p0}, Lpd0;->nvkl(F)Ljava/lang/String;
 
     .line 22
     .line 23
     .line 24
-    move-result v1
+    move-result-object p0
 
     .line 25
-    const/16 v2, 0x90
+    const-string v3, ", top="
 
     .line 26
     .line 27
-    if-eq v1, v2, :cond_0
+    const-string v4, ", end="
 
     .line 28
     .line 29
-    invoke-virtual {v0}, Landroid/widget/TextView;->getInputType()I
+    const-string v5, "PaddingValues(start="
 
     .line 30
     .line 31
+    invoke-static {v5, v0, v3, v1, v4}, Lwx2;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 32
-    move-result v0
-
     .line 33
-    const/16 v1, 0xe0
-
     .line 34
+    move-result-object v0
+
     .line 35
-    if-ne v0, v1, :cond_1
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 36
     .line 37
-    :cond_0
-    iget-object p0, p0, Lf12;->cjea:Landroid/widget/EditText;
-
     .line 38
-    .line 39
-    invoke-static {}, Landroid/text/method/PasswordTransformationMethod;->getInstance()Landroid/text/method/PasswordTransformationMethod;
+    const-string v1, ", bottom="
 
+    .line 39
     .line 40
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 41
     .line 42
-    move-result-object v0
-
     .line 43
-    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setTransformationMethod(Landroid/text/method/TransformationMethod;)V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 44
     .line 45
     .line 46
-    :cond_1
-    return-void
+    const-string p0, ")"
+
+    .line 47
+    .line 48
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p0
+
+    .line 55
+    return-object p0
 .end method
 
-.method public final k()V
+.method public final xwzp(Lbc1;)F
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lf12;->cjea:Landroid/widget/EditText;
+    sget-object v0, Lbc1;->cjea:Lbc1;
 
     .line 2
     .line 3
-    if-eqz p0, :cond_0
+    if-ne p1, v0, :cond_0
 
     .line 4
     .line 5
-    invoke-static {}, Landroid/text/method/PasswordTransformationMethod;->getInstance()Landroid/text/method/PasswordTransformationMethod;
+    iget p0, p0, Lf12;->xwzp:F
 
     .line 6
     .line 7
+    return p0
+
     .line 8
-    move-result-object v0
+    :cond_0
+    iget p0, p0, Lf12;->nvkl:F
 
     .line 9
-    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setTransformationMethod(Landroid/text/method/TransformationMethod;)V
-
     .line 10
-    .line 11
-    .line 12
-    :cond_0
-    return-void
-.end method
-
-.method public final nvkl()I
-    .locals 0
-
-    .line 1
-    sget p0, Lbc2;->password_toggle_content_description:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final rqym()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lhi0;->i()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final tfhs()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lf12;->bgdu:I
-
-    .line 2
-    .line 3
     return p0
 .end method

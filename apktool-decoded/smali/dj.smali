@@ -1,104 +1,197 @@
 .class public final Ldj;
-.super Lkq0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Landroid/widget/SeekBar;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic h:Lkj;
-
-.field public final synthetic i:Lnj;
+.field public final cjea:Lej;
 
 
 # direct methods
-.method public constructor <init>(Lnj;Lnj;Lkj;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Ldj;->i:Lnj;
+    sget v0, Lda2;->seekBarStyle:I
 
     .line 2
     .line 3
-    iput-object p3, p0, Ldj;->h:Lkj;
+    invoke-direct {p0, p1, p2, v0}, Landroid/widget/SeekBar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 4
     .line 5
-    invoke-direct {p0, p2}, Lkq0;-><init>(Landroid/view/View;)V
-
     .line 6
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
     .line 7
     .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    invoke-static {p0, p1}, La63;->xwzp(Landroid/view/View;Landroid/content/Context;)V
+
+    .line 11
+    .line 12
+    .line 13
+    new-instance p1, Lej;
+
+    .line 14
+    .line 15
+    invoke-direct {p1, p0}, Lej;-><init>(Ldj;)V
+
+    .line 16
+    .line 17
+    .line 18
+    iput-object p1, p0, Ldj;->cjea:Lej;
+
+    .line 19
+    .line 20
+    invoke-virtual {p1, p2, v0}, Lej;->t(Landroid/util/AttributeSet;I)V
+
+    .line 21
+    .line 22
+    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl()Z
+.method public final drawableStateChanged()V
     .locals 2
 
     .line 1
-    iget-object p0, p0, Ldj;->i:Lnj;
+    invoke-super {p0}, Landroid/view/View;->drawableStateChanged()V
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lnj;->getInternalPopup()Lmj;
-
     .line 4
+    iget-object p0, p0, Ldj;->cjea:Lej;
+
     .line 5
     .line 6
-    move-result-object v0
+    iget-object v0, p0, Lej;->c:Ldj;
 
     .line 7
-    invoke-interface {v0}, Lmj;->xwzp()Z
+    .line 8
+    iget-object p0, p0, Lej;->d:Landroid/graphics/drawable/Drawable;
+
+    .line 9
+    .line 10
+    if-eqz p0, :cond_0
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->isStateful()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v1
+
+    .line 16
+    if-eqz v1, :cond_0
+
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Landroid/view/View;->getDrawableState()[I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v1
+
+    .line 22
+    invoke-virtual {p0, v1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-eqz v1, :cond_0
+
+    .line 27
+    .line 28
+    invoke-virtual {v0, p0}, Landroid/view/View;->invalidateDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_0
+    return-void
+.end method
+
+.method public final jumpDrawablesToCurrentState()V
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Landroid/view/View;->jumpDrawablesToCurrentState()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Ldj;->cjea:Lej;
+
+    .line 5
+    .line 6
+    iget-object p0, p0, Lej;->d:Landroid/graphics/drawable/Drawable;
+
+    .line 7
+    .line 8
+    if-eqz p0, :cond_0
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->jumpToCurrentState()V
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    return-void
+.end method
+
+.method public final declared-synchronized onDraw(Landroid/graphics/Canvas;)V
+    .locals 1
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v0, p0, Ldj;->cjea:Lej;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1}, Lej;->C(Landroid/graphics/Canvas;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 8
     .line 9
     .line 10
-    move-result v0
+    monitor-exit p0
 
     .line 11
-    if-nez v0, :cond_0
+    return-void
 
     .line 12
+    :catchall_0
+    move-exception p1
+
     .line 13
-    iget-object v0, p0, Lnj;->d:Lmj;
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 14
-    .line 15
-    invoke-virtual {p0}, Landroid/view/View;->getTextDirection()I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    invoke-virtual {p0}, Landroid/view/View;->getTextAlignment()I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result p0
-
-    .line 23
-    invoke-interface {v0, v1, p0}, Lmj;->f(II)V
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 27
-    return p0
-.end method
-
-.method public final rqym()Luu2;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldj;->h:Lkj;
-
-    .line 2
-    .line 3
-    return-object p0
+    throw p1
 .end method

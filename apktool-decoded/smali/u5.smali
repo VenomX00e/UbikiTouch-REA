@@ -1,168 +1,109 @@
 .class public final synthetic Lu5;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lex0;
+.implements Lcy0;
 
 
 # instance fields
-.field public final synthetic a:F
+.field public final synthetic a:I
 
-.field public final synthetic b:Ljava/util/Map;
+.field public final synthetic b:I
 
-.field public final synthetic c:Ljava/util/Map;
+.field public final synthetic cjea:I
 
-.field public final synthetic cjea:Lsr1;
-
-.field public final synthetic d:Lsr1;
-
-.field public final synthetic e:J
-
-.field public final synthetic f:Lsr1;
-
-.field public final synthetic g:Lsr1;
-
-.field public final synthetic h:[La91;
-
-.field public final synthetic i:Lp50;
-
-.field public final synthetic j:Ly02;
-
-.field public final synthetic mpow:Laa0;
+.field public final synthetic mpow:Lz42;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsr1;Laa0;FLjava/util/Map;Ljava/util/Map;Lsr1;JLsr1;Lsr1;[La91;Lp50;Ly02;)V
+.method public synthetic constructor <init>(Lz42;III)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p4, p0, Lu5;->cjea:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lu5;->mpow:Lz42;
+
     .line 4
-    iput-object p1, p0, Lu5;->cjea:Lsr1;
-
     .line 5
+    iput p2, p0, Lu5;->a:I
+
     .line 6
-    iput-object p2, p0, Lu5;->mpow:Laa0;
-
     .line 7
+    iput p3, p0, Lu5;->b:I
+
     .line 8
-    iput p3, p0, Lu5;->a:F
-
     .line 9
-    .line 10
-    iput-object p4, p0, Lu5;->b:Ljava/util/Map;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 10
     .line 11
     .line 12
-    iput-object p5, p0, Lu5;->c:Ljava/util/Map;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Lu5;->d:Lsr1;
-
-    .line 15
-    .line 16
-    iput-wide p7, p0, Lu5;->e:J
-
-    .line 17
-    .line 18
-    iput-object p9, p0, Lu5;->f:Lsr1;
-
-    .line 19
-    .line 20
-    iput-object p10, p0, Lu5;->g:Lsr1;
-
-    .line 21
-    .line 22
-    iput-object p11, p0, Lu5;->h:[La91;
-
-    .line 23
-    .line 24
-    iput-object p12, p0, Lu5;->i:Lp50;
-
-    .line 25
-    .line 26
-    iput-object p13, p0, Lu5;->j:Ly02;
-
-    .line 27
-    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 14
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lu5;->cjea:Lsr1;
+    iget v0, p0, Lu5;->cjea:I
 
     .line 2
     .line 3
-    invoke-static {v0}, Ll6;->bgdu(Lsr1;)V
+    sget-object v1, Lwc3;->xwzp:Lwc3;
 
     .line 4
     .line 5
-    .line 6
-    const/4 v13, 0x1
+    iget v2, p0, Lu5;->b:I
 
+    .line 6
     .line 7
-    iget-object v1, p0, Lu5;->mpow:Laa0;
+    iget v3, p0, Lu5;->a:I
 
     .line 8
     .line 9
-    iget v2, p0, Lu5;->a:F
+    iget-object p0, p0, Lu5;->mpow:Lz42;
 
     .line 10
     .line 11
-    iget-object v3, p0, Lu5;->b:Ljava/util/Map;
+    check-cast p1, Ly42;
 
     .line 12
     .line 13
-    iget-object v4, p0, Lu5;->c:Ljava/util/Map;
+    packed-switch v0, :pswitch_data_0
 
     .line 14
     .line 15
-    iget-object v5, p0, Lu5;->d:Lsr1;
-
     .line 16
-    .line 17
-    iget-wide v6, p0, Lu5;->e:J
+    invoke-static {p1, p0, v3, v2}, Ly42;->mpow(Ly42;Lz42;II)V
 
+    .line 17
     .line 18
     .line 19
-    iget-object v8, p0, Lu5;->f:Lsr1;
+    return-object v1
 
     .line 20
-    .line 21
-    iget-object v9, p0, Lu5;->g:Lsr1;
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 21
     .line 22
     .line 23
-    iget-object v10, p0, Lu5;->h:[La91;
+    invoke-static {p1, p0, v3, v2}, Ly42;->mpow(Ly42;Lz42;II)V
 
     .line 24
     .line 25
-    iget-object v11, p0, Lu5;->i:Lp50;
-
     .line 26
+    return-object v1
+
     .line 27
-    iget-object v12, p0, Lu5;->j:Ly02;
-
-    .line 28
-    .line 29
-    invoke-static/range {v1 .. v13}, Ll6;->tfhs(Laa0;FLjava/util/Map;Ljava/util/Map;Lsr1;JLsr1;Lsr1;[La91;Lp50;Ly02;Z)V
-
-    .line 30
-    .line 31
-    .line 32
-    sget-object p0, Ltb3;->xwzp:Ltb3;
-
-    .line 33
-    .line 34
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

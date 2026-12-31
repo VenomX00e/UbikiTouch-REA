@@ -1,29 +1,40 @@
-.class public final Lzh;
+.class public abstract Lzh;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/concurrent/Executor;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final execute(Ljava/lang/Runnable;)V
+# direct methods
+.method public static rqym(Ljava/lang/Object;Landroid/os/LocaleList;)V
     .locals 0
 
     .line 1
-    new-instance p0, Ljava/lang/Thread;
+    check-cast p0, Landroid/app/LocaleManager;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, p1}, Landroid/app/LocaleManager;->setApplicationLocales(Landroid/os/LocaleList;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
+    return-void
+.end method
+
+.method public static xwzp(Ljava/lang/Object;)Landroid/os/LocaleList;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/app/LocaleManager;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/app/LocaleManager;->getApplicationLocales()Landroid/os/LocaleList;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
     .line 7
-    .line 8
-    .line 9
-    return-void
+    return-object p0
 .end method

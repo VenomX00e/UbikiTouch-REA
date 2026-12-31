@@ -1,17 +1,18 @@
 .class public final Lyh0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/text/method/KeyListener;
 
 
 # instance fields
-.field public final rqym:[B
-
-.field public final xwzp:Lbi0;
+.field public final xwzp:Landroid/text/method/KeyListener;
 
 
 # direct methods
-.method public constructor <init>(Lbi0;[B)V
-    .locals 1
+.method public constructor <init>(Landroid/text/method/KeyListener;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -19,220 +20,174 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    iput-object p1, p0, Lyh0;->xwzp:Landroid/text/method/KeyListener;
 
     .line 5
-    if-eqz p1, :cond_1
-
     .line 6
-    .line 7
-    if-eqz p2, :cond_0
-
-    .line 8
-    .line 9
-    iput-object p1, p0, Lyh0;->xwzp:Lbi0;
-
-    .line 10
-    .line 11
-    iput-object p2, p0, Lyh0;->rqym:[B
-
-    .line 12
-    .line 13
     return-void
-
-    .line 14
-    :cond_0
-    const-string p0, "bytes is null"
-
-    .line 15
-    .line 16
-    invoke-static {p0}, Lg42;->b(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    throw v0
-
-    .line 20
-    :cond_1
-    const-string p0, "encoding is null"
-
-    .line 21
-    .line 22
-    invoke-static {p0}, Lg42;->b(Ljava/lang/String;)V
-
-    .line 23
-    .line 24
-    .line 25
-    throw v0
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lyh0;->xwzp:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2, p3}, Landroid/text/method/KeyListener;->clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final getInputType()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lyh0;->xwzp:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Landroid/text/method/KeyListener;->getInputType()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
     .locals 3
 
     .line 1
-    if-ne p0, p1, :cond_0
+    const/16 v0, 0x43
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    const/4 v1, 0x1
 
     .line 4
-    return p0
+    const/4 v2, 0x0
 
     .line 5
-    :cond_0
-    instance-of v0, p1, Lyh0;
+    if-eq p3, v0, :cond_1
 
     .line 6
     .line 7
-    const/4 v1, 0x0
+    const/16 v0, 0x70
 
     .line 8
-    if-nez v0, :cond_1
-
     .line 9
-    .line 10
-    return v1
+    if-eq p3, v0, :cond_0
 
+    .line 10
     .line 11
-    :cond_1
-    check-cast p1, Lyh0;
+    move v0, v2
 
     .line 12
+    goto :goto_0
+
     .line 13
-    iget-object v0, p0, Lyh0;->xwzp:Lbi0;
+    :cond_0
+    invoke-static {p2, p4, v1}, Lz3;->i(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
 
     .line 14
     .line 15
-    iget-object v2, p1, Lyh0;->xwzp:Lbi0;
-
     .line 16
-    .line 17
-    invoke-virtual {v0, v2}, Lbi0;->equals(Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
     move-result v0
 
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_1
+    invoke-static {p2, p4, v2}, Lz3;->i(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
+
+    .line 19
+    .line 20
     .line 21
-    if-nez v0, :cond_2
+    move-result v0
 
     .line 22
-    .line 23
-    return v1
+    :goto_0
+    if-eqz v0, :cond_2
 
+    .line 23
     .line 24
-    :cond_2
-    iget-object p0, p0, Lyh0;->rqym:[B
+    invoke-static {p2}, Landroid/text/method/MetaKeyKeyListener;->adjustMetaAfterKeypress(Landroid/text/Spannable;)V
 
     .line 25
     .line 26
-    iget-object p1, p1, Lyh0;->rqym:[B
-
     .line 27
+    return v1
+
     .line 28
-    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([B[B)Z
+    :cond_2
+    iget-object p0, p0, Lyh0;->xwzp:Landroid/text/method/KeyListener;
 
     .line 29
     .line 30
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
     .line 31
-    move-result p0
-
     .line 32
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lyh0;->xwzp:Lbi0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lbi0;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const v1, 0xf4243
-
-    .line 8
-    .line 9
-    .line 10
-    xor-int/2addr v0, v1
-
-    .line 11
-    mul-int/2addr v0, v1
-
-    .line 12
-    iget-object p0, p0, Lyh0;->rqym:[B
-
-    .line 13
-    .line 14
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([B)I
-
-    .line 15
-    .line 16
-    .line 17
+    .line 33
     move-result p0
 
-    .line 18
-    xor-int/2addr p0, v0
+    .line 34
+    if-eqz p0, :cond_3
 
-    .line 19
-    return p0
+    .line 35
+    .line 36
+    return v1
+
+    .line 37
+    :cond_3
+    return v2
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lyh0;->xwzp:Landroid/text/method/KeyListener;
 
     .line 2
     .line 3
-    const-string v1, "EncodedPayload{encoding="
+    invoke-interface {p0, p1, p2, p3}, Landroid/text/method/KeyListener;->onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 6
+    move-result p0
+
     .line 7
-    .line 8
-    iget-object p0, p0, Lyh0;->xwzp:Lbi0;
+    return p0
+.end method
 
-    .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+.method public final onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    .locals 0
 
-    .line 11
-    .line 12
-    .line 13
-    const-string p0, ", bytes=[...]}"
+    .line 1
+    iget-object p0, p0, Lyh0;->xwzp:Landroid/text/method/KeyListener;
 
-    .line 14
-    .line 15
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
 
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    return-object p0
+    .line 7
+    return p0
 .end method

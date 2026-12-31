@@ -1,253 +1,177 @@
-.class public final synthetic Lg53;
+.class public abstract Lg53;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic cjea:I
+# static fields
+.field public static final rqym:J
 
-.field public final synthetic mpow:Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;
+.field public static final xwzp:Ljava/lang/ThreadLocal;
 
 
 # direct methods
-.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lg53;->cjea:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lg53;->mpow:Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    iget p1, p0, Lg53;->cjea:I
+    new-instance v0, Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lg53;->mpow:Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
-
     .line 6
+    sput-object v0, Lg53;->xwzp:Ljava/lang/ThreadLocal;
+
     .line 7
     .line 8
-    sget p1, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->h:I
+    const/4 v0, 0x0
 
     .line 9
+    invoke-static {v0, v0}, Lg53;->xwzp(II)J
+
     .line 10
-    invoke-static {p0}, Lx3;->p(Landroid/content/Context;)Lx3;
+    .line 11
+    .line 12
+    move-result-wide v0
+
+    .line 13
+    sput-wide v0, Lg53;->rqym:J
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public static final rqym(I)Landroid/text/TextDirectionHeuristic;
+    .locals 1
+
+    .line 1
+    if-eqz p0, :cond_5
+
+    .line 2
+    .line 3
+    const/4 v0, 0x1
+
+    .line 4
+    if-eq p0, v0, :cond_4
+
+    .line 5
+    .line 6
+    const/4 v0, 0x2
+
+    .line 7
+    if-eq p0, v0, :cond_3
+
+    .line 8
+    .line 9
+    const/4 v0, 0x3
+
+    .line 10
+    if-eq p0, v0, :cond_2
 
     .line 11
     .line 12
+    const/4 v0, 0x4
+
     .line 13
-    move-result-object p1
+    if-eq p0, v0, :cond_1
 
     .line 14
-    new-instance p2, Le53;
-
     .line 15
+    const/4 v0, 0x5
+
     .line 16
-    const/4 v0, 0x1
+    if-eq p0, v0, :cond_0
 
     .line 17
-    invoke-direct {p2, p0, v0}, Le53;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
-
     .line 18
+    sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
+
     .line 19
     .line 20
-    iget-object p0, p1, Lx3;->b:Ljava/lang/Object;
+    return-object p0
 
     .line 21
-    .line 22
-    move-object v0, p0
+    :cond_0
+    sget-object p0, Landroid/text/TextDirectionHeuristics;->LOCALE:Landroid/text/TextDirectionHeuristic;
 
+    .line 22
     .line 23
-    check-cast v0, Ljava/util/ArrayList;
+    return-object p0
 
     .line 24
-    .line 25
-    monitor-enter v0
+    :cond_1
+    sget-object p0, Landroid/text/TextDirectionHeuristics;->ANYRTL_LTR:Landroid/text/TextDirectionHeuristic;
 
+    .line 25
     .line 26
-    :try_start_0
-    iget-object p0, p1, Lx3;->b:Ljava/lang/Object;
+    return-object p0
 
     .line 27
-    .line 28
-    check-cast p0, Ljava/util/ArrayList;
+    :cond_2
+    sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_RTL:Landroid/text/TextDirectionHeuristic;
 
+    .line 28
     .line 29
+    return-object p0
+
     .line 30
-    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
+    :cond_3
+    sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
 
     .line 31
     .line 32
+    return-object p0
+
     .line 33
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :cond_4
+    sget-object p0, Landroid/text/TextDirectionHeuristics;->RTL:Landroid/text/TextDirectionHeuristic;
 
     .line 34
-    iget-object p0, p1, Lx3;->a:Ljava/lang/Object;
-
     .line 35
+    return-object p0
+
     .line 36
-    check-cast p0, Ljava/util/concurrent/ExecutorService;
+    :cond_5
+    sget-object p0, Landroid/text/TextDirectionHeuristics;->LTR:Landroid/text/TextDirectionHeuristic;
 
     .line 37
     .line 38
-    new-instance v0, La2;
+    return-object p0
+.end method
 
-    .line 39
-    .line 40
-    const/4 v1, 0x4
+.method public static final xwzp(II)J
+    .locals 4
 
-    .line 41
-    invoke-direct {v0, p1, v1, p2}, La2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    .line 1
+    int-to-long v0, p0
 
-    .line 42
-    .line 43
-    .line 44
-    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    .line 2
+    const/16 p0, 0x20
 
-    .line 45
-    .line 46
-    .line 47
-    return-void
+    .line 3
+    .line 4
+    shl-long/2addr v0, p0
 
-    .line 48
-    :catchall_0
-    move-exception p0
+    .line 5
+    int-to-long p0, p1
 
-    .line 49
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .line 6
+    const-wide v2, 0xffffffffL
 
-    .line 50
-    throw p0
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    and-long/2addr p0, v2
 
-    .line 51
-    :pswitch_0
-    sget p1, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->h:I
+    .line 12
+    or-long/2addr p0, v0
 
-    .line 52
-    .line 53
-    invoke-static {p0}, Lx3;->p(Landroid/content/Context;)Lx3;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object p1
-
-    .line 57
-    new-instance p2, Le53;
-
-    .line 58
-    .line 59
-    const/4 v0, 0x2
-
-    .line 60
-    invoke-direct {p2, p0, v0}, Le53;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
-
-    .line 61
-    .line 62
-    .line 63
-    iget-object p0, p1, Lx3;->b:Ljava/lang/Object;
-
-    .line 64
-    .line 65
-    check-cast p0, Ljava/util/ArrayList;
-
-    .line 66
-    .line 67
-    monitor-enter p0
-
-    .line 68
-    :try_start_2
-    iget-object v0, p1, Lx3;->b:Ljava/lang/Object;
-
-    .line 69
-    .line 70
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 71
-    .line 72
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
-
-    .line 73
-    .line 74
-    .line 75
-    monitor-exit p0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    .line 76
-    iget-object p0, p1, Lx3;->a:Ljava/lang/Object;
-
-    .line 77
-    .line 78
-    check-cast p0, Ljava/util/concurrent/ExecutorService;
-
-    .line 79
-    .line 80
-    new-instance v0, La2;
-
-    .line 81
-    .line 82
-    const/4 v1, 0x5
-
-    .line 83
-    invoke-direct {v0, p1, v1, p2}, La2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
-
-    .line 84
-    .line 85
-    .line 86
-    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
-    .line 87
-    .line 88
-    .line 89
-    return-void
-
-    .line 90
-    :catchall_1
-    move-exception p1
-
-    .line 91
-    :try_start_3
-    monitor-exit p0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 92
-    throw p1
-
-    .line 93
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 13
+    return-wide p0
 .end method

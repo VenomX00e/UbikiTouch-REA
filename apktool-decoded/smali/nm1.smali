@@ -1,27 +1,14 @@
-.class public final synthetic Lnm1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/function/Function;
+.class public final Lnm1;
+.super Lt71;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic bgdu:Leu/toneiv/ubktouch/model/preferences/AllPref;
-
-.field public final synthetic cjea:I
-
-.field public final synthetic nvkl:Leu/toneiv/ubktouch/action/model/MenuAction;
-
-.field public final synthetic rqym:I
-
-.field public final synthetic tfhs:I
-
-.field public final synthetic xwzp:Landroid/content/Context;
+.field public final i:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;I)V
+.method public constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -30,77 +17,148 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lnm1;->xwzp:Landroid/content/Context;
+    iput p1, p0, Lnm1;->i:I
 
     .line 5
     .line 6
-    iput p2, p0, Lnm1;->rqym:I
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lnm1;->nvkl:Leu/toneiv/ubktouch/action/model/MenuAction;
-
-    .line 9
-    .line 10
-    iput p4, p0, Lnm1;->tfhs:I
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lnm1;->bgdu:Leu/toneiv/ubktouch/model/preferences/AllPref;
-
-    .line 13
-    .line 14
-    iput p6, p0, Lnm1;->cjea:I
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+.method public final g(Ljava/lang/Object;)F
+    .locals 0
 
     .line 1
-    iget v5, p0, Lnm1;->cjea:I
+    check-cast p1, Lom1;
 
     .line 2
     .line 3
-    move-object v6, p1
+    iget-object p1, p1, Lom1;->A:[F
 
     .line 4
-    check-cast v6, Landroid/graphics/drawable/Drawable;
-
     .line 5
+    if-eqz p1, :cond_0
+
     .line 6
-    iget-object v0, p0, Lnm1;->xwzp:Landroid/content/Context;
-
     .line 7
+    iget p0, p0, Lnm1;->i:I
+
     .line 8
-    iget v1, p0, Lnm1;->rqym:I
-
     .line 9
-    .line 10
-    iget-object v2, p0, Lnm1;->nvkl:Leu/toneiv/ubktouch/action/model/MenuAction;
+    aget p0, p1, p0
 
+    .line 10
     .line 11
+    return p0
+
     .line 12
-    iget v3, p0, Lnm1;->tfhs:I
+    :cond_0
+    const/4 p0, 0x0
 
     .line 13
+    return p0
+.end method
+
+.method public final v(Ljava/lang/Object;F)V
+    .locals 2
+
+    .line 1
+    check-cast p1, Lom1;
+
+    .line 2
+    .line 3
+    iget-object v0, p1, Lom1;->A:[F
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    iget p0, p0, Lnm1;->i:I
+
+    .line 8
+    .line 9
+    aget v1, v0, p0
+
+    .line 10
+    .line 11
+    cmpl-float v1, v1, p2
+
+    .line 12
+    .line 13
+    if-eqz v1, :cond_1
+
     .line 14
-    iget-object v4, p0, Lnm1;->bgdu:Leu/toneiv/ubktouch/model/preferences/AllPref;
-
     .line 15
-    .line 16
-    invoke-static/range {v0 .. v6}, Leu/toneiv/ubktouch/action/model/MenuActionNative;->nvkl(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;ILandroid/graphics/drawable/Drawable;)Lon1;
+    aput p2, v0, p0
 
+    .line 16
     .line 17
+    iget-object p0, p1, Lom1;->C:Lp7;
+
     .line 18
     .line 19
-    move-result-object p0
+    if-eqz p0, :cond_0
 
     .line 20
-    return-object p0
+    .line 21
+    invoke-virtual {p1}, Lom1;->b()F
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p2
+
+    .line 25
+    iget-object p0, p0, Lp7;->mpow:Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    check-cast p0, Lcom/google/android/material/button/MaterialButton;
+
+    .line 28
+    .line 29
+    const v0, 0x3de147ae    # 0.11f
+
+    .line 30
+    .line 31
+    .line 32
+    mul-float/2addr p2, v0
+
+    .line 33
+    float-to-int p2, p2
+
+    .line 34
+    iget v0, p0, Lcom/google/android/material/button/MaterialButton;->C:I
+
+    .line 35
+    .line 36
+    if-eq v0, p2, :cond_0
+
+    .line 37
+    .line 38
+    iput p2, p0, Lcom/google/android/material/button/MaterialButton;->C:I
+
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Lcom/google/android/material/button/MaterialButton;->o()V
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_0
+    invoke-virtual {p1}, Lom1;->invalidateSelf()V
+
+    .line 47
+    .line 48
+    .line 49
+    :cond_1
+    return-void
 .end method

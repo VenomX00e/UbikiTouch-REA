@@ -1,167 +1,68 @@
-.class public final Lkg0;
+.class public final synthetic Lkg0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Llg0;
+.implements Landroid/widget/AutoCompleteTextView$OnDismissListener;
 
 
-# virtual methods
-.method public xwzp(Ll13;Ll13;Landroid/view/Window;Landroid/view/View;ZZ)V
+# instance fields
+.field public final synthetic xwzp:Lmg0;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lmg0;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, Lkg0;->xwzp:Lmg0;
 
     .line 5
     .line 6
-    .line 7
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onDismiss()V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iget-object p0, p0, Lkg0;->xwzp:Lmg0;
+
+    .line 3
+    .line 4
+    iput-boolean v0, p0, Lmg0;->f:Z
+
+    .line 5
+    .line 6
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    .line 7
     .line 8
     .line 9
+    move-result-wide v0
+
     .line 10
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-wide v0, p0, Lmg0;->h:J
 
     .line 11
     .line 12
+    const/4 v0, 0x0
+
     .line 13
-    const/4 p0, 0x0
+    invoke-virtual {p0, v0}, Lmg0;->l(Z)V
 
     .line 14
-    invoke-static {p3, p0}, Lan2;->n(Landroid/view/Window;Z)V
-
     .line 15
     .line 16
-    .line 17
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarColor(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
-
-    .line 21
-    .line 22
-    .line 23
-    invoke-static {p3}, Ls40;->e(Landroid/view/Window;)V
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-static {p3}, Ls40;->l(Landroid/view/Window;)V
-
-    .line 27
-    .line 28
-    .line 29
-    new-instance p0, Lef1;
-
-    .line 30
-    .line 31
-    invoke-direct {p0, p4}, Lef1;-><init>(Landroid/view/View;)V
-
-    .line 32
-    .line 33
-    .line 34
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 35
-    .line 36
-    const/16 p2, 0x23
-
-    .line 37
-    .line 38
-    if-lt p1, p2, :cond_0
-
-    .line 39
-    .line 40
-    new-instance p1, Lzj3;
-
-    .line 41
-    .line 42
-    invoke-direct {p1, p3, p0}, Lyj3;-><init>(Landroid/view/Window;Lef1;)V
-
-    .line 43
-    .line 44
-    .line 45
-    goto :goto_0
-
-    .line 46
-    :cond_0
-    const/16 p2, 0x1e
-
-    .line 47
-    .line 48
-    if-lt p1, p2, :cond_1
-
-    .line 49
-    .line 50
-    new-instance p1, Lyj3;
-
-    .line 51
-    .line 52
-    invoke-direct {p1, p3, p0}, Lyj3;-><init>(Landroid/view/Window;Lef1;)V
-
-    .line 53
-    .line 54
-    .line 55
-    goto :goto_0
-
-    .line 56
-    :cond_1
-    const/16 p2, 0x1a
-
-    .line 57
-    .line 58
-    if-lt p1, p2, :cond_2
-
-    .line 59
-    .line 60
-    new-instance p1, Lxj3;
-
-    .line 61
-    .line 62
-    invoke-direct {p1, p3, p0}, Lwj3;-><init>(Landroid/view/Window;Lef1;)V
-
-    .line 63
-    .line 64
-    .line 65
-    goto :goto_0
-
-    .line 66
-    :cond_2
-    new-instance p1, Lwj3;
-
-    .line 67
-    .line 68
-    invoke-direct {p1, p3, p0}, Lwj3;-><init>(Landroid/view/Window;Lef1;)V
-
-    .line 69
-    .line 70
-    .line 71
-    :goto_0
-    xor-int/lit8 p0, p5, 0x1
-
-    .line 72
-    .line 73
-    invoke-virtual {p1, p0}, Lni2;->h(Z)V
-
-    .line 74
-    .line 75
-    .line 76
-    xor-int/lit8 p0, p6, 0x1
-
-    .line 77
-    .line 78
-    invoke-virtual {p1, p0}, Lni2;->g(Z)V
-
-    .line 79
-    .line 80
-    .line 81
     return-void
 .end method

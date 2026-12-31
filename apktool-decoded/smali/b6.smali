@@ -1,19 +1,21 @@
 .class public final Lb6;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lbm1;
+.implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
 
 
 # instance fields
-.field public final synthetic rqym:Laa0;
+.field public final synthetic nvkl:Lps1;
 
-.field public final synthetic xwzp:Ljava/util/ArrayList;
+.field public final synthetic rqym:[Ly91;
+
+.field public final synthetic xwzp:Lps1;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/ArrayList;Laa0;)V
+.method public constructor <init>(Lps1;[Ly91;Lps1;)V
     .locals 0
 
     .line 1
@@ -22,148 +24,111 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lb6;->xwzp:Ljava/util/ArrayList;
+    iput-object p1, p0, Lb6;->xwzp:Lps1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lb6;->rqym:Laa0;
+    iput-object p2, p0, Lb6;->rqym:[Ly91;
 
     .line 7
     .line 8
+    iput-object p3, p0, Lb6;->nvkl:Lps1;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final cjea(Ldm1;Ljava/util/List;J)Lcm1;
-    .locals 4
+.method public final invoke(Ly52;Lt40;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v4, La6;
 
     .line 2
     .line 3
-    invoke-static {p2}, Lkotlin/collections/CollectionsKt;->bgdu(Ljava/lang/Iterable;)I
+    iget-object v0, p0, Lb6;->xwzp:Lps1;
 
     .line 4
     .line 5
-    .line 6
-    move-result v1
+    iget-object v1, p0, Lb6;->rqym:[Ly91;
 
+    .line 6
     .line 7
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+    iget-object p0, p0, Lb6;->nvkl:Lps1;
 
     .line 8
     .line 9
-    .line 10
-    invoke-interface {p2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-direct {v4, v0, v1, p0}, La6;-><init>(Lps1;[Ly91;Lps1;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
-    move-result-object p2
+    new-instance v1, Ld0;
 
+    .line 13
     .line 14
-    :goto_0
-    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+    const/16 p0, 0x12
 
     .line 15
     .line 16
+    invoke-direct {v1, p0}, Ld0;-><init>(I)V
+
     .line 17
-    move-result v1
-
     .line 18
-    if-eqz v1, :cond_0
-
     .line 19
+    new-instance v2, Lm20;
+
     .line 20
-    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     .line 21
+    const/4 p0, 0x2
+
     .line 22
+    invoke-direct {v2, p0}, Lm20;-><init>(I)V
+
     .line 23
-    move-result-object v1
-
     .line 24
-    check-cast v1, Lwl1;
-
     .line 25
+    new-instance v3, Lm20;
+
     .line 26
-    const/16 v2, 0xf
-
     .line 27
+    invoke-direct {v3, p0}, Lm20;-><init>(I)V
+
     .line 28
-    const/4 v3, 0x0
-
     .line 29
-    invoke-static {v3, v3, v2}, Lr30;->rqym(III)J
-
     .line 30
+    move-object v0, p1
+
     .line 31
+    move-object v5, p2
+
     .line 32
-    move-result-wide v2
+    invoke-static/range {v0 .. v5}, Lje0;->xwzp(Ly52;Lcy0;Lay0;Lay0;Lqy0;Lt40;)Ljava/lang/Object;
 
     .line 33
-    invoke-interface {v1, v2, v3}, Lwl1;->bgdu(J)Lc42;
-
     .line 34
     .line 35
+    move-result-object p0
+
     .line 36
-    move-result-object v1
+    sget-object p1, Lt50;->cjea:Lt50;
 
     .line 37
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 38
+    if-ne p0, p1, :cond_0
+
     .line 39
     .line 40
-    goto :goto_0
+    return-object p0
 
     .line 41
     :cond_0
-    invoke-static {p3, p4}, Lp30;->a(J)I
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     .line 42
     .line 43
-    .line 44
-    move-result p2
-
-    .line 45
-    invoke-static {p3, p4}, Lp30;->mpow(J)I
-
-    .line 46
-    .line 47
-    .line 48
-    move-result p3
-
-    .line 49
-    new-instance p4, Ll5;
-
-    .line 50
-    .line 51
-    const/4 v1, 0x1
-
-    .line 52
-    iget-object v2, p0, Lb6;->xwzp:Ljava/util/ArrayList;
-
-    .line 53
-    .line 54
-    iget-object p0, p0, Lb6;->rqym:Laa0;
-
-    .line 55
-    .line 56
-    invoke-direct {p4, v0, v2, p0, v1}, Ll5;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
-
-    .line 57
-    .line 58
-    .line 59
-    invoke-static {p1, p2, p3, p4}, Ldm1;->I(Ldm1;IILgx0;)Lcm1;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object p0
-
-    .line 63
     return-object p0
 .end method

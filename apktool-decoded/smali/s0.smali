@@ -1,14 +1,14 @@
 .class public abstract synthetic Ls0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/text/PrecomputedText$Params$Builder;Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
+.method public static bridge synthetic a(Landroid/text/PrecomputedText$Params;)Landroid/text/TextDirectionHeuristic;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/text/PrecomputedText$Params$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
+    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextDirection()Landroid/text/TextDirectionHeuristic;
 
     .line 2
     .line 3
@@ -19,11 +19,11 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic b(Landroid/text/PrecomputedText$Params;)Landroid/text/TextDirectionHeuristic;
+.method public static bridge synthetic b(Landroid/text/PrecomputedText$Params;)Landroid/text/TextPaint;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextDirection()Landroid/text/TextDirectionHeuristic;
+    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextPaint()Landroid/text/TextPaint;
 
     .line 2
     .line 3
@@ -49,18 +49,14 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic c(Landroid/text/PrecomputedText$Params;)Landroid/text/TextPaint;
+.method public static bridge synthetic c(Ljava/lang/Object;)Landroid/view/DisplayCutout;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextPaint()Landroid/text/TextPaint;
+    check-cast p0, Landroid/view/DisplayCutout;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
     return-object p0
 .end method
 
@@ -79,18 +75,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic d(Ljava/lang/Object;)Landroid/view/DisplayCutout;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/view/DisplayCutout;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic e()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+.method public static bridge synthetic d()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
     .locals 1
 
     .line 1
@@ -101,7 +86,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic f(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/CharSequence;
+.method public static bridge synthetic e(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/CharSequence;
     .locals 0
 
     .line 1
@@ -116,7 +101,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic g()Ljava/lang/String;
+.method public static bridge synthetic f()Ljava/lang/String;
     .locals 1
 
     .line 1
@@ -131,7 +116,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic h(Landroid/content/Context;)Ljava/util/concurrent/Executor;
+.method public static bridge synthetic g(Landroid/content/Context;)Ljava/util/concurrent/Executor;
     .locals 0
 
     .line 1
@@ -146,19 +131,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic i(Landroid/text/PrecomputedText$Params$Builder;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params$Builder;->build()Landroid/text/PrecomputedText$Params;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic j(Landroid/view/ViewStructure;I)V
+.method public static bridge synthetic h(Landroid/view/ViewStructure;I)V
     .locals 0
 
     .line 1
@@ -170,7 +143,21 @@
     return-void
 .end method
 
-.method public static bridge synthetic k(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/CharSequence;)V
+.method public static bridge synthetic i(Landroid/view/WindowManager$LayoutParams;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x3
+
+    .line 2
+    iput v0, p0, Landroid/view/WindowManager$LayoutParams;->layoutInDisplayCutoutMode:I
+
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic j(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/CharSequence;)V
     .locals 0
 
     .line 1
@@ -182,7 +169,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic l(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
+.method public static bridge synthetic k(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
     .locals 0
 
     .line 1
@@ -194,7 +181,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic m(Landroid/content/pm/SigningInfo;)Z
+.method public static bridge synthetic l(Landroid/content/pm/SigningInfo;)Z
     .locals 0
 
     .line 1
@@ -206,6 +193,17 @@
     move-result p0
 
     .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic m(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    instance-of p0, p0, Landroid/view/DisplayCutout;
+
+    .line 2
+    .line 3
     return p0
 .end method
 
@@ -224,15 +222,19 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic n(Ljava/lang/Object;)Z
+.method public static bridge synthetic n(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
     .locals 0
 
     .line 1
-    instance-of p0, p0, Landroid/view/DisplayCutout;
+    invoke-virtual {p0}, Landroid/content/pm/SigningInfo;->getSigningCertificateHistory()[Landroid/content/pm/Signature;
 
     .line 2
     .line 3
-    return p0
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method
 
 .method public static bridge synthetic nvkl(Landroid/view/accessibility/AccessibilityEvent;)I
@@ -250,22 +252,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic o(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/content/pm/SigningInfo;->getSigningCertificateHistory()[Landroid/content/pm/Signature;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic p(Landroid/text/PrecomputedText$Params;)I
+.method public static bridge synthetic o(Landroid/text/PrecomputedText$Params;)I
     .locals 0
 
     .line 1
@@ -280,7 +267,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic q(Landroid/view/DisplayCutout;)I
+.method public static bridge synthetic p(Landroid/view/DisplayCutout;)I
     .locals 0
 
     .line 1
@@ -295,7 +282,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic r(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
+.method public static bridge synthetic q(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
     .locals 0
 
     .line 1
@@ -308,6 +295,17 @@
 
     .line 5
     return-object p0
+.end method
+
+.method public static bridge synthetic r()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_HIDE_TOOLTIP:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method
 
 .method public static bridge synthetic rqym(Landroid/view/DisplayCutout;)I
@@ -325,15 +323,18 @@
     return p0
 .end method
 
-.method public static bridge synthetic s()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+.method public static bridge synthetic s(Landroid/view/WindowManager$LayoutParams;)V
     .locals 1
 
     .line 1
-    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_HIDE_TOOLTIP:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+    const/4 v0, 0x1
 
     .line 2
+    iput v0, p0, Landroid/view/WindowManager$LayoutParams;->layoutInDisplayCutoutMode:I
+
     .line 3
-    return-object v0
+    .line 4
+    return-void
 .end method
 
 .method public static bridge synthetic t(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V

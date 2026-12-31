@@ -1,96 +1,33 @@
 .class public final Lko0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final nvkl:Lko0;
-
-.field public static final rqym:Lko0;
-
-.field public static final tfhs:Lko0;
-
-
-# instance fields
-.field public final xwzp:Lxr1;
+.field public static final xwzp:Lko0;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lko0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lko0;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lko0;->rqym:Lko0;
-
-    .line 7
-    .line 8
-    new-instance v0, Lko0;
-
-    .line 9
-    .line 10
-    invoke-direct {v0}, Lko0;-><init>()V
-
-    .line 11
-    .line 12
-    .line 13
-    sput-object v0, Lko0;->nvkl:Lko0;
-
-    .line 14
-    .line 15
-    new-instance v0, Lko0;
-
-    .line 16
-    .line 17
-    invoke-direct {v0}, Lko0;-><init>()V
-
-    .line 18
-    .line 19
-    .line 20
-    sput-object v0, Lko0;->tfhs:Lko0;
-
-    .line 21
-    .line 22
-    return-void
-.end method
-
-.method public constructor <init>()V
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lko0;
 
     .line 2
     .line 3
+    sget-object v1, Lfo0;->cjea:Lfo0;
+
     .line 4
-    new-instance v0, Lxr1;
-
     .line 5
-    .line 6
-    const/16 v1, 0x10
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    new-array v1, v1, [Lso;
+    sput-object v0, Lko0;->xwzp:Lko0;
 
     .line 9
     .line 10
-    invoke-direct {v0, v1}, Lxr1;-><init>([Ljava/lang/Object;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iput-object v0, p0, Lko0;->xwzp:Lxr1;
-
-    .line 14
-    .line 15
     return-void
 .end method

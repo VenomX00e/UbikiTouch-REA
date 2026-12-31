@@ -1,20 +1,394 @@
-.class public abstract Lrg;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lrg;
+.super Ltg;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public nvkl:F
+
+.field public rqym:F
+
+.field public xwzp:F
+
+
+# direct methods
+.method public constructor <init>(FFF)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Lrg;->xwzp:F
+
+    .line 5
+    .line 6
+    iput p2, p0, Lrg;->rqym:F
+
+    .line 7
+    .line 8
+    iput p3, p0, Lrg;->nvkl:F
+
+    .line 9
+    .line 10
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract bgdu(FI)V
+.method public final bgdu(FI)V
+    .locals 1
+
+    .line 1
+    if-eqz p2, :cond_2
+
+    .line 2
+    .line 3
+    const/4 v0, 0x1
+
+    .line 4
+    if-eq p2, v0, :cond_1
+
+    .line 5
+    .line 6
+    const/4 v0, 0x2
+
+    .line 7
+    if-eq p2, v0, :cond_0
+
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    iput p1, p0, Lrg;->nvkl:F
+
+    .line 11
+    .line 12
+    return-void
+
+    .line 13
+    :cond_1
+    iput p1, p0, Lrg;->rqym:F
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_2
+    iput p1, p0, Lrg;->xwzp:F
+
+    .line 17
+    .line 18
+    return-void
 .end method
 
-.method public abstract nvkl()Lrg;
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, Lrg;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Lrg;
+
+    .line 6
+    .line 7
+    iget v0, p1, Lrg;->xwzp:F
+
+    .line 8
+    .line 9
+    iget v1, p0, Lrg;->xwzp:F
+
+    .line 10
+    .line 11
+    cmpg-float v0, v0, v1
+
+    .line 12
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    iget v0, p1, Lrg;->rqym:F
+
+    .line 16
+    .line 17
+    iget v1, p0, Lrg;->rqym:F
+
+    .line 18
+    .line 19
+    cmpg-float v0, v0, v1
+
+    .line 20
+    .line 21
+    if-nez v0, :cond_0
+
+    .line 22
+    .line 23
+    iget p1, p1, Lrg;->nvkl:F
+
+    .line 24
+    .line 25
+    iget p0, p0, Lrg;->nvkl:F
+
+    .line 26
+    .line 27
+    cmpg-float p0, p1, p0
+
+    .line 28
+    .line 29
+    if-nez p0, :cond_0
+
+    .line 30
+    .line 31
+    const/4 p0, 0x1
+
+    .line 32
+    return p0
+
+    .line 33
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 34
+    return p0
 .end method
 
-.method public abstract rqym()I
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lrg;->xwzp:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget v2, p0, Lrg;->rqym:F
+
+    .line 11
+    .line 12
+    invoke-static {v0, v2, v1}, Lwx2;->tfhs(IFI)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget p0, p0, Lrg;->nvkl:F
+
+    .line 17
+    .line 18
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    add-int/2addr p0, v0
+
+    .line 23
+    return p0
 .end method
 
-.method public abstract tfhs()V
+.method public final nvkl()Ltg;
+    .locals 1
+
+    .line 1
+    new-instance p0, Lrg;
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    invoke-direct {p0, v0, v0, v0}, Lrg;-><init>(FFF)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-object p0
 .end method
 
-.method public abstract xwzp(I)F
+.method public final rqym()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x3
+
+    .line 2
+    return p0
+.end method
+
+.method public final tfhs()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lrg;->xwzp:F
+
+    .line 3
+    .line 4
+    iput v0, p0, Lrg;->rqym:F
+
+    .line 5
+    .line 6
+    iput v0, p0, Lrg;->nvkl:F
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lrg;->xwzp:F
+
+    .line 2
+    .line 3
+    iget v1, p0, Lrg;->rqym:F
+
+    .line 4
+    .line 5
+    iget p0, p0, Lrg;->nvkl:F
+
+    .line 6
+    .line 7
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 8
+    .line 9
+    const-string v3, "AnimationVector3D: v1 = "
+
+    .line 10
+    .line 11
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 15
+    .line 16
+    .line 17
+    const-string v0, ", v2 = "
+
+    .line 18
+    .line 19
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    const-string v0, ", v3 = "
+
+    .line 26
+    .line 27
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    return-object p0
+.end method
+
+.method public final xwzp(I)F
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_2
+
+    .line 2
+    .line 3
+    const/4 v0, 0x1
+
+    .line 4
+    if-eq p1, v0, :cond_1
+
+    .line 5
+    .line 6
+    const/4 v0, 0x2
+
+    .line 7
+    if-eq p1, v0, :cond_0
+
+    .line 8
+    .line 9
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+
+    .line 11
+    :cond_0
+    iget p0, p0, Lrg;->nvkl:F
+
+    .line 12
+    .line 13
+    return p0
+
+    .line 14
+    :cond_1
+    iget p0, p0, Lrg;->rqym:F
+
+    .line 15
+    .line 16
+    return p0
+
+    .line 17
+    :cond_2
+    iget p0, p0, Lrg;->xwzp:F
+
+    .line 18
+    .line 19
+    return p0
 .end method

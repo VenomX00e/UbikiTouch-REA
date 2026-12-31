@@ -1,99 +1,78 @@
 .class public final Lrh0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ltt;
-
-
-# static fields
-.field public static final a:Lda0;
-
-.field public static final cjea:Lrh0;
-
-.field public static final mpow:Ldb1;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lrh0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lrh0;->cjea:Lrh0;
-
-    .line 7
-    .line 8
-    sget-object v0, Ldb1;->cjea:Ldb1;
-
-    .line 9
-    .line 10
-    sput-object v0, Lrh0;->mpow:Ldb1;
-
-    .line 11
-    .line 12
-    new-instance v0, Lda0;
-
-    .line 13
-    .line 14
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    .line 15
-    .line 16
-    invoke-direct {v0, v1, v1}, Lda0;-><init>(FF)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v0, Lrh0;->a:Lda0;
-
-    .line 20
-    .line 21
-    return-void
-.end method
+.implements Ljava/lang/Runnable;
 
 
 # virtual methods
-.method public final getLayoutDirection()Ldb1;
-    .locals 0
+.method public final run()V
+    .locals 1
 
     .line 1
-    sget-object p0, Lrh0;->mpow:Ldb1;
+    :try_start_0
+    const-string p0, "EmojiCompat.EmojiCompatInitializer.run"
 
     .line 2
     .line 3
-    return-object p0
-.end method
+    sget-object v0, Lb83;->rqym:Ljava/lang/reflect/Method;
 
-.method public final rqym()Laa0;
-    .locals 0
-
-    .line 1
-    sget-object p0, Lrh0;->a:Lda0;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final tfhs()J
-    .locals 2
-
-    .line 1
-    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
-
-    .line 2
-    .line 3
     .line 4
     .line 5
+    invoke-static {p0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
     .line 6
-    return-wide v0
+    .line 7
+    .line 8
+    invoke-static {}, Loh0;->nvkl()Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    if-eqz p0, :cond_0
+
+    .line 13
+    .line 14
+    invoke-static {}, Loh0;->xwzp()Loh0;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    invoke-virtual {p0}, Loh0;->tfhs()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_0
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+
+    .line 25
+    :catchall_0
+    move-exception p0
+
+    .line 26
+    sget-object v0, Lb83;->rqym:Ljava/lang/reflect/Method;
+
+    .line 27
+    .line 28
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    .line 29
+    .line 30
+    .line 31
+    throw p0
 .end method

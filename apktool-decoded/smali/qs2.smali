@@ -1,89 +1,52 @@
-.class public final Lqs2;
-.super Lws2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final synthetic nvkl:Ljava/util/ArrayList;
-
-.field public final synthetic tfhs:Landroid/graphics/Matrix;
-
-
-# direct methods
-.method public constructor <init>(Ljava/util/ArrayList;Landroid/graphics/Matrix;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lqs2;->nvkl:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    iput-object p2, p0, Lqs2;->tfhs:Landroid/graphics/Matrix;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Lws2;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.class public final enum Lqs2;
+.super Lit2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final xwzp(Landroid/graphics/Matrix;Lis2;ILandroid/graphics/Canvas;)V
-    .locals 4
+.method public final xwzp(Landroid/content/Context;)Lxx0;
+    .locals 6
 
     .line 1
-    iget-object p1, p0, Lqs2;->nvkl:Ljava/util/ArrayList;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
-
     .line 4
+    move-result-object v0
+
     .line 5
+    invoke-virtual {p0, p1}, Lit2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
+
     .line 6
-    move-result v0
-
     .line 7
-    const/4 v1, 0x0
-
     .line 8
-    :goto_0
-    if-ge v1, v0, :cond_0
+    move-result-object v3
 
     .line 9
-    .line 10
-    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    iget v4, p0, Lit2;->b:I
 
+    .line 10
     .line 11
+    iget v5, p0, Lit2;->c:I
+
     .line 12
     .line 13
-    move-result-object v2
+    iget v1, p0, Lit2;->cjea:I
 
     .line 14
-    add-int/lit8 v1, v1, 0x1
-
     .line 15
+    iget-object v2, p0, Lit2;->a:Ljava/lang/String;
+
     .line 16
-    check-cast v2, Lws2;
-
     .line 17
-    .line 18
-    iget-object v3, p0, Lqs2;->tfhs:Landroid/graphics/Matrix;
+    invoke-static/range {v0 .. v5}, Lbv0;->i(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;II)Lbv0;
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {v2, v3, p2, p3, p4}, Lws2;->xwzp(Landroid/graphics/Matrix;Lis2;ILandroid/graphics/Canvas;)V
+    move-result-object p0
 
     .line 21
-    .line 22
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    return-void
+    return-object p0
 .end method

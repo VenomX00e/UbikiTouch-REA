@@ -1,206 +1,196 @@
-.class public final Lo90;
+.class public abstract synthetic Lo90;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final a:Ljava/lang/Object;
-
-.field public final synthetic b:Ljava/lang/Object;
-
-.field public final synthetic cjea:I
-
-.field public final mpow:Z
+# static fields
+.field public static final synthetic xwzp:[I
 
 
 # direct methods
-.method public constructor <init>(Landroidx/fragment/app/r;Landroidx/fragment/app/r;ZLnl;)V
-    .locals 0
-
-    const/4 p4, 0x0
-
-    iput p4, p0, Lo90;->cjea:I
-
-    .line 14
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lo90;->a:Ljava/lang/Object;
-
-    iput-object p2, p0, Lo90;->b:Ljava/lang/Object;
-
-    iput-boolean p3, p0, Lo90;->mpow:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;Landroid/view/View;Z)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    iput v0, p0, Lo90;->cjea:I
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lo90;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    iput-object p2, p0, Lo90;->a:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    iput-boolean p3, p0, Lo90;->mpow:Z
-
-    .line 12
-    .line 13
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lo90;->cjea:I
+    invoke-static {}, Lrf1;->values()[Lrf1;
 
     .line 2
     .line 3
-    iget-boolean v1, p0, Lo90;->mpow:Z
-
     .line 4
+    move-result-object v0
+
     .line 5
-    iget-object v2, p0, Lo90;->b:Ljava/lang/Object;
+    array-length v0, v0
 
     .line 6
+    new-array v0, v0, [I
+
     .line 7
-    iget-object v3, p0, Lo90;->a:Ljava/lang/Object;
-
     .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
+    :try_start_0
+    sget-object v1, Lrf1;->ON_CREATE:Lrf1;
 
+    .line 9
     .line 10
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
     .line 11
     .line 12
-    check-cast v3, Landroid/view/View;
-
     .line 13
+    move-result v1
+
     .line 14
-    check-cast v2, Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    const/4 v2, 0x1
 
     .line 15
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 16
-    iget-object v0, v2, Lcom/google/android/material/behavior/SwipeDismissBehavior;->cjea:Lgf3;
-
     .line 17
+    :catch_0
+    :try_start_1
+    sget-object v1, Lrf1;->ON_START:Lrf1;
+
     .line 18
-    if-eqz v0, :cond_0
-
     .line 19
-    .line 20
-    invoke-virtual {v0}, Lgf3;->mpow()Z
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
+    .line 20
     .line 21
     .line 22
+    move-result v1
+
     .line 23
-    move-result v0
+    const/4 v2, 0x2
 
     .line 24
-    if-eqz v0, :cond_0
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 25
     .line 26
-    invoke-virtual {v3, p0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
+    :catch_1
+    :try_start_2
+    sget-object v1, Lrf1;->ON_RESUME:Lrf1;
 
     .line 27
     .line 28
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
     .line 29
-    goto :goto_0
-
     .line 30
-    :cond_0
-    if-eqz v1, :cond_1
-
     .line 31
+    move-result v1
+
     .line 32
-    iget-object p0, v2, Lcom/google/android/material/behavior/SwipeDismissBehavior;->mpow:Lwp;
+    const/4 v2, 0x3
 
     .line 33
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
     .line 34
-    if-eqz p0, :cond_1
-
     .line 35
-    .line 36
-    invoke-virtual {p0, v3}, Lwp;->xwzp(Landroid/view/View;)V
+    :catch_2
+    :try_start_3
+    sget-object v1, Lrf1;->ON_PAUSE:Lrf1;
 
+    .line 36
     .line 37
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
     .line 38
     .line 39
-    :cond_1
-    :goto_0
-    return-void
-
     .line 40
-    :pswitch_0
-    check-cast v3, Landroidx/fragment/app/r;
+    move-result v1
 
     .line 41
+    const/4 v2, 0x4
+
     .line 42
-    iget-object p0, v3, Landroidx/fragment/app/r;->nvkl:Landroidx/fragment/app/e;
+    aput v2, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
 
     .line 43
     .line 44
-    check-cast v2, Landroidx/fragment/app/r;
+    :catch_3
+    :try_start_4
+    sget-object v1, Lrf1;->ON_STOP:Lrf1;
 
     .line 45
     .line 46
-    iget-object v0, v2, Landroidx/fragment/app/r;->nvkl:Landroidx/fragment/app/e;
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 47
     .line 48
-    sget-object v2, Lxu0;->xwzp:Lcv0;
-
     .line 49
+    move-result v1
+
     .line 50
-    if-eqz v1, :cond_2
+    const/4 v2, 0x5
 
     .line 51
-    .line 52
-    invoke-virtual {v0}, Landroidx/fragment/app/e;->getEnterTransitionCallback()Ldt2;
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
 
+    .line 52
     .line 53
+    :catch_4
+    :try_start_5
+    sget-object v1, Lrf1;->ON_DESTROY:Lrf1;
+
     .line 54
     .line 55
-    goto :goto_1
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 56
-    :cond_2
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getEnterTransitionCallback()Ldt2;
-
     .line 57
     .line 58
+    move-result v1
+
     .line 59
-    :goto_1
-    return-void
+    const/4 v2, 0x6
 
     .line 60
-    nop
+    aput v2, v0, v1
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
 
     .line 61
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 62
+    :catch_5
+    :try_start_6
+    sget-object v1, Lrf1;->ON_ANY:Lrf1;
+
+    .line 63
+    .line 64
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v1
+
+    .line 68
+    const/4 v2, 0x7
+
+    .line 69
+    aput v2, v0, v1
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+
+    .line 70
+    .line 71
+    :catch_6
+    sput-object v0, Lo90;->xwzp:[I
+
+    .line 72
+    .line 73
+    return-void
 .end method

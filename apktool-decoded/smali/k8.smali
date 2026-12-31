@@ -1,438 +1,107 @@
-.class public final synthetic Lk8;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lk8;
+.super Landroidx/recyclerview/widget/mpow;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/Object;
+.field public final a:Landroid/widget/ImageView;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final b:Landroid/widget/ImageView;
 
-.field public final synthetic cjea:I
+.field public final cjea:Landroid/widget/TextView;
 
-.field public final synthetic mpow:Landroidx/recyclerview/widget/nvkl;
+.field public final mpow:Landroid/widget/TextView;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/recyclerview/widget/nvkl;Ljava/lang/Object;Ljava/lang/Object;I)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    iput p4, p0, Lk8;->cjea:I
+    invoke-direct {p0, p1}, Landroidx/recyclerview/widget/mpow;-><init>(Landroid/view/View;)V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lk8;->mpow:Landroidx/recyclerview/widget/nvkl;
-
     .line 4
+    sget v0, Lpb2;->pie_shortcut_label:I
+
     .line 5
-    iput-object p2, p0, Lk8;->a:Ljava/lang/Object;
-
     .line 6
-    .line 7
-    iput-object p3, p0, Lk8;->b:Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 7
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-object v0
 
     .line 10
+    check-cast v0, Landroid/widget/TextView;
+
     .line 11
     .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 8
-
-    .line 1
-    iget p1, p0, Lk8;->cjea:I
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lk8;->b:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    iget-object v1, p0, Lk8;->a:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    iget-object p0, p0, Lk8;->mpow:Landroidx/recyclerview/widget/nvkl;
-
-    .line 8
-    .line 9
-    packed-switch p1, :pswitch_data_0
-
-    .line 10
-    .line 11
-    .line 12
-    check-cast p0, Lgo2;
+    iput-object v0, p0, Lk8;->cjea:Landroid/widget/TextView;
 
     .line 13
     .line 14
-    check-cast v1, Lwg1;
+    sget v0, Lpb2;->pie_shortcut_summary:I
 
     .line 15
     .line 16
-    check-cast v0, Lfo2;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     .line 17
     .line 18
-    iget-object p0, p0, Lgo2;->a:Lko2;
-
     .line 19
+    move-result-object v0
+
     .line 20
-    if-eqz p0, :cond_3
+    check-cast v0, Landroid/widget/TextView;
 
     .line 21
     .line 22
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/mpow;->getAdapterPosition()I
+    iput-object v0, p0, Lk8;->mpow:Landroid/widget/TextView;
 
     .line 23
     .line 24
-    .line 25
-    move-result p1
+    sget v0, Lpb2;->pie_shortcut_img:I
 
+    .line 25
     .line 26
-    invoke-virtual {v1}, Lwg1;->nvkl()I
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     .line 27
     .line 28
     .line 29
-    move-result v0
-
-    .line 30
-    const/4 v2, 0x1
-
-    .line 31
-    if-ne v0, v2, :cond_0
-
-    .line 32
-    .line 33
-    check-cast v1, Ln21;
-
-    .line 34
-    .line 35
-    iget-object p1, v1, Ln21;->cjea:Ljava/lang/String;
-
-    .line 36
-    .line 37
-    iget-object v0, p0, Lko2;->c:Lqi;
-
-    .line 38
-    .line 39
-    iget-object v0, v0, Lqi;->b:Ljava/lang/Object;
-
-    .line 40
-    .line 41
-    check-cast v0, Landroid/widget/EditText;
-
-    .line 42
-    .line 43
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 44
-    .line 45
-    .line 46
-    iget-object p0, p0, Lko2;->c:Lqi;
-
-    .line 47
-    .line 48
-    iget-object p0, p0, Lqi;->b:Ljava/lang/Object;
-
-    .line 49
-    .line 50
-    check-cast p0, Landroid/widget/EditText;
-
-    .line 51
-    .line 52
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    .line 53
-    .line 54
-    .line 55
-    move-result p1
-
-    .line 56
-    invoke-virtual {p0, p1}, Landroid/widget/EditText;->setSelection(I)V
-
-    .line 57
-    .line 58
-    .line 59
-    goto :goto_0
-
-    .line 60
-    :cond_0
-    invoke-virtual {p0}, Lko2;->mpow()V
-
-    .line 61
-    .line 62
-    .line 63
-    :try_start_0
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getActivity()Landroidx/fragment/app/j;
-
-    .line 64
-    .line 65
-    .line 66
     move-result-object v0
 
-    .line 67
-    check-cast v0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+    .line 30
+    check-cast v0, Landroid/widget/ImageView;
 
-    .line 68
-    .line 69
-    iget-object v1, p0, Lko2;->mpow:Ljava/util/List;
+    .line 31
+    .line 32
+    iput-object v0, p0, Lk8;->a:Landroid/widget/ImageView;
 
-    .line 70
-    .line 71
-    invoke-interface {v1, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    .line 33
+    .line 34
+    sget v0, Lpb2;->action_img:I
 
-    .line 72
-    .line 73
-    .line 74
+    .line 35
+    .line 36
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 37
+    .line 38
+    .line 39
     move-result-object p1
 
-    .line 75
-    check-cast p1, Ll62;
+    .line 40
+    check-cast p1, Landroid/widget/ImageView;
 
-    .line 76
-    .line 77
-    iget-object v1, p1, Ll62;->cjea:Ljava/lang/String;
+    .line 41
+    .line 42
+    iput-object p1, p0, Lk8;->b:Landroid/widget/ImageView;
 
-    .line 78
-    .line 79
-    if-eqz v1, :cond_1
-
-    .line 80
-    .line 81
-    invoke-virtual {p0, v1}, Lko2;->cjea(Ljava/lang/String;)V
-
-    .line 82
-    .line 83
-    .line 84
-    :cond_1
-    iget-object v1, p1, Ll62;->e:Ljava/util/ArrayList;
-
-    .line 85
-    .line 86
-    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 87
-    .line 88
-    .line 89
-    move-result v1
-
-    .line 90
-    if-nez v1, :cond_2
-
-    .line 91
-    .line 92
-    iget-object v1, p1, Ll62;->e:Ljava/util/ArrayList;
-
-    .line 93
-    .line 94
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 95
-    .line 96
-    .line 97
-    move-result v3
-
-    .line 98
-    sub-int/2addr v3, v2
-
-    .line 99
-    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 100
-    .line 101
-    .line 102
-    move-result-object v1
-
-    .line 103
-    check-cast v1, Ljava/lang/String;
-
-    .line 104
-    .line 105
-    :cond_2
-    new-instance v2, Ljl1;
-
-    .line 106
-    .line 107
-    iget-object v7, p1, Ll62;->a:Ljava/lang/String;
-
-    .line 108
-    .line 109
-    iget v3, p1, Ll62;->f:I
-
-    .line 110
-    .line 111
-    iget v4, p1, Ll62;->j:I
-
-    .line 112
-    .line 113
-    iget v5, p1, Ll62;->k:I
-
-    .line 114
-    .line 115
-    iget v6, p1, Ll62;->l:I
-
-    .line 116
-    .line 117
-    invoke-direct/range {v2 .. v7}, Ljl1;-><init>(IIIILjava/lang/String;)V
-
-    .line 118
-    .line 119
-    .line 120
-    if-eqz v0, :cond_3
-
-    .line 121
-    .line 122
-    invoke-virtual {v0, v2}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->i(Ljl1;)V
-    :try_end_0
-    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 123
-    .line 124
-    .line 125
-    goto :goto_0
-
-    .line 126
-    :catch_0
-    new-instance p1, Ljava/lang/ClassCastException;
-
-    .line 127
-    .line 128
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getActivity()Landroidx/fragment/app/j;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object p0
-
-    .line 132
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 133
-    .line 134
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 135
-    .line 136
-    .line 137
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 138
-    .line 139
-    .line 140
-    move-result-object p0
-
-    .line 141
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 142
-    .line 143
-    .line 144
-    const-string p0, " must implement SearchPreferenceResultListener"
-
-    .line 145
-    .line 146
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 147
-    .line 148
-    .line 149
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 150
-    .line 151
-    .line 152
-    move-result-object p0
-
-    .line 153
-    invoke-direct {p1, p0}, Ljava/lang/ClassCastException;-><init>(Ljava/lang/String;)V
-
-    .line 154
-    .line 155
-    .line 156
-    throw p1
-
-    .line 157
-    :cond_3
-    :goto_0
+    .line 43
+    .line 44
     return-void
-
-    .line 158
-    :pswitch_0
-    check-cast p0, Lm8;
-
-    .line 159
-    .line 160
-    check-cast v1, Leu/toneiv/ubktouch/action/model/MenuAction;
-
-    .line 161
-    .line 162
-    check-cast v0, Ljava/lang/String;
-
-    .line 163
-    .line 164
-    invoke-interface {v1}, Leu/toneiv/ubktouch/action/model/MenuAction;->getType()I
-
-    .line 165
-    .line 166
-    .line 167
-    move-result p1
-
-    .line 168
-    const/4 v2, -0x2
-
-    .line 169
-    if-ne p1, v2, :cond_4
-
-    .line 170
-    .line 171
-    goto :goto_1
-
-    .line 172
-    :cond_4
-    new-instance p1, Ld2;
-
-    .line 173
-    .line 174
-    invoke-direct {p1, p0, v0, v1}, Ld2;-><init>(Lm8;Ljava/lang/String;Leu/toneiv/ubktouch/action/model/MenuAction;)V
-
-    .line 175
-    .line 176
-    .line 177
-    new-instance v0, Lk;
-
-    .line 178
-    .line 179
-    const/4 v2, 0x3
-
-    .line 180
-    invoke-direct {v0, v2, p0}, Lk;-><init>(ILjava/lang/Object;)V
-
-    .line 181
-    .line 182
-    .line 183
-    invoke-static {v1, p1, v0}, Li72;->mpow(Leu/toneiv/ubktouch/action/model/MenuAction;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
-
-    .line 184
-    .line 185
-    .line 186
-    :goto_1
-    return-void
-
-    .line 187
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

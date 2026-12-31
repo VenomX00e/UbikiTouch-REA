@@ -1,16 +1,16 @@
 .class public Leu/toneiv/ubktouch/model/RecentAppsApp;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public app:Lkk;
+.field public app:Lmk;
 
 .field public final drawable:Landroid/graphics/drawable/Drawable;
 
 
 # direct methods
-.method public constructor <init>(Lkk;Landroid/graphics/drawable/Drawable;)V
+.method public constructor <init>(Lmk;Landroid/graphics/drawable/Drawable;)V
     .locals 0
 
     .line 1
@@ -19,7 +19,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lkk;
+    iput-object p1, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lmk;
 
     .line 5
     .line 6
@@ -68,11 +68,11 @@
 
     .line 15
     .line 16
-    iget-object p0, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lkk;
+    iget-object p0, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lmk;
 
     .line 17
     .line 18
-    iget-object p1, p1, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lkk;
+    iget-object p1, p1, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lmk;
 
     .line 19
     .line 20
@@ -99,7 +99,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lkk;
+    iget-object p0, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lmk;
 
     .line 2
     .line 3
@@ -149,7 +149,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object p0, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lkk;
+    iget-object p0, p0, Leu/toneiv/ubktouch/model/RecentAppsApp;->app:Lmk;
 
     .line 19
     .line 20

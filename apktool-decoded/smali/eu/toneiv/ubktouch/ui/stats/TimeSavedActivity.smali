@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;
-.super Lph;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lrh;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -16,11 +16,11 @@
 
 .field public cjea:I
 
-.field public d:Lh1;
+.field public d:Ll2;
 
-.field public e:Lp9;
+.field public e:Lr9;
 
-.field public f:Lq6;
+.field public f:Ls6;
 
 .field public g:[J
 
@@ -32,7 +32,7 @@
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
@@ -222,7 +222,7 @@
 
     .line 31
     .line 32
-    sget v10, Lub2;->duration_days:I
+    sget v10, Lqc2;->duration_days:I
 
     .line 33
     .line 34
@@ -264,7 +264,7 @@
 
     .line 52
     .line 53
-    sget v3, Lub2;->duration_hours:I
+    sget v3, Lqc2;->duration_hours:I
 
     .line 54
     .line 55
@@ -310,7 +310,7 @@
 
     .line 75
     .line 76
-    sget v0, Lub2;->duration_minutes:I
+    sget v0, Lqc2;->duration_minutes:I
 
     .line 77
     .line 78
@@ -360,7 +360,7 @@
 
     .line 100
     .line 101
-    sget v0, Lub2;->duration_seconds:I
+    sget v0, Lqc2;->duration_seconds:I
 
     .line 102
     .line 103
@@ -406,7 +406,7 @@
 
     .line 123
     .line 124
-    sget p1, Lub2;->duration_seconds:I
+    sget p1, Lqc2;->duration_seconds:I
 
     .line 125
     .line 126
@@ -460,11 +460,11 @@
     .locals 6
 
     .line 1
-    sget v0, Llc2;->AppTheme:I
+    sget v0, Lhd2;->AppTheme:I
 
     .line 2
     .line 3
-    invoke-virtual {p0, v0}, Lph;->setTheme(I)V
+    invoke-virtual {p0, v0}, Lrh;->setTheme(I)V
 
     .line 4
     .line 5
@@ -474,11 +474,11 @@
     .line 7
     .line 8
     .line 9
-    sget p1, Lmb2;->activity_time_saved:I
+    sget p1, Lic2;->activity_time_saved:I
 
     .line 10
     .line 11
-    invoke-static {p0, p1}, Ls70;->nvkl(Landroid/app/Activity;I)Lef3;
+    invoke-static {p0, p1}, Lz70;->nvkl(Landroid/app/Activity;I)Lhg3;
 
     .line 12
     .line 13
@@ -486,19 +486,19 @@
     move-result-object p1
 
     .line 15
-    check-cast p1, Lp9;
+    check-cast p1, Lr9;
 
     .line 16
     .line 17
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lp9;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lr9;
 
     .line 18
     .line 19
-    iget-object p1, p1, Lp9;->e:Ln63;
+    iget-object p1, p1, Lr9;->e:Ls73;
 
     .line 20
     .line 21
-    iget-object p1, p1, Ln63;->e:Landroidx/appcompat/widget/Toolbar;
+    iget-object p1, p1, Ls73;->e:Landroidx/appcompat/widget/Toolbar;
 
     .line 22
     .line 23
@@ -507,7 +507,7 @@
     .line 24
     .line 25
     .line 26
-    sget v0, Lub2;->stats:I
+    sget v0, Lqc2;->stats:I
 
     .line 27
     .line 28
@@ -524,12 +524,12 @@
     .line 33
     .line 34
     .line 35
-    invoke-virtual {p0, p1}, Lph;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-virtual {p0, p1}, Lrh;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 36
     .line 37
     .line 38
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 39
     .line 40
@@ -544,7 +544,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 46
     .line 47
@@ -552,12 +552,12 @@
     move-result-object v0
 
     .line 49
-    invoke-virtual {v0, v1}, Lw2;->g(Z)V
+    invoke-virtual {v0, v1}, Ly2;->g(Z)V
 
     .line 50
     .line 51
     .line 52
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 53
     .line 54
@@ -565,52 +565,52 @@
     move-result-object v0
 
     .line 56
-    invoke-virtual {v0}, Lw2;->h()V
+    invoke-virtual {v0}, Ly2;->h()V
 
     .line 57
     .line 58
     .line 59
     :cond_0
-    invoke-static {p1}, Lqk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-static {p1}, Ltk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 60
     .line 61
     .line 62
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lp9;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lr9;
 
     .line 63
     .line 64
-    iget-object p1, p1, Lp9;->e:Ln63;
+    iget-object p1, p1, Lr9;->e:Ls73;
 
     .line 65
     .line 66
-    iget-object p1, p1, Lef3;->nvkl:Landroid/view/View;
+    iget-object p1, p1, Lhg3;->nvkl:Landroid/view/View;
 
     .line 67
     .line 68
-    invoke-static {p1}, Lqk;->T(Landroid/view/View;)V
+    invoke-static {p1}, Ltk;->U(Landroid/view/View;)V
 
     .line 69
     .line 70
     .line 71
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lp9;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lr9;
 
     .line 72
     .line 73
-    iget-object p1, p1, Lp9;->i:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+    iget-object p1, p1, Lr9;->i:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
 
     .line 74
     .line 75
-    invoke-static {p1}, Lqk;->V(Landroid/view/View;)V
+    invoke-static {p1}, Ltk;->W(Landroid/view/View;)V
 
     .line 76
     .line 77
     .line 78
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lp9;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lr9;
 
     .line 79
     .line 80
-    iget-object p1, p1, Lp9;->n:Landroid/widget/TextView;
+    iget-object p1, p1, Lr9;->n:Landroid/widget/TextView;
 
     .line 81
     .line 82
@@ -623,7 +623,7 @@
     .line 85
     .line 86
     .line 87
-    sget v2, Lub2;->time_saved_explanation:I
+    sget v2, Lqc2;->time_saved_explanation:I
 
     .line 88
     .line 89
@@ -649,7 +649,7 @@
     .line 99
     .line 100
     .line 101
-    sget v2, Lub2;->time_saved_info_cd:I
+    sget v2, Lqc2;->time_saved_info_cd:I
 
     .line 102
     .line 103
@@ -679,23 +679,23 @@
     .line 115
     .line 116
     .line 117
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lp9;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lr9;
 
     .line 118
     .line 119
-    iget-object p1, p1, Lp9;->n:Landroid/widget/TextView;
+    iget-object p1, p1, Lr9;->n:Landroid/widget/TextView;
 
     .line 120
     .line 121
-    new-instance v0, Li3;
+    new-instance v0, Lk3;
 
     .line 122
     .line 123
-    const/16 v2, 0x11
+    const/16 v2, 0x13
 
     .line 124
     .line 125
-    invoke-direct {v0, v2, p0}, Li3;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v2, p0}, Lk3;-><init>(ILjava/lang/Object;)V
 
     .line 126
     .line 127
@@ -705,20 +705,20 @@
     .line 129
     .line 130
     .line 131
-    new-instance p1, Lh1;
+    new-instance p1, Ll2;
 
     .line 132
     .line 133
-    invoke-direct {p1, p0}, Lh1;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;)V
+    invoke-direct {p1, p0}, Ll2;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;)V
 
     .line 134
     .line 135
     .line 136
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->d:Lh1;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->d:Ll2;
 
     .line 137
     .line 138
-    new-instance p1, Lq6;
+    new-instance p1, Ls6;
 
     .line 139
     .line 140
@@ -726,16 +726,16 @@
 
     .line 141
     .line 142
-    invoke-direct {p1, p0, v0}, Lq6;-><init>(Lph;I)V
+    invoke-direct {p1, p0, v0}, Ls6;-><init>(Lrh;I)V
 
     .line 143
     .line 144
     .line 145
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->f:Lq6;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->f:Ls6;
 
     .line 146
     .line 147
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 148
     .line 149
@@ -743,16 +743,16 @@
     move-result-object p1
 
     .line 151
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->f:Lq6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->f:Ls6;
 
     .line 152
     .line 153
-    invoke-virtual {p1, p0, v0}, Lkx1;->xwzp(Lbf1;Lcx1;)V
+    invoke-virtual {p1, p0, v0}, Lhy1;->xwzp(Lzf1;Lzx1;)V
 
     .line 154
     .line 155
     .line 156
-    sget p1, Ll92;->chart_text_primary:I
+    sget p1, Lia2;->chart_text_primary:I
 
     .line 157
     .line 158
@@ -768,7 +768,7 @@
 
     .line 163
     .line 164
-    sget p1, Ll92;->chart_text_secondary:I
+    sget p1, Lia2;->chart_text_secondary:I
 
     .line 165
     .line 166
@@ -784,7 +784,7 @@
 
     .line 171
     .line 172
-    sget p1, Ll92;->chart_grid:I
+    sget p1, Lia2;->chart_grid:I
 
     .line 173
     .line 174
@@ -800,15 +800,15 @@
 
     .line 179
     .line 180
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lp9;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lr9;
 
     .line 181
     .line 182
-    iget-object p1, p1, Lp9;->j:Lcom/github/mikephil/charting/charts/PieChart;
+    iget-object p1, p1, Lr9;->j:Lcom/github/mikephil/charting/charts/PieChart;
 
     .line 183
     .line 184
-    invoke-virtual {p1}, Lkw;->getDescription()Lna0;
+    invoke-virtual {p1}, Lnw;->getDescription()Lua0;
 
     .line 185
     .line 186
@@ -819,7 +819,7 @@
     const/4 v2, 0x0
 
     .line 189
-    iput-boolean v2, v0, Lb10;->xwzp:Z
+    iput-boolean v2, v0, Le10;->xwzp:Z
 
     .line 190
     .line 191
@@ -828,7 +828,7 @@
     .line 192
     .line 193
     .line 194
-    invoke-virtual {p1, v2}, Lv32;->setRotationEnabled(Z)V
+    invoke-virtual {p1, v2}, Ls42;->setRotationEnabled(Z)V
 
     .line 195
     .line 196
@@ -873,7 +873,7 @@
     .line 217
     .line 218
     .line 219
-    sget v3, Lub2;->chart_no_data:I
+    sget v3, Lqc2;->chart_no_data:I
 
     .line 220
     .line 221
@@ -885,7 +885,7 @@
     move-result-object v3
 
     .line 225
-    invoke-virtual {p1, v3}, Lkw;->setNoDataText(Ljava/lang/String;)V
+    invoke-virtual {p1, v3}, Lnw;->setNoDataText(Ljava/lang/String;)V
 
     .line 226
     .line 227
@@ -894,12 +894,12 @@
 
     .line 229
     .line 230
-    invoke-virtual {p1, v3}, Lkw;->setNoDataTextColor(I)V
+    invoke-virtual {p1, v3}, Lnw;->setNoDataTextColor(I)V
 
     .line 231
     .line 232
     .line 233
-    invoke-virtual {p1}, Lkw;->getLegend()Lke1;
+    invoke-virtual {p1}, Lnw;->getLegend()Lif1;
 
     .line 234
     .line 235
@@ -907,33 +907,33 @@
     move-result-object v3
 
     .line 237
-    iput-boolean v2, v3, Lb10;->xwzp:Z
+    iput-boolean v2, v3, Le10;->xwzp:Z
 
     .line 238
     .line 239
-    new-instance v3, Lh53;
+    new-instance v3, Lr13;
 
     .line 240
     .line 241
-    invoke-direct {v3, p0, v2, p1}, Lh53;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v3, p0, v1, p1}, Lr13;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 242
     .line 243
     .line 244
-    invoke-virtual {p1, v3}, Lkw;->setOnChartValueSelectedListener(Lnx1;)V
+    invoke-virtual {p1, v3}, Lnw;->setOnChartValueSelectedListener(Lky1;)V
 
     .line 245
     .line 246
     .line 247
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lp9;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->e:Lr9;
 
     .line 248
     .line 249
-    iget-object p1, p1, Lp9;->f:Lcom/github/mikephil/charting/charts/BarChart;
+    iget-object p1, p1, Lr9;->f:Lcom/github/mikephil/charting/charts/BarChart;
 
     .line 250
     .line 251
-    invoke-virtual {p1}, Lkw;->getDescription()Lna0;
+    invoke-virtual {p1}, Lnw;->getDescription()Lua0;
 
     .line 252
     .line 253
@@ -941,11 +941,11 @@
     move-result-object v3
 
     .line 255
-    iput-boolean v2, v3, Lb10;->xwzp:Z
+    iput-boolean v2, v3, Le10;->xwzp:Z
 
     .line 256
     .line 257
-    invoke-virtual {p1}, Lkw;->getLegend()Lke1;
+    invoke-virtual {p1}, Lnw;->getLegend()Lif1;
 
     .line 258
     .line 259
@@ -953,31 +953,31 @@
     move-result-object v3
 
     .line 261
-    iput-boolean v2, v3, Lb10;->xwzp:Z
+    iput-boolean v2, v3, Le10;->xwzp:Z
 
     .line 262
     .line 263
-    invoke-virtual {p1, v2}, Lfp;->setScaleEnabled(Z)V
+    invoke-virtual {p1, v2}, Ljp;->setScaleEnabled(Z)V
 
     .line 264
     .line 265
     .line 266
-    invoke-virtual {p1, v2}, Lfp;->setPinchZoom(Z)V
+    invoke-virtual {p1, v2}, Ljp;->setPinchZoom(Z)V
 
     .line 267
     .line 268
     .line 269
-    invoke-virtual {p1, v2}, Lfp;->setDoubleTapToZoomEnabled(Z)V
+    invoke-virtual {p1, v2}, Ljp;->setDoubleTapToZoomEnabled(Z)V
 
     .line 270
     .line 271
     .line 272
-    invoke-virtual {p1, v2}, Lfp;->setDrawGridBackground(Z)V
+    invoke-virtual {p1, v2}, Ljp;->setDrawGridBackground(Z)V
 
     .line 273
     .line 274
     .line 275
-    sget v3, Lub2;->chart_no_data:I
+    sget v3, Lqc2;->chart_no_data:I
 
     .line 276
     .line 277
@@ -989,7 +989,7 @@
     move-result-object v3
 
     .line 281
-    invoke-virtual {p1, v3}, Lkw;->setNoDataText(Ljava/lang/String;)V
+    invoke-virtual {p1, v3}, Lnw;->setNoDataText(Ljava/lang/String;)V
 
     .line 282
     .line 283
@@ -998,12 +998,12 @@
 
     .line 285
     .line 286
-    invoke-virtual {p1, v3}, Lkw;->setNoDataTextColor(I)V
+    invoke-virtual {p1, v3}, Lnw;->setNoDataTextColor(I)V
 
     .line 287
     .line 288
     .line 289
-    invoke-virtual {p1}, Lkw;->getXAxis()Lal3;
+    invoke-virtual {p1}, Lnw;->getXAxis()Lfm3;
 
     .line 290
     .line 291
@@ -1014,15 +1014,15 @@
     const/4 v4, 0x2
 
     .line 294
-    iput v4, v3, Lal3;->w:I
+    iput v4, v3, Lfm3;->w:I
 
     .line 295
     .line 296
-    iput-boolean v2, v3, Lwn;->j:Z
+    iput-boolean v2, v3, Lao;->j:Z
 
     .line 297
     .line 298
-    iput-boolean v1, v3, Lwn;->k:Z
+    iput-boolean v1, v3, Lao;->k:Z
 
     .line 299
     .line 300
@@ -1030,7 +1030,7 @@
 
     .line 301
     .line 302
-    iput v4, v3, Lwn;->b:I
+    iput v4, v3, Lao;->b:I
 
     .line 303
     .line 304
@@ -1038,18 +1038,18 @@
 
     .line 305
     .line 306
-    iput v4, v3, Lwn;->h:F
+    iput v4, v3, Lao;->h:F
 
     .line 307
     .line 308
-    iput-boolean v1, v3, Lwn;->i:Z
+    iput-boolean v1, v3, Lao;->i:Z
 
     .line 309
     .line 310
     const/4 v5, 0x6
 
     .line 311
-    iput v5, v3, Lwn;->g:I
+    iput v5, v3, Lao;->g:I
 
     .line 312
     .line 313
@@ -1057,11 +1057,11 @@
 
     .line 314
     .line 315
-    iput v5, v3, Lb10;->bgdu:I
+    iput v5, v3, Le10;->bgdu:I
 
     .line 316
     .line 317
-    invoke-virtual {p1}, Lfp;->getAxisLeft()Lcl3;
+    invoke-virtual {p1}, Ljp;->getAxisLeft()Lhm3;
 
     .line 318
     .line 319
@@ -1069,15 +1069,15 @@
     move-result-object v3
 
     .line 321
-    iput-boolean v1, v3, Lwn;->q:Z
+    iput-boolean v1, v3, Lao;->q:Z
 
     .line 322
     .line 323
-    iput v0, v3, Lwn;->t:F
+    iput v0, v3, Lao;->t:F
 
     .line 324
     .line 325
-    iget v5, v3, Lwn;->s:F
+    iget v5, v3, Lao;->s:F
 
     .line 326
     .line 327
@@ -1092,19 +1092,19 @@
     move-result v0
 
     .line 332
-    iput v0, v3, Lwn;->u:F
+    iput v0, v3, Lao;->u:F
 
     .line 333
     .line 334
-    iput v4, v3, Lwn;->h:F
+    iput v4, v3, Lao;->h:F
 
     .line 335
     .line 336
-    iput-boolean v1, v3, Lwn;->i:Z
+    iput-boolean v1, v3, Lao;->i:Z
 
     .line 337
     .line 338
-    iput-boolean v2, v3, Lwn;->k:Z
+    iput-boolean v2, v3, Lao;->k:Z
 
     .line 339
     .line 340
@@ -1112,7 +1112,7 @@
 
     .line 341
     .line 342
-    iput v0, v3, Lwn;->mpow:I
+    iput v0, v3, Lao;->mpow:I
 
     .line 343
     .line 344
@@ -1120,11 +1120,11 @@
 
     .line 345
     .line 346
-    iput v0, v3, Lb10;->bgdu:I
+    iput v0, v3, Le10;->bgdu:I
 
     .line 347
     .line 348
-    invoke-virtual {p1}, Lfp;->getAxisRight()Lcl3;
+    invoke-virtual {p1}, Ljp;->getAxisRight()Lhm3;
 
     .line 349
     .line 350
@@ -1132,11 +1132,11 @@
     move-result-object v0
 
     .line 352
-    iput-boolean v2, v0, Lb10;->xwzp:Z
+    iput-boolean v2, v0, Le10;->xwzp:Z
 
     .line 353
     .line 354
-    new-instance v0, Lef1;
+    new-instance v0, Lhk1;
 
     .line 355
     .line 356
@@ -1144,12 +1144,12 @@
 
     .line 357
     .line 358
-    invoke-direct {v0, v1, p0}, Lef1;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lhk1;-><init>(ILjava/lang/Object;)V
 
     .line 359
     .line 360
     .line 361
-    invoke-virtual {p1, v0}, Lkw;->setOnChartValueSelectedListener(Lnx1;)V
+    invoke-virtual {p1, v0}, Lnw;->setOnChartValueSelectedListener(Lky1;)V
 
     .line 362
     .line 363
@@ -1161,7 +1161,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0}, Lph;->onDestroy()V
+    invoke-super {p0}, Lrh;->onDestroy()V
 
     .line 2
     .line 3
@@ -1199,14 +1199,14 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Le53;
+    new-instance v0, Ll63;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, p0, v1}, Le53;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
+    invoke-direct {v0, p0, v1}, Ll63;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
 
     .line 8
     .line 9
@@ -1227,7 +1227,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 2
     .line 3
@@ -1235,7 +1235,7 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0}, Lkx1;->rqym()V
+    invoke-virtual {p0}, Lhy1;->rqym()V
 
     .line 6
     .line 7

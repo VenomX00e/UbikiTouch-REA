@@ -1,14 +1,14 @@
 .class public final Lbi0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:Ljava/lang/String;
+.field public final xwzp:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -17,31 +17,76 @@
     .line 2
     .line 3
     .line 4
-    if-eqz p1, :cond_0
+    iput p1, p0, Lbi0;->xwzp:I
 
     .line 5
     .line 6
-    iput-object p1, p0, Lbi0;->xwzp:Ljava/lang/String;
+    return-void
+.end method
+
+.method public static xwzp(I)Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    if-nez p0, :cond_0
+
+    .line 2
+    .line 3
+    const-string p0, "EmojiSupportMatch.Default"
+
+    .line 4
+    .line 5
+    return-object p0
+
+    .line 6
+    :cond_0
+    const/4 v0, 0x1
 
     .line 7
-    .line 8
-    return-void
+    if-ne p0, v0, :cond_1
 
+    .line 8
     .line 9
-    :cond_0
-    const-string p0, "name is null"
+    const-string p0, "EmojiSupportMatch.None"
 
     .line 10
     .line 11
-    invoke-static {p0}, Lg42;->b(Ljava/lang/String;)V
+    return-object p0
 
     .line 12
-    .line 13
-    .line 14
-    const/4 p0, 0x0
+    :cond_1
+    const/4 v0, 0x2
 
+    .line 13
+    if-ne p0, v0, :cond_2
+
+    .line 14
     .line 15
-    throw p0
+    const-string p0, "EmojiSupportMatch.All"
+
+    .line 16
+    .line 17
+    return-object p0
+
+    .line 18
+    :cond_2
+    const-string v0, "Invalid(value="
+
+    .line 19
+    .line 20
+    const-string v1, ")"
+
+    .line 21
+    .line 22
+    invoke-static {p0, v0, v1}, Lvw1;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    return-object p0
 .end method
 
 
@@ -50,64 +95,57 @@
     .locals 1
 
     .line 1
-    if-ne p0, p1, :cond_0
+    instance-of v0, p1, Lbi0;
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    if-nez v0, :cond_0
 
     .line 4
-    return p0
-
     .line 5
-    :cond_0
-    instance-of v0, p1, Lbi0;
+    goto :goto_0
 
     .line 6
-    .line 7
-    if-nez v0, :cond_1
-
-    .line 8
-    .line 9
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_1
+    :cond_0
     check-cast p1, Lbi0;
 
-    .line 12
-    .line 13
-    iget-object p1, p1, Lbi0;->xwzp:Ljava/lang/String;
+    .line 7
+    .line 8
+    iget p1, p1, Lbi0;->xwzp:I
 
+    .line 9
+    .line 10
+    iget p0, p0, Lbi0;->xwzp:I
+
+    .line 11
+    .line 12
+    if-eq p0, p1, :cond_1
+
+    .line 13
     .line 14
+    :goto_0
+    const/4 p0, 0x0
+
     .line 15
-    iget-object p0, p0, Lbi0;->xwzp:Ljava/lang/String;
+    return p0
 
     .line 16
+    :cond_1
+    const/4 p0, 0x1
+
     .line 17
-    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p0
-
-    .line 21
     return p0
 .end method
 
 .method public final hashCode()I
-    .locals 1
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Lbi0;->xwzp:Ljava/lang/String;
+    iget p0, p0, Lbi0;->xwzp:I
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
     .line 5
@@ -115,49 +153,24 @@
     move-result p0
 
     .line 7
-    const v0, 0xf4243
-
-    .line 8
-    .line 9
-    .line 10
-    xor-int/2addr p0, v0
-
-    .line 11
     return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget p0, p0, Lbi0;->xwzp:I
 
     .line 2
     .line 3
-    const-string v1, "Encoding{name=\""
+    invoke-static {p0}, Lbi0;->xwzp(I)Ljava/lang/String;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 6
-    .line 7
-    .line 8
-    iget-object p0, p0, Lbi0;->xwzp:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    const-string v1, "\"}"
-
-    .line 11
-    .line 12
-    invoke-static {v0, p0, v1}, Lyv1;->i(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
     move-result-object p0
 
-    .line 16
+    .line 7
     return-object p0
 .end method

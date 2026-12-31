@@ -1,164 +1,119 @@
-.class public final Ly01;
+.class public final synthetic Ly01;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/lang/reflect/GenericArrayType;
+.implements Lri2;
 
 
 # instance fields
-.field public final cjea:Ljava/lang/reflect/Type;
+.field public final synthetic a:Leu/toneiv/ubktouch/action/model/MenuAction;
+
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Landroid/content/Context;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/reflect/Type;)V
+.method public synthetic constructor <init>(Landroid/content/Context;Leu/toneiv/ubktouch/action/model/MenuAction;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Ly01;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    iput-object p1, p0, Ly01;->mpow:Landroid/content/Context;
 
+    .line 4
     .line 5
+    iput-object p2, p0, Ly01;->a:Leu/toneiv/ubktouch/action/model/MenuAction;
+
     .line 6
     .line 7
-    invoke-static {p1}, Lqc3;->cjea(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
     .line 10
-    move-result-object p1
-
-    .line 11
-    iput-object p1, p0, Ly01;->cjea:Ljava/lang/reflect/Type;
-
-    .line 12
-    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final xwzp()Landroid/graphics/drawable/Drawable;
     .locals 1
 
     .line 1
-    instance-of v0, p1, Ljava/lang/reflect/GenericArrayType;
+    iget v0, p0, Ly01;->cjea:I
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    check-cast p1, Ljava/lang/reflect/GenericArrayType;
-
-    .line 6
-    .line 7
-    invoke-static {p0, p1}, Lqc3;->j(Ljava/lang/reflect/Type;Ljava/lang/reflect/Type;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    if-eqz p0, :cond_0
-
-    .line 12
-    .line 13
-    const/4 p0, 0x1
-
-    .line 14
-    return p0
-
-    .line 15
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 16
-    return p0
-.end method
-
-.method public final getGenericComponentType()Ljava/lang/reflect/Type;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly01;->cjea:Ljava/lang/reflect/Type;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly01;->cjea:Ljava/lang/reflect/Type;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Ly01;->cjea:Ljava/lang/reflect/Type;
+    iget-object v0, p0, Ly01;->a:Leu/toneiv/ubktouch/action/model/MenuAction;
 
     .line 7
     .line 8
-    invoke-static {p0}, Lqc3;->M(Ljava/lang/reflect/Type;)Ljava/lang/String;
+    invoke-interface {v0}, Leu/toneiv/ubktouch/action/model/MenuAction;->getIcon()I
 
     .line 9
     .line 10
     .line 11
-    move-result-object p0
+    move-result v0
 
     .line 12
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p0, p0, Ly01;->mpow:Landroid/content/Context;
 
     .line 13
     .line 14
-    .line 15
-    const-string p0, "[]"
+    invoke-static {p0, v0}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 21
-    .line 22
-    .line 23
     move-result-object p0
 
-    .line 24
+    .line 18
     return-object p0
+
+    .line 19
+    :pswitch_0
+    iget-object v0, p0, Ly01;->a:Leu/toneiv/ubktouch/action/model/MenuAction;
+
+    .line 20
+    .line 21
+    invoke-interface {v0}, Leu/toneiv/ubktouch/action/model/MenuAction;->getIcon()I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    iget-object p0, p0, Ly01;->mpow:Landroid/content/Context;
+
+    .line 26
+    .line 27
+    invoke-static {p0, v0}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    return-object p0
+
+    .line 32
+    nop
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

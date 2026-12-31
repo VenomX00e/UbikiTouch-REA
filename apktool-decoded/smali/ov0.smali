@@ -1,156 +1,164 @@
 .class public final Lov0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+# static fields
+.field public static final nvkl:Lov0;
 
 
 # instance fields
-.field public final synthetic xwzp:Lrv0;
+.field public final rqym:Ljava/util/LinkedHashMap;
+
+.field public final xwzp:Ljava/util/Set;
 
 
 # direct methods
-.method public constructor <init>(Lrv0;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lov0;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lov0;->xwzp:Lrv0;
+    invoke-static {}, Lkotlin/collections/SetsKt;->emptySet()Ljava/util/Set;
 
+    .line 4
     .line 5
     .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-static {}, Lkotlin/collections/MapsKt;->emptyMap()Ljava/util/Map;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v2
+
+    .line 11
+    invoke-direct {v0, v1, v2}, Lov0;-><init>(Ljava/util/Set;Ljava/util/Map;)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lov0;->nvkl:Lov0;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
-
-# virtual methods
-.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
-    .locals 0
+.method public constructor <init>(Ljava/util/Set;Ljava/util/Map;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lov0;->xwzp:Lrv0;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    if-eqz p2, :cond_0
-
     .line 4
-    .line 5
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 5
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
-    move-result-object p1
-
     .line 9
-    const/4 p2, 0x0
-
     .line 10
-    invoke-static {p1, p2}, Lhk;->nvkl(Landroid/content/Context;I)V
+    iput-object p1, p0, Lov0;->xwzp:Ljava/util/Set;
 
     .line 11
     .line 12
+    new-instance p1, Ljava/util/LinkedHashMap;
+
     .line 13
-    iget-object p1, p0, Lrv0;->cjea:Lsv0;
-
     .line 14
-    .line 15
-    iget-object p1, p1, Lsv0;->e:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+    invoke-direct {p1}, Ljava/util/LinkedHashMap;-><init>()V
 
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {p1, p2}, Landroidx/appcompat/widget/SwitchCompat;->setChecked(Z)V
+    invoke-interface {p2}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
     .line 18
     .line 19
     .line 20
-    iget-object p0, p0, Lrv0;->cjea:Lsv0;
+    move-result-object p2
 
     .line 21
-    .line 22
-    iget-object p0, p0, Lsv0;->g:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+    invoke-interface {p2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
+    .line 22
     .line 23
     .line 24
-    invoke-virtual {p0, p2}, Landroidx/appcompat/widget/SwitchCompat;->setChecked(Z)V
+    move-result-object p2
 
     .line 25
+    :goto_0
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
     .line 26
     .line 27
-    return-void
-
     .line 28
-    :cond_0
-    iget-object p1, p0, Lrv0;->cjea:Lsv0;
+    move-result v0
 
     .line 29
+    if-eqz v0, :cond_0
+
     .line 30
-    iget-object p1, p1, Lsv0;->e:Lcom/google/android/material/switchmaterial/SwitchMaterial;
-
     .line 31
-    .line 32
-    invoke-virtual {p1}, Landroid/widget/CompoundButton;->isChecked()Z
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 32
     .line 33
     .line 34
+    move-result-object v0
+
     .line 35
-    move-result p1
+    check-cast v0, Ljava/util/Map$Entry;
 
     .line 36
-    if-eqz p1, :cond_1
-
     .line 37
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
     .line 38
-    goto :goto_0
-
     .line 39
-    :cond_1
-    iget-object p1, p0, Lrv0;->cjea:Lsv0;
-
     .line 40
+    move-result-object v1
+
     .line 41
-    iget-object p1, p1, Lsv0;->g:Lcom/google/android/material/switchmaterial/SwitchMaterial;
+    check-cast v1, Ljava/lang/String;
 
     .line 42
     .line 43
-    invoke-virtual {p1}, Landroid/widget/CompoundButton;->isChecked()Z
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 44
     .line 45
     .line 46
-    move-result p1
+    move-result-object v0
 
     .line 47
-    if-eqz p1, :cond_2
+    check-cast v0, Ljava/util/Set;
 
     .line 48
     .line 49
-    :goto_0
-    return-void
+    invoke-interface {p1, v1, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 50
-    :cond_2
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
-
     .line 51
     .line 52
+    goto :goto_0
+
     .line 53
-    move-result-object p0
+    :cond_0
+    iput-object p1, p0, Lov0;->rqym:Ljava/util/LinkedHashMap;
 
     .line 54
-    const/4 p1, -0x1
-
     .line 55
-    invoke-static {p0, p1}, Lhk;->nvkl(Landroid/content/Context;I)V
-
-    .line 56
-    .line 57
-    .line 58
     return-void
 .end method

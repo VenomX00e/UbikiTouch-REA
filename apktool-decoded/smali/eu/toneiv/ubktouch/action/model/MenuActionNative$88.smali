@@ -1,6 +1,6 @@
 .class final enum Leu/toneiv/ubktouch/action/model/MenuActionNative$88;
 .super Leu/toneiv/ubktouch/action/model/MenuActionNative;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -23,7 +23,7 @@
 
     const/4 v11, 0x1
 
-    const-string v1, "RECENT_APPS_SHIZUKU"
+    const-string v1, "PREVIOUS_APP_SHIZUKU"
 
     const/16 v2, 0x57
 
@@ -33,7 +33,7 @@
 
     const/4 v8, -0x1
 
-    const-string v9, "recent_apps_shizuku"
+    const-string v9, "previous_app_shizuku"
 
     move-object v0, p0
 
@@ -105,5 +105,32 @@
     .line 24
     .line 25
     .line 26
+    return-void
+.end method
+
+
+# virtual methods
+.method public action(Landroid/content/Context;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1, p0}, Leu/toneiv/ubktouch/action/model/MenuActionUtil;->canExecuteActionSdk(Landroid/content/Context;Leu/toneiv/ubktouch/action/model/MenuAction;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-static {p0}, Leu/toneiv/ubktouch/service/AccessibleService;->tfhs(Leu/toneiv/ubktouch/action/model/MenuAction;)V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
     return-void
 .end method

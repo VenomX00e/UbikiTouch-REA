@@ -1,188 +1,62 @@
-.class public final Lvo3;
-.super Lro3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lvo3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final transient b:Lzo3;
-
-.field public final transient c:[Ljava/lang/Object;
-
-.field public final transient d:I
+# static fields
+.field public static final xwzp:Lyn2;
 
 
 # direct methods
-.method public constructor <init>(Lzo3;[Ljava/lang/Object;I)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lvo3;->b:Lzo3;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lvo3;->c:[Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    iput p3, p0, Lvo3;->d:I
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b()Lpo3;
-    .locals 1
-
-    .line 1
-    new-instance v0, Luo3;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Luo3;-><init>(Lvo3;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
-
-.method public final contains(Ljava/lang/Object;)Z
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    instance-of v0, p1, Ljava/util/Map$Entry;
+    :try_start_0
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtimeNanos()J
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    if-eqz v0, :cond_0
+    new-instance v0, Lto3;
 
     .line 5
     .line 6
-    check-cast p1, Ljava/util/Map$Entry;
+    const/4 v1, 0x0
 
     .line 7
-    .line 8
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    invoke-direct {v0, v1}, Lto3;-><init>(I)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 8
     .line 9
     .line 10
+    goto :goto_0
+
     .line 11
-    move-result-object v0
+    :catchall_0
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     .line 12
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
     .line 13
     .line 14
-    .line 15
-    move-result-object p1
+    new-instance v0, Lto3;
 
+    .line 15
     .line 16
-    if-eqz p1, :cond_0
+    const/4 v1, 0x1
 
     .line 17
-    .line 18
-    iget-object p0, p0, Lvo3;->b:Lzo3;
+    invoke-direct {v0, v1}, Lto3;-><init>(I)V
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {p0, v0}, Lzo3;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    :goto_0
+    sput-object v0, Lvo3;->xwzp:Lyn2;
 
     .line 21
     .line 22
-    .line 23
-    move-result-object p0
-
-    .line 24
-    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    if-eqz p0, :cond_0
-
-    .line 29
-    .line 30
-    const/4 p0, 0x1
-
-    .line 31
-    return p0
-
-    .line 32
-    :cond_0
-    return v1
-.end method
-
-.method public final synthetic iterator()Ljava/util/Iterator;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lro3;->bgdu()Lpo3;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    const/4 v0, 0x0
-
-    .line 6
-    invoke-virtual {p0, v0}, Lpo3;->d(I)Lfo3;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-.end method
-
-.method public final size()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lvo3;->d:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final xwzp([Ljava/lang/Object;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lro3;->bgdu()Lpo3;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    invoke-virtual {p0, p1}, Lpo3;->xwzp([Ljava/lang/Object;)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
+    return-void
 .end method

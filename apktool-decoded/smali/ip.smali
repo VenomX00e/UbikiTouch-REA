@@ -1,244 +1,201 @@
 .class public final Lip;
-.super Lb30;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public f:I
-
-.field public g:I
-
-.field public h:Ljp;
+.super Lqw;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final a(Ln30;Z)V
+.method public final nvkl(FFFF)F
+    .locals 0
+
+    .line 1
+    sub-float/2addr p1, p3
+
+    .line 2
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
+    .line 3
+    .line 4
+    .line 5
+    move-result p0
+
+    .line 6
+    return p0
+.end method
+
+.method public final rqym(FF)Lk31;
     .locals 5
 
     .line 1
-    iget v0, p0, Lip;->f:I
+    invoke-super {p0, p1, p2}, Lqw;->rqym(FF)Lk31;
 
     .line 2
     .line 3
-    iput v0, p0, Lip;->g:I
-
     .line 4
+    move-result-object v0
+
     .line 5
-    const/4 v1, 0x0
+    if-nez v0, :cond_0
 
     .line 6
-    const/4 v2, 0x6
-
     .line 7
-    const/4 v3, 0x1
+    goto :goto_0
 
     .line 8
-    const/4 v4, 0x5
+    :cond_0
+    iget-object p0, p0, Lqw;->cjea:Ljp;
 
     .line 9
-    if-eqz p2, :cond_1
-
     .line 10
+    iget-object v1, p0, Ljp;->V:Lzn;
+
     .line 11
-    if-ne v0, v4, :cond_0
-
     .line 12
-    .line 13
-    iput v3, p0, Lip;->g:I
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 13
     .line 14
     .line 15
-    goto :goto_0
+    sget-object v2, Lqk1;->tfhs:Lqx1;
 
     .line 16
-    :cond_0
-    if-ne v0, v2, :cond_3
-
     .line 17
-    .line 18
-    iput v1, p0, Lip;->g:I
+    invoke-virtual {v2}, Lqx1;->rqym()Lpx1;
 
+    .line 18
     .line 19
     .line 20
-    goto :goto_0
+    move-result-object v2
 
     .line 21
-    :cond_1
-    if-ne v0, v4, :cond_2
+    check-cast v2, Lqk1;
 
     .line 22
     .line 23
-    iput v1, p0, Lip;->g:I
+    const-wide/16 v3, 0x0
 
     .line 24
     .line 25
-    goto :goto_0
+    iput-wide v3, v2, Lqk1;->rqym:D
 
     .line 26
-    :cond_2
-    if-ne v0, v2, :cond_3
-
     .line 27
+    iput-wide v3, v2, Lqk1;->nvkl:D
+
     .line 28
-    iput v3, p0, Lip;->g:I
-
     .line 29
-    .line 30
-    :cond_3
-    :goto_0
-    instance-of p2, p1, Ljp;
+    invoke-virtual {v1, p1, p2, v2}, Lzn;->r(FFLqk1;)V
 
+    .line 30
     .line 31
     .line 32
-    if-eqz p2, :cond_4
+    check-cast p0, Lcom/github/mikephil/charting/charts/BarChart;
 
     .line 33
     .line 34
-    check-cast p1, Ljp;
+    invoke-virtual {p0}, Lcom/github/mikephil/charting/charts/BarChart;->getBarData()Lfp;
 
     .line 35
     .line 36
-    iget p0, p0, Lip;->g:I
-
     .line 37
+    move-result-object p0
+
     .line 38
-    iput p0, p1, Ljp;->l0:I
+    iget p1, v0, Lk31;->cjea:I
 
     .line 39
     .line 40
-    :cond_4
-    return-void
+    invoke-virtual {p0, p1}, Lpw;->rqym(I)La41;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p0
+
+    .line 44
+    check-cast p0, Lgp;
+
+    .line 45
+    .line 46
+    iget p1, p0, Lgp;->h:I
+
+    .line 47
+    .line 48
+    const/4 p2, 0x1
+
+    .line 49
+    if-le p1, p2, :cond_2
+
+    .line 50
+    .line 51
+    iget-wide p1, v2, Lqk1;->rqym:D
+
+    .line 52
+    .line 53
+    double-to-float p1, p1
+
+    .line 54
+    iget-wide v1, v2, Lqk1;->nvkl:D
+
+    .line 55
+    .line 56
+    double-to-float p2, v1
+
+    .line 57
+    invoke-virtual {p0, p1, p2}, Lc80;->bgdu(FF)Lvj0;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p0
+
+    .line 61
+    check-cast p0, Lhp;
+
+    .line 62
+    .line 63
+    if-nez p0, :cond_1
+
+    .line 64
+    .line 65
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 66
+    return-object p0
+
+    .line 67
+    :cond_1
+    return-object v0
+
+    .line 68
+    :cond_2
+    invoke-static {v2}, Lqk1;->rqym(Lqk1;)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-object v0
 .end method
 
-.method public getAllowsGoneWidget()Z
+.method public final xwzp()Llp;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lip;->h:Ljp;
+    iget-object p0, p0, Lqw;->cjea:Ljp;
 
     .line 2
     .line 3
-    iget-boolean p0, p0, Ljp;->m0:Z
+    check-cast p0, Lcom/github/mikephil/charting/charts/BarChart;
 
     .line 4
     .line 5
-    return p0
-.end method
-
-.method public getMargin()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lip;->h:Ljp;
-
-    .line 2
-    .line 3
-    iget p0, p0, Ljp;->n0:I
-
-    .line 4
-    .line 5
-    return p0
-.end method
-
-.method public getType()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lip;->f:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public setAllowsGoneWidget(Z)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lip;->h:Ljp;
-
-    .line 2
-    .line 3
-    iput-boolean p1, p0, Ljp;->m0:Z
-
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public setDpMargin(I)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    invoke-virtual {p0}, Lcom/github/mikephil/charting/charts/BarChart;->getBarData()Lfp;
 
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    move-result-object p0
 
     .line 9
-    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
-
-    .line 10
-    .line 11
-    int-to-float p1, p1
-
-    .line 12
-    mul-float/2addr p1, v0
-
-    .line 13
-    const/high16 v0, 0x3f000000    # 0.5f
-
-    .line 14
-    .line 15
-    add-float/2addr p1, v0
-
-    .line 16
-    float-to-int p1, p1
-
-    .line 17
-    iget-object p0, p0, Lip;->h:Ljp;
-
-    .line 18
-    .line 19
-    iput p1, p0, Ljp;->n0:I
-
-    .line 20
-    .line 21
-    return-void
-.end method
-
-.method public setMargin(I)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lip;->h:Ljp;
-
-    .line 2
-    .line 3
-    iput p1, p0, Ljp;->n0:I
-
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public setType(I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lip;->f:I
-
-    .line 2
-    .line 3
-    return-void
+    return-object p0
 .end method

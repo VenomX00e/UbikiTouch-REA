@@ -1,47 +1,24 @@
 .class public abstract Lg52;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final rqym:I
+.field public static final rqym:Ljava/lang/reflect/Method;
 
-.field public static final xwzp:I
+.field public static final xwzp:Ljava/lang/reflect/Method;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 9
 
     .line 1
-    sget v0, Lab2;->pooling_container_listener_holder_tag:I
+    const-class v0, Ljava/lang/Throwable;
 
     .line 2
     .line 3
-    sput v0, Lg52;->xwzp:I
-
-    .line 4
-    .line 5
-    sget v0, Lab2;->is_pooling_container_tag:I
-
-    .line 6
-    .line 7
-    sput v0, Lg52;->rqym:I
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public static final rqym(Landroid/view/View;)Lh52;
-    .locals 2
-
-    .line 1
-    sget v0, Lg52;->xwzp:I
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Class;->getMethods()[Ljava/lang/reflect/Method;
 
     .line 4
     .line 5
@@ -49,145 +26,164 @@
     move-result-object v1
 
     .line 7
-    check-cast v1, Lh52;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 8
     .line 9
-    if-nez v1, :cond_0
-
     .line 10
+    array-length v2, v1
+
     .line 11
-    new-instance v1, Lh52;
+    const/4 v3, 0x0
 
     .line 12
+    move v4, v3
+
     .line 13
-    invoke-direct {v1}, Lh52;-><init>()V
+    :goto_0
+    const/4 v5, 0x0
 
     .line 14
+    if-ge v4, v2, :cond_1
+
     .line 15
     .line 16
-    invoke-virtual {p0, v0, v1}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+    aget-object v6, v1, v4
 
     .line 17
     .line 18
-    .line 19
-    :cond_0
-    return-object v1
-.end method
-
-.method public static final xwzp(Landroid/view/View;)V
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Lcd;
-
-    .line 5
-    .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    const/4 v2, 0x1
-
-    .line 8
-    invoke-direct {v0, p0, v1, v2}, Lcd;-><init>(Ljava/lang/Object;Lq40;I)V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-static {v0}, Lul2;->b(Lux0;)Lsp2;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    :cond_0
-    invoke-virtual {p0}, Lsp2;->hasNext()Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v0
+    invoke-virtual {v6}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
 
     .line 19
-    if-eqz v0, :cond_1
-
     .line 20
     .line 21
-    invoke-virtual {p0}, Lsp2;->next()Ljava/lang/Object;
+    move-result-object v7
 
     .line 22
+    const-string v8, "addSuppressed"
+
     .line 23
     .line 24
-    move-result-object v0
+    invoke-static {v7, v8}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 25
-    check-cast v0, Landroid/view/View;
-
     .line 26
     .line 27
-    invoke-static {v0}, Lg52;->rqym(Landroid/view/View;)Lh52;
+    move-result v7
 
     .line 28
+    if-eqz v7, :cond_0
+
     .line 29
     .line 30
-    move-result-object v0
+    invoke-virtual {v6}, Ljava/lang/reflect/Method;->getParameterTypes()[Ljava/lang/Class;
 
     .line 31
-    iget-object v0, v0, Lh52;->xwzp:Ljava/util/ArrayList;
-
     .line 32
     .line 33
-    invoke-static {v0}, Lkotlin/collections/CollectionsKt;->getLastIndex(Ljava/util/List;)I
+    move-result-object v7
 
     .line 34
+    invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 35
     .line 36
-    move-result v1
-
     .line 37
-    :goto_0
-    const/4 v2, -0x1
+    invoke-static {v7}, Lkotlin/collections/ArraysKt;->singleOrNull([Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 38
-    if-ge v2, v1, :cond_0
-
     .line 39
     .line 40
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    move-result-object v7
 
     .line 41
+    invoke-static {v7, v0}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 42
     .line 43
-    move-result-object v2
-
     .line 44
-    check-cast v2, Lye3;
+    move-result v7
 
     .line 45
-    .line 46
-    iget-object v2, v2, Lye3;->xwzp:Ll;
+    if-eqz v7, :cond_0
 
+    .line 46
     .line 47
+    goto :goto_1
+
     .line 48
-    invoke-virtual {v2}, Ll;->tfhs()V
+    :cond_0
+    add-int/lit8 v4, v4, 0x1
 
     .line 49
     .line 50
-    .line 51
-    add-int/lit8 v1, v1, -0x1
-
-    .line 52
-    .line 53
     goto :goto_0
 
-    .line 54
+    .line 51
     :cond_1
+    move-object v6, v5
+
+    .line 52
+    :goto_1
+    sput-object v6, Lg52;->xwzp:Ljava/lang/reflect/Method;
+
+    .line 53
+    .line 54
+    array-length v0, v1
+
+    .line 55
+    :goto_2
+    if-ge v3, v0, :cond_3
+
+    .line 56
+    .line 57
+    aget-object v2, v1, v3
+
+    .line 58
+    .line 59
+    invoke-virtual {v2}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v4
+
+    .line 63
+    const-string v6, "getSuppressed"
+
+    .line 64
+    .line 65
+    invoke-static {v4, v6}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 66
+    .line 67
+    .line 68
+    move-result v4
+
+    .line 69
+    if-eqz v4, :cond_2
+
+    .line 70
+    .line 71
+    move-object v5, v2
+
+    .line 72
+    goto :goto_3
+
+    .line 73
+    :cond_2
+    add-int/lit8 v3, v3, 0x1
+
+    .line 74
+    .line 75
+    goto :goto_2
+
+    .line 76
+    :cond_3
+    :goto_3
+    sput-object v5, Lg52;->rqym:Ljava/lang/reflect/Method;
+
+    .line 77
+    .line 78
     return-void
 .end method

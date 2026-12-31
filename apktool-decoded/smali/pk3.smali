@@ -1,193 +1,217 @@
-.class public final Lpk3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public a:J
-
-.field public b:J
-
-.field public final bgdu:Ly02;
-
-.field public c:J
-
-.field public final cjea:Lc61;
-
-.field public d:J
-
-.field public final mpow:Lc61;
-
-.field public final nvkl:Ly02;
-
-.field public final rqym:Lc12;
-
-.field public final tfhs:La12;
-
-.field public final xwzp:Lc12;
+.class public Lpk3;
+.super Lok3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 3
+.method public constructor <init>(Lyk3;Landroid/view/WindowInsets;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2}, Lok3;-><init>(Lyk3;Landroid/view/WindowInsets;)V
 
     .line 2
     .line 3
     .line 4
-    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    return-void
+.end method
+
+.method public constructor <init>(Lyk3;Lpk3;)V
+    .locals 0
 
     .line 5
+    invoke-direct {p0, p1, p2}, Lok3;-><init>(Lyk3;Lok3;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Lvc0;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lnk3;->nvkl:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ll62;->cjea(Landroid/view/WindowInsets;)Landroid/view/DisplayCutout;
+
+    .line 4
+    .line 5
     .line 6
-    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
+    move-result-object p0
 
     .line 7
+    if-nez p0, :cond_0
+
     .line 8
     .line 9
-    move-result-object v0
+    const/4 p0, 0x0
 
     .line 10
-    iput-object v0, p0, Lpk3;->xwzp:Lc12;
+    return-object p0
 
     .line 11
+    :cond_0
+    new-instance v0, Lvc0;
+
     .line 12
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
     .line 13
-    .line 14
-    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
+    invoke-direct {v0, p0}, Lvc0;-><init>(Landroid/view/DisplayCutout;)V
 
+    .line 14
     .line 15
     .line 16
+    return-object v0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lpk3;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lpk3;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lnk3;->nvkl:Landroid/view/WindowInsets;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Lnk3;->nvkl:Landroid/view/WindowInsets;
+
+    .line 16
     .line 17
-    move-result-object v0
+    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
-    iput-object v0, p0, Lpk3;->rqym:Lc12;
-
     .line 19
     .line 20
-    new-instance v0, Ly02;
+    move-result v1
 
     .line 21
-    .line 22
-    const/4 v1, 0x0
+    if-eqz v1, :cond_2
 
+    .line 22
     .line 23
-    invoke-direct {v0, v1}, Ly02;-><init>(F)V
+    iget-object v1, p0, Lnk3;->mpow:Ll71;
 
     .line 24
     .line 25
+    iget-object v3, p1, Lnk3;->mpow:Ll71;
+
     .line 26
-    iput-object v0, p0, Lpk3;->nvkl:Ly02;
-
     .line 27
-    .line 28
-    new-instance v0, La12;
+    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 28
     .line 29
     .line 30
-    const-wide/16 v1, 0x0
+    move-result v1
 
     .line 31
-    .line 32
-    invoke-direct {v0, v1, v2}, La12;-><init>(J)V
+    if-eqz v1, :cond_2
 
+    .line 32
     .line 33
+    iget p0, p0, Lnk3;->a:I
+
     .line 34
     .line 35
-    iput-object v0, p0, Lpk3;->tfhs:La12;
+    iget p1, p1, Lnk3;->a:I
 
     .line 36
     .line 37
-    new-instance v0, Ly02;
+    invoke-static {p0, p1}, Lnk3;->F(II)Z
 
     .line 38
     .line 39
-    const/high16 v1, 0x3f800000    # 1.0f
-
     .line 40
+    move-result p0
+
     .line 41
-    invoke-direct {v0, v1}, Ly02;-><init>(F)V
+    if-eqz p0, :cond_2
 
     .line 42
     .line 43
+    return v0
+
     .line 44
-    iput-object v0, p0, Lpk3;->bgdu:Ly02;
+    :cond_2
+    return v2
+.end method
 
-    .line 45
-    .line 46
-    const-string v0, " source"
+.method public hashCode()I
+    .locals 0
 
-    .line 47
-    .line 48
-    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    .line 1
+    iget-object p0, p0, Lnk3;->nvkl:Landroid/view/WindowInsets;
 
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->hashCode()I
 
-    .line 52
-    new-instance v1, Lc61;
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 53
-    .line 54
-    invoke-direct {v1, v0}, Lc61;-><init>(Ljava/lang/String;)V
+    .line 7
+    return p0
+.end method
 
-    .line 55
-    .line 56
-    .line 57
-    iput-object v1, p0, Lpk3;->cjea:Lc61;
+.method public xwzp()Lyk3;
+    .locals 1
 
-    .line 58
-    .line 59
-    const-string v0, " target"
+    .line 1
+    iget-object p0, p0, Lnk3;->nvkl:Landroid/view/WindowInsets;
 
-    .line 60
-    .line 61
-    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    .line 2
+    .line 3
+    invoke-static {p0}, Ll62;->mpow(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
 
-    .line 62
-    .line 63
-    .line 64
-    move-result-object p1
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 65
-    new-instance v0, Lc61;
+    .line 7
+    const/4 v0, 0x0
 
-    .line 66
-    .line 67
-    invoke-direct {v0, p1}, Lc61;-><init>(Ljava/lang/String;)V
+    .line 8
+    invoke-static {v0, p0}, Lyk3;->a(Landroid/view/View;Landroid/view/WindowInsets;)Lyk3;
 
-    .line 68
-    .line 69
-    .line 70
-    iput-object v0, p0, Lpk3;->mpow:Lc61;
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
 
-    .line 71
-    .line 72
-    const-wide/16 v0, -0x1
-
-    .line 73
-    .line 74
-    iput-wide v0, p0, Lpk3;->a:J
-
-    .line 75
-    .line 76
-    iput-wide v0, p0, Lpk3;->b:J
-
-    .line 77
-    .line 78
-    iput-wide v0, p0, Lpk3;->c:J
-
-    .line 79
-    .line 80
-    iput-wide v0, p0, Lpk3;->d:J
-
-    .line 81
-    .line 82
-    return-void
+    .line 12
+    return-object p0
 .end method

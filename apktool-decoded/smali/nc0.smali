@@ -1,117 +1,144 @@
-.class public final synthetic Lnc0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lex0;
+.class public final enum Lnc0;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic a:Ljava/lang/String;
+# static fields
+.field public static final enum a:Lnc0;
 
-.field public final synthetic cjea:Z
+.field public static final synthetic b:[Lnc0;
 
-.field public final synthetic mpow:Lxl2;
+.field public static final enum cjea:Lnc0;
+
+.field public static final enum mpow:Lnc0;
 
 
 # direct methods
-.method public synthetic constructor <init>(ZLxl2;Ljava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lnc0;
 
     .line 2
     .line 3
-    .line 4
-    iput-boolean p1, p0, Lnc0;->cjea:Z
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lnc0;->mpow:Lxl2;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lnc0;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lnc0;->cjea:Z
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lnc0;->mpow:Lxl2;
+    const-string v1, "Vertical"
 
     .line 4
     .line 5
-    iget-object p0, p0, Lnc0;->a:Ljava/lang/String;
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    if-eqz v0, :cond_0
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    iget-object v0, v1, Lxl2;->xwzp:Lam2;
+    sput-object v0, Lnc0;->cjea:Lnc0;
 
     .line 10
     .line 11
-    iget-object v1, v0, Lam2;->nvkl:Lm80;
+    new-instance v1, Lnc0;
 
     .line 12
     .line 13
-    monitor-enter v1
+    const-string v2, "Horizontal"
 
     .line 14
-    :try_start_0
-    iget-object v0, v0, Lam2;->tfhs:Ljava/util/LinkedHashMap;
-
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    invoke-interface {v0, p0}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    move-result-object p0
+    sput-object v1, Lnc0;->mpow:Lnc0;
 
     .line 20
-    check-cast p0, Lwl2;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 21
-    .line 22
-    monitor-exit v1
+    new-instance v2, Lnc0;
 
+    .line 22
     .line 23
-    goto :goto_0
+    const-string v3, "Both"
 
     .line 24
-    :catchall_0
-    move-exception p0
-
     .line 25
-    monitor-exit v1
+    const/4 v4, 0x2
 
     .line 26
-    throw p0
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
-    :cond_0
-    :goto_0
-    sget-object p0, Ltb3;->xwzp:Ltb3;
-
     .line 28
     .line 29
+    sput-object v2, Lnc0;->a:Lnc0;
+
+    .line 30
+    .line 31
+    filled-new-array {v0, v1, v2}, [Lnc0;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lnc0;->b:[Lnc0;
+
+    .line 36
+    .line 37
+    new-instance v0, Lxj0;
+
+    .line 38
+    .line 39
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lnc0;
+    .locals 1
+
+    .line 1
+    const-class v0, Lnc0;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lnc0;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Lnc0;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lnc0;->b:[Lnc0;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lnc0;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

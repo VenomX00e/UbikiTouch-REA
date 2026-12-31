@@ -1,219 +1,295 @@
 .class public final Lhc1;
-.super Lep1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lep1;"
-    }
-.end annotation
+.super Lbk1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final rqym:Z
-
-.field public final xwzp:F
+.field public final synthetic y:Lic1;
 
 
 # direct methods
-.method public constructor <init>(FZ)V
+.method public constructor <init>(Lic1;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lhc1;->y:Lic1;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lhc1;->xwzp:F
+    invoke-direct {p0, p1}, Lbk1;-><init>(Lhw1;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-boolean p2, p0, Lhc1;->rqym:Z
-
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(Lyo1;)V
-    .locals 1
-
-    .line 1
-    check-cast p1, Lic1;
-
-    .line 2
-    .line 3
-    iget v0, p0, Lhc1;->xwzp:F
-
-    .line 4
-    .line 5
-    iput v0, p1, Lic1;->m:F
-
-    .line 6
-    .line 7
-    iget-boolean p0, p0, Lhc1;->rqym:Z
-
-    .line 8
-    .line 9
-    iput-boolean p0, p1, Lic1;->n:Z
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lhc1;
-
-    .line 6
-    .line 7
-    if-eqz v1, :cond_1
-
-    .line 8
-    .line 9
-    check-cast p1, Lhc1;
-
-    .line 10
-    .line 11
-    goto :goto_0
-
-    .line 12
-    :cond_1
-    const/4 p1, 0x0
-
-    .line 13
-    :goto_0
-    const/4 v1, 0x0
-
-    .line 14
-    if-nez p1, :cond_2
-
-    .line 15
-    .line 16
-    return v1
-
-    .line 17
-    :cond_2
-    iget v2, p0, Lhc1;->xwzp:F
-
-    .line 18
-    .line 19
-    iget v3, p1, Lhc1;->xwzp:F
-
-    .line 20
-    .line 21
-    cmpg-float v2, v2, v3
-
-    .line 22
-    .line 23
-    if-nez v2, :cond_3
-
-    .line 24
-    .line 25
-    iget-boolean p0, p0, Lhc1;->rqym:Z
-
-    .line 26
-    .line 27
-    iget-boolean p1, p1, Lhc1;->rqym:Z
-
-    .line 28
-    .line 29
-    if-ne p0, p1, :cond_3
-
-    .line 30
-    .line 31
-    return v0
-
-    .line 32
-    :cond_3
-    return v1
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lhc1;->xwzp:F
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-boolean p0, p0, Lhc1;->rqym:Z
-
-    .line 10
-    .line 11
-    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final tfhs()Lyo1;
+.method public final D(I)I
     .locals 2
 
     .line 1
-    new-instance v0, Lic1;
+    iget-object v0, p0, Lhc1;->y:Lic1;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lyo1;-><init>()V
+    iget-object v1, v0, Lic1;->Y:Lgc1;
 
     .line 4
     .line 5
+    iget-object v0, v0, Lhw1;->t:Lhw1;
+
     .line 6
-    iget v1, p0, Lhc1;->xwzp:F
-
     .line 7
-    .line 8
-    iput v1, v0, Lic1;->m:F
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 8
     .line 9
     .line 10
-    iget-boolean p0, p0, Lhc1;->rqym:Z
+    invoke-virtual {v0}, Lhw1;->C0()Lbk1;
 
     .line 11
     .line 12
-    iput-boolean p0, v0, Lic1;->n:Z
-
     .line 13
+    move-result-object v0
+
     .line 14
-    return-object v0
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-interface {v1, p0, v0, p1}, Lgc1;->D(Lzj1;Lvm1;I)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    return p0
+.end method
+
+.method public final J(I)I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lhc1;->y:Lic1;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lic1;->Y:Lgc1;
+
+    .line 4
+    .line 5
+    iget-object v0, v0, Lhw1;->t:Lhw1;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lhw1;->C0()Lbk1;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-interface {v1, p0, v0, p1}, Lgc1;->bgdu(Lzj1;Lvm1;I)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    return p0
+.end method
+
+.method public final L(I)I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lhc1;->y:Lic1;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lic1;->Y:Lgc1;
+
+    .line 4
+    .line 5
+    iget-object v0, v0, Lhw1;->t:Lhw1;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lhw1;->C0()Lbk1;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-interface {v1, p0, v0, p1}, Lgc1;->n(Lzj1;Lvm1;I)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    return p0
+.end method
+
+.method public final W(Lr31;)I
+    .locals 1
+
+    .line 1
+    invoke-static {p0, p1}, Ltk1;->cjea(Lzj1;Lr31;)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iget-object p0, p0, Lbk1;->x:Lds1;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, v0, p1}, Lds1;->mpow(ILjava/lang/Object;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return v0
+.end method
+
+.method public final bgdu(J)Lz42;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lz42;->T(J)V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ls30;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, p1, p2}, Ls30;-><init>(J)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, Lhc1;->y:Lic1;
+
+    .line 10
+    .line 11
+    iget-object v1, v0, Lic1;->Y:Lgc1;
+
+    .line 12
+    .line 13
+    iget-object v0, v0, Lhw1;->t:Lhw1;
+
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Lhw1;->C0()Lbk1;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-interface {v1, p0, v0, p1, p2}, Lgc1;->W(Lcn1;Lvm1;J)Lbn1;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    invoke-static {p0, p1}, Lbk1;->t0(Lbk1;Lbn1;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-object p0
+.end method
+
+.method public final cjea(I)I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lhc1;->y:Lic1;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lic1;->Y:Lgc1;
+
+    .line 4
+    .line 5
+    iget-object v0, v0, Lhw1;->t:Lhw1;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lhw1;->C0()Lbk1;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-interface {v1, p0, v0, p1}, Lgc1;->d(Lzj1;Lvm1;I)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    return p0
 .end method

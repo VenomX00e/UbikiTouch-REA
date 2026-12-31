@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;
-.super Lkp;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lop;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -20,9 +20,9 @@
 
 .field public e:Landroid/content/IntentFilter;
 
-.field public f:Lq6;
+.field public f:Ls6;
 
-.field public g:Lw4;
+.field public g:Ly4;
 
 .field public h:Landroidx/appcompat/widget/Toolbar;
 
@@ -30,9 +30,9 @@
 
 .field public j:I
 
-.field public k:Landroid/graphics/drawable/BitmapDrawable;
+.field public k:Landroid/graphics/drawable/Drawable;
 
-.field public final l:Lh2;
+.field public final l:Li2;
 
 .field public m:Ljava/util/List;
 
@@ -40,9 +40,9 @@
 
 .field public n:I
 
-.field public final o:Lb9;
+.field public final o:Ld9;
 
-.field public final p:Lb9;
+.field public final p:Ld9;
 
 
 # direct methods
@@ -50,7 +50,7 @@
     .locals 3
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
@@ -94,19 +94,19 @@
 
     .line 22
     .line 23
-    new-instance v0, Lh2;
+    new-instance v0, Li2;
 
     .line 24
     .line 25
     const/4 v2, 0x2
 
     .line 26
-    invoke-direct {v0, v2, p0}, Lh2;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v2, p0}, Li2;-><init>(ILjava/lang/Object;)V
 
     .line 27
     .line 28
     .line 29
-    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->l:Lh2;
+    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->l:Li2;
 
     .line 30
     .line 31
@@ -127,29 +127,29 @@
 
     .line 39
     .line 40
-    new-instance v0, Lb9;
+    new-instance v0, Ld9;
 
     .line 41
     .line 42
-    invoke-direct {v0, p0}, Lb9;-><init>(Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;)V
+    invoke-direct {v0, p0}, Ld9;-><init>(Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;)V
 
     .line 43
     .line 44
     .line 45
-    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->o:Lb9;
+    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->o:Ld9;
 
     .line 46
     .line 47
-    new-instance v0, Lb9;
+    new-instance v0, Ld9;
 
     .line 48
     .line 49
-    invoke-direct {v0, p0}, Lb9;-><init>(Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;)V
+    invoke-direct {v0, p0}, Ld9;-><init>(Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;)V
 
     .line 50
     .line 51
     .line 52
-    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->p:Lb9;
+    iput-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->p:Ld9;
 
     .line 53
     .line 54
@@ -160,7 +160,7 @@
     .locals 8
 
     .line 1
-    invoke-static {p0}, Lqk;->tfhs(Leu/toneiv/ubktouch/action/model/Action;)V
+    invoke-static {p0}, Ltk;->tfhs(Leu/toneiv/ubktouch/action/model/Action;)V
 
     .line 2
     .line 3
@@ -291,7 +291,7 @@
     move-result-object v2
 
     .line 67
-    invoke-static {v4, v2}, Lvj1;->b(Ljava/util/ArrayList;Ljava/lang/String;)V
+    invoke-static {v4, v2}, Ltk1;->b(Ljava/util/ArrayList;Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -321,7 +321,7 @@
     .line 79
     .line 80
     .line 81
-    invoke-static {p0, v0}, Lz70;->m(Ljava/util/ArrayList;Ljava/util/HashSet;)V
+    invoke-static {p0, v0}, Lg80;->m(Ljava/util/ArrayList;Ljava/util/HashSet;)V
 
     .line 82
     .line 83
@@ -590,7 +590,7 @@
 
     .line 14
     .line 15
-    invoke-static {p0, p1}, Lvj1;->q(Leu/toneiv/ubktouch/action/model/Action;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/Action;
+    invoke-static {p0, p1}, Ltk1;->q(Leu/toneiv/ubktouch/action/model/Action;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/Action;
 
     .line 16
     .line 17
@@ -659,7 +659,7 @@
     .line 46
     .line 47
     .line 48
-    invoke-static {v4, p1}, Lvj1;->q(Leu/toneiv/ubktouch/action/model/Action;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/Action;
+    invoke-static {v4, p1}, Ltk1;->q(Leu/toneiv/ubktouch/action/model/Action;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/Action;
 
     .line 49
     .line 50
@@ -1076,7 +1076,7 @@
 
 
 # virtual methods
-.method public final b(Lf9;Z)V
+.method public final b(Lh9;Z)V
     .locals 8
 
     .line 1
@@ -1110,7 +1110,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-static {v0, v1}, Lz70;->f(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
+    invoke-static {v0, v1}, Lg80;->f(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
 
     .line 18
     .line 19
@@ -1119,12 +1119,12 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v1}, Lw4;->rqym(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
+    invoke-static {v0, v1}, Ly4;->rqym(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
 
     .line 23
     .line 24
     .line 25
-    invoke-interface {p1, v1}, Lf9;->rqym(Leu/toneiv/ubktouch/action/model/Action;)Z
+    invoke-interface {p1, v1}, Lh9;->rqym(Leu/toneiv/ubktouch/action/model/Action;)Z
 
     .line 26
     .line 27
@@ -1474,7 +1474,7 @@
     .line 194
     .line 195
     .line 196
-    invoke-virtual {p0}, Lph;->invalidateOptionsMenu()V
+    invoke-virtual {p0}, Lrh;->invalidateOptionsMenu()V
 
     .line 197
     .line 198
@@ -1488,7 +1488,7 @@
     .line 201
     :cond_7
     :goto_3
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 202
     .line 203
@@ -1504,7 +1504,7 @@
 
     .line 208
     :cond_8
-    invoke-virtual {p1, p0, v0}, Lw4;->bgdu(Leu/toneiv/ubktouch/action/model/Action;Ljava/util/HashMap;)V
+    invoke-virtual {p1, p0, v0}, Ly4;->bgdu(Leu/toneiv/ubktouch/action/model/Action;Ljava/util/HashMap;)V
 
     .line 209
     .line 210
@@ -1557,7 +1557,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-static {v0, v1}, Lz70;->f(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
+    invoke-static {v0, v1}, Lg80;->f(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
 
     .line 23
     .line 24
@@ -1566,7 +1566,7 @@
 
     .line 26
     .line 27
-    invoke-static {v0, v1}, Lw4;->rqym(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
+    invoke-static {v0, v1}, Ly4;->rqym(Leu/toneiv/ubktouch/action/model/Action;Leu/toneiv/ubktouch/action/model/Action;)V
 
     .line 28
     .line 29
@@ -1744,7 +1744,7 @@
     .line 115
     .line 116
     .line 117
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 118
     .line 119
@@ -1762,7 +1762,7 @@
     .line 125
     .line 126
     .line 127
-    iget-object v1, v0, Lw4;->xwzp:Lu4;
+    iget-object v1, v0, Ly4;->xwzp:Lw4;
 
     .line 128
     .line 129
@@ -1772,7 +1772,7 @@
     const/4 v3, 0x4
 
     .line 131
-    invoke-static {p0, v1, v2, v3}, Ly90;->bgdu(Leu/toneiv/ubktouch/action/model/Action;Lu4;Ljava/util/Map;I)Lj83;
+    invoke-static {p0, v1, v2, v3}, Lfa0;->bgdu(Leu/toneiv/ubktouch/action/model/Action;Lw4;Ljava/util/Map;I)Lo93;
 
     .line 132
     .line 133
@@ -1780,7 +1780,7 @@
     move-result-object p0
 
     .line 135
-    invoke-virtual {v0, p0}, Lw4;->cjea(Lj83;)V
+    invoke-virtual {v0, p0}, Ly4;->cjea(Lo93;)V
 
     .line 136
     .line 137
@@ -1796,7 +1796,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lr62;->q(Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-static {v0}, Lo72;->q(Ljava/lang/String;)Ljava/util/ArrayList;
 
     .line 4
     .line 5
@@ -1957,7 +1957,7 @@
     .line 81
     .line 82
     .line 83
-    iget-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 84
     .line 85
@@ -1975,12 +1975,12 @@
     .line 91
     .line 92
     .line 93
-    invoke-virtual {v1, v2, v0}, Lw4;->bgdu(Leu/toneiv/ubktouch/action/model/Action;Ljava/util/HashMap;)V
+    invoke-virtual {v1, v2, v0}, Ly4;->bgdu(Leu/toneiv/ubktouch/action/model/Action;Ljava/util/HashMap;)V
 
     .line 94
     .line 95
     .line 96
-    invoke-virtual {p0}, Lph;->invalidateOptionsMenu()V
+    invoke-virtual {p0}, Lrh;->invalidateOptionsMenu()V
 
     .line 97
     .line 98
@@ -2135,7 +2135,7 @@
 
     .line 69
     .line 70
-    invoke-static {v0, v1, p1, v2}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v0, v1, p1, v2}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 71
     .line 72
@@ -2165,7 +2165,7 @@
     move-result-object p1
 
     .line 86
-    invoke-static {p0, p1}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    invoke-static {p0, p1}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
 
     .line 87
     .line 88
@@ -2174,162 +2174,177 @@
 .end method
 
 .method public final k(Leu/toneiv/ubktouch/action/model/Action;Ljava/lang/String;)V
-    .locals 4
+    .locals 6
 
     .line 1
-    new-instance v0, Lx3;
+    new-instance v0, Lz3;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0, p2, p1}, Lx3;-><init>(Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;Ljava/lang/String;Leu/toneiv/ubktouch/action/model/Action;)V
+    const/4 v4, 0x4
 
     .line 4
+    const/4 v5, 0x0
+
     .line 5
+    move-object v1, p0
+
     .line 6
-    :goto_0
-    instance-of p2, p0, Landroid/content/ContextWrapper;
+    move-object v3, p1
 
     .line 7
+    move-object v2, p2
+
     .line 8
-    if-eqz p2, :cond_1
+    invoke-direct/range {v0 .. v5}, Lz3;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;IZ)V
 
     .line 9
     .line 10
-    instance-of p2, p0, Landroidx/fragment/app/j;
-
     .line 11
+    :goto_0
+    instance-of p1, p0, Landroid/content/ContextWrapper;
+
     .line 12
-    if-eqz p2, :cond_0
-
     .line 13
+    if-eqz p1, :cond_1
+
     .line 14
-    check-cast p0, Landroidx/fragment/app/j;
-
     .line 15
-    .line 16
-    goto :goto_1
+    instance-of p1, p0, Landroidx/fragment/app/j;
 
+    .line 16
     .line 17
-    :cond_0
-    check-cast p0, Landroid/content/ContextWrapper;
+    if-eqz p1, :cond_0
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Landroid/content/ContextWrapper;->getBaseContext()Landroid/content/Context;
+    check-cast p0, Landroidx/fragment/app/j;
 
     .line 20
     .line 21
+    goto :goto_1
+
     .line 22
-    move-result-object p0
+    :cond_0
+    check-cast p0, Landroid/content/ContextWrapper;
 
     .line 23
+    .line 24
+    invoke-virtual {p0}, Landroid/content/ContextWrapper;->getBaseContext()Landroid/content/Context;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p0
+
+    .line 28
     goto :goto_0
 
-    .line 24
+    .line 29
     :cond_1
     const/4 p0, 0x0
 
-    .line 25
+    .line 30
     :goto_1
     if-eqz p0, :cond_4
 
-    .line 26
-    .line 27
+    .line 31
+    .line 32
     invoke-virtual {p0}, Landroidx/fragment/app/j;->getSupportFragmentManager()Landroidx/fragment/app/m;
 
-    .line 28
-    .line 29
-    .line 30
-    move-result-object p0
-
-    .line 31
-    invoke-virtual {p0}, Landroidx/fragment/app/m;->D()Z
-
-    .line 32
     .line 33
     .line 34
-    move-result p2
-
     .line 35
-    if-eqz p2, :cond_2
+    move-result-object p0
 
     .line 36
+    invoke-virtual {p0}, Landroidx/fragment/app/m;->D()Z
+
     .line 37
-    return-void
-
     .line 38
-    :cond_2
-    const-string p2, "ActionEditDialog"
-
     .line 39
+    move-result p1
+
     .line 40
-    invoke-virtual {p0, p2}, Landroidx/fragment/app/m;->u(Ljava/lang/String;)Landroidx/fragment/app/e;
+    if-eqz p1, :cond_2
 
     .line 41
     .line 42
+    return-void
+
     .line 43
-    move-result-object v1
+    :cond_2
+    const-string p1, "ActionEditDialog"
 
     .line 44
-    instance-of v2, v1, Landroidx/fragment/app/mpow;
-
     .line 45
-    .line 46
-    if-eqz v2, :cond_3
+    invoke-virtual {p0, p1}, Landroidx/fragment/app/m;->u(Ljava/lang/String;)Landroidx/fragment/app/e;
 
+    .line 46
     .line 47
     .line 48
-    check-cast v1, Landroidx/fragment/app/mpow;
+    move-result-object p2
 
     .line 49
-    .line 50
-    const/4 v2, 0x1
+    instance-of v1, p2, Landroidx/fragment/app/mpow;
 
+    .line 50
     .line 51
-    const/4 v3, 0x0
+    if-eqz v1, :cond_3
 
     .line 52
-    invoke-virtual {v1, v2, v3}, Landroidx/fragment/app/mpow;->cjea(ZZ)V
-
     .line 53
+    check-cast p2, Landroidx/fragment/app/mpow;
+
     .line 54
     .line 55
-    :cond_3
-    new-instance v1, Lm3;
+    const/4 v1, 0x1
 
     .line 56
+    const/4 v2, 0x0
+
     .line 57
-    invoke-direct {v1}, Lm3;-><init>()V
+    invoke-virtual {p2, v1, v2}, Landroidx/fragment/app/mpow;->cjea(ZZ)V
 
     .line 58
     .line 59
     .line 60
-    iput-object p1, v1, Lm3;->o:Leu/toneiv/ubktouch/action/model/Action;
+    :cond_3
+    new-instance p2, Lo3;
 
     .line 61
     .line 62
-    iput-object v0, v1, Lm3;->p:Lx3;
+    invoke-direct {p2}, Lo3;-><init>()V
 
     .line 63
     .line 64
-    invoke-virtual {v1, p0, p2}, Landroidx/fragment/app/mpow;->c(Landroidx/fragment/app/m;Ljava/lang/String;)V
-
     .line 65
+    iput-object v3, p2, Lo3;->o:Leu/toneiv/ubktouch/action/model/Action;
+
     .line 66
     .line 67
-    return-void
+    iput-object v0, p2, Lo3;->p:Lz3;
 
     .line 68
+    .line 69
+    invoke-virtual {p2, p0, p1}, Landroidx/fragment/app/mpow;->c(Landroidx/fragment/app/m;Ljava/lang/String;)V
+
+    .line 70
+    .line 71
+    .line 72
+    return-void
+
+    .line 73
     :cond_4
     const-string p0, "ActionEditDialog requires a FragmentActivity context"
 
-    .line 69
-    .line 70
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    .line 74
+    .line 75
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
-    .line 71
-    .line 72
-    .line 73
+    .line 76
+    .line 77
+    .line 78
     return-void
 .end method
 
@@ -2337,7 +2352,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 2
     .line 3
@@ -2393,11 +2408,11 @@
 
     .line 27
     .line 28
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 29
     .line 30
-    invoke-virtual {p0}, Lw4;->nvkl()Ljava/util/Map;
+    invoke-virtual {p0}, Ly4;->nvkl()Ljava/util/Map;
 
     .line 31
     .line 32
@@ -2419,25 +2434,25 @@
     .locals 7
 
     .line 1
-    sget v0, Llc2;->AppTheme:I
+    sget v0, Lhd2;->AppTheme:I
 
     .line 2
     .line 3
-    invoke-virtual {p0, v0}, Lph;->setTheme(I)V
+    invoke-virtual {p0, v0}, Lrh;->setTheme(I)V
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, Lkp;->onCreate(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lop;->onCreate(Landroid/os/Bundle;)V
 
     .line 7
     .line 8
     .line 9
-    sget p1, Lmb2;->activity_settings_manage_custom_actions:I
+    sget p1, Lic2;->activity_settings_manage_custom_actions:I
 
     .line 10
     .line 11
-    invoke-static {p0, p1}, Ls70;->nvkl(Landroid/app/Activity;I)Lef3;
+    invoke-static {p0, p1}, Lz70;->nvkl(Landroid/app/Activity;I)Lhg3;
 
     .line 12
     .line 13
@@ -2445,11 +2460,11 @@
     move-result-object p1
 
     .line 15
-    check-cast p1, Lg9;
+    check-cast p1, Li9;
 
     .line 16
     .line 17
-    iget-object v0, p1, Lg9;->g:Landroid/view/View;
+    iget-object v0, p1, Li9;->g:Landroid/view/View;
 
     .line 18
     .line 19
@@ -2457,11 +2472,11 @@
 
     .line 20
     .line 21
-    iget-object v0, p1, Lg9;->e:Lh63;
+    iget-object v0, p1, Li9;->e:Lm73;
 
     .line 22
     .line 23
-    iget-object v1, v0, Lh63;->e:Landroidx/appcompat/widget/Toolbar;
+    iget-object v1, v0, Lm73;->e:Landroidx/appcompat/widget/Toolbar;
 
     .line 24
     .line 25
@@ -2469,7 +2484,7 @@
 
     .line 26
     .line 27
-    sget v2, Lob2;->custom_actions_menu_action_tree:I
+    sget v2, Lkc2;->custom_actions_menu_action_tree:I
 
     .line 28
     .line 29
@@ -2482,7 +2497,7 @@
 
     .line 33
     .line 34
-    invoke-static {v1}, Lqk;->d(I)I
+    invoke-static {v1}, Ltk;->c(I)I
 
     .line 35
     .line 36
@@ -2498,12 +2513,12 @@
 
     .line 41
     .line 42
-    invoke-virtual {p0, v1}, Lph;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-virtual {p0, v1}, Lrh;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 43
     .line 44
     .line 45
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 46
     .line 47
@@ -2515,7 +2530,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 52
     .line 53
@@ -2526,12 +2541,12 @@
     const/4 v2, 0x1
 
     .line 56
-    invoke-virtual {v1, v2}, Lw2;->g(Z)V
+    invoke-virtual {v1, v2}, Ly2;->g(Z)V
 
     .line 57
     .line 58
     .line 59
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 60
     .line 61
@@ -2539,17 +2554,17 @@
     move-result-object v1
 
     .line 63
-    invoke-virtual {v1}, Lw2;->h()V
+    invoke-virtual {v1}, Ly2;->h()V
 
     .line 64
     .line 65
     .line 66
     :cond_0
-    iget-object v0, v0, Lef3;->nvkl:Landroid/view/View;
+    iget-object v0, v0, Lhg3;->nvkl:Landroid/view/View;
 
     .line 67
     .line 68
-    invoke-static {v0}, Lqk;->T(Landroid/view/View;)V
+    invoke-static {v0}, Ltk;->U(Landroid/view/View;)V
 
     .line 69
     .line 70
@@ -2558,7 +2573,7 @@
 
     .line 72
     .line 73
-    invoke-direct {v2, p0}, Landroidx/compose/ui/platform/ComposeView;-><init>(Lkp;)V
+    invoke-direct {v2, p0}, Landroidx/compose/ui/platform/ComposeView;-><init>(Lop;)V
 
     .line 74
     .line 75
@@ -2630,7 +2645,7 @@
     .line 109
     .line 110
     .line 111
-    invoke-static {p0}, Lw4;->mpow(Landroid/content/Context;)Lt4;
+    invoke-static {p0}, Ly4;->mpow(Landroid/content/Context;)Lv4;
 
     .line 112
     .line 113
@@ -2638,11 +2653,11 @@
     move-result-object v4
 
     .line 115
-    new-instance v1, Lw4;
+    new-instance v1, Ly4;
 
     .line 116
     .line 117
-    iget-object v3, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->o:Lb9;
+    iget-object v3, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->o:Ld9;
 
     .line 118
     .line 119
@@ -2651,7 +2666,7 @@
     .line 120
     .line 121
     .line 122
-    iget-object v5, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->p:Lb9;
+    iget-object v5, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->p:Ld9;
 
     .line 123
     .line 124
@@ -2663,25 +2678,25 @@
     const/4 v6, 0x0
 
     .line 128
-    invoke-direct/range {v1 .. v6}, Lw4;-><init>(Landroidx/compose/ui/platform/ComposeView;Lu4;Lt4;Lv4;Z)V
+    invoke-direct/range {v1 .. v6}, Ly4;-><init>(Landroidx/compose/ui/platform/ComposeView;Lw4;Lv4;Lx4;Z)V
 
     .line 129
     .line 130
     .line 131
-    iput-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iput-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 132
     .line 133
-    invoke-static {v2}, Lqk;->V(Landroid/view/View;)V
+    invoke-static {v2}, Ltk;->W(Landroid/view/View;)V
 
     .line 134
     .line 135
     .line 136
-    iget-object p1, p1, Lg9;->f:Landroid/view/View;
+    iget-object p1, p1, Li9;->f:Landroid/view/View;
 
     .line 137
     .line 138
-    invoke-static {p1}, Lqk;->U(Landroid/view/View;)V
+    invoke-static {p1}, Ltk;->V(Landroid/view/View;)V
 
     .line 139
     .line 140
@@ -2749,189 +2764,266 @@
 
     .line 171
     .line 172
-    const-string v0, "icons"
+    const-string v0, "*"
 
     .line 173
     .line 174
-    invoke-static {p0, v0}, Lqk;->p(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 175
     .line 176
     .line 177
-    move-result-object v0
+    move-result v0
 
     .line 178
-    new-instance v1, Ljava/io/File;
+    const/4 v1, 0x0
 
     .line 179
-    .line 180
-    invoke-virtual {v0}, Ljava/io/File;->getPath()Ljava/lang/String;
+    if-eqz v0, :cond_2
 
+    .line 180
     .line 181
+    sget-object p1, Lqf2;->cjea:[I
+
     .line 182
     .line 183
-    move-result-object v0
+    iget v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b:I
 
     .line 184
-    invoke-direct {v1, v0, p1}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 185
+    aget p1, p1, v0
+
     .line 186
     .line 187
-    invoke-virtual {v1}, Ljava/io/File;->exists()Z
+    invoke-static {p0, p1}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 188
     .line 189
     .line 190
-    move-result p1
+    move-result-object p1
 
     .line 191
-    if-eqz p1, :cond_1
+    if-nez p1, :cond_1
 
     .line 192
     .line 193
-    invoke-virtual {v1}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    .line 194
-    .line 195
-    .line 196
-    move-result-object p1
-
-    .line 197
-    iget v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->j:I
-
-    .line 198
-    .line 199
-    invoke-static {p0, p1, v0, v0}, Ld01;->cjea(Landroid/content/Context;Ljava/lang/String;II)Landroid/graphics/drawable/Drawable;
-
-    .line 200
-    .line 201
-    .line 202
-    move-result-object p1
-
-    .line 203
-    iget v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->j:I
-
-    .line 204
-    .line 205
-    invoke-static {p1, p0, v0, v0}, Ld01;->m(Landroid/graphics/drawable/Drawable;Landroid/content/Context;II)Landroid/graphics/drawable/BitmapDrawable;
-
-    .line 206
-    .line 207
-    .line 208
-    move-result-object p1
-
-    .line 209
     goto :goto_0
 
-    .line 210
+    .line 194
     :cond_1
-    const/4 p1, 0x0
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+
+    .line 195
+    .line 196
+    .line 197
+    move-result-object v1
+
+    .line 198
+    sget p1, Lia2;->icons_tint:I
+
+    .line 199
+    .line 200
+    invoke-virtual {p0, p1}, Landroid/content/Context;->getColor(I)I
+
+    .line 201
+    .line 202
+    .line 203
+    move-result p1
+
+    .line 204
+    invoke-virtual {v1, p1}, Landroid/graphics/drawable/Drawable;->setTint(I)V
+
+    .line 205
+    .line 206
+    .line 207
+    goto :goto_0
+
+    .line 208
+    :cond_2
+    const-string v0, "icons"
+
+    .line 209
+    .line 210
+    invoke-static {p0, v0}, Ltk;->o(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
 
     .line 211
-    :goto_0
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->k:Landroid/graphics/drawable/BitmapDrawable;
-
     .line 212
     .line 213
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->h:Landroidx/appcompat/widget/Toolbar;
+    move-result-object v0
 
     .line 214
+    new-instance v2, Ljava/io/File;
+
     .line 215
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->a:Ljava/lang/String;
-
     .line 216
-    .line 217
-    invoke-virtual {p1, v0}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
+    invoke-virtual {v0}, Ljava/io/File;->getPath()Ljava/lang/String;
 
+    .line 217
     .line 218
     .line 219
+    move-result-object v0
+
     .line 220
-    new-instance p1, Ljava/util/ArrayList;
+    invoke-direct {v2, v0, p1}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 221
     .line 222
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
     .line 223
+    invoke-virtual {v2}, Ljava/io/File;->exists()Z
+
     .line 224
     .line 225
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->m:Ljava/util/List;
-
     .line 226
+    move-result p1
+
     .line 227
-    new-instance p1, Landroid/content/IntentFilter;
+    if-eqz p1, :cond_3
 
     .line 228
     .line 229
-    invoke-direct {p1}, Landroid/content/IntentFilter;-><init>()V
+    invoke-virtual {v2}, Ljava/io/File;->getPath()Ljava/lang/String;
 
     .line 230
     .line 231
     .line 232
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->e:Landroid/content/IntentFilter;
+    move-result-object p1
 
     .line 233
+    iget v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->j:I
+
     .line 234
-    const-string v0, "CUSTOM_ACTION_COORD_EDITED"
-
     .line 235
-    .line 236
-    invoke-virtual {p1, v0}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
+    invoke-static {p0, p1, v0, v0}, Lc11;->cjea(Landroid/content/Context;Ljava/lang/String;II)Landroid/graphics/drawable/Drawable;
 
+    .line 236
     .line 237
     .line 238
+    move-result-object p1
+
     .line 239
-    sget p1, Lta2;->bottom_sheet:I
+    iget v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->j:I
 
     .line 240
     .line 241
-    invoke-virtual {p0, p1}, Lph;->findViewById(I)Landroid/view/View;
+    invoke-static {p1, p0, v0, v0}, Lc11;->m(Landroid/graphics/drawable/Drawable;Landroid/content/Context;II)Landroid/graphics/drawable/BitmapDrawable;
 
     .line 242
     .line 243
     .line 244
-    move-result-object p1
+    move-result-object v1
 
     .line 245
-    invoke-static {p0, p1}, Ld01;->j(Lkp;Landroid/view/View;)V
+    goto :goto_0
 
     .line 246
+    :cond_3
+    sget-object p1, Lq82;->xwzp:Landroid/os/Handler;
+
     .line 247
     .line 248
-    new-instance p1, Lq6;
+    :goto_0
+    iput-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->k:Landroid/graphics/drawable/Drawable;
 
     .line 249
     .line 250
-    const/4 v0, 0x4
+    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->h:Landroidx/appcompat/widget/Toolbar;
 
     .line 251
-    invoke-direct {p1, p0, v0}, Lq6;-><init>(Lph;I)V
-
     .line 252
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->a:Ljava/lang/String;
+
     .line 253
     .line 254
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->f:Lq6;
+    invoke-virtual {p1, v0}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
 
     .line 255
     .line 256
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
-
     .line 257
+    new-instance p1, Ljava/util/ArrayList;
+
     .line 258
     .line 259
-    move-result-object p1
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
     .line 260
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->f:Lq6;
-
     .line 261
     .line 262
-    invoke-virtual {p1, p0, v0}, Lkx1;->xwzp(Lbf1;Lcx1;)V
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->m:Ljava/util/List;
 
     .line 263
     .line 264
+    new-instance p1, Landroid/content/IntentFilter;
+
     .line 265
+    .line 266
+    invoke-direct {p1}, Landroid/content/IntentFilter;-><init>()V
+
+    .line 267
+    .line 268
+    .line 269
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->e:Landroid/content/IntentFilter;
+
+    .line 270
+    .line 271
+    const-string v0, "CUSTOM_ACTION_COORD_EDITED"
+
+    .line 272
+    .line 273
+    invoke-virtual {p1, v0}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
+
+    .line 274
+    .line 275
+    .line 276
+    sget p1, Lpb2;->bottom_sheet:I
+
+    .line 277
+    .line 278
+    invoke-virtual {p0, p1}, Lrh;->findViewById(I)Landroid/view/View;
+
+    .line 279
+    .line 280
+    .line 281
+    move-result-object p1
+
+    .line 282
+    invoke-static {p0, p1}, Lc11;->j(Lop;Landroid/view/View;)V
+
+    .line 283
+    .line 284
+    .line 285
+    new-instance p1, Ls6;
+
+    .line 286
+    .line 287
+    const/4 v0, 0x4
+
+    .line 288
+    invoke-direct {p1, p0, v0}, Ls6;-><init>(Lrh;I)V
+
+    .line 289
+    .line 290
+    .line 291
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->f:Ls6;
+
+    .line 292
+    .line 293
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
+
+    .line 294
+    .line 295
+    .line 296
+    move-result-object p1
+
+    .line 297
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->f:Ls6;
+
+    .line 298
+    .line 299
+    invoke-virtual {p1, p0, v0}, Lhy1;->xwzp(Lzf1;Lzx1;)V
+
+    .line 300
+    .line 301
+    .line 302
     return-void
 .end method
 
@@ -2939,7 +3031,7 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Lph;->getMenuInflater()Landroid/view/MenuInflater;
+    invoke-virtual {p0}, Lrh;->getMenuInflater()Landroid/view/MenuInflater;
 
     .line 2
     .line 3
@@ -2947,7 +3039,7 @@
     move-result-object p0
 
     .line 5
-    sget v0, Lob2;->custom_actions_menu_action_tree:I
+    sget v0, Lkc2;->custom_actions_menu_action_tree:I
 
     .line 6
     .line 7
@@ -2966,7 +3058,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->l:Lh2;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->l:Li2;
 
     .line 2
     .line 3
@@ -2975,7 +3067,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0}, Lph;->onDestroy()V
+    invoke-super {p0}, Lrh;->onDestroy()V
 
     .line 7
     .line 8
@@ -2987,7 +3079,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, La10;->onNewIntent(Landroid/content/Intent;)V
+    invoke-super {p0, p1}, Ld10;->onNewIntent(Landroid/content/Intent;)V
 
     .line 2
     .line 3
@@ -3034,11 +3126,11 @@
     move-result p1
 
     .line 15
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Lw4;->tfhs()Ljava/util/Set;
+    invoke-virtual {v0}, Ly4;->tfhs()Ljava/util/Set;
 
     .line 18
     .line 19
@@ -3074,11 +3166,11 @@
 
     .line 34
     :cond_0
-    iget-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 35
     .line 36
-    invoke-virtual {v1}, Lw4;->xwzp()V
+    invoke-virtual {v1}, Ly4;->xwzp()V
 
     .line 37
     .line 38
@@ -3124,16 +3216,16 @@
 
     .line 57
     :cond_1
-    new-instance p1, Lz8;
+    new-instance p1, Lb9;
 
     .line 58
     .line 59
-    invoke-direct {p1, v1, v3}, Lz8;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p1, v1, v3}, Lb9;-><init>(Ljava/lang/String;I)V
 
     .line 60
     .line 61
     .line 62
-    invoke-virtual {p0, p1, v2}, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b(Lf9;Z)V
+    invoke-virtual {p0, p1, v2}, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b(Lh9;Z)V
 
     .line 63
     .line 64
@@ -3142,16 +3234,16 @@
 
     .line 66
     :cond_2
-    new-instance p1, Lz8;
+    new-instance p1, Lb9;
 
     .line 67
     .line 68
-    invoke-direct {p1, v1, v2}, Lz8;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p1, v1, v2}, Lb9;-><init>(Ljava/lang/String;I)V
 
     .line 69
     .line 70
     .line 71
-    invoke-virtual {p0, p1, v2}, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b(Lf9;Z)V
+    invoke-virtual {p0, p1, v2}, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b(Lh9;Z)V
 
     .line 72
     .line 73
@@ -3160,16 +3252,16 @@
 
     .line 75
     :cond_3
-    new-instance p1, La9;
+    new-instance p1, Lc9;
 
     .line 76
     .line 77
-    invoke-direct {p1, v2, v0}, La9;-><init>(ILjava/util/List;)V
+    invoke-direct {p1, v2, v0}, Lc9;-><init>(ILjava/util/List;)V
 
     .line 78
     .line 79
     .line 80
-    invoke-virtual {p0, p1, v2}, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b(Lf9;Z)V
+    invoke-virtual {p0, p1, v2}, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->b(Lh9;Z)V
 
     .line 81
     .line 82
@@ -3182,7 +3274,7 @@
 
     .line 85
     .line 86
-    invoke-static {p1, v1}, Lvj1;->p(Leu/toneiv/ubktouch/action/model/Action;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/Action;
+    invoke-static {p1, v1}, Ltk1;->p(Leu/toneiv/ubktouch/action/model/Action;Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/Action;
 
     .line 87
     .line 88
@@ -3229,7 +3321,7 @@
     move-result v0
 
     .line 108
-    sget v1, Lta2;->action_back:I
+    sget v1, Lpb2;->action_back:I
 
     .line 109
     .line 110
@@ -3287,7 +3379,7 @@
     .line 134
     .line 135
     .line 136
-    invoke-virtual {p0}, Lph;->invalidateOptionsMenu()V
+    invoke-virtual {p0}, Lrh;->invalidateOptionsMenu()V
 
     .line 137
     .line 138
@@ -3296,7 +3388,7 @@
 
     .line 140
     :cond_9
-    sget v1, Lta2;->action_forward:I
+    sget v1, Lpb2;->action_forward:I
 
     .line 141
     .line 142
@@ -3381,7 +3473,7 @@
     .line 179
     .line 180
     .line 181
-    invoke-virtual {p0}, Lph;->invalidateOptionsMenu()V
+    invoke-virtual {p0}, Lrh;->invalidateOptionsMenu()V
 
     .line 182
     .line 183
@@ -3390,7 +3482,7 @@
 
     .line 185
     :cond_c
-    sget v1, Lta2;->action_delete:I
+    sget v1, Lpb2;->action_delete:I
 
     .line 186
     .line 187
@@ -3398,25 +3490,25 @@
 
     .line 188
     .line 189
-    new-instance v0, Lb9;
+    new-instance v0, Ld9;
 
     .line 190
     .line 191
-    invoke-direct {v0, p0}, Lb9;-><init>(Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;)V
+    invoke-direct {v0, p0}, Ld9;-><init>(Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;)V
 
     .line 192
     .line 193
     .line 194
-    new-instance v1, Lnl0;
+    new-instance v1, Lfm0;
 
     .line 195
     .line 196
-    invoke-direct {v1, v3}, Lnl0;-><init>(I)V
+    invoke-direct {v1, v3}, Lfm0;-><init>(I)V
 
     .line 197
     .line 198
     .line 199
-    sget v2, Lub2;->are_you_sure_you_want_to_delete_all_actions_associated_with_this_app:I
+    sget v2, Lqc2;->are_you_sure_you_want_to_delete_all_actions_associated_with_this_app:I
 
     .line 200
     .line 201
@@ -3428,7 +3520,7 @@
     move-result-object v2
 
     .line 205
-    invoke-virtual {v1, v2}, Lnl0;->rqym(Ljava/lang/String;)V
+    invoke-virtual {v1, v2}, Lfm0;->rqym(Ljava/lang/String;)V
 
     .line 206
     .line 207
@@ -3446,15 +3538,15 @@
     move-result-object v2
 
     .line 215
-    iput-object v2, v1, Lnl0;->bgdu:Ljava/lang/String;
+    iput-object v2, v1, Lfm0;->bgdu:Ljava/lang/String;
 
     .line 216
     .line 217
-    iput-object v0, v1, Lnl0;->cjea:Lwx;
+    iput-object v0, v1, Lfm0;->cjea:Lzx;
 
     .line 218
     .line 219
-    sget v0, Lub2;->cancel:I
+    sget v0, Lqc2;->cancel:I
 
     .line 220
     .line 221
@@ -3466,16 +3558,16 @@
     move-result-object v0
 
     .line 225
-    iput-object v0, v1, Lnl0;->mpow:Ljava/lang/String;
+    iput-object v0, v1, Lfm0;->mpow:Ljava/lang/String;
 
     .line 226
     .line 227
-    invoke-virtual {v1, p0}, Lnl0;->xwzp(Landroid/app/Activity;)V
+    invoke-virtual {v1, p0}, Lfm0;->xwzp(Landroid/app/Activity;)V
 
     .line 228
     .line 229
     .line 230
-    invoke-virtual {p0}, Lph;->invalidateOptionsMenu()V
+    invoke-virtual {p0}, Lrh;->invalidateOptionsMenu()V
 
     .line 231
     .line 232
@@ -3502,7 +3594,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 5
     .line 6
@@ -3514,7 +3606,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Lw4;->nvkl()Ljava/util/Map;
+    invoke-virtual {v0}, Ly4;->nvkl()Ljava/util/Map;
 
     .line 11
     .line 12
@@ -3560,7 +3652,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Lw4;
+    iget-object v1, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->g:Ly4;
 
     .line 7
     .line 8
@@ -3568,7 +3660,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {v1}, Lw4;->tfhs()Ljava/util/Set;
+    invoke-virtual {v1}, Ly4;->tfhs()Ljava/util/Set;
 
     .line 11
     .line 12
@@ -3691,7 +3783,7 @@
     .line 66
     .line 67
     .line 68
-    sget v0, Lta2;->action_back:I
+    sget v0, Lpb2;->action_back:I
 
     .line 69
     .line 70
@@ -3765,7 +3857,7 @@
     .line 105
     :cond_4
     :goto_2
-    sget v0, Lta2;->action_forward:I
+    sget v0, Lpb2;->action_forward:I
 
     .line 106
     .line 107
@@ -3944,7 +4036,7 @@
 
     .line 190
     .line 191
-    sget p0, Lub2;->action_tree_edit:I
+    sget p0, Lqc2;->action_tree_edit:I
 
     .line 192
     .line 193
@@ -3956,7 +4048,7 @@
     move-result-object p0
 
     .line 197
-    sget v3, Lda2;->ic_action_tree_edit:I
+    sget v3, Lza2;->ic_action_tree_edit:I
 
     .line 198
     .line 199
@@ -3974,7 +4066,7 @@
     .line 205
     .line 206
     :cond_a
-    sget p0, Lub2;->action_tree_delete:I
+    sget p0, Lqc2;->action_tree_delete:I
 
     .line 207
     .line 208
@@ -3986,7 +4078,7 @@
     move-result-object p0
 
     .line 212
-    sget v3, Lda2;->ic_action_tree_delete:I
+    sget v3, Lza2;->ic_action_tree_delete:I
 
     .line 213
     .line 214
@@ -4015,7 +4107,7 @@
 
     .line 226
     .line 227
-    sget p0, Lub2;->action_tree_copy_child:I
+    sget p0, Lqc2;->action_tree_copy_child:I
 
     .line 228
     .line 229
@@ -4038,7 +4130,7 @@
     const/4 p0, 0x4
 
     .line 238
-    sget v2, Lub2;->action_tree_copy_sibling:I
+    sget v2, Lqc2;->action_tree_copy_sibling:I
 
     .line 239
     .line 240
@@ -4078,11 +4170,11 @@
     const/4 v2, 0x0
 
     .line 8
-    iget-object v3, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->l:Lh2;
+    iget-object v3, p0, Leu/toneiv/ubktouch/ui/settings/custom_actions/ActivitySettingsManageCustomActions;->l:Li2;
 
     .line 9
     .line 10
-    invoke-static {p0, v3, v0, v2, v1}, Lu61;->r(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;I)Landroid/content/Intent;
+    invoke-static {p0, v3, v0, v2, v1}, Lt71;->r(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;I)Landroid/content/Intent;
 
     .line 11
     .line 12
@@ -4094,7 +4186,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0}, Lph;->onStart()V
+    invoke-super {p0}, Lrh;->onStart()V
 
     .line 2
     .line 3
@@ -4111,7 +4203,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 2
     .line 3
@@ -4119,7 +4211,7 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0}, Lkx1;->rqym()V
+    invoke-virtual {p0}, Lhy1;->rqym()V
 
     .line 6
     .line 7

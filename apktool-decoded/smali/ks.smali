@@ -1,809 +1,464 @@
 .class public final synthetic Lks;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final synthetic rqym:Ljava/lang/Object;
 
-.field public final synthetic mpow:Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
+
+    .line 10
+    iput p1, p0, Lks;->xwzp:I
+
+    iput-object p2, p0, Lks;->rqym:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lea3;Landroid/view/View;)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lks;->cjea:I
+    const/4 p2, 0x7
 
     .line 2
-    .line 3
-    iput-object p1, p0, Lks;->mpow:Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;
+    iput p2, p0, Lks;->xwzp:I
 
+    .line 3
     .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
+    iput-object p1, p0, Lks;->rqym:Ljava/lang/Object;
+
     .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 8
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 4
 
     .line 1
-    iget p1, p0, Lks;->cjea:I
+    iget v0, p0, Lks;->xwzp:I
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    iget-object p0, p0, Lks;->rqym:Ljava/lang/Object;
 
     .line 4
-    const/high16 v1, 0x42c80000    # 100.0f
-
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
-    const/4 v2, 0x0
-
     .line 7
-    const/4 v3, 0x2
-
     .line 8
-    iget-object p0, p0, Lks;->mpow:Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;
+    check-cast p0, Lea3;
 
     .line 9
     .line 10
-    packed-switch p1, :pswitch_data_0
+    iget-object p0, p0, Lea3;->mpow:Ljava/lang/Object;
 
     .line 11
     .line 12
+    check-cast p0, Lsj3;
+
     .line 13
-    sget-object p1, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->c:[F
-
     .line 14
-    .line 15
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    iget-object p0, p0, Lsj3;->tfhs:Landroidx/appcompat/widget/ActionBarContainer;
 
+    .line 15
     .line 16
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
     .line 17
     .line 18
-    return-void
-
     .line 19
-    :pswitch_0
-    sget-object p1, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->c:[F
+    move-result-object p0
 
     .line 20
+    check-cast p0, Landroid/view/View;
+
     .line 21
-    new-instance p1, Lza;
-
     .line 22
-    .line 23
-    invoke-direct {p1, p0}, Lza;-><init>(Landroid/content/Context;)V
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 23
     .line 24
     .line 25
+    return-void
+
     .line 26
-    sget v0, Lub2;->reset_calibration:I
+    :pswitch_0
+    check-cast p0, Ld83;
 
     .line 27
     .line 28
-    invoke-virtual {p1, v0}, Lza;->i(I)Lza;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 29
     .line 30
     .line 31
-    sget v0, Lub2;->this_action_is_irreversible_are_you_sure:I
+    const-string v0, "x"
 
     .line 32
     .line 33
-    iget-object v1, p1, Lza;->a:Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 34
     .line 35
-    check-cast v1, Lva;
-
     .line 36
+    move-result-object v0
+
     .line 37
-    iget-object v4, v1, Lva;->xwzp:Landroid/view/ContextThemeWrapper;
+    check-cast v0, Ljava/lang/Integer;
 
     .line 38
     .line 39
-    invoke-virtual {v4, v0}, Landroid/content/Context;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
     .line 40
     .line 41
     .line 42
-    move-result-object v0
+    move-result v0
 
     .line 43
-    iput-object v0, v1, Lva;->cjea:Ljava/lang/CharSequence;
+    const-string v1, "y"
 
     .line 44
     .line 45
-    sget v0, Lub2;->delete:I
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 46
     .line 47
-    new-instance v1, Ls1;
-
     .line 48
+    move-result-object v1
+
     .line 49
-    invoke-direct {v1, v3, p0}, Ls1;-><init>(ILjava/lang/Object;)V
+    check-cast v1, Ljava/lang/Integer;
 
     .line 50
     .line 51
-    .line 52
-    invoke-virtual {p1, v0, v1}, Lza;->g(ILandroid/content/DialogInterface$OnClickListener;)Lza;
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
+    .line 52
     .line 53
     .line 54
+    move-result v1
+
     .line 55
-    const/high16 p0, 0x1040000
+    const-string v2, "t"
 
     .line 56
     .line 57
-    invoke-virtual {p1, p0, v2}, Lza;->e(ILandroid/content/DialogInterface$OnClickListener;)Lza;
+    invoke-virtual {p1, v2}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 58
     .line 59
     .line 60
-    invoke-virtual {p1}, Lza;->j()Lab;
+    move-result-object v3
 
     .line 61
+    if-eqz v3, :cond_0
+
     .line 62
     .line 63
-    return-void
+    invoke-virtual {p1, v2}, Landroid/animation/ValueAnimator;->getAnimatedValue(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 64
-    :pswitch_1
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->a:Ljava/util/ArrayDeque;
-
     .line 65
     .line 66
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    move-result-object p1
 
     .line 67
+    check-cast p1, Ljava/lang/Integer;
+
     .line 68
-    iget-object v0, v0, Lv6;->g:Landroid/widget/EditText;
-
     .line 69
-    .line 70
-    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
+    .line 70
     .line 71
     .line 72
+    move-result p1
+
     .line 73
-    move-result-object v0
+    int-to-float p1, p1
 
     .line 74
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    iput p1, p0, Ld83;->l:F
 
     .line 75
     .line 76
-    .line 77
-    move-result-object v0
+    :cond_0
+    iput v1, p0, Ld83;->h:I
 
+    .line 77
     .line 78
-    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;
+    iput v0, p0, Ld83;->g:I
 
     .line 79
     .line 80
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
     .line 81
-    move-result-object v0
-
     .line 82
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
     .line 83
-    .line 84
-    .line 85
-    move-result v2
+    return-void
 
+    .line 84
+    :pswitch_1
+    check-cast p0, Leu/toneiv/preference/ShimmerLayout;
+
+    .line 85
     .line 86
-    if-eqz v2, :cond_0
+    invoke-static {p0, p1}, Leu/toneiv/preference/ShimmerLayout;->xwzp(Leu/toneiv/preference/ShimmerLayout;Landroid/animation/ValueAnimator;)V
 
     .line 87
     .line 88
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
-
     .line 89
+    return-void
+
     .line 90
-    iget-object p1, p1, Lv6;->g:Landroid/widget/EditText;
+    :pswitch_2
+    check-cast p0, Lem1;
 
     .line 91
     .line 92
-    sget v0, Lub2;->enter_a_target_percentage_to_test:I
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 93
     .line 94
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
     .line 95
-    .line 96
-    .line 97
-    move-result-object p0
+    move-result-object p1
 
+    .line 96
+    check-cast p1, Ljava/lang/Float;
+
+    .line 97
     .line 98
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 99
     .line 100
     .line 101
-    goto :goto_1
+    move-result p1
 
     .line 102
-    :cond_0
-    :try_start_0
-    invoke-static {v0}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+    const/high16 v0, 0x437f0000    # 255.0f
 
     .line 103
     .line 104
+    mul-float/2addr v0, p1
+
     .line 105
-    move-result v0
-    :try_end_0
-    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+    float-to-int v0, v0
 
     .line 106
-    const/high16 v2, 0x3f800000    # 1.0f
+    iget-object v1, p0, Lem1;->d:Landroid/graphics/drawable/Drawable;
 
     .line 107
     .line 108
-    cmpg-float v2, v0, v2
+    invoke-virtual {v1, v0}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
     .line 109
     .line 110
-    if-ltz v2, :cond_2
-
     .line 111
-    .line 112
-    cmpl-float v1, v0, v1
+    iput p1, p0, Lem1;->r:F
 
+    .line 112
     .line 113
+    return-void
+
     .line 114
-    if-lez v1, :cond_1
+    :pswitch_3
+    check-cast p0, Lmg0;
 
     .line 115
     .line 116
-    goto :goto_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 117
-    :cond_1
-    invoke-virtual {p1}, Ljava/util/ArrayDeque;->clear()V
-
     .line 118
     .line 119
+    move-result-object p1
+
     .line 120
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    check-cast p1, Ljava/lang/Float;
 
     .line 121
     .line 122
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
     .line 123
-    move-result-object v0
-
     .line 124
-    invoke-virtual {p1, v0}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
-
     .line 125
-    .line 126
-    .line 127
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->f()V
+    move-result p1
 
+    .line 126
+    iget-object p0, p0, Laj0;->tfhs:Lcom/google/android/material/internal/CheckableImageButton;
+
+    .line 127
     .line 128
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
     .line 129
     .line 130
-    goto :goto_1
-
     .line 131
-    :cond_2
-    :goto_0
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    return-void
 
     .line 132
+    :pswitch_4
+    check-cast p0, Lvf0;
+
     .line 133
-    iget-object p1, p1, Lv6;->g:Landroid/widget/EditText;
-
     .line 134
-    .line 135
-    sget v0, Lub2;->must_be_between_1_and_100:I
+    sget v0, Lxf0;->xwzp:I
 
+    .line 135
     .line 136
+    const/4 v1, 0x0
+
     .line 137
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
 
     .line 138
     .line 139
     .line 140
-    move-result-object p0
+    move-result p1
 
     .line 141
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setError(Ljava/lang/CharSequence;)V
+    invoke-static {v0, p1, v1}, Log;->nvkl(IFI)I
 
     .line 142
     .line 143
     .line 144
-    goto :goto_1
+    move-result p1
 
     .line 145
-    :catch_0
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    const/high16 v0, -0x67000000
 
     .line 146
     .line 147
-    iget-object p1, p1, Lv6;->g:Landroid/widget/EditText;
+    invoke-static {v0, p1}, Ltz;->bgdu(II)I
 
     .line 148
     .line 149
-    sget v0, Lub2;->invalid_number:I
-
     .line 150
+    move-result p1
+
     .line 151
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Lvf0;->setScrimColor(I)V
 
     .line 152
     .line 153
     .line 154
-    move-result-object p0
+    return-void
 
     .line 155
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setError(Ljava/lang/CharSequence;)V
+    :pswitch_5
+    check-cast p0, Lxa0;
 
     .line 156
     .line 157
-    .line 158
-    :goto_1
-    return-void
+    iget-object p1, p0, Lxa0;->n:Lyf0;
 
+    .line 158
     .line 159
-    :pswitch_2
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    iget-object v0, p0, Lxa0;->s:Landroid/animation/TimeInterpolator;
 
     .line 160
     .line 161
-    iget-object p1, p1, Lv6;->i:Landroid/widget/EditText;
+    iget-object p0, p0, Lxa0;->r:Landroid/animation/ValueAnimator;
 
     .line 162
     .line 163
-    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+    invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
 
     .line 164
     .line 165
     .line 166
-    move-result-object p1
+    move-result p0
 
     .line 167
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-interface {v0, p0}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
 
     .line 168
     .line 169
     .line 170
-    move-result-object p1
+    move-result p0
 
     .line 171
-    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+    iput p0, p1, Lyf0;->bgdu:F
 
     .line 172
     .line 173
+    return-void
+
     .line 174
-    move-result-object p1
+    :pswitch_6
+    check-cast p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;
 
     .line 175
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
     .line 176
+    sget v0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->O:I
+
     .line 177
     .line 178
-    move-result v4
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 179
-    if-eqz v4, :cond_3
-
     .line 180
     .line 181
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
-
-    .line 182
-    .line 183
-    iget-object p1, p1, Lv6;->i:Landroid/widget/EditText;
-
-    .line 184
-    .line 185
-    sget v0, Lub2;->enter_the_percentage_shown_on_the_system_bar:I
-
-    .line 186
-    .line 187
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    .line 188
-    .line 189
-    .line 190
-    move-result-object p0
-
-    .line 191
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setError(Ljava/lang/CharSequence;)V
-
-    .line 192
-    .line 193
-    .line 194
-    goto/16 :goto_5
-
-    .line 195
-    .line 196
-    :cond_3
-    :try_start_1
-    invoke-static {p1}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
-
-    .line 197
-    .line 198
-    .line 199
-    move-result p1
-    :try_end_1
-    .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 200
-    const/4 v4, 0x0
-
-    .line 201
-    cmpg-float v4, p1, v4
-
-    .line 202
-    .line 203
-    if-ltz v4, :cond_7
-
-    .line 204
-    .line 205
-    cmpl-float v1, p1, v1
-
-    .line 206
-    .line 207
-    if-lez v1, :cond_4
-
-    .line 208
-    .line 209
-    goto :goto_4
-
-    .line 210
-    :cond_4
-    iget-object v1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lms;
-
-    .line 211
-    .line 212
-    iget-object v4, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->b:Ljava/lang/Float;
-
-    .line 213
-    .line 214
-    invoke-virtual {v4}, Ljava/lang/Float;->floatValue()F
-
-    .line 215
-    .line 216
-    .line 217
-    move-result v4
-
-    .line 218
-    iget-object v5, v1, Lms;->xwzp:Ljava/util/ArrayList;
-
-    .line 219
-    .line 220
-    :goto_2
-    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
-
-    .line 221
-    .line 222
-    .line 223
-    move-result v6
-
-    .line 224
-    if-ge v0, v6, :cond_6
-
-    .line 225
-    .line 226
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 227
-    .line 228
-    .line 229
-    move-result-object v6
-
-    .line 230
-    check-cast v6, Lls;
-
-    .line 231
-    .line 232
-    iget v6, v6, Lls;->xwzp:F
-
-    .line 233
-    .line 234
-    sub-float/2addr v6, v4
-
-    .line 235
-    invoke-static {v6}, Ljava/lang/Math;->abs(F)F
-
-    .line 236
-    .line 237
-    .line 238
-    move-result v6
-
-    .line 239
-    const v7, 0x3a83126f    # 0.001f
-
-    .line 240
-    .line 241
-    .line 242
-    cmpg-float v6, v6, v7
-
-    .line 243
-    .line 244
-    if-gez v6, :cond_5
-
-    .line 245
-    .line 246
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 247
-    .line 248
-    .line 249
-    goto :goto_3
-
-    .line 250
-    :cond_5
-    add-int/lit8 v0, v0, 0x1
-
-    .line 251
-    .line 252
-    goto :goto_2
-
-    .line 253
-    :cond_6
-    :goto_3
-    new-instance v0, Lls;
-
-    .line 254
-    .line 255
-    invoke-direct {v0, v4, p1}, Lls;-><init>(FF)V
-
-    .line 256
-    .line 257
-    .line 258
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 259
-    .line 260
-    .line 261
-    iget-object p1, v1, Lms;->xwzp:Ljava/util/ArrayList;
-
-    .line 262
-    .line 263
-    new-instance v0, Lda;
-
-    .line 264
-    .line 265
-    invoke-direct {v0, v3}, Lda;-><init>(I)V
-
-    .line 266
-    .line 267
-    .line 268
-    invoke-static {p1, v0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
-
-    .line 269
-    .line 270
-    .line 271
-    iput-object v2, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->b:Ljava/lang/Float;
-
-    .line 272
-    .line 273
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lms;
-
-    .line 274
-    .line 275
-    invoke-static {p0, p1}, Lvl1;->A(Landroid/content/Context;Lms;)V
-
-    .line 276
-    .line 277
-    .line 278
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->f()V
-
-    .line 279
-    .line 280
-    .line 281
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->e()V
-
-    .line 282
-    .line 283
-    .line 284
-    new-instance p1, Landroid/content/Intent;
-
-    .line 285
-    .line 286
-    const-class v0, Leu/toneiv/ubktouch/service/AccessibleService;
-
-    .line 287
-    .line 288
-    invoke-direct {p1, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 289
-    .line 290
-    .line 291
-    sget-object v0, Leu/toneiv/preference/AppSettings;->BRIGHTNESS_SLIDER_CALIBRATION:Leu/toneiv/preference/AppSettings;
-
-    .line 292
-    .line 293
-    invoke-virtual {v0}, Leu/toneiv/preference/AppSettings;->getKey()Ljava/lang/String;
-
-    .line 294
-    .line 295
-    .line 296
-    move-result-object v0
-
-    .line 297
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 298
-    .line 299
-    .line 300
     move-result-object p1
 
-    .line 301
-    invoke-static {p0, p1}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    .line 182
+    check-cast p1, Ljava/lang/Float;
 
-    .line 302
-    .line 303
-    .line 304
-    goto :goto_5
+    .line 183
+    .line 184
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
-    .line 305
-    :cond_7
-    :goto_4
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
+    .line 185
+    .line 186
+    .line 187
+    move-result p1
 
-    .line 306
-    .line 307
-    iget-object p1, p1, Lv6;->i:Landroid/widget/EditText;
+    .line 188
+    iput p1, p0, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->G:F
 
-    .line 308
-    .line 309
-    sget v0, Lub2;->must_be_between_0_and_100:I
+    .line 189
+    .line 190
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    .line 310
-    .line 311
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    .line 312
-    .line 313
-    .line 314
-    move-result-object p0
-
-    .line 315
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setError(Ljava/lang/CharSequence;)V
-
-    .line 316
-    .line 317
-    .line 318
-    goto :goto_5
-
-    .line 319
-    :catch_1
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->cjea:Lv6;
-
-    .line 320
-    .line 321
-    iget-object p1, p1, Lv6;->i:Landroid/widget/EditText;
-
-    .line 322
-    .line 323
-    sget v0, Lub2;->invalid_number:I
-
-    .line 324
-    .line 325
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    .line 326
-    .line 327
-    .line 328
-    move-result-object p0
-
-    .line 329
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setError(Ljava/lang/CharSequence;)V
-
-    .line 330
-    .line 331
-    .line 332
-    :goto_5
+    .line 191
+    .line 192
+    .line 193
     return-void
 
-    .line 333
-    :pswitch_3
-    sget-object p1, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->c:[F
-
-    .line 334
-    .line 335
-    new-instance p1, Landroid/content/Intent;
-
-    .line 336
-    .line 337
-    const-string v0, "android.settings.DISPLAY_SETTINGS"
-
-    .line 338
-    .line 339
-    invoke-direct {p1, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
-
-    .line 340
-    .line 341
-    .line 342
-    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-
-    .line 343
-    .line 344
-    .line 345
-    return-void
-
-    .line 346
-    :pswitch_4
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->a:Ljava/util/ArrayDeque;
-
-    .line 347
-    .line 348
-    invoke-virtual {p1}, Ljava/util/ArrayDeque;->clear()V
-
-    .line 349
-    .line 350
-    .line 351
-    sget-object v1, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->c:[F
-
-    .line 352
-    .line 353
-    :goto_6
-    const/4 v2, 0x5
-
-    .line 354
-    if-ge v0, v2, :cond_8
-
-    .line 355
-    .line 356
-    aget v2, v1, v0
-
-    .line 357
-    .line 358
-    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 359
-    .line 360
-    .line 361
-    move-result-object v2
-
-    .line 362
-    invoke-virtual {p1, v2}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
-
-    .line 363
-    .line 364
-    .line 365
-    add-int/lit8 v0, v0, 0x1
-
-    .line 366
-    .line 367
-    goto :goto_6
-
-    .line 368
-    :cond_8
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->f()V
-
-    .line 369
-    .line 370
-    .line 371
-    return-void
-
-    .line 372
+    .line 194
     nop
 
-    .line 373
+    .line 195
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
         :pswitch_4
         :pswitch_3
         :pswitch_2

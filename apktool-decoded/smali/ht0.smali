@@ -1,27 +1,27 @@
 .class public final synthetic Lht0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Ljava/util/function/Function;
 
 
 # instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
+.field public final synthetic rqym:[Ljava/lang/String;
 
 .field public final synthetic xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public synthetic constructor <init>([Ljava/lang/String;I)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lht0;->xwzp:I
+    iput p2, p0, Lht0;->xwzp:I
 
     .line 2
     .line 3
-    iput-object p2, p0, Lht0;->rqym:Ljava/lang/Object;
+    iput-object p1, p0, Lht0;->rqym:[Ljava/lang/String;
 
     .line 4
     .line 5
@@ -35,143 +35,165 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 2
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
     iget v0, p0, Lht0;->xwzp:I
 
     .line 2
     .line 3
-    iget-object p0, p0, Lht0;->rqym:Ljava/lang/Object;
+    const-string v1, ": "
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lht0;->rqym:[Ljava/lang/String;
 
     .line 6
     .line 7
+    check-cast p1, Ljava/lang/String;
+
     .line 8
-    check-cast p0, Lcl0;
-
     .line 9
-    .line 10
-    check-cast p1, Lh00;
+    packed-switch v0, :pswitch_data_0
 
+    .line 10
     .line 11
     .line 12
-    invoke-virtual {p0, p1}, Lcl0;->mpow(Lh00;)V
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 13
     .line 14
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
     .line 15
-    return-void
-
     .line 16
-    :pswitch_0
-    check-cast p0, Llt0;
-
     .line 17
+    const/4 v2, 0x1
+
     .line 18
-    check-cast p1, Ljava/lang/Integer;
+    aget-object p0, p0, v2
 
     .line 19
     .line 20
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    move-result p1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 24
-    if-eqz p1, :cond_2
-
     .line 25
     .line 26
-    const/4 v0, 0x1
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 27
-    const/4 v1, 0x0
-
     .line 28
-    if-eq p1, v0, :cond_1
-
     .line 29
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 30
-    const/4 v0, 0x2
-
     .line 31
-    if-eq p1, v0, :cond_0
-
     .line 32
+    move-result-object p0
+
     .line 33
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
+    return-object p0
 
     .line 34
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
     .line 35
     .line 36
-    move-result-object p0
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 37
-    sget p1, Lub2;->unknown_error_encountered_:I
-
     .line 38
     .line 39
-    invoke-static {p0, p1, v1}, Lvj1;->W(Landroid/content/Context;II)V
+    const/4 v2, 0x0
 
     .line 40
+    aget-object p0, p0, v2
+
     .line 41
     .line 42
-    goto :goto_0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 43
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
-
     .line 44
     .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 46
-    move-result-object p0
-
     .line 47
-    sget p1, Lub2;->the_tile_has_been_successfully_added:I
-
     .line 48
-    .line 49
-    invoke-static {p0, p1, v1}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 49
     .line 50
     .line 51
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 52
-    goto :goto_0
-
     .line 53
-    :cond_1
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
-
     .line 54
-    .line 55
-    .line 56
     move-result-object p0
 
+    .line 55
+    return-object p0
+
+    .line 56
+    :pswitch_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
     .line 57
-    sget p1, Lub2;->the_tile_is_already_in_the_quick_settings:I
-
     .line 58
-    .line 59
-    invoke-static {p0, p1, v1}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
+    .line 59
     .line 60
     .line 61
+    const/4 v2, 0x2
+
     .line 62
-    :cond_2
-    :goto_0
-    return-void
+    aget-object p0, p0, v2
 
     .line 63
+    .line 64
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 68
+    .line 69
+    .line 70
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 71
+    .line 72
+    .line 73
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p0
+
+    .line 77
+    return-object p0
+
+    .line 78
+    nop
+
+    .line 79
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

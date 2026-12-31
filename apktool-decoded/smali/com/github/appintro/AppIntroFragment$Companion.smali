@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/AppIntroFragment$Companion;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -24,7 +24,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Le80;)V
+.method public synthetic constructor <init>(Ll80;)V
     .locals 0
 
     .line 1
@@ -698,7 +698,7 @@
 
     .line 29
     .line 30
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     .line 31
     .line 32
@@ -723,7 +723,7 @@
 
 .method public final newInstance()Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 49
@@ -760,7 +760,7 @@
 
 .method public final newInstance(Lcom/github/appintro/model/SliderPage;)Lcom/github/appintro/AppIntroFragment;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -775,7 +775,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 41
@@ -812,7 +812,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 42
@@ -849,7 +849,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;I)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 43
@@ -886,7 +886,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;II)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 44
@@ -923,7 +923,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;III)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 45
@@ -960,7 +960,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIII)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 46
@@ -997,7 +997,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIII)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 47
@@ -1034,7 +1034,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIII)Lcom/github/appintro/AppIntroFragment;
     .locals 12
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 48
@@ -1071,7 +1071,7 @@
 
 .method public final newInstance(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIII)Lcom/github/appintro/AppIntroFragment;
     .locals 17
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -1138,7 +1138,7 @@
 
     .line 29
     .line 30
-    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILe80;)V
+    invoke-direct/range {v0 .. v16}, Lcom/github/appintro/model/SliderPage;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IIIIIIIIILjava/lang/String;Ljava/lang/String;IILl80;)V
 
     .line 31
     .line 32

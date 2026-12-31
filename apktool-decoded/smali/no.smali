@@ -1,96 +1,98 @@
 .class public final Lno;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lno;",
-            ">;"
-        }
-    .end annotation
-.end field
+.implements Loo;
+.implements Lot1;
 
 
 # instance fields
-.field public final cjea:Ljava/util/ArrayList;
-
-.field public final mpow:Ljava/util/ArrayList;
+.field public final cjea:Landroid/content/ContentResolver;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Le4;
+    packed-switch p2, :pswitch_data_0
 
     .line 2
     .line 3
-    const/4 v1, 0x5
-
     .line 4
-    invoke-direct {v0, v1}, Le4;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lno;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;)V
-    .locals 1
-
-    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
-
     .line 5
     .line 6
     .line 7
-    move-result-object v0
+    invoke-virtual {p1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
     .line 8
-    iput-object v0, p0, Lno;->cjea:Ljava/util/ArrayList;
-
     .line 9
     .line 10
-    sget-object v0, Landroidx/fragment/app/rqym;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 11
-    .line 12
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->createTypedArrayList(Landroid/os/Parcelable$Creator;)Ljava/util/ArrayList;
-
-    .line 13
-    .line 14
-    .line 15
     move-result-object p1
 
-    .line 16
-    iput-object p1, p0, Lno;->mpow:Ljava/util/ArrayList;
+    .line 11
+    iput-object p1, p0, Lno;->cjea:Landroid/content/ContentResolver;
 
-    .line 17
-    .line 18
+    .line 12
+    .line 13
     return-void
+
+    .line 14
+    :pswitch_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    iput-object p1, p0, Lno;->cjea:Landroid/content/ContentResolver;
+
+    .line 22
+    .line 23
+    return-void
+
+    .line 24
+    nop
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
+.method public bgdu(Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lno;->cjea:Landroid/content/ContentResolver;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2}, Landroid/provider/Settings$Global;->putString(Landroid/content/ContentResolver;Ljava/lang/String;Ljava/lang/String;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public exec(Ljava/lang/String;)Z
     .locals 0
 
     .line 1
@@ -100,27 +102,70 @@
     return p0
 .end method
 
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public g(Ljava/lang/String;)Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p2, p0, Lno;->cjea:Ljava/util/ArrayList;
+    iget-object p0, p0, Lno;->cjea:Landroid/content/ContentResolver;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+    invoke-static {p0, p1}, Landroid/provider/Settings$Global;->getString(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lno;->mpow:Ljava/util/ArrayList;
+    move-result-object p0
 
     .line 7
-    .line 8
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
+    return-object p0
+.end method
 
-    .line 9
-    .line 10
-    .line 11
-    return-void
+.method public mpow(Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lno;->cjea:Landroid/content/ContentResolver;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1}, Landroid/provider/Settings$Secure;->getString(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public tfhs(Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lno;->cjea:Landroid/content/ContentResolver;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2}, Landroid/provider/Settings$Secure;->putString(Landroid/content/ContentResolver;Ljava/lang/String;Ljava/lang/String;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public xwzp(IZ)Lqt1;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lqt1;->mpow:Lqt1;
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

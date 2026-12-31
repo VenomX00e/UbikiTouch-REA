@@ -1,201 +1,96 @@
-.class public abstract Ls70;
+.class public final Ls70;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnCancelListener;
 
 
-# static fields
-.field public static final xwzp:Landroidx/databinding/DataBinderMapperImpl;
+# instance fields
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroidx/databinding/DataBinderMapperImpl;
+    iput p1, p0, Ls70;->cjea:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroidx/databinding/DataBinderMapperImpl;-><init>()V
+    iput-object p2, p0, Ls70;->mpow:Ljava/lang/Object;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Ls70;->xwzp:Landroidx/databinding/DataBinderMapperImpl;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
     return-void
 .end method
 
-.method public static nvkl(Landroid/app/Activity;I)Lef3;
-    .locals 1
+
+# virtual methods
+.method public final onCancel(Landroid/content/DialogInterface;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/app/Activity;->setContentView(I)V
+    iget p1, p0, Ls70;->cjea:I
 
     .line 2
     .line 3
+    iget-object p0, p0, Ls70;->mpow:Ljava/lang/Object;
+
     .line 4
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
     .line 5
-    .line 6
-    .line 7
-    move-result-object p0
-
-    .line 8
-    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    const v0, 0x1020002
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p0
-
-    .line 19
-    check-cast p0, Landroid/view/ViewGroup;
-
-    .line 20
-    .line 21
-    const/4 v0, 0x0
-
-    .line 22
-    invoke-static {p0, v0, p1}, Ls70;->rqym(Landroid/view/ViewGroup;II)Lef3;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
-
-    .line 26
-    return-object p0
-.end method
-
-.method public static rqym(Landroid/view/ViewGroup;II)Lef3;
-    .locals 5
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    sub-int v1, v0, p1
+    packed-switch p1, :pswitch_data_0
 
     .line 6
     .line 7
-    sget-object v2, Ls70;->xwzp:Landroidx/databinding/DataBinderMapperImpl;
-
     .line 8
-    .line 9
-    const/4 v3, 0x1
+    check-cast p0, Landroidx/fragment/app/mpow;
 
+    .line 9
     .line 10
-    if-ne v1, v3, :cond_0
+    iget-object p1, p0, Landroidx/fragment/app/mpow;->j:Landroid/app/Dialog;
 
     .line 11
     .line 12
-    sub-int/2addr v0, v3
+    if-eqz p1, :cond_0
 
     .line 13
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
     .line 14
+    invoke-virtual {p0, p1}, Landroidx/fragment/app/mpow;->onCancel(Landroid/content/DialogInterface;)V
+
     .line 15
     .line 16
-    move-result-object p0
-
     .line 17
-    invoke-virtual {v2, p0, p2}, Landroidx/databinding/MergedDataBinderMapper;->rqym(Landroid/view/View;I)Lef3;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p0
-
-    .line 21
-    return-object p0
-
-    .line 22
     :cond_0
-    new-array v0, v1, [Landroid/view/View;
+    return-void
 
+    .line 18
+    :pswitch_0
+    check-cast p0, Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;
+
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    .line 21
+    .line 22
     .line 23
+    return-void
+
     .line 24
-    const/4 v3, 0x0
+    nop
 
     .line 25
-    :goto_0
-    if-ge v3, v1, :cond_1
-
-    .line 26
-    .line 27
-    add-int v4, v3, p1
-
-    .line 28
-    .line 29
-    invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v4
-
-    .line 33
-    aput-object v4, v0, v3
-
-    .line 34
-    .line 35
-    add-int/lit8 v3, v3, 0x1
-
-    .line 36
-    .line 37
-    goto :goto_0
-
-    .line 38
-    :cond_1
-    invoke-virtual {v2, v0, p2}, Landroidx/databinding/MergedDataBinderMapper;->nvkl([Landroid/view/View;I)Lef3;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p0
-
-    .line 42
-    return-object p0
-.end method
-
-.method public static xwzp(Landroid/view/View;I)Lef3;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ls70;->xwzp:Landroidx/databinding/DataBinderMapperImpl;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p0, p1}, Landroidx/databinding/MergedDataBinderMapper;->rqym(Landroid/view/View;I)Lef3;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,6 +1,6 @@
 .class public Lcom/esotericsoftware/kryo/util/DefaultClassResolver;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Lcom/esotericsoftware/kryo/ClassResolver;
@@ -313,7 +313,7 @@
 
     .line 36
     .line 37
-    invoke-static {v0, v2, v3}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v2, v3}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 38
     .line 39
@@ -380,7 +380,7 @@
 
     .line 69
     .line 70
-    invoke-static {v0, p1}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 71
     .line 72
@@ -676,7 +676,7 @@
 
     .line 102
     .line 103
-    invoke-static {v0, p1}, Lrw2;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, Lwx2;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 104
     .line 105
@@ -762,7 +762,7 @@
 
     .line 145
     .line 146
-    invoke-static {v0, p1, v3}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1, v3}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 147
     .line 148
@@ -1153,7 +1153,7 @@
 
     .line 172
     .line 173
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 174
     .line 175
@@ -1527,7 +1527,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0, p0, v2}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p0, v2}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 27
     .line 28

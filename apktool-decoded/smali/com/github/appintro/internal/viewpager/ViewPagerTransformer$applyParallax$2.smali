@@ -1,9 +1,9 @@
 .class final Lcom/github/appintro/internal/viewpager/ViewPagerTransformer$applyParallax$2;
-.super Lra1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lpb1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lex0;
+.implements Lay0;
 
 
 # annotations
@@ -18,8 +18,8 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lra1;",
-        "Lex0;"
+        "Lpb1;",
+        "Lay0;"
     }
 .end annotation
 
@@ -40,7 +40,7 @@
     const/4 p1, 0x0
 
     .line 4
-    invoke-direct {p0, p1}, Lra1;-><init>(I)V
+    invoke-direct {p0, p1}, Lpb1;-><init>(I)V
 
     .line 5
     .line 6
@@ -56,7 +56,7 @@
     .line 21
     invoke-virtual {p0}, Lcom/github/appintro/internal/viewpager/ViewPagerTransformer$applyParallax$2;->invoke()V
 
-    sget-object p0, Ltb3;->xwzp:Ltb3;
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     return-object p0
 .end method
@@ -85,7 +85,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1, p0, v2}, Lrw2;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, Lwx2;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 12
     .line 13

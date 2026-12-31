@@ -1,132 +1,289 @@
-.class public final Lbz1;
-.super Lnz1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lbz1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lcy0;
 
 
-# static fields
-.field public static final nvkl:Lbz1;
+# instance fields
+.field public final synthetic a:Lnp0;
+
+.field public final synthetic b:I
+
+.field public final synthetic c:Ln5;
+
+.field public final synthetic cjea:I
+
+.field public final synthetic d:Ljava/lang/Object;
+
+.field public final synthetic mpow:Lnp0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(Lnp0;Lnp0;Ljava/lang/Object;ILn5;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lbz1;
+    iput p6, p0, Lbz1;->cjea:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lbz1;->mpow:Lnp0;
+
+    .line 4
+    .line 5
+    iput-object p2, p0, Lbz1;->a:Lnp0;
+
+    .line 6
+    .line 7
+    iput-object p3, p0, Lbz1;->d:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    iput p4, p0, Lbz1;->b:I
+
+    .line 10
+    .line 11
+    iput-object p5, p0, Lbz1;->c:Ln5;
+
+    .line 12
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+
+    .line 1
+    iget v0, p0, Lbz1;->cjea:I
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    const/4 v2, 0x1
+    iget-object v2, p0, Lbz1;->c:Ln5;
 
     .line 5
-    invoke-direct {v0, v1, v2, v2}, Lnz1;-><init>(III)V
-
     .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lbz1;->nvkl:Lbz1;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final xwzp(Lry0;Lsk;Lpv2;Ltg2;Loz1;)V
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    invoke-virtual {p1, p0}, Lry0;->tfhs(I)Ljava/lang/Object;
-
-    .line 3
-    .line 4
-    .line 5
-    move-result-object p0
-
-    .line 6
-    check-cast p0, Lhe2;
+    iget v3, p0, Lbz1;->b:I
 
     .line 7
     .line 8
-    iget-object p1, p4, Ltg2;->xwzp:Ljava/util/Set;
+    iget-object v4, p0, Lbz1;->d:Ljava/lang/Object;
 
     .line 9
     .line 10
-    if-nez p1, :cond_0
+    iget-object v5, p0, Lbz1;->a:Lnp0;
 
     .line 11
     .line 12
-    return-void
+    iget-object p0, p0, Lbz1;->mpow:Lnp0;
 
     .line 13
-    :cond_0
-    new-instance p2, Lf22;
-
     .line 14
-    .line 15
-    invoke-direct {p2, p1}, Lf22;-><init>(Ljava/util/Set;)V
+    packed-switch v0, :pswitch_data_0
 
+    .line 15
     .line 16
     .line 17
+    check-cast v4, Lwf2;
+
     .line 18
-    iget-object p1, p4, Ltg2;->b:Lnr1;
-
     .line 19
+    check-cast p1, Lmq;
+
     .line 20
-    if-nez p1, :cond_1
-
     .line 21
-    .line 22
-    sget-object p1, Lom2;->xwzp:[J
+    invoke-static {v5}, Llm3;->a0(Lda0;)Lz02;
 
+    .line 22
     .line 23
     .line 24
-    new-instance p1, Lnr1;
+    move-result-object v0
 
     .line 25
-    .line 26
-    invoke-direct {p1}, Lnr1;-><init>()V
+    check-cast v0, Lec;
 
+    .line 26
     .line 27
+    invoke-virtual {v0}, Lec;->getFocusOwner()Lvo0;
+
     .line 28
     .line 29
-    iput-object p1, p4, Ltg2;->b:Lnr1;
-
     .line 30
+    move-result-object v0
+
     .line 31
-    :cond_1
-    invoke-virtual {p1, p0, p2}, Lnr1;->f(Ljava/lang/Object;Ljava/lang/Object;)V
+    check-cast v0, Lyo0;
 
     .line 32
     .line 33
-    .line 34
-    iget-object p0, p4, Ltg2;->bgdu:Lxr1;
+    invoke-virtual {v0}, Lyo0;->cjea()Lnp0;
 
+    .line 34
     .line 35
     .line 36
-    new-instance p1, Lqy0;
+    move-result-object v0
 
     .line 37
-    .line 38
-    const/4 p3, -0x1
+    if-eq p0, v0, :cond_0
 
+    .line 38
     .line 39
-    invoke-direct {p1, p2, p3}, Lqy0;-><init>(Lug2;I)V
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     .line 40
     .line 41
+    goto :goto_0
+
     .line 42
-    invoke-virtual {p0, p1}, Lxr1;->rqym(Ljava/lang/Object;)V
+    :cond_0
+    invoke-static {v3, v2, v5, v4}, Leo2;->m(ILn5;Lnp0;Lwf2;)Z
 
     .line 43
     .line 44
     .line 45
-    return-void
+    move-result p0
+
+    .line 46
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v0
+
+    .line 50
+    if-nez p0, :cond_1
+
+    .line 51
+    .line 52
+    invoke-interface {p1}, Lmq;->xwzp()Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result p0
+
+    .line 56
+    if-nez p0, :cond_2
+
+    .line 57
+    .line 58
+    :cond_1
+    move-object v1, v0
+
+    .line 59
+    :cond_2
+    :goto_0
+    return-object v1
+
+    .line 60
+    :pswitch_0
+    check-cast v4, Lnp0;
+
+    .line 61
+    .line 62
+    check-cast p1, Lmq;
+
+    .line 63
+    .line 64
+    invoke-static {v5}, Llm3;->a0(Lda0;)Lz02;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v0
+
+    .line 68
+    check-cast v0, Lec;
+
+    .line 69
+    .line 70
+    invoke-virtual {v0}, Lec;->getFocusOwner()Lvo0;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v0
+
+    .line 74
+    check-cast v0, Lyo0;
+
+    .line 75
+    .line 76
+    invoke-virtual {v0}, Lyo0;->cjea()Lnp0;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v0
+
+    .line 80
+    if-eq p0, v0, :cond_3
+
+    .line 81
+    .line 82
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 83
+    .line 84
+    goto :goto_1
+
+    .line 85
+    :cond_3
+    invoke-static {v5, v4, v3, v2}, Ltr3;->J(Lnp0;Lnp0;ILn5;)Z
+
+    .line 86
+    .line 87
+    .line 88
+    move-result p0
+
+    .line 89
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    if-nez p0, :cond_4
+
+    .line 94
+    .line 95
+    invoke-interface {p1}, Lmq;->xwzp()Z
+
+    .line 96
+    .line 97
+    .line 98
+    move-result p0
+
+    .line 99
+    if-nez p0, :cond_5
+
+    .line 100
+    .line 101
+    :cond_4
+    move-object v1, v0
+
+    .line 102
+    :cond_5
+    :goto_1
+    return-object v1
+
+    .line 103
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

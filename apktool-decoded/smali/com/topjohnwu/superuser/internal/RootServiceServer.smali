@@ -1,6 +1,6 @@
 .class public Lcom/topjohnwu/superuser/internal/RootServiceServer;
 .super Lcom/topjohnwu/superuser/internal/IRootServiceManager$Stub;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -15,7 +15,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Landroid/util/SparseArray<",
-            "Ltj2;",
+            "Lwk2;",
             ">;"
         }
     .end annotation
@@ -30,7 +30,7 @@
         value = {
             "Ljava/util/Map<",
             "Landroid/content/ComponentName;",
-            "Luj2;",
+            "Lxk2;",
             ">;"
         }
     .end annotation
@@ -93,11 +93,11 @@
     .line 26
     .line 27
     .line 28
-    sget-object v2, Lst2;->h:Ljava/util/concurrent/ExecutorService;
+    sget-object v2, Lyu2;->h:Ljava/util/concurrent/ExecutorService;
 
     .line 29
     .line 30
-    sput-object p1, Lqc3;->nvkl:Landroid/content/Context;
+    sput-object p1, Ltd3;->nvkl:Landroid/content/Context;
 
     .line 31
     .line 32
@@ -160,7 +160,7 @@
 
     .line 62
     :try_start_0
-    sget-object p1, Lh21;->nvkl:Ljava/lang/reflect/Method;
+    sget-object p1, Lg31;->nvkl:Ljava/lang/reflect/Method;
 
     .line 63
     .line 64
@@ -200,7 +200,7 @@
     move-exception p0
 
     .line 78
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 79
     .line 80
@@ -209,7 +209,7 @@
 
     .line 82
     :cond_0
-    new-instance v2, Lsj2;
+    new-instance v2, Lvk2;
 
     .line 83
     .line 84
@@ -230,7 +230,7 @@
     .line 91
     .line 92
     .line 93
-    invoke-direct {v2, p0, v4}, Lsj2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Ljava/io/File;)V
+    invoke-direct {v2, p0, v4}, Lvk2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Ljava/io/File;)V
 
     .line 94
     .line 95
@@ -340,7 +340,7 @@
 
     .line 147
     :try_start_3
-    sget-object v4, Lh21;->xwzp:Ljava/lang/reflect/Method;
+    sget-object v4, Lg31;->xwzp:Ljava/lang/reflect/Method;
 
     .line 148
     .line 149
@@ -444,7 +444,7 @@
 
     .line 191
     .line 192
-    sget-object p1, Lob3;->xwzp:Landroid/os/Handler;
+    sget-object p1, Lrc3;->xwzp:Landroid/os/Handler;
 
     .line 193
     .line 194
@@ -462,7 +462,7 @@
 
     .line 200
     :goto_2
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 201
     .line 202
@@ -475,7 +475,7 @@
 
     .line 205
     .line 206
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 207
     .line 208
@@ -546,7 +546,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Ltj2;
+    check-cast v0, Lwk2;
 
     .line 8
     .line 9
@@ -581,7 +581,7 @@
     move-result-object v2
 
     .line 23
-    check-cast v2, Luj2;
+    check-cast v2, Lxk2;
 
     .line 24
     .line 25
@@ -589,7 +589,7 @@
 
     .line 26
     .line 27
-    sget-object v2, Lqc3;->nvkl:Landroid/content/Context;
+    sget-object v2, Ltd3;->nvkl:Landroid/content/Context;
 
     .line 28
     .line 29
@@ -641,7 +641,7 @@
     move-result-object v3
 
     .line 53
-    sget-object v4, Lh21;->xwzp:Ljava/lang/reflect/Method;
+    sget-object v4, Lg31;->xwzp:Ljava/lang/reflect/Method;
 
     .line 54
     .line 55
@@ -654,7 +654,7 @@
     .line 58
     .line 59
     :try_start_0
-    sget-object v4, Lh21;->rqym:Ljava/lang/reflect/Method;
+    sget-object v4, Lg31;->rqym:Ljava/lang/reflect/Method;
 
     .line 60
     .line 61
@@ -690,7 +690,7 @@
     move-object v2, p0
 
     .line 75
-    check-cast v2, Luj2;
+    check-cast v2, Lxk2;
 
     .line 76
     .line 77
@@ -703,11 +703,11 @@
 
     .line 80
     :cond_2
-    iget-object p0, v2, Luj2;->xwzp:Lyi2;
+    iget-object p0, v2, Lxk2;->xwzp:Lak2;
 
     .line 81
     .line 82
-    iget-object v1, v2, Luj2;->tfhs:Landroid/os/IBinder;
+    iget-object v1, v2, Lxk2;->tfhs:Landroid/os/IBinder;
 
     .line 83
     .line 84
@@ -720,7 +720,7 @@
     .line 87
     .line 88
     .line 89
-    iget-boolean p2, v2, Luj2;->bgdu:Z
+    iget-boolean p2, v2, Lxk2;->bgdu:Z
 
     .line 90
     .line 91
@@ -728,11 +728,11 @@
 
     .line 92
     .line 93
-    iget-object p2, v2, Luj2;->nvkl:Landroid/content/Intent;
+    iget-object p2, v2, Lxk2;->nvkl:Landroid/content/Intent;
 
     .line 94
     .line 95
-    invoke-virtual {p0, p2}, Lyi2;->c(Landroid/content/Intent;)V
+    invoke-virtual {p0, p2}, Lak2;->c(Landroid/content/Intent;)V
 
     .line 96
     .line 97
@@ -746,7 +746,7 @@
     .line 100
     .line 101
     .line 102
-    invoke-virtual {p0, p2}, Lyi2;->mpow(Landroid/content/Intent;)Landroid/os/IBinder;
+    invoke-virtual {p0, p2}, Lak2;->mpow(Landroid/content/Intent;)Landroid/os/IBinder;
 
     .line 103
     .line 104
@@ -754,7 +754,7 @@
     move-result-object p0
 
     .line 106
-    iput-object p0, v2, Luj2;->tfhs:Landroid/os/IBinder;
+    iput-object p0, v2, Lxk2;->tfhs:Landroid/os/IBinder;
 
     .line 107
     .line 108
@@ -766,13 +766,13 @@
     move-result-object p0
 
     .line 112
-    iput-object p0, v2, Luj2;->nvkl:Landroid/content/Intent;
+    iput-object p0, v2, Lxk2;->nvkl:Landroid/content/Intent;
 
     .line 113
     .line 114
     :cond_4
     :goto_1
-    iget-object p0, v2, Luj2;->rqym:Landroid/util/ArraySet;
+    iget-object p0, v2, Lxk2;->rqym:Landroid/util/ArraySet;
 
     .line 115
     .line 116
@@ -789,7 +789,7 @@
     .line 121
     .line 122
     .line 123
-    iget-object p0, v2, Luj2;->tfhs:Landroid/os/IBinder;
+    iget-object p0, v2, Lxk2;->tfhs:Landroid/os/IBinder;
 
     .line 124
     .line 125
@@ -837,11 +837,11 @@
 
     .line 11
     .line 12
-    new-instance v1, Ltj2;
+    new-instance v1, Lwk2;
 
     .line 13
     .line 14
-    invoke-direct {v1, p1, p2, p0}, Ltj2;-><init>(ILandroid/os/IBinder;Lcom/topjohnwu/superuser/internal/RootServiceServer;)V
+    invoke-direct {v1, p1, p2, p0}, Lwk2;-><init>(ILandroid/os/IBinder;Lcom/topjohnwu/superuser/internal/RootServiceServer;)V
 
     .line 15
     .line 16
@@ -851,7 +851,7 @@
     .line 18
     .line 19
     .line 20
-    sget-object p1, Lob3;->xwzp:Landroid/os/Handler;
+    sget-object p1, Lrc3;->xwzp:Landroid/os/Handler;
 
     .line 21
     .line 22
@@ -1067,15 +1067,15 @@
     return-void
 .end method
 
-.method private unbindInternal(Luj2;ILjava/lang/Runnable;)V
+.method private unbindInternal(Lxk2;ILjava/lang/Runnable;)V
     .locals 4
 
     .line 1
-    iget-object v0, p1, Luj2;->rqym:Landroid/util/ArraySet;
+    iget-object v0, p1, Lxk2;->rqym:Landroid/util/ArraySet;
 
     .line 2
     .line 3
-    iget-object v1, p1, Luj2;->xwzp:Lyi2;
+    iget-object v1, p1, Lxk2;->xwzp:Lak2;
 
     .line 4
     .line 5
@@ -1087,7 +1087,7 @@
     move-result v0
 
     .line 9
-    iget-object v2, p1, Luj2;->rqym:Landroid/util/ArraySet;
+    iget-object v2, p1, Lxk2;->rqym:Landroid/util/ArraySet;
 
     .line 10
     .line 11
@@ -1125,11 +1125,11 @@
 
     .line 27
     .line 28
-    iget-object v0, p1, Luj2;->nvkl:Landroid/content/Intent;
+    iget-object v0, p1, Lxk2;->nvkl:Landroid/content/Intent;
 
     .line 29
     .line 30
-    invoke-virtual {v1, v0}, Lyi2;->d(Landroid/content/Intent;)Z
+    invoke-virtual {v1, v0}, Lak2;->d(Landroid/content/Intent;)Z
 
     .line 31
     .line 32
@@ -1137,7 +1137,7 @@
     move-result v0
 
     .line 34
-    iput-boolean v0, p1, Luj2;->bgdu:Z
+    iput-boolean v0, p1, Lxk2;->bgdu:Z
 
     .line 35
     .line 36
@@ -1155,7 +1155,7 @@
     .line 41
     .line 42
     :cond_2
-    invoke-virtual {v1}, Lyi2;->b()V
+    invoke-virtual {v1}, Lak2;->b()V
 
     .line 43
     .line 44
@@ -1218,7 +1218,7 @@
     move-result-object p3
 
     .line 74
-    check-cast p3, Ltj2;
+    check-cast p3, Lwk2;
 
     .line 75
     .line 76
@@ -1253,7 +1253,7 @@
 
     .line 89
     .line 90
-    iget-object v1, p1, Luj2;->nvkl:Landroid/content/Intent;
+    iget-object v1, p1, Lxk2;->nvkl:Landroid/content/Intent;
 
     .line 91
     .line 92
@@ -1270,7 +1270,7 @@
     .line 97
     .line 98
     :try_start_0
-    iget-object p3, p3, Ltj2;->rqym:Landroid/os/Messenger;
+    iget-object p3, p3, Lwk2;->rqym:Landroid/os/Messenger;
 
     .line 99
     .line 100
@@ -1349,7 +1349,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Luj2;
+    check-cast v0, Lxk2;
 
     .line 8
     .line 9
@@ -1361,19 +1361,19 @@
 
     .line 12
     :cond_0
-    new-instance v1, Lrj2;
+    new-instance v1, Luk2;
 
     .line 13
     .line 14
     const/4 v2, 0x1
 
     .line 15
-    invoke-direct {v1, p0, p2, v2}, Lrj2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;I)V
+    invoke-direct {v1, p0, p2, v2}, Luk2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;I)V
 
     .line 16
     .line 17
     .line 18
-    invoke-direct {p0, v0, p1, v1}, Lcom/topjohnwu/superuser/internal/RootServiceServer;->unbindInternal(Luj2;ILjava/lang/Runnable;)V
+    invoke-direct {p0, v0, p1, v1}, Lcom/topjohnwu/superuser/internal/RootServiceServer;->unbindInternal(Lxk2;ILjava/lang/Runnable;)V
 
     .line 19
     .line 20
@@ -1438,7 +1438,7 @@
     move-result-object v1
 
     .line 27
-    check-cast v1, Luj2;
+    check-cast v1, Lxk2;
 
     .line 28
     .line 29
@@ -1446,7 +1446,7 @@
 
     .line 30
     .line 31
-    iget-object v2, v1, Luj2;->rqym:Landroid/util/ArraySet;
+    iget-object v2, v1, Lxk2;->rqym:Landroid/util/ArraySet;
 
     .line 32
     .line 33
@@ -1456,20 +1456,20 @@
     .line 35
     .line 36
     :cond_0
-    new-instance v2, Lfn1;
+    new-instance v2, Lql1;
 
     .line 37
     .line 38
-    const/16 v3, 0xc
+    const/16 v3, 0xf
 
     .line 39
     .line 40
-    invoke-direct {v2, v3, v0}, Lfn1;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, v0}, Lql1;-><init>(ILjava/lang/Object;)V
 
     .line 41
     .line 42
     .line 43
-    invoke-direct {p0, v1, p1, v2}, Lcom/topjohnwu/superuser/internal/RootServiceServer;->unbindInternal(Luj2;ILjava/lang/Runnable;)V
+    invoke-direct {p0, v1, p1, v2}, Lcom/topjohnwu/superuser/internal/RootServiceServer;->unbindInternal(Lxk2;ILjava/lang/Runnable;)V
 
     .line 44
     .line 45
@@ -1502,7 +1502,7 @@
     const/4 v0, 0x1
 
     .line 2
-    new-array v5, v0, [Landroid/os/IBinder;
+    new-array v3, v0, [Landroid/os/IBinder;
 
     .line 3
     .line 4
@@ -1511,28 +1511,28 @@
     .line 5
     .line 6
     .line 7
-    move-result v2
+    move-result v4
 
     .line 8
-    new-instance v1, Lqi2;
+    new-instance v1, Lbo1;
 
     .line 9
     .line 10
-    const/4 v3, 0x1
+    const/4 v6, 0x2
 
     .line 11
-    move-object v4, p0
+    move-object v2, p0
 
     .line 12
-    move-object v6, p1
+    move-object v5, p1
 
     .line 13
-    invoke-direct/range {v1 .. v6}, Lqi2;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v1 .. v6}, Lbo1;-><init>(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;I)V
 
     .line 14
     .line 15
     .line 16
-    sget-object p0, Lob3;->xwzp:Landroid/os/Handler;
+    sget-object p0, Lrc3;->xwzp:Landroid/os/Handler;
 
     .line 17
     .line 18
@@ -1564,7 +1564,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v1}, Lqi2;->run()V
+    invoke-virtual {v1}, Lbo1;->run()V
 
     .line 33
     .line 34
@@ -1573,7 +1573,7 @@
 
     .line 36
     :cond_0
-    new-instance p0, Lai3;
+    new-instance p0, Ldj3;
 
     .line 37
     .line 38
@@ -1582,11 +1582,11 @@
     .line 39
     .line 40
     .line 41
-    iput-object v1, p0, Lai3;->cjea:Lqi2;
+    iput-object v1, p0, Ldj3;->cjea:Lbo1;
 
     .line 42
     .line 43
-    sget-object p1, Lob3;->xwzp:Landroid/os/Handler;
+    sget-object p1, Lrc3;->xwzp:Landroid/os/Handler;
 
     .line 44
     .line 45
@@ -1601,7 +1601,7 @@
     :catch_0
     :goto_0
     :try_start_0
-    iget-object p1, p0, Lai3;->cjea:Lqi2;
+    iget-object p1, p0, Ldj3;->cjea:Lbo1;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1641,7 +1641,7 @@
     const/4 p0, 0x0
 
     .line 62
-    aget-object p0, v5, p0
+    aget-object p0, v3, p0
 
     .line 63
     .line 64
@@ -1722,7 +1722,7 @@
     .line 29
     .line 30
     .line 31
-    invoke-static {}, Lqc3;->n()Landroid/content/Context;
+    invoke-static {}, Ltd3;->n()Landroid/content/Context;
 
     .line 32
     .line 33
@@ -1746,7 +1746,7 @@
     move-result-object p0
 
     .line 43
-    sget v2, Lh21;->tfhs:I
+    sget v2, Lg31;->tfhs:I
 
     .line 44
     .line 45
@@ -1790,7 +1790,7 @@
     move-result-object p1
 
     .line 65
-    sget-object v0, Lqc3;->nvkl:Landroid/content/Context;
+    sget-object v0, Ltd3;->nvkl:Landroid/content/Context;
 
     .line 66
     .line 67
@@ -1814,20 +1814,20 @@
     move-result v0
 
     .line 5
-    new-instance v1, Lc8;
+    new-instance v1, Le8;
 
     .line 6
     .line 7
-    const/16 v2, 0x9
+    const/16 v2, 0xa
 
     .line 8
     .line 9
-    invoke-direct {v1, p0, v0, p1, v2}, Lc8;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
+    invoke-direct {v1, p0, v0, p1, v2}, Le8;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
 
     .line 10
     .line 11
     .line 12
-    invoke-static {v1}, Lob3;->xwzp(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lrc3;->xwzp(Ljava/lang/Runnable;)V
 
     .line 13
     .line 14
@@ -1835,15 +1835,15 @@
     return-void
 .end method
 
-.method public register(Lyi2;)V
+.method public register(Lak2;)V
     .locals 1
 
     .line 1
-    new-instance v0, Luj2;
+    new-instance v0, Lxk2;
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Luj2;-><init>(Lyi2;)V
+    invoke-direct {v0, p1}, Lxk2;-><init>(Lak2;)V
 
     .line 4
     .line 5
@@ -1852,7 +1852,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Lyi2;->bgdu()Landroid/content/ComponentName;
+    invoke-virtual {p1}, Lak2;->bgdu()Landroid/content/ComponentName;
 
     .line 9
     .line 10
@@ -1905,19 +1905,19 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lrj2;
+    new-instance v0, Luk2;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p0, p1, v1}, Lrj2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;I)V
+    invoke-direct {v0, p0, p1, v1}, Luk2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;I)V
 
     .line 5
     .line 6
     .line 7
-    invoke-static {v0}, Lob3;->xwzp(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lrc3;->xwzp(Ljava/lang/Runnable;)V
 
     .line 8
     .line 9
@@ -1954,19 +1954,19 @@
 
     .line 12
     :goto_0
-    new-instance v0, Lqj2;
+    new-instance v0, Ltk2;
 
     .line 13
     .line 14
     const/4 v1, 0x1
 
     .line 15
-    invoke-direct {v0, p0, p1, p2, v1}, Lqj2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;II)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ltk2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;II)V
 
     .line 16
     .line 17
     .line 18
-    invoke-static {v0}, Lob3;->xwzp(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lrc3;->xwzp(Ljava/lang/Runnable;)V
 
     .line 19
     .line 20
@@ -1986,19 +1986,19 @@
     move-result v0
 
     .line 5
-    new-instance v1, Lqj2;
+    new-instance v1, Ltk2;
 
     .line 6
     .line 7
     const/4 v2, 0x0
 
     .line 8
-    invoke-direct {v1, p0, p1, v0, v2}, Lqj2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;II)V
+    invoke-direct {v1, p0, p1, v0, v2}, Ltk2;-><init>(Lcom/topjohnwu/superuser/internal/RootServiceServer;Landroid/content/ComponentName;II)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v1}, Lob3;->xwzp(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lrc3;->xwzp(Ljava/lang/Runnable;)V
 
     .line 12
     .line 13

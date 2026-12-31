@@ -1,316 +1,20 @@
 .class public final Lw81;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Loa3;
+.implements Lcn1;
+.implements Lm81;
 
 
-# static fields
-.field public static final a:Lu81;
+# instance fields
+.field public final synthetic cjea:Lm81;
 
-.field public static final b:Li93;
-
-.field public static final bgdu:Lu81;
-
-.field public static final c:Lw81$rqym;
-
-.field public static final cjea:Lu81;
-
-.field public static final mpow:Lu81;
-
-.field public static final nvkl:Lu81;
-
-.field public static final rqym:Lu81;
-
-.field public static final tfhs:Lu81;
-
-.field public static final xwzp:Lu81;
+.field public final mpow:Lbc1;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 8
-
-    .line 1
-    new-instance v0, Lu81;
-
-    .line 2
-    .line 3
-    const-string v1, "seconds"
-
-    .line 4
-    .line 5
-    const-string v2, "nanos"
-
-    .line 6
-    .line 7
-    filled-new-array {v1, v2}, [Ljava/lang/String;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v3
-
-    .line 11
-    const/4 v4, 0x2
-
-    .line 12
-    invoke-direct {v0, v3, v4}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 13
-    .line 14
-    .line 15
-    sput-object v0, Lw81;->xwzp:Lu81;
-
-    .line 16
-    .line 17
-    new-instance v0, Lu81;
-
-    .line 18
-    .line 19
-    filled-new-array {v1, v2}, [Ljava/lang/String;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v1
-
-    .line 23
-    const/4 v2, 0x3
-
-    .line 24
-    invoke-direct {v0, v1, v2}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 25
-    .line 26
-    .line 27
-    sput-object v0, Lw81;->rqym:Lu81;
-
-    .line 28
-    .line 29
-    new-instance v0, Lu81;
-
-    .line 30
-    .line 31
-    const-string v1, "year"
-
-    .line 32
-    .line 33
-    const-string v2, "month"
-
-    .line 34
-    .line 35
-    const-string v3, "day"
-
-    .line 36
-    .line 37
-    filled-new-array {v1, v2, v3}, [Ljava/lang/String;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v4
-
-    .line 41
-    const/4 v5, 0x4
-
-    .line 42
-    invoke-direct {v0, v4, v5}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 43
-    .line 44
-    .line 45
-    sput-object v0, Lw81;->nvkl:Lu81;
-
-    .line 46
-    .line 47
-    new-instance v0, Lu81;
-
-    .line 48
-    .line 49
-    const-string v4, "second"
-
-    .line 50
-    .line 51
-    const-string v5, "nano"
-
-    .line 52
-    .line 53
-    const-string v6, "hour"
-
-    .line 54
-    .line 55
-    const-string v7, "minute"
-
-    .line 56
-    .line 57
-    filled-new-array {v6, v7, v4, v5}, [Ljava/lang/String;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v4
-
-    .line 61
-    const/4 v5, 0x5
-
-    .line 62
-    invoke-direct {v0, v4, v5}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 63
-    .line 64
-    .line 65
-    sput-object v0, Lw81;->tfhs:Lu81;
-
-    .line 66
-    .line 67
-    new-instance v0, Lu81;
-
-    .line 68
-    .line 69
-    filled-new-array {v2, v3}, [Ljava/lang/String;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object v3
-
-    .line 73
-    const/4 v4, 0x6
-
-    .line 74
-    invoke-direct {v0, v3, v4}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 75
-    .line 76
-    .line 77
-    sput-object v0, Lw81;->bgdu:Lu81;
-
-    .line 78
-    .line 79
-    new-instance v0, Lu81;
-
-    .line 80
-    .line 81
-    const-string v3, "months"
-
-    .line 82
-    .line 83
-    const-string v4, "days"
-
-    .line 84
-    .line 85
-    const-string v5, "years"
-
-    .line 86
-    .line 87
-    filled-new-array {v5, v3, v4}, [Ljava/lang/String;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object v3
-
-    .line 91
-    const/4 v4, 0x7
-
-    .line 92
-    invoke-direct {v0, v3, v4}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 93
-    .line 94
-    .line 95
-    sput-object v0, Lw81;->cjea:Lu81;
-
-    .line 96
-    .line 97
-    new-instance v0, Lu81;
-
-    .line 98
-    .line 99
-    filled-new-array {v1}, [Ljava/lang/String;
-
-    .line 100
-    .line 101
-    .line 102
-    move-result-object v3
-
-    .line 103
-    const/4 v4, 0x0
-
-    .line 104
-    invoke-direct {v0, v3, v4}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 105
-    .line 106
-    .line 107
-    sput-object v0, Lw81;->mpow:Lu81;
-
-    .line 108
-    .line 109
-    new-instance v0, Lu81;
-
-    .line 110
-    .line 111
-    filled-new-array {v1, v2}, [Ljava/lang/String;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object v1
-
-    .line 115
-    const/4 v2, 0x1
-
-    .line 116
-    invoke-direct {v0, v1, v2}, Lu81;-><init>([Ljava/lang/String;I)V
-
-    .line 117
-    .line 118
-    .line 119
-    sput-object v0, Lw81;->a:Lu81;
-
-    .line 120
-    .line 121
-    new-instance v0, Lw81$xwzp;
-
-    .line 122
-    .line 123
-    invoke-direct {v0}, Lw81$xwzp;-><init>()V
-
-    .line 124
-    .line 125
-    .line 126
-    invoke-virtual {v0}, Lj93;->xwzp()Li93;
-
-    .line 127
-    .line 128
-    .line 129
-    move-result-object v0
-
-    .line 130
-    sput-object v0, Lw81;->b:Li93;
-
-    .line 131
-    .line 132
-    new-instance v0, Lw81$rqym;
-
-    .line 133
-    .line 134
-    invoke-direct {v0}, Lw81$rqym;-><init>()V
-
-    .line 135
-    .line 136
-    .line 137
-    sput-object v0, Lw81;->c:Lw81$rqym;
-
-    .line 138
-    .line 139
-    return-void
-.end method
-
-.method public constructor <init>()V
+.method public constructor <init>(Lm81;Lbc1;)V
     .locals 0
 
     .line 1
@@ -319,151 +23,386 @@
     .line 2
     .line 3
     .line 4
+    iput-object p1, p0, Lw81;->cjea:Lm81;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lw81;->mpow:Lbc1;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
-.method public static rqym(Lw01;)Li93;
-    .locals 3
+
+# virtual methods
+.method public final A(IILjava/util/Map;Lcy0;Lcy0;)Lbn1;
+    .locals 0
 
     .line 1
-    invoke-static {}, Ltt2;->l()Ljava/lang/Class;
+    const/4 p0, 0x0
 
     .line 2
+    if-gez p1, :cond_0
+
     .line 3
     .line 4
-    move-result-object v0
+    move p1, p0
 
     .line 5
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :cond_0
+    if-gez p2, :cond_1
 
     .line 6
     .line 7
+    move p2, p0
+
     .line 8
-    new-instance v1, Lsa3;
+    :cond_1
+    const/high16 p0, -0x1000000
 
     .line 9
     .line 10
-    invoke-direct {v1, v0}, Lsa3;-><init>(Ljava/lang/reflect/Type;)V
+    and-int p5, p1, p0
 
     .line 11
     .line 12
+    if-nez p5, :cond_2
+
     .line 13
-    invoke-virtual {p0, v1}, Lw01;->rqym(Lsa3;)Lj93;
-
     .line 14
-    .line 15
-    .line 16
-    move-result-object v0
+    and-int/2addr p0, p2
 
+    .line 15
+    if-nez p0, :cond_2
+
+    .line 16
     .line 17
-    invoke-static {}, Ltt2;->m()Ljava/lang/Class;
+    goto :goto_0
 
     .line 18
+    :cond_2
+    new-instance p0, Ljava/lang/StringBuilder;
+
     .line 19
     .line 20
-    move-result-object v1
+    const-string p5, "Size("
 
     .line 21
-    new-instance v2, Lsa3;
-
     .line 22
-    .line 23
-    invoke-direct {v2, v1}, Lsa3;-><init>(Ljava/lang/reflect/Type;)V
+    invoke-direct {p0, p5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 23
     .line 24
     .line 25
-    .line 26
-    invoke-virtual {p0, v2}, Lw01;->rqym(Lsa3;)Lj93;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 26
     .line 27
     .line 28
-    .line 29
-    move-result-object p0
+    const-string p5, " x "
 
+    .line 29
     .line 30
-    new-instance v1, Ly81;
+    invoke-virtual {p0, p5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 31
     .line 32
-    const/4 v2, 0x0
-
     .line 33
-    invoke-direct {v1, v0, p0, v2}, Ly81;-><init>(Lj93;Lj93;I)V
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 34
     .line 35
     .line 36
-    invoke-virtual {v1}, Lj93;->xwzp()Li93;
+    const-string p5, ") is out of range. Each dimension must be between 0 and 16777215."
 
     .line 37
     .line 38
+    invoke-virtual {p0, p5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
     move-result-object p0
 
-    .line 40
+    .line 45
+    invoke-static {p0}, Lu61;->rqym(Ljava/lang/String;)V
+
+    .line 46
+    .line 47
+    .line 48
+    :goto_0
+    new-instance p0, Lv81;
+
+    .line 49
+    .line 50
+    invoke-direct {p0, p1, p2, p3, p4}, Lv81;-><init>(IILjava/util/Map;Lcy0;)V
+
+    .line 51
+    .line 52
+    .line 53
     return-object p0
 .end method
 
-.method public static xwzp(Ljava/io/Serializable;Ljava/lang/String;Lx91;)V
-    .locals 2
+.method public final C(F)I
+    .locals 0
 
     .line 1
-    if-eqz p0, :cond_0
+    iget-object p0, p0, Lw81;->cjea:Lm81;
 
     .line 2
     .line 3
-    return-void
+    invoke-interface {p0, p1}, Lha0;->C(F)I
 
     .line 4
-    :cond_0
-    new-instance p0, Lt91;
-
     .line 5
     .line 6
-    const-string v0, "Missing "
+    move-result p0
 
     .line 7
-    .line 8
-    const-string v1, " field; at path "
+    return p0
+.end method
 
-    .line 9
-    .line 10
-    invoke-static {v0, p1, v1}, Lrw2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final K(J)J
+    .locals 0
 
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
 
-    .line 14
-    const/4 v0, 0x1
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2}, Lha0;->K(J)J
 
-    .line 15
-    invoke-virtual {p2, v0}, Lx91;->a(Z)Ljava/lang/String;
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p0
 
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p2
+    .line 7
+    return-wide p0
+.end method
 
-    .line 19
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final O(J)F
+    .locals 0
 
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
 
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p1
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2}, Lha0;->O(J)F
 
-    .line 26
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 27
-    .line 28
-    .line 29
-    throw p0
+    .line 7
+    return p0
+.end method
+
+.method public final X(F)J
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Lha0;->X(F)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p0
+
+    .line 7
+    return-wide p0
+.end method
+
+.method public final c()F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Lha0;->c()F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final d0(I)F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Lha0;->d0(I)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final g()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Lm81;->g()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final g0(F)F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Lha0;->g0(F)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final getLayoutDirection()Lbc1;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->mpow:Lbc1;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final i(F)J
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Lha0;->i(F)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p0
+
+    .line 7
+    return-wide p0
+.end method
+
+.method public final j(J)J
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2}, Lha0;->j(J)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p0
+
+    .line 7
+    return-wide p0
+.end method
+
+.method public final k(F)F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Lha0;->k(F)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final rqym()F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Lha0;->rqym()F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final v(J)F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lw81;->cjea:Lm81;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2}, Lha0;->v(J)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
 .end method

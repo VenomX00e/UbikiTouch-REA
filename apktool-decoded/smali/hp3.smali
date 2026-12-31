@@ -1,269 +1,604 @@
 .class public final Lhp3;
-.super Lni2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super La0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final bgdu:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lhp3;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public static final nvkl:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-.field public static final rqym:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+# instance fields
+.field public final a:I
 
-.field public static final tfhs:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final b:I
 
-.field public static final xwzp:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final cjea:I
+
+.field public final mpow:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
     .line 1
-    const-class v0, Ljava/lang/Thread;
+    new-instance v0, Ltn3;
 
     .line 2
     .line 3
-    const-string v1, "xwzp"
+    const/16 v1, 0x15
 
     .line 4
     .line 5
-    const-class v2, Lkp3;
+    invoke-direct {v0, v1}, Ltn3;-><init>(I)V
 
     .line 6
     .line 7
-    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
     .line 8
+    sput-object v0, Lhp3;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 9
     .line 10
-    move-result-object v0
+    return-void
+.end method
+
+.method public constructor <init>(IIII)V
+    .locals 6
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/16 v0, 0x17
+
+    .line 5
+    .line 6
+    const/4 v1, 0x1
+
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-ltz p1, :cond_0
+
+    .line 9
+    .line 10
+    if-gt p1, v0, :cond_0
 
     .line 11
-    sput-object v0, Lhp3;->xwzp:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
     .line 12
+    move v3, v1
+
     .line 13
-    const-string v0, "rqym"
+    goto :goto_0
 
     .line 14
+    :cond_0
+    move v3, v2
+
     .line 15
-    invoke-static {v2, v2, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    :goto_0
+    const-string v4, "Start hour must be in range [0, 23]."
 
     .line 16
     .line 17
+    invoke-static {v4, v3}, Lub3;->l(Ljava/lang/String;Z)V
+
     .line 18
-    move-result-object v0
-
     .line 19
-    sput-object v0, Lhp3;->rqym:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
     .line 20
+    const/16 v3, 0x3b
+
     .line 21
-    const-string v0, "a"
-
     .line 22
+    if-ltz p2, :cond_1
+
     .line 23
-    const-class v1, Llp3;
-
     .line 24
-    .line 25
-    invoke-static {v1, v2, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    if-gt p2, v3, :cond_1
 
+    .line 25
     .line 26
+    move v4, v1
+
     .line 27
+    goto :goto_1
+
     .line 28
-    move-result-object v0
+    :cond_1
+    move v4, v2
 
     .line 29
-    sput-object v0, Lhp3;->nvkl:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    :goto_1
+    const-string v5, "Start minute must be in range [0, 59]."
 
     .line 30
     .line 31
-    const-class v0, Lgp3;
+    invoke-static {v5, v4}, Lub3;->l(Ljava/lang/String;Z)V
 
     .line 32
     .line 33
-    const-string v2, "mpow"
-
     .line 34
-    .line 35
-    invoke-static {v1, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    if-ltz p3, :cond_2
 
+    .line 35
     .line 36
+    if-gt p3, v0, :cond_2
+
     .line 37
     .line 38
-    move-result-object v0
+    move v0, v1
 
     .line 39
-    sput-object v0, Lhp3;->tfhs:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    goto :goto_2
 
     .line 40
+    :cond_2
+    move v0, v2
+
     .line 41
-    const-class v0, Ljava/lang/Object;
+    :goto_2
+    const-string v4, "End hour must be in range [0, 23]."
 
     .line 42
     .line 43
-    const-string v2, "cjea"
+    invoke-static {v4, v0}, Lub3;->l(Ljava/lang/String;Z)V
 
     .line 44
     .line 45
-    invoke-static {v1, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
     .line 46
+    if-ltz p4, :cond_3
+
     .line 47
     .line 48
-    move-result-object v0
+    if-gt p4, v3, :cond_3
 
     .line 49
-    sput-object v0, Lhp3;->bgdu:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
     .line 50
+    move v0, v1
+
     .line 51
+    goto :goto_3
+
+    .line 52
+    :cond_3
+    move v0, v2
+
+    .line 53
+    :goto_3
+    const-string v3, "End minute must be in range [0, 59]."
+
+    .line 54
+    .line 55
+    invoke-static {v3, v0}, Lub3;->l(Ljava/lang/String;Z)V
+
+    .line 56
+    .line 57
+    .line 58
+    add-int v0, p1, p2
+
+    .line 59
+    .line 60
+    add-int/2addr v0, p3
+
+    .line 61
+    add-int/2addr v0, p4
+
+    .line 62
+    if-lez v0, :cond_4
+
+    .line 63
+    .line 64
+    goto :goto_4
+
+    .line 65
+    :cond_4
+    move v1, v2
+
+    .line 66
+    :goto_4
+    const-string v0, "Parameters can\'t be all 0."
+
+    .line 67
+    .line 68
+    invoke-static {v0, v1}, Lub3;->l(Ljava/lang/String;Z)V
+
+    .line 69
+    .line 70
+    .line 71
+    iput p1, p0, Lhp3;->cjea:I
+
+    .line 72
+    .line 73
+    iput p2, p0, Lhp3;->mpow:I
+
+    .line 74
+    .line 75
+    iput p3, p0, Lhp3;->a:I
+
+    .line 76
+    .line 77
+    iput p4, p0, Lhp3;->b:I
+
+    .line 78
+    .line 79
     return-void
 .end method
 
 
 # virtual methods
-.method public final r(Laq3;)Lgp3;
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    sget-object p0, Lgp3;->tfhs:Lgp3;
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lhp3;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lhp3;
+
+    .line 12
+    .line 13
+    iget v1, p0, Lhp3;->cjea:I
+
+    .line 14
+    .line 15
+    iget v3, p1, Lhp3;->cjea:I
+
+    .line 16
+    .line 17
+    if-ne v1, v3, :cond_2
+
+    .line 18
+    .line 19
+    iget v1, p0, Lhp3;->mpow:I
+
+    .line 20
+    .line 21
+    iget v3, p1, Lhp3;->mpow:I
+
+    .line 22
+    .line 23
+    if-ne v1, v3, :cond_2
+
+    .line 24
+    .line 25
+    iget v1, p0, Lhp3;->a:I
+
+    .line 26
+    .line 27
+    iget v3, p1, Lhp3;->a:I
+
+    .line 28
+    .line 29
+    if-ne v1, v3, :cond_2
+
+    .line 30
+    .line 31
+    iget p0, p0, Lhp3;->b:I
+
+    .line 32
+    .line 33
+    iget p1, p1, Lhp3;->b:I
+
+    .line 34
+    .line 35
+    if-ne p0, p1, :cond_2
+
+    .line 36
+    .line 37
+    return v0
+
+    .line 38
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lhp3;->cjea:I
 
     .line 2
     .line 3
-    sget-object v0, Lhp3;->tfhs:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->getAndSet(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget v1, p0, Lhp3;->mpow:I
+
+    .line 8
+    .line 9
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    iget v2, p0, Lhp3;->a:I
+
+    .line 14
+    .line 15
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v2
+
+    .line 19
+    iget p0, p0, Lhp3;->b:I
+
+    .line 20
+    .line 21
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    filled-new-array {v0, v1, v2, p0}, [Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p0
+
+    .line 29
+    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p0
+
+    .line 33
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x75
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
 
     .line 6
     .line 7
     .line 8
-    move-result-object p0
+    const-string v1, "UserPreferredSleepWindow [startHour="
 
     .line 9
-    check-cast p0, Lgp3;
-
     .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 11
+    .line 12
+    .line 13
+    iget v1, p0, Lhp3;->cjea:I
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    const-string v1, ", startMinute="
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    iget v1, p0, Lhp3;->mpow:I
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const-string v1, ", endHour="
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    iget v1, p0, Lhp3;->a:I
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    const-string v1, ", endMinute="
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    iget p0, p0, Lhp3;->b:I
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    const/16 p0, 0x5d
+
+    .line 49
+    .line 50
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p0
+
+    .line 57
     return-object p0
 .end method
 
-.method public final t(Laq3;)Lkp3;
-    .locals 1
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
 
     .line 1
-    sget-object p0, Lkp3;->nvkl:Lkp3;
+    invoke-static {p1}, Lub3;->i(Ljava/lang/Object;)V
 
     .line 2
     .line 3
-    sget-object v0, Lhp3;->nvkl:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
     .line 4
-    .line 5
-    invoke-virtual {v0, p1, p0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->getAndSet(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const/16 p2, 0x4f45
 
+    .line 5
     .line 6
+    invoke-static {p1, p2}, Lhm2;->l(Landroid/os/Parcel;I)I
+
     .line 7
     .line 8
-    move-result-object p0
-
     .line 9
-    check-cast p0, Lkp3;
+    move-result p2
 
     .line 10
+    const/4 v0, 0x1
+
     .line 11
-    return-object p0
-.end method
+    const/4 v1, 0x4
 
-.method public final u(Lkp3;Lkp3;)V
-    .locals 0
+    .line 12
+    invoke-static {p1, v0, v1}, Lhm2;->k(Landroid/os/Parcel;II)V
 
-    .line 1
-    sget-object p0, Lhp3;->rqym:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    .line 13
+    .line 14
+    .line 15
+    iget v0, p0, Lhp3;->cjea:I
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
+    .line 16
+    .line 17
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 4
-    .line 5
-    .line 6
+    .line 18
+    .line 19
+    .line 20
+    const/4 v0, 0x2
+
+    .line 21
+    invoke-static {p1, v0, v1}, Lhm2;->k(Landroid/os/Parcel;II)V
+
+    .line 22
+    .line 23
+    .line 24
+    iget v0, p0, Lhp3;->mpow:I
+
+    .line 25
+    .line 26
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 27
+    .line 28
+    .line 29
+    const/4 v0, 0x3
+
+    .line 30
+    invoke-static {p1, v0, v1}, Lhm2;->k(Landroid/os/Parcel;II)V
+
+    .line 31
+    .line 32
+    .line 33
+    iget v0, p0, Lhp3;->a:I
+
+    .line 34
+    .line 35
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-static {p1, v1, v1}, Lhm2;->k(Landroid/os/Parcel;II)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget p0, p0, Lhp3;->b:I
+
+    .line 42
+    .line 43
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-static {p1, p2}, Lhm2;->o(Landroid/os/Parcel;I)V
+
+    .line 47
+    .line 48
+    .line 49
     return-void
-.end method
-
-.method public final v(Lkp3;Ljava/lang/Thread;)V
-    .locals 0
-
-    .line 1
-    sget-object p0, Lhp3;->xwzp:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final w(Laq3;Lgp3;Lgp3;)Z
-    .locals 0
-
-    .line 1
-    sget-object p0, Lhp3;->tfhs:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1, p2, p3}, Lak2;->o(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Llp3;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final x(Llp3;Ljava/lang/Object;Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    sget-object p0, Lhp3;->bgdu:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1, p2, p3}, Lak2;->o(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Llp3;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final y(Llp3;Lkp3;Lkp3;)Z
-    .locals 0
-
-    .line 1
-    sget-object p0, Lhp3;->nvkl:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1, p2, p3}, Lak2;->o(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Llp3;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
 .end method

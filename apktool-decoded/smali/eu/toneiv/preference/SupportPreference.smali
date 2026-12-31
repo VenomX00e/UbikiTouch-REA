@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/SupportPreference;
 .super Leu/toneiv/preference/AdvancedPreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -248,20 +248,20 @@
     .line 16
     .line 17
     .line 18
-    new-instance p1, Ln7;
+    new-instance p1, Lp7;
 
     .line 19
     .line 20
-    const/16 p2, 0x16
+    const/16 p2, 0x19
 
     .line 21
     .line 22
-    invoke-direct {p1, p2, p0}, Ln7;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, p2, p0}, Lp7;-><init>(ILjava/lang/Object;)V
 
     .line 23
     .line 24
     .line 25
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lx52;)V
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lu62;)V
 
     .line 26
     .line 27
@@ -269,11 +269,11 @@
     return-void
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 4
 
     .line 1
-    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
@@ -282,7 +282,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {p1, v0}, Lp62;->xwzp(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Lm72;->xwzp(I)Landroid/view/View;
 
     .line 7
     .line 8
@@ -338,11 +338,11 @@
     .line 30
     .line 31
     .line 32
-    new-instance v3, Lq03;
+    new-instance v3, Lw13;
 
     .line 33
     .line 34
-    invoke-direct {v3, p0, v1}, Lq03;-><init>(Leu/toneiv/preference/SupportPreference;I)V
+    invoke-direct {v3, p0, v1}, Lw13;-><init>(Leu/toneiv/preference/SupportPreference;I)V
 
     .line 35
     .line 36
@@ -357,7 +357,7 @@
 
     .line 41
     .line 42
-    invoke-virtual {p1, v0}, Lp62;->xwzp(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Lm72;->xwzp(I)Landroid/view/View;
 
     .line 43
     .line 44
@@ -399,14 +399,14 @@
     .line 61
     .line 62
     .line 63
-    new-instance v0, Lq03;
+    new-instance v0, Lw13;
 
     .line 64
     .line 65
     const/4 v1, 0x1
 
     .line 66
-    invoke-direct {v0, p0, v1}, Lq03;-><init>(Leu/toneiv/preference/SupportPreference;I)V
+    invoke-direct {v0, p0, v1}, Lw13;-><init>(Leu/toneiv/preference/SupportPreference;I)V
 
     .line 67
     .line 68

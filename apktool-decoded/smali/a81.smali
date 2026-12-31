@@ -1,133 +1,319 @@
-.class public final enum La81;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final La81;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final enum a:La81;
-
-.field public static final enum b:La81;
-
-.field public static final synthetic c:[La81;
-
-.field public static final enum cjea:La81;
-
-.field public static final enum mpow:La81;
+# instance fields
+.field public final xwzp:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(J)V
+    .locals 0
 
     .line 1
-    new-instance v0, La81;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "IGNORED"
+    .line 4
+    iput-wide p1, p0, La81;->xwzp:J
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static final nvkl(JJ)J
+    .locals 4
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v1, p0, v0
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    long-to-int v1, v1
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    shr-long v2, p2, v0
+
+    .line 7
+    .line 8
+    long-to-int v2, v2
+
+    .line 9
+    add-int/2addr v1, v2
+
+    .line 10
+    const-wide v2, 0xffffffffL
+
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    and-long/2addr p0, v2
+
+    .line 16
+    long-to-int p0, p0
+
+    .line 17
+    and-long p1, p2, v2
+
+    .line 18
+    .line 19
+    long-to-int p1, p1
+
+    .line 20
+    add-int/2addr p0, p1
+
+    .line 21
+    int-to-long p1, v1
+
+    .line 22
+    shl-long/2addr p1, v0
+
+    .line 23
+    int-to-long v0, p0
+
+    .line 24
+    and-long/2addr v0, v2
+
+    .line 25
+    or-long p0, p1, v0
+
+    .line 26
+    .line 27
+    return-wide p0
+.end method
+
+.method public static final rqym(JJ)J
+    .locals 4
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v1, p0, v0
+
+    .line 4
+    .line 5
+    long-to-int v1, v1
+
+    .line 6
+    shr-long v2, p2, v0
+
+    .line 7
+    .line 8
+    long-to-int v2, v2
+
+    .line 9
+    sub-int/2addr v1, v2
+
+    .line 10
+    const-wide v2, 0xffffffffL
+
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    and-long/2addr p0, v2
+
+    .line 16
+    long-to-int p0, p0
+
+    .line 17
+    and-long p1, p2, v2
+
+    .line 18
+    .line 19
+    long-to-int p1, p1
+
+    .line 20
+    sub-int/2addr p0, p1
+
+    .line 21
+    int-to-long p1, v1
+
+    .line 22
+    shl-long/2addr p1, v0
+
+    .line 23
+    int-to-long v0, p0
+
+    .line 24
+    and-long/2addr v0, v2
+
+    .line 25
+    or-long p0, p1, v0
+
+    .line 26
+    .line 27
+    return-wide p0
+.end method
+
+.method public static tfhs(J)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v0, p0, v0
+
+    .line 4
+    .line 5
+    long-to-int v0, v0
+
+    .line 6
+    const-wide v1, 0xffffffffL
 
     .line 7
     .line 8
     .line 9
-    sput-object v0, La81;->cjea:La81;
-
     .line 10
     .line 11
-    new-instance v1, La81;
+    and-long/2addr p0, v1
 
     .line 12
+    long-to-int p0, p0
+
     .line 13
-    const-string v2, "SCHEDULED"
+    const-string p1, ", "
 
     .line 14
     .line 15
-    const/4 v3, 0x1
+    const-string v1, ")"
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
+    const-string v2, "("
+
     .line 18
     .line 19
-    sput-object v1, La81;->mpow:La81;
+    invoke-static {v0, v2, p0, p1, v1}, Lvw1;->f(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 20
     .line 21
-    new-instance v2, La81;
-
     .line 22
+    move-result-object p0
+
     .line 23
-    const-string v3, "DEFERRED"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, La81;->a:La81;
-
-    .line 30
-    .line 31
-    new-instance v3, La81;
-
-    .line 32
-    .line 33
-    const-string v4, "IMMINENT"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, La81;->b:La81;
-
-    .line 40
-    .line 41
-    filled-new-array {v0, v1, v2, v3}, [La81;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    sput-object v0, La81;->c:[La81;
-
-    .line 46
-    .line 47
-    new-instance v0, Lej0;
-
-    .line 48
-    .line 49
-    return-void
+    return-object p0
 .end method
 
-.method public static valueOf(Ljava/lang/String;)La81;
-    .locals 1
+.method public static final xwzp(JJ)Z
+    .locals 0
 
     .line 1
-    const-class v0, La81;
+    cmp-long p0, p0, p2
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, La81;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    check-cast p1, La81;
+
+    .line 7
+    .line 8
+    iget-wide v0, p1, La81;->xwzp:J
+
+    .line 9
+    .line 10
+    iget-wide p0, p0, La81;->xwzp:J
+
+    .line 11
+    .line 12
+    cmp-long p0, p0, v0
+
+    .line 13
+    .line 14
+    if-eqz p0, :cond_1
+
+    .line 15
+    .line 16
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 17
+    return p0
+
+    .line 18
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 19
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, La81;->xwzp:J
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, La81;->xwzp:J
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, La81;->tfhs(J)Ljava/lang/String;
 
     .line 4
     .line 5
@@ -135,32 +321,5 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, La81;
-
-    .line 8
-    .line 9
     return-object p0
-.end method
-
-.method public static values()[La81;
-    .locals 1
-
-    .line 1
-    sget-object v0, La81;->c:[La81;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [La81;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

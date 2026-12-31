@@ -1,294 +1,332 @@
-.class public final Lip3;
-.super Lni2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lip3;
+.super Ljava/util/AbstractCollection;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final cjea:[Ljava/lang/Object;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    sput-object v0, Lip3;->cjea:[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    return-void
+.end method
 
 
 # virtual methods
-.method public final r(Laq3;)Lgp3;
+.method public final add(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final addAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public abstract bgdu()Ltp3;
+.end method
+
+.method public abstract cjea()Z
+.end method
+
+.method public final clear()V
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public mpow()[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public rqym()I
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final spliterator()Ljava/util/Spliterator;
     .locals 1
 
     .line 1
-    sget-object p0, Lgp3;->tfhs:Lgp3;
+    const/16 v0, 0x510
 
     .line 2
     .line 3
-    monitor-enter p1
+    invoke-static {p0, v0}, Ljava/util/Spliterators;->spliterator(Ljava/util/Collection;I)Ljava/util/Spliterator;
 
     .line 4
-    :try_start_0
-    iget-object v0, p1, Llp3;->mpow:Lgp3;
-
     .line 5
     .line 6
-    if-eq v0, p0, :cond_0
+    move-result-object p0
 
     .line 7
-    .line 8
-    iput-object p0, p1, Llp3;->mpow:Lgp3;
+    return-object p0
+.end method
 
-    .line 9
-    .line 10
-    goto :goto_0
+.method public tfhs()I
+    .locals 0
 
-    .line 11
-    :catchall_0
-    move-exception p0
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
-    .line 12
-    goto :goto_1
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
 
-    .line 13
-    :cond_0
-    :goto_0
-    monitor-exit p1
-
-    .line 14
-    return-object v0
-
-    .line 15
-    :goto_1
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 16
+    .line 4
+    .line 5
+    .line 6
     throw p0
 .end method
 
-.method public final t(Laq3;)Lkp3;
+.method public final toArray()[Ljava/lang/Object;
     .locals 1
 
+    .line 55
+    sget-object v0, Lip3;->cjea:[Ljava/lang/Object;
+
+    invoke-virtual {p0, v0}, Lip3;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .locals 3
+
     .line 1
-    sget-object p0, Lkp3;->nvkl:Lkp3;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    monitor-enter p1
-
     .line 4
-    :try_start_0
-    iget-object v0, p1, Llp3;->a:Lkp3;
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
 
     .line 5
     .line 6
-    if-eq v0, p0, :cond_0
-
     .line 7
+    move-result v0
+
     .line 8
-    iput-object p0, p1, Llp3;->a:Lkp3;
+    array-length v1, p1
 
     .line 9
-    .line 10
-    goto :goto_0
-
-    .line 11
-    :catchall_0
-    move-exception p0
-
-    .line 12
-    goto :goto_1
-
-    .line 13
-    :cond_0
-    :goto_0
-    monitor-exit p1
-
-    .line 14
-    return-object v0
-
-    .line 15
-    :goto_1
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 16
-    throw p0
-.end method
-
-.method public final u(Lkp3;Lkp3;)V
-    .locals 0
-
-    .line 1
-    iput-object p2, p1, Lkp3;->rqym:Lkp3;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final v(Lkp3;Ljava/lang/Thread;)V
-    .locals 0
-
-    .line 1
-    iput-object p2, p1, Lkp3;->xwzp:Ljava/lang/Thread;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final w(Laq3;Lgp3;Lgp3;)Z
-    .locals 0
-
-    .line 1
-    monitor-enter p1
-
-    .line 2
-    :try_start_0
-    iget-object p0, p1, Llp3;->mpow:Lgp3;
-
-    .line 3
-    .line 4
-    if-ne p0, p2, :cond_0
-
-    .line 5
-    .line 6
-    iput-object p3, p1, Llp3;->mpow:Lgp3;
-
-    .line 7
-    .line 8
-    monitor-exit p1
-
-    .line 9
-    const/4 p0, 0x1
+    if-ge v1, v0, :cond_2
 
     .line 10
-    return p0
-
     .line 11
-    :catchall_0
-    move-exception p0
+    invoke-virtual {p0}, Lip3;->mpow()[Ljava/lang/Object;
 
     .line 12
-    goto :goto_0
-
     .line 13
-    :cond_0
-    monitor-exit p1
-
     .line 14
-    const/4 p0, 0x0
+    move-result-object v2
 
     .line 15
-    return p0
+    if-nez v2, :cond_1
 
     .line 16
-    :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 17
-    throw p0
-.end method
+    if-eqz v1, :cond_0
 
-.method public final x(Llp3;Ljava/lang/Object;Ljava/lang/Object;)Z
-    .locals 0
+    .line 18
+    .line 19
+    const/4 v1, 0x0
 
-    .line 1
-    monitor-enter p1
+    .line 20
+    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    .line 2
-    :try_start_0
-    iget-object p0, p1, Llp3;->cjea:Ljava/lang/Object;
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
 
-    .line 3
-    .line 4
-    if-ne p0, p2, :cond_0
+    .line 24
+    :cond_0
+    invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    .line 5
-    .line 6
-    iput-object p3, p1, Llp3;->cjea:Ljava/lang/Object;
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
 
-    .line 7
-    .line 8
-    monitor-exit p1
-
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
-    :catchall_0
-    move-exception p0
-
-    .line 12
+    .line 28
     goto :goto_0
 
-    .line 13
-    :cond_0
-    monitor-exit p1
+    .line 29
+    :cond_1
+    invoke-virtual {p0}, Lip3;->tfhs()I
 
-    .line 14
-    const/4 p0, 0x0
+    .line 30
+    .line 31
+    .line 32
+    move-result v0
 
-    .line 15
-    return p0
+    .line 33
+    invoke-virtual {p0}, Lip3;->rqym()I
 
-    .line 16
+    .line 34
+    .line 35
+    .line 36
+    move-result p0
+
+    .line 37
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p1
+
+    .line 41
+    invoke-static {v2, v0, p0, p1}, Ljava/util/Arrays;->copyOfRange([Ljava/lang/Object;IILjava/lang/Class;)[Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p0
+
+    .line 45
+    return-object p0
+
+    .line 46
+    :cond_2
+    if-le v1, v0, :cond_3
+
+    .line 47
+    .line 48
+    const/4 v1, 0x0
+
+    .line 49
+    aput-object v1, p1, v0
+
+    .line 50
+    .line 51
+    :cond_3
     :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {p0, p1}, Lip3;->xwzp([Ljava/lang/Object;)I
 
-    .line 17
-    throw p0
+    .line 52
+    .line 53
+    .line 54
+    return-object p1
 .end method
 
-.method public final y(Llp3;Lkp3;Lkp3;)Z
-    .locals 0
-
-    .line 1
-    monitor-enter p1
-
-    .line 2
-    :try_start_0
-    iget-object p0, p1, Llp3;->a:Lkp3;
-
-    .line 3
-    .line 4
-    if-ne p0, p2, :cond_0
-
-    .line 5
-    .line 6
-    iput-object p3, p1, Llp3;->a:Lkp3;
-
-    .line 7
-    .line 8
-    monitor-exit p1
-
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
-    :catchall_0
-    move-exception p0
-
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    monitor-exit p1
-
-    .line 14
-    const/4 p0, 0x0
-
-    .line 15
-    return p0
-
-    .line 16
-    :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 17
-    throw p0
+.method public abstract xwzp([Ljava/lang/Object;)I
 .end method

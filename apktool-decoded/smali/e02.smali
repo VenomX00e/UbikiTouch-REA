@@ -1,165 +1,131 @@
 .class public final Le02;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lk02;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final a:Lav1;
-
-.field public final bgdu:Lav1;
-
-.field public final cjea:Lav1;
-
-.field public final mpow:Lav1;
-
-.field public final nvkl:Lav1;
-
-.field public final rqym:Lav1;
-
-.field public final tfhs:Lav1;
-
-.field public final xwzp:Llw2;
+# static fields
+.field public static final nvkl:Le02;
 
 
 # direct methods
-.method public constructor <init>(Lvb;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Le02;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    new-instance v0, Llw2;
+    const/4 v2, 0x1
 
     .line 5
+    invoke-direct {v0, v1, v2, v2}, Lk02;-><init>(III)V
+
     .line 6
-    invoke-direct {v0, p1}, Llw2;-><init>(Lgx0;)V
+    .line 7
+    .line 8
+    sput-object v0, Le02;->nvkl:Le02;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final xwzp(Lnz0;Lvk;Luw2;Lwh2;Ll02;)V
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    invoke-virtual {p1, p0}, Lnz0;->tfhs(I)Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p0
+
+    .line 6
+    check-cast p0, Lef2;
 
     .line 7
     .line 8
+    iget-object p1, p4, Lwh2;->b:Lks1;
+
     .line 9
-    iput-object v0, p0, Le02;->xwzp:Llw2;
-
     .line 10
+    if-eqz p1, :cond_0
+
     .line 11
-    new-instance p1, Lav1;
-
     .line 12
+    invoke-virtual {p1, p0}, Lks1;->mpow(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 13
-    const/4 v0, 0x6
-
     .line 14
-    invoke-direct {p1, v0}, Lav1;-><init>(I)V
-
     .line 15
-    .line 16
-    .line 17
-    iput-object p1, p0, Le02;->rqym:Lav1;
+    move-result-object p0
 
+    .line 16
+    check-cast p0, Lc32;
+
+    .line 17
     .line 18
+    goto :goto_0
+
     .line 19
-    new-instance p1, Lav1;
+    :cond_0
+    const/4 p0, 0x0
 
     .line 20
-    .line 21
-    const/4 v0, 0x7
+    :goto_0
+    if-eqz p0, :cond_2
 
+    .line 21
     .line 22
-    invoke-direct {p1, v0}, Lav1;-><init>(I)V
+    iget-object p1, p4, Lwh2;->c:Ljava/util/ArrayList;
 
     .line 23
     .line 24
+    if-nez p1, :cond_1
+
     .line 25
-    iput-object p1, p0, Le02;->nvkl:Lav1;
-
     .line 26
+    new-instance p1, Ljava/util/ArrayList;
+
     .line 27
-    new-instance p1, Lav1;
-
     .line 28
-    .line 29
-    const/16 v0, 0x8
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
+    .line 29
     .line 30
     .line 31
-    invoke-direct {p1, v0}, Lav1;-><init>(I)V
+    iput-object p1, p4, Lwh2;->c:Ljava/util/ArrayList;
 
     .line 32
     .line 33
+    :cond_1
+    iget-object p2, p4, Lwh2;->bgdu:Lus1;
+
     .line 34
-    iput-object p1, p0, Le02;->tfhs:Lav1;
-
     .line 35
-    .line 36
-    new-instance p1, Lav1;
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 36
     .line 37
     .line 38
-    const/16 v0, 0x9
+    iget-object p0, p0, Lc32;->mpow:Lus1;
 
     .line 39
     .line 40
-    invoke-direct {p1, v0}, Lav1;-><init>(I)V
+    iput-object p0, p4, Lwh2;->bgdu:Lus1;
 
     .line 41
     .line 42
-    .line 43
-    iput-object p1, p0, Le02;->bgdu:Lav1;
-
-    .line 44
-    .line 45
-    new-instance p1, Lav1;
-
-    .line 46
-    .line 47
-    const/16 v0, 0xa
-
-    .line 48
-    .line 49
-    invoke-direct {p1, v0}, Lav1;-><init>(I)V
-
-    .line 50
-    .line 51
-    .line 52
-    iput-object p1, p0, Le02;->cjea:Lav1;
-
-    .line 53
-    .line 54
-    new-instance p1, Lav1;
-
-    .line 55
-    .line 56
-    const/16 v0, 0xb
-
-    .line 57
-    .line 58
-    invoke-direct {p1, v0}, Lav1;-><init>(I)V
-
-    .line 59
-    .line 60
-    .line 61
-    iput-object p1, p0, Le02;->mpow:Lav1;
-
-    .line 62
-    .line 63
-    new-instance p1, Lav1;
-
-    .line 64
-    .line 65
-    const/16 v0, 0xc
-
-    .line 66
-    .line 67
-    invoke-direct {p1, v0}, Lav1;-><init>(I)V
-
-    .line 68
-    .line 69
-    .line 70
-    iput-object p1, p0, Le02;->a:Lav1;
-
-    .line 71
-    .line 72
+    :cond_2
     return-void
 .end method

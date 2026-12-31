@@ -1,37 +1,48 @@
-.class public final Lz71;
+.class public abstract Lz71;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public nvkl:Ljava/lang/Object;
-
-.field public rqym:I
-
-.field public final xwzp:Lhe2;
+# static fields
+.field public static final xwzp:Lwr1;
 
 
 # direct methods
-.method public constructor <init>(Lhe2;ILjava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lwr1;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    iput-object p1, p0, Lz71;->xwzp:Lhe2;
+    invoke-direct {v0, v1}, Lwr1;-><init>(I)V
 
     .line 5
     .line 6
-    iput p2, p0, Lz71;->rqym:I
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lz71;->nvkl:Ljava/lang/Object;
+    sput-object v0, Lz71;->xwzp:Lwr1;
 
+    .line 8
     .line 9
-    .line 10
     return-void
+.end method
+
+.method public static final xwzp()Lwr1;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lwr1;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lwr1;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
 .end method

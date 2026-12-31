@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/ui/about/ActivityAbout;
-.super Lkp;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lop;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 .field public b:Landroid/content/Context;
 
-.field public c:Lq6;
+.field public c:Ls6;
 
 .field public cjea:Ljava/util/ArrayList;
 
@@ -20,7 +20,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
@@ -93,16 +93,16 @@
 
     .line 2
     .line 3
-    invoke-super/range {p0 .. p1}, Lkp;->onCreate(Landroid/os/Bundle;)V
+    invoke-super/range {p0 .. p1}, Lop;->onCreate(Landroid/os/Bundle;)V
 
     .line 4
     .line 5
     .line 6
-    sget v1, Lmb2;->activity_about:I
+    sget v1, Lic2;->activity_about:I
 
     .line 7
     .line 8
-    invoke-static {v0, v1}, Ls70;->nvkl(Landroid/app/Activity;I)Lef3;
+    invoke-static {v0, v1}, Lz70;->nvkl(Landroid/app/Activity;I)Lhg3;
 
     .line 9
     .line 10
@@ -110,7 +110,7 @@
     move-result-object v1
 
     .line 12
-    check-cast v1, Lr6;
+    check-cast v1, Lt6;
 
     .line 13
     .line 14
@@ -126,19 +126,19 @@
 
     .line 19
     .line 20
-    iget-object v2, v1, Lr6;->e:Le63;
+    iget-object v2, v1, Lt6;->e:Lj73;
 
     .line 21
     .line 22
-    iget-object v3, v1, Lr6;->g:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, v1, Lt6;->g:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 23
     .line 24
-    iget-object v2, v2, Le63;->e:Landroidx/appcompat/widget/Toolbar;
+    iget-object v2, v2, Lj73;->e:Landroidx/appcompat/widget/Toolbar;
 
     .line 25
     .line 26
-    sget v4, Lub2;->about:I
+    sget v4, Lqc2;->about:I
 
     .line 27
     .line 28
@@ -147,12 +147,12 @@
     .line 29
     .line 30
     .line 31
-    invoke-virtual {v0, v2}, Lph;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-virtual {v0, v2}, Lrh;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 32
     .line 33
     .line 34
-    invoke-virtual {v0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {v0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 35
     .line 36
@@ -167,7 +167,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {v0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {v0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 42
     .line 43
@@ -175,40 +175,40 @@
     move-result-object v4
 
     .line 45
-    invoke-virtual {v4, v5}, Lw2;->g(Z)V
+    invoke-virtual {v4, v5}, Ly2;->g(Z)V
 
     .line 46
     .line 47
     .line 48
     :cond_0
-    invoke-static {v2}, Lqk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-static {v2}, Ltk;->mpow(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 49
     .line 50
     .line 51
-    iget-object v2, v1, Lr6;->e:Le63;
+    iget-object v2, v1, Lt6;->e:Lj73;
 
     .line 52
     .line 53
-    iget-object v2, v2, Lef3;->nvkl:Landroid/view/View;
+    iget-object v2, v2, Lhg3;->nvkl:Landroid/view/View;
 
     .line 54
     .line 55
-    invoke-static {v2}, Lqk;->T(Landroid/view/View;)V
+    invoke-static {v2}, Ltk;->U(Landroid/view/View;)V
 
     .line 56
     .line 57
     .line 58
-    invoke-static {v3}, Lqk;->V(Landroid/view/View;)V
+    invoke-static {v3}, Ltk;->W(Landroid/view/View;)V
 
     .line 59
     .line 60
     .line 61
-    iget-object v1, v1, Lr6;->f:Landroid/view/View;
+    iget-object v1, v1, Lt6;->f:Landroid/view/View;
 
     .line 62
     .line 63
-    invoke-static {v1}, Lqk;->U(Landroid/view/View;)V
+    invoke-static {v1}, Ltk;->V(Landroid/view/View;)V
 
     .line 64
     .line 65
@@ -1669,7 +1669,7 @@
     .line 830
     .line 831
     .line 832
-    sget v2, Lub2;->app_name:I
+    sget v2, Lqc2;->app_name:I
 
     .line 833
     .line 834
@@ -1737,7 +1737,7 @@
 
     .line 864
     .line 865
-    invoke-static {v2}, Ls90;->bgdu(Landroid/content/pm/PackageInfo;)J
+    invoke-static {v2}, Lz90;->bgdu(Landroid/content/pm/PackageInfo;)J
 
     .line 866
     .line 867
@@ -1817,7 +1817,7 @@
 
     .line 902
     .line 903
-    sget v2, Lub2;->changelog_name:I
+    sget v2, Lqc2;->changelog_name:I
 
     .line 904
     .line 905
@@ -1837,7 +1837,7 @@
 
     .line 912
     .line 913
-    invoke-static {v2}, Lyv;->bgdu(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lbw;->bgdu(Landroid/content/Context;)Ljava/lang/String;
 
     .line 914
     .line 915
@@ -1849,7 +1849,7 @@
 
     .line 918
     .line 919
-    sget v2, Lub2;->translations_short:I
+    sget v2, Lqc2;->translations_short:I
 
     .line 920
     .line 921
@@ -1865,7 +1865,7 @@
 
     .line 926
     .line 927
-    sget v2, Lub2;->translations:I
+    sget v2, Lqc2;->translations:I
 
     .line 928
     .line 929
@@ -1881,7 +1881,7 @@
 
     .line 934
     .line 935
-    sget v2, Lub2;->translations_description_helper:I
+    sget v2, Lqc2;->translations_description_helper:I
 
     .line 936
     .line 937
@@ -1897,7 +1897,7 @@
 
     .line 942
     .line 943
-    sget v2, Lub2;->contact_us:I
+    sget v2, Lqc2;->contact_us:I
 
     .line 944
     .line 945
@@ -1913,7 +1913,7 @@
 
     .line 950
     .line 951
-    sget v2, Lub2;->eula:I
+    sget v2, Lqc2;->eula:I
 
     .line 952
     .line 953
@@ -1929,7 +1929,7 @@
 
     .line 958
     .line 959
-    sget v2, Lub2;->eula_description:I
+    sget v2, Lqc2;->eula_description:I
 
     .line 960
     .line 961
@@ -1945,7 +1945,7 @@
 
     .line 966
     .line 967
-    sget v2, Lub2;->privacy_policy:I
+    sget v2, Lqc2;->privacy_policy:I
 
     .line 968
     .line 969
@@ -1961,7 +1961,7 @@
 
     .line 974
     .line 975
-    sget v2, Lub2;->privacy_description:I
+    sget v2, Lqc2;->privacy_description:I
 
     .line 976
     .line 977
@@ -1981,7 +1981,7 @@
 
     .line 984
     .line 985
-    new-instance v3, Lka;
+    new-instance v3, Lma;
 
     .line 986
     .line 987
@@ -1989,7 +1989,7 @@
 
     .line 988
     .line 989
-    invoke-direct {v3, v1, v4, v0}, Lka;-><init>(Leu/toneiv/ubktouch/model/about/Application;Ljava/util/ArrayList;Leu/toneiv/ubktouch/ui/about/ActivityAbout;)V
+    invoke-direct {v3, v1, v4, v0}, Lma;-><init>(Leu/toneiv/ubktouch/model/about/Application;Ljava/util/ArrayList;Leu/toneiv/ubktouch/ui/about/ActivityAbout;)V
 
     .line 990
     .line 991
@@ -2003,7 +2003,7 @@
 
     .line 996
     .line 997
-    new-instance v2, Lp6;
+    new-instance v2, Lr6;
 
     .line 998
     .line 999
@@ -2012,16 +2012,16 @@
     .line 1000
     .line 1001
     .line 1002
-    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->c(Llf2;)V
+    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->c(Log2;)V
 
     .line 1003
     .line 1004
     .line 1005
-    sget v1, Lta2;->bottom_sheet:I
+    sget v1, Lpb2;->bottom_sheet:I
 
     .line 1006
     .line 1007
-    invoke-virtual {v0, v1}, Lph;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v1}, Lrh;->findViewById(I)Landroid/view/View;
 
     .line 1008
     .line 1009
@@ -2029,28 +2029,28 @@
     move-result-object v1
 
     .line 1011
-    invoke-static {v0, v1}, Ld01;->j(Lkp;Landroid/view/View;)V
+    invoke-static {v0, v1}, Lc11;->j(Lop;Landroid/view/View;)V
 
     .line 1012
     .line 1013
     .line 1014
-    new-instance v1, Lq6;
+    new-instance v1, Ls6;
 
     .line 1015
     .line 1016
     const/4 v4, 0x0
 
     .line 1017
-    invoke-direct {v1, v0, v4}, Lq6;-><init>(Lph;I)V
+    invoke-direct {v1, v0, v4}, Ls6;-><init>(Lrh;I)V
 
     .line 1018
     .line 1019
     .line 1020
-    iput-object v1, v0, Leu/toneiv/ubktouch/ui/about/ActivityAbout;->c:Lq6;
+    iput-object v1, v0, Leu/toneiv/ubktouch/ui/about/ActivityAbout;->c:Ls6;
 
     .line 1021
     .line 1022
-    invoke-virtual {v0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {v0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 1023
     .line 1024
@@ -2058,11 +2058,11 @@
     move-result-object v1
 
     .line 1026
-    iget-object v2, v0, Leu/toneiv/ubktouch/ui/about/ActivityAbout;->c:Lq6;
+    iget-object v2, v0, Leu/toneiv/ubktouch/ui/about/ActivityAbout;->c:Ls6;
 
     .line 1027
     .line 1028
-    invoke-virtual {v1, v0, v2}, Lkx1;->xwzp(Lbf1;Lcx1;)V
+    invoke-virtual {v1, v0, v2}, Lhy1;->xwzp(Lzf1;Lzx1;)V
 
     .line 1029
     .line 1030
@@ -2074,7 +2074,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Lph;->onDestroy()V
+    invoke-super {p0}, Lrh;->onDestroy()V
 
     .line 2
     .line 3

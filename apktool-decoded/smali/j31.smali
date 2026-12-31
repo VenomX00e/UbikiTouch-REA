@@ -1,52 +1,235 @@
 .class public final Lj31;
-.super Landroidx/recyclerview/widget/mpow;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ltr3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final cjea:Landroid/widget/TextView;
-
-.field public final synthetic mpow:Ll31;
+.field public final synthetic g:I
 
 
 # direct methods
-.method public constructor <init>(Ll31;Landroid/view/View;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lj31;->mpow:Ll31;
+    iput p1, p0, Lj31;->g:I
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Landroidx/recyclerview/widget/mpow;-><init>(Landroid/view/View;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sget p1, Lra2;->icd_header_txv:I
+    return-void
+.end method
+
+
+# virtual methods
+.method public final s(Landroid/view/View;Landroid/view/ViewGroup$MarginLayoutParams;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lj31;->g:I
+
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 7
     .line 8
-    invoke-virtual {p2, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
     .line 9
-    .line 10
-    .line 11
-    move-result-object p1
+    move-result p0
 
+    .line 10
+    iget p1, p2, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    .line 11
     .line 12
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :goto_0
+    add-int/2addr p0, p1
 
     .line 13
-    .line 14
-    .line 15
-    check-cast p1, Landroid/widget/TextView;
+    return p0
 
+    .line 14
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 15
     .line 16
     .line 17
-    iput-object p1, p0, Lj31;->cjea:Landroid/widget/TextView;
+    move-result p0
 
     .line 18
+    iget p1, p2, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
     .line 19
-    return-void
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :pswitch_1
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p0
+
+    .line 25
+    iget p1, p2, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+
+    .line 26
+    .line 27
+    goto :goto_0
+
+    .line 28
+    nop
+
+    .line 29
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final t()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lj31;->g:I
+
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p0, 0x0
+
+    .line 7
+    return p0
+
+    .line 8
+    :pswitch_0
+    const/4 p0, 0x2
+
+    .line 9
+    return p0
+
+    .line 10
+    :pswitch_1
+    const/4 p0, 0x1
+
+    .line 11
+    return p0
+
+    .line 12
+    nop
+
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final u(ILandroid/view/View;)Landroid/view/ViewPropertyAnimator;
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lj31;->g:I
+
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p2}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    int-to-float p1, p1
+
+    .line 11
+    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+
+    .line 16
+    :pswitch_0
+    invoke-virtual {p2}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p0
+
+    .line 20
+    neg-int p1, p1
+
+    .line 21
+    int-to-float p1, p1
+
+    .line 22
+    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    return-object p0
+
+    .line 27
+    :pswitch_1
+    invoke-virtual {p2}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    int-to-float p1, p1
+
+    .line 32
+    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    return-object p0
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

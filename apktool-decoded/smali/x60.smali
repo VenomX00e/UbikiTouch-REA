@@ -1,115 +1,97 @@
 .class public final synthetic Lx60;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic a:Ljava/util/ArrayList;
-
-.field public final synthetic b:Leu/toneiv/ubktouch/action/model/Action;
-
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lh70;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lh70;Ljava/util/ArrayList;Leu/toneiv/ubktouch/action/model/Action;I)V
-    .locals 0
-
-    .line 1
-    iput p4, p0, Lx60;->cjea:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lx60;->mpow:Lh70;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lx60;->a:Ljava/util/ArrayList;
-
-    .line 6
-    .line 7
-    iput-object p3, p0, Lx60;->b:Leu/toneiv/ubktouch/action/model/Action;
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
+.implements Ljava/util/function/Predicate;
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final test(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget v0, p0, Lx60;->cjea:I
+    check-cast p1, Lva0;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lx60;->b:Leu/toneiv/ubktouch/action/model/Action;
+    iget-object p0, p1, Lva0;->xwzp:Leu/toneiv/ubktouch/action/model/Action;
 
     .line 4
     .line 5
-    iget-object v2, p0, Lx60;->a:Ljava/util/ArrayList;
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/action/model/Action;->getText()Ljava/lang/String;
 
     .line 6
     .line 7
-    iget-object p0, p0, Lx60;->mpow:Lh70;
-
     .line 8
+    move-result-object p0
+
     .line 9
-    packed-switch v0, :pswitch_data_0
+    sget-object p1, Lo70;->E:Ljava/util/List;
 
     .line 10
     .line 11
-    .line 12
-    invoke-virtual {v1}, Leu/toneiv/ubktouch/action/model/Action;->isCursorFeedback()Z
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
+    .line 12
     .line 13
     .line 14
+    move-result-object p1
+
     .line 15
-    move-result v0
+    :cond_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 16
-    invoke-virtual {p0, v2, v0}, Lh70;->q(Ljava/util/ArrayList;Z)V
-
     .line 17
     .line 18
+    move-result v0
+
     .line 19
-    return-void
+    const/4 v1, 0x1
 
     .line 20
-    :pswitch_0
-    invoke-virtual {v1}, Leu/toneiv/ubktouch/action/model/Action;->isCursorFeedback()Z
+    if-eqz v0, :cond_1
 
     .line 21
     .line 22
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
     .line 23
-    move-result v0
-
     .line 24
-    invoke-virtual {p0, v2, v0}, Lh70;->q(Ljava/util/ArrayList;Z)V
-
     .line 25
-    .line 26
-    .line 27
-    return-void
+    move-result-object v0
 
+    .line 26
+    check-cast v0, Ljava/lang/String;
+
+    .line 27
     .line 28
-    nop
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    if-eqz v0, :cond_0
+
+    .line 33
+    .line 34
+    move p0, v1
+
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 37
+    :goto_0
+    xor-int/2addr p0, v1
+
+    .line 38
+    return p0
 .end method

@@ -1,886 +1,985 @@
 .class public final Lc13;
-.super Lak2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/Collection;
+.implements Lab1;
 
 
 # instance fields
-.field public final synthetic nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+.field public final synthetic cjea:I
 
-.field public rqym:I
-
-.field public xwzp:I
+.field public final mpow:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    iput v0, p0, Lc13;->cjea:I
+
     .line 3
     .line 4
-    iput-object p1, p0, Lc13;->nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    sget v0, Ln02;->xwzp:I
 
     .line 5
     .line 6
-    const/4 p1, -0x1
+    new-instance v0, Lfs1;
 
     .line 7
-    iput p1, p0, Lc13;->rqym:I
-
     .line 8
+    const/4 v1, 0x6
+
     .line 9
+    invoke-direct {v0, v1}, Lfs1;-><init>(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object v0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public constructor <init>(Lks1;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Lc13;->cjea:I
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 18
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lc13;->mpow:Ljava/lang/Object;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/view/View;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public final h(Landroid/view/View;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lc13;->rqym:I
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p2
-
-    .line 7
-    iput p2, p0, Lc13;->xwzp:I
-
-    .line 8
-    .line 9
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p1
-
-    .line 13
-    if-eqz p1, :cond_0
-
-    .line 14
-    .line 15
-    iget-object p0, p0, Lc13;->nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    .line 16
-    .line 17
-    const/4 p2, 0x1
-
-    .line 18
-    iput-boolean p2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->b:Z
-
-    .line 19
-    .line 20
-    invoke-interface {p1, p2}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
-
-    .line 21
-    .line 22
-    .line 23
-    const/4 p1, 0x0
-
-    .line 24
-    iput-boolean p1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->b:Z
-
-    .line 25
-    .line 26
-    :cond_0
-    return-void
-.end method
-
-.method public final i(I)V
+.method public final add(Ljava/lang/Object;)Z
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lc13;->nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    iget v0, p0, Lc13;->cjea:I
 
     .line 2
     .line 3
-    iget-object p0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->mpow:Lwp;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    if-eqz p0, :cond_2
-
     .line 6
-    .line 7
-    iget-object p0, p0, Lwp;->cjea:Laq;
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Laq;->m:Lyp;
-
-    .line 10
-    .line 11
-    if-eqz p1, :cond_1
-
-    .line 12
-    .line 13
-    const/4 v0, 0x1
-
-    .line 14
-    if-eq p1, v0, :cond_0
-
-    .line 15
-    .line 16
-    const/4 v0, 0x2
-
-    .line 17
-    if-eq p1, v0, :cond_0
-
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    invoke-static {}, Ley;->l()Ley;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p1
-
-    .line 24
-    invoke-virtual {p1, p0}, Ley;->t(Lyp;)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :cond_1
-    invoke-static {}, Ley;->l()Ley;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p1
-
-    .line 32
-    invoke-virtual {p1, p0}, Ley;->u(Lyp;)V
-
-    .line 33
-    .line 34
-    .line 35
-    :cond_2
-    :goto_0
-    return-void
-.end method
-
-.method public final j(Landroid/view/View;II)V
-    .locals 3
-
-    .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p3
-
-    .line 5
-    int-to-float p3, p3
-
-    .line 6
-    iget-object v0, p0, Lc13;->nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 7
     .line 8
-    iget v1, v0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->d:F
+    const-string p1, "Operation is not supported for read-only collection"
 
     .line 9
     .line 10
-    mul-float/2addr p3, v1
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
     .line 11
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
     .line 12
     .line 13
+    throw p0
+
     .line 14
-    move-result v1
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
 
     .line 15
-    int-to-float v1, v1
-
     .line 16
-    iget v0, v0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->e:F
+    check-cast p0, Lfs1;
 
     .line 17
     .line 18
-    mul-float/2addr v1, v0
+    invoke-virtual {p0, p1}, Lfs1;->xwzp(Ljava/lang/Object;)Z
 
     .line 19
-    iget p0, p0, Lc13;->xwzp:I
-
     .line 20
     .line 21
-    sub-int/2addr p2, p0
+    move-result p0
 
     .line 22
-    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p0
-
-    .line 26
-    int-to-float p0, p0
-
-    .line 27
-    cmpg-float p2, p0, p3
-
-    .line 28
-    .line 29
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 30
-    .line 31
-    if-gtz p2, :cond_0
-
-    .line 32
-    .line 33
-    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
-
-    .line 34
-    .line 35
-    .line 36
-    return-void
-
-    .line 37
-    :cond_0
-    cmpl-float p2, p0, v1
-
-    .line 38
-    .line 39
-    const/4 v2, 0x0
-
-    .line 40
-    if-ltz p2, :cond_1
-
-    .line 41
-    .line 42
-    invoke-virtual {p1, v2}, Landroid/view/View;->setAlpha(F)V
-
-    .line 43
-    .line 44
-    .line 45
-    return-void
-
-    .line 46
-    :cond_1
-    sub-float/2addr p0, p3
-
-    .line 47
-    sub-float/2addr v1, p3
-
-    .line 48
-    div-float/2addr p0, v1
-
-    .line 49
-    sub-float p0, v0, p0
-
-    .line 50
-    .line 51
-    invoke-static {v2, p0}, Ljava/lang/Math;->max(FF)F
-
-    .line 52
-    .line 53
-    .line 54
-    move-result p0
-
-    .line 55
-    invoke-static {p0, v0}, Ljava/lang/Math;->min(FF)F
-
-    .line 56
-    .line 57
-    .line 58
-    move-result p0
-
-    .line 59
-    invoke-virtual {p1, p0}, Landroid/view/View;->setAlpha(F)V
-
-    .line 60
-    .line 61
-    .line 62
-    return-void
-.end method
-
-.method public final k(Landroid/view/View;FF)V
-    .locals 8
-
-    .line 1
-    const/4 p3, -0x1
-
-    .line 2
-    iput p3, p0, Lc13;->rqym:I
-
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p3
-
-    .line 8
-    const/4 v0, 0x0
-
-    .line 9
-    cmpl-float v1, p2, v0
-
-    .line 10
-    .line 11
-    const/4 v2, 0x0
-
-    .line 12
-    iget-object v3, p0, Lc13;->nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    .line 13
-    .line 14
-    const/4 v4, 0x1
-
-    .line 15
-    if-eqz v1, :cond_5
-
-    .line 16
-    .line 17
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutDirection()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v5
-
-    .line 21
-    if-ne v5, v4, :cond_0
-
-    .line 22
-    .line 23
-    move v5, v4
-
-    .line 24
-    goto :goto_0
-
-    .line 25
-    :cond_0
-    move v5, v2
-
-    .line 26
-    :goto_0
-    iget v6, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->c:I
-
-    .line 27
-    .line 28
-    const/4 v7, 0x2
-
-    .line 29
-    if-ne v6, v7, :cond_1
-
-    .line 30
-    .line 31
-    goto :goto_1
-
-    .line 32
-    :cond_1
-    if-nez v6, :cond_3
-
-    .line 33
-    .line 34
-    if-eqz v5, :cond_2
-
-    .line 35
-    .line 36
-    cmpg-float v1, p2, v0
-
-    .line 37
-    .line 38
-    if-gez v1, :cond_8
-
-    .line 39
-    .line 40
-    goto :goto_1
-
-    .line 41
-    :cond_2
-    if-lez v1, :cond_8
-
-    .line 42
-    .line 43
-    goto :goto_1
-
-    .line 44
-    :cond_3
-    if-ne v6, v4, :cond_8
-
-    .line 45
-    .line 46
-    if-eqz v5, :cond_4
-
-    .line 47
-    .line 48
-    if-lez v1, :cond_8
-
-    .line 49
-    .line 50
-    goto :goto_1
-
-    .line 51
-    :cond_4
-    cmpg-float v1, p2, v0
-
-    .line 52
-    .line 53
-    if-gez v1, :cond_8
-
-    .line 54
-    .line 55
-    goto :goto_1
-
-    .line 56
-    :cond_5
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    .line 57
-    .line 58
-    .line 59
-    move-result v1
-
-    .line 60
-    iget v5, p0, Lc13;->xwzp:I
-
-    .line 61
-    .line 62
-    sub-int/2addr v1, v5
-
-    .line 63
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 64
-    .line 65
-    .line 66
-    move-result v5
-
-    .line 67
-    int-to-float v5, v5
-
-    .line 68
-    const/high16 v6, 0x3f000000    # 0.5f
-
-    .line 69
-    .line 70
-    mul-float/2addr v5, v6
-
-    .line 71
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    .line 72
-    .line 73
-    .line 74
-    move-result v5
-
-    .line 75
-    invoke-static {v1}, Ljava/lang/Math;->abs(I)I
-
-    .line 76
-    .line 77
-    .line 78
-    move-result v1
-
-    .line 79
-    if-lt v1, v5, :cond_8
-
-    .line 80
-    .line 81
-    :goto_1
-    cmpg-float p2, p2, v0
-
-    .line 82
-    .line 83
-    if-ltz p2, :cond_7
-
-    .line 84
-    .line 85
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    .line 86
-    .line 87
-    .line 88
-    move-result p2
-
-    .line 89
-    iget v0, p0, Lc13;->xwzp:I
-
-    .line 90
-    .line 91
-    if-ge p2, v0, :cond_6
-
-    .line 92
-    .line 93
-    goto :goto_2
-
-    .line 94
-    :cond_6
-    add-int/2addr v0, p3
-
-    .line 95
-    goto :goto_3
-
-    .line 96
-    :cond_7
-    :goto_2
-    iget p0, p0, Lc13;->xwzp:I
-
-    .line 97
-    .line 98
-    sub-int v0, p0, p3
-
-    .line 99
-    .line 100
-    :goto_3
-    move v2, v4
-
-    .line 101
-    goto :goto_4
-
-    .line 102
-    :cond_8
-    iget v0, p0, Lc13;->xwzp:I
-
-    .line 103
-    .line 104
-    :goto_4
-    iget-object p0, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->cjea:Lgf3;
-
-    .line 105
-    .line 106
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
-
-    .line 107
-    .line 108
-    .line 109
-    move-result p2
-
-    .line 110
-    invoke-virtual {p0, v0, p2}, Lgf3;->i(II)Z
-
-    .line 111
-    .line 112
-    .line 113
-    move-result p0
-
-    .line 114
-    if-eqz p0, :cond_9
-
-    .line 115
-    .line 116
-    new-instance p0, Lo90;
-
-    .line 117
-    .line 118
-    invoke-direct {p0, v3, p1, v2}, Lo90;-><init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;Landroid/view/View;Z)V
-
-    .line 119
-    .line 120
-    .line 121
-    invoke-virtual {p1, p0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
-
-    .line 122
-    .line 123
-    .line 124
-    return-void
-
-    .line 125
-    :cond_9
-    if-eqz v2, :cond_a
-
-    .line 126
-    .line 127
-    iget-object p0, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->mpow:Lwp;
-
-    .line 128
-    .line 129
-    if-eqz p0, :cond_a
-
-    .line 130
-    .line 131
-    invoke-virtual {p0, p1}, Lwp;->xwzp(Landroid/view/View;)V
-
-    .line 132
-    .line 133
-    .line 134
-    :cond_a
-    return-void
-.end method
-
-.method public final n(Landroid/view/View;I)Z
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lc13;->rqym:I
-
-    .line 2
-    .line 3
-    const/4 v1, -0x1
-
-    .line 4
-    if-eq v0, v1, :cond_0
-
-    .line 5
-    .line 6
-    if-ne v0, p2, :cond_1
-
-    .line 7
-    .line 8
-    :cond_0
-    iget-object p0, p0, Lc13;->nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, p1}, Lcom/google/android/material/behavior/SwipeDismissBehavior;->p(Landroid/view/View;)Z
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p0
-
-    .line 14
-    if-eqz p0, :cond_1
-
-    .line 15
-    .line 16
-    const/4 p0, 0x1
-
-    .line 17
     return p0
 
-    .line 18
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 19
-    return p0
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final nvkl(Landroid/view/View;I)I
+.method public final addAll(Ljava/util/Collection;)Z
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+    iget p0, p0, Lc13;->cjea:I
 
     .line 2
     .line 3
+    packed-switch p0, :pswitch_data_0
+
     .line 4
-    move-result p0
-
     .line 5
-    return p0
-.end method
-
-.method public final rqym(Landroid/view/View;I)I
-    .locals 4
-
-    .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutDirection()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/4 v1, 0x1
-
     .line 6
-    if-ne v0, v1, :cond_0
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 7
     .line 8
-    move v0, v1
+    const-string p1, "Operation is not supported for read-only collection"
 
     .line 9
-    goto :goto_0
-
     .line 10
-    :cond_0
-    const/4 v0, 0x0
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
     .line 11
-    :goto_0
-    iget-object v2, p0, Lc13;->nvkl:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
     .line 12
     .line 13
-    iget v2, v2, Lcom/google/android/material/behavior/SwipeDismissBehavior;->c:I
+    throw p0
 
     .line 14
+    :pswitch_0
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
     .line 15
-    if-nez v2, :cond_2
+    .line 16
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 17
+    .line 18
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    throw p0
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final clear()V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 7
+    .line 8
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 9
+    .line 10
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p0
+
+    .line 14
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p0, Lfs1;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Lfs1;->rqym()V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast p0, Lks1;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1}, Lks1;->tfhs(Ljava/lang/Object;)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p0
+
+    .line 14
+    return p0
+
+    .line 15
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
 
     .line 16
     .line 17
-    iget v1, p0, Lc13;->xwzp:I
+    check-cast p0, Lfs1;
 
     .line 18
     .line 19
-    if-eqz v0, :cond_1
+    invoke-virtual {p0, p1}, Lfs1;->nvkl(Ljava/lang/Object;)Z
 
     .line 20
     .line 21
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
     .line 22
+    move-result p0
+
     .line 23
+    return p0
+
     .line 24
-    move-result p1
+    nop
 
     .line 25
-    sub-int/2addr v1, p1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final containsAll(Ljava/util/Collection;)Z
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    const/4 v2, 0x1
+
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 11
+    .line 12
+    .line 13
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 14
+    .line 15
+    move-object v0, p1
+
+    .line 16
+    check-cast v0, Ljava/util/Collection;
+
+    .line 17
+    .line 18
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    if-eqz v0, :cond_1
+
+    .line 23
+    .line 24
+    :cond_0
+    move v1, v2
+
+    .line 25
+    goto :goto_0
 
     .line 26
-    iget p0, p0, Lc13;->xwzp:I
+    :cond_1
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 27
     .line 28
-    goto :goto_1
-
     .line 29
-    :cond_1
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+    move-result-object p1
 
     .line 30
+    :cond_2
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
     .line 31
     .line 32
-    move-result p0
-
     .line 33
-    add-int/2addr p0, v1
+    move-result v0
 
     .line 34
-    goto :goto_1
+    if-eqz v0, :cond_0
 
     .line 35
-    :cond_2
-    iget v3, p0, Lc13;->xwzp:I
-
     .line 36
-    .line 37
-    if-ne v2, v1, :cond_4
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 37
     .line 38
     .line 39
-    if-eqz v0, :cond_3
+    move-result-object v0
 
     .line 40
+    move-object v3, p0
+
     .line 41
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+    check-cast v3, Lks1;
 
     .line 42
     .line 43
+    invoke-virtual {v3, v0}, Lks1;->tfhs(Ljava/lang/Object;)Z
+
     .line 44
-    move-result p0
-
     .line 45
-    add-int/2addr p0, v3
-
     .line 46
-    move v1, v3
+    move-result v0
 
     .line 47
-    goto :goto_1
+    if-nez v0, :cond_2
 
     .line 48
-    :cond_3
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
     .line 49
-    .line 50
-    .line 51
-    move-result p1
+    :goto_0
+    return v1
 
+    .line 50
+    :pswitch_0
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 51
     .line 52
-    sub-int v1, v3, p1
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 53
     .line 54
-    iget p0, p0, Lc13;->xwzp:I
-
     .line 55
+    move-result-object p1
+
     .line 56
-    goto :goto_1
+    :cond_3
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 57
-    :cond_4
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
     .line 58
     .line 59
-    .line 60
     move-result v0
 
+    .line 60
+    if-eqz v0, :cond_4
+
     .line 61
-    sub-int v1, v3, v0
-
     .line 62
-    .line 63
-    iget p0, p0, Lc13;->xwzp:I
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 63
     .line 64
     .line 65
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+    move-result-object v0
 
     .line 66
-    .line 67
-    .line 68
-    move-result p1
+    move-object v3, p0
 
+    .line 67
+    check-cast v3, Lfs1;
+
+    .line 68
     .line 69
-    add-int/2addr p0, p1
+    invoke-virtual {v3, v0}, Lfs1;->nvkl(Ljava/lang/Object;)Z
 
     .line 70
-    :goto_1
-    invoke-static {v1, p2}, Ljava/lang/Math;->max(II)I
-
     .line 71
     .line 72
+    move-result v0
+
     .line 73
-    move-result p1
+    if-nez v0, :cond_3
 
     .line 74
-    invoke-static {p1, p0}, Ljava/lang/Math;->min(II)I
-
     .line 75
+    goto :goto_1
+
     .line 76
+    :cond_4
+    move v1, v2
+
     .line 77
-    move-result p0
+    :goto_1
+    return v1
 
     .line 78
+    nop
+
+    .line 79
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final isEmpty()Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast p0, Lks1;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Lks1;->b()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p0
+
+    .line 14
     return p0
+
+    .line 15
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    check-cast p0, Lfs1;
+
+    .line 18
+    .line 19
+    iget p0, p0, Lfs1;->mpow:I
+
+    .line 20
+    .line 21
+    if-nez p0, :cond_0
+
+    .line 22
+    .line 23
+    const/4 p0, 0x1
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 26
+    :goto_0
+    return p0
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Ltj0;
+
+    .line 7
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    const/4 v2, 0x3
+
+    .line 10
+    invoke-direct {v0, p0, v1, v2}, Ltj0;-><init>(Ljava/lang/Object;Lt40;I)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-static {v0}, Lxm2;->b(Lqy0;)Lwq2;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+
+    .line 18
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    check-cast p0, Lfs1;
+
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 23
+    .line 24
+    .line 25
+    new-instance v0, Lhs1;
+
+    .line 26
+    .line 27
+    invoke-direct {v0, p0}, Lhs1;-><init>(Lfs1;)V
+
+    .line 28
+    .line 29
+    .line 30
+    new-instance p0, Lqz0;
+
+    .line 31
+    .line 32
+    invoke-direct {p0, v0}, Lqz0;-><init>(Lhs1;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-object p0
+
+    .line 36
+    nop
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 7
+    .line 8
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 9
+    .line 10
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p0
+
+    .line 14
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p0, Lfs1;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, p1}, Lfs1;->mpow(Ljava/lang/Object;)Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    return p0
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 7
+    .line 8
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 9
+    .line 10
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p0
+
+    .line 14
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p0, Lfs1;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, p1}, Lfs1;->mpow(Ljava/lang/Object;)Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    return p0
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final removeIf(Ljava/util/function/Predicate;)Z
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 7
+    .line 8
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 9
+    .line 10
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p0
+
+    .line 14
+    :pswitch_0
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 15
+    .line 16
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 17
+    .line 18
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    throw p0
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 7
+    .line 8
+    const-string p1, "Operation is not supported for read-only collection"
+
+    .line 9
+    .line 10
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p0
+
+    .line 14
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p0, Lfs1;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, p1}, Lfs1;->b(Ljava/util/Collection;)Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    return p0
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final size()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast p0, Lks1;
+
+    .line 9
+    .line 10
+    iget p0, p0, Lks1;->bgdu:I
+
+    .line 11
+    .line 12
+    return p0
+
+    .line 13
+    :pswitch_0
+    iget-object p0, p0, Lc13;->mpow:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    check-cast p0, Lfs1;
+
+    .line 16
+    .line 17
+    iget p0, p0, Lfs1;->mpow:I
+
+    .line 18
+    .line 19
+    return p0
+
+    .line 20
+    nop
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final toArray()[Ljava/lang/Object;
+    .locals 1
+
+    iget v0, p0, Lc13;->cjea:I
+
+    packed-switch v0, :pswitch_data_0
+
+    .line 19
+    invoke-static {p0}, Lub3;->c0(Ljava/util/Collection;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    .line 20
+    :pswitch_0
+    invoke-static {p0}, Lub3;->c0(Ljava/util/Collection;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc13;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-static {p0, p1}, Lub3;->d0(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    return-object p0
+
+    .line 14
+    :pswitch_0
+    invoke-static {p0, p1}, Lub3;->d0(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    return-object p0
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

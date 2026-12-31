@@ -1,144 +1,162 @@
-.class public final Ltl1;
-.super Landroidx/appcompat/widget/AppCompatTextView;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final enum Ltl1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final setTextAppearance(Landroid/content/Context;I)V
-    .locals 5
+# static fields
+.field public static final enum a:Ltl1;
+
+.field public static final enum b:Ltl1;
+
+.field public static final synthetic c:[Ltl1;
+
+.field public static final enum cjea:Ltl1;
+
+.field public static final enum mpow:Ltl1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-super {p0, p1, p2}, Landroidx/appcompat/widget/AppCompatTextView;->setTextAppearance(Landroid/content/Context;I)V
+    new-instance v0, Ltl1;
 
     .line 2
     .line 3
-    .line 4
-    sget v0, Lf92;->textAppearanceLineHeightEnabled:I
+    const-string v1, "NONE"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    const/4 v1, 0x1
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
-    invoke-virtual {p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
-
     .line 8
     .line 9
-    .line 10
-    move-result-object v2
+    sput-object v0, Ltl1;->cjea:Ltl1;
 
+    .line 10
     .line 11
-    invoke-static {v2, v0, v1}, Lgl3;->b0(Landroid/content/res/Resources$Theme;IZ)Z
+    new-instance v1, Ltl1;
 
     .line 12
     .line 13
-    .line 14
-    move-result v0
+    const-string v2, "START"
 
+    .line 14
     .line 15
-    if-eqz v0, :cond_1
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    invoke-virtual {p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    move-result-object p1
+    sput-object v1, Ltl1;->mpow:Ltl1;
 
+    .line 20
     .line 21
-    sget-object v0, Lqc2;->MaterialTextAppearance:[I
+    new-instance v2, Ltl1;
 
     .line 22
     .line 23
-    invoke-virtual {p1, p2, v0}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
+    const-string v3, "END"
 
     .line 24
     .line 25
+    const/4 v4, 0x2
+
     .line 26
-    move-result-object p1
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 28
     .line 29
-    .line 30
-    move-result-object p2
+    sput-object v2, Ltl1;->a:Ltl1;
 
+    .line 30
     .line 31
-    sget v0, Lqc2;->MaterialTextAppearance_android_lineHeight:I
+    new-instance v3, Ltl1;
 
     .line 32
     .line 33
-    sget v1, Lqc2;->MaterialTextAppearance_lineHeight:I
+    const-string v4, "BOTH"
 
     .line 34
     .line 35
-    filled-new-array {v0, v1}, [I
+    const/4 v5, 0x3
 
     .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 37
     .line 38
-    move-result-object v0
-
     .line 39
-    const/4 v1, -0x1
+    sput-object v3, Ltl1;->b:Ltl1;
 
     .line 40
-    const/4 v2, 0x0
-
     .line 41
-    move v3, v1
+    filled-new-array {v0, v1, v2, v3}, [Ltl1;
 
     .line 42
-    :goto_0
-    const/4 v4, 0x2
-
     .line 43
-    if-ge v2, v4, :cond_0
-
     .line 44
+    move-result-object v0
+
     .line 45
-    if-gez v3, :cond_0
+    sput-object v0, Ltl1;->c:[Ltl1;
 
     .line 46
     .line 47
-    aget v3, v0, v2
-
-    .line 48
-    .line 49
-    invoke-static {p2, p1, v3, v1}, Lqc;->p(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result v3
-
-    .line 53
-    add-int/lit8 v2, v2, 0x1
-
-    .line 54
-    .line 55
-    goto :goto_0
-
-    .line 56
-    :cond_0
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 57
-    .line 58
-    .line 59
-    if-ltz v3, :cond_1
-
-    .line 60
-    .line 61
-    invoke-virtual {p0, v3}, Landroidx/appcompat/widget/AppCompatTextView;->setLineHeight(I)V
-
-    .line 62
-    .line 63
-    .line 64
-    :cond_1
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ltl1;
+    .locals 1
+
+    .line 1
+    const-class v0, Ltl1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Ltl1;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Ltl1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ltl1;->c:[Ltl1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Ltl1;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Ltl1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

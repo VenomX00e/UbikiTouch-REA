@@ -1,241 +1,101 @@
 .class public final Lfh0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lr62;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Landroid/text/InputFilter;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lfh0;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public rqym:Leh0;
-
-.field public final xwzp:Landroid/widget/TextView;
+.field public cjea:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/TextView;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lg4;
+
+    .line 2
+    .line 3
+    const/16 v1, 0xc
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lg4;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lfh0;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Landroid/view/AbsSavedState;-><init>(Landroid/os/Parcel;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lfh0;->xwzp:Landroid/widget/TextView;
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     .line 5
     .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    iput-object p1, p0, Lfh0;->cjea:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcelable;)V
+    .locals 0
+
+    .line 11
+    invoke-direct {p0, p1}, Landroid/view/AbsSavedState;-><init>(Landroid/os/Parcelable;)V
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final filter(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;
-    .locals 3
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lfh0;->xwzp:Landroid/widget/TextView;
+    invoke-super {p0, p1, p2}, Landroid/view/AbsSavedState;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/View;->isInEditMode()Z
-
     .line 4
+    iget-object p0, p0, Lfh0;->cjea:Ljava/lang/String;
+
     .line 5
     .line 6
-    move-result v1
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 7
-    if-eqz v1, :cond_0
-
     .line 8
     .line 9
-    goto :goto_1
-
-    .line 10
-    :cond_0
-    invoke-static {}, Lwg0;->xwzp()Lwg0;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v1
-
-    .line 14
-    invoke-virtual {v1}, Lwg0;->rqym()I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v1
-
-    .line 18
-    if-eqz v1, :cond_5
-
-    .line 19
-    .line 20
-    const/4 v2, 0x1
-
-    .line 21
-    if-eq v1, v2, :cond_1
-
-    .line 22
-    .line 23
-    const/4 p2, 0x3
-
-    .line 24
-    if-eq v1, p2, :cond_5
-
-    .line 25
-    .line 26
-    goto :goto_1
-
-    .line 27
-    :cond_1
-    if-nez p6, :cond_2
-
-    .line 28
-    .line 29
-    if-nez p5, :cond_2
-
-    .line 30
-    .line 31
-    invoke-interface {p4}, Ljava/lang/CharSequence;->length()I
-
-    .line 32
-    .line 33
-    .line 34
-    move-result p0
-
-    .line 35
-    if-nez p0, :cond_2
-
-    .line 36
-    .line 37
-    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object p0
-
-    .line 41
-    if-ne p1, p0, :cond_2
-
-    .line 42
-    .line 43
-    goto :goto_1
-
-    .line 44
-    :cond_2
-    if-eqz p1, :cond_4
-
-    .line 45
-    .line 46
-    if-nez p2, :cond_3
-
-    .line 47
-    .line 48
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
-
-    .line 49
-    .line 50
-    .line 51
-    move-result p0
-
-    .line 52
-    if-ne p3, p0, :cond_3
-
-    .line 53
-    .line 54
-    goto :goto_0
-
-    .line 55
-    :cond_3
-    invoke-interface {p1, p2, p3}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object p1
-
-    .line 59
-    :goto_0
-    invoke-static {}, Lwg0;->xwzp()Lwg0;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object p0
-
-    .line 63
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
-
-    .line 64
-    .line 65
-    .line 66
-    move-result p2
-
-    .line 67
-    const/4 p3, 0x0
-
-    .line 68
-    invoke-virtual {p0, p3, p2, p3, p1}, Lwg0;->cjea(IIILjava/lang/CharSequence;)Ljava/lang/CharSequence;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p0
-
-    .line 72
-    return-object p0
-
-    .line 73
-    :cond_4
-    :goto_1
-    return-object p1
-
-    .line 74
-    :cond_5
-    invoke-static {}, Lwg0;->xwzp()Lwg0;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p2
-
-    .line 78
-    iget-object p3, p0, Lfh0;->rqym:Leh0;
-
-    .line 79
-    .line 80
-    if-nez p3, :cond_6
-
-    .line 81
-    .line 82
-    new-instance p3, Leh0;
-
-    .line 83
-    .line 84
-    invoke-direct {p3, v0, p0}, Leh0;-><init>(Landroid/widget/TextView;Lfh0;)V
-
-    .line 85
-    .line 86
-    .line 87
-    iput-object p3, p0, Lfh0;->rqym:Leh0;
-
-    .line 88
-    .line 89
-    :cond_6
-    iget-object p0, p0, Lfh0;->rqym:Leh0;
-
-    .line 90
-    .line 91
-    invoke-virtual {p2, p0}, Lwg0;->mpow(Lug0;)V
-
-    .line 92
-    .line 93
-    .line 94
-    return-object p1
+    return-void
 .end method

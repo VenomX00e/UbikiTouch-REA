@@ -1,1112 +1,128 @@
-.class public final Lr8;
+.class public final synthetic Lr8;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lye0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic xwzp:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
 
 
 # direct methods
-.method public constructor <init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;)V
-    .locals 0
+.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    iput v0, p0, Lr8;->cjea:I
+
     .line 3
     .line 4
-    iput-object p1, p0, Lr8;->xwzp:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
+    .line 7
+    iput-object p1, p0, Lr8;->mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;I)V
+    .locals 0
+
+    .line 10
+    const/4 p2, 0x1
+
+    iput p2, p0, Lr8;->cjea:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lr8;->mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl(Landroid/view/View;)V
-    .locals 0
+.method public final run()V
+    .locals 1
 
     .line 1
-    return-void
-.end method
-
-.method public final rqym(Landroid/view/View;F)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final tfhs(Landroid/view/View;)V
-    .locals 8
-
-    .line 1
-    iget-object p1, p0, Lr8;->xwzp:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+    iget v0, p0, Lr8;->cjea:I
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->p()V
+    iget-object p0, p0, Lr8;->mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
 
     .line 4
     .line 5
-    .line 6
-    iget-object v0, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
+    packed-switch v0, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    if-nez v0, :cond_0
+    sget-object v0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->G:Ljava/util/EnumSet;
 
     .line 9
     .line 10
-    return-void
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
 
     .line 11
-    :cond_0
-    invoke-interface {v0}, Landroid/view/MenuItem;->getItemId()I
-
     .line 12
     .line 13
-    .line 14
     move-result v0
+
+    .line 14
+    if-nez v0, :cond_1
 
     .line 15
-    sget v1, Lta2;->navigation_about:I
-
     .line 16
-    .line 17
-    const/4 v2, 0x0
-
-    .line 18
-    if-ne v0, v1, :cond_1
-
-    .line 19
-    .line 20
-    new-instance p0, Landroid/content/Intent;
-
-    .line 21
-    .line 22
-    const-class v0, Leu/toneiv/ubktouch/ui/about/ActivityAbout;
-
-    .line 23
-    .line 24
-    invoke-direct {p0, p1, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-virtual {p1, p0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-
-    .line 28
-    .line 29
-    .line 30
-    goto/16 :goto_6
-
-    .line 31
-    .line 32
-    :cond_1
-    iget-object v0, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 33
-    .line 34
-    invoke-interface {v0}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v0
-
-    .line 38
-    sget v1, Lta2;->navigation_settings_search:I
-
-    .line 39
-    .line 40
-    if-ne v0, v1, :cond_2
-
-    .line 41
-    .line 42
-    invoke-virtual {p1}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->g()V
-
-    .line 43
-    .line 44
-    .line 45
-    goto/16 :goto_6
-
-    .line 46
-    .line 47
-    :cond_2
-    iget-object v0, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 48
-    .line 49
-    invoke-interface {v0}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result v0
-
-    .line 53
-    sget v1, Lta2;->navigation_settings_edge:I
-
-    .line 54
-    .line 55
-    const/4 v3, 0x1
-
-    .line 56
-    if-eq v0, v1, :cond_6
-
-    .line 57
-    .line 58
-    iget-object v0, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 59
-    .line 60
-    invoke-interface {v0}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 61
-    .line 62
-    .line 63
-    move-result v0
-
-    .line 64
-    sget v1, Lta2;->navigation_settings_edge_trigger_appearance:I
-
-    .line 65
-    .line 66
-    if-eq v0, v1, :cond_6
-
-    .line 67
-    .line 68
-    iget-object v0, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 69
-    .line 70
-    invoke-interface {v0}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 71
-    .line 72
-    .line 73
-    move-result v0
-
-    .line 74
-    sget v1, Lta2;->navigation_settings_menu:I
-
-    .line 75
-    .line 76
-    if-ne v0, v1, :cond_3
-
-    .line 77
-    .line 78
-    goto :goto_1
-
-    .line 79
-    :cond_3
-    iget-object v0, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 80
-    .line 81
-    invoke-interface {v0}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 82
-    .line 83
-    .line 84
-    move-result v0
-
-    .line 85
-    invoke-static {}, Lcs2;->values()[Lcs2;
-
-    .line 86
-    .line 87
-    .line 88
-    move-result-object v1
-
-    .line 89
-    array-length v4, v1
-
-    .line 90
-    const/4 v5, 0x0
-
-    .line 91
-    :goto_0
-    if-ge v5, v4, :cond_5
-
-    .line 92
-    .line 93
-    aget-object v6, v1, v5
-
-    .line 94
-    .line 95
-    iget v7, v6, Lcs2;->mpow:I
-
-    .line 96
-    .line 97
-    if-ne v7, v0, :cond_4
-
-    .line 98
-    .line 99
-    goto :goto_5
-
-    .line 100
-    :cond_4
-    add-int/lit8 v5, v5, 0x1
-
-    .line 101
-    .line 102
-    goto :goto_0
-
-    .line 103
-    :cond_5
-    move-object v6, v2
-
-    .line 104
-    goto :goto_5
-
-    .line 105
-    :cond_6
-    :goto_1
-    iget-object v0, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 106
-    .line 107
-    iget-object v1, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->A:Ljava/util/HashMap;
-
-    .line 108
-    .line 109
-    invoke-virtual {v1, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 110
-    .line 111
-    .line 112
-    move-result-object v0
-
-    .line 113
-    check-cast v0, Ljava/lang/String;
-
-    .line 114
-    .line 115
-    invoke-static {v0}, Leu/toneiv/preference/UbikiTouchUtil;->getIndexAtEnd(Ljava/lang/String;)I
-
-    .line 116
-    .line 117
-    .line 118
-    move-result v0
-
-    .line 119
-    iget-object v1, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 120
-    .line 121
-    invoke-interface {v1}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 122
-    .line 123
-    .line 124
-    move-result v1
-
-    .line 125
-    sget v4, Lta2;->navigation_settings_edge:I
-
-    .line 126
-    .line 127
-    if-ne v1, v4, :cond_7
-
-    .line 128
-    .line 129
-    sget-object v1, Lcs2;->O:Ler2;
-
-    .line 130
-    .line 131
-    iput v0, v1, Lcs2;->b:I
-
-    .line 132
-    .line 133
-    :goto_2
-    move-object v6, v1
-
-    .line 134
-    goto :goto_4
-
-    .line 135
-    :cond_7
-    sget v4, Lta2;->navigation_settings_edge_trigger_appearance:I
-
-    .line 136
-    .line 137
-    if-ne v1, v4, :cond_8
-
-    .line 138
-    .line 139
-    sget-object v1, Lcs2;->Q:Lgr2;
-
-    .line 140
-    .line 141
-    iput v0, v1, Lcs2;->b:I
-
-    .line 142
-    .line 143
-    goto :goto_2
-
-    .line 144
-    :cond_8
-    sget v4, Lta2;->navigation_settings_menu:I
-
-    .line 145
-    .line 146
-    if-ne v1, v4, :cond_b
-
-    .line 147
-    .line 148
-    sget-object v1, Leu/toneiv/preference/AppSettings;->CHOOSE_UI:Leu/toneiv/preference/AppSettings;
-
-    .line 149
-    .line 150
-    invoke-static {v1, v0}, Lr62;->z(Leu/toneiv/preference/AppSettings;I)I
-
-    .line 151
-    .line 152
-    .line 153
-    move-result v1
-
-    .line 154
-    if-eq v1, v3, :cond_a
-
-    .line 155
-    .line 156
-    const/4 v4, 0x2
-
-    .line 157
-    if-eq v1, v4, :cond_9
-
-    .line 158
-    .line 159
-    sget-object v1, Lcs2;->a0:Lrr2;
-
-    .line 160
-    .line 161
-    goto :goto_3
-
-    .line 162
-    :cond_9
-    sget-object v1, Lcs2;->W:Lnr2;
-
-    .line 163
-    .line 164
-    goto :goto_3
-
-    .line 165
-    :cond_a
-    sget-object v1, Lcs2;->S:Ljr2;
-
-    .line 166
-    .line 167
-    :goto_3
-    iput v0, v1, Lcs2;->b:I
-
-    .line 168
-    .line 169
-    goto :goto_2
-
-    .line 170
-    :cond_b
-    move-object v6, v2
-
-    .line 171
-    :goto_4
-    iget-object v1, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 172
-    .line 173
-    invoke-interface {v1}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 174
-    .line 175
-    .line 176
-    move-result v1
-
-    .line 177
-    sget v4, Lta2;->navigation_settings_edge:I
-
-    .line 178
-    .line 179
-    if-ne v1, v4, :cond_c
-
-    .line 180
-    .line 181
-    sget-object v1, Leu/toneiv/preference/AppSettings;->EDGE_INITIALIZED:Leu/toneiv/preference/AppSettings;
-
-    .line 182
-    .line 183
-    invoke-static {v1, v0}, Lr62;->s(Leu/toneiv/preference/AppSettings;I)Z
-
-    .line 184
-    .line 185
-    .line 186
-    move-result v4
-
-    .line 187
-    if-nez v4, :cond_c
-
-    .line 188
-    .line 189
-    sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 190
-    .line 191
-    invoke-static {p1, v1, v0, v4}, Lr62;->S(Landroid/content/Context;Leu/toneiv/preference/AppSettings;ILjava/lang/Object;)V
-
-    .line 192
-    .line 193
-    .line 194
-    :cond_c
-    :goto_5
-    if-eqz v6, :cond_e
-
-    .line 195
-    .line 196
-    sget-object v0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->F:Ljava/util/EnumSet;
-
-    .line 197
-    .line 198
-    invoke-virtual {v0, v6}, Ljava/util/AbstractCollection;->contains(Ljava/lang/Object;)Z
-
-    .line 199
-    .line 200
-    .line 201
-    move-result v0
-
-    .line 202
-    if-eqz v0, :cond_d
-
-    .line 203
-    .line 204
-    invoke-virtual {v6}, Ljava/lang/Enum;->name()Ljava/lang/String;
-
-    .line 205
-    .line 206
-    .line 207
-    move-result-object v0
-
-    .line 208
-    new-instance v1, La2;
-
-    .line 209
-    .line 210
-    const/16 v3, 0xd
-
-    .line 211
-    .line 212
-    invoke-direct {v1, p0, v3, v6}, La2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
-
-    .line 213
-    .line 214
-    .line 215
-    new-instance v3, Lk;
-
-    .line 216
-    .line 217
-    const/4 v4, 0x4
-
-    .line 218
-    invoke-direct {v3, v4, p0}, Lk;-><init>(ILjava/lang/Object;)V
-
-    .line 219
-    .line 220
-    .line 221
-    invoke-static {v0, v1, v3}, Li72;->rqym(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
-
-    .line 222
-    .line 223
-    .line 224
-    goto :goto_6
-
-    .line 225
-    :cond_d
-    invoke-virtual {p1, v6, v3}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->k(Lcs2;Z)V
-
-    .line 226
-    .line 227
-    .line 228
-    :cond_e
-    :goto_6
-    iput-object v2, p1, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m:Landroid/view/MenuItem;
-
-    .line 229
-    .line 230
-    return-void
-.end method
-
-.method public final xwzp(I)V
-    .locals 12
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    if-ne p1, v0, :cond_c
-
-    .line 3
-    .line 4
-    iget-object p0, p0, Lr8;->xwzp:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
-
-    .line 5
-    .line 6
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->l:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
-
-    .line 7
-    .line 8
-    const v0, 0x800003
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-virtual {p1, v0}, Ldf0;->cjea(I)Landroid/view/View;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    const/4 v0, 0x0
-
-    .line 16
-    if-eqz p1, :cond_0
+    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
 
     .line 17
     .line 18
-    invoke-static {p1}, Ldf0;->f(Landroid/view/View;)Z
-
     .line 19
-    .line 20
-    .line 21
-    move-result p1
+    move-result v0
 
+    .line 20
+    if-eqz v0, :cond_0
+
+    .line 21
     .line 22
     goto :goto_0
 
     .line 23
     :cond_0
-    move p1, v0
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->m()V
 
     .line 24
-    :goto_0
-    if-nez p1, :cond_c
-
     .line 25
     .line 26
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->c:Lnu0;
+    :cond_1
+    :goto_0
+    return-void
 
     .line 27
-    .line 28
-    invoke-virtual {p1}, Lnu0;->rqym()Landroidx/fragment/app/e;
+    :pswitch_0
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->j()V
 
+    .line 28
     .line 29
     .line 30
+    return-void
+
     .line 31
-    move-result-object p1
-
-    .line 32
-    check-cast p1, Lbx0;
-
-    .line 33
-    .line 34
-    iget v1, p1, Lbx0;->n:I
-
-    .line 35
-    .line 36
-    iget v2, p1, Lbx0;->o:I
-
-    .line 37
-    .line 38
-    iget v3, p1, Lbx0;->p:I
-
-    .line 39
-    .line 40
-    iget p1, p1, Lbx0;->q:I
-
-    .line 41
-    .line 42
-    invoke-static {v1, v2, v3, p1}, Lcs2;->rqym(IIII)Lcs2;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object p1
-
-    .line 46
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->p()V
-
-    .line 47
-    .line 48
-    .line 49
-    if-eqz p1, :cond_b
-
-    .line 50
-    .line 51
-    iget v1, p1, Lcs2;->mpow:I
-
-    .line 52
-    .line 53
-    iget-object v2, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->k:Lcom/google/android/material/navigation/NavigationView;
-
-    .line 54
-    .line 55
-    invoke-virtual {v2}, Lcom/google/android/material/navigation/NavigationView;->getMenu()Landroid/view/Menu;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v2
-
-    .line 59
-    const/4 v3, -0x1
-
-    .line 60
-    const/4 v4, 0x1
-
-    .line 61
-    const/4 v5, 0x0
-
-    .line 62
-    move v6, v0
-
-    .line 63
-    move v7, v3
-
-    .line 64
-    move v8, v4
-
-    .line 65
-    :goto_1
-    invoke-interface {v2}, Landroid/view/Menu;->size()I
-
-    .line 66
-    .line 67
-    .line 68
-    move-result v9
-
-    .line 69
-    if-ge v6, v9, :cond_b
-
-    .line 70
-    .line 71
-    invoke-interface {v2, v6}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object v9
-
-    .line 75
-    invoke-interface {v9}, Landroid/view/MenuItem;->getSubMenu()Landroid/view/SubMenu;
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-object v9
-
-    .line 79
-    if-eqz v9, :cond_6
-
-    .line 80
-    .line 81
-    invoke-interface {v2, v6}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v9
-
-    .line 85
-    invoke-interface {v9}, Landroid/view/MenuItem;->getSubMenu()Landroid/view/SubMenu;
-
-    .line 86
-    .line 87
-    .line 88
-    move-result-object v9
-
-    .line 89
-    if-eq v9, v5, :cond_2
-
-    .line 90
-    .line 91
-    if-nez v5, :cond_1
-
-    .line 92
-    .line 93
-    add-int/lit8 v8, v8, 0x1
-
-    .line 94
-    .line 95
-    goto :goto_2
-
-    .line 96
-    :cond_1
-    add-int/lit8 v8, v8, 0x2
-
-    .line 97
-    .line 98
-    :goto_2
-    invoke-interface {v2, v6}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object v5
-
-    .line 102
-    invoke-interface {v5}, Landroid/view/MenuItem;->getSubMenu()Landroid/view/SubMenu;
-
-    .line 103
-    .line 104
-    .line 105
-    move-result-object v5
-
-    .line 106
-    :cond_2
-    move v9, v0
-
-    .line 107
-    :goto_3
-    invoke-interface {v5}, Landroid/view/Menu;->size()I
-
-    .line 108
-    .line 109
-    .line 110
-    move-result v10
-
-    .line 111
-    if-ge v9, v10, :cond_a
-
-    .line 112
-    .line 113
-    sget v10, Lta2;->navigation_settings_edge:I
-
-    .line 114
-    .line 115
-    if-eq v1, v10, :cond_4
-
-    .line 116
-    .line 117
-    sget v10, Lta2;->navigation_settings_edge_trigger_appearance:I
-
-    .line 118
-    .line 119
-    if-eq v1, v10, :cond_4
-
-    .line 120
-    .line 121
-    sget v10, Lta2;->navigation_settings_menu:I
-
-    .line 122
-    .line 123
-    if-ne v1, v10, :cond_3
-
-    .line 124
-    .line 125
-    goto :goto_4
-
-    .line 126
-    :cond_3
-    invoke-interface {v5, v9}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 127
-    .line 128
-    .line 129
-    move-result-object v10
-
-    .line 130
-    invoke-interface {v10}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 131
-    .line 132
-    .line 133
-    move-result v10
-
-    .line 134
-    if-ne v10, v1, :cond_5
-
-    .line 135
-    .line 136
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->t:Lw8;
-
-    .line 137
-    .line 138
-    add-int/2addr v8, v4
-
-    .line 139
-    iput v8, p1, Leg1;->xwzp:I
-
-    .line 140
-    .line 141
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->s:Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    .line 142
-    .line 143
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/bgdu;->H0(Leg1;)V
-
-    .line 144
-    .line 145
-    .line 146
-    invoke-interface {v5, v9}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 147
-    .line 148
-    .line 149
-    move-result-object p0
-
-    .line 150
-    invoke-interface {p0, v4}, Landroid/view/MenuItem;->setChecked(Z)Landroid/view/MenuItem;
-
-    .line 151
-    .line 152
-    .line 153
-    return-void
-
-    .line 154
-    :cond_4
-    :goto_4
-    invoke-interface {v5, v9}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 155
-    .line 156
-    .line 157
-    move-result-object v10
-
-    .line 158
-    invoke-interface {v10}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 159
-    .line 160
-    .line 161
-    move-result v10
-
-    .line 162
-    if-ne v10, v1, :cond_5
-
-    .line 163
-    .line 164
-    invoke-interface {v5, v9}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 165
-    .line 166
-    .line 167
-    move-result-object v10
-
-    .line 168
-    iget-object v11, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->A:Ljava/util/HashMap;
-
-    .line 169
-    .line 170
-    invoke-virtual {v11, v10}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 171
-    .line 172
-    .line 173
-    move-result-object v10
-
-    .line 174
-    check-cast v10, Ljava/lang/String;
-
-    .line 175
-    .line 176
-    invoke-static {v10}, Leu/toneiv/preference/UbikiTouchUtil;->getIndexAtEnd(Ljava/lang/String;)I
-
-    .line 177
-    .line 178
-    .line 179
-    move-result v10
-
-    .line 180
-    iget v11, p1, Lcs2;->b:I
-
-    .line 181
-    .line 182
-    if-ne v10, v11, :cond_5
-
-    .line 183
-    .line 184
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->t:Lw8;
-
-    .line 185
-    .line 186
-    add-int/2addr v8, v4
-
-    .line 187
-    iput v8, p1, Leg1;->xwzp:I
-
-    .line 188
-    .line 189
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->s:Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    .line 190
-    .line 191
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/bgdu;->H0(Leg1;)V
-
-    .line 192
-    .line 193
-    .line 194
-    invoke-interface {v5, v9}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 195
-    .line 196
-    .line 197
-    move-result-object p0
-
-    .line 198
-    invoke-interface {p0, v4}, Landroid/view/MenuItem;->setChecked(Z)Landroid/view/MenuItem;
-
-    .line 199
-    .line 200
-    .line 201
-    return-void
-
-    .line 202
-    :cond_5
-    add-int/lit8 v8, v8, 0x1
-
-    .line 203
-    .line 204
-    add-int/lit8 v9, v9, 0x1
-
-    .line 205
-    .line 206
-    goto :goto_3
-
-    .line 207
-    :cond_6
-    invoke-interface {v2, v6}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 208
-    .line 209
-    .line 210
-    move-result-object v9
-
-    .line 211
-    invoke-interface {v9}, Landroid/view/MenuItem;->getGroupId()I
-
-    .line 212
-    .line 213
-    .line 214
-    move-result v9
-
-    .line 215
-    if-eq v7, v9, :cond_8
-
-    .line 216
-    .line 217
-    if-eq v7, v3, :cond_7
-
-    .line 218
-    .line 219
-    add-int/lit8 v8, v8, 0x1
-
-    .line 220
-    .line 221
-    :cond_7
-    invoke-interface {v2, v6}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 222
-    .line 223
-    .line 224
-    move-result-object v7
-
-    .line 225
-    invoke-interface {v7}, Landroid/view/MenuItem;->getGroupId()I
-
-    .line 226
-    .line 227
-    .line 228
-    move-result v7
-
-    .line 229
-    :cond_8
-    invoke-interface {v2, v6}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 230
-    .line 231
-    .line 232
-    move-result-object v9
-
-    .line 233
-    invoke-interface {v9}, Landroid/view/MenuItem;->getItemId()I
-
-    .line 234
-    .line 235
-    .line 236
-    move-result v9
-
-    .line 237
-    if-ne v9, v1, :cond_9
-
-    .line 238
-    .line 239
-    iget-object p1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->t:Lw8;
-
-    .line 240
-    .line 241
-    add-int/2addr v8, v4
-
-    .line 242
-    iput v8, p1, Leg1;->xwzp:I
-
-    .line 243
-    .line 244
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->s:Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    .line 245
-    .line 246
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/bgdu;->H0(Leg1;)V
-
-    .line 247
-    .line 248
-    .line 249
-    invoke-interface {v2, v6}, Landroid/view/Menu;->getItem(I)Landroid/view/MenuItem;
-
-    .line 250
-    .line 251
-    .line 252
-    move-result-object p0
-
-    .line 253
-    invoke-interface {p0, v4}, Landroid/view/MenuItem;->setChecked(Z)Landroid/view/MenuItem;
-
-    .line 254
-    .line 255
-    .line 256
-    return-void
-
-    .line 257
-    :cond_9
-    add-int/lit8 v8, v8, 0x1
-
-    .line 258
-    .line 259
-    :cond_a
-    add-int/lit8 v6, v6, 0x1
-
-    .line 260
-    .line 261
-    goto/16 :goto_1
-
-    .line 262
-    .line 263
-    :cond_b
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->s:Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    .line 264
-    .line 265
-    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->w0(I)V
-
-    .line 266
-    .line 267
-    .line 268
-    :cond_c
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

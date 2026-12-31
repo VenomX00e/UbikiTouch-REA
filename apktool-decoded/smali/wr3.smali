@@ -1,344 +1,590 @@
 .class public final Lwr3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
+.field public static final a:Lwr3;
+
+.field public static final b:Lwr3;
+
+.field public static final bgdu:Lwr3;
+
+.field public static final c:Lwr3;
+
+.field public static final cjea:Lwr3;
+
+.field public static final mpow:Lwr3;
+
+.field public static final nvkl:Lwr3;
+
 .field public static final rqym:Lwr3;
+
+.field public static final tfhs:Lwr3;
 
 
 # instance fields
-.field public final xwzp:Ljava/util/concurrent/ConcurrentHashMap;
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method static synthetic constructor <clinit>()V
+    .locals 2
 
     .line 1
     new-instance v0, Lwr3;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lwr3;-><init>()V
+    const/4 v1, 0x0
 
     .line 4
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
     .line 5
     .line 6
+    .line 7
     sput-object v0, Lwr3;->rqym:Lwr3;
 
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
-
-    .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
-
-    .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lwr3;->xwzp:Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v0, Lwr3;
 
     .line 10
     .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    sput-object v0, Lwr3;->nvkl:Lwr3;
+
+    .line 16
+    .line 17
+    new-instance v0, Lwr3;
+
+    .line 18
+    .line 19
+    const/4 v1, 0x2
+
+    .line 20
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 21
+    .line 22
+    .line 23
+    sput-object v0, Lwr3;->tfhs:Lwr3;
+
+    .line 24
+    .line 25
+    new-instance v0, Lwr3;
+
+    .line 26
+    .line 27
+    const/4 v1, 0x3
+
+    .line 28
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 29
+    .line 30
+    .line 31
+    sput-object v0, Lwr3;->bgdu:Lwr3;
+
+    .line 32
+    .line 33
+    new-instance v0, Lwr3;
+
+    .line 34
+    .line 35
+    const/4 v1, 0x4
+
+    .line 36
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v0, Lwr3;->cjea:Lwr3;
+
+    .line 40
+    .line 41
+    new-instance v0, Lwr3;
+
+    .line 42
+    .line 43
+    const/4 v1, 0x5
+
+    .line 44
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 45
+    .line 46
+    .line 47
+    sput-object v0, Lwr3;->mpow:Lwr3;
+
+    .line 48
+    .line 49
+    new-instance v0, Lwr3;
+
+    .line 50
+    .line 51
+    const/4 v1, 0x6
+
+    .line 52
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 53
+    .line 54
+    .line 55
+    sput-object v0, Lwr3;->a:Lwr3;
+
+    .line 56
+    .line 57
+    new-instance v0, Lwr3;
+
+    .line 58
+    .line 59
+    const/4 v1, 0x7
+
+    .line 60
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 61
+    .line 62
+    .line 63
+    sput-object v0, Lwr3;->b:Lwr3;
+
+    .line 64
+    .line 65
+    new-instance v0, Lwr3;
+
+    .line 66
+    .line 67
+    const/16 v1, 0x8
+
+    .line 68
+    .line 69
+    invoke-direct {v0, v1}, Lwr3;-><init>(I)V
+
+    .line 70
+    .line 71
+    .line 72
+    sput-object v0, Lwr3;->c:Lwr3;
+
+    .line 73
+    .line 74
+    return-void
+.end method
+
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lwr3;->xwzp:I
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp(Ljava/lang/Class;)Lbs3;
-    .locals 6
+.method public final xwzp(I)Z
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Lwr3;->xwzp:Ljava/util/concurrent/ConcurrentHashMap;
+    iget p0, p0, Lwr3;->xwzp:I
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v0, 0x3
 
     .line 4
+    const/4 v1, 0x2
+
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    move-result-object v0
+    const/4 v3, 0x1
 
     .line 7
-    if-nez v0, :cond_6
+    packed-switch p0, :pswitch_data_0
 
     .line 8
     .line 9
-    sget-object v0, Lsu2;->c:Lwf3;
-
     .line 10
+    if-eqz p1, :cond_0
+
     .line 11
-    sget-object v1, Lcs3;->xwzp:Lxf3;
-
     .line 12
-    .line 13
-    const-class v1, Lir3;
+    if-eq p1, v3, :cond_0
 
+    .line 13
     .line 14
+    goto :goto_0
+
     .line 15
-    invoke-virtual {v1, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    :cond_0
+    move v2, v3
 
     .line 16
-    .line 17
-    .line 18
-    move-result v2
+    :goto_0
+    return v2
 
+    .line 17
+    :pswitch_0
+    if-eqz p1, :cond_1
+
+    .line 18
     .line 19
-    if-nez v2, :cond_0
+    if-eq p1, v3, :cond_1
 
     .line 20
     .line 21
-    sget v2, Lxq3;->xwzp:I
+    goto :goto_1
 
     .line 22
+    :cond_1
+    move v2, v3
+
     .line 23
-    :cond_0
-    sget v2, Lxq3;->xwzp:I
+    :goto_1
+    return v2
 
     .line 24
-    .line 25
-    invoke-virtual {v1, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    :pswitch_1
+    packed-switch p1, :pswitch_data_1
 
+    .line 25
     .line 26
     .line 27
+    goto :goto_2
+
     .line 28
-    move-result v2
+    :pswitch_2
+    move v2, v3
 
     .line 29
-    const/4 v3, 0x0
+    :goto_2
+    return v2
 
     .line 30
-    if-eqz v2, :cond_5
+    :pswitch_3
+    packed-switch p1, :pswitch_data_2
 
     .line 31
     .line 32
-    :try_start_0
-    invoke-virtual {p1, v1}, Ljava/lang/Class;->asSubclass(Ljava/lang/Class;)Ljava/lang/Class;
-
     .line 33
+    :pswitch_4
+    goto :goto_3
+
     .line 34
+    :pswitch_5
+    move v2, v3
+
     .line 35
-    move-result-object v1
+    :goto_3
+    return v2
 
     .line 36
-    invoke-static {v1}, Lir3;->f(Ljava/lang/Class;)Lir3;
+    :pswitch_6
+    if-eqz p1, :cond_2
 
     .line 37
     .line 38
-    .line 39
-    move-result-object v1
+    if-eq p1, v3, :cond_2
 
+    .line 39
     .line 40
-    const/4 v2, 0x3
+    if-eq p1, v1, :cond_2
 
     .line 41
-    invoke-virtual {v1, v2}, Lir3;->c(I)Ljava/lang/Object;
-
     .line 42
+    if-eq p1, v0, :cond_2
+
     .line 43
     .line 44
-    move-result-object v1
+    goto :goto_4
 
     .line 45
-    check-cast v1, Las3;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    :cond_2
+    move v2, v3
 
     .line 46
+    :goto_4
+    return v2
+
     .line 47
-    iget v2, v1, Las3;->tfhs:I
+    :pswitch_7
+    if-eqz p1, :cond_8
 
     .line 48
     .line 49
-    const/4 v4, 0x2
+    if-eq p1, v3, :cond_7
 
     .line 50
-    and-int/2addr v2, v4
-
     .line 51
-    const/4 v5, 0x1
+    if-eq p1, v1, :cond_6
 
     .line 52
-    if-ne v2, v4, :cond_1
-
     .line 53
-    .line 54
-    move v2, v5
+    if-eq p1, v0, :cond_5
 
+    .line 54
     .line 55
-    goto :goto_0
+    const/4 p0, 0x4
 
     .line 56
-    :cond_1
-    const/4 v2, 0x0
+    if-eq p1, p0, :cond_4
 
     .line 57
-    :goto_0
-    if-eqz v2, :cond_2
-
     .line 58
+    const/4 p0, 0x5
+
     .line 59
-    sget-object v0, Lcs3;->xwzp:Lxf3;
+    if-eq p1, p0, :cond_3
 
     .line 60
     .line 61
-    iget-object v1, v1, Las3;->xwzp:Lvq3;
+    const/4 p0, 0x0
 
     .line 62
+    goto :goto_5
+
     .line 63
-    new-instance v2, Lvr3;
+    :cond_3
+    sget-object p0, Leu3;->e:Leu3;
 
     .line 64
     .line 65
-    invoke-direct {v2, v0, v1}, Lvr3;-><init>(Lxf3;Lvq3;)V
+    goto :goto_5
 
     .line 66
+    :cond_4
+    sget-object p0, Leu3;->d:Leu3;
+
     .line 67
     .line 68
-    goto :goto_2
+    goto :goto_5
 
     .line 69
-    :cond_2
-    sget-object v2, Lcs3;->xwzp:Lxf3;
+    :cond_5
+    sget-object p0, Leu3;->c:Leu3;
 
     .line 70
     .line 71
-    invoke-virtual {v1}, Las3;->xwzp()I
+    goto :goto_5
 
     .line 72
+    :cond_6
+    sget-object p0, Leu3;->b:Leu3;
+
     .line 73
     .line 74
-    move-result v4
+    goto :goto_5
 
     .line 75
-    add-int/lit8 v4, v4, -0x1
+    :cond_7
+    sget-object p0, Leu3;->a:Leu3;
 
     .line 76
     .line 77
-    if-eq v4, v5, :cond_3
+    goto :goto_5
 
     .line 78
-    .line 79
-    goto :goto_1
+    :cond_8
+    sget-object p0, Leu3;->mpow:Leu3;
 
+    .line 79
     .line 80
-    :cond_3
-    move-object v0, v3
+    :goto_5
+    if-eqz p0, :cond_9
 
     .line 81
-    :goto_1
-    invoke-static {v1, v2, v0}, Lur3;->m(Las3;Lxf3;Lwf3;)Lur3;
-
     .line 82
+    move v2, v3
+
     .line 83
+    :cond_9
+    return v2
+
     .line 84
-    move-result-object v2
+    :pswitch_8
+    invoke-static {p1}, Lbu3;->xwzp(I)Lbu3;
 
     .line 85
-    :goto_2
-    invoke-virtual {p0, p1, v2}, Ljava/util/concurrent/ConcurrentHashMap;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 86
     .line 87
-    .line 88
     move-result-object p0
+
+    .line 88
+    if-eqz p0, :cond_a
 
     .line 89
-    check-cast p0, Lbs3;
-
     .line 90
+    move v2, v3
+
     .line 91
-    if-eqz p0, :cond_4
+    :cond_a
+    return v2
 
     .line 92
+    :pswitch_9
+    packed-switch p1, :pswitch_data_3
+
     .line 93
-    return-object p0
-
     .line 94
-    :cond_4
-    return-object v2
-
     .line 95
-    :catch_0
-    move-exception p0
+    packed-switch p1, :pswitch_data_4
 
     .line 96
-    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
     .line 97
     .line 98
+    goto :goto_6
+
     .line 99
-    move-result-object p1
+    :pswitch_a
+    move v2, v3
 
     .line 100
-    const-string v0, "Unable to get message info for "
+    :goto_6
+    return v2
 
     .line 101
-    .line 102
-    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    :pswitch_b
+    packed-switch p1, :pswitch_data_5
 
+    .line 102
     .line 103
     .line 104
+    goto :goto_7
+
     .line 105
-    move-result-object p1
+    :pswitch_c
+    move v2, v3
 
     .line 106
-    invoke-static {p1, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    :goto_7
+    return v2
 
     .line 107
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_b
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_3
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+
     .line 108
     .line 109
-    return-object v3
-
     .line 110
-    :cond_5
-    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
     .line 111
     .line 112
-    .line 113
-    move-result-object p0
+    :pswitch_data_1
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+    .end packed-switch
 
-    .line 114
-    const-string p1, "Unsupported message type: "
+    :pswitch_data_2
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_4
+        :pswitch_4
+        :pswitch_4
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+        :pswitch_5
+    .end packed-switch
 
-    .line 115
-    .line 116
-    invoke-virtual {p1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    :pswitch_data_3
+    .packed-switch 0x0
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+    .end packed-switch
 
-    .line 117
-    .line 118
-    .line 119
-    move-result-object p0
+    :pswitch_data_4
+    .packed-switch 0x16
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+        :pswitch_a
+    .end packed-switch
 
-    .line 120
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 121
-    .line 122
-    .line 123
-    return-object v3
-
-    .line 124
-    :cond_6
-    check-cast v0, Lbs3;
-
-    .line 125
-    .line 126
-    return-object v0
+    :pswitch_data_5
+    .packed-switch 0x0
+        :pswitch_c
+        :pswitch_c
+        :pswitch_c
+        :pswitch_c
+        :pswitch_c
+        :pswitch_c
+        :pswitch_c
+        :pswitch_c
+        :pswitch_c
+    .end packed-switch
 .end method

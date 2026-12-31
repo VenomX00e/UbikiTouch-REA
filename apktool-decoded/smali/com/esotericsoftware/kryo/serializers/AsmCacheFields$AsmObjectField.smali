@@ -1,6 +1,6 @@
 .class final Lcom/esotericsoftware/kryo/serializers/AsmCacheFields$AsmObjectField;
 .super Lcom/esotericsoftware/kryo/serializers/ObjectField;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -152,7 +152,7 @@
 
     .line 55
     .line 56
-    invoke-static {p0, p1, v0, p2}, Lrw2;->o(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;Lcom/esotericsoftware/kryo/KryoException;)V
+    invoke-static {p0, p1, v0, p2}, Lwx2;->o(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;Lcom/esotericsoftware/kryo/KryoException;)V
 
     .line 57
     .line 58
@@ -184,7 +184,7 @@
 
     .line 72
     .line 73
-    invoke-static {p0, p2, v0, p1}, Lrw2;->o(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;Lcom/esotericsoftware/kryo/KryoException;)V
+    invoke-static {p0, p2, v0, p1}, Lwx2;->o(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;Lcom/esotericsoftware/kryo/KryoException;)V
 
     .line 74
     .line 75

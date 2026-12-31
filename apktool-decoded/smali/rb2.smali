@@ -3,24 +3,82 @@
 
 
 # static fields
-.field public static action_tree_selected_nodes:I = 0x7f110000
+.field public static accessibility_custom_action_0:I = 0x7f0a001e
 
-.field public static badge_contributions_since:I = 0x7f110001
+.field public static accessibility_custom_action_1:I = 0x7f0a001f
 
-.field public static badge_last_year:I = 0x7f110002
+.field public static accessibility_custom_action_10:I = 0x7f0a0020
 
-.field public static badge_next:I = 0x7f110003
+.field public static accessibility_custom_action_11:I = 0x7f0a0021
 
-.field public static badge_points:I = 0x7f110004
+.field public static accessibility_custom_action_12:I = 0x7f0a0022
 
-.field public static badge_recurring_months:I = 0x7f110005
+.field public static accessibility_custom_action_13:I = 0x7f0a0023
 
-.field public static mtrl_badge_content_description:I = 0x7f110006
+.field public static accessibility_custom_action_14:I = 0x7f0a0024
 
-.field public static pref_badge_summary:I = 0x7f110007
+.field public static accessibility_custom_action_15:I = 0x7f0a0025
 
-.field public static pro_trial_body:I = 0x7f110008
+.field public static accessibility_custom_action_16:I = 0x7f0a0026
 
-.field public static variant_group_count:I = 0x7f110009
+.field public static accessibility_custom_action_17:I = 0x7f0a0027
 
-.field public static wait_x_for_more_options:I = 0x7f11000a
+.field public static accessibility_custom_action_18:I = 0x7f0a0028
+
+.field public static accessibility_custom_action_19:I = 0x7f0a0029
+
+.field public static accessibility_custom_action_2:I = 0x7f0a002a
+
+.field public static accessibility_custom_action_20:I = 0x7f0a002b
+
+.field public static accessibility_custom_action_21:I = 0x7f0a002c
+
+.field public static accessibility_custom_action_22:I = 0x7f0a002d
+
+.field public static accessibility_custom_action_23:I = 0x7f0a002e
+
+.field public static accessibility_custom_action_24:I = 0x7f0a002f
+
+.field public static accessibility_custom_action_25:I = 0x7f0a0030
+
+.field public static accessibility_custom_action_26:I = 0x7f0a0031
+
+.field public static accessibility_custom_action_27:I = 0x7f0a0032
+
+.field public static accessibility_custom_action_28:I = 0x7f0a0033
+
+.field public static accessibility_custom_action_29:I = 0x7f0a0034
+
+.field public static accessibility_custom_action_3:I = 0x7f0a0035
+
+.field public static accessibility_custom_action_30:I = 0x7f0a0036
+
+.field public static accessibility_custom_action_31:I = 0x7f0a0037
+
+.field public static accessibility_custom_action_4:I = 0x7f0a0038
+
+.field public static accessibility_custom_action_5:I = 0x7f0a0039
+
+.field public static accessibility_custom_action_6:I = 0x7f0a003a
+
+.field public static accessibility_custom_action_7:I = 0x7f0a003b
+
+.field public static accessibility_custom_action_8:I = 0x7f0a003c
+
+.field public static accessibility_custom_action_9:I = 0x7f0a003d
+
+.field public static androidx_compose_ui_view_compose_view_context:I = 0x7f0a0082
+
+.field public static androidx_compose_ui_view_composition_context:I = 0x7f0a0083
+
+.field public static auto_clear_focus_behavior_tag:I = 0x7f0a009a
+
+.field public static compose_view_saveable_id_tag:I = 0x7f0a010a
+
+.field public static consume_window_insets_tag:I = 0x7f0a0110
+
+.field public static hide_in_inspector_tag:I = 0x7f0a01a6
+
+.field public static inspection_slot_table_set:I = 0x7f0a01da
+
+.field public static wrapped_composition_tag:I = 0x7f0a045c

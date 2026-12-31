@@ -1,243 +1,214 @@
 .class public final Lj72;
-.super Lqh0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field final synthetic this$0:Lk72;
+.field public a:Ld72;
+
+.field public b:Ld72;
+
+.field public bgdu:Z
+
+.field public c:Ld72;
+
+.field public cjea:Ljava/lang/String;
+
+.field public mpow:Landroidx/preference/PreferenceScreen;
+
+.field public nvkl:Landroid/content/SharedPreferences;
+
+.field public rqym:J
+
+.field public tfhs:Landroid/content/SharedPreferences$Editor;
+
+.field public final xwzp:Landroid/content/Context;
 
 
 # direct methods
-.method public constructor <init>(Lk72;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lj72;->this$0:Lk72;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    const-wide/16 v0, 0x0
+
     .line 5
     .line 6
+    iput-wide v0, p0, Lj72;->rqym:J
+
+    .line 7
+    .line 8
+    iput-object p1, p0, Lj72;->xwzp:Landroid/content/Context;
+
+    .line 9
+    .line 10
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    const-string p1, "_preferences"
+
+    .line 23
+    .line 24
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p1
+
+    .line 31
+    iput-object p1, p0, Lj72;->cjea:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    const/4 p1, 0x0
+
+    .line 34
+    iput-object p1, p0, Lj72;->nvkl:Landroid/content/SharedPreferences;
+
+    .line 35
+    .line 36
     return-void
 .end method
 
 
 # virtual methods
-.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 1
+.method public final rqym()Landroid/content/SharedPreferences;
+    .locals 3
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lj72;->nvkl:Landroid/content/SharedPreferences;
 
     .line 2
     .line 3
+    if-nez v0, :cond_0
+
     .line 4
-    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 5
-    .line 6
-    const/16 v0, 0x1d
+    iget-object v0, p0, Lj72;->cjea:Ljava/lang/String;
 
+    .line 6
     .line 7
+    const/4 v1, 0x0
+
     .line 8
-    if-ge p2, v0, :cond_0
+    iget-object v2, p0, Lj72;->xwzp:Landroid/content/Context;
 
     .line 9
     .line 10
-    sget p2, Lfh2;->mpow:I
+    invoke-virtual {v2, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
     .line 11
     .line 12
-    invoke-virtual {p1}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
-
     .line 13
-    .line 14
-    .line 15
-    move-result-object p1
+    move-result-object v0
 
+    .line 14
+    iput-object v0, p0, Lj72;->nvkl:Landroid/content/SharedPreferences;
+
+    .line 15
     .line 16
-    const-string p2, "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag"
+    :cond_0
+    iget-object p0, p0, Lj72;->nvkl:Landroid/content/SharedPreferences;
 
     .line 17
     .line 18
-    invoke-virtual {p1, p2}, Landroid/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroid/app/Fragment;
+    return-object p0
+.end method
 
+.method public final xwzp()Landroid/content/SharedPreferences$Editor;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lj72;->bgdu:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lj72;->tfhs:Landroid/content/SharedPreferences$Editor;
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lj72;->rqym()Landroid/content/SharedPreferences;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    iput-object v0, p0, Lj72;->tfhs:Landroid/content/SharedPreferences$Editor;
+
+    .line 18
     .line 19
+    :cond_0
+    iget-object p0, p0, Lj72;->tfhs:Landroid/content/SharedPreferences$Editor;
+
     .line 20
     .line 21
-    move-result-object p1
+    return-object p0
 
     .line 22
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :cond_1
+    invoke-virtual {p0}, Lj72;->rqym()Landroid/content/SharedPreferences;
 
     .line 23
     .line 24
     .line 25
-    check-cast p1, Lfh2;
+    move-result-object p0
 
     .line 26
-    .line 27
-    iget-object p0, p0, Lj72;->this$0:Lk72;
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
+    .line 27
     .line 28
     .line 29
-    iget-object p0, p0, Lk72;->f:Lef1;
+    move-result-object p0
 
     .line 30
-    .line 31
-    iput-object p0, p1, Lfh2;->cjea:Lef1;
-
-    .line 32
-    .line 33
-    :cond_0
-    return-void
-.end method
-
-.method public onActivityPaused(Landroid/app/Activity;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lj72;->this$0:Lk72;
-
-    .line 5
-    .line 6
-    iget p1, p0, Lk72;->mpow:I
-
-    .line 7
-    .line 8
-    add-int/lit8 p1, p1, -0x1
-
-    .line 9
-    .line 10
-    iput p1, p0, Lk72;->mpow:I
-
-    .line 11
-    .line 12
-    if-nez p1, :cond_0
-
-    .line 13
-    .line 14
-    iget-object p1, p0, Lk72;->c:Landroid/os/Handler;
-
-    .line 15
-    .line 16
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 17
-    .line 18
-    .line 19
-    iget-object p0, p0, Lk72;->e:Lfn1;
-
-    .line 20
-    .line 21
-    const-wide/16 v0, 0x2bc
-
-    .line 22
-    .line 23
-    invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_0
-    return-void
-.end method
-
-.method public onActivityPreCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance p2, Lj72$xwzp;
-
-    .line 5
-    .line 6
-    iget-object p0, p0, Lj72;->this$0:Lk72;
-
-    .line 7
-    .line 8
-    invoke-direct {p2, p0}, Lj72$xwzp;-><init>(Lk72;)V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-static {p1, p2}, Llk;->g(Landroid/app/Activity;Lj72$xwzp;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public onActivityStopped(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lj72;->this$0:Lk72;
-
-    .line 5
-    .line 6
-    iget p1, p0, Lk72;->cjea:I
-
-    .line 7
-    .line 8
-    add-int/lit8 p1, p1, -0x1
-
-    .line 9
-    .line 10
-    iput p1, p0, Lk72;->cjea:I
-
-    .line 11
-    .line 12
-    if-nez p1, :cond_0
-
-    .line 13
-    .line 14
-    iget-boolean p1, p0, Lk72;->a:Z
-
-    .line 15
-    .line 16
-    if-eqz p1, :cond_0
-
-    .line 17
-    .line 18
-    iget-object p1, p0, Lk72;->d:Ldf1;
-
-    .line 19
-    .line 20
-    sget-object v0, Lte1;->ON_STOP:Lte1;
-
-    .line 21
-    .line 22
-    invoke-virtual {p1, v0}, Ldf1;->bgdu(Lte1;)V
-
-    .line 23
-    .line 24
-    .line 25
-    const/4 p1, 0x1
-
-    .line 26
-    iput-boolean p1, p0, Lk72;->b:Z
-
-    .line 27
-    .line 28
-    :cond_0
-    return-void
+    return-object p0
 .end method

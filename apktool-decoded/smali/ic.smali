@@ -1,19 +1,24 @@
 .class public final Lic;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lip2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public cjea:Z
+.field public final bgdu:I
 
-.field public final synthetic mpow:Lks2;
+.field public final cjea:J
+
+.field public final nvkl:I
+
+.field public final rqym:I
+
+.field public final tfhs:I
+
+.field public final xwzp:Lfq2;
 
 
 # direct methods
-.method public constructor <init>(Lks2;)V
+.method public constructor <init>(Lfq2;IIIIJ)V
     .locals 0
 
     .line 1
@@ -22,34 +27,29 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lic;->mpow:Lks2;
+    iput-object p1, p0, Lic;->xwzp:Lfq2;
 
     .line 5
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final xwzp(Lhp2;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lic;->mpow:Lks2;
-
-    .line 2
-    .line 3
-    if-ne p2, p1, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p1, 0x1
-
-    .line 6
-    iput-boolean p1, p0, Lic;->cjea:Z
+    iput p2, p0, Lic;->rqym:I
 
     .line 7
     .line 8
-    :cond_0
+    iput p3, p0, Lic;->nvkl:I
+
+    .line 9
+    .line 10
+    iput p4, p0, Lic;->tfhs:I
+
+    .line 11
+    .line 12
+    iput p5, p0, Lic;->bgdu:I
+
+    .line 13
+    .line 14
+    iput-wide p6, p0, Lic;->cjea:J
+
+    .line 15
+    .line 16
     return-void
 .end method

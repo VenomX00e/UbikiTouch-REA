@@ -1,10 +1,10 @@
 .class final Lkotlin/collections/ArrayAsCollection;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/util/Collection;
-.implements Lca1;
+.implements Lab1;
 
 
 # annotations
@@ -16,7 +16,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/Collection<",
         "TT;>;",
-        "Lca1;"
+        "Lab1;"
     }
 .end annotation
 
@@ -338,7 +338,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0}, Lz70;->F([Ljava/lang/Object;)Lgl;
+    invoke-static {p0}, Lg80;->F([Ljava/lang/Object;)Ljl;
 
     .line 4
     .line 5
@@ -474,7 +474,7 @@
     .line 10
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p0, p1}, Lra3;->d0(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-static {p0, p1}, Lub3;->d0(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object p0
 

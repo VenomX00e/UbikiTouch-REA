@@ -1,56 +1,42 @@
-.class public final Lpi1;
+.class public abstract Lpi1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final synthetic nvkl:I
-
-
-# instance fields
-.field public final rqym:Ljava/util/List;
-
-.field public final xwzp:Ljava/lang/String;
+.field public static final xwzp:Lc03;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
     .line 1
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v0, Lm20;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    const/16 v1, 0xb
 
     .line 4
     .line 5
-    .line 6
-    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+    invoke-direct {v0, v1}, Lm20;-><init>(I)V
 
+    .line 6
     .line 7
     .line 8
+    new-instance v1, Lc03;
+
     .line 9
-    return-void
-.end method
+    .line 10
+    invoke-direct {v1, v0}, Ld92;-><init>(Lay0;)V
 
-.method public constructor <init>(Ljava/lang/String;Ljava/util/List;)V
-    .locals 0
+    .line 11
+    .line 12
+    .line 13
+    sput-object v1, Lpi1;->xwzp:Lc03;
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lpi1;->xwzp:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lpi1;->rqym:Ljava/util/List;
-
-    .line 7
-    .line 8
+    .line 14
+    .line 15
     return-void
 .end method

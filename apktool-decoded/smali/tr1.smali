@@ -1,65 +1,51 @@
 .class public final Ltr1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final nvkl:Lc12;
-
-.field public final rqym:Lc12;
-
-.field public final xwzp:Lc12;
+.super La60;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
+.method public constructor <init>()V
     .locals 1
 
+    .line 18
+    sget-object v0, Lz50;->rqym:Lz50;
+
+    invoke-direct {p0, v0}, Ltr1;-><init>(La60;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(La60;)V
+    .locals 0
+
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    iget-object p1, p1, La60;->xwzp:Ljava/util/LinkedHashMap;
 
     .line 5
     .line 6
-    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 7
     .line 8
     .line 9
-    move-result-object v0
+    invoke-direct {p0}, La60;-><init>()V
 
     .line 10
-    iput-object v0, p0, Ltr1;->xwzp:Lc12;
-
     .line 11
     .line 12
-    invoke-static {p1}, Lul2;->c(Ljava/lang/Object;)Lc12;
+    iget-object p0, p0, La60;->xwzp:Ljava/util/LinkedHashMap;
 
     .line 13
     .line 14
+    invoke-interface {p0, p1}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+
     .line 15
-    move-result-object v0
-
     .line 16
-    iput-object v0, p0, Ltr1;->rqym:Lc12;
-
     .line 17
-    .line 18
-    invoke-static {p1}, Lul2;->c(Ljava/lang/Object;)Lc12;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    iput-object p1, p0, Ltr1;->nvkl:Lc12;
-
-    .line 23
-    .line 24
     return-void
 .end method

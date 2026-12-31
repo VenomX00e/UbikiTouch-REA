@@ -1,24 +1,27 @@
 .class public final Lig3;
-.super Landroid/database/DataSetObserver;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/animation/Interpolator;
 
 
 # instance fields
-.field public final synthetic xwzp:Landroidx/viewpager/widget/ViewPager;
+.field public final synthetic xwzp:Ljg3;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/viewpager/widget/ViewPager;)V
+.method public constructor <init>(Ljg3;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lig3;->xwzp:Landroidx/viewpager/widget/ViewPager;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroid/database/DataSetObserver;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lig3;->xwzp:Ljg3;
+
     .line 5
     .line 6
     return-void
@@ -26,34 +29,25 @@
 
 
 # virtual methods
-.method public final onChanged()V
+.method public final getInterpolation(F)F
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lig3;->xwzp:Landroidx/viewpager/widget/ViewPager;
+    iget-object p0, p0, Lig3;->xwzp:Ljg3;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroidx/viewpager/widget/ViewPager;->dataSetChanged()V
+    iget-object p0, p0, Ljg3;->p:Ln91;
 
     .line 4
     .line 5
+    invoke-virtual {p0, p1}, Ln91;->getInterpolation(F)F
+
     .line 6
-    return-void
-.end method
+    .line 7
+    .line 8
+    move-result p0
 
-.method public final onInvalidated()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lig3;->xwzp:Landroidx/viewpager/widget/ViewPager;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroidx/viewpager/widget/ViewPager;->dataSetChanged()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    .line 9
+    return p0
 .end method

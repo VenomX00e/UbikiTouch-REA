@@ -1,773 +1,415 @@
-.class public final Lpj2;
+.class public final synthetic Lpj2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/os/Handler$Callback;
-
-
-# static fields
-.field public static mpow:Lpj2;
+.implements Lnd0;
 
 
 # instance fields
-.field public final bgdu:Landroid/util/ArrayMap;
+.field public final synthetic cjea:I
 
-.field public final cjea:Landroid/util/ArrayMap;
-
-.field public nvkl:I
-
-.field public rqym:Llj2;
-
-.field public final tfhs:Ljava/util/ArrayList;
-
-.field public xwzp:Llj2;
+.field public final synthetic mpow:Lh83;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(Lh83;I)V
+    .locals 0
 
     .line 1
+    iput p2, p0, Lpj2;->cjea:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lpj2;->mpow:Lh83;
+
+    .line 4
+    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x0
-
-    .line 5
-    iput v0, p0, Lpj2;->nvkl:I
-
     .line 6
     .line 7
-    new-instance v0, Ljava/util/ArrayList;
-
     .line 8
-    .line 9
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object v0, p0, Lpj2;->tfhs:Ljava/util/ArrayList;
-
-    .line 13
-    .line 14
-    new-instance v0, Landroid/util/ArrayMap;
-
-    .line 15
-    .line 16
-    invoke-direct {v0}, Landroid/util/ArrayMap;-><init>()V
-
-    .line 17
-    .line 18
-    .line 19
-    iput-object v0, p0, Lpj2;->bgdu:Landroid/util/ArrayMap;
-
-    .line 20
-    .line 21
-    new-instance v0, Landroid/util/ArrayMap;
-
-    .line 22
-    .line 23
-    invoke-direct {v0}, Landroid/util/ArrayMap;-><init>()V
-
-    .line 24
-    .line 25
-    .line 26
-    iput-object v0, p0, Lpj2;->cjea:Landroid/util/ArrayMap;
-
-    .line 27
-    .line 28
     return-void
-.end method
-
-.method public static nvkl(Landroid/content/Intent;)Lnj2;
-    .locals 4
-
-    .line 1
-    invoke-virtual {p0}, Landroid/content/Intent;->getComponent()Landroid/content/ComponentName;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    if-eqz v0, :cond_1
-
-    .line 7
-    .line 8
-    invoke-virtual {v0}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v2
-
-    .line 12
-    invoke-static {}, Lqc3;->n()Landroid/content/Context;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v3
-
-    .line 16
-    invoke-virtual {v3}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v3
-
-    .line 20
-    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v2
-
-    .line 24
-    if-eqz v2, :cond_0
-
-    .line 25
-    .line 26
-    new-instance v1, Lnj2;
-
-    .line 27
-    .line 28
-    const-string v2, "com.topjohnwu.superuser.DAEMON_MODE"
-
-    .line 29
-    .line 30
-    invoke-virtual {p0, v2}, Landroid/content/Intent;->hasCategory(Ljava/lang/String;)Z
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p0
-
-    .line 34
-    invoke-direct {v1, v0, p0}, Lnj2;-><init>(Landroid/content/ComponentName;Z)V
-
-    .line 35
-    .line 36
-    .line 37
-    return-object v1
-
-    .line 38
-    :cond_0
-    const-string p0, "RootServices outside of the app are not supported"
-
-    .line 39
-    .line 40
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 41
-    .line 42
-    .line 43
-    return-object v1
-
-    .line 44
-    :cond_1
-    const-string p0, "The intent does not have a component set"
-
-    .line 45
-    .line 46
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 47
-    .line 48
-    .line 49
-    return-object v1
 .end method
 
 
 # virtual methods
-.method public final handleMessage(Landroid/os/Message;)Z
-    .locals 4
+.method public final nvkl(D)D
+    .locals 20
 
     .line 1
-    iget v0, p1, Landroid/os/Message;->what:I
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    const/4 v2, 0x1
-
-    .line 5
-    if-ne v0, v2, :cond_1
-
-    .line 6
-    .line 7
-    new-instance v0, Lnj2;
-
-    .line 8
-    .line 9
-    iget-object v3, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    check-cast v3, Landroid/content/ComponentName;
-
-    .line 12
-    .line 13
-    iget p1, p1, Landroid/os/Message;->arg1:I
-
-    .line 14
-    .line 15
-    if-eqz p1, :cond_0
-
-    .line 16
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_0
-    move v2, v1
-
-    .line 19
-    :goto_0
-    invoke-direct {v0, v3, v2}, Lnj2;-><init>(Landroid/content/ComponentName;Z)V
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {p0, v0}, Lpj2;->rqym(Lnj2;)V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_1
-    return v1
-.end method
-
-.method public final rqym(Lnj2;)V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lpj2;->bgdu:Landroid/util/ArrayMap;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Landroid/util/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    move-wide/from16 v1, p1
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p1
+    iget v3, v0, Lpj2;->cjea:I
 
+    .line 6
     .line 7
-    check-cast p1, Lmj2;
+    iget-object v0, v0, Lpj2;->mpow:Lh83;
 
     .line 8
     .line 9
-    if-eqz p1, :cond_1
+    packed-switch v3, :pswitch_data_0
 
     .line 10
     .line 11
-    iget-object p0, p0, Lpj2;->cjea:Landroid/util/ArrayMap;
-
     .line 12
-    .line 13
-    invoke-virtual {p0}, Landroid/util/ArrayMap;->entrySet()Ljava/util/Set;
+    iget-wide v6, v0, Lh83;->rqym:D
 
+    .line 13
     .line 14
+    iget-wide v8, v0, Lh83;->nvkl:D
+
     .line 15
     .line 16
-    move-result-object p0
+    iget-wide v10, v0, Lh83;->tfhs:D
 
     .line 17
-    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
     .line 18
+    iget-wide v12, v0, Lh83;->bgdu:D
+
     .line 19
     .line 20
-    move-result-object p0
+    iget-wide v14, v0, Lh83;->cjea:D
 
     .line 21
-    :goto_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
     .line 22
+    const-wide/high16 v16, 0x3ff0000000000000L    # 1.0
+
     .line 23
     .line 24
-    move-result v0
+    iget-wide v4, v0, Lh83;->mpow:D
 
     .line 25
-    if-eqz v0, :cond_1
-
     .line 26
-    .line 27
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    move-wide/from16 v18, v4
 
+    .line 27
     .line 28
+    iget-wide v3, v0, Lh83;->xwzp:D
+
     .line 29
     .line 30
-    move-result-object v0
+    mul-double/2addr v12, v10
 
     .line 31
-    check-cast v0, Ljava/util/Map$Entry;
+    cmpl-double v0, v1, v12
 
     .line 32
     .line 33
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    if-ltz v0, :cond_0
 
     .line 34
     .line 35
-    .line 36
-    move-result-object v1
+    sub-double v0, v1, v14
 
+    .line 36
     .line 37
-    check-cast v1, Ljj2;
+    div-double v4, v16, v3
 
     .line 38
     .line 39
-    iget-object v2, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
+    invoke-static {v0, v1, v4, v5}, Ljava/lang/Math;->pow(DD)D
 
     .line 40
     .line 41
-    check-cast v2, Lmj2;
-
     .line 42
+    move-result-wide v0
+
     .line 43
-    if-eq p1, v2, :cond_0
+    sub-double/2addr v0, v8
 
     .line 44
+    div-double/2addr v0, v6
+
     .line 45
     goto :goto_0
 
     .line 46
     :cond_0
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    sub-double v0, v1, v18
 
     .line 47
     .line 48
+    div-double/2addr v0, v10
+
     .line 49
-    move-result-object v0
-
-    .line 50
-    check-cast v0, Landroid/content/ServiceConnection;
-
-    .line 51
-    .line 52
-    invoke-virtual {v1, v0}, Ljj2;->xwzp(Landroid/content/ServiceConnection;)V
-
-    .line 53
-    .line 54
-    .line 55
-    invoke-interface {p0}, Ljava/util/Iterator;->remove()V
-
-    .line 56
-    .line 57
-    .line 58
-    goto :goto_0
-
-    .line 59
-    :cond_1
-    return-void
-.end method
-
-.method public final tfhs(Landroid/content/ComponentName;Ljava/lang/String;)Lfj2;
-    .locals 5
-
-    .line 1
-    invoke-static {}, Lqc3;->n()Landroid/content/Context;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget v1, p0, Lpj2;->nvkl:I
-
-    .line 6
-    .line 7
-    and-int/lit8 v1, v1, 0x4
-
-    .line 8
-    .line 9
-    if-nez v1, :cond_1
-
-    .line 10
-    .line 11
-    new-instance v1, Landroid/content/IntentFilter;
-
-    .line 12
-    .line 13
-    const-string v2, "com.topjohnwu.superuser.RECEIVER_BROADCAST"
-
-    .line 14
-    .line 15
-    invoke-direct {v1, v2}, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 19
-    .line 20
-    const/16 v3, 0x1a
-
-    .line 21
-    .line 22
-    if-lt v2, v3, :cond_0
-
-    .line 23
-    .line 24
-    new-instance v2, Lcom/topjohnwu/superuser/internal/rqym;
-
-    .line 25
-    .line 26
-    invoke-direct {v2, p0}, Lcom/topjohnwu/superuser/internal/rqym;-><init>(Lpj2;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-static {v0, v2, v1}, Lv81;->n(Landroid/content/Context;Lcom/topjohnwu/superuser/internal/rqym;Landroid/content/IntentFilter;)V
-
-    .line 30
-    .line 31
-    .line 32
-    goto :goto_0
-
-    .line 33
-    :cond_0
-    new-instance v2, Lcom/topjohnwu/superuser/internal/rqym;
-
-    .line 34
-    .line 35
-    invoke-direct {v2, p0}, Lcom/topjohnwu/superuser/internal/rqym;-><init>(Lpj2;)V
-
-    .line 36
-    .line 37
-    .line 38
-    const-string v3, "android.permission.BROADCAST_PACKAGE_REMOVED"
-
-    .line 39
-    .line 40
-    const/4 v4, 0x0
-
-    .line 41
-    invoke-virtual {v0, v2, v1, v3, v4}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;Landroid/os/Handler;)Landroid/content/Intent;
-
-    .line 42
-    .line 43
-    .line 44
     :goto_0
-    iget v1, p0, Lpj2;->nvkl:I
+    return-wide v0
 
-    .line 45
-    .line 46
-    or-int/lit8 v1, v1, 0x4
-
-    .line 47
-    .line 48
-    iput v1, p0, Lpj2;->nvkl:I
-
-    .line 49
     .line 50
-    :cond_1
-    new-instance p0, Lfj2;
+    :pswitch_0
+    const-wide/high16 v16, 0x3ff0000000000000L    # 1.0
 
     .line 51
     .line 52
-    invoke-direct {p0, v0, p2, p1}, Lfj2;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/content/ComponentName;)V
+    iget-wide v3, v0, Lh83;->rqym:D
 
     .line 53
     .line 54
-    .line 55
-    return-object p0
-.end method
-
-.method public final xwzp(Landroid/content/Intent;Ljava/util/concurrent/Executor;Landroid/content/ServiceConnection;)Lnj2;
-    .locals 7
-
-    .line 1
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0}, Landroid/os/Looper;->getThread()Ljava/lang/Thread;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v1
-
-    .line 13
-    const/4 v2, 0x0
-
-    .line 14
-    if-ne v0, v1, :cond_5
-
-    .line 15
-    .line 16
-    invoke-static {p1}, Lpj2;->nvkl(Landroid/content/Intent;)Lnj2;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    iget-object v1, p0, Lpj2;->bgdu:Landroid/util/ArrayMap;
-
-    .line 21
-    .line 22
-    invoke-virtual {v1, v0}, Landroid/util/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v3
-
-    .line 26
-    check-cast v3, Lmj2;
-
-    .line 27
-    .line 28
-    const/4 v4, 0x1
-
-    .line 29
-    iget-object v5, p0, Lpj2;->cjea:Landroid/util/ArrayMap;
-
-    .line 30
-    .line 31
-    if-eqz v3, :cond_0
-
-    .line 32
-    .line 33
-    new-instance p0, Ljj2;
-
-    .line 34
-    .line 35
-    invoke-direct {p0, v3, p2}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-virtual {v5, p3, p0}, Landroid/util/ArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 39
-    .line 40
-    .line 41
-    iget p0, v3, Lmj2;->tfhs:I
-
-    .line 42
-    .line 43
-    add-int/2addr p0, v4
-
-    .line 44
-    iput p0, v3, Lmj2;->tfhs:I
-
-    .line 45
-    .line 46
-    iget-object p0, v3, Lmj2;->rqym:Landroid/os/IBinder;
-
-    .line 47
-    .line 48
-    new-instance p1, Lhj2;
-
-    .line 49
-    .line 50
-    const/4 v1, 0x0
-
-    .line 51
-    invoke-direct {p1, p3, v0, p0, v1}, Lhj2;-><init>(Landroid/content/ServiceConnection;Lnj2;Landroid/os/IBinder;I)V
-
-    .line 52
-    .line 53
-    .line 54
-    invoke-interface {p2, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    iget-wide v5, v0, Lh83;->nvkl:D
 
     .line 55
     .line 56
-    .line 57
-    return-object v2
+    iget-wide v7, v0, Lh83;->tfhs:D
 
+    .line 57
     .line 58
-    :cond_0
-    iget-object v3, v0, Landroid/util/Pair;->second:Ljava/lang/Object;
+    iget-wide v9, v0, Lh83;->bgdu:D
 
     .line 59
     .line 60
-    check-cast v3, Ljava/lang/Boolean;
+    iget-wide v11, v0, Lh83;->xwzp:D
 
     .line 61
     .line 62
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+    mul-double/2addr v9, v7
 
     .line 63
+    cmpl-double v0, v1, v9
+
     .line 64
     .line 65
-    move-result v3
+    if-ltz v0, :cond_1
 
     .line 66
-    if-eqz v3, :cond_1
-
     .line 67
+    div-double v7, v16, v11
+
     .line 68
-    iget-object p0, p0, Lpj2;->rqym:Llj2;
-
     .line 69
+    invoke-static {v1, v2, v7, v8}, Ljava/lang/Math;->pow(DD)D
+
     .line 70
-    goto :goto_0
-
     .line 71
-    :cond_1
-    iget-object p0, p0, Lpj2;->xwzp:Llj2;
-
     .line 72
+    move-result-wide v0
+
     .line 73
-    :goto_0
-    if-nez p0, :cond_2
+    sub-double/2addr v0, v5
 
     .line 74
+    div-double/2addr v0, v3
+
     .line 75
-    return-object v0
+    goto :goto_1
 
     .line 76
-    :cond_2
-    :try_start_0
-    iget-object v3, p0, Llj2;->rqym:Lcom/topjohnwu/superuser/internal/IRootServiceManager;
+    :cond_1
+    div-double v0, v1, v7
 
     .line 77
     .line 78
-    invoke-interface {v3, p1}, Lcom/topjohnwu/superuser/internal/IRootServiceManager;->bind(Landroid/content/Intent;)Landroid/os/IBinder;
+    :goto_1
+    return-wide v0
 
     .line 79
+    :pswitch_1
+    sget-object v3, Lqz;->xwzp:[F
+
     .line 80
     .line 81
-    move-result-object p1
+    invoke-static {v0, v1, v2}, Lqz;->tfhs(Lh83;D)D
 
     .line 82
-    if-eqz p1, :cond_3
-
     .line 83
     .line 84
-    new-instance v3, Lmj2;
+    move-result-wide v0
 
     .line 85
+    return-wide v0
+
     .line 86
-    invoke-direct {v3, v0, p1, p0}, Lmj2;-><init>(Lnj2;Landroid/os/IBinder;Llj2;)V
+    :pswitch_2
+    sget-object v3, Lqz;->xwzp:[F
 
     .line 87
     .line 88
-    .line 89
-    new-instance v6, Ljj2;
+    invoke-static {v0, v1, v2}, Lqz;->rqym(Lh83;D)D
 
+    .line 89
     .line 90
     .line 91
-    invoke-direct {v6, v3, p2}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    move-result-wide v0
 
     .line 92
-    .line 93
-    .line 94
-    invoke-virtual {v5, p3, v6}, Landroid/util/ArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    return-wide v0
 
+    .line 93
+    :pswitch_3
+    iget-wide v3, v0, Lh83;->rqym:D
+
+    .line 94
     .line 95
+    iget-wide v5, v0, Lh83;->nvkl:D
+
     .line 96
     .line 97
-    invoke-virtual {v1, v0, v3}, Landroid/util/ArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    iget-wide v7, v0, Lh83;->tfhs:D
 
     .line 98
     .line 99
+    iget-wide v9, v0, Lh83;->bgdu:D
+
     .line 100
-    new-instance v1, Lhj2;
-
     .line 101
-    .line 102
-    invoke-direct {v1, p3, v0, p1, v4}, Lhj2;-><init>(Landroid/content/ServiceConnection;Lnj2;Landroid/os/IBinder;I)V
+    iget-wide v11, v0, Lh83;->cjea:D
 
+    .line 102
     .line 103
+    iget-wide v13, v0, Lh83;->mpow:D
+
     .line 104
     .line 105
-    invoke-interface {p2, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    move-wide v15, v3
 
     .line 106
+    iget-wide v3, v0, Lh83;->xwzp:D
+
     .line 107
     .line 108
-    return-object v2
+    cmpl-double v0, v1, v9
 
     .line 109
-    :cond_3
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 110
+    if-ltz v0, :cond_2
+
     .line 111
-    const/16 v1, 0x1c
-
     .line 112
-    .line 113
-    if-lt p1, v1, :cond_4
+    mul-double v0, v15, v1
 
+    .line 113
     .line 114
+    add-double/2addr v0, v5
+
     .line 115
-    new-instance p1, Luj1;
+    invoke-static {v0, v1, v3, v4}, Ljava/lang/Math;->pow(DD)D
 
     .line 116
     .line 117
-    const/16 v1, 0xe
-
     .line 118
+    move-result-wide v0
+
     .line 119
-    invoke-direct {p1, p3, v1, v0}, Luj1;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    add-double/2addr v0, v11
 
     .line 120
+    goto :goto_2
+
     .line 121
+    :cond_2
+    mul-double/2addr v7, v1
+
     .line 122
-    invoke-interface {p2, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-    :try_end_0
-    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+    add-double v0, v7, v13
 
     .line 123
     .line 124
+    :goto_2
+    return-wide v0
+
     .line 125
-    :cond_4
-    return-object v2
+    :pswitch_4
+    iget-wide v3, v0, Lh83;->rqym:D
 
     .line 126
-    :catch_0
-    invoke-virtual {p0}, Lbr;->binderDied()V
-
     .line 127
+    iget-wide v5, v0, Lh83;->nvkl:D
+
     .line 128
     .line 129
-    return-object v0
+    iget-wide v7, v0, Lh83;->tfhs:D
 
     .line 130
-    :cond_5
-    const-string p0, "This method can only be called on the main thread"
-
     .line 131
-    .line 132
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    iget-wide v9, v0, Lh83;->bgdu:D
 
+    .line 132
     .line 133
+    iget-wide v11, v0, Lh83;->xwzp:D
+
     .line 134
     .line 135
-    return-object v2
+    cmpl-double v0, v1, v9
+
+    .line 136
+    .line 137
+    if-ltz v0, :cond_3
+
+    .line 138
+    .line 139
+    mul-double/2addr v3, v1
+
+    .line 140
+    add-double/2addr v3, v5
+
+    .line 141
+    invoke-static {v3, v4, v11, v12}, Ljava/lang/Math;->pow(DD)D
+
+    .line 142
+    .line 143
+    .line 144
+    move-result-wide v0
+
+    .line 145
+    goto :goto_3
+
+    .line 146
+    :cond_3
+    mul-double v0, v7, v1
+
+    .line 147
+    .line 148
+    :goto_3
+    return-wide v0
+
+    .line 149
+    :pswitch_5
+    sget-object v3, Lqz;->xwzp:[F
+
+    .line 150
+    .line 151
+    invoke-static {v0, v1, v2}, Lqz;->nvkl(Lh83;D)D
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-wide v0
+
+    .line 155
+    return-wide v0
+
+    .line 156
+    :pswitch_6
+    sget-object v3, Lqz;->xwzp:[F
+
+    .line 157
+    .line 158
+    invoke-static {v0, v1, v2}, Lqz;->xwzp(Lh83;D)D
+
+    .line 159
+    .line 160
+    .line 161
+    move-result-wide v0
+
+    .line 162
+    return-wide v0
+
+    .line 163
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

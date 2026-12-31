@@ -1,18 +1,22 @@
-.class public abstract La92;
+.class public interface abstract annotation La92;
 .super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
 
 
-# static fields
-.field public static isLightTheme:I = 0x7f0402ff
+# annotations
+.annotation system Ldalvik/annotation/AnnotationDefault;
+    value = .subannotation La92;
+        intEncoding = .enum Lz82;->cjea:Lz82;
+    .end subannotation
+.end annotation
 
-.field public static postSplashScreenTheme:I = 0x7f0404e8
 
-.field public static splashScreenIconSize:I = 0x7f040585
+# virtual methods
+.method public abstract intEncoding()Lz82;
+.end method
 
-.field public static windowSplashScreenAnimatedIcon:I = 0x7f0406e7
-
-.field public static windowSplashScreenAnimationDuration:I = 0x7f0406e8
-
-.field public static windowSplashScreenBackground:I = 0x7f0406e9
-
-.field public static windowSplashScreenIconBackgroundColor:I = 0x7f0406ea
+.method public abstract tag()I
+.end method

@@ -1,545 +1,216 @@
-.class public Lao1;
+.class public final synthetic Lao1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public a:Z
+.field public final synthetic a:Z
 
-.field public b:Lfo1;
+.field public final synthetic cjea:I
 
-.field public final bgdu:I
-
-.field public c:Lyn1;
-
-.field public cjea:Landroid/view/View;
-
-.field public d:Landroid/widget/PopupWindow$OnDismissListener;
-
-.field public final e:Lzn1;
-
-.field public mpow:I
-
-.field public final nvkl:Z
-
-.field public final rqym:Ltm1;
-
-.field public final tfhs:I
-
-.field public final xwzp:Landroid/content/Context;
+.field public final synthetic mpow:Leo1;
 
 
 # direct methods
-.method public constructor <init>(IILtm1;Landroid/content/Context;Landroid/view/View;Z)V
-    .locals 1
+.method public synthetic constructor <init>(Leo1;ZI)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Lao1;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    const v0, 0x800003
+    iput-object p1, p0, Lao1;->mpow:Leo1;
 
+    .line 4
     .line 5
+    iput-boolean p2, p0, Lao1;->a:Z
+
     .line 6
     .line 7
-    iput v0, p0, Lao1;->mpow:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    new-instance v0, Lzn1;
-
     .line 10
-    .line 11
-    invoke-direct {v0, p0}, Lzn1;-><init>(Lao1;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iput-object v0, p0, Lao1;->e:Lzn1;
-
-    .line 15
-    .line 16
-    iput-object p4, p0, Lao1;->xwzp:Landroid/content/Context;
-
-    .line 17
-    .line 18
-    iput-object p3, p0, Lao1;->rqym:Ltm1;
-
-    .line 19
-    .line 20
-    iput-object p5, p0, Lao1;->cjea:Landroid/view/View;
-
-    .line 21
-    .line 22
-    iput-boolean p6, p0, Lao1;->nvkl:Z
-
-    .line 23
-    .line 24
-    iput p1, p0, Lao1;->tfhs:I
-
-    .line 25
-    .line 26
-    iput p2, p0, Lao1;->bgdu:I
-
-    .line 27
-    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public nvkl()V
-    .locals 1
+.method public final run()V
+    .locals 5
 
     .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput-object v0, p0, Lao1;->c:Lyn1;
-
-    .line 3
-    .line 4
-    iget-object p0, p0, Lao1;->d:Landroid/widget/PopupWindow$OnDismissListener;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-interface {p0}, Landroid/widget/PopupWindow$OnDismissListener;->onDismiss()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public final rqym()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lao1;->c:Lyn1;
+    iget v0, p0, Lao1;->cjea:I
 
     .line 2
     .line 3
-    if-eqz p0, :cond_0
+    iget-boolean v1, p0, Lao1;->a:Z
 
     .line 4
     .line 5
-    invoke-interface {p0}, Luu2;->xwzp()Z
+    iget-object p0, p0, Lao1;->mpow:Leo1;
 
     .line 6
     .line 7
+    packed-switch v0, :pswitch_data_0
+
     .line 8
-    move-result p0
-
     .line 9
-    if-eqz p0, :cond_0
-
     .line 10
-    .line 11
-    const/4 p0, 0x1
+    iget-object v0, p0, Leo1;->rqym:Ljava/util/concurrent/atomic/AtomicReference;
 
+    .line 11
     .line 12
-    return p0
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
     .line 13
-    :cond_0
-    const/4 p0, 0x0
-
     .line 14
-    return p0
-.end method
-
-.method public final tfhs(IIZZ)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Lao1;->xwzp()Lyn1;
-
-    .line 2
-    .line 3
-    .line 4
+    .line 15
     move-result-object v0
 
-    .line 5
-    invoke-virtual {v0, p4}, Lyn1;->n(Z)V
-
-    .line 6
-    .line 7
-    .line 8
-    if-eqz p3, :cond_1
-
-    .line 9
-    .line 10
-    iget p3, p0, Lao1;->mpow:I
-
-    .line 11
-    .line 12
-    iget-object p4, p0, Lao1;->cjea:Landroid/view/View;
-
-    .line 13
-    .line 14
-    invoke-virtual {p4}, Landroid/view/View;->getLayoutDirection()I
-
-    .line 15
     .line 16
-    .line 17
-    move-result p4
+    check-cast v0, Ljava/util/concurrent/ConcurrentHashMap;
 
+    .line 17
     .line 18
-    invoke-static {p3, p4}, Landroid/view/Gravity;->getAbsoluteGravity(II)I
+    invoke-virtual {v0}, Ljava/util/concurrent/ConcurrentHashMap;->entrySet()Ljava/util/Set;
 
     .line 19
     .line 20
     .line 21
-    move-result p3
+    move-result-object v0
 
     .line 22
-    and-int/lit8 p3, p3, 0x7
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
     .line 23
     .line 24
-    const/4 p4, 0x5
-
     .line 25
-    if-ne p3, p4, :cond_0
+    move-result-object v0
 
     .line 26
-    .line 27
-    iget-object p3, p0, Lao1;->cjea:Landroid/view/View;
+    :cond_0
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 27
     .line 28
     .line 29
-    invoke-virtual {p3}, Landroid/view/View;->getWidth()I
+    move-result v2
 
     .line 30
+    if-eqz v2, :cond_1
+
     .line 31
     .line 32
-    move-result p3
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 33
-    sub-int/2addr p1, p3
-
     .line 34
-    :cond_0
-    invoke-virtual {v0, p1}, Lyn1;->l(I)V
-
     .line 35
-    .line 36
-    .line 37
-    invoke-virtual {v0, p2}, Lyn1;->o(I)V
+    move-result-object v2
 
+    .line 36
+    check-cast v2, Ljava/util/Map$Entry;
+
+    .line 37
     .line 38
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
     .line 39
     .line 40
-    iget-object p0, p0, Lao1;->xwzp:Landroid/content/Context;
-
     .line 41
+    move-result-object v3
+
     .line 42
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    check-cast v3, Lba3;
 
     .line 43
     .line 44
-    .line 45
-    move-result-object p0
+    check-cast v3, Lfa3;
 
+    .line 45
     .line 46
-    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    iget v3, v3, Lba3;->n:I
 
     .line 47
     .line 48
-    .line 49
-    move-result-object p0
+    const/16 v4, 0x50
 
+    .line 49
     .line 50
-    iget p0, p0, Landroid/util/DisplayMetrics;->density:F
+    if-ne v3, v4, :cond_0
 
     .line 51
     .line 52
-    const/high16 p3, 0x42400000    # 48.0f
+    iget-object v3, p0, Leo1;->nvkl:Ll2;
 
     .line 53
     .line 54
-    mul-float/2addr p0, p3
+    invoke-virtual {v3}, Ll2;->s()Lmk;
 
     .line 55
-    const/high16 p3, 0x40000000    # 2.0f
-
     .line 56
     .line 57
-    div-float/2addr p0, p3
+    move-result-object v3
 
     .line 58
-    float-to-int p0, p0
+    if-eqz v3, :cond_0
 
     .line 59
-    new-instance p3, Landroid/graphics/Rect;
-
     .line 60
-    .line 61
-    sub-int p4, p1, p0
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
+    .line 61
     .line 62
     .line 63
-    sub-int v1, p2, p0
+    move-result-object v2
 
     .line 64
-    .line 65
-    add-int/2addr p1, p0
+    check-cast v2, Lba3;
 
+    .line 65
     .line 66
-    add-int/2addr p2, p0
+    invoke-static {}, Leu/toneiv/ubktouch/service/AccessibleService;->cjea()Ljava/lang/String;
 
     .line 67
-    invoke-direct {p3, p4, v1, p1, p2}, Landroid/graphics/Rect;-><init>(IIII)V
-
     .line 68
     .line 69
+    move-result-object v3
+
     .line 70
-    iput-object p3, v0, Lyn1;->cjea:Landroid/graphics/Rect;
+    iput-boolean v1, v2, Lba3;->s:Z
 
     .line 71
     .line 72
-    :cond_1
-    invoke-interface {v0}, Luu2;->nvkl()V
+    invoke-virtual {v2, v3, v1}, Lba3;->k(Ljava/lang/String;Z)V
 
     .line 73
     .line 74
     .line 75
-    return-void
-.end method
-
-.method public final xwzp()Lyn1;
-    .locals 10
-
-    .line 1
-    iget-object v0, p0, Lao1;->c:Lyn1;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_1
-
-    .line 4
-    .line 5
-    const-string v0, "window"
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lao1;->xwzp:Landroid/content/Context;
-
-    .line 8
-    .line 9
-    invoke-virtual {v1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    check-cast v0, Landroid/view/WindowManager;
-
-    .line 14
-    .line 15
-    invoke-interface {v0}, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    new-instance v2, Landroid/graphics/Point;
-
-    .line 20
-    .line 21
-    invoke-direct {v2}, Landroid/graphics/Point;-><init>()V
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {v0, v2}, Landroid/view/Display;->getRealSize(Landroid/graphics/Point;)V
-
-    .line 25
-    .line 26
-    .line 27
-    iget v0, v2, Landroid/graphics/Point;->x:I
-
-    .line 28
-    .line 29
-    iget v2, v2, Landroid/graphics/Point;->y:I
-
-    .line 30
-    .line 31
-    invoke-static {v0, v2}, Ljava/lang/Math;->min(II)I
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v0
-
-    .line 35
-    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v1
-
-    .line 39
-    sget v2, Lt92;->abc_cascading_menus_min_smallest_width:I
-
-    .line 40
-    .line 41
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    .line 42
-    .line 43
-    .line 44
-    move-result v1
-
-    .line 45
-    if-lt v0, v1, :cond_0
-
-    .line 46
-    .line 47
-    new-instance v2, Lkv;
-
-    .line 48
-    .line 49
-    iget-object v4, p0, Lao1;->cjea:Landroid/view/View;
-
-    .line 50
-    .line 51
-    iget v6, p0, Lao1;->bgdu:I
-
-    .line 52
-    .line 53
-    iget-boolean v7, p0, Lao1;->nvkl:Z
-
-    .line 54
-    .line 55
-    iget-object v3, p0, Lao1;->xwzp:Landroid/content/Context;
-
-    .line 56
-    .line 57
-    iget v5, p0, Lao1;->tfhs:I
-
-    .line 58
-    .line 59
-    invoke-direct/range {v2 .. v7}, Lkv;-><init>(Landroid/content/Context;Landroid/view/View;IIZ)V
-
-    .line 60
-    .line 61
-    .line 62
     goto :goto_0
 
-    .line 63
-    :cond_0
-    new-instance v3, Lcy2;
-
-    .line 64
-    .line 65
-    iget-object v8, p0, Lao1;->cjea:Landroid/view/View;
-
-    .line 66
-    .line 67
-    iget v5, p0, Lao1;->bgdu:I
-
-    .line 68
-    .line 69
-    iget-boolean v9, p0, Lao1;->nvkl:Z
-
-    .line 70
-    .line 71
-    iget v4, p0, Lao1;->tfhs:I
-
-    .line 72
-    .line 73
-    iget-object v6, p0, Lao1;->rqym:Ltm1;
-
-    .line 74
-    .line 75
-    iget-object v7, p0, Lao1;->xwzp:Landroid/content/Context;
-
     .line 76
+    :cond_1
+    return-void
+
     .line 77
-    invoke-direct/range {v3 .. v9}, Lcy2;-><init>(IILtm1;Landroid/content/Context;Landroid/view/View;Z)V
+    :pswitch_0
+    invoke-virtual {p0, v1}, Leo1;->b(Z)V
 
     .line 78
     .line 79
     .line 80
-    move-object v2, v3
+    return-void
 
     .line 81
-    :goto_0
-    iget-object v0, p0, Lao1;->rqym:Ltm1;
-
-    .line 82
-    .line 83
-    invoke-virtual {v2, v0}, Lyn1;->g(Ltm1;)V
-
-    .line 84
-    .line 85
-    .line 86
-    iget-object v0, p0, Lao1;->e:Lzn1;
-
-    .line 87
-    .line 88
-    invoke-virtual {v2, v0}, Lyn1;->m(Landroid/widget/PopupWindow$OnDismissListener;)V
-
-    .line 89
-    .line 90
-    .line 91
-    iget-object v0, p0, Lao1;->cjea:Landroid/view/View;
-
-    .line 92
-    .line 93
-    invoke-virtual {v2, v0}, Lyn1;->i(Landroid/view/View;)V
-
-    .line 94
-    .line 95
-    .line 96
-    iget-object v0, p0, Lao1;->b:Lfo1;
-
-    .line 97
-    .line 98
-    invoke-interface {v2, v0}, Lgo1;->cjea(Lfo1;)V
-
-    .line 99
-    .line 100
-    .line 101
-    iget-boolean v0, p0, Lao1;->a:Z
-
-    .line 102
-    .line 103
-    invoke-virtual {v2, v0}, Lyn1;->j(Z)V
-
-    .line 104
-    .line 105
-    .line 106
-    iget v0, p0, Lao1;->mpow:I
-
-    .line 107
-    .line 108
-    invoke-virtual {v2, v0}, Lyn1;->k(I)V
-
-    .line 109
-    .line 110
-    .line 111
-    iput-object v2, p0, Lao1;->c:Lyn1;
-
-    .line 112
-    .line 113
-    :cond_1
-    iget-object p0, p0, Lao1;->c:Lyn1;
-
-    .line 114
-    .line 115
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

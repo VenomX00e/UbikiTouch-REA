@@ -1,6 +1,6 @@
 .class public Lcom/google/android/play/core/review/ReviewManagerFactory;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -36,20 +36,20 @@
 
     .line 8
     :cond_0
-    new-instance v0, Lh53;
+    new-instance v0, Lr13;
 
     .line 9
     .line 10
-    new-instance v1, Lyr3;
+    new-instance v1, Lct3;
 
     .line 11
     .line 12
-    invoke-direct {v1, p0}, Lyr3;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p0}, Lct3;-><init>(Landroid/content/Context;)V
 
     .line 13
     .line 14
     .line 15
-    invoke-direct {v0, v1}, Lh53;-><init>(Lyr3;)V
+    invoke-direct {v0, v1}, Lr13;-><init>(Lct3;)V
 
     .line 16
     .line 17

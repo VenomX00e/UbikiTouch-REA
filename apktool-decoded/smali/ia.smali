@@ -1,151 +1,243 @@
-.class public final Lia;
-.super Landroidx/recyclerview/widget/mpow;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lia;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final a:Landroid/widget/LinearLayout;
+.field public final synthetic a:I
 
-.field public final b:Lcom/google/android/material/button/MaterialButton;
+.field public final synthetic b:Ljava/util/ArrayList;
 
-.field public final c:Lcom/google/android/material/button/MaterialButton;
+.field public final synthetic c:[Ljava/lang/String;
 
-.field public final cjea:Landroid/widget/TextView;
+.field public final synthetic cjea:Lja;
 
-.field public final d:Lcom/google/android/material/button/MaterialButton;
-
-.field public final e:Lcom/google/android/material/button/MaterialButton;
-
-.field public final f:Lcom/google/android/material/button/MaterialButton;
-
-.field public final g:Lcom/google/android/material/button/MaterialButton;
-
-.field public final h:Landroid/widget/TextView;
-
-.field public final i:Landroid/widget/TextView;
-
-.field public final mpow:Landroid/widget/LinearLayout;
+.field public final synthetic mpow:[I
 
 
 # direct methods
-.method public constructor <init>(Lf81;)V
-    .locals 1
+.method public synthetic constructor <init>(Lja;[IILjava/util/ArrayList;[Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    iget-object v0, p1, Lef3;->nvkl:Landroid/view/View;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, v0}, Landroidx/recyclerview/widget/mpow;-><init>(Landroid/view/View;)V
-
     .line 4
+    iput-object p1, p0, Lia;->cjea:Lja;
+
     .line 5
     .line 6
-    iget-object v0, p1, Lf81;->f:Landroid/widget/TextView;
+    iput-object p2, p0, Lia;->mpow:[I
 
     .line 7
     .line 8
-    iput-object v0, p0, Lia;->cjea:Landroid/widget/TextView;
+    iput p3, p0, Lia;->a:I
 
     .line 9
     .line 10
-    iget-object v0, p1, Lf81;->m:Landroid/widget/LinearLayout;
+    iput-object p4, p0, Lia;->b:Ljava/util/ArrayList;
 
     .line 11
     .line 12
-    iput-object v0, p0, Lia;->mpow:Landroid/widget/LinearLayout;
+    iput-object p5, p0, Lia;->c:[Ljava/lang/String;
 
     .line 13
     .line 14
-    iget-object v0, p1, Lf81;->n:Landroid/widget/LinearLayout;
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 5
+
+    .line 1
+    iget-object p1, p0, Lia;->cjea:Lja;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lja;->cjea:Lma;
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lia;->mpow:[I
+
+    .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    aget v2, v0, v1
+
+    .line 9
+    .line 10
+    iget v3, p0, Lia;->a:I
+
+    .line 11
+    .line 12
+    if-ne v2, v3, :cond_0
+
+    .line 13
+    .line 14
+    return-void
 
     .line 15
+    :cond_0
+    aput v3, v0, v1
+
     .line 16
-    iput-object v0, p0, Lia;->a:Landroid/widget/LinearLayout;
-
     .line 17
+    iget-object v0, p0, Lia;->b:Ljava/util/ArrayList;
+
     .line 18
-    iget-object v0, p1, Lf81;->g:Lcom/google/android/material/button/MaterialButton;
-
     .line 19
-    .line 20
-    iput-object v0, p0, Lia;->b:Lcom/google/android/material/button/MaterialButton;
+    invoke-static {p1, v0, v3}, Lma;->xwzp(Lma;Ljava/util/ArrayList;I)V
 
+    .line 20
     .line 21
     .line 22
-    iget-object v0, p1, Lf81;->h:Lcom/google/android/material/button/MaterialButton;
+    iget-object p0, p0, Lia;->c:[Ljava/lang/String;
 
     .line 23
     .line 24
-    iput-object v0, p0, Lia;->c:Lcom/google/android/material/button/MaterialButton;
+    aget-object p0, p0, v3
 
     .line 25
     .line 26
-    iget-object v0, p1, Lf81;->i:Lcom/google/android/material/button/MaterialButton;
+    const-string v0, "system"
 
     .line 27
     .line 28
-    iput-object v0, p0, Lia;->d:Lcom/google/android/material/button/MaterialButton;
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 29
     .line 30
-    iget-object v0, p1, Lf81;->j:Lcom/google/android/material/button/MaterialButton;
-
     .line 31
+    move-result v0
+
     .line 32
-    iput-object v0, p0, Lia;->e:Lcom/google/android/material/button/MaterialButton;
+    iget-object v1, p1, Lma;->b:Landroid/content/Context;
 
     .line 33
     .line 34
-    iget-object v0, p1, Lf81;->k:Lcom/google/android/material/button/MaterialButton;
+    const-string v2, "-"
 
     .line 35
     .line 36
-    iput-object v0, p0, Lia;->f:Lcom/google/android/material/button/MaterialButton;
+    const-string v3, "-r"
 
     .line 37
     .line 38
-    iget-object v0, p1, Lf81;->l:Lcom/google/android/material/button/MaterialButton;
+    if-eqz v0, :cond_1
 
     .line 39
     .line 40
-    iput-object v0, p0, Lia;->g:Lcom/google/android/material/button/MaterialButton;
+    const-string v4, ""
 
     .line 41
     .line 42
-    iget-object v0, p1, Lf81;->o:Landroid/widget/TextView;
+    goto :goto_0
 
     .line 43
-    .line 44
-    iput-object v0, p0, Lia;->h:Landroid/widget/TextView;
+    :cond_1
+    invoke-virtual {p0, v3, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
+    .line 44
     .line 45
     .line 46
-    iget-object p1, p1, Lf81;->e:Landroid/widget/TextView;
+    move-result-object v4
 
     .line 47
-    .line 48
-    iput-object p1, p0, Lia;->i:Landroid/widget/TextView;
+    :goto_0
+    invoke-static {v1, v4}, Lum1;->B(Landroid/content/Context;Ljava/lang/String;)V
 
+    .line 48
     .line 49
     .line 50
-    if-eqz p1, :cond_0
+    if-eqz v0, :cond_2
 
     .line 51
     .line 52
-    invoke-static {}, Landroid/text/method/LinkMovementMethod;->getInstance()Landroid/text/method/MovementMethod;
+    sget-object v0, Lti1;->rqym:Lti1;
 
     .line 53
     .line 54
+    goto :goto_1
+
     .line 55
-    move-result-object p0
+    :cond_2
+    invoke-virtual {p0, v3, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     .line 56
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
-
     .line 57
     .line 58
+    move-result-object v0
+
     .line 59
-    :cond_0
+    invoke-static {v0}, Lti1;->xwzp(Ljava/lang/String;)Lti1;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    :goto_1
+    invoke-static {v0}, Lci;->c(Lti1;)V
+
+    .line 64
+    .line 65
+    .line 66
+    iget-object p1, p1, Lma;->b:Landroid/content/Context;
+
+    .line 67
+    .line 68
+    new-instance v0, Landroid/content/Intent;
+
+    .line 69
+    .line 70
+    const-class v1, Leu/toneiv/ubktouch/service/AccessibleService;
+
+    .line 71
+    .line 72
+    invoke-direct {v0, p1, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 73
+    .line 74
+    .line 75
+    const-string v1, "eu.toneiv.ubktouch.INTENT_EXTRA_VALUE"
+
+    .line 76
+    .line 77
+    invoke-virtual {v0, v1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object p0
+
+    .line 81
+    const-string v0, "eu.toneiv.accessibilityservice.action.ACTION_UPDATE_LANGUAGE"
+
+    .line 82
+    .line 83
+    invoke-virtual {p0, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object p0
+
+    .line 87
+    invoke-static {p1, p0}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
+
+    .line 88
+    .line 89
+    .line 90
     return-void
 .end method

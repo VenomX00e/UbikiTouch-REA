@@ -32,6 +32,9 @@
 • その他…
 開発者の支援にもなります。ありがとうございます！"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="other">%d 件のアクションが見つかりました</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="other">%1$d 個のバージョン</item>
     </plurals>

@@ -1,6 +1,6 @@
 .class Lkotlin/collections/CollectionsKt__IteratorsKt;
 .super Lkotlin/collections/CollectionsKt__IteratorsJVMKt;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -16,7 +16,7 @@
     return-void
 .end method
 
-.method public static final forEach(Ljava/util/Iterator;Lgx0;)V
+.method public static final forEach(Ljava/util/Iterator;Lcy0;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -25,7 +25,7 @@
             ">(",
             "Ljava/util/Iterator<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")V"
         }
     .end annotation
@@ -62,7 +62,7 @@
     move-result-object v0
 
     .line 17
-    invoke-interface {p1, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 18
     .line 19

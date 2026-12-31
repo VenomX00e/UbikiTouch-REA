@@ -44,6 +44,10 @@ Aynı zamanda geliştiriciyi de desteklemiş olursunuz. Teşekkürler!"</item>
 • ve dahası…
 Aynı zamanda geliştiriciyi de desteklemiş olursunuz. Teşekkürler!"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="one">%d eylem bulundu</item>
+        <item quantity="other">%d eylem bulundu</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="one">%1$d sürüm</item>
         <item quantity="other">%1$d sürüm</item>

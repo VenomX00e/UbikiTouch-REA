@@ -1,32 +1,31 @@
-.class public interface abstract Luz2;
+.class public final Luz2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public nvkl()I
+# instance fields
+.field public final rqym:F
+
+.field public final xwzp:I
+
+
+# direct methods
+.method public constructor <init>(IF)V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    return p0
-.end method
+    .line 3
+    .line 4
+    iput p1, p0, Luz2;->xwzp:I
 
-.method public rqym(Lrb;)V
-    .locals 0
+    .line 5
+    .line 6
+    iput p2, p0, Luz2;->rqym:F
 
-    .line 1
+    .line 7
+    .line 8
     return-void
-.end method
-
-.method public tfhs(JI)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public abstract xwzp()V
 .end method

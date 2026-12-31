@@ -1,186 +1,187 @@
-.class public final Lco;
+.class public final synthetic Lco;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final nvkl:F
+.field public final synthetic a:I
 
-.field public final rqym:F
+.field public final synthetic cjea:I
 
-.field public final tfhs:I
-
-.field public final xwzp:F
+.field public final synthetic mpow:Lgo;
 
 
 # direct methods
-.method public constructor <init>(Landroid/window/BackEvent;)V
-    .locals 4
+.method public synthetic constructor <init>(Lgo;II)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput p3, p0, Lco;->cjea:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lco;->mpow:Lgo;
+
     .line 4
-    sget-object v0, Lfh;->xwzp:Lfh;
-
     .line 5
+    iput p2, p0, Lco;->a:I
+
     .line 6
-    invoke-virtual {v0, p1}, Lfh;->tfhs(Landroid/window/BackEvent;)F
-
     .line 7
-    .line 8
-    .line 9
-    move-result v1
-
-    .line 10
-    invoke-virtual {v0, p1}, Lfh;->bgdu(Landroid/window/BackEvent;)F
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v2
-
-    .line 14
-    invoke-virtual {v0, p1}, Lfh;->rqym(Landroid/window/BackEvent;)F
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v3
-
-    .line 18
-    invoke-virtual {v0, p1}, Lfh;->nvkl(Landroid/window/BackEvent;)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result p1
-
-    .line 22
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 23
-    .line 24
-    .line 25
-    iput v1, p0, Lco;->xwzp:F
-
-    .line 26
-    .line 27
-    iput v2, p0, Lco;->rqym:F
-
-    .line 28
-    .line 29
-    iput v3, p0, Lco;->nvkl:F
-
-    .line 30
-    .line 31
-    iput p1, p0, Lco;->tfhs:I
-
-    .line 32
-    .line 33
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final run()V
+    .locals 4
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget v0, p0, Lco;->cjea:I
 
     .line 2
     .line 3
-    const-string v1, "BackEventCompat{touchX="
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    packed-switch v0, :pswitch_data_0
 
+    .line 5
     .line 6
     .line 7
+    iget-object v0, p0, Lco;->mpow:Lgo;
+
     .line 8
-    iget v1, p0, Lco;->xwzp:F
-
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    iget p0, p0, Lco;->a:I
 
+    .line 10
     .line 11
+    iget-object v2, v0, Lgo;->g:Landroid/os/Handler;
+
     .line 12
     .line 13
-    const-string v1, ", touchY="
+    iget-object v3, v0, Lgo;->h:Lfo;
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
     .line 16
     .line 17
     .line 18
-    iget v1, p0, Lco;->rqym:F
+    iget-object v2, v0, Lgo;->f:Lwl0;
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    iput-object v1, v0, Lgo;->f:Lwl0;
 
     .line 21
     .line 22
+    if-eqz v2, :cond_0
+
     .line 23
-    const-string v1, ", progress="
-
     .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, p0}, Lwl0;->xwzp(I)V
 
+    .line 25
     .line 26
     .line 27
+    :cond_0
+    return-void
+
     .line 28
-    iget v1, p0, Lco;->nvkl:F
+    :pswitch_0
+    iget-object v0, p0, Lco;->mpow:Lgo;
 
     .line 29
     .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    iget p0, p0, Lco;->a:I
 
     .line 31
     .line 32
-    .line 33
-    const-string v1, ", swipeEdge="
+    iget-object v0, v0, Lgo;->xwzp:Landroid/content/Context;
 
+    .line 33
     .line 34
+    const/4 v1, 0x0
+
     .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p0, v1}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 36
     .line 37
     .line 38
-    iget p0, p0, Lco;->tfhs:I
+    return-void
 
     .line 39
-    .line 40
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    :pswitch_1
+    iget-object v0, p0, Lco;->mpow:Lgo;
 
+    .line 40
     .line 41
+    iget p0, p0, Lco;->a:I
+
     .line 42
     .line 43
-    const/16 p0, 0x7d
+    iget-object v2, v0, Lgo;->k:Ljava/lang/ref/WeakReference;
 
     .line 44
     .line 45
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    if-nez v2, :cond_1
 
     .line 46
     .line 47
+    goto :goto_0
+
     .line 48
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_1
+    iput-object v1, v0, Lgo;->k:Ljava/lang/ref/WeakReference;
 
     .line 49
     .line 50
-    .line 51
-    move-result-object p0
+    iget-object v1, v0, Lgo;->g:Landroid/os/Handler;
 
+    .line 51
     .line 52
-    return-object p0
+    iget-object v2, v0, Lgo;->l:Lfo;
+
+    .line 53
+    .line 54
+    invoke-virtual {v1, v2}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 55
+    .line 56
+    .line 57
+    iget-boolean v1, v0, Lgo;->rqym:Z
+
+    .line 58
+    .line 59
+    if-nez v1, :cond_2
+
+    .line 60
+    .line 61
+    invoke-virtual {v0, p0}, Lgo;->g(I)V
+
+    .line 62
+    .line 63
+    .line 64
+    :cond_2
+    :goto_0
+    return-void
+
+    .line 65
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,134 +1,45 @@
-.class public final Lwp0;
+.class public abstract Lwp0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final xwzp:I
+# static fields
+.field public static final xwzp:Lr13;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lr13;
 
     .line 2
     .line 3
+    const/4 v1, 0x3
+
     .line 4
-    iput p1, p0, Lwp0;->xwzp:I
+    invoke-direct {v0, v1}, Lr13;-><init>(I)V
 
     .line 5
     .line 6
+    .line 7
+    sput-object v0, Lwp0;->xwzp:Lr13;
+
+    .line 8
+    .line 9
+    new-instance v0, Lyk2;
+
+    .line 10
+    .line 11
+    const/16 v1, 0x19
+
+    .line 12
+    .line 13
+    invoke-direct {v0, v1}, Lyk2;-><init>(I)V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, Lwp0;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
-    :cond_0
-    check-cast p1, Lwp0;
-
-    .line 7
-    .line 8
-    iget p1, p1, Lwp0;->xwzp:I
-
-    .line 9
-    .line 10
-    iget p0, p0, Lwp0;->xwzp:I
-
-    .line 11
-    .line 12
-    if-eq p0, p1, :cond_1
-
-    .line 13
-    .line 14
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 15
-    return p0
-
-    .line 16
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 17
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lwp0;->xwzp:I
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget p0, p0, Lwp0;->xwzp:I
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const-string p0, "Normal"
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    const/4 v0, 0x1
-
-    .line 9
-    if-ne p0, v0, :cond_1
-
-    .line 10
-    .line 11
-    const-string p0, "Italic"
-
-    .line 12
-    .line 13
-    return-object p0
-
-    .line 14
-    :cond_1
-    const-string p0, "Invalid"
-
-    .line 15
-    .line 16
-    return-object p0
 .end method

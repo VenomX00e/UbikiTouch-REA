@@ -1,124 +1,55 @@
 .class public final Lqg2;
-.super Lan2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final rqym:I
+.field public nvkl:Ljava/util/Set;
 
-.field public final xwzp:Lan2;
+.field public rqym:I
 
-
-# direct methods
-.method public constructor <init>(Lan2;I)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lqg2;->xwzp:Lan2;
-
-    .line 5
-    .line 6
-    iput p2, p0, Lqg2;->rqym:I
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public xwzp:Landroid/util/SparseArray;
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    instance-of v0, p1, Lqg2;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    check-cast p1, Lqg2;
-
-    .line 6
-    .line 7
-    iget-object v0, p1, Lqg2;->xwzp:Lan2;
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Lqg2;->xwzp:Lan2;
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    if-eqz v0, :cond_0
-
-    .line 16
-    .line 17
-    iget p1, p1, Lqg2;->rqym:I
-
-    .line 18
-    .line 19
-    iget p0, p0, Lqg2;->rqym:I
-
-    .line 20
-    .line 21
-    if-ne p1, p0, :cond_0
-
-    .line 22
-    .line 23
-    const/4 p0, 0x1
-
-    .line 24
-    return p0
-
-    .line 25
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 26
-    return p0
-.end method
-
-.method public final hashCode()I
+.method public final xwzp(I)Lpg2;
     .locals 1
 
     .line 1
-    iget v0, p0, Lqg2;->rqym:I
+    iget-object p0, p0, Lqg2;->xwzp:Landroid/util/SparseArray;
 
     .line 2
     .line 3
-    mul-int/lit8 v0, v0, 0x1f
+    invoke-virtual {p0, p1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
 
     .line 4
     .line 5
-    iget-object p0, p0, Lqg2;->xwzp:Lan2;
-
     .line 6
+    move-result-object v0
+
     .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    check-cast v0, Lpg2;
 
     .line 8
     .line 9
-    .line 10
-    move-result p0
+    if-nez v0, :cond_0
 
+    .line 10
     .line 11
-    add-int/2addr p0, v0
+    new-instance v0, Lpg2;
 
     .line 12
-    return p0
+    .line 13
+    invoke-direct {v0}, Lpg2;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {p0, p1, v0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_0
+    return-object v0
 .end method

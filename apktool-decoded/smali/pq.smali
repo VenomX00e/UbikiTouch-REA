@@ -1,307 +1,361 @@
 .class public final Lpq;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public volatile nvkl:Ljava/lang/Object;
+.field public final rqym:F
 
-.field public volatile rqym:Ljava/lang/Object;
-
-.field public final xwzp:Ljava/lang/Object;
+.field public final xwzp:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;)V
+.method public constructor <init>(FF)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lpq;->xwzp:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput p1, p0, Lpq;->xwzp:F
+
     .line 5
     .line 6
+    iput p2, p0, Lpq;->rqym:F
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public rqym()Z
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :try_start_0
-    iget-object p0, p0, Lpq;->xwzp:Ljava/lang/Object;
-
-    .line 3
-    .line 4
-    check-cast p0, Landroid/content/Context;
-
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p0
-
-    .line 14
-    const/16 v2, 0x80
-
-    .line 15
-    .line 16
-    invoke-virtual {v1, p0, v2}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p0
-
-    .line 20
-    iget-object p0, p0, Landroid/content/pm/ApplicationInfo;->metaData:Landroid/os/Bundle;
-
-    .line 21
-    .line 22
-    const-string v1, "com.google.android.play.billingclient.enableBillingOverridesTesting"
-
-    .line 23
-    .line 24
-    invoke-virtual {p0, v1, v0}, Landroid/os/BaseBundle;->getBoolean(Ljava/lang/String;Z)Z
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 28
-    return p0
-
-    .line 29
-    :catch_0
-    const-string p0, "BillingClient"
-
-    .line 30
-    .line 31
-    invoke-static {p0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 32
-    .line 33
-    .line 34
-    return v0
-.end method
-
-.method public xwzp()Lqq;
+.method public final equals(Ljava/lang/Object;)Z
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lpq;->xwzp:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    check-cast v0, Landroid/content/Context;
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    const/4 v1, 0x0
+    :cond_0
+    instance-of v1, p1, Lpq;
 
     .line 6
-    if-eqz v0, :cond_5
-
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    iget-object v2, p0, Lpq;->nvkl:Ljava/lang/Object;
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    check-cast v2, Ll82;
+    return v2
 
     .line 11
+    :cond_1
+    check-cast p1, Lpq;
+
     .line 12
-    if-eqz v2, :cond_4
-
     .line 13
+    iget v1, p0, Lpq;->xwzp:F
+
     .line 14
-    iget-object v2, p0, Lpq;->rqym:Ljava/lang/Object;
-
     .line 15
+    iget v3, p1, Lpq;->xwzp:F
+
     .line 16
-    check-cast v2, Ly90;
-
     .line 17
-    .line 18
-    if-eqz v2, :cond_3
+    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
 
+    .line 18
     .line 19
     .line 20
-    iget-object v1, p0, Lpq;->rqym:Ljava/lang/Object;
+    move-result v1
 
     .line 21
-    .line 22
-    check-cast v1, Ly90;
+    if-eqz v1, :cond_2
 
+    .line 22
     .line 23
+    return v2
+
     .line 24
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :cond_2
+    iget p0, p0, Lpq;->rqym:F
 
     .line 25
     .line 26
+    iget p1, p1, Lpq;->rqym:F
+
     .line 27
-    iget-object v1, p0, Lpq;->nvkl:Ljava/lang/Object;
-
     .line 28
-    .line 29
-    check-cast v1, Ll82;
+    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
 
+    .line 29
     .line 30
     .line 31
-    iget-object v2, p0, Lpq;->rqym:Ljava/lang/Object;
+    move-result p0
 
     .line 32
+    if-eqz p0, :cond_3
+
     .line 33
-    check-cast v2, Ly90;
+    .line 34
+    return v2
+
+    .line 35
+    :cond_3
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lpq;->xwzp:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget p0, p0, Lpq;->rqym:F
+
+    .line 10
+    .line 11
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "BiasAlignment(horizontalBias="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lpq;->xwzp:F
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", verticalBias="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget p0, p0, Lpq;->rqym:F
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string p0, ")"
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    return-object p0
+.end method
+
+.method public final xwzp(JJLbc1;)J
+    .locals 5
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v1, p3, v0
+
+    .line 4
+    .line 5
+    long-to-int v1, v1
+
+    .line 6
+    shr-long v2, p1, v0
+
+    .line 7
+    .line 8
+    long-to-int v2, v2
+
+    .line 9
+    sub-int/2addr v1, v2
+
+    .line 10
+    int-to-float v1, v1
+
+    .line 11
+    const/high16 v2, 0x40000000    # 2.0f
+
+    .line 12
+    .line 13
+    div-float/2addr v1, v2
+
+    .line 14
+    const-wide v3, 0xffffffffL
+
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    and-long/2addr p3, v3
+
+    .line 20
+    long-to-int p3, p3
+
+    .line 21
+    and-long/2addr p1, v3
+
+    .line 22
+    long-to-int p1, p1
+
+    .line 23
+    sub-int/2addr p3, p1
+
+    .line 24
+    int-to-float p1, p3
+
+    .line 25
+    div-float/2addr p1, v2
+
+    .line 26
+    sget-object p2, Lbc1;->cjea:Lbc1;
+
+    .line 27
+    .line 28
+    iget p3, p0, Lpq;->xwzp:F
+
+    .line 29
+    .line 30
+    if-ne p5, p2, :cond_0
+
+    .line 31
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_0
+    const/high16 p2, -0x40800000    # -1.0f
 
     .line 34
     .line 35
-    if-eqz v1, :cond_1
+    mul-float/2addr p3, p2
 
     .line 36
-    .line 37
-    iget-object v1, p0, Lpq;->nvkl:Ljava/lang/Object;
+    :goto_0
+    const/high16 p2, 0x3f800000    # 1.0f
 
+    .line 37
     .line 38
+    add-float/2addr p3, p2
+
     .line 39
-    check-cast v1, Ll82;
+    mul-float/2addr p3, v1
 
     .line 40
-    .line 41
-    invoke-virtual {p0}, Lpq;->rqym()Z
+    iget p0, p0, Lpq;->rqym:F
 
+    .line 41
     .line 42
+    add-float/2addr p2, p0
+
     .line 43
+    mul-float/2addr p2, p1
+
     .line 44
-    move-result v3
+    invoke-static {p3}, Ljava/lang/Math;->round(F)I
 
     .line 45
-    if-eqz v3, :cond_0
-
     .line 46
     .line 47
-    new-instance v3, Lrp3;
+    move-result p0
 
     .line 48
-    .line 49
-    invoke-direct {v3, v2, v0, v1, p0}, Lrp3;-><init>(Ly90;Landroid/content/Context;Ll82;Lpq;)V
+    invoke-static {p2}, Ljava/lang/Math;->round(F)I
 
+    .line 49
     .line 50
     .line 51
+    move-result p1
+
     .line 52
-    return-object v3
+    int-to-long p2, p0
 
     .line 53
-    :cond_0
-    new-instance v3, Lqq;
+    shl-long/2addr p2, v0
 
     .line 54
+    int-to-long p0, p1
+
     .line 55
-    invoke-direct {v3, v2, v0, v1, p0}, Lqq;-><init>(Ly90;Landroid/content/Context;Ll82;Lpq;)V
+    and-long/2addr p0, v3
 
     .line 56
+    or-long/2addr p0, p2
+
     .line 57
-    .line 58
-    return-object v3
-
-    .line 59
-    :cond_1
-    invoke-virtual {p0}, Lpq;->rqym()Z
-
-    .line 60
-    .line 61
-    .line 62
-    move-result v1
-
-    .line 63
-    if-eqz v1, :cond_2
-
-    .line 64
-    .line 65
-    new-instance v1, Lrp3;
-
-    .line 66
-    .line 67
-    invoke-direct {v1, v2, v0, p0}, Lrp3;-><init>(Ly90;Landroid/content/Context;Lpq;)V
-
-    .line 68
-    .line 69
-    .line 70
-    return-object v1
-
-    .line 71
-    :cond_2
-    new-instance v1, Lqq;
-
-    .line 72
-    .line 73
-    invoke-direct {v1, v2, v0, p0}, Lqq;-><init>(Ly90;Landroid/content/Context;Lpq;)V
-
-    .line 74
-    .line 75
-    .line 76
-    return-object v1
-
-    .line 77
-    :cond_3
-    const-string p0, "Pending purchases for one-time products must be supported."
-
-    .line 78
-    .line 79
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 80
-    .line 81
-    .line 82
-    return-object v1
-
-    .line 83
-    :cond_4
-    const-string p0, "Please provide a valid listener for purchases updates."
-
-    .line 84
-    .line 85
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 86
-    .line 87
-    .line 88
-    return-object v1
-
-    .line 89
-    :cond_5
-    const-string p0, "Please provide a valid Context."
-
-    .line 90
-    .line 91
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 92
-    .line 93
-    .line 94
-    return-object v1
+    return-wide p0
 .end method

@@ -1,86 +1,398 @@
-.class public abstract Lse3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lse3;
+.super Lk12;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final a:Lz12;
+
+.field public b:F
+
+.field public final bgdu:Lz12;
+
+.field public c:Lgr;
+
+.field public final cjea:Lz12;
+
+.field public final mpow:Lce3;
 
 
 # direct methods
-.method public static bgdu(Landroid/view/View;Ljava/lang/CharSequence;)V
-    .locals 0
+.method public constructor <init>(Lq11;)V
+    .locals 3
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityPaneTitle(Ljava/lang/CharSequence;)V
+    invoke-direct {p0}, Lk12;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    return-void
-.end method
-
-.method public static cjea(Landroid/view/View;Z)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setScreenReaderFocusable(Z)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static nvkl(Landroid/view/View;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->isScreenReaderFocusable()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    new-instance v0, Liw2;
 
     .line 5
-    return p0
-.end method
+    .line 6
+    const-wide/16 v1, 0x0
 
-.method public static rqym(Landroid/view/View;)Z
-    .locals 0
+    .line 7
+    .line 8
+    invoke-direct {v0, v1, v2}, Liw2;-><init>(J)V
 
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->isAccessibilityHeading()Z
+    .line 9
+    .line 10
+    .line 11
+    invoke-static {v0}, Lxm2;->c(Ljava/lang/Object;)Lz12;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
 
-    .line 5
-    return p0
-.end method
+    .line 15
+    iput-object v0, p0, Lse3;->bgdu:Lz12;
 
-.method public static tfhs(Landroid/view/View;Z)V
-    .locals 0
+    .line 16
+    .line 17
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAccessibilityHeading(Z)V
+    .line 18
+    .line 19
+    invoke-static {v0}, Lxm2;->c(Ljava/lang/Object;)Lz12;
 
-    .line 2
-    .line 3
-    .line 4
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    iput-object v0, p0, Lse3;->cjea:Lz12;
+
+    .line 24
+    .line 25
+    new-instance v0, Lce3;
+
+    .line 26
+    .line 27
+    invoke-direct {v0, p1}, Lce3;-><init>(Lq11;)V
+
+    .line 28
+    .line 29
+    .line 30
+    new-instance p1, Lge;
+
+    .line 31
+    .line 32
+    const/16 v1, 0x1b
+
+    .line 33
+    .line 34
+    invoke-direct {p1, v1, p0}, Lge;-><init>(ILjava/lang/Object;)V
+
+    .line 35
+    .line 36
+    .line 37
+    iput-object p1, v0, Lce3;->cjea:Lay0;
+
+    .line 38
+    .line 39
+    iput-object v0, p0, Lse3;->mpow:Lce3;
+
+    .line 40
+    .line 41
+    sget-object p1, Lyk2;->m:Lyk2;
+
+    .line 42
+    .line 43
+    new-instance v0, Lz12;
+
+    .line 44
+    .line 45
+    sget-object v1, Lwc3;->xwzp:Lwc3;
+
+    .line 46
+    .line 47
+    invoke-direct {v0, v1, p1}, Lz12;-><init>(Ljava/lang/Object;Lyk2;)V
+
+    .line 48
+    .line 49
+    .line 50
+    iput-object v0, p0, Lse3;->a:Lz12;
+
+    .line 51
+    .line 52
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 53
+    .line 54
+    iput p1, p0, Lse3;->b:F
+
+    .line 55
+    .line 56
     return-void
 .end method
 
-.method public static xwzp(Landroid/view/View;)Ljava/lang/CharSequence;
-    .locals 0
+
+# virtual methods
+.method public final bgdu(Lqc1;)V
+    .locals 10
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getAccessibilityPaneTitle()Ljava/lang/CharSequence;
+    iget-object v0, p1, Lqc1;->cjea:Lbv;
 
     .line 2
     .line 3
+    iget-object v1, p0, Lse3;->c:Lgr;
+
     .line 4
+    .line 5
+    iget-object v2, p0, Lse3;->mpow:Lce3;
+
+    .line 6
+    .line 7
+    if-nez v1, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v1, v2, Lce3;->mpow:Lz12;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Lz12;->getValue()Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    check-cast v1, Lgr;
+
+    .line 16
+    .line 17
+    :cond_0
+    iget-object v3, p0, Lse3;->cjea:Lz12;
+
+    .line 18
+    .line 19
+    invoke-virtual {v3}, Lz12;->getValue()Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v3
+
+    .line 23
+    check-cast v3, Ljava/lang/Boolean;
+
+    .line 24
+    .line 25
+    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v3
+
+    .line 29
+    if-eqz v3, :cond_1
+
+    .line 30
+    .line 31
+    invoke-virtual {p1}, Lqc1;->getLayoutDirection()Lbc1;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v3
+
+    .line 35
+    sget-object v4, Lbc1;->mpow:Lbc1;
+
+    .line 36
+    .line 37
+    if-ne v3, v4, :cond_1
+
+    .line 38
+    .line 39
+    invoke-interface {v0}, Lze0;->H()J
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-wide v3
+
+    .line 43
+    iget-object v0, v0, Lbv;->mpow:Lz3;
+
+    .line 44
+    .line 45
+    invoke-virtual {v0}, Lz3;->s()J
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-wide v5
+
+    .line 49
+    invoke-virtual {v0}, Lz3;->o()Lzu;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v7
+
+    .line 53
+    invoke-interface {v7}, Lzu;->b()V
+
+    .line 54
+    .line 55
+    .line 56
+    :try_start_0
+    iget-object v7, v0, Lz3;->mpow:Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    check-cast v7, Ll2;
+
+    .line 59
+    .line 60
+    const/high16 v8, -0x40800000    # -1.0f
+
+    .line 61
+    .line 62
+    const/high16 v9, 0x3f800000    # 1.0f
+
+    .line 63
+    .line 64
+    invoke-virtual {v7, v8, v9, v3, v4}, Ll2;->y(FFJ)V
+
+    .line 65
+    .line 66
+    .line 67
+    iget v3, p0, Lse3;->b:F
+
+    .line 68
+    .line 69
+    invoke-virtual {v2, p1, v3, v1}, Lce3;->bgdu(Lze0;FLgr;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-virtual {v0}, Lz3;->o()Lzu;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p1
+
+    .line 76
+    invoke-interface {p1}, Lzu;->mpow()V
+
+    .line 77
+    .line 78
+    .line 79
+    invoke-virtual {v0, v5, v6}, Lz3;->F(J)V
+
+    .line 80
+    .line 81
+    .line 82
+    goto :goto_0
+
+    .line 83
+    :catchall_0
+    move-exception p0
+
+    .line 84
+    invoke-virtual {v0}, Lz3;->o()Lzu;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object p1
+
+    .line 88
+    invoke-interface {p1}, Lzu;->mpow()V
+
+    .line 89
+    .line 90
+    .line 91
+    invoke-virtual {v0, v5, v6}, Lz3;->F(J)V
+
+    .line 92
+    .line 93
+    .line 94
+    throw p0
+
+    .line 95
+    :cond_1
+    iget v0, p0, Lse3;->b:F
+
+    .line 96
+    .line 97
+    invoke-virtual {v2, p1, v0, v1}, Lce3;->bgdu(Lze0;FLgr;)V
+
+    .line 98
+    .line 99
+    .line 100
+    :goto_0
+    iget-object p0, p0, Lse3;->a:Lz12;
+
+    .line 101
+    .line 102
+    invoke-virtual {p0}, Lz12;->getValue()Ljava/lang/Object;
+
+    .line 103
+    .line 104
+    .line 105
+    return-void
+.end method
+
+.method public final rqym(Lgr;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lse3;->c:Lgr;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final tfhs()J
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lse3;->bgdu:Lz12;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lz12;->getValue()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
     move-result-object p0
 
-    .line 5
-    return-object p0
+    .line 7
+    check-cast p0, Liw2;
+
+    .line 8
+    .line 9
+    iget-wide v0, p0, Liw2;->xwzp:J
+
+    .line 10
+    .line 11
+    return-wide v0
+.end method
+
+.method public final xwzp(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lse3;->b:F
+
+    .line 2
+    .line 3
+    return-void
 .end method

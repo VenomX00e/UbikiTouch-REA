@@ -1,104 +1,429 @@
-.class public final Lpr0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public Lpr0;
+.super Landroidx/fragment/app/e;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lor0;
+.implements Lcom/github/appintro/SlidePolicy;
 
 
 # instance fields
-.field public final synthetic rqym:Landroidx/fragment/app/m;
-
-.field public final xwzp:I
+.field public cjea:Lsr0;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/fragment/app/m;I)V
+.method public constructor <init>()V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroidx/fragment/app/e;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lpr0;->rqym:Landroidx/fragment/app/m;
-
-    .line 5
-    .line 6
-    iput p2, p0, Lpr0;->xwzp:I
-
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp(Ljava/util/ArrayList;Ljava/util/ArrayList;)Z
-    .locals 4
+.method public final isPolicyRespected()Z
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lpr0;->rqym:Landroidx/fragment/app/m;
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->isAdded()Z
 
     .line 2
     .line 3
-    iget-object v1, v0, Landroidx/fragment/app/m;->q:Landroidx/fragment/app/e;
-
     .line 4
+    const/4 p0, 0x0
+
     .line 5
-    iget p0, p0, Lpr0;->xwzp:I
+    return p0
+.end method
+
+.method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .locals 2
+
+    .line 1
+    invoke-static {p1, p2}, Lsr0;->c(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Lsr0;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    iput-object p1, p0, Lpr0;->cjea:Lsr0;
 
     .line 6
     .line 7
-    if-eqz v1, :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->getResources()Landroid/content/res/Resources;
 
     .line 8
     .line 9
-    if-gez p0, :cond_0
-
     .line 10
+    move-result-object p1
+
     .line 11
-    invoke-virtual {v1}, Landroidx/fragment/app/e;->getChildFragmentManager()Landroidx/fragment/app/m;
+    sget p2, Lza2;->ic_baseline_usb_24:I
 
     .line 12
     .line 13
+    const/4 p3, 0x0
+
     .line 14
-    move-result-object v1
+    invoke-static {p1, p2, p3}, Lne3;->xwzp(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Lne3;
 
     .line 15
-    const/4 v2, -0x1
-
     .line 16
-    const/4 v3, 0x0
-
     .line 17
-    invoke-virtual {v1, v2, v3}, Landroidx/fragment/app/m;->H(II)Z
+    move-result-object p1
 
     .line 18
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+
     .line 19
     .line 20
-    move-result v1
-
     .line 21
-    if-eqz v1, :cond_0
+    move-result-object p2
 
     .line 22
-    .line 23
-    return v3
+    sget p3, Lia2;->icons_tint:I
 
+    .line 23
     .line 24
-    :cond_0
-    const/4 v1, 0x1
+    invoke-virtual {p2, p3}, Landroid/content/Context;->getColor(I)I
 
     .line 25
-    invoke-virtual {v0, p1, p2, p0, v1}, Landroidx/fragment/app/m;->I(Ljava/util/ArrayList;Ljava/util/ArrayList;II)Z
-
     .line 26
     .line 27
+    move-result p2
+
     .line 28
-    move-result p0
+    sget-object p3, Lc11;->xwzp:Ljava/lang/Object;
 
     .line 29
-    return p0
+    .line 30
+    invoke-virtual {p1, p2}, Lne3;->setTint(I)V
+
+    .line 31
+    .line 32
+    .line 33
+    iget-object p2, p0, Lpr0;->cjea:Lsr0;
+
+    .line 34
+    .line 35
+    iget-object p2, p2, Lsr0;->m:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 36
+    .line 37
+    invoke-virtual {p2, p1}, Landroidx/appcompat/widget/AppCompatImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 38
+    .line 39
+    .line 40
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 41
+    .line 42
+    iget-object p1, p1, Lsr0;->n:Landroid/widget/TextView;
+
+    .line 43
+    .line 44
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p2
+
+    .line 48
+    sget p3, Lqc2;->connect_usb:I
+
+    .line 49
+    .line 50
+    invoke-static {p2, p3}, Ltk;->d(Landroid/content/Context;I)Landroid/text/Spanned;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p2
+
+    .line 54
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 55
+    .line 56
+    .line 57
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 58
+    .line 59
+    iget-object p1, p1, Lsr0;->i:Landroid/widget/TextView;
+
+    .line 60
+    .line 61
+    const/16 p2, 0x8
+
+    .line 62
+    .line 63
+    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 64
+    .line 65
+    .line 66
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 67
+    .line 68
+    iget-object p1, p1, Lsr0;->g:Landroid/widget/TextView;
+
+    .line 69
+    .line 70
+    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 71
+    .line 72
+    .line 73
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 74
+    .line 75
+    iget-object p1, p1, Lsr0;->j:Landroid/widget/TextView;
+
+    .line 76
+    .line 77
+    const/4 p3, 0x0
+
+    .line 78
+    invoke-virtual {p1, p3}, Landroid/view/View;->setVisibility(I)V
+
+    .line 79
+    .line 80
+    .line 81
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 82
+    .line 83
+    iget-object p1, p1, Lsr0;->j:Landroid/widget/TextView;
+
+    .line 84
+    .line 85
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v0
+
+    .line 89
+    sget v1, Lqc2;->connect_usb_explanation_step1:I
+
+    .line 90
+    .line 91
+    invoke-static {v0, v1}, Ltk;->d(Landroid/content/Context;I)Landroid/text/Spanned;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object v0
+
+    .line 95
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 96
+    .line 97
+    .line 98
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 99
+    .line 100
+    iget-object p1, p1, Lsr0;->e:Lcom/google/android/material/button/MaterialButton;
+
+    .line 101
+    .line 102
+    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 103
+    .line 104
+    .line 105
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 106
+    .line 107
+    iget-object p1, p1, Lsr0;->h:Landroid/widget/TextView;
+
+    .line 108
+    .line 109
+    invoke-virtual {p1, p3}, Landroid/view/View;->setVisibility(I)V
+
+    .line 110
+    .line 111
+    .line 112
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 113
+    .line 114
+    iget-object p1, p1, Lsr0;->l:Landroid/widget/TextView;
+
+    .line 115
+    .line 116
+    invoke-virtual {p1, p3}, Landroid/view/View;->setVisibility(I)V
+
+    .line 117
+    .line 118
+    .line 119
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 120
+    .line 121
+    iget-object p1, p1, Lsr0;->f:Lcom/google/android/material/button/MaterialButton;
+
+    .line 122
+    .line 123
+    invoke-virtual {p1, p3}, Landroid/view/View;->setVisibility(I)V
+
+    .line 124
+    .line 125
+    .line 126
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 127
+    .line 128
+    iget-object p1, p1, Lsr0;->l:Landroid/widget/TextView;
+
+    .line 129
+    .line 130
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+
+    .line 131
+    .line 132
+    .line 133
+    move-result-object p2
+
+    .line 134
+    sget p3, Lqc2;->connect_usb_explanation_step2:I
+
+    .line 135
+    .line 136
+    invoke-static {p2, p3}, Ltk;->d(Landroid/content/Context;I)Landroid/text/Spanned;
+
+    .line 137
+    .line 138
+    .line 139
+    move-result-object p2
+
+    .line 140
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 141
+    .line 142
+    .line 143
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 144
+    .line 145
+    iget-object p1, p1, Lsr0;->h:Landroid/widget/TextView;
+
+    .line 146
+    .line 147
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+
+    .line 148
+    .line 149
+    .line 150
+    move-result-object p2
+
+    .line 151
+    sget p3, Lqc2;->adb_cmd_line_list_devices:I
+
+    .line 152
+    .line 153
+    invoke-static {p2, p3}, Ltk;->d(Landroid/content/Context;I)Landroid/text/Spanned;
+
+    .line 154
+    .line 155
+    .line 156
+    move-result-object p2
+
+    .line 157
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 158
+    .line 159
+    .line 160
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 161
+    .line 162
+    iget-object p1, p1, Lsr0;->f:Lcom/google/android/material/button/MaterialButton;
+
+    .line 163
+    .line 164
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+
+    .line 165
+    .line 166
+    .line 167
+    move-result-object p2
+
+    .line 168
+    sget p3, Lqc2;->adb_is_running:I
+
+    .line 169
+    .line 170
+    invoke-static {p2, p3}, Ltk;->d(Landroid/content/Context;I)Landroid/text/Spanned;
+
+    .line 171
+    .line 172
+    .line 173
+    move-result-object p2
+
+    .line 174
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 175
+    .line 176
+    .line 177
+    iget-object p1, p0, Lpr0;->cjea:Lsr0;
+
+    .line 178
+    .line 179
+    iget-object p1, p1, Lsr0;->f:Lcom/google/android/material/button/MaterialButton;
+
+    .line 180
+    .line 181
+    new-instance p2, La3;
+
+    .line 182
+    .line 183
+    const/16 p3, 0x9
+
+    .line 184
+    .line 185
+    invoke-direct {p2, p3, p0}, La3;-><init>(ILjava/lang/Object;)V
+
+    .line 186
+    .line 187
+    .line 188
+    invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 189
+    .line 190
+    .line 191
+    iget-object p0, p0, Lpr0;->cjea:Lsr0;
+
+    .line 192
+    .line 193
+    iget-object p0, p0, Lhg3;->nvkl:Landroid/view/View;
+
+    .line 194
+    .line 195
+    return-object p0
+.end method
+
+.method public final onUserIllegallyRequestedNextPage()V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

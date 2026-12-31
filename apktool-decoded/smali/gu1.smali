@@ -1,67 +1,108 @@
-.class public interface abstract Lgu1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lgu1;
+.super Lnvkl;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lgu1;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Landroid/os/Bundle;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lnx2;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x4
+
+    .line 4
+    invoke-direct {v0, v1}, Lnx2;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lgu1;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lnvkl;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+
+    .line 2
+    .line 3
+    .line 4
+    if-nez p2, :cond_0
+
+    .line 5
+    .line 6
+    const-class p2, Lgu1;
+
+    .line 7
+    .line 8
+    invoke-virtual {p2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p2
+
+    .line 12
+    :cond_0
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readBundle(Ljava/lang/ClassLoader;)Landroid/os/Bundle;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    iput-object p1, p0, Lgu1;->a:Landroid/os/Bundle;
+
+    .line 17
+    .line 18
+    return-void
+.end method
 
 
 # virtual methods
-.method public L(JJI)J
+.method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 0
 
     .line 1
-    const-wide/16 p0, 0x0
+    invoke-super {p0, p1, p2}, Lnvkl;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    return-wide p0
-.end method
-
-.method public N(JLq40;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    new-instance p0, Lyd3;
-
-    .line 2
-    .line 3
-    const-wide/16 p1, 0x0
-
     .line 4
-    .line 5
-    invoke-direct {p0, p1, p2}, Lyd3;-><init>(J)V
+    iget-object p0, p0, Lgu1;->a:Landroid/os/Bundle;
 
+    .line 5
     .line 6
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeBundle(Landroid/os/Bundle;)V
+
     .line 7
     .line 8
-    return-object p0
-.end method
-
-.method public Q(JJLq40;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    new-instance p0, Lyd3;
-
-    .line 2
-    .line 3
-    const-wide/16 p1, 0x0
-
-    .line 4
-    .line 5
-    invoke-direct {p0, p1, p2}, Lyd3;-><init>(J)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-object p0
-.end method
-
-.method public b(JI)J
-    .locals 0
-
-    .line 1
-    const-wide/16 p0, 0x0
-
-    .line 2
-    .line 3
-    return-wide p0
+    .line 9
+    return-void
 .end method

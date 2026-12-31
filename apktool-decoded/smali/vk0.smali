@@ -1,162 +1,220 @@
 .class public final Lvk0;
-.super Landroidx/recyclerview/widget/mpow;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final cjea:Landroidx/appcompat/widget/AppCompatImageView;
+.field public final rqym:Ltm0;
+
+.field public final xwzp:F
 
 
 # direct methods
-.method public constructor <init>(Ljf3;)V
-    .locals 1
+.method public constructor <init>(FLtm0;)V
+    .locals 0
 
     .line 1
-    iget-object v0, p1, Lef3;->nvkl:Landroid/view/View;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, v0}, Landroidx/recyclerview/widget/mpow;-><init>(Landroid/view/View;)V
-
     .line 4
+    iput p1, p0, Lvk0;->xwzp:F
+
     .line 5
     .line 6
-    iget-object p1, p1, Ljf3;->e:Landroidx/appcompat/widget/AppCompatImageView;
+    iput-object p2, p0, Lvk0;->rqym:Ltm0;
 
     .line 7
     .line 8
-    iput-object p1, p0, Lvk0;->cjea:Landroidx/appcompat/widget/AppCompatImageView;
-
-    .line 9
-    .line 10
-    iget-object p1, p0, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
-
-    .line 11
-    .line 12
-    invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 13
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/mpow;->getBindingAdapterPosition()I
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
     .line 4
-    move-result p0
+    return v0
 
     .line 5
-    const/4 v0, -0x1
+    :cond_0
+    instance-of v1, p1, Lvk0;
 
     .line 6
-    if-ne p0, v0, :cond_0
-
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    goto :goto_0
+    if-nez v1, :cond_1
 
     .line 9
-    :cond_0
-    sget-object v1, Lwk0;->c:Lqk0;
-
     .line 10
+    return v2
+
     .line 11
-    iget-object v1, v1, Lqk0;->xwzp:Lsk0;
+    :cond_1
+    check-cast p1, Lvk0;
 
     .line 12
     .line 13
-    if-ne p0, v0, :cond_1
+    iget v1, p0, Lvk0;->xwzp:F
 
     .line 14
     .line 15
-    :goto_0
-    return-void
+    iget v3, p1, Lvk0;->xwzp:F
 
     .line 16
-    :cond_1
-    const/4 v0, 0x0
-
     .line 17
-    invoke-virtual {v1, p1, v0}, Lsk0;->rqym(Landroid/view/View;Z)V
+    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
 
     .line 18
     .line 19
     .line 20
-    iget-object p1, v1, Lsk0;->rqym:Leu/toneiv/ubktouch/service/AccessibleService;
+    move-result v1
 
     .line 21
-    .line 22
-    iget-object v0, v1, Lsk0;->h:Ljava/lang/Boolean;
+    if-eqz v1, :cond_2
 
+    .line 22
     .line 23
+    return v2
+
     .line 24
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    :cond_2
+    iget-object p0, p0, Lvk0;->rqym:Ltm0;
 
     .line 25
     .line 26
-    .line 27
-    move-result v0
+    iget-object p1, p1, Lvk0;->rqym:Ltm0;
 
+    .line 27
     .line 28
-    iget-object v2, v1, Lsk0;->i:Ljava/lang/Integer;
+    invoke-static {p0, p1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
-    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
-
     .line 31
-    .line 32
-    .line 33
-    move-result v2
+    move-result p0
 
+    .line 32
+    if-nez p0, :cond_3
+
+    .line 33
     .line 34
-    invoke-static {v2, p1, v0}, Lqk;->e0(ILandroid/content/Context;Z)V
+    return v2
 
     .line 35
-    .line 36
-    .line 37
-    iget-object p1, v1, Lsk0;->j:Ljava/lang/Integer;
+    :cond_3
+    return v0
+.end method
 
-    .line 38
-    .line 39
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+.method public final hashCode()I
+    .locals 1
 
-    .line 40
-    .line 41
-    .line 42
-    move-result p1
+    .line 1
+    iget v0, p0, Lvk0;->xwzp:F
 
-    .line 43
-    if-eqz p1, :cond_2
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
 
-    .line 44
-    .line 45
-    sget-object p1, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->SOUND_FAVORITE_APPS_CLICK:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    .line 46
-    .line 47
-    invoke-static {p1}, Leu/toneiv/ubktouch/service/AccessibleService;->tfhs(Leu/toneiv/ubktouch/action/model/MenuAction;)V
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
 
-    .line 48
-    .line 49
-    .line 50
-    :cond_2
-    invoke-virtual {v1, p0}, Lsk0;->xwzp(I)V
+    .line 8
+    .line 9
+    iget-object p0, p0, Lvk0;->rqym:Ltm0;
 
-    .line 51
-    .line 52
-    .line 53
-    return-void
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Fade(alpha="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lvk0;->xwzp:F
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", animationSpec="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object p0, p0, Lvk0;->rqym:Ltm0;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string p0, ")"
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    return-object p0
 .end method

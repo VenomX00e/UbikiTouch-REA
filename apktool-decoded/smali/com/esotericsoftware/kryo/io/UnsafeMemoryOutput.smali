@@ -1,6 +1,6 @@
 .class public final Lcom/esotericsoftware/kryo/io/UnsafeMemoryOutput;
 .super Lcom/esotericsoftware/kryo/io/ByteBufferOutput;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -508,7 +508,7 @@
     :cond_0
     const-string p0, "bytes cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 .end method

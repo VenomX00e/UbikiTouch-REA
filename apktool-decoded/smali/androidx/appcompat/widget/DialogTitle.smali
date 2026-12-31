@@ -1,6 +1,6 @@
 .class public Landroidx/appcompat/widget/DialogTitle;
 .super Landroidx/appcompat/widget/AppCompatTextView;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -91,7 +91,7 @@
     move-result-object v1
 
     .line 36
-    sget-object v2, Lxc2;->TextAppearance:[I
+    sget-object v2, Lsd2;->TextAppearance:[I
 
     .line 37
     .line 38
@@ -116,7 +116,7 @@
     move-result-object v1
 
     .line 49
-    sget v2, Lxc2;->TextAppearance_android_textSize:I
+    sget v2, Lsd2;->TextAppearance_android_textSize:I
 
     .line 50
     .line 51

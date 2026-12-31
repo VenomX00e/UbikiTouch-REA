@@ -1,6 +1,6 @@
 .class Leu/toneiv/ubktouch/service/RootServiceManager$2;
 .super Leu/toneiv/ubktouch/IRootServiceCallback$Stub;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -40,7 +40,7 @@
 
     .line 2
     .line 3
-    sget-object p1, Loj2;->rqym:Leu/toneiv/ubktouch/IRootService;
+    sget-object p1, Lrk2;->rqym:Leu/toneiv/ubktouch/IRootService;
 
     .line 4
     .line 5
@@ -65,11 +65,11 @@
 
     .line 14
     .line 15
-    new-instance p1, Lh00;
+    new-instance p1, Lk00;
 
     .line 16
     .line 17
-    sget-object p2, Lg00;->b:Lg00;
+    sget-object p2, Lj00;->b:Lj00;
 
     .line 18
     .line 19
@@ -83,7 +83,7 @@
     const/4 v2, -0x1
 
     .line 23
-    invoke-direct {p1, p2, v2, v0, v1}, Lh00;-><init>(Lg00;ILjava/lang/String;Z)V
+    invoke-direct {p1, p2, v2, v0, v1}, Lk00;-><init>(Lj00;ILjava/lang/String;Z)V
 
     .line 24
     .line 25

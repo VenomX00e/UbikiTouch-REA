@@ -18,7 +18,7 @@
 
 .field public static origin_point:I = 0x7f030018
 
-.field public static vertical_positions:I = 0x7f030040
+.field public static vertical_positions:I = 0x7f030042
 
 
 # direct methods

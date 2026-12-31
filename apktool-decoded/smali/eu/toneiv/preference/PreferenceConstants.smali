@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/PreferenceConstants;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -16,6 +16,8 @@
 .field private static final ANGLE:Ljava/lang/String; = "ANGLE"
 
 .field public static final APPS_BLACKLISTED_PREF:Ljava/lang/String; = "APPS_BLACKLISTED_PREF"
+
+.field public static final APPS_BLACKLISTED_TRIGGERS_PREF:Ljava/lang/String; = "APPS_BLACKLISTED_TRIGGERS_PREF"
 
 .field private static final CLICK:Ljava/lang/String; = "CLICK"
 

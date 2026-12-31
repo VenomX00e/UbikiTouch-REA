@@ -1,248 +1,189 @@
-.class public final enum Lji1;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final enum a:Lji1;
-
-.field public static final enum b:Lji1;
-
-.field public static final enum c:Lji1;
-
-.field public static final enum d:Lji1;
-
-.field public static final enum e:Lji1;
-
-.field public static final enum f:Lji1;
-
-.field public static final synthetic g:[Lji1;
-
-.field public static final enum mpow:Lji1;
+.class public abstract Lji1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final cjea:I
+.field public a:I
+
+.field public final synthetic b:Lki1;
+
+.field public final cjea:Ltx1;
+
+.field public mpow:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 9
-
-    .line 1
-    new-instance v0, Lji1;
-
-    .line 2
-    .line 3
-    const-string v1, "REASON_UNKNOWN"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v0, v1, v2, v2}, Lji1;-><init>(Ljava/lang/String;II)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Lji1;->mpow:Lji1;
-
-    .line 10
-    .line 11
-    new-instance v1, Lji1;
-
-    .line 12
-    .line 13
-    const-string v2, "MESSAGE_TOO_OLD"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3, v3}, Lji1;-><init>(Ljava/lang/String;II)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lji1;->a:Lji1;
-
-    .line 20
-    .line 21
-    new-instance v2, Lji1;
-
-    .line 22
-    .line 23
-    const-string v3, "CACHE_FULL"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4, v4}, Lji1;-><init>(Ljava/lang/String;II)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lji1;->b:Lji1;
-
-    .line 30
-    .line 31
-    new-instance v3, Lji1;
-
-    .line 32
-    .line 33
-    const-string v4, "PAYLOAD_TOO_BIG"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5, v5}, Lji1;-><init>(Ljava/lang/String;II)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lji1;->c:Lji1;
-
-    .line 40
-    .line 41
-    new-instance v4, Lji1;
-
-    .line 42
-    .line 43
-    const-string v5, "MAX_RETRIES_REACHED"
-
-    .line 44
-    .line 45
-    const/4 v6, 0x4
-
-    .line 46
-    invoke-direct {v4, v5, v6, v6}, Lji1;-><init>(Ljava/lang/String;II)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v4, Lji1;->d:Lji1;
-
-    .line 50
-    .line 51
-    new-instance v5, Lji1;
-
-    .line 52
-    .line 53
-    const-string v6, "INVALID_PAYLOD"
-
-    .line 54
-    .line 55
-    const/4 v7, 0x5
-
-    .line 56
-    invoke-direct {v5, v6, v7, v7}, Lji1;-><init>(Ljava/lang/String;II)V
-
-    .line 57
-    .line 58
-    .line 59
-    sput-object v5, Lji1;->e:Lji1;
-
-    .line 60
-    .line 61
-    new-instance v6, Lji1;
-
-    .line 62
-    .line 63
-    const-string v7, "SERVER_ERROR"
-
-    .line 64
-    .line 65
-    const/4 v8, 0x6
-
-    .line 66
-    invoke-direct {v6, v7, v8, v8}, Lji1;-><init>(Ljava/lang/String;II)V
-
-    .line 67
-    .line 68
-    .line 69
-    sput-object v6, Lji1;->f:Lji1;
-
-    .line 70
-    .line 71
-    filled-new-array/range {v0 .. v6}, [Lji1;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object v0
-
-    .line 75
-    sput-object v0, Lji1;->g:[Lji1;
-
-    .line 76
-    .line 77
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;II)V
+.method public constructor <init>(Lki1;Ltx1;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput p3, p0, Lji1;->cjea:I
+    iput-object p1, p0, Lji1;->b:Lki1;
 
     .line 5
     .line 6
+    const/4 p1, -0x1
+
+    .line 7
+    iput p1, p0, Lji1;->a:I
+
+    .line 8
+    .line 9
+    iput-object p2, p0, Lji1;->cjea:Ltx1;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lji1;
-    .locals 1
+
+# virtual methods
+.method public a(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;)Z
+    .locals 0
 
     .line 1
-    const-class v0, Lji1;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lji1;
-
-    .line 8
-    .line 9
-    return-object p0
+    return p0
 .end method
 
-.method public static values()[Lji1;
-    .locals 1
+.method public abstract b()Z
+.end method
+
+.method public final bgdu(Z)V
+    .locals 3
 
     .line 1
-    sget-object v0, Lji1;->g:[Lji1;
+    iget-boolean v0, p0, Lji1;->mpow:Z
 
     .line 2
     .line 3
-    invoke-virtual {v0}, [Lji1;->clone()Ljava/lang/Object;
+    if-ne p1, v0, :cond_0
 
     .line 4
     .line 5
+    goto :goto_3
+
     .line 6
-    move-result-object v0
+    :cond_0
+    iput-boolean p1, p0, Lji1;->mpow:Z
 
     .line 7
-    check-cast v0, [Lji1;
-
     .line 8
+    const/4 v0, 0x1
+
     .line 9
-    return-object v0
+    if-eqz p1, :cond_1
+
+    .line 10
+    .line 11
+    move p1, v0
+
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :cond_1
+    const/4 p1, -0x1
+
+    .line 14
+    :goto_0
+    iget-object v1, p0, Lji1;->b:Lki1;
+
+    .line 15
+    .line 16
+    iget v2, v1, Lki1;->nvkl:I
+
+    .line 17
+    .line 18
+    add-int/2addr p1, v2
+
+    .line 19
+    iput p1, v1, Lki1;->nvkl:I
+
+    .line 20
+    .line 21
+    iget-boolean p1, v1, Lki1;->tfhs:Z
+
+    .line 22
+    .line 23
+    if-eqz p1, :cond_2
+
+    .line 24
+    .line 25
+    goto :goto_2
+
+    .line 26
+    :cond_2
+    iput-boolean v0, v1, Lki1;->tfhs:Z
+
+    .line 27
+    .line 28
+    :goto_1
+    const/4 p1, 0x0
+
+    .line 29
+    :try_start_0
+    iget v0, v1, Lki1;->nvkl:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 30
+    .line 31
+    if-eq v2, v0, :cond_3
+
+    .line 32
+    .line 33
+    move v2, v0
+
+    .line 34
+    goto :goto_1
+
+    .line 35
+    :cond_3
+    iput-boolean p1, v1, Lki1;->tfhs:Z
+
+    .line 36
+    .line 37
+    :goto_2
+    iget-boolean p1, p0, Lji1;->mpow:Z
+
+    .line 38
+    .line 39
+    if-eqz p1, :cond_4
+
+    .line 40
+    .line 41
+    invoke-virtual {v1, p0}, Lki1;->nvkl(Lji1;)V
+
+    .line 42
+    .line 43
+    .line 44
+    :cond_4
+    :goto_3
+    return-void
+
+    .line 45
+    :catchall_0
+    move-exception p0
+
+    .line 46
+    iput-boolean p1, v1, Lki1;->tfhs:Z
+
+    .line 47
+    .line 48
+    throw p0
+.end method
+
+.method public mpow()V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

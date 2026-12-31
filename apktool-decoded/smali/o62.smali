@@ -1,66 +1,37 @@
-.class public final Lo62;
-.super Lxf2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final d:Landroidx/recyclerview/widget/RecyclerView;
-
-.field public final e:Lwf2;
-
-.field public final f:Lxp;
+.class public abstract Lo62;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Landroidx/recyclerview/widget/RecyclerView;)V
-    .locals 2
+.method public static final rqym(Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Lxf2;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    new-instance v0, Ljava/lang/IllegalStateException;
 
     .line 2
     .line 3
-    .line 4
-    iget-object v0, p0, Lxf2;->c:Lwf2;
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-object v0, p0, Lo62;->e:Lwf2;
-
-    .line 7
-    .line 8
-    new-instance v0, Lxp;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x6
-
-    .line 11
-    invoke-direct {v0, v1, p0}, Lxp;-><init>(ILjava/lang/Object;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iput-object v0, p0, Lo62;->f:Lxp;
-
-    .line 15
-    .line 16
-    iput-object p1, p0, Lo62;->d:Landroidx/recyclerview/widget/RecyclerView;
-
-    .line 17
-    .line 18
-    return-void
+    throw v0
 .end method
 
-
-# virtual methods
-.method public final c()Lj0;
-    .locals 0
+.method public static final xwzp(Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lo62;->f:Lxp;
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
     .line 2
     .line 3
-    return-object p0
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    throw v0
 .end method

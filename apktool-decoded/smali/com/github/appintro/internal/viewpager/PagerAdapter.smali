@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/internal/viewpager/PagerAdapter;
-.super Lur0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lns0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -39,7 +39,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-direct {p0, p1}, Lur0;-><init>(Landroidx/fragment/app/m;)V
+    invoke-direct {p0, p1}, Lns0;-><init>(Landroidx/fragment/app/m;)V
 
     .line 8
     .line 9
@@ -104,7 +104,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-super {p0, p1, p2}, Lur0;->instantiateItem(Landroid/view/ViewGroup;I)Ljava/lang/Object;
+    invoke-super {p0, p1, p2}, Lns0;->instantiateItem(Landroid/view/ViewGroup;I)Ljava/lang/Object;
 
     .line 5
     .line 6

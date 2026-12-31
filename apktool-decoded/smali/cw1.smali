@@ -1,57 +1,16 @@
 .class public final Lcw1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lzp1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final xwzp:Landroid/app/NotificationManager;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/util/HashSet;
+    const-string p0, "<Head>"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const-string v0, "notification"
-
-    .line 5
-    .line 6
-    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p1
-
-    .line 10
-    check-cast p1, Landroid/app/NotificationManager;
-
-    .line 11
-    .line 12
-    iput-object p1, p0, Lcw1;->xwzp:Landroid/app/NotificationManager;
-
-    .line 13
-    .line 14
-    return-void
+    return-object p0
 .end method

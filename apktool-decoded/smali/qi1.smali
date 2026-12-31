@@ -1,167 +1,216 @@
-.class public final Lqi1;
-.super Ljava/io/Writer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lqi1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final cjea:Ljava/lang/StringBuilder;
+# static fields
+.field public static final xwzp:Ld92;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Ljava/io/Writer;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 5
-    .line 6
-    const/16 v1, 0x80
-
-    .line 7
-    .line 8
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    iput-object v0, p0, Lqi1;->cjea:Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    return-void
-.end method
-
-
-# virtual methods
-.method public final close()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lqi1;->xwzp()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final flush()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lqi1;->xwzp()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final write([CII)V
-    .locals 3
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    :goto_0
-    if-ge v0, p3, :cond_1
+    :try_start_0
+    const-class v1, Len2;
 
     .line 3
     .line 4
-    add-int v1, p2, v0
+    invoke-virtual {v1}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
 
     .line 5
     .line 6
-    aget-char v1, p1, v1
-
     .line 7
+    move-result-object v1
+
     .line 8
-    const/16 v2, 0xa
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
     .line 10
-    if-ne v1, v2, :cond_0
-
     .line 11
-    .line 12
-    invoke-virtual {p0}, Lqi1;->xwzp()V
+    const-string v2, "androidx.compose.ui.platform.AndroidCompositionLocals_androidKt"
 
+    .line 12
     .line 13
+    const-string v3, "getLocalSavedStateRegistryOwner"
+
     .line 14
     .line 15
-    goto :goto_1
+    invoke-virtual {v1, v2}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
 
     .line 16
-    :cond_0
-    iget-object v2, p0, Lqi1;->cjea:Ljava/lang/StringBuilder;
-
     .line 17
     .line 18
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    move-result-object v1
 
     .line 19
+    invoke-virtual {v1, v3, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
     .line 20
     .line 21
-    :goto_1
-    add-int/lit8 v0, v0, 0x1
-
     .line 22
+    move-result-object v1
+
     .line 23
-    goto :goto_0
+    invoke-virtual {v1}, Ljava/lang/reflect/AccessibleObject;->getAnnotations()[Ljava/lang/annotation/Annotation;
 
     .line 24
-    :cond_1
-    return-void
-.end method
+    .line 25
+    .line 26
+    move-result-object v2
 
-.method public final xwzp()V
-    .locals 2
+    .line 27
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 1
-    iget-object p0, p0, Lqi1;->cjea:Ljava/lang/StringBuilder;
+    .line 28
+    .line 29
+    .line 30
+    array-length v3, v2
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->length()I
+    .line 31
+    const/4 v4, 0x0
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
+    .line 32
+    :goto_0
+    if-ge v4, v3, :cond_2
 
-    .line 7
-    if-lez v0, :cond_0
+    .line 33
+    .line 34
+    aget-object v5, v2, v4
 
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 35
+    .line 36
+    instance-of v5, v5, Lpa0;
 
-    .line 10
-    .line 11
-    .line 12
-    const/4 v0, 0x0
+    .line 37
+    .line 38
+    if-eqz v5, :cond_1
 
-    .line 13
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->length()I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v1
-
-    .line 17
-    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->delete(II)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
+    .line 39
+    .line 40
     :cond_0
+    move-object v1, v0
+
+    .line 41
+    goto :goto_2
+
+    .line 42
+    :cond_1
+    add-int/lit8 v4, v4, 0x1
+
+    .line 43
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :catchall_0
+    move-exception v1
+
+    .line 46
+    goto :goto_1
+
+    .line 47
+    :cond_2
+    invoke-virtual {v1, v0, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v1
+
+    .line 51
+    instance-of v2, v1, Ld92;
+
+    .line 52
+    .line 53
+    if-eqz v2, :cond_0
+
+    .line 54
+    .line 55
+    check-cast v1, Ld92;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 56
+    .line 57
+    goto :goto_2
+
+    .line 58
+    :goto_1
+    new-instance v2, Ldj2;
+
+    .line 59
+    .line 60
+    invoke-direct {v2, v1}, Ldj2;-><init>(Ljava/lang/Throwable;)V
+
+    .line 61
+    .line 62
+    .line 63
+    move-object v1, v2
+
+    .line 64
+    :goto_2
+    nop
+
+    .line 65
+    instance-of v2, v1, Ldj2;
+
+    .line 66
+    .line 67
+    if-eqz v2, :cond_3
+
+    .line 68
+    .line 69
+    goto :goto_3
+
+    .line 70
+    :cond_3
+    move-object v0, v1
+
+    .line 71
+    :goto_3
+    check-cast v0, Ld92;
+
+    .line 72
+    .line 73
+    if-nez v0, :cond_4
+
+    .line 74
+    .line 75
+    new-instance v0, Lm20;
+
+    .line 76
+    .line 77
+    const/16 v1, 0xc
+
+    .line 78
+    .line 79
+    invoke-direct {v0, v1}, Lm20;-><init>(I)V
+
+    .line 80
+    .line 81
+    .line 82
+    new-instance v1, Lc03;
+
+    .line 83
+    .line 84
+    invoke-direct {v1, v0}, Ld92;-><init>(Lay0;)V
+
+    .line 85
+    .line 86
+    .line 87
+    move-object v0, v1
+
+    .line 88
+    :cond_4
+    sput-object v0, Lqi1;->xwzp:Ld92;
+
+    .line 89
+    .line 90
     return-void
 .end method

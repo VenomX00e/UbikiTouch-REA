@@ -1,22 +1,14 @@
-.class public abstract Lr43;
+.class public interface abstract Lr43;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/text/TextWatcher;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
+.method public abstract getState()[I
 .end method
 
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
+.method public abstract onStateChange([I)Z
+.end method
 
-    .line 1
-    return-void
+.method public abstract xwzp()V
 .end method

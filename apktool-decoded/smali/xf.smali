@@ -1,105 +1,543 @@
 .class public final Lxf;
-.super Lra1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lgx0;
+.implements Ltn0;
 
 
 # instance fields
+.field public final a:Ljava/lang/Object;
+
+.field public final b:Ljava/lang/Object;
+
 .field public final synthetic cjea:I
 
-.field public final synthetic mpow:Lc42;
+.field public final mpow:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lc42;I)V
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
     .locals 0
 
+    .line 26
+    iput p4, p0, Lxf;->cjea:I
+
+    iput-object p1, p0, Lxf;->mpow:Ljava/lang/Object;
+
+    iput-object p2, p0, Lxf;->a:Ljava/lang/Object;
+
+    iput-object p3, p0, Lxf;->b:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ltn0;Lj50;)V
+    .locals 2
+
     .line 1
-    iput p2, p0, Lxf;->cjea:I
+    const/4 v0, 0x2
 
     .line 2
+    iput v0, p0, Lxf;->cjea:I
+
     .line 3
-    iput-object p1, p0, Lxf;->mpow:Lc42;
-
     .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 5
-    const/4 p1, 0x1
-
     .line 6
-    invoke-direct {p0, p1}, Lra1;-><init>(I)V
-
     .line 7
+    iput-object p2, p0, Lxf;->mpow:Ljava/lang/Object;
+
     .line 8
     .line 9
+    invoke-static {p2}, Ltd3;->K(Lj50;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p2
+
+    .line 13
+    iput-object p2, p0, Lxf;->a:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    new-instance p2, Lmpow;
+
+    .line 16
+    .line 17
+    const/4 v0, 0x0
+
+    .line 18
+    const/16 v1, 0xd
+
+    .line 19
+    .line 20
+    invoke-direct {p2, p1, v0, v1}, Lmpow;-><init>(Ljava/lang/Object;Lt40;I)V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object p2, p0, Lxf;->b:Ljava/lang/Object;
+
+    .line 24
+    .line 25
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+.method public final rqym(Ljava/lang/Object;Lt40;)Ljava/lang/Object;
+    .locals 11
 
     .line 1
     iget v0, p0, Lxf;->cjea:I
 
     .line 2
     .line 3
-    sget-object v1, Ltb3;->xwzp:Ltb3;
+    sget-object v1, Lwc3;->xwzp:Lwc3;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    iget-object v2, p0, Lxf;->b:Ljava/lang/Object;
 
     .line 6
-    iget-object p0, p0, Lxf;->mpow:Lc42;
-
     .line 7
-    .line 8
-    packed-switch v0, :pswitch_data_0
+    iget-object v3, p0, Lxf;->a:Ljava/lang/Object;
 
+    .line 8
     .line 9
+    iget-object v4, p0, Lxf;->mpow:Ljava/lang/Object;
+
     .line 10
     .line 11
-    check-cast p1, Lb42;
+    packed-switch v0, :pswitch_data_0
 
     .line 12
     .line 13
-    invoke-static {p1, p0, v2, v2}, Lb42;->mpow(Lb42;Lc42;II)V
-
     .line 14
+    check-cast v4, Lj50;
+
     .line 15
     .line 16
-    return-object v1
+    check-cast v2, Lmpow;
 
     .line 17
-    :pswitch_0
-    check-cast p1, Lb42;
-
     .line 18
-    .line 19
-    invoke-static {p1, p0, v2, v2}, Lb42;->mpow(Lb42;Lc42;II)V
+    invoke-static {v4, p1, v3, v2, p2}, Lsc;->Y(Lj50;Ljava/lang/Object;Ljava/lang/Object;Lqy0;Lt40;)Ljava/lang/Object;
 
+    .line 19
     .line 20
     .line 21
+    move-result-object p0
+
     .line 22
-    return-object v1
+    sget-object p1, Lt50;->cjea:Lt50;
 
     .line 23
-    :pswitch_1
-    check-cast p1, Lb42;
-
     .line 24
-    .line 25
-    invoke-static {p1, p0, v2, v2}, Lb42;->mpow(Lb42;Lc42;II)V
+    if-ne p0, p1, :cond_0
 
+    .line 25
     .line 26
+    move-object v1, p0
+
     .line 27
-    .line 28
+    :cond_0
     return-object v1
 
+    .line 28
+    :pswitch_0
+    instance-of v0, p2, Lvn0;
+
     .line 29
+    .line 30
+    if-eqz v0, :cond_1
+
+    .line 31
+    .line 32
+    move-object v0, p2
+
+    .line 33
+    check-cast v0, Lvn0;
+
+    .line 34
+    .line 35
+    iget v5, v0, Lvn0;->e:I
+
+    .line 36
+    .line 37
+    const/high16 v6, -0x80000000
+
+    .line 38
+    .line 39
+    and-int v7, v5, v6
+
+    .line 40
+    .line 41
+    if-eqz v7, :cond_1
+
+    .line 42
+    .line 43
+    sub-int/2addr v5, v6
+
+    .line 44
+    iput v5, v0, Lvn0;->e:I
+
+    .line 45
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_1
+    new-instance v0, Lvn0;
+
+    .line 48
+    .line 49
+    invoke-direct {v0, p0, p2}, Lvn0;-><init>(Lxf;Lt40;)V
+
+    .line 50
+    .line 51
+    .line 52
+    :goto_0
+    iget-object p2, v0, Lvn0;->c:Ljava/lang/Object;
+
+    .line 53
+    .line 54
+    sget-object v5, Lt50;->cjea:Lt50;
+
+    .line 55
+    .line 56
+    iget v6, v0, Lvn0;->e:I
+
+    .line 57
+    .line 58
+    const/4 v7, 0x0
+
+    .line 59
+    const/4 v8, 0x3
+
+    .line 60
+    const/4 v9, 0x2
+
+    .line 61
+    const/4 v10, 0x1
+
+    .line 62
+    if-eqz v6, :cond_5
+
+    .line 63
+    .line 64
+    if-eq v6, v10, :cond_2
+
+    .line 65
+    .line 66
+    if-eq v6, v9, :cond_4
+
+    .line 67
+    .line 68
+    if-ne v6, v8, :cond_3
+
+    .line 69
+    .line 70
+    :cond_2
+    invoke-static {p2}, Ltr3;->M(Ljava/lang/Object;)V
+
+    .line 71
+    .line 72
+    .line 73
+    goto :goto_3
+
+    .line 74
+    :cond_3
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 75
+    .line 76
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
+
+    .line 77
+    .line 78
+    .line 79
+    move-object v1, v7
+
+    .line 80
+    goto :goto_3
+
+    .line 81
+    :cond_4
+    iget-object p1, v0, Lvn0;->b:Ljava/lang/Object;
+
+    .line 82
+    .line 83
+    iget-object p0, v0, Lvn0;->a:Lxf;
+
+    .line 84
+    .line 85
+    invoke-static {p2}, Ltr3;->M(Ljava/lang/Object;)V
+
+    .line 86
+    .line 87
+    .line 88
+    goto :goto_1
+
+    .line 89
+    :cond_5
+    invoke-static {p2}, Ltr3;->M(Ljava/lang/Object;)V
+
+    .line 90
+    .line 91
+    .line 92
+    check-cast v4, Lbh2;
+
+    .line 93
+    .line 94
+    iget-boolean p2, v4, Lbh2;->cjea:Z
+
+    .line 95
+    .line 96
+    if-eqz p2, :cond_6
+
+    .line 97
+    .line 98
+    check-cast v3, Ltn0;
+
+    .line 99
+    .line 100
+    iput v10, v0, Lvn0;->e:I
+
+    .line 101
+    .line 102
+    invoke-interface {v3, p1, v0}, Ltn0;->rqym(Ljava/lang/Object;Lt40;)Ljava/lang/Object;
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-object p0
+
+    .line 106
+    if-ne p0, v5, :cond_8
+
+    .line 107
+    .line 108
+    goto :goto_2
+
+    .line 109
+    :cond_6
+    check-cast v2, Ljf2;
+
+    .line 110
+    .line 111
+    iput-object p0, v0, Lvn0;->a:Lxf;
+
+    .line 112
+    .line 113
+    iput-object p1, v0, Lvn0;->b:Ljava/lang/Object;
+
+    .line 114
+    .line 115
+    iput v9, v0, Lvn0;->e:I
+
+    .line 116
+    .line 117
+    invoke-virtual {v2, p1, v0}, Ljf2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object p2
+
+    .line 121
+    if-ne p2, v5, :cond_7
+
+    .line 122
+    .line 123
+    goto :goto_2
+
+    .line 124
+    :cond_7
+    :goto_1
+    check-cast p2, Ljava/lang/Boolean;
+
+    .line 125
+    .line 126
+    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 127
+    .line 128
+    .line 129
+    move-result p2
+
+    .line 130
+    if-nez p2, :cond_8
+
+    .line 131
+    .line 132
+    iget-object p2, p0, Lxf;->mpow:Ljava/lang/Object;
+
+    .line 133
+    .line 134
+    check-cast p2, Lbh2;
+
+    .line 135
+    .line 136
+    iput-boolean v10, p2, Lbh2;->cjea:Z
+
+    .line 137
+    .line 138
+    iget-object p0, p0, Lxf;->a:Ljava/lang/Object;
+
+    .line 139
+    .line 140
+    check-cast p0, Ltn0;
+
+    .line 141
+    .line 142
+    iput-object v7, v0, Lvn0;->a:Lxf;
+
+    .line 143
+    .line 144
+    iput-object v7, v0, Lvn0;->b:Ljava/lang/Object;
+
+    .line 145
+    .line 146
+    iput v8, v0, Lvn0;->e:I
+
+    .line 147
+    .line 148
+    invoke-interface {p0, p1, v0}, Ltn0;->rqym(Ljava/lang/Object;Lt40;)Ljava/lang/Object;
+
+    .line 149
+    .line 150
+    .line 151
+    move-result-object p0
+
+    .line 152
+    if-ne p0, v5, :cond_8
+
+    .line 153
+    .line 154
+    :goto_2
+    move-object v1, v5
+
+    .line 155
+    :cond_8
+    :goto_3
+    return-object v1
+
+    .line 156
+    :pswitch_1
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 157
+    .line 158
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 159
+    .line 160
+    .line 161
+    move-result p0
+
+    .line 162
+    check-cast v3, Lu83;
+
+    .line 163
+    .line 164
+    check-cast v4, Lj82;
+
+    .line 165
+    .line 166
+    if-eqz p0, :cond_9
+
+    .line 167
+    .line 168
+    check-cast v2, Lps1;
+
+    .line 169
+    .line 170
+    invoke-interface {v2}, Lnz2;->getValue()Ljava/lang/Object;
+
+    .line 171
+    .line 172
+    .line 173
+    move-result-object p0
+
+    .line 174
+    check-cast p0, Lqy0;
+
+    .line 175
+    .line 176
+    invoke-virtual {v3}, Lu83;->nvkl()Ljava/lang/Object;
+
+    .line 177
+    .line 178
+    .line 179
+    move-result-object p1
+
+    .line 180
+    iget-object p2, v3, Lu83;->tfhs:Lz12;
+
+    .line 181
+    .line 182
+    invoke-virtual {p2}, Lz12;->getValue()Ljava/lang/Object;
+
+    .line 183
+    .line 184
+    .line 185
+    move-result-object p2
+
+    .line 186
+    invoke-interface {p0, p1, p2}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 187
+    .line 188
+    .line 189
+    move-result-object p0
+
+    .line 190
+    check-cast p0, Ljava/lang/Boolean;
+
+    .line 191
+    .line 192
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 193
+    .line 194
+    .line 195
+    move-result p0
+
+    .line 196
+    goto :goto_4
+
+    .line 197
+    :cond_9
+    const/4 p0, 0x0
+
+    .line 198
+    :goto_4
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 199
+    .line 200
+    .line 201
+    move-result-object p0
+
+    .line 202
+    invoke-virtual {v4, p0}, Lj82;->setValue(Ljava/lang/Object;)V
+
+    .line 203
+    .line 204
+    .line 205
+    return-object v1
+
+    .line 206
+    nop
+
+    .line 207
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1

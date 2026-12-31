@@ -1,97 +1,143 @@
-.class public final synthetic Lrk1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lrk1;
+.super Lpx1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Ljava/lang/Runnable;
+
+# static fields
+.field public static final tfhs:Lqx1;
 
 
 # instance fields
-.field public final synthetic a:Landroid/graphics/drawable/Drawable;
+.field public nvkl:F
 
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lcom/google/android/material/button/MaterialButton;
+.field public rqym:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/material/button/MaterialButton;Landroid/graphics/drawable/Drawable;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p3, p0, Lrk1;->cjea:I
+    new-instance v0, Lrk1;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lrk1;->mpow:Lcom/google/android/material/button/MaterialButton;
+    invoke-direct {v0}, Lrk1;-><init>()V
 
     .line 4
     .line 5
-    iput-object p2, p0, Lrk1;->a:Landroid/graphics/drawable/Drawable;
+    .line 6
+    const/16 v1, 0x20
+
+    .line 7
+    .line 8
+    invoke-static {v1, v0}, Lqx1;->xwzp(ILpx1;)Lqx1;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    sput-object v0, Lrk1;->tfhs:Lqx1;
+
+    .line 13
+    .line 14
+    const/high16 v1, 0x3f000000    # 0.5f
+
+    .line 15
+    .line 16
+    iput v1, v0, Lqx1;->cjea:F
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lpx1;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput v0, p0, Lrk1;->rqym:F
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput v0, p0, Lrk1;->nvkl:F
 
     .line 8
     .line 9
-    .line 10
     return-void
+.end method
+
+.method public static nvkl(Lrk1;)V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lrk1;->tfhs:Lqx1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p0}, Lqx1;->nvkl(Lpx1;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static rqym(FF)Lrk1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lrk1;->tfhs:Lqx1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lqx1;->rqym()Lpx1;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lrk1;
+
+    .line 8
+    .line 9
+    iput p0, v0, Lrk1;->rqym:F
+
+    .line 10
+    .line 11
+    iput p1, v0, Lrk1;->nvkl:F
+
+    .line 12
+    .line 13
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final xwzp()Lpx1;
+    .locals 0
 
     .line 1
-    iget v0, p0, Lrk1;->cjea:I
+    new-instance p0, Lrk1;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lrk1;->a:Landroid/graphics/drawable/Drawable;
+    invoke-direct {p0}, Lrk1;-><init>()V
 
     .line 4
     .line 5
-    iget-object p0, p0, Lrk1;->mpow:Lcom/google/android/material/button/MaterialButton;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
-
-    .line 8
-    .line 9
-    .line 10
-    sget-object v0, Lcom/google/android/material/button/MaterialButton;->L:[I
-
-    .line 11
-    .line 12
-    invoke-virtual {p0, v1}, Lcom/google/android/material/button/MaterialButton;->setIcon(Landroid/graphics/drawable/Drawable;)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    :pswitch_0
-    sget-object v0, Lcom/google/android/material/button/MaterialButton;->L:[I
-
-    .line 17
-    .line 18
-    invoke-virtual {p0, v1}, Lcom/google/android/material/button/MaterialButton;->setIcon(Landroid/graphics/drawable/Drawable;)V
-
-    .line 19
-    .line 20
-    .line 21
-    return-void
-
-    .line 22
-    nop
-
-    .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

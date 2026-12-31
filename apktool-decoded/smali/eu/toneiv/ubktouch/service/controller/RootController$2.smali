@@ -1,16 +1,16 @@
 .class Leu/toneiv/ubktouch/service/controller/RootController$2;
 .super Leu/toneiv/ubktouch/IRootServiceCallback$Stub;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
 .field final synthetic this$0:Leu/toneiv/ubktouch/service/controller/xwzp;
 
-.field final synthetic val$permissionStatusLiveData:Lu22;
+.field final synthetic val$permissionStatusLiveData:Lr32;
 
 
 # direct methods
-.method public constructor <init>(Leu/toneiv/ubktouch/service/controller/xwzp;Lu22;)V
+.method public constructor <init>(Leu/toneiv/ubktouch/service/controller/xwzp;Lr32;)V
     .locals 0
 
     .line 1
@@ -18,7 +18,7 @@
 
     .line 2
     .line 3
-    iput-object p2, p0, Leu/toneiv/ubktouch/service/controller/RootController$2;->val$permissionStatusLiveData:Lu22;
+    iput-object p2, p0, Leu/toneiv/ubktouch/service/controller/RootController$2;->val$permissionStatusLiveData:Lr32;
 
     .line 4
     .line 5
@@ -54,7 +54,7 @@
     .line 9
     .line 10
     .line 11
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/RootController$2;->val$permissionStatusLiveData:Lu22;
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/controller/RootController$2;->val$permissionStatusLiveData:Lr32;
 
     .line 12
     .line 13
@@ -62,19 +62,19 @@
 
     .line 14
     .line 15
-    new-instance p2, Ls22;
+    new-instance p2, Lp32;
 
     .line 16
     .line 17
     const/4 v0, 0x1
 
     .line 18
-    invoke-direct {p2, p1, v0}, Ls22;-><init>(ZI)V
+    invoke-direct {p2, p1, v0}, Lp32;-><init>(ZI)V
 
     .line 19
     .line 20
     .line 21
-    invoke-virtual {p0, p2}, Lu22;->rqym(Ljava/util/function/UnaryOperator;)V
+    invoke-virtual {p0, p2}, Lr32;->rqym(Ljava/util/function/UnaryOperator;)V
 
     .line 22
     .line 23

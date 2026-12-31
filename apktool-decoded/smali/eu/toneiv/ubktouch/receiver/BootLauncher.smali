@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/receiver/BootLauncher;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -210,7 +210,7 @@
 
     .line 93
     .line 94
-    invoke-static {p0, p2}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 95
     .line 96
@@ -355,7 +355,7 @@
     move-result-object p2
 
     .line 164
-    invoke-static {v2, p0, p2, v0}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v2, p0, p2, v0}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 165
     .line 166
@@ -364,7 +364,7 @@
 
     .line 168
     .line 169
-    invoke-static {p0}, Lr62;->r(Leu/toneiv/preference/AppSettings;)Z
+    invoke-static {p0}, Lo72;->r(Leu/toneiv/preference/AppSettings;)Z
 
     .line 170
     .line 171
@@ -384,7 +384,7 @@
 
     .line 178
     .line 179
-    invoke-static {v2, p2, p0, v0}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v2, p2, p0, v0}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 180
     .line 181
@@ -392,7 +392,7 @@
     const/4 p0, 0x1
 
     .line 183
-    invoke-static {p1, p0, v0, v0}, Lgl3;->i(Landroid/content/Context;ZZZ)V
+    invoke-static {p1, p0, v0, v0}, Llm3;->j(Landroid/content/Context;ZZZ)V
 
     .line 184
     .line 185
@@ -405,12 +405,12 @@
 
     .line 188
     .line 189
-    invoke-static {v2, p2, p0, v0}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v2, p2, p0, v0}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 190
     .line 191
     .line 192
-    invoke-static {p1, v0}, Lgl3;->j(Landroid/content/Context;Z)V
+    invoke-static {p1, v0}, Llm3;->k(Landroid/content/Context;Z)V
 
     .line 193
     .line 194
@@ -420,7 +420,7 @@
 
     .line 196
     .line 197
-    invoke-static {p0}, Lr62;->r(Leu/toneiv/preference/AppSettings;)Z
+    invoke-static {p0}, Lo72;->r(Leu/toneiv/preference/AppSettings;)Z
 
     .line 198
     .line 199

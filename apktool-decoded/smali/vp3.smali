@@ -1,1378 +1,685 @@
 .class public abstract Lvp3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lip3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/Set;
 
 
 # static fields
-.field public static final a:Lar;
+.field public static final synthetic a:I
 
-.field public static final b:Lar;
 
-.field public static final bgdu:Lar;
-
-.field public static final c:Lar;
-
-.field public static final cjea:Lar;
-
-.field public static final d:Lar;
-
-.field public static final e:Lar;
-
-.field public static final f:Lar;
-
-.field public static final g:Lar;
-
-.field public static final h:Lar;
-
-.field public static final i:Lar;
-
-.field public static final j:Lar;
-
-.field public static final k:Lar;
-
-.field public static final l:Lar;
-
-.field public static final mpow:Lar;
-
-.field public static final nvkl:Lar;
-
-.field public static final rqym:Lar;
-
-.field public static final tfhs:Lar;
-
-.field public static final xwzp:Lar;
+# instance fields
+.field public transient mpow:Ltp3;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public static a(I)I
+    .locals 5
 
     .line 1
-    invoke-static {}, Lar;->xwzp()Lzq;
+    const/4 v0, 0x2
 
     .line 2
+    invoke-static {p0, v0}, Ljava/lang/Math;->max(II)I
+
     .line 3
     .line 4
-    move-result-object v0
-
     .line 5
-    const/4 v1, 0x3
+    move-result p0
 
     .line 6
-    iput v1, v0, Lzq;->xwzp:I
+    const v0, 0x2ccccccc
 
     .line 7
     .line 8
-    const-string v2, "Google Play In-app Billing API version is less than 3"
-
     .line 9
+    if-ge p0, v0, :cond_1
+
     .line 10
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
     .line 11
-    .line 12
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    add-int/lit8 v0, p0, -0x1
 
+    .line 12
     .line 13
+    invoke-static {v0}, Ljava/lang/Integer;->highestOneBit(I)I
+
     .line 14
     .line 15
-    invoke-static {}, Lar;->xwzp()Lzq;
-
     .line 16
+    move-result v0
+
     .line 17
+    :goto_0
+    add-int/2addr v0, v0
+
     .line 18
-    move-result-object v0
+    int-to-double v1, v0
 
     .line 19
-    iput v1, v0, Lzq;->xwzp:I
+    const-wide v3, 0x3fe6666666666666L    # 0.7
 
     .line 20
     .line 21
-    const-string v2, "Google Play In-app Billing API version is less than 9"
+    .line 22
+    .line 23
+    .line 24
+    mul-double/2addr v1, v3
+
+    .line 25
+    int-to-double v3, p0
+
+    .line 26
+    cmpg-double v1, v1, v3
+
+    .line 27
+    .line 28
+    if-gez v1, :cond_0
+
+    .line 29
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_0
+    return v0
+
+    .line 32
+    :cond_1
+    const/high16 v0, 0x40000000    # 2.0f
+
+    .line 33
+    .line 34
+    if-ge p0, v0, :cond_2
+
+    .line 35
+    .line 36
+    return v0
+
+    .line 37
+    :cond_2
+    const-string p0, "collection too large"
+
+    .line 38
+    .line 39
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 40
+    .line 41
+    .line 42
+    const/4 p0, 0x0
+
+    .line 43
+    return p0
+.end method
+
+.method public static varargs c(I[Ljava/lang/Object;)Lvp3;
+    .locals 13
+
+    .line 1
+    if-eqz p0, :cond_8
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    const/4 v1, 0x1
+
+    .line 5
+    if-eq p0, v1, :cond_7
+
+    .line 6
+    .line 7
+    invoke-static {p0}, Lvp3;->a(I)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    new-array v5, v2, [Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    add-int/lit8 v7, v2, -0x1
+
+    .line 14
+    .line 15
+    move v3, v0
+
+    .line 16
+    move v6, v3
+
+    .line 17
+    move v8, v6
+
+    .line 18
+    :goto_0
+    const/4 v4, 0x0
+
+    .line 19
+    if-ge v3, p0, :cond_3
+
+    .line 20
+    .line 21
+    aget-object v9, p1, v3
 
     .line 22
     .line 23
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
+    if-eqz v9, :cond_2
 
     .line 24
     .line 25
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    invoke-virtual {v9}, Ljava/lang/Object;->hashCode()I
 
     .line 26
     .line 27
     .line 28
-    move-result-object v0
+    move-result v4
 
     .line 29
-    sput-object v0, Lvp3;->xwzp:Lar;
+    invoke-static {v4}, Leo2;->v(I)I
 
     .line 30
     .line 31
-    invoke-static {}, Lar;->xwzp()Lzq;
-
     .line 32
-    .line 33
-    .line 34
-    move-result-object v0
+    move-result v10
 
+    .line 33
+    :goto_1
+    and-int v11, v10, v7
+
+    .line 34
     .line 35
-    iput v1, v0, Lzq;->xwzp:I
+    aget-object v12, v5, v11
 
     .line 36
     .line 37
-    const-string v1, "Billing service unavailable on device."
+    if-nez v12, :cond_0
 
     .line 38
     .line 39
-    iput-object v1, v0, Lzq;->nvkl:Ljava/lang/Object;
+    add-int/lit8 v10, v8, 0x1
 
     .line 40
     .line 41
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    aput-object v9, p1, v8
 
     .line 42
     .line 43
-    .line 44
-    move-result-object v0
+    aput-object v9, v5, v11
 
+    .line 44
     .line 45
-    sput-object v0, Lvp3;->rqym:Lar;
+    add-int/2addr v6, v4
 
     .line 46
+    move v8, v10
+
     .line 47
-    invoke-static {}, Lar;->xwzp()Lzq;
+    goto :goto_2
 
     .line 48
+    :cond_0
+    invoke-virtual {v12, v9}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
     .line 49
     .line 50
-    move-result-object v0
-
     .line 51
-    const/4 v2, 0x2
+    move-result v11
 
     .line 52
-    iput v2, v0, Lzq;->xwzp:I
+    if-nez v11, :cond_1
 
     .line 53
     .line 54
-    iput-object v1, v0, Lzq;->nvkl:Ljava/lang/Object;
+    add-int/lit8 v10, v10, 0x1
 
     .line 55
     .line 56
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    goto :goto_1
 
     .line 57
+    :cond_1
+    :goto_2
+    add-int/lit8 v3, v3, 0x1
+
     .line 58
     .line 59
-    move-result-object v0
+    goto :goto_0
 
     .line 60
-    sput-object v0, Lvp3;->nvkl:Lar;
+    :cond_2
+    const-string p0, "at index "
 
     .line 61
     .line 62
-    invoke-static {}, Lar;->xwzp()Lzq;
+    invoke-static {v3, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 63
     .line 64
     .line 65
-    move-result-object v0
+    move-result-object p0
 
     .line 66
-    const/4 v1, 0x5
+    invoke-static {p0}, Ld52;->b(Ljava/lang/String;)V
 
     .line 67
-    iput v1, v0, Lzq;->xwzp:I
-
     .line 68
     .line 69
-    const-string v3, "Client is already in the process of connecting to billing service."
+    return-object v4
 
     .line 70
-    .line 71
-    iput-object v3, v0, Lzq;->nvkl:Ljava/lang/Object;
+    :cond_3
+    invoke-static {p1, v8, p0, v4}, Ljava/util/Arrays;->fill([Ljava/lang/Object;IILjava/lang/Object;)V
 
+    .line 71
     .line 72
     .line 73
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    if-ne v8, v1, :cond_4
 
     .line 74
     .line 75
-    .line 76
-    move-result-object v0
+    aget-object p0, p1, v0
 
+    .line 76
     .line 77
-    sput-object v0, Lvp3;->tfhs:Lar;
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 78
     .line 79
-    invoke-static {}, Lar;->xwzp()Lzq;
-
     .line 80
+    new-instance p1, Lfq3;
+
     .line 81
     .line 82
-    move-result-object v0
+    invoke-direct {p1, p0}, Lfq3;-><init>(Ljava/lang/Object;)V
 
     .line 83
-    iput v1, v0, Lzq;->xwzp:I
-
     .line 84
     .line 85
-    const-string v3, "The list of SKUs can\'t be empty."
+    return-object p1
 
     .line 86
+    :cond_4
+    div-int/lit8 v2, v2, 0x2
+
     .line 87
-    iput-object v3, v0, Lzq;->nvkl:Ljava/lang/Object;
-
     .line 88
-    .line 89
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    invoke-static {v8}, Lvp3;->a(I)I
 
+    .line 89
     .line 90
     .line 91
+    move-result p0
+
     .line 92
-    invoke-static {}, Lar;->xwzp()Lzq;
+    if-ge p0, v2, :cond_5
 
     .line 93
     .line 94
+    invoke-static {v8, p1}, Lvp3;->c(I[Ljava/lang/Object;)Lvp3;
+
     .line 95
-    move-result-object v0
-
     .line 96
-    iput v1, v0, Lzq;->xwzp:I
-
     .line 97
+    move-result-object p0
+
     .line 98
-    const-string v3, "SKU type can\'t be empty."
+    return-object p0
 
     .line 99
+    :cond_5
+    array-length p0, p1
+
     .line 100
-    iput-object v3, v0, Lzq;->nvkl:Ljava/lang/Object;
+    shr-int/lit8 v0, p0, 0x1
 
     .line 101
     .line 102
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    shr-int/lit8 p0, p0, 0x2
 
     .line 103
     .line 104
+    add-int/2addr v0, p0
+
     .line 105
-    invoke-static {}, Lar;->xwzp()Lzq;
+    if-ge v8, v0, :cond_6
 
     .line 106
     .line 107
+    invoke-static {p1, v8}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
     .line 108
-    move-result-object v0
-
     .line 109
-    iput v1, v0, Lzq;->xwzp:I
-
     .line 110
+    move-result-object p1
+
     .line 111
-    const-string v3, "Product type can\'t be empty."
+    :cond_6
+    move-object v4, p1
 
     .line 112
+    new-instance v3, Leq3;
+
     .line 113
-    iput-object v3, v0, Lzq;->nvkl:Ljava/lang/Object;
-
     .line 114
-    .line 115
-    invoke-virtual {v0}, Lzq;->d()Lar;
+    invoke-direct/range {v3 .. v8}, Leq3;-><init>([Ljava/lang/Object;[Ljava/lang/Object;III)V
 
+    .line 115
     .line 116
     .line 117
+    return-object v3
+
     .line 118
-    move-result-object v0
+    :cond_7
+    aget-object p0, p1, v0
 
     .line 119
-    sput-object v0, Lvp3;->bgdu:Lar;
-
     .line 120
-    .line 121
-    invoke-static {}, Lar;->xwzp()Lzq;
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 121
     .line 122
     .line 123
-    .line 124
-    move-result-object v0
+    new-instance p1, Lfq3;
 
+    .line 124
     .line 125
-    const/4 v3, -0x2
+    invoke-direct {p1, p0}, Lfq3;-><init>(Ljava/lang/Object;)V
 
     .line 126
-    iput v3, v0, Lzq;->xwzp:I
-
     .line 127
     .line 128
-    const-string v4, "Client does not support extra params."
+    return-object p1
 
     .line 129
+    :cond_8
+    sget-object p0, Leq3;->h:Leq3;
+
     .line 130
-    iput-object v4, v0, Lzq;->nvkl:Ljava/lang/Object;
-
     .line 131
-    .line 132
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 133
-    .line 134
-    .line 135
-    move-result-object v0
-
-    .line 136
-    sput-object v0, Lvp3;->cjea:Lar;
-
-    .line 137
-    .line 138
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 139
-    .line 140
-    .line 141
-    move-result-object v0
-
-    .line 142
-    iput v1, v0, Lzq;->xwzp:I
-
-    .line 143
-    .line 144
-    const-string v4, "Invalid purchase token."
-
-    .line 145
-    .line 146
-    iput-object v4, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 147
-    .line 148
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 149
-    .line 150
-    .line 151
-    move-result-object v0
-
-    .line 152
-    sput-object v0, Lvp3;->mpow:Lar;
-
-    .line 153
-    .line 154
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 155
-    .line 156
-    .line 157
-    move-result-object v0
-
-    .line 158
-    const/4 v4, 0x6
-
-    .line 159
-    iput v4, v0, Lzq;->xwzp:I
-
-    .line 160
-    .line 161
-    const-string v5, "An internal error occurred."
-
-    .line 162
-    .line 163
-    iput-object v5, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 164
-    .line 165
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 166
-    .line 167
-    .line 168
-    move-result-object v0
-
-    .line 169
-    sput-object v0, Lvp3;->a:Lar;
-
-    .line 170
-    .line 171
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 172
-    .line 173
-    .line 174
-    move-result-object v0
-
-    .line 175
-    iput v1, v0, Lzq;->xwzp:I
-
-    .line 176
-    .line 177
-    const-string v5, "SKU can\'t be null."
-
-    .line 178
-    .line 179
-    iput-object v5, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 180
-    .line 181
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 182
-    .line 183
-    .line 184
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 185
-    .line 186
-    .line 187
-    move-result-object v0
-
-    .line 188
-    const/4 v5, 0x0
-
-    .line 189
-    iput v5, v0, Lzq;->xwzp:I
-
-    .line 190
-    .line 191
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 192
-    .line 193
-    .line 194
-    move-result-object v0
-
-    .line 195
-    sput-object v0, Lvp3;->b:Lar;
-
-    .line 196
-    .line 197
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 198
-    .line 199
-    .line 200
-    move-result-object v0
-
-    .line 201
-    const/4 v5, -0x1
-
-    .line 202
-    iput v5, v0, Lzq;->xwzp:I
-
-    .line 203
-    .line 204
-    const-string v5, "Service connection is disconnected."
-
-    .line 205
-    .line 206
-    iput-object v5, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 207
-    .line 208
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 209
-    .line 210
-    .line 211
-    move-result-object v0
-
-    .line 212
-    sput-object v0, Lvp3;->c:Lar;
-
-    .line 213
-    .line 214
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 215
-    .line 216
-    .line 217
-    move-result-object v0
-
-    .line 218
-    iput v2, v0, Lzq;->xwzp:I
-
-    .line 219
-    .line 220
-    const-string v2, "Timeout communicating with service."
-
-    .line 221
-    .line 222
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 223
-    .line 224
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 225
-    .line 226
-    .line 227
-    move-result-object v0
-
-    .line 228
-    sput-object v0, Lvp3;->d:Lar;
-
-    .line 229
-    .line 230
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 231
-    .line 232
-    .line 233
-    move-result-object v0
-
-    .line 234
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 235
-    .line 236
-    const-string v2, "Client does not support subscriptions."
-
-    .line 237
-    .line 238
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 239
-    .line 240
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 241
-    .line 242
-    .line 243
-    move-result-object v0
-
-    .line 244
-    sput-object v0, Lvp3;->e:Lar;
-
-    .line 245
-    .line 246
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 247
-    .line 248
-    .line 249
-    move-result-object v0
-
-    .line 250
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 251
-    .line 252
-    const-string v2, "Client does not support subscriptions update."
-
-    .line 253
-    .line 254
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 255
-    .line 256
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 257
-    .line 258
-    .line 259
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 260
-    .line 261
-    .line 262
-    move-result-object v0
-
-    .line 263
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 264
-    .line 265
-    const-string v2, "Client does not support get purchase history."
-
-    .line 266
-    .line 267
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 268
-    .line 269
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 270
-    .line 271
-    .line 272
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 273
-    .line 274
-    .line 275
-    move-result-object v0
-
-    .line 276
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 277
-    .line 278
-    const-string v2, "Client does not support price change confirmation."
-
-    .line 279
-    .line 280
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 281
-    .line 282
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 283
-    .line 284
-    .line 285
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 286
-    .line 287
-    .line 288
-    move-result-object v0
-
-    .line 289
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 290
-    .line 291
-    const-string v2, "Play Store version installed does not support cross selling products."
-
-    .line 292
-    .line 293
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 294
-    .line 295
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 296
-    .line 297
-    .line 298
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 299
-    .line 300
-    .line 301
-    move-result-object v0
-
-    .line 302
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 303
-    .line 304
-    const-string v2, "Client does not support multi-item purchases."
-
-    .line 305
-    .line 306
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 307
-    .line 308
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 309
-    .line 310
-    .line 311
-    move-result-object v0
-
-    .line 312
-    sput-object v0, Lvp3;->f:Lar;
-
-    .line 313
-    .line 314
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 315
-    .line 316
-    .line 317
-    move-result-object v0
-
-    .line 318
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 319
-    .line 320
-    const-string v2, "Client does not support offer_id_token."
-
-    .line 321
-    .line 322
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 323
-    .line 324
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 325
-    .line 326
-    .line 327
-    move-result-object v0
-
-    .line 328
-    sput-object v0, Lvp3;->g:Lar;
-
-    .line 329
-    .line 330
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 331
-    .line 332
-    .line 333
-    move-result-object v0
-
-    .line 334
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 335
-    .line 336
-    const-string v2, "Play Store version installed does not support gift code purchase."
-
-    .line 337
-    .line 338
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 339
-    .line 340
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 341
-    .line 342
-    .line 343
-    move-result-object v0
-
-    .line 344
-    sput-object v0, Lvp3;->h:Lar;
-
-    .line 345
-    .line 346
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 347
-    .line 348
-    .line 349
-    move-result-object v0
-
-    .line 350
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 351
-    .line 352
-    const-string v2, "Client does not support ProductDetails."
-
-    .line 353
-    .line 354
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 355
-    .line 356
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 357
-    .line 358
-    .line 359
-    move-result-object v0
-
-    .line 360
-    sput-object v0, Lvp3;->i:Lar;
-
-    .line 361
-    .line 362
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 363
-    .line 364
-    .line 365
-    move-result-object v0
-
-    .line 366
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 367
-    .line 368
-    const-string v2, "Client does not support launching subscription management action flow."
-
-    .line 369
-    .line 370
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 371
-    .line 372
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 373
-    .line 374
-    .line 375
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 376
-    .line 377
-    .line 378
-    move-result-object v0
-
-    .line 379
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 380
-    .line 381
-    const-string v2, "Client does not support in-app messages."
-
-    .line 382
-    .line 383
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 384
-    .line 385
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 386
-    .line 387
-    .line 388
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 389
-    .line 390
-    .line 391
-    move-result-object v0
-
-    .line 392
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 393
-    .line 394
-    const-string v2, "Client does not support user choice billing."
-
-    .line 395
-    .line 396
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 397
-    .line 398
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 399
-    .line 400
-    .line 401
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 402
-    .line 403
-    .line 404
-    move-result-object v0
-
-    .line 405
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 406
-    .line 407
-    const-string v2, "Play Store version installed does not support external offer."
-
-    .line 408
-    .line 409
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 410
-    .line 411
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 412
-    .line 413
-    .line 414
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 415
-    .line 416
-    .line 417
-    move-result-object v0
-
-    .line 418
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 419
-    .line 420
-    const-string v2, "Play Store version installed does not support multi-item purchases with season pass in one cart."
-
-    .line 421
-    .line 422
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 423
-    .line 424
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 425
-    .line 426
-    .line 427
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 428
-    .line 429
-    .line 430
-    move-result-object v0
-
-    .line 431
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 432
-    .line 433
-    const-string v2, "Play Store version installed does not support querying AutoPay plan purchase."
-
-    .line 434
-    .line 435
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 436
-    .line 437
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 438
-    .line 439
-    .line 440
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 441
-    .line 442
-    .line 443
-    move-result-object v0
-
-    .line 444
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 445
-    .line 446
-    const-string v2, "Play Store version installed does not support including suspended subscriptions."
-
-    .line 447
-    .line 448
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 449
-    .line 450
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 451
-    .line 452
-    .line 453
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 454
-    .line 455
-    .line 456
-    move-result-object v0
-
-    .line 457
-    iput v1, v0, Lzq;->xwzp:I
-
-    .line 458
-    .line 459
-    const-string v2, "Unknown feature"
-
-    .line 460
-    .line 461
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 462
-    .line 463
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 464
-    .line 465
-    .line 466
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 467
-    .line 468
-    .line 469
-    move-result-object v0
-
-    .line 470
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 471
-    .line 472
-    const-string v2, "Play Store version installed does not support get billing config."
-
-    .line 473
-    .line 474
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 475
-    .line 476
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 477
-    .line 478
-    .line 479
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 480
-    .line 481
-    .line 482
-    move-result-object v0
-
-    .line 483
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 484
-    .line 485
-    const-string v2, "Query product details with serialized docid is not supported."
-
-    .line 486
-    .line 487
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 488
-    .line 489
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 490
-    .line 491
-    .line 492
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 493
-    .line 494
-    .line 495
-    move-result-object v0
-
-    .line 496
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 497
-    .line 498
-    const-string v2, "Play Store version installed does not support launching external offer flow."
-
-    .line 499
-    .line 500
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 501
-    .line 502
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 503
-    .line 504
-    .line 505
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 506
-    .line 507
-    .line 508
-    move-result-object v0
-
-    .line 509
-    const/4 v2, 0x4
-
-    .line 510
-    iput v2, v0, Lzq;->xwzp:I
-
-    .line 511
-    .line 512
-    const-string v2, "Item is unavailable for purchase."
-
-    .line 513
-    .line 514
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 515
-    .line 516
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 517
-    .line 518
-    .line 519
-    move-result-object v0
-
-    .line 520
-    sput-object v0, Lvp3;->j:Lar;
-
-    .line 521
-    .line 522
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 523
-    .line 524
-    .line 525
-    move-result-object v0
-
-    .line 526
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 527
-    .line 528
-    const-string v2, "Query product details with developer specified account is not supported."
-
-    .line 529
-    .line 530
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 531
-    .line 532
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 533
-    .line 534
-    .line 535
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 536
-    .line 537
-    .line 538
-    move-result-object v0
-
-    .line 539
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 540
-    .line 541
-    const-string v2, "Play Store version installed does not support alternative billing only."
-
-    .line 542
-    .line 543
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 544
-    .line 545
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 546
-    .line 547
-    .line 548
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 549
-    .line 550
-    .line 551
-    move-result-object v0
-
-    .line 552
-    iput v1, v0, Lzq;->xwzp:I
-
-    .line 553
-    .line 554
-    const-string v2, "To use this API you must specify a PurchasesUpdateListener when initializing a BillingClient."
-
-    .line 555
-    .line 556
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 557
-    .line 558
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 559
-    .line 560
-    .line 561
-    move-result-object v0
-
-    .line 562
-    sput-object v0, Lvp3;->k:Lar;
-
-    .line 563
-    .line 564
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 565
-    .line 566
-    .line 567
-    move-result-object v0
-
-    .line 568
-    iput v4, v0, Lzq;->xwzp:I
-
-    .line 569
-    .line 570
-    const-string v2, "An error occurred while retrieving billing override."
-
-    .line 571
-    .line 572
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 573
-    .line 574
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 575
-    .line 576
-    .line 577
-    move-result-object v0
-
-    .line 578
-    sput-object v0, Lvp3;->l:Lar;
-
-    .line 579
-    .line 580
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 581
-    .line 582
-    .line 583
-    move-result-object v0
-
-    .line 584
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 585
-    .line 586
-    const-string v2, "Play Store version installed does not support the provided billing program."
-
-    .line 587
-    .line 588
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 589
-    .line 590
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 591
-    .line 592
-    .line 593
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 594
-    .line 595
-    .line 596
-    move-result-object v0
-
-    .line 597
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 598
-    .line 599
-    const-string v2, "Play Store version installed does not support launching external links."
-
-    .line 600
-    .line 601
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 602
-    .line 603
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 604
-    .line 605
-    .line 606
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 607
-    .line 608
-    .line 609
-    move-result-object v0
-
-    .line 610
-    iput v1, v0, Lzq;->xwzp:I
-
-    .line 611
-    .line 612
-    const-string v2, "A DeveloperProvidedBillingListener must be provided when initializing the BillingClient in order to use multiple payment options for this billing program."
-
-    .line 613
-    .line 614
-    iput-object v2, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 615
-    .line 616
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 617
-    .line 618
-    .line 619
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 620
-    .line 621
-    .line 622
-    move-result-object v0
-
-    .line 623
-    iput v1, v0, Lzq;->xwzp:I
-
-    .line 624
-    .line 625
-    const-string v1, "A listener must be provided calling this method."
-
-    .line 626
-    .line 627
-    iput-object v1, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 628
-    .line 629
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 630
-    .line 631
-    .line 632
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 633
-    .line 634
-    .line 635
-    move-result-object v0
-
-    .line 636
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 637
-    .line 638
-    const-string v1, "Play Store version installed does not support show billing program information dialog."
-
-    .line 639
-    .line 640
-    iput-object v1, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 641
-    .line 642
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 643
-    .line 644
-    .line 645
-    invoke-static {}, Lar;->xwzp()Lzq;
-
-    .line 646
-    .line 647
-    .line 648
-    move-result-object v0
-
-    .line 649
-    iput v3, v0, Lzq;->xwzp:I
-
-    .line 650
-    .line 651
-    const-string v1, "Play Store version installed does not support get billing choice info."
-
-    .line 652
-    .line 653
-    iput-object v1, v0, Lzq;->nvkl:Ljava/lang/Object;
-
-    .line 654
-    .line 655
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
-    .line 656
-    .line 657
-    .line 658
-    return-void
+    return-object p0
 .end method
 
-.method public static xwzp(ILjava/lang/String;)Lar;
+
+# virtual methods
+.method public b()Ltp3;
     .locals 1
 
     .line 1
-    invoke-static {}, Lar;->xwzp()Lzq;
+    sget-object v0, Lip3;->cjea:[Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Lip3;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    sget-object v0, Ltp3;->mpow:Ljp3;
+
+    .line 8
+    .line 9
+    array-length v0, p0
+
+    .line 10
+    invoke-static {v0, p0}, Ltp3;->b(I[Ljava/lang/Object;)Lxp3;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method public bgdu()Ltp3;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lvp3;->mpow:Ltp3;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lvp3;->b()Ltp3;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iput-object v0, p0, Lvp3;->mpow:Ltp3;
+
+    .line 10
+    .line 11
+    :cond_0
+    return-object v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p1, p0, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lvp3;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-eqz v1, :cond_2
+
+    .line 9
+    .line 10
+    instance-of v1, p0, Leq3;
+
+    .line 11
+    .line 12
+    if-eqz v1, :cond_2
+
+    .line 13
+    .line 14
+    move-object v1, p1
+
+    .line 15
+    check-cast v1, Lvp3;
+
+    .line 16
+    .line 17
+    instance-of v1, v1, Leq3;
+
+    .line 18
+    .line 19
+    if-eqz v1, :cond_2
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Lvp3;->hashCode()I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v1
+
+    .line 25
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v3
+
+    .line 29
+    if-ne v1, v3, :cond_1
+
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    :cond_1
+    return v2
+
+    .line 33
+    :cond_2
+    :goto_0
+    if-ne p1, p0, :cond_3
+
+    .line 34
+    .line 35
+    return v0
+
+    .line 36
+    :cond_3
+    instance-of v1, p1, Ljava/util/Set;
+
+    .line 37
+    .line 38
+    if-eqz v1, :cond_5
+
+    .line 39
+    .line 40
+    check-cast p1, Ljava/util/Set;
+
+    .line 41
+    .line 42
+    :try_start_0
+    invoke-interface {p0}, Ljava/util/Set;->size()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v1
+
+    .line 46
+    invoke-interface {p1}, Ljava/util/Set;->size()I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v3
+
+    .line 50
+    if-ne v1, v3, :cond_5
+
+    .line 51
+    .line 52
+    invoke-interface {p0, p1}, Ljava/util/Set;->containsAll(Ljava/util/Collection;)Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 56
+    if-nez p0, :cond_4
+
+    .line 57
+    .line 58
+    return v2
+
+    .line 59
+    :cond_4
+    return v0
+
+    .line 60
+    :catch_0
+    :cond_5
+    return v2
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    .line 1
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    move-result-object p0
 
     .line 5
-    iput p0, v0, Lzq;->xwzp:I
+    const/4 v0, 0x0
 
     .line 6
+    move v1, v0
+
     .line 7
-    iput-object p1, v0, Lzq;->nvkl:Ljava/lang/Object;
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Lzq;->d()Lar;
-
     .line 10
-    .line 11
-    .line 12
-    move-result-object p0
+    move-result v2
 
+    .line 11
+    if-eqz v2, :cond_1
+
+    .line 12
     .line 13
-    return-object p0
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v2
+
+    .line 17
+    if-eqz v2, :cond_0
+
+    .line 18
+    .line 19
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v2
+
+    .line 23
+    goto :goto_1
+
+    .line 24
+    :cond_0
+    move v2, v0
+
+    .line 25
+    :goto_1
+    add-int/2addr v1, v2
+
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_1
+    return v1
 .end method

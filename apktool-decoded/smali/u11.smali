@@ -1,128 +1,133 @@
-.class public final synthetic Lu11;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lux0;
+.class public Lu11;
+.super Lar2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:F
-
-.field public final synthetic b:Lm11;
-
-.field public final synthetic c:Lex0;
-
-.field public final synthetic cjea:Ln11;
-
-.field public final synthetic d:I
-
-.field public final synthetic mpow:Z
+.field public xwzp:Lma3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln11;ZFLm11;Lex0;I)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lar2;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lu11;->cjea:Ln11;
+    const/4 v0, 0x0
 
     .line 5
+    iput-object v0, p0, Lu11;->xwzp:Lma3;
+
     .line 6
-    iput-boolean p2, p0, Lu11;->mpow:Z
-
     .line 7
-    .line 8
-    iput p3, p0, Lu11;->a:F
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lu11;->b:Lm11;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lu11;->c:Lex0;
-
-    .line 13
-    .line 14
-    iput p6, p0, Lu11;->d:I
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+.method public final nvkl(Lxa1;Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    move-object v5, p1
+    iget-object p0, p0, Lu11;->xwzp:Lma3;
 
     .line 2
-    check-cast v5, Lmy0;
-
     .line 3
+    if-eqz p0, :cond_0
+
     .line 4
-    check-cast p2, Ljava/lang/Integer;
-
     .line 5
-    .line 6
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0, p1, p2}, Lma3;->nvkl(Lxa1;Ljava/lang/Object;)V
 
+    .line 6
     .line 7
     .line 8
+    return-void
+
     .line 9
-    iget p1, p0, Lu11;->d:I
+    :cond_0
+    const-string p0, "Adapter for type with cyclic dependency has been used before dependency has been resolved"
 
     .line 10
     .line 11
-    or-int/lit8 p1, p1, 0x1
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 12
     .line 13
-    invoke-static {p1}, Lu61;->B(I)I
+    .line 14
+    return-void
+.end method
 
+.method public final rqym(Lva1;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lu11;->xwzp:Lma3;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Lma3;->rqym(Lva1;)Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    const-string p0, "Adapter for type with cyclic dependency has been used before dependency has been resolved"
+
+    .line 11
+    .line 12
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
+
+    .line 13
     .line 14
     .line 15
+    const/4 p0, 0x0
+
     .line 16
-    move-result v6
+    return-object p0
+.end method
 
-    .line 17
-    iget-object v0, p0, Lu11;->cjea:Ln11;
+.method public final tfhs()Lma3;
+    .locals 0
 
-    .line 18
-    .line 19
-    iget-boolean v1, p0, Lu11;->mpow:Z
+    .line 1
+    iget-object p0, p0, Lu11;->xwzp:Lma3;
 
-    .line 20
-    .line 21
-    iget v2, p0, Lu11;->a:F
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
 
-    .line 22
-    .line 23
-    iget-object v3, p0, Lu11;->b:Lm11;
+    .line 4
+    .line 5
+    return-object p0
 
-    .line 24
-    .line 25
-    iget-object v4, p0, Lu11;->c:Lex0;
+    .line 6
+    :cond_0
+    const-string p0, "Adapter for type with cyclic dependency has been used before dependency has been resolved"
 
-    .line 26
-    .line 27
-    invoke-static/range {v0 .. v6}, Lgl3;->tfhs(Ln11;ZFLm11;Lex0;Lmy0;I)V
+    .line 7
+    .line 8
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
-    .line 28
-    .line 29
-    .line 30
-    sget-object p0, Ltb3;->xwzp:Ltb3;
+    .line 9
+    .line 10
+    .line 11
+    const/4 p0, 0x0
 
-    .line 31
-    .line 32
+    .line 12
     return-object p0
 .end method

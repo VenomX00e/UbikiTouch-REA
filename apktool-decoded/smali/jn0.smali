@@ -1,31 +1,56 @@
-.class public final Ljn0;
+.class public abstract Ljn0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final rqym:Z
-
-.field public final xwzp:Z
+# static fields
+.field public static final xwzp:F
 
 
 # direct methods
-.method public constructor <init>(ZZ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-wide v0, 0x3fe8f5c28f5c28f6L    # 0.78
 
     .line 2
     .line 3
     .line 4
-    iput-boolean p1, p0, Ljn0;->xwzp:Z
-
     .line 5
     .line 6
-    iput-boolean p2, p0, Ljn0;->rqym:Z
+    invoke-static {v0, v1}, Ljava/lang/Math;->log(D)D
 
     .line 7
     .line 8
+    .line 9
+    move-result-wide v0
+
+    .line 10
+    const-wide v2, 0x3feccccccccccccdL    # 0.9
+
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    invoke-static {v2, v3}, Ljava/lang/Math;->log(D)D
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-wide v2
+
+    .line 19
+    div-double/2addr v0, v2
+
+    .line 20
+    double-to-float v0, v0
+
+    .line 21
+    sput v0, Ljn0;->xwzp:F
+
+    .line 22
+    .line 23
     return-void
 .end method

@@ -1,6 +1,6 @@
 .class Leu/toneiv/preference/MenuActionsPreference$2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
@@ -65,7 +65,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1}, Leu/toneiv/preference/MenuActionsPreference;->bgdu(Leu/toneiv/preference/MenuActionsPreference;)Leu/toneiv/preference/MenuActionsListener;
+    invoke-static {p1}, Leu/toneiv/preference/MenuActionsPreference;->cjea(Leu/toneiv/preference/MenuActionsPreference;)Leu/toneiv/preference/MenuActionsListener;
 
     .line 4
     .line 5
@@ -81,7 +81,7 @@
 
     .line 10
     .line 11
-    invoke-static {p1}, Leu/toneiv/preference/MenuActionsPreference;->bgdu(Leu/toneiv/preference/MenuActionsPreference;)Leu/toneiv/preference/MenuActionsListener;
+    invoke-static {p1}, Leu/toneiv/preference/MenuActionsPreference;->cjea(Leu/toneiv/preference/MenuActionsPreference;)Leu/toneiv/preference/MenuActionsListener;
 
     .line 12
     .line 13
@@ -127,7 +127,7 @@
     move-result-object p0
 
     .line 35
-    invoke-interface {p1, v0, p0}, Leu/toneiv/preference/MenuActionsListener;->onClickIcon(ILjava/lang/String;)V
+    invoke-interface {p1, v0, p0}, Leu/toneiv/preference/MenuActionsListener;->onClickContainer(ILjava/lang/String;)V
 
     .line 36
     .line 37

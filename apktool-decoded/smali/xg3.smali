@@ -1,25 +1,45 @@
 .class public final Lxg3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lzg3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static a:Lxg3;
+
+.field public static final b:Lfa0;
 
 
 # instance fields
-.field public bgdu:Z
-
-.field public final cjea:Lo63;
-
-.field public nvkl:Landroid/view/animation/Interpolator;
-
-.field public rqym:J
-
-.field public tfhs:Lyg3;
-
-.field public final xwzp:Ljava/util/ArrayList;
+.field public final mpow:Landroid/app/Application;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 2
+
+    .line 1
+    new-instance v0, Lfa0;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x1d
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lfa0;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lxg3;->b:Lfa0;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/app/Application;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -27,50 +47,177 @@
     .line 2
     .line 3
     .line 4
-    const-wide/16 v0, -0x1
+    iput-object p1, p0, Lxg3;->mpow:Landroid/app/Application;
 
     .line 5
     .line 6
-    iput-wide v0, p0, Lxg3;->rqym:J
-
-    .line 7
-    .line 8
-    new-instance v0, Lo63;
-
-    .line 9
-    .line 10
-    invoke-direct {v0, p0}, Lo63;-><init>(Lxg3;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iput-object v0, p0, Lxg3;->cjea:Lo63;
-
-    .line 14
-    .line 15
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 16
-    .line 17
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 18
-    .line 19
-    .line 20
-    iput-object v0, p0, Lxg3;->xwzp:Ljava/util/ArrayList;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final rqym()V
-    .locals 8
+.method public final a(Ljava/lang/Class;Landroid/app/Application;)Lvg3;
+    .locals 2
 
     .line 1
-    iget-boolean v0, p0, Lxg3;->bgdu:Z
+    const-string p0, "Cannot create an instance of "
+
+    .line 2
+    .line 3
+    const-class v0, Lze;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v0, 0x0
+
+    .line 12
+    :try_start_0
+    const-class v1, Landroid/app/Application;
+
+    .line 13
+    .line 14
+    filled-new-array {v1}, [Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v1
+
+    .line 18
+    invoke-virtual {p1, v1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v1
+
+    .line 22
+    filled-new-array {p2}, [Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p2
+
+    .line 26
+    invoke-virtual {v1, p2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p2
+
+    .line 30
+    check-cast p2, Lvg3;
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 31
+    .line 32
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 33
+    .line 34
+    .line 35
+    return-object p2
+
+    .line 36
+    :catch_0
+    move-exception p2
+
+    .line 37
+    goto :goto_0
+
+    .line 38
+    :catch_1
+    move-exception p2
+
+    .line 39
+    goto :goto_1
+
+    .line 40
+    :catch_2
+    move-exception p2
+
+    .line 41
+    goto :goto_2
+
+    .line 42
+    :catch_3
+    move-exception p2
+
+    .line 43
+    goto :goto_3
+
+    .line 44
+    :goto_0
+    invoke-static {p0, p1, p2}, Ld52;->i(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
+
+    .line 45
+    .line 46
+    .line 47
+    return-object v0
+
+    .line 48
+    :goto_1
+    invoke-static {p0, p1, p2}, Ld52;->i(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-object v0
+
+    .line 52
+    :goto_2
+    invoke-static {p0, p1, p2}, Ld52;->i(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-object v0
+
+    .line 56
+    :goto_3
+    invoke-static {p0, p1, p2}, Ld52;->i(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-object v0
+
+    .line 60
+    :cond_0
+    invoke-static {p1}, Lxv2;->g(Ljava/lang/Class;)Lvg3;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p0
+
+    .line 64
+    return-object p0
+.end method
+
+.method public final rqym(Ljava/lang/Class;Ltr1;)Lvg3;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxg3;->mpow:Landroid/app/Application;
 
     .line 2
     .line 3
@@ -78,243 +225,132 @@
 
     .line 4
     .line 5
-    return-void
+    invoke-virtual {p0, p1}, Lxg3;->xwzp(Ljava/lang/Class;)Lvg3;
 
     .line 6
-    :cond_0
-    iget-object v0, p0, Lxg3;->xwzp:Ljava/util/ArrayList;
-
     .line 7
     .line 8
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    move-result-object p0
 
     .line 9
-    .line 10
-    .line 11
-    move-result v1
+    return-object p0
 
+    .line 10
+    :cond_0
+    sget-object v0, Lxg3;->b:Lfa0;
+
+    .line 11
     .line 12
-    const/4 v2, 0x0
+    iget-object p2, p2, La60;->xwzp:Ljava/util/LinkedHashMap;
 
     .line 13
-    :cond_1
-    :goto_0
-    if-ge v2, v1, :cond_5
-
     .line 14
-    .line 15
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 15
     .line 16
     .line 17
+    move-result-object p2
+
     .line 18
-    move-result-object v3
+    check-cast p2, Landroid/app/Application;
 
     .line 19
-    add-int/lit8 v2, v2, 0x1
-
     .line 20
+    if-eqz p2, :cond_1
+
     .line 21
-    check-cast v3, Lwg3;
-
     .line 22
-    .line 23
-    iget-wide v4, p0, Lxg3;->rqym:J
+    invoke-virtual {p0, p1, p2}, Lxg3;->a(Ljava/lang/Class;Landroid/app/Application;)Lvg3;
 
+    .line 23
     .line 24
     .line 25
-    const-wide/16 v6, 0x0
+    move-result-object p0
 
     .line 26
+    return-object p0
+
     .line 27
-    cmp-long v6, v4, v6
+    :cond_1
+    const-class p0, Lze;
 
     .line 28
     .line 29
-    if-ltz v6, :cond_2
+    invoke-virtual {p0, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
     .line 30
     .line 31
-    invoke-virtual {v3, v4, v5}, Lwg3;->nvkl(J)V
-
     .line 32
+    move-result p0
+
     .line 33
+    if-nez p0, :cond_2
+
     .line 34
-    :cond_2
-    iget-object v4, p0, Lxg3;->nvkl:Landroid/view/animation/Interpolator;
-
     .line 35
-    .line 36
-    if-eqz v4, :cond_3
+    invoke-static {p1}, Lxv2;->g(Ljava/lang/Class;)Lvg3;
 
+    .line 36
     .line 37
     .line 38
-    iget-object v5, v3, Lwg3;->xwzp:Ljava/lang/ref/WeakReference;
+    move-result-object p0
 
     .line 39
+    return-object p0
+
     .line 40
-    invoke-virtual {v5}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    :cond_2
+    const-string p0, "CreationExtras must have an application by `APPLICATION_KEY`"
 
     .line 41
     .line 42
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
     .line 43
-    move-result-object v5
-
     .line 44
-    check-cast v5, Landroid/view/View;
-
     .line 45
+    const/4 p0, 0x0
+
     .line 46
-    if-eqz v5, :cond_3
-
-    .line 47
-    .line 48
-    invoke-virtual {v5}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v5
-
-    .line 52
-    invoke-virtual {v5, v4}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
-    .line 53
-    .line 54
-    .line 55
-    :cond_3
-    iget-object v4, p0, Lxg3;->tfhs:Lyg3;
-
-    .line 56
-    .line 57
-    if-eqz v4, :cond_4
-
-    .line 58
-    .line 59
-    iget-object v4, p0, Lxg3;->cjea:Lo63;
-
-    .line 60
-    .line 61
-    invoke-virtual {v3, v4}, Lwg3;->tfhs(Lyg3;)V
-
-    .line 62
-    .line 63
-    .line 64
-    :cond_4
-    iget-object v3, v3, Lwg3;->xwzp:Ljava/lang/ref/WeakReference;
-
-    .line 65
-    .line 66
-    invoke-virtual {v3}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v3
-
-    .line 70
-    check-cast v3, Landroid/view/View;
-
-    .line 71
-    .line 72
-    if-eqz v3, :cond_1
-
-    .line 73
-    .line 74
-    invoke-virtual {v3}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object v3
-
-    .line 78
-    invoke-virtual {v3}, Landroid/view/ViewPropertyAnimator;->start()V
-
-    .line 79
-    .line 80
-    .line 81
-    goto :goto_0
-
-    .line 82
-    :cond_5
-    const/4 v0, 0x1
-
-    .line 83
-    iput-boolean v0, p0, Lxg3;->bgdu:Z
-
-    .line 84
-    .line 85
-    return-void
+    return-object p0
 .end method
 
-.method public final xwzp()V
-    .locals 5
+.method public final xwzp(Ljava/lang/Class;)Lvg3;
+    .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lxg3;->bgdu:Z
+    iget-object v0, p0, Lxg3;->mpow:Landroid/app/Application;
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    return-void
+    invoke-virtual {p0, p1, v0}, Lxg3;->a(Ljava/lang/Class;Landroid/app/Application;)Lvg3;
 
     .line 6
-    :cond_0
-    iget-object v0, p0, Lxg3;->xwzp:Ljava/util/ArrayList;
-
     .line 7
     .line 8
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    move-result-object p0
 
     .line 9
-    .line 10
-    .line 11
-    move-result v1
+    return-object p0
 
+    .line 10
+    :cond_0
+    const-string p0, "AndroidViewModelFactory constructed with empty constructor works only with create(modelClass: Class<T>, extras: CreationExtras)."
+
+    .line 11
     .line 12
-    const/4 v2, 0x0
+    invoke-static {p0}, Lv30;->k(Ljava/lang/String;)V
 
     .line 13
-    move v3, v2
-
     .line 14
-    :goto_0
-    if-ge v3, v1, :cond_1
-
     .line 15
+    const/4 p0, 0x0
+
     .line 16
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v4
-
-    .line 20
-    add-int/lit8 v3, v3, 0x1
-
-    .line 21
-    .line 22
-    check-cast v4, Lwg3;
-
-    .line 23
-    .line 24
-    invoke-virtual {v4}, Lwg3;->rqym()V
-
-    .line 25
-    .line 26
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_1
-    iput-boolean v2, p0, Lxg3;->bgdu:Z
-
-    .line 29
-    .line 30
-    return-void
+    return-object p0
 .end method

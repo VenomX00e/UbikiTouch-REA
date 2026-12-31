@@ -165,8 +165,9 @@
     <string name="age_signals_open_play_store">Відкрити Play Маркет</string>
     <string name="age_signals_verification_message">Закон вашого регіону вимагає, щоб Google Play підтвердив вашу вікову групу, перш ніж передавати її застосункам. Відкрийте Play Маркет, щоб виконати цей крок.</string>
     <string name="age_signals_verification_title">Потрібне підтвердження віку</string>
+    <string name="all_other_apps">Усі інші програми</string>
+    <string name="all_other_apps_summary">Програми без власних налаштувань</string>
     <string name="all_tips_have_been_restored">Усі поради відновлені</string>
-    <string name="an_action_has_been_found">Дія була знайдена</string>
     <string name="androidx_compose_foundation_autofill">Автозаповнення</string>
     <string name="androidx_compose_ui_autofill">Автозаповнення</string>
     <string name="angle_menu_item_summary">Set the gesture angle for each item</string>
@@ -232,9 +233,19 @@
     <string name="badge_next_max">Досягнуто найвищого значка. Щиро дякую!</string>
     <string name="badge_none">Поки немає внесків. Тут з’явиться історія вашої підтримки.</string>
     <string name="badge_tips_detail">Чайові: Бронза %1$d · Срібло %2$d · Золото %3$d</string>
+    <string name="blacklist_hidden_triggers_all">Усі</string>
+    <string name="blacklist_hidden_triggers_count">%1$d з %2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Приховані тригери: %1$d з %2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">Зокрема додані пізніше</string>
+    <string name="blacklist_hide_all_triggers_title">Приховати всі тригери</string>
     <string name="blacklist_recent_apps_subtitle">Recent apps / Blacklist</string>
     <string name="blacklist_recent_apps_summary">Management of the blacklist of applications that should not appear in recent applications</string>
     <string name="blacklist_recent_apps_title">Чорний список</string>
+    <string name="blacklist_remove_from_list">Видалити зі списку</string>
+    <string name="blacklist_tap_trigger_hint">Торкніться тригера, щоб приховати або показати його</string>
+    <string name="blacklist_trigger_active">Активний</string>
+    <string name="blacklist_trigger_hidden">Приховано</string>
+    <string name="blacklist_triggers_hint">Торкніться програми, щоб вибрати тригери для приховування</string>
     <string name="blacklisted_apps_summary">UbikiTouch буде вимкнено, якщо поточна програма є однією з вибраних</string>
     <string name="blacklisted_apps_title">Програми в чорному списку</string>
     <string name="bluetooth_connect_permission">Bluetooth connect permission</string>
@@ -487,6 +498,8 @@ Thank you for your understanding."</string>
     <string name="curve_size_width_ratio_title">Розмір по ширині</string>
     <string name="custom_action_and_preferences">Custom actions and preferences</string>
     <string name="custom_action_appearance">Зовнішній вигляд</string>
+    <string name="custom_action_feedback_all_summary">Відображати курсор при виконанні спеціальної дії. Якщо вимкнено, він прихований для всіх дій.</string>
+    <string name="custom_action_feedback_disabled">Вимкнено для всіх дій у додаткових налаштуваннях спеціальних дій</string>
     <string name="custom_action_feedback_summary">Відображати курсор при виконанні дії</string>
     <string name="custom_action_feedback_title">Feedback cursor</string>
     <string name="custom_actions">Налаштування дій</string>
@@ -521,8 +534,6 @@ Thank you for your understanding."</string>
     <string name="disabled_male">Вимкнено</string>
     <string name="disabled_press_and_hold_to_enable">Вимкнено. Натисніть і утримуйте, щоб увімкнути.</string>
     <string name="do_not_show_again">Не показувати знову</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Ви хочете записати сенсорної дію для програми:
-%1$s"</string>
     <string name="double_click">Двічі клацніть.</string>
     <string name="download_adb">Download ADB</string>
     <string name="download_and_install_adb_explanation">&lt;b>Download and install ADB on your computer&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - How to Install ADB on Windows, macOS, and Linux&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux</string>
@@ -531,11 +542,8 @@ Thank you for your understanding."</string>
     <string name="drag">Drag</string>
     <string name="drag_friction_summary">За замовчанням - 10</string>
     <string name="drag_friction_title">Розтягування</string>
-    <string name="drag_on_screen_to_edit_coord">Перетягніть на екран, щоб редагувати координати</string>
     <string name="drag_tension_Summary">За замовчанням - 200</string>
     <string name="drag_tension_title">Опір розтягуванню</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">Перетягніть піктограму підтвердження на відповідну піктограму, щоб вийти</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">Перетягніть іконку підтвердження на відповідну іконку, щоб зберегти або скасувати</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">Виправлено: внизу екрана</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">Динамічний: визначається при активації трекера</string>
     <string name="dynamic_vertical_reference_point_title">Вертикальна опорна точка</string>
@@ -550,6 +558,11 @@ Thank you for your understanding."</string>
     <string name="edges_advanced_settings_title">Розширені налаштування</string>
     <string name="edit_coord">Редагувати координати</string>
     <string name="edit_icon">Відредагуйте піктограму</string>
+    <string name="edit_touch_curved_message">Координати вигнутого свайпу не можна редагувати</string>
+    <string name="edit_touch_point_coordinates">Позиція: %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Перетягніть точку, щоб перемістити її</string>
+    <string name="edit_touch_swipe_coordinates">Початок: %1$d, %2$d · Кінець: %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Перетягніть обидва кінці, щоб перемістити їх</string>
     <string name="enable">Включити</string>
     <string name="enable_accessibility_dialog_text">Щоб скористатися цією функцією, необхідно увімкнути службу доступності UbikiTouch</string>
     <string name="enable_accessibility_dialog_title">Увімкніть службу доступності UbikiTouch</string>
@@ -765,10 +778,16 @@ Click here to grant permission."</string>
     <string name="menu_actions">Menu actions</string>
     <string name="menu_actions_summary">Define actions on menu</string>
     <string name="menu_actions_title">Menu actions</string>
+    <string name="menu_angles_handle_description">Межа</string>
+    <string name="menu_angles_hint">Перетягуйте маркери, щоб змінити кути. Пунктирні області: немає дії</string>
     <string name="menu_edge_menus_preference_summary">Проведіть пальцем, натисніть і утримуйте</string>
     <string name="menu_edge_menus_reference_title">Виберіть дії меню</string>
     <string name="menu_edges_preference_summary">Ліворуч, праворуч, знизу</string>
     <string name="menu_edges_preference_title">Сторона</string>
+    <string name="menu_fan_change_icon_hint">Утримуйте дію, щоб змінити її значок, якщо його можна налаштувати</string>
+    <string name="menu_fan_inner_ring">Внутрішнє кільце: %1$s</string>
+    <string name="menu_fan_item_description">Позиція %1$d, %2$s: %3$s</string>
+    <string name="menu_fan_outer_ring">Зовнішнє кільце: %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">Choose color for glowing halo effect for the main menu</string>
     <string name="menu_glowing_halo_effect_color_title">Glowing halo effect color</string>
     <string name="menu_glowing_halo_effect_strength_summary">Set strength for glowing halo effect for the main menu</string>
@@ -879,7 +898,6 @@ Samsung і Xiaomi починаючи з Android 11: дозвіл WRITE_SECURE_SE
     <string name="no_data_available">Немає даних</string>
     <string name="no_destination_selected">Не вибрано пункт призначення</string>
     <string name="no_events_could_be_recorded">Жодні події не можуть бути записані</string>
-    <string name="no_events_could_be_recorded_please_try_again">Жодні події не можуть бути записані. Повторіть спробу.</string>
     <string name="no_events_could_be_recorded_select_current_application">Жодні події не можуть бути записані. Виберіть поточну програму, щоб надати їй фокус, а потім повторіть спробу.</string>
     <string name="no_favorite_apps_data">Улюблені застосунки не задано</string>
     <string name="no_files_currently_available">Нема файлів</string>
@@ -946,15 +964,15 @@ Samsung і Xiaomi починаючи з Android 11: дозвіл WRITE_SECURE_SE
     <string name="please_wait">Зачекайте …</string>
     <string name="points_recorded">Записані точки</string>
     <string name="position_bottom_center_horizontal">Centered horizontally at the bottom</string>
-    <string name="position_bottom_left">Bottom left</string>
+    <string name="position_bottom_left">Внизу ліворуч</string>
     <string name="position_center_horizontal_vertical">Centered</string>
     <string name="position_follow_touch">Set on activation</string>
     <string name="position_left_center_vertical">Centered vertically on left</string>
-    <string name="position_right_bottom">Bottom right</string>
+    <string name="position_right_bottom">Внизу праворуч</string>
     <string name="position_right_center_vertical">Centered vertically on right</string>
     <string name="position_top_center_horizontal">Centered horizontally at the top</string>
-    <string name="position_top_left">Top left</string>
-    <string name="position_top_right">Top right</string>
+    <string name="position_top_left">Вгорі ліворуч</string>
+    <string name="position_top_right">Вгорі праворуч</string>
     <string name="post_notification_permission">Дозвіл на відображення сповіщень</string>
     <string name="power_off_dialog">Меню вимкнення</string>
     <string name="pref_badge_summary_none">Поки немає значка: підтримайте UbikiTouch, щоб отримати його!</string>
@@ -985,6 +1003,10 @@ Right trigger with pie"</string>
     <string name="previous_app_native">Попередня програма рідна</string>
     <string name="previous_app_root">Previous app (Root)</string>
     <string name="previous_app_shizuku">Previous app (Shizuku)</string>
+    <string name="priority_order_app_actions">Налаштовані дії програми</string>
+    <string name="priority_order_app_default">Дія програми за умовчанням</string>
+    <string name="priority_order_summary">Яка дія виконується в кожній програмі</string>
+    <string name="priority_order_title">Порядок пріоритету</string>
     <string name="privacy_description">"Ваша конфіденційність дуже важлива для нас, і ми не займаємося перепродажем особистої інформації.
 
 "<b>UbikiTouch</b>" не відображає рекламу або збирає статистику використання або особисті дані.
@@ -1033,6 +1055,7 @@ Right trigger with pie"</string>
     <string name="pro_trial_remaining">Залишилося %1$d з %2$d жестів курсора</string>
     <string name="pro_trial_title">Спробуйте версію Pro</string>
     <string name="pro_version">Pro версія</string>
+    <string name="pro_version_not_available_for_purchase">Версію Pro зараз неможливо придбати. Спробуйте пізніше.</string>
     <string name="progress_bar_color_and_transparency_summary">Налаштуйте колір і прозорість індикатора виконання</string>
     <string name="progress_bar_color_and_transparency_title">Колір і прозорість індикатора прогресу</string>
     <string name="purchase_pro_advantage">Ви розблокуєте всі функції та підтримаєте подальшу розробку</string>
@@ -1044,7 +1067,6 @@ Right trigger with pie"</string>
     <string name="question_accessibility_disabled">Доступність відключає себе час від часу</string>
     <string name="question_accessibility_lag">Служба доступності викликає уповільнення роботи мого пристрою</string>
     <string name="question_action_app_launch_is_not_working">"When I try to launch another application, it doesn't always work"</string>
-    <string name="question_app_limited_android_version_prior_nougat">Додаток дуже обмежений для моєї версії Android</string>
     <string name="question_could_not_find_answers_to_my_questions">Я не зміг знайти відповіді на свої запитання</string>
     <string name="question_cursor_not_working">Клацання курсору не працює або припиняє роботу через певний проміжок часу</string>
     <string name="question_custom_actions_stopped_working_app_update">Мої нестандартні дії раптово припинили роботу</string>
@@ -1071,9 +1093,29 @@ Right trigger with pie"</string>
     <string name="record_action_1">Запис Дія1</string>
     <string name="record_action_2">Запис Дія2</string>
     <string name="record_action_3">Запис Дія3</string>
-    <string name="record_an_action_click_on_item">"Ready to record.
-Click on the relevant item."</string>
-    <string name="record_touch_action">Запишіть дію на дотик</string>
+    <string name="record_detected_gesture">Жест</string>
+    <string name="record_detected_list">Список</string>
+    <string name="record_detected_message">Торкніться тієї, яку потрібно записати</string>
+    <string name="record_detected_selected">Вибрано</string>
+    <string name="record_detected_type_button">Кнопка</string>
+    <string name="record_detected_type_checkbox">Прапорець</string>
+    <string name="record_detected_type_dropdown">Спадний список</string>
+    <string name="record_detected_type_field">Текстове поле</string>
+    <string name="record_detected_type_image">Зображення</string>
+    <string name="record_detected_type_item">Елемент</string>
+    <string name="record_detected_type_radio">Варіант</string>
+    <string name="record_detected_type_slider">Повзунок</string>
+    <string name="record_detected_type_switch">Перемикач</string>
+    <string name="record_last_click">Останній клік</string>
+    <string name="record_last_click_message">Позиція останнього кліку в застосунку. Виконайте жест, щоб замінити її.</string>
+    <string name="record_nothing_found_message">Виконайте натомість жест: клацніть або проведіть будь-де. Перемістіть цю панель, якщо вона заважає.</string>
+    <string name="record_nothing_found_title">Дій не знайдено</string>
+    <string name="record_touch_redo_message">Повторіть жест, щоб замінити його</string>
+    <string name="record_touch_start_message">Клацніть або проведіть будь-де. Перемістіть цю панель, якщо вона заважає.</string>
+    <string name="record_touch_start_title">Виконайте жест для запису</string>
+    <string name="record_use_app">До застосунку</string>
+    <string name="record_use_app_message">"Перейдіть до елемента для запису. Дії з'являться через кілька секунд після останнього дотику."</string>
+    <string name="record_use_app_show">Показати дії</string>
     <string name="rectangle">Rectangle</string>
     <string name="rectangle_with_round_corners">Rectangle with round corners</string>
     <string name="recurring_bronze_price">x,xx € на місяць</string>
@@ -1105,7 +1147,6 @@ Click on the relevant item."</string>
     <string name="reset_button">Скинути</string>
     <string name="reset_calibration">Скидання калібрування</string>
     <string name="resource_name">Назва ресурсу</string>
-    <string name="resource_name_x">Назва ресурсу: %1$s</string>
     <string name="response_accessibility_disabled">"Це поведінка може спостерігатися на деяких пристроях і не залежить від нас. Ви можете спробувати вимкнути оптимізацію батареї для UbikiTouch.
 
 Налаштування > Батарея > Меню > Оптимізація батареї (або посилання нижче).
@@ -1116,7 +1157,6 @@ Click on the relevant item."</string>
     <string name="response_accessibility_lag">Це відома проблема з системою Android, яка впливає на обмежену кількість пристроїв. Якщо це стосується Вашого боку, на даний момент не існує жодного рішення, щоб виправити це. Вибач за те.</string>
     <string name="response_action_app_launch_is_not_working">"On Xiaomi devices, additional authorisation must be granted in order to open an app from the menu.
 In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other permissions > Display popup window while running in background."</string>
-    <string name="response_app_limited_android_version_prior_nougat">Багато функцій UbikiTouch вимагають версії Android що більше або дорівнює Android 7 Nougat. У попередніх версіях неможливо отримати назви вікон, що ускладнює ідентифікацію екрану, і неможливо імітувати жест, роблячи неможливими деякі налаштовані дії Програма залишається функціональною для \"звичайних\" дій, таких як кнопка \"Назад\", останні програми, перемикання Bluetooth, …</string>
     <string name="response_could_not_find_answers_to_my_questions">Поширені запитання можна знайти за адресою нижче</string>
     <string name="response_cursor_not_working">"Ви можете спробувати наступні рішення:
 - перезапустити послугу доступності
@@ -1174,7 +1214,6 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="screen_text_edit">Використовуйте з обережністю! Ви можете змінити значення, яке використовується для ідентифікації ресурсу. Можна використовувати регулярні вирази.</string>
     <string name="screen_title">Назва екрана</string>
     <string name="screen_title_edit">Використовуйте з обережністю! Ви можете змінити значення, яке використовується для пошуку екрана. Можна використовувати регулярні вирази.</string>
-    <string name="screen_title_x">Назва екрана: %1$s</string>
     <string name="scroll_backward">Scroll backward</string>
     <string name="scroll_forward">Scroll forward</string>
     <string name="search">Пошук</string>
@@ -1210,10 +1249,8 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="section_toggles">Перемикачі</string>
     <string name="section_volume">Гучність</string>
     <string name="secure_settings_title">Write Secure Settings</string>
-    <string name="select_action_below">Виберіть дію, наведену нижче</string>
     <string name="select_an_icon">Виберіть піктограму</string>
     <string name="select_input_method">Виберіть спосіб введення</string>
-    <string name="select_one_of_x_actions_below">Виберіть одну з {0} дій, перелічених нижче</string>
     <string name="selected">Вибрано</string>
     <string name="selected_menu">Вибране меню</string>
     <string name="send_log_body">"Дякую за вашу участь. Ми зобов'язуємось не використовувати вашу електронну адресу."</string>
@@ -1316,7 +1353,7 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="sound_and_vibration_trigger_summary">Manage short press and long press feedback for triggers</string>
     <string name="sound_and_vibration_trigger_title">Trigger sound and vibration</string>
     <string name="start">Почати</string>
-    <string name="start_and_finish_must_have_a_minimum_distance">Start and finish must have a minimum distance</string>
+    <string name="start_and_finish_must_have_a_minimum_distance">Між початком і кінцем має бути мінімальна відстань</string>
     <string name="start_ubkitouch">Запустіть UbikiTouch</string>
     <string name="state_empty">Пусто</string>
     <string name="state_off">Вимкнено</string>
@@ -1362,14 +1399,6 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="text_action_x">Текстова дія: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">Адресу скопійовано до буфера обміну</string>
     <string name="the_command_has_been_copied_to_the_clipboard">Команду скопійовано до буфера обміну</string>
-    <string name="the_following_action_has_been_found">"Наступні дії були знайдені:
-%1$s
-%2$s
-%3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"Наступні дії були знайдені:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">Вторинна дія вимкнено, тому що відстань автоматичної активації дії поступається відстані дії тривалості</string>
     <string name="the_service_is_not_yet_available_please_try_again">Сервіс недоступний. Спробуйте ще раз.</string>
     <string name="the_tile_has_been_successfully_added">Плитку успішно додано</string>
@@ -1382,8 +1411,6 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="this_option_is_unavailable_because_keep_accessibility_running">Ця опція недоступна, оскільки на сторінці необхідних дозволів увімкнено опцію \"Keep accessibility running\"</string>
     <string name="this_procedure_will_adjust_the_brightness">Ця процедура кілька разів поспіль змінить яскравість екрана, щоб порівняти ваш повзунок із системним. Вона починається з цільового значення 10%, щойно ви натиснете «Почати».</string>
     <string name="this_rotation_is_not_available_on_your_system">Цей поворот недоступний у вашій системі</string>
-    <string name="thumb_color_and_transparency_summary">Налаштуйте колір і прозорість великого пальця повзунка</string>
-    <string name="thumb_color_and_transparency_title">Колір і прозорість великого пальця повзунка</string>
     <string name="tip_billing_unavailable">Оплата через Google Play недоступна на цьому пристрої.</string>
     <string name="tip_bronze_title">Бронза</string>
     <string name="tip_desc">Підтримуйте UbikiTouch так часто, як забажаєте!</string>
@@ -1406,10 +1433,11 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="toggle_brightness_mode">Режим яскравості вклвимк</string>
     <string name="toggle_flashlight">Toggle Flashlight</string>
     <string name="toggle_gps">GPS вклвимк</string>
+    <string name="toggle_media_sound">Звук медіа увімк/вимк</string>
     <string name="toggle_navigation_bar">Переключити навігаційну панель</string>
     <string name="toggle_screen_autorotate">Автоповорот екрана вклвимк</string>
-    <string name="toggle_sound">"Звук вкл/вимк "</string>
-    <string name="toggle_sound_vibrate">Звук / Вібрація</string>
+    <string name="toggle_sound">Дзвінок увімк/без звуку</string>
+    <string name="toggle_sound_vibrate">Дзвінок увімк/вібрація</string>
     <string name="toggle_split_screen">вклвимк</string>
     <string name="toggle_wifi">Wifi вклвимк</string>
     <string name="top">Зверху</string>
@@ -1450,6 +1478,8 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="tracker_fling_effect_none">Немає</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Ефект прокрутки</string>
+    <string name="tracker_fling_sensitivity_summary">Вищі значення дозволяють кинути трекер повільнішим або коротшим рухом</string>
+    <string name="tracker_fling_sensitivity_title">Чутливість кидка</string>
     <string name="tracker_glowing_halo_effect_category_title">Tracker glowing halo effect</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">Choose color for glowing halo effect on tracker with auto click enabled</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">Tracker glowing halo effect color with auto click enabled</string>
@@ -1467,6 +1497,17 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="tracker_glowing_halo_effect_strength_long_click_title">Tracker glowing halo effect strength when long clicked</string>
     <string name="tracker_glowing_halo_effect_strength_summary">Set strength for glowing halo effect on tracker</string>
     <string name="tracker_glowing_halo_effect_strength_title">Tracker glowing halo effect strength</string>
+    <string name="tracker_limit_screen_left_lower">Ліворуч, нижня половина</string>
+    <string name="tracker_limit_screen_left_upper">Ліворуч, верхня половина</string>
+    <string name="tracker_limit_screen_mode_title">Запускати дію, коли курсор</string>
+    <string name="tracker_limit_screen_mode_touch">Торкається краю екрана</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">Торкається краю екрана, потім за кліком</string>
+    <string name="tracker_limit_screen_right_lower">Праворуч, нижня половина</string>
+    <string name="tracker_limit_screen_right_upper">Праворуч, верхня половина</string>
+    <string name="tracker_limit_screen_summary">Дії, коли курсор торкається краю або кута</string>
+    <string name="tracker_limit_screen_title">Дії біля країв екрана</string>
+    <string name="tracker_limit_screen_zones_summary">Торкніться краю або кута екрана, щоб вибрати дію</string>
+    <string name="tracker_limit_screen_zones_title">Дія кожної зони</string>
     <string name="tracker_long_click_and_drag_drag">Drag</string>
     <string name="tracker_long_click_and_drag_none">None</string>
     <string name="tracker_long_click_and_drag_title">Action on long click &amp; drag</string>
@@ -1525,6 +1566,7 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="trigger_click_title">Звук і вібрація при натисканні</string>
     <string name="trigger_delete_title">Delete trigger</string>
     <string name="trigger_double_click_title">Звук і вібрація після подвійного кліку</string>
+    <string name="trigger_gestures_hint">Торкніться жесту, щоб змінити його дію</string>
     <string name="trigger_left_status_summary_disable">Лівий тригер вимкнено</string>
     <string name="trigger_left_status_summary_enable">Лівий тригер увімкнено</string>
     <string name="trigger_left_status_title">Стан лівого тригера</string>
@@ -1590,24 +1632,30 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="tuto5_description">Чудово! Тепер запустіть <b> Дія 1 </b> клікнувши</string>
     <string name="tuto5_description_2">Записана дія виглядатиме так у налаштуваннях. Ви можете стерти, організувати або перейменувати певну дію.</string>
     <string name="tuto5_title">Записати дію</string>
-    <string name="tuto6_description">Ця дія називається <b> Текстова дія </b>".
+    <string name="tuto6_switch_description">Ця дія називається <b>Текстова дія</b>".
 
-Ви можете записати декілька дій для певного екрана, перша знайдена дія буде виконана, а інші будуть проігноровані.
-Це може бути корисно для вмикання / вимикання таких дій, як "<b> Позначити прочитане </b> / <b> Позначити непрочитане </b>"…
-Ви можете перевірити цю функціональність шляхом запису та виконання двох альтернативних дій для перемикача нижче"</string>
+Ви можете записати декілька дій для певного екрана: перша знайдена дія виконується, а інші ігноруються. Це може бути корисно для таких дій, як "<b>Позначити прочитаним</b> / <b>Позначити непрочитаним</b>"…
+
+Перевірте цю функцію на перемикачі нижче:
+1. Запишіть його поточний стан
+2. Торкніться перемикача, щоб змінити його стан
+3. Запишіть його новий стан
+
+Потім виконайте дію кілька разів: перемикач щоразу змінює стан."</string>
     <string name="tuto6_title">Записати дію</string>
     <string name="tuto7_description">"Готово!
 
 Тепер ви можете викликати цю дію, визначену її координатою, простим кліком."</string>
-    <string name="tuto7_description_alt">Деякі елементи не можуть бути ідентифіковані текстом. У цьому випадку через кілька секунд <b>UbikiTouch</b>" запропонує записати позиційну дію, дію, визначену її координатою.
+    <string name="tuto7_gesture_description">"Деякі елементи не можна ідентифікувати за текстом. У цьому випадку дій не знайдено, і натомість можна виконати жест: дія визначається своїми координатами.
 
-Перевірте цю функцію, записавши дію на зображенні нижче."</string>
+Перевірте цю функцію: запустіть запис, клацніть на зображення нижче та збережіть."</string>
     <string name="tuto7_title">Записати дію</string>
-    <string name="tuto8_description">"У деяких ситуаціях краще мати список доступних елементів у вікні, а не натискати на них.
-
-Щоб зробити це, запустіть запис і зачекайте кілька секунд, не взаємодіючи з екраном: у вікні відображатимуться всі наявні елементи, які можна натиснути, а також надати можливість записувати "<b> Дію по координаті </b>".
-Ви можете перевірити цю функцію після закінчення цього навчального посібника."</string>
     <string name="tuto8_title">Записати дію</string>
+    <string name="tuto8_use_app_description">Якщо знайдено кілька дій, торкніться потрібної або виберіть її через <b>Список</b>. <b>Жест</b>" записує клік або свайп у будь-якому місці екрана.
+
+Якщо елемент для запису ще не відображається (у меню, на іншому екрані…), виберіть "<b>До застосунку</b>" і перейдіть до цього елемента: дії з'являться через кілька секунд після останнього дотику або одразу кнопкою "<b>Показати дії</b>. Якщо останній натиснутий елемент не має тексту, <b>Останній клік</b>" записує його позицію.
+
+Ви можете перевірити цю функцію після закінчення цього навчального посібника."</string>
     <string name="tuto9_description">"Ми майже закінчили. Ще одна річ: для кожного екрана і набору дій можна визначити залежність між діями. Іншими словами, ви можете виконати дію за іншою.
 
 Наприклад, ці дії дозволяють перемикати облікові записи в Gmail одним жестом:"</string>
@@ -1656,6 +1704,7 @@ In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other 
     <string name="use_web_adb">&lt;b>Almost done&lt;/b>: You can use ADB without installing anything thanks to your browser.&lt;br/>&lt;br/>To do this go to the following address with your computer:&lt;br/>https://ubikitouch.toneiv.eu/adb</string>
     <string name="used_by_action">Використовується дією:</string>
     <string name="used_by_actions">Використовується діями:</string>
+    <string name="user_denied_shizuku_authorisation">Користувачеві відмовлено в авторизації Shizuku</string>
     <string name="v7_preference_off">ВИМКНЕНО</string>
     <string name="v7_preference_on">УВІМКНЕНО</string>
     <string name="variant_group_collapsed">Згорнуто</string>

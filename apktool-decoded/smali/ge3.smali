@@ -1,116 +1,415 @@
-.class public final synthetic Lge3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lux0;
+.class public final Lge3;
+.super Lje3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public a:F
 
-.field public final synthetic mpow:[Lu21;
+.field public b:F
 
+.field public bgdu:F
 
-# direct methods
-.method public synthetic constructor <init>([Lu21;I)V
-    .locals 0
+.field public c:F
 
-    .line 1
-    iput p2, p0, Lge3;->cjea:I
+.field public cjea:Lqd;
 
-    .line 2
-    .line 3
-    iput-object p1, p0, Lge3;->mpow:[Lu21;
+.field public d:F
 
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public e:Landroid/graphics/Paint$Cap;
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public f:Landroid/graphics/Paint$Join;
+
+.field public g:F
+
+.field public mpow:F
+
+.field public tfhs:Lqd;
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public getFillAlpha()F
+    .locals 0
 
     .line 1
-    iget v0, p0, Lge3;->cjea:I
+    iget p0, p0, Lge3;->a:F
 
     .line 2
     .line 3
-    iget-object p0, p0, Lge3;->mpow:[Lu21;
+    return p0
+.end method
+
+.method public getFillColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lge3;->cjea:Lqd;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lqd;->cjea:I
 
     .line 4
     .line 5
-    check-cast p1, Lb42;
+    return p0
+.end method
 
+.method public getStrokeAlpha()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lge3;->mpow:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getStrokeColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lge3;->tfhs:Lqd;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lqd;->cjea:I
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public getStrokeWidth()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lge3;->bgdu:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathEnd()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lge3;->c:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathOffset()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lge3;->d:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathStart()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lge3;->b:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final rqym([I)Z
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lge3;->cjea:Lqd;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lqd;->cjea()Z
+
+    .line 4
+    .line 5
     .line 6
+    move-result v1
+
     .line 7
-    check-cast p2, Ljava/lang/Float;
+    const/4 v2, 0x1
 
     .line 8
+    const/4 v3, 0x0
+
     .line 9
-    invoke-virtual {p2}, Ljava/lang/Float;->floatValue()F
+    if-eqz v1, :cond_0
 
     .line 10
     .line 11
-    .line 12
-    move-result p2
+    iget-object v1, v0, Lqd;->a:Ljava/lang/Object;
 
+    .line 12
     .line 13
-    packed-switch v0, :pswitch_data_0
+    check-cast v1, Landroid/content/res/ColorStateList;
 
     .line 14
     .line 15
+    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
     .line 16
-    const/4 v0, 0x1
-
     .line 17
-    invoke-static {p1, v0, p0, p2}, Lmk2;->nvkl(Lb42;Z[Lu21;F)F
-
     .line 18
+    move-result v4
+
     .line 19
+    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
     .line 20
-    move-result p0
-
     .line 21
-    :goto_0
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 22
-    .line 23
-    .line 24
-    move-result-object p0
+    move-result v1
 
+    .line 23
+    iget v4, v0, Lqd;->cjea:I
+
+    .line 24
     .line 25
-    return-object p0
+    if-eq v1, v4, :cond_0
 
     .line 26
-    :pswitch_0
-    const/4 v0, 0x0
-
     .line 27
-    invoke-static {p1, v0, p0, p2}, Lmk2;->nvkl(Lb42;Z[Lu21;F)F
+    iput v1, v0, Lqd;->cjea:I
 
     .line 28
     .line 29
-    .line 30
-    move-result p0
+    move v0, v2
 
-    .line 31
+    .line 30
     goto :goto_0
 
+    .line 31
+    :cond_0
+    move v0, v3
+
     .line 32
-    nop
+    :goto_0
+    iget-object p0, p0, Lge3;->tfhs:Lqd;
 
     .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 34
+    invoke-virtual {p0}, Lqd;->cjea()Z
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v1
+
+    .line 38
+    if-eqz v1, :cond_1
+
+    .line 39
+    .line 40
+    iget-object v1, p0, Lqd;->a:Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    check-cast v1, Landroid/content/res/ColorStateList;
+
+    .line 43
+    .line 44
+    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v4
+
+    .line 48
+    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result p1
+
+    .line 52
+    iget v1, p0, Lqd;->cjea:I
+
+    .line 53
+    .line 54
+    if-eq p1, v1, :cond_1
+
+    .line 55
+    .line 56
+    iput p1, p0, Lqd;->cjea:I
+
+    .line 57
+    .line 58
+    goto :goto_1
+
+    .line 59
+    :cond_1
+    move v2, v3
+
+    .line 60
+    :goto_1
+    or-int p0, v0, v2
+
+    .line 61
+    .line 62
+    return p0
+.end method
+
+.method public setFillAlpha(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lge3;->a:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setFillColor(I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lge3;->cjea:Lqd;
+
+    .line 2
+    .line 3
+    iput p1, p0, Lqd;->cjea:I
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public setStrokeAlpha(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lge3;->mpow:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setStrokeColor(I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lge3;->tfhs:Lqd;
+
+    .line 2
+    .line 3
+    iput p1, p0, Lqd;->cjea:I
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public setStrokeWidth(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lge3;->bgdu:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathEnd(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lge3;->c:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathOffset(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lge3;->d:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathStart(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lge3;->b:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final xwzp()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lge3;->cjea:Lqd;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lqd;->cjea()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-nez v0, :cond_1
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lge3;->tfhs:Lqd;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Lqd;->cjea()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    if-eqz p0, :cond_0
+
+    .line 16
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 19
+    return p0
+
+    .line 20
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    .line 21
+    return p0
 .end method

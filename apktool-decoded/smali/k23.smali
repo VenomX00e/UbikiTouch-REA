@@ -1,50 +1,79 @@
 .class public final Lk23;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
 
 
 # instance fields
-.field public a:La13;
-
-.field public synthetic b:Ljava/lang/Object;
-
-.field public c:I
+.field public final synthetic xwzp:Landroidx/preference/SwitchPreference;
 
 
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+# direct methods
+.method public constructor <init>(Landroidx/preference/SwitchPreference;)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lk23;->b:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget p1, p0, Lk23;->c:I
-
     .line 4
+    iput-object p1, p0, Lk23;->xwzp:Landroidx/preference/SwitchPreference;
+
     .line 5
-    const/high16 v0, -0x80000000
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
+    .locals 1
+
+    .line 1
+    invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object p0, p0, Lk23;->xwzp:Landroidx/preference/SwitchPreference;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    invoke-virtual {p0, v0}, Landroidx/preference/Preference;->callChangeListener(Ljava/lang/Object;)Z
 
     .line 8
-    iput p1, p0, Lk23;->c:I
-
     .line 9
     .line 10
-    const/4 p1, 0x0
+    move-result v0
 
     .line 11
-    invoke-static {p1, p0}, Lr23;->nvkl(La13;Lr40;)Ljava/lang/Object;
+    if-nez v0, :cond_0
 
     .line 12
     .line 13
-    .line 14
-    move-result-object p0
+    xor-int/lit8 p0, p2, 0x1
 
+    .line 14
     .line 15
-    return-object p0
+    invoke-virtual {p1, p0}, Landroid/widget/CompoundButton;->setChecked(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    invoke-virtual {p0, p2}, Landroidx/preference/TwoStatePreference;->setChecked(Z)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
 .end method

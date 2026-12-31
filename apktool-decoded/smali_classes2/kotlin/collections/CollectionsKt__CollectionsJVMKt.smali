@@ -1,6 +1,6 @@
 .class Lkotlin/collections/CollectionsKt__CollectionsJVMKt;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -77,11 +77,11 @@
     .line 2
     .line 3
     .line 4
-    check-cast p0, Ltg1;
+    check-cast p0, Lqh1;
 
     .line 5
     .line 6
-    invoke-virtual {p0}, Ltg1;->bgdu()V
+    invoke-virtual {p0}, Lqh1;->bgdu()V
 
     .line 7
     .line 8
@@ -89,11 +89,11 @@
     const/4 v0, 0x1
 
     .line 10
-    iput-boolean v0, p0, Ltg1;->a:Z
+    iput-boolean v0, p0, Lqh1;->a:Z
 
     .line 11
     .line 12
-    iget v0, p0, Ltg1;->mpow:I
+    iget v0, p0, Lqh1;->mpow:I
 
     .line 13
     .line 14
@@ -105,21 +105,21 @@
 
     .line 17
     :cond_0
-    sget-object p0, Ltg1;->b:Ltg1;
+    sget-object p0, Lqh1;->b:Lqh1;
 
     .line 18
     .line 19
     return-object p0
 .end method
 
-.method private static final buildListInternal(ILgx0;)Ljava/util/List;
+.method private static final buildListInternal(ILcy0;)Ljava/util/List;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
             "Ljava/lang/Object;",
             ">(I",
-            "Lgx0;",
+            "Lcy0;",
             ")",
             "Ljava/util/List<",
             "TE;>;"
@@ -133,7 +133,7 @@
 
     move-result-object p0
 
-    invoke-interface {p1, p0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-static {p0}, Lkotlin/collections/CollectionsKt__CollectionsJVMKt;->build(Ljava/util/List;)Ljava/util/List;
 
@@ -142,14 +142,14 @@
     return-object p0
 .end method
 
-.method private static final buildListInternal(Lgx0;)Ljava/util/List;
+.method private static final buildListInternal(Lcy0;)Ljava/util/List;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
             "Ljava/lang/Object;",
             ">(",
-            "Lgx0;",
+            "Lcy0;",
             ")",
             "Ljava/util/List<",
             "TE;>;"
@@ -170,7 +170,7 @@
     move-result-object v0
 
     .line 8
-    invoke-interface {p0, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -234,7 +234,7 @@
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 12
-    invoke-static {p0}, Lra3;->c0(Ljava/util/Collection;)[Ljava/lang/Object;
+    invoke-static {p0}, Lub3;->c0(Ljava/util/Collection;)[Ljava/lang/Object;
 
     move-result-object p0
 
@@ -264,7 +264,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-static {p0, p1}, Lra3;->d0(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-static {p0, p1}, Lub3;->d0(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -356,7 +356,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Ltg1;
+    new-instance v0, Lqh1;
 
     .line 2
     .line 3
@@ -364,7 +364,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ltg1;-><init>(I)V
+    invoke-direct {v0, v1}, Lqh1;-><init>(I)V
 
     .line 6
     .line 7
@@ -385,9 +385,9 @@
     .end annotation
 
     .line 9
-    new-instance v0, Ltg1;
+    new-instance v0, Lqh1;
 
-    invoke-direct {v0, p0}, Ltg1;-><init>(I)V
+    invoke-direct {v0, p0}, Lqh1;-><init>(I)V
 
     return-object v0
 .end method

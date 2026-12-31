@@ -1,6 +1,6 @@
 .class final enum Leu/toneiv/ubktouch/action/model/MenuActionNative$82;
 .super Leu/toneiv/ubktouch/action/model/MenuActionNative;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -23,7 +23,7 @@
 
     const/4 v9, 0x0
 
-    const-string v1, "SOUND_TOGGLE_VIBRATE"
+    const-string v1, "SOUND_TOGGLE"
 
     const/16 v2, 0x51
 
@@ -115,7 +115,7 @@
     const/4 p0, 0x1
 
     .line 8
-    invoke-static {p1, p0}, Lqc;->C(Landroid/content/Context;Z)Z
+    invoke-static {p1, p0}, Lsc;->D(Landroid/content/Context;Z)Z
 
     .line 9
     .line 10
@@ -151,7 +151,7 @@
 
     .line 25
     :cond_0
-    invoke-static {p1}, Lx3;->p(Landroid/content/Context;)Lx3;
+    invoke-static {p1}, Lz3;->n(Landroid/content/Context;)Lz3;
 
     .line 26
     .line 27
@@ -159,11 +159,11 @@
     move-result-object p1
 
     .line 29
-    sget-object v1, Lm6;->y:Lm6;
+    sget-object v1, Lo6;->y:Lo6;
 
     .line 30
     .line 31
-    invoke-virtual {p1, v1}, Lx3;->x(Lm6;)V
+    invoke-virtual {p1, v1}, Lz3;->v(Lo6;)V
 
     .line 32
     .line 33
@@ -188,24 +188,27 @@
 
     .line 43
     :cond_1
-    invoke-virtual {v0, p0}, Landroid/media/AudioManager;->setRingerMode(I)V
+    const/4 p0, 0x0
 
     .line 44
+    invoke-virtual {v0, p0}, Landroid/media/AudioManager;->setRingerMode(I)V
+
     .line 45
     .line 46
+    .line 47
     return-void
 
-    .line 47
+    .line 48
     :cond_2
     :goto_0
     const/4 p0, 0x2
 
-    .line 48
+    .line 49
     invoke-virtual {v0, p0}, Landroid/media/AudioManager;->setRingerMode(I)V
 
-    .line 49
     .line 50
     .line 51
+    .line 52
     :cond_3
     :goto_1
     return-void

@@ -1,212 +1,142 @@
 .class public final Loh3;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final f:Landroid/util/SparseIntArray;
+.super Ldg2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public e:J
+.field public final synthetic rqym:Ljava/lang/Object;
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/util/SparseIntArray;
+    iput p1, p0, Loh3;->xwzp:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
+    iput-object p2, p0, Loh3;->rqym:Ljava/lang/Object;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Loh3;->f:Landroid/util/SparseIntArray;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    sget v1, Lta2;->volumeContainer:I
-
-    .line 9
-    .line 10
-    const/4 v2, 0x1
-
-    .line 11
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 12
-    .line 13
-    .line 14
-    sget v1, Lta2;->volumeContainerLL:I
-
-    .line 15
-    .line 16
-    const/4 v2, 0x2
-
-    .line 17
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 18
-    .line 19
-    .line 20
-    sget v1, Lta2;->hitBoxIconBottomLeft:I
-
-    .line 21
-    .line 22
-    const/4 v2, 0x3
-
-    .line 23
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 24
-    .line 25
-    .line 26
-    sget v1, Lta2;->rangerIconBottomLeft:I
-
-    .line 27
-    .line 28
-    const/4 v2, 0x4
-
-    .line 29
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 30
-    .line 31
-    .line 32
-    sget v1, Lta2;->boxed_vertical:I
-
-    .line 33
-    .line 34
-    const/4 v2, 0x5
-
-    .line 35
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 36
-    .line 37
-    .line 38
-    sget v1, Lta2;->hitBoxIconTopRight:I
-
-    .line 39
-    .line 40
-    const/4 v2, 0x6
-
-    .line 41
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 42
-    .line 43
-    .line 44
-    sget v1, Lta2;->rangerIconTopRight:I
-
-    .line 45
-    .line 46
-    const/4 v2, 0x7
-
-    .line 47
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 48
-    .line 49
-    .line 50
     return-void
 .end method
 
 
 # virtual methods
-.method public final tfhs()Z
-    .locals 4
+.method public final bgdu(II)V
+    .locals 0
 
     .line 1
-    monitor-enter p0
+    invoke-virtual {p0}, Ldg2;->xwzp()V
 
     .line 2
-    :try_start_0
-    iget-wide v0, p0, Loh3;->e:J
-
     .line 3
     .line 4
-    const-wide/16 v2, 0x0
+    return-void
+.end method
 
-    .line 5
-    .line 6
-    cmp-long v0, v0, v2
+.method public final nvkl(II)V
+    .locals 0
 
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
+    .line 1
+    invoke-virtual {p0}, Ldg2;->xwzp()V
 
-    .line 9
-    .line 10
-    const/4 v0, 0x1
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
 
-    .line 11
-    monitor-exit p0
+.method public final rqym(IILjava/lang/Object;)V
+    .locals 0
 
-    .line 12
-    return v0
+    .line 1
+    invoke-virtual {p0}, Ldg2;->xwzp()V
 
-    .line 13
-    :catchall_0
-    move-exception v0
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
 
-    .line 14
-    goto :goto_0
+.method public final tfhs(II)V
+    .locals 0
 
-    .line 15
-    :cond_0
-    monitor-exit p0
+    .line 1
+    invoke-virtual {p0}, Ldg2;->xwzp()V
 
-    .line 16
-    const/4 p0, 0x0
-
-    .line 17
-    return p0
-
-    .line 18
-    :goto_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 19
-    throw v0
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method
 
 .method public final xwzp()V
-    .locals 2
+    .locals 1
 
     .line 1
-    monitor-enter p0
+    iget v0, p0, Loh3;->xwzp:I
 
     .line 2
-    const-wide/16 v0, 0x0
-
     .line 3
+    iget-object p0, p0, Loh3;->rqym:Ljava/lang/Object;
+
     .line 4
-    :try_start_0
-    iput-wide v0, p0, Loh3;->e:J
-
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
-    monitor-exit p0
-
     .line 7
-    return-void
-
     .line 8
-    :catchall_0
-    move-exception v0
+    check-cast p0, Lhy;
 
     .line 9
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 10
-    throw v0
+    invoke-virtual {p0}, Lhy;->A()V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :pswitch_0
+    check-cast p0, Landroidx/viewpager2/widget/ViewPager2;
+
+    .line 15
+    .line 16
+    const/4 v0, 0x1
+
+    .line 17
+    iput-boolean v0, p0, Landroidx/viewpager2/widget/ViewPager2;->c:Z
+
+    .line 18
+    .line 19
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->j:Lgo2;
+
+    .line 20
+    .line 21
+    iput-boolean v0, p0, Lgo2;->e:Z
+
+    .line 22
+    .line 23
+    return-void
+
+    .line 24
+    nop
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

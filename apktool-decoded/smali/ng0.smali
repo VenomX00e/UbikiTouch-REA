@@ -1,22 +1,17 @@
-.class public final Lng0;
-.super Lu52;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lng0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Comparable;
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lng0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final a:J
 
+.field public static final cjea:Lt80;
 
-# instance fields
-.field public cjea:Ljava/lang/String;
+.field public static final mpow:J
 
 
 # direct methods
@@ -24,78 +19,147 @@
     .locals 2
 
     .line 1
-    new-instance v0, Le4;
+    new-instance v0, Lt80;
 
     .line 2
     .line 3
-    const/16 v1, 0xc
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Le4;-><init>(I)V
+    invoke-direct {v0, v1}, Lt80;-><init>(I)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
-    sput-object v0, Lng0;->CREATOR:Landroid/os/Parcelable$Creator;
+    sput-object v0, Lng0;->cjea:Lt80;
 
+    .line 8
     .line 9
+    const-wide v0, 0x3fffffffffffffffL    # 1.9999999999999998
+
     .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    invoke-static {v0, v1}, Lg80;->l(J)J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide v0
+
+    .line 18
+    sput-wide v0, Lng0;->mpow:J
+
+    .line 19
+    .line 20
+    const-wide v0, -0x3fffffffffffffffL    # -2.0000000000000004
+
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lg80;->l(J)J
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-wide v0
+
+    .line 29
+    sput-wide v0, Lng0;->a:J
+
+    .line 30
+    .line 31
     return-void
 .end method
 
-.method public constructor <init>(Landroid/os/Parcel;)V
-    .locals 0
+.method public static final xwzp(JJ)J
+    .locals 6
 
     .line 1
-    invoke-direct {p0, p1}, Landroid/view/AbsSavedState;-><init>(Landroid/os/Parcel;)V
+    const-wide/32 v0, 0xf4240
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    div-long v2, p2, v0
 
     .line 5
     .line 6
+    invoke-static {p0, p1, v2, v3}, Lg80;->xwzp(JJ)J
+
     .line 7
-    move-result-object p1
-
     .line 8
-    iput-object p1, p0, Lng0;->cjea:Ljava/lang/String;
-
     .line 9
-    .line 10
-    return-void
-.end method
+    move-result-wide p0
 
-.method public constructor <init>(Landroid/os/Parcelable;)V
-    .locals 0
+    .line 10
+    const-wide v4, -0x431bde82d7aL
 
     .line 11
-    invoke-direct {p0, p1}, Landroid/view/AbsSavedState;-><init>(Landroid/os/Parcelable;)V
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    cmp-long v4, v4, p0
 
-    return-void
-.end method
+    .line 16
+    .line 17
+    if-gtz v4, :cond_0
 
+    .line 18
+    .line 19
+    const-wide v4, 0x431bde82d7bL
 
-# virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    cmp-long v4, p0, v4
 
-    .line 1
-    invoke-super {p0, p1, p2}, Landroid/view/AbsSavedState;->writeToParcel(Landroid/os/Parcel;I)V
+    .line 25
+    .line 26
+    if-gez v4, :cond_0
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lng0;->cjea:Ljava/lang/String;
+    .line 27
+    .line 28
+    mul-long/2addr v2, v0
 
-    .line 5
-    .line 6
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    .line 29
+    sub-long/2addr p2, v2
 
-    .line 7
-    .line 8
-    .line 9
-    return-void
+    .line 30
+    mul-long/2addr p0, v0
+
+    .line 31
+    add-long/2addr p0, p2
+
+    .line 32
+    const/4 p2, 0x1
+
+    .line 33
+    shl-long/2addr p0, p2
+
+    .line 34
+    sget p2, Log0;->xwzp:I
+
+    .line 35
+    .line 36
+    return-wide p0
+
+    .line 37
+    :cond_0
+    invoke-static {p0, p1}, Lg80;->l(J)J
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-wide p0
+
+    .line 41
+    return-wide p0
 .end method

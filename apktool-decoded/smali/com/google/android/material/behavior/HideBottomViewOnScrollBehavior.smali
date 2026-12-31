@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
-.super Lu40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lx40;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -9,7 +9,7 @@
         "<V:",
         "Landroid/view/View;",
         ">",
-        "Lu40;"
+        "Lx40;"
     }
 .end annotation
 
@@ -38,7 +38,7 @@
 
 .field public e:Landroid/view/accessibility/AccessibilityManager;
 
-.field public f:Lj21;
+.field public f:Li31;
 
 .field public final g:Z
 
@@ -58,7 +58,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lf92;->motionDurationLong2:I
+    sget v0, Lca2;->motionDurationLong2:I
 
     .line 2
     .line 3
@@ -66,7 +66,7 @@
 
     .line 4
     .line 5
-    sget v0, Lf92;->motionDurationMedium4:I
+    sget v0, Lca2;->motionDurationMedium4:I
 
     .line 6
     .line 7
@@ -74,7 +74,7 @@
 
     .line 8
     .line 9
-    sget v0, Lf92;->motionEasingEmphasizedInterpolator:I
+    sget v0, Lca2;->motionEasingEmphasizedInterpolator:I
 
     .line 10
     .line 11
@@ -229,7 +229,7 @@
 
     .line 23
     .line 24
-    invoke-static {p1, p3, v0}, Lz70;->Q(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lg80;->Q(Landroid/content/Context;II)I
 
     .line 25
     .line 26
@@ -257,7 +257,7 @@
 
     .line 37
     .line 38
-    invoke-static {p1, p3, v0}, Lz70;->Q(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Lg80;->Q(Landroid/content/Context;II)I
 
     .line 39
     .line 40
@@ -277,7 +277,7 @@
     move-result-object p1
 
     .line 48
-    sget-object p3, Lmg;->tfhs:Ldk0;
+    sget-object p3, Log;->tfhs:Lyk0;
 
     .line 49
     .line 50
@@ -285,7 +285,7 @@
 
     .line 51
     .line 52
-    invoke-static {p1, v0, p3}, Lz70;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p3}, Lg80;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 53
     .line 54
@@ -305,11 +305,11 @@
     move-result-object p1
 
     .line 62
-    sget-object p3, Lmg;->nvkl:Ldk0;
+    sget-object p3, Log;->nvkl:Lyk0;
 
     .line 63
     .line 64
-    invoke-static {p1, v0, p3}, Lz70;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p3}, Lg80;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 65
     .line 66
@@ -369,7 +369,7 @@
 
     .line 92
     .line 93
-    iget-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->f:Lj21;
+    iget-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->f:Li31;
 
     .line 94
     .line 95
@@ -377,16 +377,16 @@
 
     .line 96
     .line 97
-    new-instance v0, Lj21;
+    new-instance v0, Li31;
 
     .line 98
     .line 99
-    invoke-direct {v0, p0, p2, p3}, Lj21;-><init>(Lu40;Landroid/view/View;I)V
+    invoke-direct {v0, p0, p2, p3}, Li31;-><init>(Lx40;Landroid/view/View;I)V
 
     .line 100
     .line 101
     .line 102
-    iput-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->f:Lj21;
+    iput-object v0, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->f:Li31;
 
     .line 103
     .line 104
@@ -395,14 +395,14 @@
     .line 105
     .line 106
     .line 107
-    new-instance p1, Lld;
+    new-instance p1, Lnd;
 
     .line 108
     .line 109
     const/4 v0, 0x4
 
     .line 110
-    invoke-direct {p1, v0, p0}, Lld;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, Lnd;-><init>(ILjava/lang/Object;)V
 
     .line 111
     .line 112
@@ -490,7 +490,7 @@
     .line 33
     .line 34
     :cond_2
-    invoke-virtual {p0, p2, p3}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->q(Landroid/view/View;I)V
+    invoke-virtual {p0, p3, p2}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->q(ILandroid/view/View;)V
 
     .line 35
     .line 36
@@ -545,11 +545,11 @@
     move-result-object p1
 
     .line 61
-    new-instance p4, Lef0;
+    new-instance p4, Lwf0;
 
     .line 62
     .line 63
-    invoke-direct {p4, p0, p3, p2}, Lef0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {p4, p0, p3, p2}, Lwf0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 64
     .line 65
@@ -627,7 +627,7 @@
 
     .line 7
     :cond_0
-    invoke-virtual {p0, p1, v1}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->q(Landroid/view/View;I)V
+    invoke-virtual {p0, v1, p1}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->q(ILandroid/view/View;)V
 
     .line 8
     .line 9
@@ -697,14 +697,14 @@
     move-result-object v0
 
     .line 42
-    new-instance v1, Lef0;
+    new-instance v1, Lwf0;
 
     .line 43
     .line 44
     const/4 v2, 0x1
 
     .line 45
-    invoke-direct {v1, p0, v2, p1}, Lef0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v1, p0, v2, p1}, Lwf0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 46
     .line 47
@@ -724,11 +724,11 @@
     return-void
 .end method
 
-.method public final q(Landroid/view/View;I)V
+.method public final q(ILandroid/view/View;)V
     .locals 2
 
     .line 1
-    iput p2, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:I
+    iput p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:I
 
     .line 2
     .line 3
@@ -738,79 +738,79 @@
     const/4 v1, 0x4
 
     .line 5
-    if-ne p2, v0, :cond_3
+    if-ne p1, v0, :cond_3
 
     .line 6
     .line 7
-    invoke-virtual {p1}, Landroid/view/View;->hasFocus()Z
+    invoke-virtual {p2}, Landroid/view/View;->hasFocus()Z
 
     .line 8
     .line 9
     .line 10
-    move-result p2
+    move-result p1
 
     .line 11
-    if-eqz p2, :cond_0
+    if-eqz p1, :cond_0
 
     .line 12
     .line 13
-    invoke-virtual {p1}, Landroid/view/View;->clearFocus()V
+    invoke-virtual {p2}, Landroid/view/View;->clearFocus()V
 
     .line 14
     .line 15
     .line 16
     :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->getImportantForAccessibility()I
+    invoke-virtual {p2}, Landroid/view/View;->getImportantForAccessibility()I
 
     .line 17
     .line 18
     .line 19
-    move-result p2
+    move-result p1
 
     .line 20
-    if-eq p2, v1, :cond_1
+    if-eq p1, v1, :cond_1
 
     .line 21
     .line 22
-    invoke-virtual {p1}, Landroid/view/View;->getImportantForAccessibility()I
+    invoke-virtual {p2}, Landroid/view/View;->getImportantForAccessibility()I
 
     .line 23
     .line 24
     .line 25
-    move-result p2
+    move-result p1
 
     .line 26
-    iput p2, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->j:I
+    iput p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->j:I
 
     .line 27
     .line 28
     :cond_1
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {p2}, Landroid/view/View;->getVisibility()I
 
     .line 29
     .line 30
     .line 31
-    move-result p2
+    move-result p1
 
     .line 32
-    if-eq p2, v1, :cond_2
+    if-eq p1, v1, :cond_2
 
     .line 33
     .line 34
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {p2}, Landroid/view/View;->getVisibility()I
 
     .line 35
     .line 36
     .line 37
-    move-result p2
+    move-result p1
 
     .line 38
-    iput p2, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->k:I
+    iput p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->k:I
 
     .line 39
     .line 40
     :cond_2
-    invoke-virtual {p1, v1}, Landroid/view/View;->setImportantForAccessibility(I)V
+    invoke-virtual {p2, v1}, Landroid/view/View;->setImportantForAccessibility(I)V
 
     .line 41
     .line 42
@@ -822,49 +822,49 @@
     const/4 v0, 0x2
 
     .line 45
-    if-ne p2, v0, :cond_5
+    if-ne p1, v0, :cond_5
 
     .line 46
     .line 47
-    invoke-virtual {p1}, Landroid/view/View;->getImportantForAccessibility()I
+    invoke-virtual {p2}, Landroid/view/View;->getImportantForAccessibility()I
 
     .line 48
     .line 49
     .line 50
-    move-result p2
+    move-result p1
 
     .line 51
-    if-ne p2, v1, :cond_4
+    if-ne p1, v1, :cond_4
 
     .line 52
     .line 53
-    iget p2, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->j:I
+    iget p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->j:I
 
     .line 54
     .line 55
-    invoke-virtual {p1, p2}, Landroid/view/View;->setImportantForAccessibility(I)V
+    invoke-virtual {p2, p1}, Landroid/view/View;->setImportantForAccessibility(I)V
 
     .line 56
     .line 57
     .line 58
     :cond_4
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {p2}, Landroid/view/View;->getVisibility()I
 
     .line 59
     .line 60
     .line 61
-    move-result p2
+    move-result p1
 
     .line 62
-    if-ne p2, v1, :cond_5
+    if-ne p1, v1, :cond_5
 
     .line 63
     .line 64
-    iget p2, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->k:I
+    iget p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->k:I
 
     .line 65
     .line 66
-    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p2, p1}, Landroid/view/View;->setVisibility(I)V
 
     .line 67
     .line 68
@@ -899,7 +899,7 @@
 
     .line 82
     :cond_6
-    invoke-static {p0}, Lyv1;->d(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
+    invoke-static {p0}, Lvw1;->d(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
 
     .line 83
     .line 84

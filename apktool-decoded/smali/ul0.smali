@@ -1,186 +1,153 @@
-.class final Lul0;
-.super Lep1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lul0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lep1;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/util/Comparator;
 
 
 # instance fields
-.field public final xwzp:Lwb0;
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(Lwb0;)V
+.method public synthetic constructor <init>(ILjava/util/ArrayList;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lul0;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lul0;->xwzp:Lwb0;
+    iput-object p2, p0, Lul0;->mpow:Ljava/util/ArrayList;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(Lyo1;)V
-    .locals 0
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
 
     .line 1
-    check-cast p1, Lvl0;
+    iget v0, p0, Lul0;->cjea:I
 
     .line 2
     .line 3
-    iget-object p0, p0, Lul0;->xwzp:Lwb0;
+    iget-object p0, p0, Lul0;->mpow:Ljava/util/ArrayList;
 
     .line 4
     .line 5
-    iput-object p0, p1, Lvl0;->m:Lwb0;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    const/high16 p0, 0x3f800000    # 1.0f
-
     .line 8
+    check-cast p1, Ljava/lang/Integer;
+
     .line 9
-    iput p0, p1, Lvl0;->n:F
-
     .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lul0;
-
-    .line 6
-    .line 7
-    if-nez v1, :cond_1
-
-    .line 8
-    .line 9
-    goto :goto_0
-
-    .line 10
-    :cond_1
-    check-cast p1, Lul0;
+    check-cast p2, Ljava/lang/Integer;
 
     .line 11
     .line 12
-    iget-object p1, p1, Lul0;->xwzp:Lwb0;
+    sget v0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->h:I
 
     .line 13
     .line 14
-    iget-object p0, p0, Lul0;->xwzp:Lwb0;
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
 
     .line 15
     .line 16
-    if-eq p0, p1, :cond_2
-
     .line 17
+    move-result p2
+
     .line 18
-    :goto_0
-    const/4 p0, 0x0
+    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 19
-    return p0
-
     .line 20
-    :cond_2
-    return v0
-.end method
+    .line 21
+    move-result-object p2
 
-.method public final hashCode()I
-    .locals 1
+    .line 22
+    check-cast p2, Ln42;
 
-    .line 1
-    iget-object p0, p0, Lul0;->xwzp:Lwb0;
+    .line 23
+    .line 24
+    iget p2, p2, Lvj0;->cjea:F
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    .line 25
+    .line 26
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
-    .line 4
-    .line 5
-    .line 6
+    .line 27
+    .line 28
+    .line 29
+    move-result p1
+
+    .line 30
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p0
+
+    .line 34
+    check-cast p0, Ln42;
+
+    .line 35
+    .line 36
+    iget p0, p0, Lvj0;->cjea:F
+
+    .line 37
+    .line 38
+    invoke-static {p2, p0}, Ljava/lang/Float;->compare(FF)I
+
+    .line 39
+    .line 40
+    .line 41
     move-result p0
 
-    .line 7
-    mul-int/lit8 p0, p0, 0x1f
+    .line 42
+    return p0
 
-    .line 8
-    .line 9
-    const/high16 v0, 0x3f800000    # 1.0f
+    .line 43
+    :pswitch_0
+    check-cast p1, [I
 
-    .line 10
-    .line 11
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+    .line 44
+    .line 45
+    check-cast p2, [I
 
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
+    .line 46
+    .line 47
+    invoke-static {p0, p1, p2}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->xwzp(Ljava/util/ArrayList;[I[I)I
 
-    .line 15
-    add-int/2addr v0, p0
+    .line 48
+    .line 49
+    .line 50
+    move-result p0
 
-    .line 16
-    return v0
-.end method
+    .line 51
+    return p0
 
-.method public final tfhs()Lyo1;
-    .locals 1
+    .line 52
+    nop
 
-    .line 1
-    new-instance v0, Lvl0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lyo1;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Lul0;->xwzp:Lwb0;
-
-    .line 7
-    .line 8
-    iput-object p0, v0, Lvl0;->m:Lwb0;
-
-    .line 9
-    .line 10
-    const/high16 p0, 0x3f800000    # 1.0f
-
-    .line 11
-    .line 12
-    iput p0, v0, Lvl0;->n:F
-
-    .line 13
-    .line 14
-    return-object v0
+    .line 53
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

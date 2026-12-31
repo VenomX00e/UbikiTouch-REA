@@ -3,58 +3,136 @@
 
 
 # static fields
-.field public static abc_action_bar_home_description:I = 0x7f130001
+.field public static abc_action_bar_title_item:I = 0x7f0d0000
 
-.field public static abc_action_bar_up_description:I = 0x7f130002
+.field public static abc_action_bar_up_container:I = 0x7f0d0001
 
-.field public static abc_action_menu_overflow_description:I = 0x7f130003
+.field public static abc_action_menu_item_layout:I = 0x7f0d0002
 
-.field public static abc_action_mode_done:I = 0x7f130004
+.field public static abc_action_menu_layout:I = 0x7f0d0003
 
-.field public static abc_activity_chooser_view_see_all:I = 0x7f130005
+.field public static abc_action_mode_bar:I = 0x7f0d0004
 
-.field public static abc_activitychooserview_choose_application:I = 0x7f130006
+.field public static abc_action_mode_close_item_material:I = 0x7f0d0005
 
-.field public static abc_capital_off:I = 0x7f130007
+.field public static abc_activity_chooser_view:I = 0x7f0d0006
 
-.field public static abc_capital_on:I = 0x7f130008
+.field public static abc_activity_chooser_view_list_item:I = 0x7f0d0007
 
-.field public static abc_menu_alt_shortcut_label:I = 0x7f130009
+.field public static abc_alert_dialog_button_bar_material:I = 0x7f0d0008
 
-.field public static abc_menu_ctrl_shortcut_label:I = 0x7f13000a
+.field public static abc_alert_dialog_material:I = 0x7f0d0009
 
-.field public static abc_menu_delete_shortcut_label:I = 0x7f13000b
+.field public static abc_alert_dialog_title_material:I = 0x7f0d000a
 
-.field public static abc_menu_enter_shortcut_label:I = 0x7f13000c
+.field public static abc_cascading_menu_item_layout:I = 0x7f0d000b
 
-.field public static abc_menu_function_shortcut_label:I = 0x7f13000d
+.field public static abc_dialog_title_material:I = 0x7f0d000c
 
-.field public static abc_menu_meta_shortcut_label:I = 0x7f13000e
+.field public static abc_expanded_menu_layout:I = 0x7f0d000d
 
-.field public static abc_menu_shift_shortcut_label:I = 0x7f13000f
+.field public static abc_list_menu_item_checkbox:I = 0x7f0d000e
 
-.field public static abc_menu_space_shortcut_label:I = 0x7f130010
+.field public static abc_list_menu_item_icon:I = 0x7f0d000f
 
-.field public static abc_menu_sym_shortcut_label:I = 0x7f130011
+.field public static abc_list_menu_item_layout:I = 0x7f0d0010
 
-.field public static abc_prepend_shortcut_label:I = 0x7f130012
+.field public static abc_list_menu_item_radio:I = 0x7f0d0011
 
-.field public static abc_search_hint:I = 0x7f130013
+.field public static abc_popup_menu_header_item_layout:I = 0x7f0d0012
 
-.field public static abc_searchview_description_clear:I = 0x7f130014
+.field public static abc_popup_menu_item_layout:I = 0x7f0d0013
 
-.field public static abc_searchview_description_query:I = 0x7f130015
+.field public static abc_screen_content_include:I = 0x7f0d0014
 
-.field public static abc_searchview_description_search:I = 0x7f130016
+.field public static abc_screen_simple:I = 0x7f0d0015
 
-.field public static abc_searchview_description_submit:I = 0x7f130017
+.field public static abc_screen_simple_overlay_action_mode:I = 0x7f0d0016
 
-.field public static abc_searchview_description_voice:I = 0x7f130018
+.field public static abc_screen_toolbar:I = 0x7f0d0017
 
-.field public static abc_shareactionprovider_share_with:I = 0x7f130019
+.field public static abc_search_dropdown_item_icons_2line:I = 0x7f0d0018
 
-.field public static abc_shareactionprovider_share_with_application:I = 0x7f13001a
+.field public static abc_search_view:I = 0x7f0d0019
 
-.field public static abc_toolbar_collapse_description:I = 0x7f13001b
+.field public static abc_select_dialog_material:I = 0x7f0d001a
 
-.field public static search_menu_title:I = 0x7f130668
+.field public static abc_tooltip:I = 0x7f0d001b
+
+.field public static cpv_color_item_circle:I = 0x7f0d002f
+
+.field public static cpv_color_item_square:I = 0x7f0d0030
+
+.field public static cpv_dialog_color_picker:I = 0x7f0d0031
+
+.field public static cpv_dialog_presets:I = 0x7f0d0032
+
+.field public static cpv_preference_circle:I = 0x7f0d0033
+
+.field public static cpv_preference_circle_large:I = 0x7f0d0034
+
+.field public static cpv_preference_square:I = 0x7f0d0035
+
+.field public static cpv_preference_square_large:I = 0x7f0d0036
+
+.field public static custom_dialog:I = 0x7f0d0039
+
+.field public static expand_button:I = 0x7f0d0069
+
+.field public static image_frame:I = 0x7f0d007f
+
+.field public static ime_base_split_test_activity:I = 0x7f0d0080
+
+.field public static ime_secondary_split_test_activity:I = 0x7f0d0081
+
+.field public static notification_action:I = 0x7f0d00d5
+
+.field public static notification_action_tombstone:I = 0x7f0d00d6
+
+.field public static notification_template_custom_big:I = 0x7f0d00d7
+
+.field public static notification_template_icon_group:I = 0x7f0d00d8
+
+.field public static notification_template_part_chronometer:I = 0x7f0d00d9
+
+.field public static notification_template_part_time:I = 0x7f0d00da
+
+.field public static preference:I = 0x7f0d00e0
+
+.field public static preference_category:I = 0x7f0d00e2
+
+.field public static preference_category_material:I = 0x7f0d00e4
+
+.field public static preference_dialog_edittext:I = 0x7f0d00e8
+
+.field public static preference_dropdown:I = 0x7f0d00e9
+
+.field public static preference_dropdown_material:I = 0x7f0d00ea
+
+.field public static preference_information:I = 0x7f0d00eb
+
+.field public static preference_information_material:I = 0x7f0d00ec
+
+.field public static preference_list_fragment:I = 0x7f0d00ed
+
+.field public static preference_material:I = 0x7f0d00ee
+
+.field public static preference_recyclerview:I = 0x7f0d00f1
+
+.field public static preference_widget_checkbox:I = 0x7f0d00f9
+
+.field public static preference_widget_seekbar:I = 0x7f0d00fa
+
+.field public static preference_widget_seekbar_material:I = 0x7f0d00fb
+
+.field public static preference_widget_switch:I = 0x7f0d00fc
+
+.field public static preference_widget_switch_compat:I = 0x7f0d00fd
+
+.field public static select_dialog_item_material:I = 0x7f0d0107
+
+.field public static select_dialog_multichoice_material:I = 0x7f0d0108
+
+.field public static select_dialog_singlechoice_material:I = 0x7f0d0109
+
+.field public static support_simple_spinner_dropdown_item:I = 0x7f0d010b

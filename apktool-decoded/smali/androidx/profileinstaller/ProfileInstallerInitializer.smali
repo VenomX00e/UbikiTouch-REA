@@ -1,16 +1,16 @@
 .class public Landroidx/profileinstaller/ProfileInstallerInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ls51;
+.implements Lr61;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Ls51;"
+        "Lr61;"
     }
 .end annotation
 
@@ -50,11 +50,11 @@
     move-result-object v0
 
     .line 9
-    new-instance v1, Lfg;
+    new-instance v1, Lhg;
 
     .line 10
     .line 11
-    invoke-direct {v1, p0, p1}, Lfg;-><init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
+    invoke-direct {v1, p0, p1}, Lhg;-><init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
 
     .line 12
     .line 13
@@ -64,7 +64,7 @@
     .line 15
     .line 16
     .line 17
-    new-instance p0, Ly90;
+    new-instance p0, Lfa0;
 
     .line 18
     .line 19
@@ -72,7 +72,7 @@
 
     .line 20
     .line 21
-    invoke-direct {p0, p1}, Ly90;-><init>(I)V
+    invoke-direct {p0, p1}, Lfa0;-><init>(I)V
 
     .line 22
     .line 23

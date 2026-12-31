@@ -1,112 +1,125 @@
-.class public final Lmc0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lll2;
+.class public Lmc0;
+.super Loa0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:Lml2;
-
-.field public final mpow:Lnc0;
+.field public f:I
 
 
 # direct methods
-.method public constructor <init>(Lml2;Lnc0;)V
+.method public constructor <init>(Lmj3;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Loa0;-><init>(Lmj3;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lmc0;->cjea:Lml2;
+    instance-of p1, p1, Lv31;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lmc0;->mpow:Lnc0;
+    if-eqz p1, :cond_0
 
     .line 7
     .line 8
+    const/4 p1, 0x2
+
+    .line 9
+    iput p1, p0, Loa0;->bgdu:I
+
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_0
+    const/4 p1, 0x3
+
+    .line 13
+    iput p1, p0, Loa0;->bgdu:I
+
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl()Ljava/util/Map;
-    .locals 0
+.method public final tfhs(I)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lmc0;->cjea:Lml2;
+    iget-boolean v0, p0, Loa0;->c:Z
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lml2;->nvkl()Ljava/util/Map;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
+    goto :goto_1
+
     .line 6
-    move-result-object p0
+    :cond_0
+    const/4 v0, 0x1
 
     .line 7
-    return-object p0
-.end method
+    iput-boolean v0, p0, Loa0;->c:Z
 
-.method public final rqym(Ljava/lang/Object;)Z
-    .locals 0
+    .line 8
+    .line 9
+    iput p1, p0, Loa0;->mpow:I
 
-    .line 1
-    iget-object p0, p0, Lmc0;->cjea:Lml2;
+    .line 10
+    .line 11
+    iget-object p0, p0, Loa0;->d:Ljava/util/ArrayList;
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lml2;->rqym(Ljava/lang/Object;)Z
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
 
-    .line 7
-    return p0
-.end method
+    .line 17
+    const/4 v0, 0x0
 
-.method public final tfhs(Ljava/lang/String;)Ljava/lang/Object;
-    .locals 0
+    .line 18
+    :goto_0
+    if-ge v0, p1, :cond_1
 
-    .line 1
-    iget-object p0, p0, Lmc0;->cjea:Lml2;
+    .line 19
+    .line 20
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lml2;->tfhs(Ljava/lang/String;)Ljava/lang/Object;
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v1
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    .line 24
+    add-int/lit8 v0, v0, 0x1
 
-    .line 7
-    return-object p0
-.end method
+    .line 25
+    .line 26
+    check-cast v1, Lma0;
 
-.method public final xwzp(Ljava/lang/String;Lex0;)Lkl2;
-    .locals 0
+    .line 27
+    .line 28
+    invoke-interface {v1, v1}, Lma0;->xwzp(Lma0;)V
 
-    .line 1
-    iget-object p0, p0, Lmc0;->cjea:Lml2;
+    .line 29
+    .line 30
+    .line 31
+    goto :goto_0
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Lml2;->xwzp(Ljava/lang/String;Lex0;)Lkl2;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
+    .line 32
+    :cond_1
+    :goto_1
+    return-void
 .end method

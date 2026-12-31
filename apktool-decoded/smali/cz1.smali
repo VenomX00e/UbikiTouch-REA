@@ -1,70 +1,251 @@
 .class public final Lcz1;
-.super Lnz1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
+.implements Landroid/view/View$OnAttachStateChangeListener;
 
 
-# static fields
-.field public static final nvkl:Lcz1;
+# instance fields
+.field public final a:Ljava/lang/Runnable;
+
+.field public final cjea:Landroid/view/View;
+
+.field public mpow:Landroid/view/ViewTreeObserver;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Landroid/view/View;Ljava/lang/Runnable;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lcz1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    const/4 v2, 0x3
+    iput-object p1, p0, Lcz1;->cjea:Landroid/view/View;
 
     .line 5
-    invoke-direct {v0, v1, v1, v2}, Lnz1;-><init>(III)V
+    .line 6
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    iput-object p1, p0, Lcz1;->mpow:Landroid/view/ViewTreeObserver;
+
+    .line 11
+    .line 12
+    iput-object p2, p0, Lcz1;->a:Ljava/lang/Runnable;
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public static xwzp(Landroid/view/View;Ljava/lang/Runnable;)V
+    .locals 1
+
+    .line 1
+    if-eqz p0, :cond_0
+
+    .line 2
+    .line 3
+    new-instance v0, Lcz1;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, p1}, Lcz1;-><init>(Landroid/view/View;Ljava/lang/Runnable;)V
 
     .line 6
     .line 7
     .line 8
-    sput-object v0, Lcz1;->nvkl:Lcz1;
+    invoke-virtual {p0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
     .line 9
     .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    invoke-virtual {p1, v0}, Landroid/view/ViewTreeObserver;->addOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p0, v0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    const-string p0, "view == null"
+
+    .line 20
+    .line 21
+    invoke-static {p0}, Ld52;->b(Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp(Lry0;Lsk;Lpv2;Ltg2;Loz1;)V
-    .locals 0
+.method public final onPreDraw()Z
+    .locals 2
 
     .line 1
-    iget p0, p3, Lpv2;->m:I
+    iget-object v0, p0, Lcz1;->mpow:Landroid/view/ViewTreeObserver;
 
     .line 2
     .line 3
-    new-instance p1, Lj;
+    invoke-virtual {v0}, Landroid/view/ViewTreeObserver;->isAlive()Z
 
     .line 4
     .line 5
-    const/4 p2, 0x5
-
     .line 6
-    invoke-direct {p1, p2, p4}, Lj;-><init>(ILjava/lang/Object;)V
+    move-result v0
 
     .line 7
+    iget-object v1, p0, Lcz1;->cjea:Landroid/view/View;
+
     .line 8
     .line 9
-    invoke-virtual {p3, p0, p1}, Lpv2;->g(ILux0;)V
+    if-eqz v0, :cond_0
 
     .line 10
     .line 11
-    .line 12
-    invoke-virtual {p3}, Lpv2;->A()Z
+    iget-object v0, p0, Lcz1;->mpow:Landroid/view/ViewTreeObserver;
 
+    .line 12
     .line 13
+    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
     .line 14
     .line 15
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    invoke-virtual {v1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
+    .line 22
+    .line 23
+    .line 24
+    :goto_0
+    invoke-virtual {v1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iget-object p0, p0, Lcz1;->a:Ljava/lang/Runnable;
+
+    .line 28
+    .line 29
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    .line 30
+    .line 31
+    .line 32
+    const/4 p0, 0x1
+
+    .line 33
+    return p0
+.end method
+
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    iput-object p1, p0, Lcz1;->mpow:Landroid/view/ViewTreeObserver;
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lcz1;->mpow:Landroid/view/ViewTreeObserver;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/ViewTreeObserver;->isAlive()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    iget-object v0, p0, Lcz1;->cjea:Landroid/view/View;
+
+    .line 8
+    .line 9
+    if-eqz p1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object p1, p0, Lcz1;->mpow:Landroid/view/ViewTreeObserver;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
+    .line 14
+    .line 15
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    invoke-virtual {p1, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
+    .line 22
+    .line 23
+    .line 24
+    :goto_0
+    invoke-virtual {v0, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    .line 25
+    .line 26
+    .line 27
     return-void
 .end method

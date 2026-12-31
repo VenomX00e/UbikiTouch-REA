@@ -1,144 +1,376 @@
-.class public final enum Lc52;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lc52;
+.super Landroid/text/style/ReplacementSpan;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final enum a:Lc52;
+# instance fields
+.field public a:I
 
-.field public static final synthetic b:[Lc52;
+.field public b:Z
 
-.field public static final enum cjea:Lc52;
+.field public cjea:Landroid/graphics/Paint$FontMetricsInt;
 
-.field public static final enum mpow:Lc52;
+.field public mpow:I
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 5
+# virtual methods
+.method public final draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lc52;
-
-    .line 2
-    .line 3
-    const-string v1, "Unknown"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Lc52;->cjea:Lc52;
-
-    .line 10
-    .line 11
-    new-instance v1, Lc52;
-
-    .line 12
-    .line 13
-    const-string v2, "Dispatching"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lc52;->mpow:Lc52;
-
-    .line 20
-    .line 21
-    new-instance v2, Lc52;
-
-    .line 22
-    .line 23
-    const-string v3, "NotDispatching"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lc52;->a:Lc52;
-
-    .line 30
-    .line 31
-    filled-new-array {v0, v1, v2}, [Lc52;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    sput-object v0, Lc52;->b:[Lc52;
-
-    .line 36
-    .line 37
-    new-instance v0, Lej0;
-
-    .line 38
-    .line 39
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lc52;
-    .locals 1
+.method public final getSize(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I
+    .locals 0
 
     .line 1
-    const-class v0, Lc52;
+    const/4 p2, 0x1
 
     .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iput-boolean p2, p0, Lc52;->b:Z
 
+    .line 3
     .line 4
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getTextSize()F
+
     .line 5
     .line 6
-    move-result-object p0
-
     .line 7
-    check-cast p0, Lc52;
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
 
     .line 8
     .line 9
-    return-object p0
+    .line 10
+    move-result-object p1
+
+    .line 11
+    iput-object p1, p0, Lc52;->cjea:Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Lc52;->xwzp()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Lc52;->xwzp()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p2
+
+    .line 23
+    iget p2, p2, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 24
+    .line 25
+    if-le p1, p2, :cond_0
+
+    .line 26
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :cond_0
+    const-string p1, "Invalid fontMetrics: line height can not be negative."
+
+    .line 29
+    .line 30
+    invoke-static {p1}, Lv61;->xwzp(Ljava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    :goto_0
+    const-wide/16 p1, 0x0
+
+    .line 34
+    .line 35
+    invoke-static {p1, p2}, Ljava/lang/Math;->ceil(D)D
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-wide p3
+
+    .line 39
+    double-to-float p3, p3
+
+    .line 40
+    float-to-int p3, p3
+
+    .line 41
+    iput p3, p0, Lc52;->mpow:I
+
+    .line 42
+    .line 43
+    invoke-static {p1, p2}, Ljava/lang/Math;->ceil(D)D
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-wide p1
+
+    .line 47
+    double-to-float p1, p1
+
+    .line 48
+    float-to-int p1, p1
+
+    .line 49
+    iput p1, p0, Lc52;->a:I
+
+    .line 50
+    .line 51
+    if-eqz p5, :cond_2
+
+    .line 52
+    .line 53
+    invoke-virtual {p0}, Lc52;->xwzp()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p1
+
+    .line 57
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 58
+    .line 59
+    iput p1, p5, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 60
+    .line 61
+    invoke-virtual {p0}, Lc52;->xwzp()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p1
+
+    .line 65
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    .line 66
+    .line 67
+    iput p1, p5, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    .line 68
+    .line 69
+    invoke-virtual {p0}, Lc52;->xwzp()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p1
+
+    .line 73
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->leading:I
+
+    .line 74
+    .line 75
+    iput p1, p5, Landroid/graphics/Paint$FontMetricsInt;->leading:I
+
+    .line 76
+    .line 77
+    iget p1, p5, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 78
+    .line 79
+    invoke-virtual {p0}, Lc52;->rqym()I
+
+    .line 80
+    .line 81
+    .line 82
+    move-result p2
+
+    .line 83
+    neg-int p2, p2
+
+    .line 84
+    if-le p1, p2, :cond_1
+
+    .line 85
+    .line 86
+    invoke-virtual {p0}, Lc52;->rqym()I
+
+    .line 87
+    .line 88
+    .line 89
+    move-result p1
+
+    .line 90
+    neg-int p1, p1
+
+    .line 91
+    iput p1, p5, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 92
+    .line 93
+    :cond_1
+    invoke-virtual {p0}, Lc52;->xwzp()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object p1
+
+    .line 97
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->top:I
+
+    .line 98
+    .line 99
+    iget p2, p5, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 100
+    .line 101
+    invoke-static {p1, p2}, Ljava/lang/Math;->min(II)I
+
+    .line 102
+    .line 103
+    .line 104
+    move-result p1
+
+    .line 105
+    iput p1, p5, Landroid/graphics/Paint$FontMetricsInt;->top:I
+
+    .line 106
+    .line 107
+    invoke-virtual {p0}, Lc52;->xwzp()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object p1
+
+    .line 111
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
+
+    .line 112
+    .line 113
+    iget p2, p5, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    .line 114
+    .line 115
+    invoke-static {p1, p2}, Ljava/lang/Math;->max(II)I
+
+    .line 116
+    .line 117
+    .line 118
+    move-result p1
+
+    .line 119
+    iput p1, p5, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
+
+    .line 120
+    .line 121
+    :cond_2
+    invoke-virtual {p0}, Lc52;->nvkl()I
+
+    .line 122
+    .line 123
+    .line 124
+    move-result p0
+
+    .line 125
+    return p0
 .end method
 
-.method public static values()[Lc52;
+.method public final nvkl()I
     .locals 1
 
     .line 1
-    sget-object v0, Lc52;->b:[Lc52;
+    iget-boolean v0, p0, Lc52;->b:Z
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    const-string v0, "PlaceholderSpan is not laid out yet."
 
+    .line 6
     .line 7
-    check-cast v0, [Lc52;
+    invoke-static {v0}, Lv61;->rqym(Ljava/lang/String;)V
 
     .line 8
     .line 9
-    return-object v0
+    .line 10
+    :cond_0
+    iget p0, p0, Lc52;->mpow:I
+
+    .line 11
+    .line 12
+    return p0
+.end method
+
+.method public final rqym()I
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lc52;->b:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const-string v0, "PlaceholderSpan is not laid out yet."
+
+    .line 6
+    .line 7
+    invoke-static {v0}, Lv61;->rqym(Ljava/lang/String;)V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    iget p0, p0, Lc52;->a:I
+
+    .line 11
+    .line 12
+    return p0
+.end method
+
+.method public final xwzp()Landroid/graphics/Paint$FontMetricsInt;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lc52;->cjea:Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    return-object p0
+
+    .line 6
+    :cond_0
+    const-string p0, "fontMetrics"
+
+    .line 7
+    .line 8
+    invoke-static {p0}, Lq81;->J(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    const/4 p0, 0x0
+
+    .line 12
+    throw p0
 .end method

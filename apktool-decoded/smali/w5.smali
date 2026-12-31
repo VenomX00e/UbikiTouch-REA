@@ -1,33 +1,39 @@
 .class public final synthetic Lw5;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lux0;
+.implements Lay0;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:F
 
-.field public final synthetic b:Lv4;
+.field public final synthetic b:Ljava/util/Map;
 
-.field public final synthetic c:Z
+.field public final synthetic c:Ljava/util/Map;
 
-.field public final synthetic cjea:Lj83;
+.field public final synthetic cjea:Lps1;
 
-.field public final synthetic d:Lnt0;
+.field public final synthetic d:Lps1;
 
-.field public final synthetic e:Ljava/util/Set;
+.field public final synthetic e:J
 
-.field public final synthetic f:Lgx0;
+.field public final synthetic f:Lps1;
 
-.field public final synthetic g:Lex0;
+.field public final synthetic g:Lps1;
 
-.field public final synthetic mpow:Lt4;
+.field public final synthetic h:[Ly91;
+
+.field public final synthetic i:Ls50;
+
+.field public final synthetic j:Lv12;
+
+.field public final synthetic mpow:Lha0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lj83;Lt4;ILv4;ZLnt0;Ljava/util/Set;Lgx0;Lex0;I)V
+.method public synthetic constructor <init>(Lps1;Lha0;FLjava/util/Map;Ljava/util/Map;Lps1;JLps1;Lps1;[Ly91;Ls50;Lv12;)V
     .locals 0
 
     .line 1
@@ -36,122 +42,127 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lw5;->cjea:Lj83;
+    iput-object p1, p0, Lw5;->cjea:Lps1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lw5;->mpow:Lt4;
+    iput-object p2, p0, Lw5;->mpow:Lha0;
 
     .line 7
     .line 8
-    iput p3, p0, Lw5;->a:I
+    iput p3, p0, Lw5;->a:F
 
     .line 9
     .line 10
-    iput-object p4, p0, Lw5;->b:Lv4;
+    iput-object p4, p0, Lw5;->b:Ljava/util/Map;
 
     .line 11
     .line 12
-    iput-boolean p5, p0, Lw5;->c:Z
+    iput-object p5, p0, Lw5;->c:Ljava/util/Map;
 
     .line 13
     .line 14
-    iput-object p6, p0, Lw5;->d:Lnt0;
+    iput-object p6, p0, Lw5;->d:Lps1;
 
     .line 15
     .line 16
-    iput-object p7, p0, Lw5;->e:Ljava/util/Set;
+    iput-wide p7, p0, Lw5;->e:J
 
     .line 17
     .line 18
-    iput-object p8, p0, Lw5;->f:Lgx0;
+    iput-object p9, p0, Lw5;->f:Lps1;
 
     .line 19
     .line 20
-    iput-object p9, p0, Lw5;->g:Lex0;
+    iput-object p10, p0, Lw5;->g:Lps1;
 
     .line 21
     .line 22
+    iput-object p11, p0, Lw5;->h:[Ly91;
+
+    .line 23
+    .line 24
+    iput-object p12, p0, Lw5;->i:Ls50;
+
+    .line 25
+    .line 26
+    iput-object p13, p0, Lw5;->j:Lv12;
+
+    .line 27
+    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 11
+.method public final invoke()Ljava/lang/Object;
+    .locals 14
 
     .line 1
-    move-object v9, p1
+    iget-object v0, p0, Lw5;->cjea:Lps1;
 
     .line 2
-    check-cast v9, Lmy0;
-
     .line 3
-    .line 4
-    check-cast p2, Ljava/lang/Integer;
+    invoke-static {v0}, Ln6;->bgdu(Lps1;)V
 
+    .line 4
     .line 5
     .line 6
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v13, 0x1
 
     .line 7
+    iget-object v1, p0, Lw5;->mpow:Lha0;
+
     .line 8
     .line 9
-    const/4 p1, 0x1
+    iget v2, p0, Lw5;->a:F
 
     .line 10
-    invoke-static {p1}, Lu61;->B(I)I
-
     .line 11
+    iget-object v3, p0, Lw5;->b:Ljava/util/Map;
+
     .line 12
     .line 13
-    move-result v10
+    iget-object v4, p0, Lw5;->c:Ljava/util/Map;
 
     .line 14
-    iget-object v0, p0, Lw5;->cjea:Lj83;
-
     .line 15
+    iget-object v5, p0, Lw5;->d:Lps1;
+
     .line 16
-    iget-object v1, p0, Lw5;->mpow:Lt4;
-
     .line 17
+    iget-wide v6, p0, Lw5;->e:J
+
     .line 18
-    iget v2, p0, Lw5;->a:I
-
     .line 19
+    iget-object v8, p0, Lw5;->f:Lps1;
+
     .line 20
-    iget-object v3, p0, Lw5;->b:Lv4;
-
     .line 21
+    iget-object v9, p0, Lw5;->g:Lps1;
+
     .line 22
-    iget-boolean v4, p0, Lw5;->c:Z
-
     .line 23
+    iget-object v10, p0, Lw5;->h:[Ly91;
+
     .line 24
-    iget-object v5, p0, Lw5;->d:Lnt0;
-
     .line 25
+    iget-object v11, p0, Lw5;->i:Ls50;
+
     .line 26
-    iget-object v6, p0, Lw5;->e:Ljava/util/Set;
-
     .line 27
+    iget-object v12, p0, Lw5;->j:Lv12;
+
     .line 28
-    iget-object v7, p0, Lw5;->f:Lgx0;
-
     .line 29
-    .line 30
-    iget-object v8, p0, Lw5;->g:Lex0;
+    invoke-static/range {v1 .. v13}, Ln6;->tfhs(Lha0;FLjava/util/Map;Ljava/util/Map;Lps1;JLps1;Lps1;[Ly91;Ls50;Lv12;Z)V
 
+    .line 30
     .line 31
     .line 32
-    invoke-static/range {v0 .. v10}, Ll6;->xwzp(Lj83;Lt4;ILv4;ZLnt0;Ljava/util/Set;Lgx0;Lex0;Lmy0;I)V
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     .line 33
     .line 34
-    .line 35
-    sget-object p0, Ltb3;->xwzp:Ltb3;
-
-    .line 36
-    .line 37
     return-object p0
 .end method

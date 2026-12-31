@@ -1,339 +1,249 @@
 .class public final Ln93;
-.super Lj93;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/Iterator;
+.implements Lab1;
 
 
 # instance fields
-.field public final synthetic rqym:Lj93;
+.field public final cjea:Ljava/util/ArrayList;
 
-.field public final synthetic xwzp:I
+.field public mpow:Ljava/util/Iterator;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lj93;I)V
-    .locals 0
+.method public constructor <init>(Ljava/util/Iterator;)V
+    .locals 1
 
     .line 1
-    iput p2, p0, Ln93;->xwzp:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ln93;->rqym:Lj93;
-
     .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 8
+    .line 9
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object v0, p0, Ln93;->cjea:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    iput-object p1, p0, Ln93;->mpow:Ljava/util/Iterator;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl(Lz91;Ljava/lang/Object;)V
-    .locals 4
+.method public final hasNext()Z
+    .locals 0
 
     .line 1
-    iget v0, p0, Ln93;->xwzp:I
+    iget-object p0, p0, Ln93;->mpow:Ljava/util/Iterator;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ln93;->rqym:Lj93;
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    move-result p0
+
     .line 7
-    .line 8
-    check-cast p2, Ljava/util/concurrent/atomic/AtomicLong;
-
-    .line 9
-    .line 10
-    invoke-virtual {p2}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-wide v0
-
-    .line 14
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p2
-
-    .line 18
-    invoke-virtual {p0, p1, p2}, Lj93;->nvkl(Lz91;Ljava/lang/Object;)V
-
-    .line 19
-    .line 20
-    .line 21
-    return-void
-
-    .line 22
-    :pswitch_0
-    check-cast p2, Ljava/util/concurrent/atomic/AtomicLongArray;
-
-    .line 23
-    .line 24
-    invoke-virtual {p1}, Lz91;->rqym()V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-virtual {p2}, Ljava/util/concurrent/atomic/AtomicLongArray;->length()I
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v0
-
-    .line 31
-    const/4 v1, 0x0
-
-    .line 32
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 33
-    .line 34
-    invoke-virtual {p2, v1}, Ljava/util/concurrent/atomic/AtomicLongArray;->get(I)J
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-wide v2
-
-    .line 38
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v2
-
-    .line 42
-    invoke-virtual {p0, p1, v2}, Lj93;->nvkl(Lz91;Ljava/lang/Object;)V
-
-    .line 43
-    .line 44
-    .line 45
-    add-int/lit8 v1, v1, 0x1
-
-    .line 46
-    .line 47
-    goto :goto_0
-
-    .line 48
-    :cond_0
-    invoke-virtual {p1}, Lz91;->bgdu()V
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    nop
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method
 
-.method public final rqym(Lx91;)Ljava/lang/Object;
+.method public final next()Ljava/lang/Object;
     .locals 4
 
     .line 1
-    iget v0, p0, Ln93;->xwzp:I
+    iget-object v0, p0, Ln93;->mpow:Ljava/util/Iterator;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ln93;->rqym:Lj93;
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    move-result-object v0
+
     .line 7
+    move-object v1, v0
+
     .line 8
-    invoke-virtual {p0, p1}, Lj93;->rqym(Lx91;)Ljava/lang/Object;
+    check-cast v1, Landroid/view/View;
 
     .line 9
     .line 10
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 11
-    move-result-object p0
-
     .line 12
-    check-cast p0, Ljava/lang/Number;
-
     .line 13
-    .line 14
-    new-instance p1, Ljava/util/concurrent/atomic/AtomicLong;
+    instance-of v2, v1, Landroid/view/ViewGroup;
 
+    .line 14
     .line 15
+    const/4 v3, 0x0
+
     .line 16
-    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
+    if-eqz v2, :cond_0
 
     .line 17
     .line 18
-    .line 19
-    move-result-wide v0
+    check-cast v1, Landroid/view/ViewGroup;
 
+    .line 19
     .line 20
-    invoke-direct {p1, v0, v1}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
+    goto :goto_0
 
     .line 21
-    .line 22
-    .line 23
-    return-object p1
+    :cond_0
+    move-object v1, v3
 
+    .line 22
+    :goto_0
+    if-eqz v1, :cond_1
+
+    .line 23
     .line 24
-    :pswitch_0
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v3, Ljl;
 
     .line 25
     .line 26
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v3, v1}, Ljl;-><init>(Landroid/view/ViewGroup;)V
 
     .line 27
     .line 28
     .line 29
-    invoke-virtual {p1}, Lx91;->xwzp()V
+    :cond_1
+    iget-object v1, p0, Ln93;->cjea:Ljava/util/ArrayList;
 
     .line 30
     .line 31
-    .line 32
-    :goto_0
-    invoke-virtual {p1}, Lx91;->b()Z
+    if-eqz v3, :cond_2
 
+    .line 32
     .line 33
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
     .line 34
     .line 35
-    move-result v1
-
     .line 36
-    if-eqz v1, :cond_0
+    move-result v2
 
     .line 37
-    .line 38
-    invoke-virtual {p0, p1}, Lj93;->rqym(Lx91;)Ljava/lang/Object;
+    if-eqz v2, :cond_2
 
+    .line 38
     .line 39
+    iget-object v2, p0, Ln93;->mpow:Ljava/util/Iterator;
+
     .line 40
     .line 41
-    move-result-object v1
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 42
-    check-cast v1, Ljava/lang/Number;
-
     .line 43
     .line 44
-    invoke-virtual {v1}, Ljava/lang/Number;->longValue()J
+    iput-object v3, p0, Ln93;->mpow:Ljava/util/Iterator;
 
     .line 45
     .line 46
+    return-object v0
+
     .line 47
-    move-result-wide v1
+    :cond_2
+    :goto_1
+    iget-object v2, p0, Ln93;->mpow:Ljava/util/Iterator;
 
     .line 48
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 49
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
     .line 50
     .line 51
-    move-result-object v1
-
     .line 52
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result v2
 
     .line 53
+    if-nez v2, :cond_3
+
     .line 54
     .line 55
-    goto :goto_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
     .line 56
-    :cond_0
-    invoke-virtual {p1}, Lx91;->bgdu()V
-
     .line 57
     .line 58
+    move-result v2
+
     .line 59
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    if-nez v2, :cond_3
 
     .line 60
     .line 61
+    invoke-static {v1}, Lkotlin/collections/CollectionsKt;->last(Ljava/util/List;)Ljava/lang/Object;
+
     .line 62
-    move-result p0
-
     .line 63
-    new-instance p1, Ljava/util/concurrent/atomic/AtomicLongArray;
-
     .line 64
+    move-result-object v2
+
     .line 65
-    invoke-direct {p1, p0}, Ljava/util/concurrent/atomic/AtomicLongArray;-><init>(I)V
+    check-cast v2, Ljava/util/Iterator;
 
     .line 66
     .line 67
-    .line 68
-    const/4 v1, 0x0
+    iput-object v2, p0, Ln93;->mpow:Ljava/util/Iterator;
 
+    .line 68
     .line 69
-    :goto_1
-    if-ge v1, p0, :cond_1
+    invoke-static {v1}, Lkotlin/collections/CollectionsKt;->g(Ljava/util/ArrayList;)V
 
     .line 70
     .line 71
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 72
-    .line 73
-    .line 74
-    move-result-object v2
-
-    .line 75
-    check-cast v2, Ljava/lang/Long;
-
-    .line 76
-    .line 77
-    invoke-virtual {v2}, Ljava/lang/Long;->longValue()J
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-wide v2
-
-    .line 81
-    invoke-virtual {p1, v1, v2, v3}, Ljava/util/concurrent/atomic/AtomicLongArray;->set(IJ)V
-
-    .line 82
-    .line 83
-    .line 84
-    add-int/lit8 v1, v1, 0x1
-
-    .line 85
-    .line 86
     goto :goto_1
 
-    .line 87
-    :cond_1
-    return-object p1
+    .line 73
+    :cond_3
+    return-object v0
+.end method
 
-    .line 88
-    nop
+.method public final remove()V
+    .locals 1
 
-    .line 89
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
 .end method

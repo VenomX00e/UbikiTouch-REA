@@ -1,42 +1,24 @@
 .class public abstract Lc20;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final xwzp:Lxy2;
+.field public static final xwzp:Lt32;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
     .line 1
-    new-instance v0, Lrc;
+    sget-object v0, Lt32;->b:Lt32;
 
     .line 2
     .line 3
-    const/16 v1, 0x9
+    sput-object v0, Lc20;->xwzp:Lt32;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lrc;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    new-instance v1, Lxy2;
-
-    .line 9
-    .line 10
-    invoke-direct {v1, v0}, Lf82;-><init>(Lex0;)V
-
-    .line 11
-    .line 12
-    .line 13
-    sput-object v1, Lc20;->xwzp:Lxy2;
-
-    .line 14
-    .line 15
     return-void
 .end method

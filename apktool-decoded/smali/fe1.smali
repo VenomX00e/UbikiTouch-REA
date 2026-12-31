@@ -1,126 +1,110 @@
-.class public final enum Lfe1;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lfe1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lay0;
 
 
-# static fields
-.field public static final synthetic cjea:[Lfe1;
+# instance fields
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Lye1;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(Lye1;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lfe1;
+    iput p2, p0, Lfe1;->cjea:I
 
     .line 2
     .line 3
-    const-string v1, "SYNCHRONIZED"
+    iput-object p1, p0, Lfe1;->mpow:Lye1;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
     .line 8
-    .line 9
-    new-instance v1, Lfe1;
-
-    .line 10
-    .line 11
-    const-string v2, "PUBLICATION"
-
-    .line 12
-    .line 13
-    const/4 v3, 0x1
-
-    .line 14
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 15
-    .line 16
-    .line 17
-    new-instance v2, Lfe1;
-
-    .line 18
-    .line 19
-    const-string v3, "NONE"
-
-    .line 20
-    .line 21
-    const/4 v4, 0x2
-
-    .line 22
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 23
-    .line 24
-    .line 25
-    filled-new-array {v0, v1, v2}, [Lfe1;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    sput-object v0, Lfe1;->cjea:[Lfe1;
-
-    .line 30
-    .line 31
-    new-instance v0, Lej0;
-
-    .line 32
-    .line 33
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lfe1;
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
     .locals 1
 
     .line 1
-    const-class v0, Lfe1;
+    iget v0, p0, Lfe1;->cjea:I
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget-object p0, p0, Lfe1;->mpow:Lye1;
 
     .line 4
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
+    .line 7
+    .line 8
+    iget-object p0, p0, Lye1;->d:Lz12;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Lz12;->getValue()Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
     move-result-object p0
 
-    .line 7
-    check-cast p0, Lfe1;
+    .line 14
+    check-cast p0, Lue1;
 
-    .line 8
-    .line 9
+    .line 15
+    .line 16
+    iget p0, p0, Lue1;->d:I
+
+    .line 17
+    .line 18
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
     return-object p0
-.end method
 
-.method public static values()[Lfe1;
-    .locals 1
+    .line 23
+    :pswitch_0
+    invoke-virtual {p0}, Lye1;->mpow()Lue1;
 
-    .line 1
-    sget-object v0, Lfe1;->cjea:[Lfe1;
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p0
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 27
+    iget p0, p0, Lue1;->h:I
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 28
+    .line 29
+    goto :goto_0
 
-    .line 7
-    check-cast v0, [Lfe1;
+    .line 30
+    nop
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 31
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

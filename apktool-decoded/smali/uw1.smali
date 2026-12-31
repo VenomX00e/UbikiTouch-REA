@@ -1,69 +1,245 @@
 .class public final Luw1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lk93;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final bgdu:I
+
+.field public final cjea:Ljava/lang/CharSequence;
+
+.field public final mpow:Landroid/app/PendingIntent;
+
+.field public final nvkl:Z
+
+.field public rqym:Landroidx/core/graphics/drawable/IconCompat;
+
+.field public final tfhs:Z
+
+.field public final xwzp:Landroid/os/Bundle;
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 0
+.method public constructor <init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+    .locals 7
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    if-nez p1, :cond_0
+
     .line 3
     .line 4
-    iput p1, p0, Luw1;->cjea:I
+    move-object p1, v0
 
     .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final xwzp(Lw01;Lsa3;)Lj93;
-    .locals 1
-
-    .line 1
-    iget-object p2, p2, Lsa3;->xwzp:Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    const-class v0, Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    if-ne p2, v0, :cond_0
+    goto :goto_0
 
     .line 6
+    :cond_0
+    invoke-static {p1}, Landroidx/core/graphics/drawable/IconCompat;->nvkl(I)Landroidx/core/graphics/drawable/IconCompat;
+
     .line 7
-    new-instance p2, Lvw1;
-
     .line 8
     .line 9
-    iget p0, p0, Luw1;->cjea:I
+    move-result-object p1
 
     .line 10
-    .line 11
-    invoke-direct {p2, p1, p0}, Lvw1;-><init>(Lw01;I)V
+    :goto_0
+    new-instance v1, Landroid/os/Bundle;
 
+    .line 11
     .line 12
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
+
     .line 13
     .line 14
-    return-object p2
-
     .line 15
-    :cond_0
-    const/4 p0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 16
-    return-object p0
+    .line 17
+    .line 18
+    const/4 v2, 0x1
+
+    .line 19
+    iput-boolean v2, p0, Luw1;->tfhs:Z
+
+    .line 20
+    .line 21
+    iput-object p1, p0, Luw1;->rqym:Landroidx/core/graphics/drawable/IconCompat;
+
+    .line 22
+    .line 23
+    if-eqz p1, :cond_3
+
+    .line 24
+    .line 25
+    iget v3, p1, Landroidx/core/graphics/drawable/IconCompat;->xwzp:I
+
+    .line 26
+    .line 27
+    const/4 v4, -0x1
+
+    .line 28
+    if-ne v3, v4, :cond_2
+
+    .line 29
+    .line 30
+    iget-object v3, p1, Landroidx/core/graphics/drawable/IconCompat;->rqym:Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    sget v5, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 33
+    .line 34
+    const/16 v6, 0x1c
+
+    .line 35
+    .line 36
+    if-lt v5, v6, :cond_1
+
+    .line 37
+    .line 38
+    invoke-static {v3}, Lz90;->g(Ljava/lang/Object;)I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v3
+
+    .line 42
+    goto :goto_2
+
+    .line 43
+    :cond_1
+    :try_start_0
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v5
+
+    .line 47
+    const-string v6, "getType"
+
+    .line 48
+    .line 49
+    invoke-virtual {v5, v6, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v5
+
+    .line 53
+    invoke-virtual {v5, v3, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object v0
+
+    .line 57
+    check-cast v0, Ljava/lang/Integer;
+
+    .line 58
+    .line 59
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v3
+    :try_end_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 63
+    goto :goto_2
+
+    .line 64
+    :catch_0
+    invoke-static {v3}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 65
+    .line 66
+    .line 67
+    goto :goto_1
+
+    .line 68
+    :catch_1
+    invoke-static {v3}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_1
+
+    .line 72
+    :catch_2
+    invoke-static {v3}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 73
+    .line 74
+    .line 75
+    :goto_1
+    move v3, v4
+
+    .line 76
+    :cond_2
+    :goto_2
+    const/4 v0, 0x2
+
+    .line 77
+    if-ne v3, v0, :cond_3
+
+    .line 78
+    .line 79
+    invoke-virtual {p1}, Landroidx/core/graphics/drawable/IconCompat;->tfhs()I
+
+    .line 80
+    .line 81
+    .line 82
+    move-result p1
+
+    .line 83
+    iput p1, p0, Luw1;->bgdu:I
+
+    .line 84
+    .line 85
+    :cond_3
+    invoke-static {p2}, Lww1;->rqym(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object p1
+
+    .line 89
+    iput-object p1, p0, Luw1;->cjea:Ljava/lang/CharSequence;
+
+    .line 90
+    .line 91
+    iput-object p3, p0, Luw1;->mpow:Landroid/app/PendingIntent;
+
+    .line 92
+    .line 93
+    iput-object v1, p0, Luw1;->xwzp:Landroid/os/Bundle;
+
+    .line 94
+    .line 95
+    iput-boolean v2, p0, Luw1;->nvkl:Z
+
+    .line 96
+    .line 97
+    iput-boolean v2, p0, Luw1;->tfhs:Z
+
+    .line 98
+    .line 99
+    return-void
 .end method

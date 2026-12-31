@@ -1,83 +1,66 @@
 .class public final Ll72;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lsr1;
-.implements Lp50;
+.super Lah2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:Lsr1;
+.field public final a:Landroidx/recyclerview/widget/RecyclerView;
 
-.field public final mpow:Lg50;
+.field public final b:Lzg2;
+
+.field public final c:Lbq;
 
 
 # direct methods
-.method public constructor <init>(Lsr1;Lg50;)V
-    .locals 0
+.method public constructor <init>(Landroidx/recyclerview/widget/RecyclerView;)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Lah2;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ll72;->cjea:Lsr1;
+    iget-object v0, p0, Lah2;->mpow:Lzg2;
 
     .line 5
     .line 6
-    iput-object p2, p0, Ll72;->mpow:Lg50;
+    iput-object v0, p0, Ll72;->b:Lzg2;
 
     .line 7
     .line 8
+    new-instance v0, Lbq;
+
+    .line 9
+    .line 10
+    const/4 v1, 0x6
+
+    .line 11
+    invoke-direct {v0, v1, p0}, Lbq;-><init>(ILjava/lang/Object;)V
+
+    .line 12
+    .line 13
+    .line 14
+    iput-object v0, p0, Ll72;->c:Lbq;
+
+    .line 15
+    .line 16
+    iput-object p1, p0, Ll72;->a:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu()Lg50;
+.method public final xwzp()Lj0;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Ll72;->mpow:Lg50;
+    iget-object p0, p0, Ll72;->c:Lbq;
 
     .line 2
     .line 3
     return-object p0
-.end method
-
-.method public final getValue()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll72;->cjea:Lsr1;
-
-    .line 2
-    .line 3
-    invoke-interface {p0}, Liy2;->getValue()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final setValue(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ll72;->cjea:Lsr1;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1}, Lsr1;->setValue(Ljava/lang/Object;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
 .end method

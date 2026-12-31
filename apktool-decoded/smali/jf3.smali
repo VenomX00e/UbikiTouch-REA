@@ -1,129 +1,116 @@
-.class public final Ljf3;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Ljf3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final synthetic g:I
+# interfaces
+.implements Lqy0;
 
 
 # instance fields
-.field public final e:Landroidx/appcompat/widget/AppCompatImageView;
+.field public final synthetic cjea:I
 
-.field public f:J
+.field public final synthetic mpow:[Lt31;
 
 
 # direct methods
-.method public constructor <init>(Lr70;Landroid/view/View;Landroidx/appcompat/widget/AppCompatImageView;)V
-    .locals 1
+.method public synthetic constructor <init>([Lt31;I)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    iput p2, p0, Ljf3;->cjea:I
 
     .line 2
-    invoke-direct {p0, p2, v0, p1}, Lef3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
-
     .line 3
+    iput-object p1, p0, Ljf3;->mpow:[Lt31;
+
     .line 4
     .line 5
-    iput-object p3, p0, Ljf3;->e:Landroidx/appcompat/widget/AppCompatImageView;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final tfhs()Z
-    .locals 4
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    monitor-enter p0
+    iget v0, p0, Ljf3;->cjea:I
 
     .line 2
-    :try_start_0
-    iget-wide v0, p0, Ljf3;->f:J
-
     .line 3
+    iget-object p0, p0, Ljf3;->mpow:[Lt31;
+
     .line 4
-    const-wide/16 v2, 0x0
-
     .line 5
+    check-cast p1, Ly42;
+
     .line 6
-    cmp-long v0, v0, v2
-
     .line 7
+    check-cast p2, Ljava/lang/Float;
+
     .line 8
-    if-eqz v0, :cond_0
-
     .line 9
+    invoke-virtual {p2}, Ljava/lang/Float;->floatValue()F
+
     .line 10
-    const/4 v0, 0x1
-
     .line 11
-    monitor-exit p0
-
     .line 12
-    return v0
+    move-result p2
 
     .line 13
-    :catchall_0
-    move-exception v0
+    packed-switch v0, :pswitch_data_0
 
     .line 14
-    goto :goto_0
-
     .line 15
-    :cond_0
-    monitor-exit p0
-
     .line 16
-    const/4 p0, 0x0
+    const/4 v0, 0x1
 
     .line 17
-    return p0
+    invoke-static {p1, v0, p0, p2}, Lpl2;->nvkl(Ly42;Z[Lt31;F)F
 
     .line 18
-    :goto_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 19
-    throw v0
-.end method
+    .line 20
+    move-result p0
 
-.method public final xwzp()V
-    .locals 2
+    .line 21
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    .line 1
-    monitor-enter p0
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
 
-    .line 2
-    const-wide/16 v0, 0x0
+    .line 25
+    return-object p0
 
-    .line 3
-    .line 4
-    :try_start_0
-    iput-wide v0, p0, Ljf3;->f:J
+    .line 26
+    :pswitch_0
+    const/4 v0, 0x0
 
-    .line 5
-    .line 6
-    monitor-exit p0
+    .line 27
+    invoke-static {p1, v0, p0, p2}, Lpl2;->nvkl(Ly42;Z[Lt31;F)F
 
-    .line 7
-    return-void
+    .line 28
+    .line 29
+    .line 30
+    move-result p0
 
-    .line 8
-    :catchall_0
-    move-exception v0
+    .line 31
+    goto :goto_0
 
-    .line 9
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 32
+    nop
 
-    .line 10
-    throw v0
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

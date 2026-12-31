@@ -1,35 +1,47 @@
 .class public abstract Lki3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final nvkl:Z
+
+.field public static rqym:Ljava/lang/reflect/Method;
+
+.field public static xwzp:Z
 
 
 # direct methods
-.method public static rqym(Landroid/view/Window$Callback;Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-interface {p0, p1, p2}, Landroid/view/Window$Callback;->onWindowStartingActionMode(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
+    const/16 v1, 0x1b
+
     .line 4
-    move-result-object p0
-
     .line 5
-    return-object p0
-.end method
+    if-lt v0, v1, :cond_0
 
-.method public static xwzp(Landroid/view/Window$Callback;Landroid/view/SearchEvent;)Z
-    .locals 0
+    .line 6
+    .line 7
+    const/4 v0, 0x1
 
-    .line 1
-    invoke-interface {p0, p1}, Landroid/view/Window$Callback;->onSearchRequested(Landroid/view/SearchEvent;)Z
+    .line 8
+    goto :goto_0
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 9
+    :cond_0
+    const/4 v0, 0x0
 
-    .line 5
-    return p0
+    .line 10
+    :goto_0
+    sput-boolean v0, Lki3;->nvkl:Z
+
+    .line 11
+    .line 12
+    return-void
 .end method

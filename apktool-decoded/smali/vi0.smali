@@ -1,319 +1,111 @@
-.class public final Lvi0;
-.super Lra1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lvi0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lgx0;
+.implements Ltw;
 
 
 # instance fields
-.field public final synthetic a:J
+.field public final synthetic cjea:I
 
-.field public final synthetic b:J
-
-.field public final synthetic c:Lc42;
-
-.field public final synthetic cjea:Lyi0;
-
-.field public final synthetic d:J
-
-.field public final synthetic e:Loi0;
-
-.field public final synthetic mpow:Liy2;
+.field public final synthetic mpow:Lzi0;
 
 
 # direct methods
-.method public constructor <init>(Lyi0;Lg73;JJJLc42;JLoi0;)V
+.method public synthetic constructor <init>(Lzi0;I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lvi0;->cjea:Lyi0;
+    iput p2, p0, Lvi0;->cjea:I
 
     .line 2
     .line 3
-    iput-object p2, p0, Lvi0;->mpow:Liy2;
+    iput-object p1, p0, Lvi0;->mpow:Lzi0;
 
     .line 4
     .line 5
-    iput-wide p5, p0, Lvi0;->a:J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    iput-wide p7, p0, Lvi0;->b:J
-
     .line 8
-    .line 9
-    iput-object p9, p0, Lvi0;->c:Lc42;
-
-    .line 10
-    .line 11
-    iput-wide p10, p0, Lvi0;->d:J
-
-    .line 12
-    .line 13
-    iput-object p12, p0, Lvi0;->e:Loi0;
-
-    .line 14
-    .line 15
-    const/4 p1, 0x1
-
-    .line 16
-    invoke-direct {p0, p1}, Lra1;-><init>(I)V
-
-    .line 17
-    .line 18
-    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 13
+.method public final tfhs()V
+    .locals 2
 
     .line 1
-    check-cast p1, Lb42;
+    iget v0, p0, Lvi0;->cjea:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lvi0;->cjea:Lyi0;
+    iget-object p0, p0, Lvi0;->mpow:Lzi0;
 
     .line 4
     .line 5
-    iget-object v1, v0, Lyi0;->s:Lit2;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    const-wide/16 v2, 0x0
-
     .line 8
+    iget-object v0, p0, Lzi0;->e:Lcom/google/android/material/internal/CheckableImageButton;
+
     .line 9
-    iget-object v4, p0, Lvi0;->mpow:Liy2;
-
     .line 10
+    iget-object p0, p0, Lzi0;->m:Landroid/view/View$OnLongClickListener;
+
     .line 11
-    if-eqz v4, :cond_0
-
     .line 12
-    .line 13
-    invoke-interface {v4}, Liy2;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, Landroid/view/View;->getContentDescription()Ljava/lang/CharSequence;
 
+    .line 13
     .line 14
     .line 15
+    move-result-object v1
+
     .line 16
-    move-result-object v4
+    invoke-static {v0, p0, v1}, Ltk1;->a0(Lcom/google/android/material/internal/CheckableImageButton;Landroid/view/View$OnLongClickListener;Ljava/lang/CharSequence;)V
 
     .line 17
-    check-cast v4, Lb71;
-
     .line 18
     .line 19
-    iget-wide v4, v4, Lb71;->xwzp:J
+    return-void
 
     .line 20
-    .line 21
-    goto :goto_0
+    :pswitch_0
+    iget-object v0, p0, Lzi0;->a:Lcom/google/android/material/internal/CheckableImageButton;
 
+    .line 21
     .line 22
-    :cond_0
-    move-wide v4, v2
+    iget-object p0, p0, Lzi0;->d:Landroid/view/View$OnLongClickListener;
 
     .line 23
-    :goto_0
-    invoke-virtual {v1}, Lit2;->rqym()Z
-
     .line 24
+    invoke-virtual {v0}, Landroid/view/View;->getContentDescription()Ljava/lang/CharSequence;
+
     .line 25
     .line 26
-    invoke-virtual {v1}, Lit2;->rqym()Z
-
     .line 27
+    move-result-object v1
+
     .line 28
+    invoke-static {v0, p0, v1}, Ltk1;->a0(Lcom/google/android/material/internal/CheckableImageButton;Landroid/view/View$OnLongClickListener;Ljava/lang/CharSequence;)V
+
     .line 29
-    move-result v6
-
     .line 30
-    if-eqz v6, :cond_1
-
     .line 31
+    return-void
+
     .line 32
-    iget-object v6, v1, Lit2;->nvkl:Lgo0;
+    nop
 
     .line 33
-    .line 34
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 35
-    .line 36
-    .line 37
-    :cond_1
-    invoke-static {v4, v5, v2, v3}, Lb71;->nvkl(JJ)J
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-wide v4
-
-    .line 41
-    invoke-virtual {v1}, Lit2;->rqym()Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result v6
-
-    .line 45
-    if-eqz v6, :cond_2
-
-    .line 46
-    .line 47
-    iput-wide v4, v1, Lit2;->b:J
-
-    .line 48
-    .line 49
-    :cond_2
-    iget-object v7, v0, Lyi0;->w:Llq;
-
-    .line 50
-    .line 51
-    if-eqz v7, :cond_3
-
-    .line 52
-    .line 53
-    sget-object v12, Ldb1;->cjea:Ldb1;
-
-    .line 54
-    .line 55
-    iget-wide v8, p0, Lvi0;->a:J
-
-    .line 56
-    .line 57
-    iget-wide v10, p0, Lvi0;->b:J
-
-    .line 58
-    .line 59
-    invoke-virtual/range {v7 .. v12}, Llq;->xwzp(JJLdb1;)J
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-wide v2
-
-    .line 63
-    :cond_3
-    invoke-static {v2, v3, v4, v5}, Lb71;->nvkl(JJ)J
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-wide v0
-
-    .line 67
-    const/16 v2, 0x20
-
-    .line 68
-    .line 69
-    shr-long v3, v0, v2
-
-    .line 70
-    .line 71
-    long-to-int v3, v3
-
-    .line 72
-    iget-wide v4, p0, Lvi0;->d:J
-
-    .line 73
-    .line 74
-    shr-long v6, v4, v2
-
-    .line 75
-    .line 76
-    long-to-int v6, v6
-
-    .line 77
-    add-int/2addr v3, v6
-
-    .line 78
-    const-wide v6, 0xffffffffL
-
-    .line 79
-    .line 80
-    .line 81
-    .line 82
-    .line 83
-    and-long/2addr v0, v6
-
-    .line 84
-    long-to-int v0, v0
-
-    .line 85
-    and-long/2addr v4, v6
-
-    .line 86
-    long-to-int v1, v4
-
-    .line 87
-    add-int/2addr v0, v1
-
-    .line 88
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 89
-    .line 90
-    .line 91
-    int-to-long v3, v3
-
-    .line 92
-    shl-long v1, v3, v2
-
-    .line 93
-    .line 94
-    int-to-long v3, v0
-
-    .line 95
-    and-long/2addr v3, v6
-
-    .line 96
-    or-long v0, v1, v3
-
-    .line 97
-    .line 98
-    iget-object v2, p0, Lvi0;->c:Lc42;
-
-    .line 99
-    .line 100
-    invoke-static {p1, v2}, Lb42;->xwzp(Lb42;Lc42;)V
-
-    .line 101
-    .line 102
-    .line 103
-    iget-wide v3, v2, Lc42;->c:J
-
-    .line 104
-    .line 105
-    invoke-static {v0, v1, v3, v4}, Lb71;->nvkl(JJ)J
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-wide v0
-
-    .line 109
-    const/4 p1, 0x0
-
-    .line 110
-    iget-object p0, p0, Lvi0;->e:Loi0;
-
-    .line 111
-    .line 112
-    invoke-virtual {v2, v0, v1, p1, p0}, Lc42;->R(JFLgx0;)V
-
-    .line 113
-    .line 114
-    .line 115
-    sget-object p0, Ltb3;->xwzp:Ltb3;
-
-    .line 116
-    .line 117
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

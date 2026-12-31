@@ -1,6 +1,6 @@
 .class public final synthetic Ls1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Landroid/content/DialogInterface$OnClickListener;
@@ -58,7 +58,7 @@
     .line 8
     .line 9
     .line 10
-    check-cast p0, Le00;
+    check-cast p0, Lh00;
 
     .line 11
     .line 12
@@ -96,7 +96,7 @@
     .line 27
     .line 28
     .line 29
-    iget-object v2, p0, Le00;->r:Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+    iget-object v2, p0, Lh00;->r:Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
 
     .line 30
     .line 31
@@ -109,7 +109,7 @@
     .line 34
     .line 35
     .line 36
-    iget-object v2, p0, Le00;->s:Ljava/lang/String;
+    iget-object v2, p0, Lh00;->s:Ljava/lang/String;
 
     .line 37
     .line 38
@@ -126,7 +126,7 @@
     move-result-object v1
 
     .line 45
-    invoke-static {p1}, Lr62;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p1}, Lo72;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     .line 46
     .line 47
@@ -216,7 +216,7 @@
 
     .line 88
     .line 89
-    invoke-static {v3}, Lr62;->cjea(Ljava/lang/String;)V
+    invoke-static {v3}, Lo72;->cjea(Ljava/lang/String;)V
 
     .line 90
     .line 91
@@ -225,11 +225,11 @@
 
     .line 93
     :cond_2
-    iget-object v1, p0, Le00;->r:Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+    iget-object v1, p0, Lh00;->r:Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
 
     .line 94
     .line 95
-    iget-object v2, p0, Le00;->s:Ljava/lang/String;
+    iget-object v2, p0, Lh00;->s:Ljava/lang/String;
 
     .line 96
     .line 97
@@ -264,12 +264,12 @@
     move-result-object v1
 
     .line 114
-    invoke-static {v1}, Lr62;->cjea(Ljava/lang/String;)V
+    invoke-static {v1}, Lo72;->cjea(Ljava/lang/String;)V
 
     .line 115
     .line 116
     .line 117
-    iget-object v1, p0, Le00;->s:Ljava/lang/String;
+    iget-object v1, p0, Lh00;->s:Ljava/lang/String;
 
     .line 118
     .line 119
@@ -308,7 +308,7 @@
     move-result-object p2
 
     .line 138
-    iget-object v1, p0, Le00;->r:Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+    iget-object v1, p0, Lh00;->r:Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
 
     .line 139
     .line 140
@@ -381,7 +381,7 @@
     move-result-object p0
 
     .line 177
-    invoke-static {p1, p0}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    invoke-static {p1, p0}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
 
     .line 178
     .line 179
@@ -391,7 +391,7 @@
 
     .line 181
     :pswitch_0
-    check-cast p0, Let;
+    check-cast p0, Lht;
 
     .line 182
     .line 183
@@ -424,7 +424,7 @@
     move-result-object p1
 
     .line 197
-    invoke-static {p1}, Lr62;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p1}, Lo72;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     .line 198
     .line 199
@@ -503,7 +503,7 @@
     .line 234
     .line 235
     .line 236
-    iget-object v4, p0, Let;->t:Ljava/lang/String;
+    iget-object v4, p0, Lht;->t:Ljava/lang/String;
 
     .line 237
     .line 238
@@ -544,7 +544,7 @@
 
     .line 256
     .line 257
-    invoke-static {v1}, Lr62;->cjea(Ljava/lang/String;)V
+    invoke-static {v1}, Lo72;->cjea(Ljava/lang/String;)V
 
     .line 258
     .line 259
@@ -553,7 +553,7 @@
 
     .line 261
     :cond_5
-    iget-object p1, p0, Let;->t:Ljava/lang/String;
+    iget-object p1, p0, Lht;->t:Ljava/lang/String;
 
     .line 262
     .line 263
@@ -583,12 +583,12 @@
     move-result-object p1
 
     .line 277
-    invoke-static {p1}, Lr62;->cjea(Ljava/lang/String;)V
+    invoke-static {p1}, Lo72;->cjea(Ljava/lang/String;)V
 
     .line 278
     .line 279
     .line 280
-    iget-object p1, p0, Let;->t:Ljava/lang/String;
+    iget-object p1, p0, Lht;->t:Ljava/lang/String;
 
     .line 281
     .line 282
@@ -670,38 +670,38 @@
     move-result-object p1
 
     .line 322
-    new-instance p2, Luj1;
+    new-instance p2, Lmt0;
 
     .line 323
     .line 324
-    const/16 v1, 0x9
+    const/16 v1, 0xe
 
     .line 325
     .line 326
-    invoke-direct {p2, p0, v1, p1}, Luj1;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {p2, p0, v1, p1}, Lmt0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 327
     .line 328
     .line 329
-    sget-object p1, Ln2;->mpow:Ln2;
+    sget-object p1, Lp2;->mpow:Lp2;
 
     .line 330
     .line 331
-    invoke-static {p2, p1}, Lo2;->xwzp(Ljava/lang/Runnable;Ln2;)V
+    invoke-static {p2, p1}, Lq2;->xwzp(Ljava/lang/Runnable;Lp2;)V
 
     .line 332
     .line 333
     .line 334
-    new-instance p1, Lms;
+    new-instance p1, Lps;
 
     .line 335
     .line 336
-    invoke-direct {p1}, Lms;-><init>()V
+    invoke-direct {p1}, Lps;-><init>()V
 
     .line 337
     .line 338
     .line 339
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lms;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;->mpow:Lps;
 
     .line 340
     .line 341
@@ -721,7 +721,7 @@
 
     .line 348
     .line 349
-    sget p1, Lub2;->calibration_reset:I
+    sget p1, Lqc2;->calibration_reset:I
 
     .line 350
     .line 351

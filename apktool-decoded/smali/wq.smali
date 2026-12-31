@@ -1,3 +1,47 @@
-.class public interface abstract Lwq;
+.class public final Lwq;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final rqym:Ljava/lang/String;
+
+.field public final xwzp:Lo82;
+
+
+# direct methods
+.method public synthetic constructor <init>(Laj;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p1, Laj;->mpow:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    check-cast v0, Lo82;
+
+    .line 7
+    .line 8
+    iput-object v0, p0, Lwq;->xwzp:Lo82;
+
+    .line 9
+    .line 10
+    iget-object p1, p1, Laj;->a:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    check-cast p1, Ljava/lang/String;
+
+    .line 13
+    .line 14
+    iput-object p1, p0, Lwq;->rqym:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    return-void
+.end method

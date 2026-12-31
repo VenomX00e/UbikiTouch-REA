@@ -14,15 +14,15 @@
 
 
 # static fields
-.field public static app_intro_back_button:I = 0x7f1300d6
+.field public static app_intro_back_button:I = 0x7f1300da
 
-.field public static app_intro_done_button:I = 0x7f1300d7
+.field public static app_intro_done_button:I = 0x7f1300db
 
-.field public static app_intro_image_content_description:I = 0x7f1300d8
+.field public static app_intro_image_content_description:I = 0x7f1300dc
 
-.field public static app_intro_next_button:I = 0x7f1300d9
+.field public static app_intro_next_button:I = 0x7f1300dd
 
-.field public static app_intro_skip_button:I = 0x7f1300da
+.field public static app_intro_skip_button:I = 0x7f1300de
 
 
 # direct methods

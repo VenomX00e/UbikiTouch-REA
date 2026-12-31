@@ -1,589 +1,383 @@
 .class public final Lyg1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lgo1;
-.implements Landroid/widget/AdapterView$OnItemClickListener;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public a:Ltm1;
+.field public a:I
 
-.field public b:Landroidx/appcompat/view/menu/ExpandedMenuView;
+.field public b:I
 
-.field public final c:I
+.field public bgdu:I
 
-.field public cjea:Landroid/content/Context;
+.field public c:I
 
-.field public d:Lfo1;
+.field public cjea:I
 
-.field public e:Lxg1;
+.field public d:Ljava/util/List;
 
-.field public mpow:Landroid/view/LayoutInflater;
+.field public e:Z
 
+.field public mpow:I
 
-# direct methods
-.method public constructor <init>(Landroid/content/ContextWrapper;I)V
-    .locals 0
+.field public nvkl:I
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public rqym:I
 
-    .line 2
-    .line 3
-    .line 4
-    iput p2, p0, Lyg1;->c:I
+.field public tfhs:I
 
-    .line 5
-    .line 6
-    iput-object p1, p0, Lyg1;->cjea:Landroid/content/Context;
-
-    .line 7
-    .line 8
-    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    iput-object p1, p0, Lyg1;->mpow:Landroid/view/LayoutInflater;
-
-    .line 13
-    .line 14
-    return-void
-.end method
+.field public xwzp:Z
 
 
 # virtual methods
-.method public final b(Landroid/content/Context;Ltm1;)V
-    .locals 1
+.method public final rqym(Landroidx/recyclerview/widget/cjea;)Landroid/view/View;
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lyg1;->cjea:Landroid/content/Context;
+    iget-object v0, p0, Lyg1;->d:Ljava/util/List;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_3
 
     .line 4
     .line 5
-    iput-object p1, p0, Lyg1;->cjea:Landroid/content/Context;
+    invoke-interface {v0}, Ljava/util/List;->size()I
 
     .line 6
     .line 7
-    iget-object v0, p0, Lyg1;->mpow:Landroid/view/LayoutInflater;
-
     .line 8
+    move-result p1
+
     .line 9
-    if-nez v0, :cond_0
+    const/4 v0, 0x0
 
     .line 10
-    .line 11
-    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    :goto_0
+    if-ge v0, p1, :cond_2
 
+    .line 11
     .line 12
+    iget-object v1, p0, Lyg1;->d:Ljava/util/List;
+
     .line 13
     .line 14
-    move-result-object p1
+    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 15
-    iput-object p1, p0, Lyg1;->mpow:Landroid/view/LayoutInflater;
-
     .line 16
     .line 17
-    :cond_0
-    iput-object p2, p0, Lyg1;->a:Ltm1;
+    move-result-object v1
 
     .line 18
-    .line 19
-    iget-object p0, p0, Lyg1;->e:Lxg1;
-
-    .line 20
-    .line 21
-    if-eqz p0, :cond_1
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Lxg1;->notifyDataSetChanged()V
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_1
-    return-void
-.end method
-
-.method public final bgdu(Landroid/os/Parcelable;)V
-    .locals 1
-
-    .line 1
-    check-cast p1, Landroid/os/Bundle;
-
-    .line 2
-    .line 3
-    const-string v0, "android:menu:list"
-
-    .line 4
-    .line 5
-    invoke-virtual {p1, v0}, Landroid/os/Bundle;->getSparseParcelableArray(Ljava/lang/String;)Landroid/util/SparseArray;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    if-eqz p1, :cond_0
-
-    .line 10
-    .line 11
-    iget-object p0, p0, Lyg1;->b:Landroidx/appcompat/view/menu/ExpandedMenuView;
-
-    .line 12
-    .line 13
-    invoke-virtual {p0, p1}, Landroid/view/View;->restoreHierarchyState(Landroid/util/SparseArray;)V
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_0
-    return-void
-.end method
-
-.method public final c(Z)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lyg1;->e:Lxg1;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lxg1;->notifyDataSetChanged()V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public final cjea(Lfo1;)V
-    .locals 0
-
-    const/4 p0, 0x0
-
-    throw p0
-.end method
-
-.method public final d(Lsz2;)Z
-    .locals 7
-
-    .line 1
-    invoke-virtual {p1}, Ltm1;->hasVisibleItems()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    iget-object v1, p1, Ltm1;->xwzp:Landroid/content/Context;
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_0
-    new-instance v0, Lhn1;
-
-    .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object p1, v0, Lhn1;->cjea:Lsz2;
-
-    .line 17
-    .line 18
-    new-instance v2, Lza;
+    check-cast v1, Landroidx/recyclerview/widget/mpow;
 
     .line 19
     .line 20
-    invoke-direct {v2, v1}, Lza;-><init>(Landroid/content/Context;)V
+    iget-object v1, v1, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
 
     .line 21
     .line 22
-    .line 23
-    iget-object v3, v2, Lza;->a:Ljava/lang/Object;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 23
     .line 24
     .line 25
-    check-cast v3, Lva;
+    move-result-object v2
 
     .line 26
+    check-cast v2, Lkg2;
+
     .line 27
-    new-instance v4, Lyg1;
-
     .line 28
+    iget-object v3, v2, Lkg2;->cjea:Landroidx/recyclerview/widget/mpow;
+
     .line 29
-    iget-object v5, v3, Lva;->xwzp:Landroid/view/ContextThemeWrapper;
-
     .line 30
-    .line 31
-    sget v6, Lnb2;->abc_list_menu_item_layout:I
+    invoke-virtual {v3}, Landroidx/recyclerview/widget/mpow;->isRemoved()Z
 
+    .line 31
     .line 32
     .line 33
-    invoke-direct {v4, v5, v6}, Lyg1;-><init>(Landroid/content/ContextWrapper;I)V
+    move-result v3
 
     .line 34
+    if-eqz v3, :cond_0
+
     .line 35
     .line 36
-    iput-object v4, v0, Lhn1;->a:Lyg1;
+    goto :goto_1
 
     .line 37
+    :cond_0
+    iget v3, p0, Lyg1;->tfhs:I
+
     .line 38
-    iput-object v0, v4, Lyg1;->d:Lfo1;
-
     .line 39
-    .line 40
-    invoke-virtual {p1, v4, v1}, Ltm1;->rqym(Lgo1;Landroid/content/Context;)V
+    iget-object v2, v2, Lkg2;->cjea:Landroidx/recyclerview/widget/mpow;
 
+    .line 40
     .line 41
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/mpow;->getLayoutPosition()I
+
     .line 42
     .line 43
-    iget-object v1, v0, Lhn1;->a:Lyg1;
-
     .line 44
+    move-result v2
+
     .line 45
-    iget-object v4, v1, Lyg1;->e:Lxg1;
+    if-ne v3, v2, :cond_1
 
     .line 46
     .line 47
-    if-nez v4, :cond_1
+    invoke-virtual {p0, v1}, Lyg1;->xwzp(Landroid/view/View;)V
 
     .line 48
     .line 49
-    new-instance v4, Lxg1;
-
     .line 50
+    return-object v1
+
     .line 51
-    invoke-direct {v4, v1}, Lxg1;-><init>(Lyg1;)V
+    :cond_1
+    :goto_1
+    add-int/lit8 v0, v0, 0x1
 
     .line 52
     .line 53
+    goto :goto_0
+
     .line 54
-    iput-object v4, v1, Lyg1;->e:Lxg1;
+    :cond_2
+    const/4 p0, 0x0
 
     .line 55
+    return-object p0
+
     .line 56
-    :cond_1
-    iget-object v1, v1, Lyg1;->e:Lxg1;
+    :cond_3
+    iget v0, p0, Lyg1;->tfhs:I
 
     .line 57
     .line 58
-    iput-object v1, v3, Lva;->j:Landroid/widget/ListAdapter;
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/cjea;->tfhs(I)Landroid/view/View;
 
     .line 59
     .line 60
-    iput-object v0, v3, Lva;->k:Landroid/content/DialogInterface$OnClickListener;
-
     .line 61
+    move-result-object p1
+
     .line 62
-    iget-object v1, p1, Ltm1;->h:Landroid/view/View;
+    iget v0, p0, Lyg1;->tfhs:I
 
     .line 63
     .line 64
-    if-eqz v1, :cond_2
+    iget v1, p0, Lyg1;->bgdu:I
 
     .line 65
     .line 66
-    iput-object v1, v3, Lva;->bgdu:Landroid/view/View;
+    add-int/2addr v0, v1
 
     .line 67
+    iput v0, p0, Lyg1;->tfhs:I
+
     .line 68
-    goto :goto_0
-
     .line 69
-    :cond_2
-    iget-object v1, p1, Ltm1;->g:Landroid/graphics/drawable/Drawable;
-
-    .line 70
-    .line 71
-    iput-object v1, v3, Lva;->nvkl:Landroid/graphics/drawable/Drawable;
-
-    .line 72
-    .line 73
-    iget-object v1, p1, Ltm1;->f:Ljava/lang/CharSequence;
-
-    .line 74
-    .line 75
-    iput-object v1, v3, Lva;->tfhs:Ljava/lang/CharSequence;
-
-    .line 76
-    .line 77
-    :goto_0
-    iput-object v0, v3, Lva;->h:Lhn1;
-
-    .line 78
-    .line 79
-    invoke-virtual {v2}, Lza;->mpow()Lab;
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object v1
-
-    .line 83
-    iput-object v1, v0, Lhn1;->mpow:Lab;
-
-    .line 84
-    .line 85
-    invoke-virtual {v1, v0}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
-
-    .line 86
-    .line 87
-    .line 88
-    iget-object v1, v0, Lhn1;->mpow:Lab;
-
-    .line 89
-    .line 90
-    invoke-virtual {v1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
-
-    .line 91
-    .line 92
-    .line 93
-    move-result-object v1
-
-    .line 94
-    invoke-virtual {v1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
-
-    .line 95
-    .line 96
-    .line 97
-    move-result-object v1
-
-    .line 98
-    const/16 v2, 0x3eb
-
-    .line 99
-    .line 100
-    iput v2, v1, Landroid/view/WindowManager$LayoutParams;->type:I
-
-    .line 101
-    .line 102
-    iget v2, v1, Landroid/view/WindowManager$LayoutParams;->flags:I
-
-    .line 103
-    .line 104
-    const/high16 v3, 0x20000
-
-    .line 105
-    .line 106
-    or-int/2addr v2, v3
-
-    .line 107
-    iput v2, v1, Landroid/view/WindowManager$LayoutParams;->flags:I
-
-    .line 108
-    .line 109
-    iget-object v0, v0, Lhn1;->mpow:Lab;
-
-    .line 110
-    .line 111
-    invoke-virtual {v0}, Landroid/app/Dialog;->show()V
-
-    .line 112
-    .line 113
-    .line 114
-    iget-object p0, p0, Lyg1;->d:Lfo1;
-
-    .line 115
-    .line 116
-    if-eqz p0, :cond_3
-
-    .line 117
-    .line 118
-    invoke-interface {p0, p1}, Lfo1;->j(Ltm1;)Z
-
-    .line 119
-    .line 120
-    .line 121
-    :cond_3
-    const/4 p0, 0x1
-
-    .line 122
-    return p0
+    return-object p1
 .end method
 
-.method public final e()Z
-    .locals 0
+.method public final xwzp(Landroid/view/View;)V
+    .locals 7
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final f()Landroid/os/Parcelable;
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lyg1;->b:Landroidx/appcompat/view/menu/ExpandedMenuView;
+    iget-object v0, p0, Lyg1;->d:Ljava/util/List;
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    invoke-interface {v0}, Ljava/util/List;->size()I
 
     .line 4
     .line 5
-    const/4 p0, 0x0
-
     .line 6
-    return-object p0
+    move-result v0
 
     .line 7
-    :cond_0
-    new-instance v0, Landroid/os/Bundle;
+    const/4 v1, 0x0
 
     .line 8
-    .line 9
-    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
+    const v2, 0x7fffffff
 
+    .line 9
     .line 10
     .line 11
+    const/4 v3, 0x0
+
     .line 12
-    new-instance v1, Landroid/util/SparseArray;
+    :goto_0
+    if-ge v3, v0, :cond_4
 
     .line 13
     .line 14
-    invoke-direct {v1}, Landroid/util/SparseArray;-><init>()V
+    iget-object v4, p0, Lyg1;->d:Ljava/util/List;
 
     .line 15
     .line 16
-    .line 17
-    iget-object p0, p0, Lyg1;->b:Landroidx/appcompat/view/menu/ExpandedMenuView;
+    invoke-interface {v4, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
+    .line 17
     .line 18
     .line 19
-    if-eqz p0, :cond_1
+    move-result-object v4
 
     .line 20
-    .line 21
-    invoke-virtual {p0, v1}, Landroid/view/View;->saveHierarchyState(Landroid/util/SparseArray;)V
+    check-cast v4, Landroidx/recyclerview/widget/mpow;
 
+    .line 21
     .line 22
+    iget-object v4, v4, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
+
     .line 23
     .line 24
-    :cond_1
-    const-string p0, "android:menu:list"
+    invoke-virtual {v4}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     .line 25
     .line 26
-    invoke-virtual {v0, p0, v1}, Landroid/os/Bundle;->putSparseParcelableArray(Ljava/lang/String;Landroid/util/SparseArray;)V
-
     .line 27
+    move-result-object v5
+
     .line 28
+    check-cast v5, Lkg2;
+
     .line 29
-    return-object v0
-.end method
+    .line 30
+    if-eq v4, p1, :cond_3
 
-.method public final getId()I
-    .locals 0
+    .line 31
+    .line 32
+    iget-object v6, v5, Lkg2;->cjea:Landroidx/recyclerview/widget/mpow;
 
-    .line 1
-    const/4 p0, 0x0
+    .line 33
+    .line 34
+    invoke-virtual {v6}, Landroidx/recyclerview/widget/mpow;->isRemoved()Z
 
-    .line 2
-    return p0
-.end method
+    .line 35
+    .line 36
+    .line 37
+    move-result v6
 
-.method public final mpow(Lqn1;)Z
-    .locals 0
+    .line 38
+    if-eqz v6, :cond_0
 
-    .line 1
-    const/4 p0, 0x0
+    .line 39
+    .line 40
+    goto :goto_1
 
-    .line 2
-    return p0
-.end method
-
-.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lyg1;->a:Ltm1;
-
-    .line 2
-    .line 3
-    iget-object p2, p0, Lyg1;->e:Lxg1;
-
-    .line 4
-    .line 5
-    invoke-virtual {p2, p3}, Lxg1;->rqym(I)Lqn1;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p2
-
-    .line 9
-    const/4 p3, 0x0
-
-    .line 10
-    invoke-virtual {p1, p2, p0, p3}, Ltm1;->j(Landroid/view/MenuItem;Lgo1;I)Z
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public final rqym(Ltm1;Z)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lyg1;->d:Lfo1;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-interface {p0, p1, p2}, Lfo1;->rqym(Ltm1;Z)V
-
-    .line 6
-    .line 7
-    .line 8
+    .line 41
     :cond_0
+    iget-object v5, v5, Lkg2;->cjea:Landroidx/recyclerview/widget/mpow;
+
+    .line 42
+    .line 43
+    invoke-virtual {v5}, Landroidx/recyclerview/widget/mpow;->getLayoutPosition()I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v5
+
+    .line 47
+    iget v6, p0, Lyg1;->tfhs:I
+
+    .line 48
+    .line 49
+    sub-int/2addr v5, v6
+
+    .line 50
+    iget v6, p0, Lyg1;->bgdu:I
+
+    .line 51
+    .line 52
+    mul-int/2addr v5, v6
+
+    .line 53
+    if-gez v5, :cond_1
+
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_1
+    if-ge v5, v2, :cond_3
+
+    .line 57
+    .line 58
+    move-object v1, v4
+
+    .line 59
+    if-nez v5, :cond_2
+
+    .line 60
+    .line 61
+    goto :goto_2
+
+    .line 62
+    :cond_2
+    move v2, v5
+
+    .line 63
+    :cond_3
+    :goto_1
+    add-int/lit8 v3, v3, 0x1
+
+    .line 64
+    .line 65
+    goto :goto_0
+
+    .line 66
+    :cond_4
+    :goto_2
+    if-nez v1, :cond_5
+
+    .line 67
+    .line 68
+    const/4 p1, -0x1
+
+    .line 69
+    iput p1, p0, Lyg1;->tfhs:I
+
+    .line 70
+    .line 71
     return-void
-.end method
 
-.method public final tfhs(Lqn1;)Z
-    .locals 0
+    .line 72
+    :cond_5
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    .line 1
-    const/4 p0, 0x0
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p1
 
-    .line 2
-    return p0
+    .line 76
+    check-cast p1, Lkg2;
+
+    .line 77
+    .line 78
+    iget-object p1, p1, Lkg2;->cjea:Landroidx/recyclerview/widget/mpow;
+
+    .line 79
+    .line 80
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/mpow;->getLayoutPosition()I
+
+    .line 81
+    .line 82
+    .line 83
+    move-result p1
+
+    .line 84
+    iput p1, p0, Lyg1;->tfhs:I
+
+    .line 85
+    .line 86
+    return-void
 .end method

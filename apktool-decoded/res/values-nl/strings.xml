@@ -165,8 +165,9 @@ Scroll een beetje naar beneden en schakel USB debugging in."</string>
     <string name="age_signals_open_play_store">Play Store openen</string>
     <string name="age_signals_verification_message">De wet in je regio verplicht Google Play om je leeftijdscategorie te bevestigen voordat deze met apps wordt gedeeld. Open de Play Store om deze stap te voltooien.</string>
     <string name="age_signals_verification_title">Leeftijdsbevestiging vereist</string>
+    <string name="all_other_apps">Alle andere apps</string>
+    <string name="all_other_apps_summary">Apps zonder eigen instelling</string>
     <string name="all_tips_have_been_restored">Alle tips zijn hersteld</string>
-    <string name="an_action_has_been_found">Er is een actie gevonden</string>
     <string name="androidx_compose_foundation_autofill">Automatisch invullen</string>
     <string name="androidx_compose_ui_autofill">Automatisch invullen</string>
     <string name="angle_menu_item_summary">Stel de gebarenhoek voor elk item in</string>
@@ -237,9 +238,19 @@ Vereist de machtiging WRITE_SECURE_SETTINGS, Shizuku of root."</string>
     <string name="badge_next_max">Hoogste badge bereikt. Heel erg bedankt!</string>
     <string name="badge_none">Nog geen bijdrage. Je steungeschiedenis verschijnt hier.</string>
     <string name="badge_tips_detail">Fooien: Brons %1$d · Zilver %2$d · Goud %3$d</string>
+    <string name="blacklist_hidden_triggers_all">Alle</string>
+    <string name="blacklist_hidden_triggers_count">%1$d van %2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Verborgen triggers: %1$d van %2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">Ook later toegevoegde</string>
+    <string name="blacklist_hide_all_triggers_title">Alle triggers verbergen</string>
     <string name="blacklist_recent_apps_subtitle">Recent apps / Zwarte lijst</string>
     <string name="blacklist_recent_apps_summary">Beheer van de zwarte lijst van toepassingen die niet in recente toepassingen mogen verschijnen</string>
     <string name="blacklist_recent_apps_title">Blacklist</string>
+    <string name="blacklist_remove_from_list">Uit de lijst verwijderen</string>
+    <string name="blacklist_tap_trigger_hint">Tik op een trigger om deze te verbergen of te tonen</string>
+    <string name="blacklist_trigger_active">Actief</string>
+    <string name="blacklist_trigger_hidden">Verborgen</string>
+    <string name="blacklist_triggers_hint">Tik op een app om de te verbergen triggers te kiezen</string>
     <string name="blacklisted_apps_summary">UbikiTouch wordt uitgeschakeld als de huidige app een van de geselecteerde apps is</string>
     <string name="blacklisted_apps_title">Apps op de zwarte lijst</string>
     <string name="bluetooth_connect_permission">Bluetooth verbind toestemming</string>
@@ -488,6 +499,8 @@ UbikiTouch blokkeert slechts enkele duidelijk gevaarlijke opdrachten. Voer allee
     <string name="curve_size_width_ratio_title">Grootte volgens breedte</string>
     <string name="custom_action_and_preferences">Aangepaste acties en voorkeuren</string>
     <string name="custom_action_appearance">Verschijning</string>
+    <string name="custom_action_feedback_all_summary">Geef een cursor weer wanneer een aangepaste actie wordt uitgevoerd. Indien uitgeschakeld, is deze voor alle acties verborgen.</string>
+    <string name="custom_action_feedback_disabled">Uitgeschakeld voor alle acties in de geavanceerde instellingen van de aangepaste acties</string>
     <string name="custom_action_feedback_summary">Geef een cursor weer wanneer een actie wordt uitgevoerd</string>
     <string name="custom_action_feedback_title">Feedback cursor</string>
     <string name="custom_actions">Aangepaste acties</string>
@@ -522,8 +535,6 @@ UbikiTouch blokkeert slechts enkele duidelijk gevaarlijke opdrachten. Voer allee
     <string name="disabled_male">Gehandicapten</string>
     <string name="disabled_press_and_hold_to_enable">Uitgeschakeld. Lang indrukken om in te schakelen.</string>
     <string name="do_not_show_again">Niet meer tonen</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Wil je een touch actie opnemen voor de app:
-- %1$s"</string>
     <string name="double_click">Dubbelklikken</string>
     <string name="download_adb">Download ADB</string>
     <string name="download_and_install_adb_explanation">&lt;b>Download and install ADB on your computer&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - How to Install ADB on Windows, macOS, and Linux&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux</string>
@@ -532,11 +543,8 @@ UbikiTouch blokkeert slechts enkele duidelijk gevaarlijke opdrachten. Voer allee
     <string name="drag">Sleep</string>
     <string name="drag_friction_summary">De standaard is 10</string>
     <string name="drag_friction_title">Sleepwrijving</string>
-    <string name="drag_on_screen_to_edit_coord">Sleep op het scherm om coördinaten te bewerken</string>
     <string name="drag_tension_Summary">De standaard is 200</string>
     <string name="drag_tension_title">Sleep spanning</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">Sleep het validatiepictogram over het desbetreffende pictogram om het af te sluiten</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">Sleep het validatiepictogram over het betreffende pictogram om op te slaan of te annuleren</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">Vast : onderkant van het scherm</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">Dynamisch : gedefinieerd bij activering tracker</string>
     <string name="dynamic_vertical_reference_point_title">Verticaal referentiepunt</string>
@@ -551,6 +559,11 @@ UbikiTouch blokkeert slechts enkele duidelijk gevaarlijke opdrachten. Voer allee
     <string name="edges_advanced_settings_title">Geavanceerde instellingen</string>
     <string name="edit_coord">Coördinaten bewerken</string>
     <string name="edit_icon">Bewerk het icoontje</string>
+    <string name="edit_touch_curved_message">De coördinaten van een gebogen veeg kunnen niet worden bewerkt</string>
+    <string name="edit_touch_point_coordinates">Positie: %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Sleep het punt om het te verplaatsen</string>
+    <string name="edit_touch_swipe_coordinates">Begin: %1$d, %2$d · Einde: %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Sleep de twee uiteinden om ze te verplaatsen</string>
     <string name="enable">Inschakelen</string>
     <string name="enable_accessibility_dialog_text">U moet UbikiTouch Accessibility Service in staat stellen om gebruik te maken van deze functionaliteit</string>
     <string name="enable_accessibility_dialog_title">Schakel de UbikiTouch-toegankelijkheidsdienst in</string>
@@ -765,10 +778,16 @@ Alvast bedankt voor je steun."</string>
     <string name="menu_actions">Menu-acties</string>
     <string name="menu_actions_summary">Definieer acties op menu</string>
     <string name="menu_actions_title">Menu-acties</string>
+    <string name="menu_angles_handle_description">Grens</string>
+    <string name="menu_angles_hint">Sleep de grepen om de hoeken te wijzigen. Gestreepte gebieden: geen actie</string>
     <string name="menu_edge_menus_preference_summary">Veeg actie, Veeg &amp; Hold actie</string>
     <string name="menu_edge_menus_reference_title">Kies menu-acties</string>
     <string name="menu_edges_preference_summary">Links, rechts, onderin</string>
     <string name="menu_edges_preference_title">Kant</string>
+    <string name="menu_fan_change_icon_hint">Druk lang op een actie om het pictogram te wijzigen, als dit aanpasbaar is</string>
+    <string name="menu_fan_inner_ring">Binnenste ring: %1$s</string>
+    <string name="menu_fan_item_description">Positie %1$d, %2$s: %3$s</string>
+    <string name="menu_fan_outer_ring">Buitenste ring: %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">Kies kleur voor gloeiend halo-effect voor het hoofdmenu</string>
     <string name="menu_glowing_halo_effect_color_title">Gloeiende halo effect kleur</string>
     <string name="menu_glowing_halo_effect_strength_summary">Sterkte instellen voor gloeiend halo-effect voor het hoofdmenu</string>
@@ -879,7 +898,6 @@ Andere apparaten vanaf Android 12: root of Shizuku gestart met root."</string>
     <string name="no_data_available">Geen gegevens beschikbaar</string>
     <string name="no_destination_selected">Geen bestemming geselecteerd</string>
     <string name="no_events_could_be_recorded">Er konden geen gebeurtenissen worden geregistreerd</string>
-    <string name="no_events_could_be_recorded_please_try_again">Er kunnen geen gebeurtenissen worden opgenomen, probeer het opnieuw.</string>
     <string name="no_events_could_be_recorded_select_current_application">Er konden geen gebeurtenissen worden geregistreerd. Selecteer de huidige toepassing om deze scherp te stellen en probeer het opnieuw.</string>
     <string name="no_favorite_apps_data">Er is geen favoriete app ingesteld</string>
     <string name="no_files_currently_available">Momenteel geen bestanden beschikbaar</string>
@@ -981,6 +999,10 @@ rechts triggeren met taart"</string>
     <string name="previous_app_native">Vorige App Inheems</string>
     <string name="previous_app_root">Vorige app (Root)</string>
     <string name="previous_app_shizuku">Vorige app (Shizuku)</string>
+    <string name="priority_order_app_actions">Aangepaste acties van de app</string>
+    <string name="priority_order_app_default">Standaardactie van de app</string>
+    <string name="priority_order_summary">Welke actie in elke app wordt uitgevoerd</string>
+    <string name="priority_order_title">Prioriteitsvolgorde</string>
     <string name="privacy_description">"Uw privacy is erg belangrijk voor ons en we zijn niet bezig met het doorverkopen van persoonlijke informatie.
 
 "<b>UbikiTouch</b>" geeft geen advertenties weer of verzamelt geen gebruiksstatistieken of persoonlijke gegevens.
@@ -1029,6 +1051,7 @@ rechts triggeren met taart"</string>
     <string name="pro_trial_remaining">Nog %1$d van %2$d cursorgebaren over</string>
     <string name="pro_trial_title">Probeer de Pro-versie</string>
     <string name="pro_version">Pro versie</string>
+    <string name="pro_version_not_available_for_purchase">De Pro-versie kan momenteel niet worden gekocht. Probeer het later opnieuw.</string>
     <string name="progress_bar_color_and_transparency_summary">Kleur en transparantie van de voortgangsbalk aanpassen</string>
     <string name="progress_bar_color_and_transparency_title">Kleur en transparantie van de voortgangsbalk</string>
     <string name="purchase_pro_advantage">Je ontgrendelt alle functies en steunt de verdere ontwikkeling</string>
@@ -1040,7 +1063,6 @@ rechts triggeren met taart"</string>
     <string name="question_accessibility_disabled">Toegankelijkheid schakelt zichzelf van tijd tot tijd uit</string>
     <string name="question_accessibility_lag">Toegankelijkheidsdienst veroorzaakt vertragingen op mijn toestel</string>
     <string name="question_action_app_launch_is_not_working">Wanneer ik een andere applicatie probeer te starten, werkt dat niet altijd</string>
-    <string name="question_app_limited_android_version_prior_nougat">App is zeer beperkt voor de versie van my Android-versie</string>
     <string name="question_could_not_find_answers_to_my_questions">Ik kon geen antwoorden vinden op mijn vragen</string>
     <string name="question_cursor_not_working">Klikken op de cursor werkt niet of stopt met werken na een bepaalde tijd</string>
     <string name="question_custom_actions_stopped_working_app_update">Mijn aangepaste acties stopten plotseling met werken</string>
@@ -1067,9 +1089,29 @@ rechts triggeren met taart"</string>
     <string name="record_action_1">Registreer actie 1</string>
     <string name="record_action_2">Registreer actie 2</string>
     <string name="record_action_3">Registreer actie 3</string>
-    <string name="record_an_action_click_on_item">"Klaar om op te nemen.
-Klik op het relevante item."</string>
-    <string name="record_touch_action">Registreer een aanrakingsactie</string>
+    <string name="record_detected_gesture">Gebaar</string>
+    <string name="record_detected_list">Lijst</string>
+    <string name="record_detected_message">Tik op de op te nemen actie</string>
+    <string name="record_detected_selected">Geselecteerd</string>
+    <string name="record_detected_type_button">Knop</string>
+    <string name="record_detected_type_checkbox">Selectievakje</string>
+    <string name="record_detected_type_dropdown">Keuzelijst</string>
+    <string name="record_detected_type_field">Tekstveld</string>
+    <string name="record_detected_type_image">Afbeelding</string>
+    <string name="record_detected_type_item">Item</string>
+    <string name="record_detected_type_radio">Optie</string>
+    <string name="record_detected_type_slider">Slider</string>
+    <string name="record_detected_type_switch">Schakelaar</string>
+    <string name="record_last_click">Laatste klik</string>
+    <string name="record_last_click_message">Positie van je laatste klik in de app. Maak een gebaar om deze te vervangen.</string>
+    <string name="record_nothing_found_message">Maak in plaats daarvan een gebaar: klik of veeg ergens. Verplaats deze balk als hij in de weg zit.</string>
+    <string name="record_nothing_found_title">Geen actie gevonden</string>
+    <string name="record_touch_redo_message">Maak het gebaar opnieuw om het te vervangen</string>
+    <string name="record_touch_start_message">Klik of veeg ergens. Verplaats deze balk als hij in de weg zit.</string>
+    <string name="record_touch_start_title">Maak het op te nemen gebaar</string>
+    <string name="record_use_app">App gebruiken</string>
+    <string name="record_use_app_message">Ga naar het op te nemen item. De acties worden enkele seconden na je laatste aanraking getoond.</string>
+    <string name="record_use_app_show">Acties tonen</string>
     <string name="rectangle">Rectangle</string>
     <string name="rectangle_with_round_corners">Rechthoek met ronde hoeken</string>
     <string name="recurring_bronze_price">€ x,xx per maand</string>
@@ -1101,7 +1143,6 @@ Klik op het relevante item."</string>
     <string name="reset_button">Reset</string>
     <string name="reset_calibration">Kalibratie resetten</string>
     <string name="resource_name">Naam van de bron</string>
-    <string name="resource_name_x">Resource naam: %1$s</string>
     <string name="response_accessibility_disabled">"Dit gedrag kon op sommige apparaten worden waargenomen en is niet afhankelijk van ons. U kunt proberen de optimalisatie van de batterij uit te schakelen voor UbikiTouch.
 
 Ledersettings > Battery > Menu > Battery optimization (of link hieronder).
@@ -1111,7 +1152,6 @@ U kunt ook kijken op https://dontkillmyapp.com voor meer advies, afhankelijk van
 Ten slotte kunt u de optie \"Houd de toegankelijkheid actief\" inschakelen in het menu \"Vereiste machtigingen\"."</string>
     <string name="response_accessibility_lag">Dit is een bekend probleem met het Android-systeem dat een beperkt aantal apparaten betreft. Als het uwe betreft, is er op dit moment geen oplossing om het op te lossen. Het spijt ons daarvoor.</string>
     <string name="response_action_app_launch_is_not_working">Op Xiaomi-apparaten moet extra toestemming worden verleend om een app vanuit het menu te kunnen openen.ˇnOm dit te bereiken: Ga naar instellingen > Beheer apps > Selecteer UbikiTouch > Andere machtigingen > Pop-upvenster weergeven terwijl het op de achtergrond draait.</string>
-    <string name="response_app_limited_android_version_prior_nougat">Veel van de functies van UbikiTouchoucheloosheid vereisen een Android-versie die groter is dan of gelijk is aan Android 7 Nougat. In vorige versies is het niet mogelijk om vensternamen op te halen, waardoor het moeilijker is om het scherm te identificeren, en het is niet mogelijk om een gebaar te simuleren, waardoor sommige aangepaste acties onmogelijk zijn. De applicatie blijft functioneel voor \"normale\" acties zoals terug knop, recente apps, toggle bluetooth, …</string>
     <string name="response_could_not_find_answers_to_my_questions">U kunt een FAQ vinden op het onderstaande adres</string>
     <string name="response_cursor_not_working">"U kunt de volgende oplossingen proberen:
 - start de toegankelijkheidservice opnieuw op
@@ -1169,7 +1209,6 @@ In dit geval is de beste oplossing om uw acties opnieuw te registreren."</string
     <string name="screen_text_edit">Gebruik met voorzichtigheid! U kunt de waarde wijzigen die wordt gebruikt om de resource te identificeren. Het is mogelijk om reguliere expressies te gebruiken.</string>
     <string name="screen_title">Scherm titel</string>
     <string name="screen_title_edit">Gebruik met voorzichtigheid! U kunt de waarde wijzigen die wordt gebruikt om het scherm te lokaliseren. Het is mogelijk om reguliere uitdrukkingen te gebruiken.</string>
-    <string name="screen_title_x">Scherm titel: %1$s</string>
     <string name="scroll_backward">Scroll achteruit</string>
     <string name="scroll_forward">Vooruit scrollen</string>
     <string name="search">Zoeken</string>
@@ -1205,10 +1244,8 @@ In dit geval is de beste oplossing om uw acties opnieuw te registreren."</string
     <string name="section_toggles">Schakelaars</string>
     <string name="section_volume">Volume</string>
     <string name="secure_settings_title">Schrijf beveiligde instellingen</string>
-    <string name="select_action_below">Selecteer de onderstaande actie</string>
     <string name="select_an_icon">Selecteer een pictogram</string>
     <string name="select_input_method">Selecteer invoermethode</string>
-    <string name="select_one_of_x_actions_below">Selecteer één van de {0} acties uit onderstaande lijst</string>
     <string name="selected">Geselecteerd</string>
     <string name="selected_menu">Gekozen menu</string>
     <string name="send_log_body">Dank u voor uw deelname. Wij verplichten ons ertoe geen gebruik te maken van uw e-mailadres.</string>
@@ -1357,14 +1394,6 @@ Locatie pictogram: %1$s"</string>
     <string name="text_action_x">Tekst-actie: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">Het adres is gekopieerd naar het klembord</string>
     <string name="the_command_has_been_copied_to_the_clipboard">De opdracht is gekopieerd naar het klembord</string>
-    <string name="the_following_action_has_been_found">"De volgende actie is gevonden:
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"De volgende actie is gevonden:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">De secundaire actie is uitgeschakeld omdat de automatische activering van de actieafstand inferieur is aan de secundaire actieafstand</string>
     <string name="the_service_is_not_yet_available_please_try_again">Dienst niet beschikbaar. Probeer opnieuw.</string>
     <string name="the_tile_has_been_successfully_added">De tegel is succesvol toegevoegd</string>
@@ -1377,8 +1406,6 @@ Locatie pictogram: %1$s"</string>
     <string name="this_option_is_unavailable_because_keep_accessibility_running">Deze optie is niet beschikbaar omdat de optie \"Houd de toegankelijkheid actief\" is ingeschakeld in de pagina Vereiste machtigingen</string>
     <string name="this_procedure_will_adjust_the_brightness">Deze procedure past de helderheid van je scherm meerdere keren achter elkaar aan om je slider met die van het systeem te vergelijken. Zodra je op ‘Start’ drukt, begint dit met een doel van 10%.</string>
     <string name="this_rotation_is_not_available_on_your_system">Deze rotatie is niet beschikbaar op je systeem</string>
-    <string name="thumb_color_and_transparency_summary">Kleur en transparantie van de schuifduim aanpassen</string>
-    <string name="thumb_color_and_transparency_title">Schuifknop duimkleur en transparantie</string>
     <string name="tip_billing_unavailable">Google Play-facturering is niet beschikbaar op dit apparaat.</string>
     <string name="tip_bronze_title">Brons</string>
     <string name="tip_desc">Steun UbikiTouch zo vaak als je wilt!</string>
@@ -1401,10 +1428,11 @@ Locatie pictogram: %1$s"</string>
     <string name="toggle_brightness_mode">Schakel de helderheid modus</string>
     <string name="toggle_flashlight">Toggle zaklamp</string>
     <string name="toggle_gps">Schakel GPS</string>
+    <string name="toggle_media_sound">Mediageluid aan/uit</string>
     <string name="toggle_navigation_bar">Navigatiebalk omschakelen</string>
     <string name="toggle_screen_autorotate">Scherm automatisch roteren</string>
-    <string name="toggle_sound">Geluid aan/uit</string>
-    <string name="toggle_sound_vibrate">Geluid / Trillen</string>
+    <string name="toggle_sound">Beltoon aan/stil</string>
+    <string name="toggle_sound_vibrate">Beltoon aan/trillen</string>
     <string name="toggle_split_screen">Toggle Split Screen</string>
     <string name="toggle_wifi">Schakel Wifi</string>
     <string name="top">Boven</string>
@@ -1445,6 +1473,8 @@ Locatie pictogram: %1$s"</string>
     <string name="tracker_fling_effect_none">Geen</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Fling-effect</string>
+    <string name="tracker_fling_sensitivity_summary">Hogere waarden gooien de tracker weg met een tragere of kortere worp</string>
+    <string name="tracker_fling_sensitivity_title">Gooigevoeligheid</string>
     <string name="tracker_glowing_halo_effect_category_title">Tracker gloeiend halo-effect</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">Kies kleur voor gloeiend halo-effect op tracker met automatische klik ingeschakeld</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">Kleur van het oplichtende halo-effect op de tracker bij automatisch klikken</string>
@@ -1462,6 +1492,17 @@ Locatie pictogram: %1$s"</string>
     <string name="tracker_glowing_halo_effect_strength_long_click_title">Stracker gloeiende halo effect sterkte wanneer lang geklikt</string>
     <string name="tracker_glowing_halo_effect_strength_summary">Sterkte instellen voor gloeiend halo-effect op tracker</string>
     <string name="tracker_glowing_halo_effect_strength_title">Stracker gloeiende halo effect sterkte</string>
+    <string name="tracker_limit_screen_left_lower">Links, onderste helft</string>
+    <string name="tracker_limit_screen_left_upper">Links, bovenste helft</string>
+    <string name="tracker_limit_screen_mode_title">Actie activeren wanneer de cursor</string>
+    <string name="tracker_limit_screen_mode_touch">De schermrand raakt</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">De schermrand raakt, daarna bij klik</string>
+    <string name="tracker_limit_screen_right_lower">Rechts, onderste helft</string>
+    <string name="tracker_limit_screen_right_upper">Rechts, bovenste helft</string>
+    <string name="tracker_limit_screen_summary">Acties wanneer de cursor een rand of hoek raakt</string>
+    <string name="tracker_limit_screen_title">Acties aan de schermrand</string>
+    <string name="tracker_limit_screen_zones_summary">Tik op een rand of hoek van het scherm om de actie te kiezen</string>
+    <string name="tracker_limit_screen_zones_title">Actie van elke zone</string>
     <string name="tracker_long_click_and_drag_drag">Slepen</string>
     <string name="tracker_long_click_and_drag_none">None</string>
     <string name="tracker_long_click_and_drag_title">Actie op lange klik &amp; drag</string>
@@ -1520,6 +1561,7 @@ De mensen die hebben geholpen UbikiTouch te vertalen.
     <string name="trigger_click_title">Geluid en trilling bij klikken</string>
     <string name="trigger_delete_title">Verwijder trigger</string>
     <string name="trigger_double_click_title">Geluid en trilling bij dubbelklikken</string>
+    <string name="trigger_gestures_hint">Tik op een gebaar om de actie te wijzigen</string>
     <string name="trigger_left_status_summary_disable">Linkse trigger is uitgeschakeld</string>
     <string name="trigger_left_status_summary_enable">Linkse trigger is ingeschakeld</string>
     <string name="trigger_left_status_title">Linkse triggerstatus</string>
@@ -1582,26 +1624,30 @@ Een dialoogvenster zou je moeten aanraden om deze actie op te nemen."</string>
     <string name="tuto5_description">Geweldig ! Nu triggeren <b>Actie 1</b> $ op eenvoudige klik</string>
     <string name="tuto5_description_2">Opgenomen actie ziet er in de instellingen zo uit. U kunt een specifieke actie wissen, organiseren of hernoemen.</string>
     <string name="tuto5_title">Registreer een actie</string>
-    <string name="tuto6_description">Deze actie wordt een <b>Text actie</b>".
+    <string name="tuto6_switch_description">Deze actie wordt een <b>Tekstactie</b>" genoemd.
 
-U kunt meerdere acties opnemen voor een specifiek scherm, de eerste gevonden actie wordt uitgevoerd en de andere worden genegeerd. 
-Dit kan handig zijn voor on/off acties zoals "<b>Markeren lezen</b> / <b>Markeren ongelezen</b>"…
+Je kunt meerdere acties opnemen voor een specifiek scherm: de eerste gevonden actie wordt uitgevoerd en de andere worden genegeerd. Dit kan handig zijn voor aan/uit-acties zoals "<b>Markeren als gelezen</b> / <b>Markeren als ongelezen</b>"…
 
-U kunt deze functionaliteit testen door twee alternatieve acties op te nemen en uit te voeren voor de schakelaar hieronder"</string>
+Test deze functie met de schakelaar hieronder:
+1. Neem de huidige stand op
+2. Raak de schakelaar aan om de stand te wijzigen
+3. Neem de nieuwe stand op
+
+Voer de actie daarna meerdere keren uit: de schakelaar verandert telkens van stand."</string>
     <string name="tuto6_title">Registreer een actie</string>
     <string name="tuto7_description">"Gereed!
 
 U kunt nu deze actie, gedefinieerd door zijn coördinaat, activeren bij een eenvoudige klik."</string>
-    <string name="tuto7_description_alt">Sommige elementen kunnen niet door een tekst worden geïdentificeerd. In dit geval wordt na enkele seconden <b>UbikiTouch</b>" stelt voor om een stellingname te registreren, een actie die door zijn coördinator wordt geïdentificeerd.
+    <string name="tuto7_gesture_description">"Sommige elementen kunnen niet door een tekst worden geïdentificeerd. In dat geval wordt geen actie gevonden en kun je in plaats daarvan een gebaar maken: de actie wordt geïdentificeerd door haar coördinaten.
 
-Test deze functionaliteit door een actie op de onderstaande afbeelding op te nemen."</string>
+Test deze functie: start de opname, klik op de afbeelding hieronder en sla op."</string>
     <string name="tuto7_title">Registreer een actie</string>
-    <string name="tuto8_description">"In sommige situaties kan het beter zijn om de lijst met beschikbare items in het venster te hebben in plaats van erop te klikken.
+    <string name="tuto8_title">Registreer een actie</string>
+    <string name="tuto8_use_app_description">Als er meerdere acties worden gevonden, tik je op de op te nemen actie of kies je deze in <b>Lijst</b>. <b>Gebaar</b>" neemt een klik of veeg op, waar dan ook op het scherm.
 
-Om dit te doen, activeert u de opname en wacht u een paar seconden zonder interactie met het scherm: een venster toont u alle aanwezige klikbare elementen en biedt ook de mogelijkheid om een "<b>Coördinaat actie</b>" op te nemen.
+Als het op te nemen item nog niet wordt weergegeven (in een menu, op een ander scherm…), kies dan "<b>App gebruiken</b> en ga naar dit item: de acties worden enkele seconden na je laatste aanraking getoond, of meteen met <b>Acties tonen</b>. Als het laatst aangeklikte item geen tekst heeft, neemt <b>Laatste klik</b>" de positie ervan op.
 
 Voel je vrij om deze functie na afloop van deze tutorial te testen."</string>
-    <string name="tuto8_title">Registreer een actie</string>
     <string name="tuto9_description">"We Ieders voorkeur gaat bijna uit. Nog één ding: voor elk scherm en elke set van acties kan je de afhankelijkheid tussen de acties definiëren.Met andere woorden, je kunt een actie na een andere uitvoeren.
 
 Deze acties laten je bijvoorbeeld toe om in één gebaar van account te wisselen in Gmail:"</string>
@@ -1650,6 +1696,7 @@ Deze acties laten je bijvoorbeeld toe om in één gebaar van account te wisselen
     <string name="use_web_adb">&lt;b>Almost done: You can use ADB without installing anything thanks to your browser.&lt;/b>&lt;br/>&lt;br/>To do this go to the following address with your computer:&lt;br/>https://ubikitouch.toneiv.eu/adb</string>
     <string name="used_by_action">"Gebruikt door actie: "</string>
     <string name="used_by_actions">"Gebruikt door acties: "</string>
+    <string name="user_denied_shizuku_authorisation">De gebruiker heeft Shizuku autorisatie geweigerd</string>
     <string name="v7_preference_off">UIT</string>
     <string name="v7_preference_on">AAN</string>
     <string name="variant_group_collapsed">Samengevouwen</string>

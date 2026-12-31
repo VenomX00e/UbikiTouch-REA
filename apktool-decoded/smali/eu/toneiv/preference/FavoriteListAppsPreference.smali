@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/FavoriteListAppsPreference;
 .super Leu/toneiv/preference/AdvancedPreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -120,11 +120,11 @@
     return-void
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 8
 
     .line 1
-    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
@@ -178,7 +178,7 @@
     move-result-object v1
 
     .line 29
-    invoke-static {v1}, Lr62;->u(Ljava/util/Comparator;)Leu/toneiv/ubktouch/model/FavoriteAppsSlots;
+    invoke-static {v1}, Lo72;->u(Ljava/util/Comparator;)Leu/toneiv/ubktouch/model/FavoriteAppsSlots;
 
     .line 30
     .line 31
@@ -206,7 +206,7 @@
     move-result-object v2
 
     .line 43
-    invoke-static {v2, v1}, Lr62;->W(Landroid/content/Context;Leu/toneiv/ubktouch/model/FavoriteAppsSlots;)V
+    invoke-static {v2, v1}, Lo72;->W(Landroid/content/Context;Leu/toneiv/ubktouch/model/FavoriteAppsSlots;)V
 
     .line 44
     .line 45
@@ -254,7 +254,7 @@
     move-result v4
 
     .line 67
-    if-ge v3, v4, :cond_4
+    if-ge v3, v4, :cond_5
 
     .line 68
     .line 69
@@ -269,7 +269,7 @@
     const/4 v5, 0x0
 
     .line 74
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_4
 
     .line 75
     .line 76
@@ -304,137 +304,171 @@
 
     .line 90
     :cond_1
-    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    const-string v6, "PROFILE_APP_INFO_"
 
     .line 91
     .line 92
+    invoke-virtual {v4, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
     .line 93
-    move-result-object v6
-
     .line 94
-    invoke-static {v6, v4}, Lqk;->k(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/model/CustomApplicationInfo;
-
     .line 95
-    .line 96
-    .line 97
-    move-result-object v6
+    move-result v6
 
-    .line 98
+    .line 96
     if-eqz v6, :cond_2
+
+    .line 97
+    .line 98
+    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     .line 99
     .line 100
-    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
-
     .line 101
+    sget-object v6, Lq82;->xwzp:Landroid/os/Handler;
+
     .line 102
     .line 103
-    move-result-object v5
-
-    .line 104
-    const/16 v7, 0x24
-
-    .line 105
-    .line 106
-    invoke-static {v7}, Lqk;->d(I)I
-
-    .line 107
-    .line 108
-    .line 109
-    move-result v7
-
-    .line 110
-    invoke-static {v5, v6, v7, v0}, Ld01;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
-
-    .line 111
-    .line 112
-    .line 113
-    move-result-object v5
-
-    .line 114
-    :cond_2
     invoke-virtual {v2, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 104
+    .line 105
+    .line 106
+    goto :goto_1
+
+    .line 107
+    :cond_2
+    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object v6
+
+    .line 111
+    invoke-static {v6, v4}, Ltk;->j(Landroid/content/Context;Ljava/lang/String;)Leu/toneiv/ubktouch/model/CustomApplicationInfo;
+
+    .line 112
+    .line 113
+    .line 114
+    move-result-object v6
+
     .line 115
+    if-eqz v6, :cond_3
+
     .line 116
     .line 117
-    :cond_3
-    :goto_1
-    iget-object v4, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->cells:Ljava/util/ArrayList;
+    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     .line 118
     .line 119
-    invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 120
+    move-result-object v5
+
     .line 121
+    const/16 v7, 0x24
+
     .line 122
-    add-int/lit8 v3, v3, 0x1
-
     .line 123
+    invoke-static {v7}, Ltk;->c(I)I
+
     .line 124
-    goto :goto_0
-
     .line 125
-    :cond_4
-    new-instance v2, Landroidx/recyclerview/widget/GridLayoutManager;
-
     .line 126
+    move-result v7
+
     .line 127
-    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-static {v5, v6, v7, v0}, Lc11;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
     .line 128
     .line 129
     .line 130
-    invoke-virtual {v1}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->getCols()I
+    move-result-object v5
 
     .line 131
+    :cond_3
+    invoke-virtual {v2, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 132
     .line 133
-    move-result v1
-
     .line 134
-    invoke-direct {v2, v1}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(I)V
+    :cond_4
+    :goto_1
+    iget-object v4, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->cells:Ljava/util/ArrayList;
 
     .line 135
     .line 136
-    .line 137
-    invoke-virtual {p1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/bgdu;)V
+    invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 137
     .line 138
     .line 139
+    add-int/lit8 v3, v3, 0x1
+
     .line 140
-    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setNestedScrollingEnabled(Z)V
-
     .line 141
+    goto :goto_0
+
     .line 142
+    :cond_5
+    new-instance v2, Landroidx/recyclerview/widget/GridLayoutManager;
+
     .line 143
-    new-instance v0, Leu/toneiv/preference/ListFavoriteAppsAdapter;
-
     .line 144
-    .line 145
-    iget-object v1, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->addFavoritelistAppListener:Leu/toneiv/preference/AddFavoritelistAppListener;
+    invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
+    .line 145
     .line 146
     .line 147
-    iget-object v2, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->cells:Ljava/util/ArrayList;
+    invoke-virtual {v1}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->getCols()I
 
     .line 148
     .line 149
-    invoke-direct {v0, v1, v2}, Leu/toneiv/preference/ListFavoriteAppsAdapter;-><init>(Leu/toneiv/preference/AddFavoritelistAppListener;Ljava/util/List;)V
-
     .line 150
-    .line 151
-    .line 152
-    iput-object v0, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->mAdapter:Leu/toneiv/preference/ListFavoriteAppsAdapter;
+    move-result v1
 
+    .line 151
+    invoke-direct {v2, v1}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(I)V
+
+    .line 152
     .line 153
     .line 154
-    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/nvkl;)V
+    invoke-virtual {p1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/bgdu;)V
 
     .line 155
     .line 156
     .line 157
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setNestedScrollingEnabled(Z)V
+
+    .line 158
+    .line 159
+    .line 160
+    new-instance v0, Leu/toneiv/preference/ListFavoriteAppsAdapter;
+
+    .line 161
+    .line 162
+    iget-object v1, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->addFavoritelistAppListener:Leu/toneiv/preference/AddFavoritelistAppListener;
+
+    .line 163
+    .line 164
+    iget-object v2, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->cells:Ljava/util/ArrayList;
+
+    .line 165
+    .line 166
+    invoke-direct {v0, v1, v2}, Leu/toneiv/preference/ListFavoriteAppsAdapter;-><init>(Leu/toneiv/preference/AddFavoritelistAppListener;Ljava/util/List;)V
+
+    .line 167
+    .line 168
+    .line 169
+    iput-object v0, p0, Leu/toneiv/preference/FavoriteListAppsPreference;->mAdapter:Leu/toneiv/preference/ListFavoriteAppsAdapter;
+
+    .line 170
+    .line 171
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/nvkl;)V
+
+    .line 172
+    .line 173
+    .line 174
     return-void
 .end method
 
@@ -485,7 +519,7 @@
     move-result-object v0
 
     .line 15
-    invoke-static {v0}, Lr62;->u(Ljava/util/Comparator;)Leu/toneiv/ubktouch/model/FavoriteAppsSlots;
+    invoke-static {v0}, Lo72;->u(Ljava/util/Comparator;)Leu/toneiv/ubktouch/model/FavoriteAppsSlots;
 
     .line 16
     .line 17
@@ -551,7 +585,7 @@
     move-result-object p1
 
     .line 46
-    invoke-static {p1, v0}, Lr62;->W(Landroid/content/Context;Leu/toneiv/ubktouch/model/FavoriteAppsSlots;)V
+    invoke-static {p1, v0}, Lo72;->W(Landroid/content/Context;Leu/toneiv/ubktouch/model/FavoriteAppsSlots;)V
 
     .line 47
     .line 48

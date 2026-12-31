@@ -1,288 +1,175 @@
-.class public abstract Ls90;
+.class public final Ls90;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Llo2;
+
+
+# instance fields
+.field public final synthetic xwzp:Lsi;
 
 
 # direct methods
-.method public static a(Landroid/view/DisplayCutout;)I
+.method public constructor <init>(Lsi;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/DisplayCutout;->getSafeInsetBottom()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result p0
+    iput-object p1, p0, Ls90;->xwzp:Lsi;
 
-    .line 5
-    return p0
-.end method
-
-.method public static b(Landroid/view/DisplayCutout;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/DisplayCutout;->getSafeInsetLeft()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bgdu(Landroid/content/pm/PackageInfo;)J
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Landroid/content/pm/PackageInfo;->getLongVersionCode()J
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-wide v0
-
-    .line 5
-    return-wide v0
-.end method
-
-.method public static c(Landroid/view/DisplayCutout;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/DisplayCutout;->getSafeInsetRight()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static cjea(Ljava/lang/Object;)I
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/graphics/drawable/Icon;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Icon;->getResId()I
-
-    .line 4
     .line 5
     .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public static d(Landroid/view/DisplayCutout;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/DisplayCutout;->getSafeInsetTop()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static e(Landroid/view/ViewConfiguration;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/ViewConfiguration;->getScaledHoverSlop()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static f(Landroidx/appcompat/widget/AppCompatTextView;)Landroid/text/PrecomputedText$Params;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/widget/TextView;->getTextMetricsParams()Landroid/text/PrecomputedText$Params;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static g(Ljava/lang/Object;)I
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/graphics/drawable/Icon;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Icon;->getType()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public static h(Ljava/lang/Object;)Landroid/net/Uri;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/graphics/drawable/Icon;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Icon;->getUri()Landroid/net/Uri;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public static i(Landroid/widget/TextView;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setFirstBaselineToTopHeight(I)V
-
-    .line 2
-    .line 3
-    .line 4
     return-void
 .end method
 
-.method public static j(Landroid/app/Notification$Action$Builder;)V
-    .locals 1
+
+# virtual methods
+.method public final xwzp(F)F
+    .locals 5
 
     .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/app/Notification$Action$Builder;->setSemanticAction(I)Landroid/app/Notification$Action$Builder;
-
-    .line 3
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public static k(Landroid/view/ViewConfiguration;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/ViewConfiguration;->shouldShowMenuShortcutsWhenKeyboardPresent()Z
+    invoke-static {p1}, Ljava/lang/Float;->isNaN(F)Z
 
     .line 2
     .line 3
     .line 4
-    move-result p0
+    move-result v0
 
     .line 5
-    return p0
-.end method
+    const/4 v1, 0x0
 
-.method public static mpow(Ljava/lang/Object;)Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/graphics/drawable/Icon;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/graphics/drawable/Icon;->getResPackage()Ljava/lang/String;
-
-    .line 4
-    .line 5
     .line 6
-    move-result-object p0
+    if-eqz v0, :cond_0
 
     .line 7
-    return-object p0
-.end method
+    .line 8
+    return v1
 
-.method public static nvkl(Landroid/view/DisplayCutout;)Ljava/util/List;
-    .locals 0
+    .line 9
+    :cond_0
+    iget-object p0, p0, Ls90;->xwzp:Lsi;
 
-    .line 1
-    invoke-virtual {p0}, Landroid/view/DisplayCutout;->getBoundingRects()Ljava/util/List;
+    .line 10
+    .line 11
+    iget-object v0, p0, Lsi;->mpow:Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 12
+    .line 13
+    check-cast v0, Li;
 
-    .line 5
-    return-object p0
-.end method
+    .line 14
+    .line 15
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-.method public static rqym(Landroid/os/Looper;)Landroid/os/Handler;
-    .locals 0
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
 
-    .line 1
-    invoke-static {p0}, Landroid/os/Handler;->createAsync(Landroid/os/Looper;)Landroid/os/Handler;
+    .line 19
+    invoke-virtual {v0, p1}, Li;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
 
-    .line 5
-    return-object p0
-.end method
+    .line 23
+    check-cast p1, Ljava/lang/Number;
 
-.method public static tfhs(Landroid/icu/text/DecimalFormatSymbols;)[Ljava/lang/String;
-    .locals 0
+    .line 24
+    .line 25
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
 
-    .line 1
-    invoke-virtual {p0}, Landroid/icu/text/DecimalFormatSymbols;->getDigitStrings()[Ljava/lang/String;
+    .line 26
+    .line 27
+    .line 28
+    move-result p1
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 29
+    iget-object v0, p0, Lsi;->d:Ljava/lang/Object;
 
-    .line 5
-    return-object p0
-.end method
+    .line 30
+    .line 31
+    check-cast v0, Lz12;
 
-.method public static xwzp(Landroid/os/Looper;)Landroid/os/Handler;
-    .locals 0
+    .line 32
+    .line 33
+    cmpl-float v2, p1, v1
 
-    .line 1
-    invoke-static {p0}, Landroid/os/Handler;->createAsync(Landroid/os/Looper;)Landroid/os/Handler;
+    .line 34
+    .line 35
+    const/4 v3, 0x0
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 36
+    const/4 v4, 0x1
 
-    .line 5
-    return-object p0
+    .line 37
+    if-lez v2, :cond_1
+
+    .line 38
+    .line 39
+    move v2, v4
+
+    .line 40
+    goto :goto_0
+
+    .line 41
+    :cond_1
+    move v2, v3
+
+    .line 42
+    :goto_0
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v2
+
+    .line 46
+    invoke-virtual {v0, v2}, Lz12;->setValue(Ljava/lang/Object;)V
+
+    .line 47
+    .line 48
+    .line 49
+    iget-object p0, p0, Lsi;->e:Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    check-cast p0, Lz12;
+
+    .line 52
+    .line 53
+    cmpg-float v0, p1, v1
+
+    .line 54
+    .line 55
+    if-gez v0, :cond_2
+
+    .line 56
+    .line 57
+    move v3, v4
+
+    .line 58
+    :cond_2
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v0
+
+    .line 62
+    invoke-virtual {p0, v0}, Lz12;->setValue(Ljava/lang/Object;)V
+
+    .line 63
+    .line 64
+    .line 65
+    return p1
 .end method

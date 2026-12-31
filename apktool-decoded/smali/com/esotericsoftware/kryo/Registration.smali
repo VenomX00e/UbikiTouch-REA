@@ -1,12 +1,12 @@
 .class public Lcom/esotericsoftware/kryo/Registration;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
 .field private final id:I
 
-.field private instantiator:Low1;
+.field private instantiator:Llx1;
 
 .field private serializer:Lcom/esotericsoftware/kryo/Serializer;
 
@@ -54,7 +54,7 @@
 
     .line 17
     .line 18
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -67,7 +67,7 @@
 
     .line 23
     .line 24
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -88,11 +88,11 @@
     return p0
 .end method
 
-.method public getInstantiator()Low1;
+.method public getInstantiator()Llx1;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/esotericsoftware/kryo/Registration;->instantiator:Low1;
+    iget-object p0, p0, Lcom/esotericsoftware/kryo/Registration;->instantiator:Llx1;
 
     .line 2
     .line 3
@@ -121,7 +121,7 @@
     return-object p0
 .end method
 
-.method public setInstantiator(Low1;)V
+.method public setInstantiator(Llx1;)V
     .locals 0
 
     .line 1
@@ -129,7 +129,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/esotericsoftware/kryo/Registration;->instantiator:Low1;
+    iput-object p1, p0, Lcom/esotericsoftware/kryo/Registration;->instantiator:Llx1;
 
     .line 4
     .line 5
@@ -141,7 +141,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -264,7 +264,7 @@
 
     .line 57
     .line 58
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 59
     .line 60

@@ -1,54 +1,31 @@
-.class public final Lsg3;
-.super Lm02;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lsg3;
+.super Landroid/view/View;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ly02;
 
 
-# instance fields
-.field public final synthetic bgdu:Landroidx/viewpager2/widget/ViewPager2;
+# static fields
+.field public static final synthetic cjea:I
 
 
 # direct methods
-.method public constructor <init>(Landroidx/viewpager2/widget/ViewPager2;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lsg3;->bgdu:Landroidx/viewpager2/widget/ViewPager2;
+    new-instance v0, Lny;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Lm02;-><init>()V
+    const/4 v1, 0x2
 
     .line 4
+    invoke-direct {v0, v1}, Lny;-><init>(I)V
+
     .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final bgdu(Landroidx/recyclerview/widget/bgdu;)Landroid/view/View;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lsg3;->bgdu:Landroidx/viewpager2/widget/ViewPager2;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Landroidx/viewpager2/widget/ViewPager2;->l:Lwa0;
-
-    .line 4
-    .line 5
-    iget-object v0, v0, Lwa0;->mpow:Ljava/lang/Object;
-
     .line 6
     .line 7
-    invoke-super {p0, p1}, Lm02;->bgdu(Landroidx/recyclerview/widget/bgdu;)Landroid/view/View;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    return-object p0
+    return-void
 .end method

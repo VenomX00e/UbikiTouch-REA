@@ -1,32 +1,60 @@
-.class public abstract Lqw0;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final synthetic f:I
-
-
-# instance fields
-.field public final e:Landroidx/constraintlayout/widget/ConstraintLayout;
+.class public Lqw0;
+.super Landroidx/fragment/app/e;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Lr70;Landroid/view/View;Landroidx/constraintlayout/widget/ConstraintLayout;)V
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Landroidx/fragment/app/e;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
     .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    sget p0, Lrw0;->e:I
 
     .line 2
-    invoke-direct {p0, p2, v0, p1}, Lef3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
-
     .line 3
+    sget-object p0, Lz70;->xwzp:Landroidx/databinding/DataBinderMapperImpl;
+
     .line 4
     .line 5
-    iput-object p3, p0, Lqw0;->e:Landroidx/constraintlayout/widget/ConstraintLayout;
+    const/4 p0, 0x0
 
     .line 6
+    sget p3, Lic2;->fragment_tuto3_menu_configuration:I
+
     .line 7
-    return-void
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    invoke-static {p1, p3, p2, v0, p0}, Lhg3;->bgdu(Landroid/view/LayoutInflater;ILandroid/view/ViewGroup;ZLjava/lang/Object;)Lhg3;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    check-cast p0, Lrw0;
+
+    .line 14
+    .line 15
+    iget-object p0, p0, Lhg3;->nvkl:Landroid/view/View;
+
+    .line 16
+    .line 17
+    return-object p0
 .end method

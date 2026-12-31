@@ -1,6 +1,6 @@
 .class public final Lkotlin/collections/SlidingWindowKt;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -36,7 +36,7 @@
 
     .line 13
     .line 14
-    invoke-static {p0, v1, p1, v2, v0}, Lyv1;->f(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, p1, v2, v0}, Lvw1;->f(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 15
     .line 16
@@ -52,7 +52,7 @@
 
     .line 20
     .line 21
-    invoke-static {p0, p1, v0}, Lyv1;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, Lvw1;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 22
     .line 23
@@ -61,7 +61,7 @@
 
     .line 25
     :goto_0
-    invoke-static {p0}, Lg42;->bgdu(Ljava/lang/Object;)V
+    invoke-static {p0}, Ld52;->bgdu(Ljava/lang/Object;)V
 
     .line 26
     .line 27
@@ -132,12 +132,12 @@
     move v4, p4
 
     .line 21
-    invoke-direct/range {v0 .. v6}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;-><init>(IILjava/util/Iterator;ZZLq40;)V
+    invoke-direct/range {v0 .. v6}, Lkotlin/collections/SlidingWindowKt$windowedIterator$1;-><init>(IILjava/util/Iterator;ZZLt40;)V
 
     .line 22
     .line 23
     .line 24
-    invoke-static {v0}, Lul2;->b(Lux0;)Lsp2;
+    invoke-static {v0}, Lxm2;->b(Lqy0;)Lwq2;
 
     .line 25
     .line 26
@@ -148,16 +148,16 @@
     return-object p0
 .end method
 
-.method public static final windowedSequence(Lrp2;IIZZ)Lrp2;
+.method public static final windowedSequence(Lvq2;IIZZ)Lvq2;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lrp2;",
+            "Lvq2;",
             "IIZZ)",
-            "Lrp2;"
+            "Lvq2;"
         }
     .end annotation
 
@@ -191,7 +191,7 @@
     move v5, p4
 
     .line 14
-    invoke-direct/range {v0 .. v5}, Lkotlin/collections/SlidingWindowKt$windowedSequence$$inlined$Sequence$1;-><init>(Lrp2;IIZZ)V
+    invoke-direct/range {v0 .. v5}, Lkotlin/collections/SlidingWindowKt$windowedSequence$$inlined$Sequence$1;-><init>(Lvq2;IIZZ)V
 
     .line 15
     .line 16

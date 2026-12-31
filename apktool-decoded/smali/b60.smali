@@ -1,188 +1,125 @@
 .class public final Lb60;
-.super Landroid/database/DataSetObserver;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
-
-.field public final synthetic xwzp:I
-
-
-# direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lb60;->xwzp:I
-
-    .line 2
-    .line 3
-    iput-object p2, p0, Lb60;->rqym:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Landroid/database/DataSetObserver;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final onChanged()V
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
 
     .line 1
-    iget v0, p0, Lb60;->xwzp:I
+    if-ne p0, p1, :cond_0
 
     .line 2
     .line 3
-    iget-object p0, p0, Lb60;->rqym:Ljava/lang/Object;
+    goto :goto_1
 
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    :cond_0
+    instance-of p0, p1, Lb60;
 
+    .line 5
     .line 6
+    if-nez p0, :cond_1
+
     .line 7
     .line 8
-    check-cast p0, Lcom/google/android/material/tabs/TabLayout;
+    goto :goto_0
 
     .line 9
-    .line 10
-    invoke-virtual {p0}, Lcom/google/android/material/tabs/TabLayout;->bgdu()V
+    :cond_1
+    sget-object p0, Leh0;->i:Loq;
 
+    .line 10
     .line 11
+    invoke-virtual {p0, p0}, Loq;->equals(Ljava/lang/Object;)Z
+
     .line 12
     .line 13
-    return-void
-
     .line 14
-    :pswitch_0
-    check-cast p0, Ldh1;
+    move-result p0
 
     .line 15
-    .line 16
-    iget-object v0, p0, Ldh1;->x:Lxi;
+    if-nez p0, :cond_2
 
+    .line 16
     .line 17
+    :goto_0
+    const/4 p0, 0x0
+
     .line 18
-    invoke-virtual {v0}, Landroid/widget/PopupWindow;->isShowing()Z
+    return p0
 
     .line 19
+    :cond_2
+    :goto_1
+    const/4 p0, 0x1
+
     .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    if-eqz v0, :cond_0
-
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Ldh1;->nvkl()V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_0
-    return-void
-
-    .line 28
-    :pswitch_1
-    check-cast p0, Lc03;
-
-    .line 29
-    .line 30
-    const/4 v0, 0x1
-
-    .line 31
-    iput-boolean v0, p0, Lc60;->cjea:Z
-
-    .line 32
-    .line 33
-    invoke-virtual {p0}, Lc03;->notifyDataSetChanged()V
-
-    .line 34
-    .line 35
-    .line 36
-    return-void
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method
 
-.method public final onInvalidated()V
-    .locals 1
+.method public final hashCode()I
+    .locals 0
 
     .line 1
-    iget v0, p0, Lb60;->xwzp:I
+    const/high16 p0, -0x40800000    # -1.0f
 
     .line 2
     .line 3
-    iget-object p0, p0, Lb60;->rqym:Ljava/lang/Object;
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    sget-object p0, Leh0;->i:Loq;
+
+    .line 2
+    .line 3
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 4
+    .line 5
+    const-string v1, "VerticalCrossAxisAlignment(vertical="
 
     .line 6
     .line 7
-    .line 8
-    check-cast p0, Lcom/google/android/material/tabs/TabLayout;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {p0}, Lcom/google/android/material/tabs/TabLayout;->bgdu()V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
     .line 13
-    return-void
+    const-string p0, ")"
 
     .line 14
-    :pswitch_0
-    check-cast p0, Ldh1;
-
     .line 15
-    .line 16
-    invoke-virtual {p0}, Ldh1;->dismiss()V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 16
     .line 17
     .line 18
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 19
-    return-void
-
     .line 20
-    :pswitch_1
-    check-cast p0, Lc03;
-
     .line 21
+    move-result-object p0
+
     .line 22
-    const/4 v0, 0x0
-
-    .line 23
-    iput-boolean v0, p0, Lc60;->cjea:Z
-
-    .line 24
-    .line 25
-    invoke-virtual {p0}, Lc03;->notifyDataSetInvalidated()V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

@@ -1,314 +1,367 @@
 .class public final Lfk3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lmk3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static a:Z = false
+
+.field public static b:Ljava/lang/reflect/Constructor; = null
+
+.field public static c:Z = false
+
+.field public static mpow:Ljava/lang/reflect/Field;
 
 
 # instance fields
-.field public final rqym:F
+.field public bgdu:Landroid/view/WindowInsets;
 
-.field public final xwzp:Lyr;
+.field public cjea:Ll71;
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/Rect;F)V
+.method public constructor <init>()V
     .locals 1
 
     .line 1
-    new-instance v0, Lyr;
+    invoke-direct {p0}, Lmk3;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Lyr;-><init>(Landroid/graphics/Rect;)V
-
     .line 4
+    invoke-static {}, Lfk3;->c()Landroid/view/WindowInsets;
+
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 7
+    move-result-object v0
+
     .line 8
+    iput-object v0, p0, Lfk3;->bgdu:Landroid/view/WindowInsets;
+
     .line 9
-    iput-object v0, p0, Lfk3;->xwzp:Lyr;
-
     .line 10
-    .line 11
-    iput p2, p0, Lfk3;->rqym:F
-
-    .line 12
-    .line 13
     return-void
 .end method
 
-.method public constructor <init>(Lyr;F)V
+.method public constructor <init>(Lyk3;)V
     .locals 0
 
-    .line 14
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 11
+    invoke-direct {p0, p1}, Lmk3;-><init>(Lyk3;)V
 
-    .line 15
-    iput-object p1, p0, Lfk3;->xwzp:Lyr;
+    .line 12
+    invoke-virtual {p1}, Lyk3;->mpow()Landroid/view/WindowInsets;
 
-    .line 16
-    iput p2, p0, Lfk3;->rqym:F
+    move-result-object p1
+
+    iput-object p1, p0, Lfk3;->bgdu:Landroid/view/WindowInsets;
 
     return-void
+.end method
+
+.method private static c()Landroid/view/WindowInsets;
+    .locals 5
+
+    .line 1
+    sget-boolean v0, Lfk3;->a:Z
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    const-class v2, Landroid/view/WindowInsets;
+
+    .line 5
+    .line 6
+    if-nez v0, :cond_0
+
+    .line 7
+    .line 8
+    :try_start_0
+    const-string v0, "CONSUMED"
+
+    .line 9
+    .line 10
+    invoke-virtual {v2, v0}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    sput-object v0, Lfk3;->mpow:Ljava/lang/reflect/Field;
+    :try_end_0
+    .catch Ljava/lang/ReflectiveOperationException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 15
+    .line 16
+    :catch_0
+    sput-boolean v1, Lfk3;->a:Z
+
+    .line 17
+    .line 18
+    :cond_0
+    sget-object v0, Lfk3;->mpow:Ljava/lang/reflect/Field;
+
+    .line 19
+    .line 20
+    const/4 v3, 0x0
+
+    .line 21
+    if-eqz v0, :cond_1
+
+    .line 22
+    .line 23
+    :try_start_1
+    invoke-virtual {v0, v3}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    check-cast v0, Landroid/view/WindowInsets;
+
+    .line 28
+    .line 29
+    if-eqz v0, :cond_1
+
+    .line 30
+    .line 31
+    new-instance v4, Landroid/view/WindowInsets;
+
+    .line 32
+    .line 33
+    invoke-direct {v4, v0}, Landroid/view/WindowInsets;-><init>(Landroid/view/WindowInsets;)V
+    :try_end_1
+    .catch Ljava/lang/ReflectiveOperationException; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 34
+    .line 35
+    .line 36
+    return-object v4
+
+    .line 37
+    :catch_1
+    :cond_1
+    sget-boolean v0, Lfk3;->c:Z
+
+    .line 38
+    .line 39
+    if-nez v0, :cond_2
+
+    .line 40
+    .line 41
+    :try_start_2
+    const-class v0, Landroid/graphics/Rect;
+
+    .line 42
+    .line 43
+    filled-new-array {v0}, [Ljava/lang/Class;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v0
+
+    .line 47
+    invoke-virtual {v2, v0}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v0
+
+    .line 51
+    sput-object v0, Lfk3;->b:Ljava/lang/reflect/Constructor;
+    :try_end_2
+    .catch Ljava/lang/ReflectiveOperationException; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 52
+    .line 53
+    :catch_2
+    sput-boolean v1, Lfk3;->c:Z
+
+    .line 54
+    .line 55
+    :cond_2
+    sget-object v0, Lfk3;->b:Ljava/lang/reflect/Constructor;
+
+    .line 56
+    .line 57
+    if-eqz v0, :cond_3
+
+    .line 58
+    .line 59
+    :try_start_3
+    new-instance v1, Landroid/graphics/Rect;
+
+    .line 60
+    .line 61
+    invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
+
+    .line 62
+    .line 63
+    .line 64
+    filled-new-array {v1}, [Ljava/lang/Object;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v1
+
+    .line 68
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object v0
+
+    .line 72
+    check-cast v0, Landroid/view/WindowInsets;
+    :try_end_3
+    .catch Ljava/lang/ReflectiveOperationException; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 73
+    .line 74
+    return-object v0
+
+    .line 75
+    :catch_3
+    :cond_3
+    return-object v3
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public a(Ll71;)V
     .locals 4
 
     .line 1
-    const/4 v0, 0x1
+    iget-object v0, p0, Lfk3;->bgdu:Landroid/view/WindowInsets;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
-    .line 4
-    return v0
+    if-eqz v0, :cond_0
 
+    .line 4
     .line 5
-    :cond_0
-    if-eqz p1, :cond_1
+    iget v1, p1, Ll71;->xwzp:I
 
     .line 6
     .line 7
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v2, p1, Ll71;->rqym:I
 
     .line 8
     .line 9
-    .line 10
-    move-result-object v1
+    iget v3, p1, Ll71;->nvkl:I
 
+    .line 10
     .line 11
-    goto :goto_0
+    iget p1, p1, Ll71;->tfhs:I
 
     .line 12
-    :cond_1
+    .line 13
+    invoke-virtual {v0, v1, v2, v3, p1}, Landroid/view/WindowInsets;->replaceSystemWindowInsets(IIII)Landroid/view/WindowInsets;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    iput-object p1, p0, Lfk3;->bgdu:Landroid/view/WindowInsets;
+
+    .line 18
+    .line 19
+    :cond_0
+    return-void
+.end method
+
+.method public cjea(Ll71;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lfk3;->cjea:Ll71;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public rqym()Lyk3;
+    .locals 4
+
+    .line 1
+    invoke-virtual {p0}, Lmk3;->xwzp()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lfk3;->bgdu:Landroid/view/WindowInsets;
+
+    .line 5
+    .line 6
     const/4 v1, 0x0
 
+    .line 7
+    invoke-static {v1, v0}, Lyk3;->a(Landroid/view/View;Landroid/view/WindowInsets;)Lyk3;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    iget-object v2, p0, Lmk3;->rqym:[Ll71;
+
+    .line 12
     .line 13
-    :goto_0
-    const-class v2, Lfk3;
+    iget-object v3, v0, Lyk3;->xwzp:Lvk3;
 
     .line 14
     .line 15
-    invoke-virtual {v2, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v2}, Lvk3;->p([Ll71;)V
 
     .line 16
     .line 17
     .line 18
-    move-result v1
+    iget-object v2, p0, Lfk3;->cjea:Ll71;
 
     .line 19
-    const/4 v2, 0x0
-
     .line 20
-    if-nez v1, :cond_2
+    invoke-virtual {v3, v2}, Lvk3;->s(Ll71;)V
 
     .line 21
     .line 22
-    return v2
-
     .line 23
-    :cond_2
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v3, v1}, Lvk3;->o(Lxc0;)V
 
     .line 24
     .line 25
     .line 26
-    check-cast p1, Lfk3;
+    iget-object v1, p0, Lmk3;->nvkl:[[Landroid/graphics/Rect;
 
     .line 27
     .line 28
-    iget-object v1, p0, Lfk3;->xwzp:Lyr;
+    invoke-virtual {v3, v1}, Lvk3;->u([[Landroid/graphics/Rect;)V
 
     .line 29
     .line 30
-    iget-object v3, p1, Lfk3;->xwzp:Lyr;
-
     .line 31
-    .line 32
-    invoke-static {v1, v3}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    iget-object p0, p0, Lmk3;->tfhs:[[Landroid/graphics/Rect;
 
+    .line 32
     .line 33
+    invoke-virtual {v3, p0}, Lvk3;->v([[Landroid/graphics/Rect;)V
+
     .line 34
     .line 35
-    move-result v1
-
     .line 36
-    if-nez v1, :cond_3
-
-    .line 37
-    .line 38
-    return v2
-
-    .line 39
-    :cond_3
-    iget p0, p0, Lfk3;->rqym:F
-
-    .line 40
-    .line 41
-    iget p1, p1, Lfk3;->rqym:F
-
-    .line 42
-    .line 43
-    cmpg-float p0, p0, p1
-
-    .line 44
-    .line 45
-    if-nez p0, :cond_4
-
-    .line 46
-    .line 47
-    return v0
-
-    .line 48
-    :cond_4
-    return v2
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfk3;->xwzp:Lyr;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lyr;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget p0, p0, Lfk3;->rqym:F
-
-    .line 10
-    .line 11
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "WindowMetrics(_bounds="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lfk3;->xwzp:Lyr;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", density="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget p0, p0, Lfk3;->rqym:F
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const/16 p0, 0x29
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    return-object p0
-.end method
-
-.method public final xwzp()Landroid/graphics/Rect;
-    .locals 4
-
-    .line 1
-    iget-object p0, p0, Lfk3;->xwzp:Lyr;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v0, Landroid/graphics/Rect;
-
-    .line 7
-    .line 8
-    iget v1, p0, Lyr;->xwzp:I
-
-    .line 9
-    .line 10
-    iget v2, p0, Lyr;->rqym:I
-
-    .line 11
-    .line 12
-    iget v3, p0, Lyr;->nvkl:I
-
-    .line 13
-    .line 14
-    iget p0, p0, Lyr;->tfhs:I
-
-    .line 15
-    .line 16
-    invoke-direct {v0, v1, v2, v3, p0}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    .line 17
-    .line 18
-    .line 19
     return-object v0
 .end method

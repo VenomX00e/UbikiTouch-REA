@@ -1,485 +1,300 @@
-.class public abstract Ls43;
+.class public final Ls43;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final rqym:[I
+# instance fields
+.field public bgdu:Z
 
-.field public static final xwzp:[I
+.field public final cjea:Ljava/lang/ref/WeakReference;
+
+.field public mpow:Lm43;
+
+.field public nvkl:F
+
+.field public final rqym:Lcx;
+
+.field public tfhs:F
+
+.field public final xwzp:Landroid/text/TextPaint;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    sget v0, Lg92;->colorPrimary:I
-
-    .line 2
-    .line 3
-    filled-new-array {v0}, [I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    sput-object v0, Ls43;->xwzp:[I
-
-    .line 8
-    .line 9
-    sget v0, Lf92;->colorPrimaryVariant:I
-
-    .line 10
-    .line 11
-    filled-new-array {v0}, [I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    sput-object v0, Ls43;->rqym:[I
-
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public static varargs bgdu(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Ld82;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p3, p4}, Ls43;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static/range {p0 .. p5}, Ls43;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
-
-    .line 5
-    .line 6
-    .line 7
-    new-instance p5, Ld82;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p1
-
-    .line 13
-    invoke-direct {p5, p0, p1}, Ld82;-><init>(Landroid/content/Context;Landroid/content/res/TypedArray;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-object p5
-.end method
-
-.method public static nvkl(Landroid/content/Context;[ILjava/lang/String;)V
+.method public constructor <init>(Lr43;)V
     .locals 2
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/content/Context;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    new-instance v0, Landroid/text/TextPaint;
 
     .line 5
-    const/4 v0, 0x0
-
     .line 6
-    :goto_0
-    array-length v1, p1
+    const/4 v1, 0x1
 
     .line 7
-    if-ge v0, v1, :cond_1
+    invoke-direct {v0, v1}, Landroid/text/TextPaint;-><init>(I)V
 
     .line 8
     .line 9
-    invoke-virtual {p0, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
-
     .line 10
+    iput-object v0, p0, Ls43;->xwzp:Landroid/text/TextPaint;
+
     .line 11
     .line 12
-    move-result v1
+    new-instance v0, Lcx;
 
     .line 13
-    if-eqz v1, :cond_0
-
     .line 14
-    .line 15
-    add-int/lit8 v0, v0, 0x1
+    invoke-direct {v0, v1, p0}, Lcx;-><init>(ILjava/lang/Object;)V
 
+    .line 15
     .line 16
     .line 17
-    goto :goto_0
+    iput-object v0, p0, Ls43;->rqym:Lcx;
 
     .line 18
-    :cond_0
-    invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
-
     .line 19
+    iput-boolean v1, p0, Ls43;->bgdu:Z
+
     .line 20
     .line 21
-    const-string p0, "The style on this component requires your app theme to be "
+    new-instance v0, Ljava/lang/ref/WeakReference;
 
     .line 22
     .line 23
-    const-string p1, " (or a descendant)."
+    const/4 v1, 0x0
 
     .line 24
-    .line 25
-    invoke-static {p0, p2, p1}, Lrw2;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {v0, v1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
+    .line 25
     .line 26
     .line 27
-    .line 28
-    move-result-object p0
+    iput-object v0, p0, Ls43;->cjea:Ljava/lang/ref/WeakReference;
 
+    .line 28
     .line 29
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    new-instance v0, Ljava/lang/ref/WeakReference;
 
     .line 30
     .line 31
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
     .line 32
-    return-void
-
     .line 33
-    :cond_1
-    invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
-
     .line 34
+    iput-object v0, p0, Ls43;->cjea:Ljava/lang/ref/WeakReference;
+
     .line 35
     .line 36
     return-void
 .end method
 
-.method public static varargs rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
-    .locals 5
+
+# virtual methods
+.method public final rqym(Lm43;Landroid/content/Context;)V
+    .locals 4
 
     .line 1
-    sget-object v0, Lqc2;->ThemeEnforcement:[I
+    iget-object v0, p0, Ls43;->mpow:Lm43;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, v0, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+    if-eq v0, p1, :cond_2
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    iput-object p1, p0, Ls43;->mpow:Lm43;
 
+    .line 6
     .line 7
-    sget v1, Lqc2;->ThemeEnforcement_enforceTextAppearance:I
+    iget-object v0, p0, Ls43;->cjea:Ljava/lang/ref/WeakReference;
 
     .line 8
     .line 9
-    const/4 v2, 0x0
+    if-eqz p1, :cond_1
 
     .line 10
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
     .line 11
+    iget-object v1, p0, Ls43;->xwzp:Landroid/text/TextPaint;
+
     .line 12
     .line 13
-    move-result v1
+    iget-object v2, p0, Ls43;->rqym:Lcx;
 
     .line 14
-    if-nez v1, :cond_0
-
     .line 15
-    .line 16
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p1, p2, v1, v2}, Lm43;->bgdu(Landroid/content/Context;Landroid/text/TextPaint;Lpl2;)V
 
+    .line 16
     .line 17
     .line 18
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
     .line 19
-    return-void
-
     .line 20
-    :cond_0
-    array-length v1, p5
-
     .line 21
-    const/4 v3, 0x1
+    move-result-object v3
 
     .line 22
-    const/4 v4, -0x1
+    check-cast v3, Lr43;
 
     .line 23
-    if-nez v1, :cond_1
-
     .line 24
+    if-eqz v3, :cond_0
+
     .line 25
-    sget p0, Lqc2;->ThemeEnforcement_android_textAppearance:I
-
     .line 26
-    .line 27
-    invoke-virtual {v0, p0, v4}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-interface {v3}, Lr43;->getState()[I
 
+    .line 27
     .line 28
     .line 29
+    move-result-object v3
+
     .line 30
-    move-result p0
+    iput-object v3, v1, Landroid/text/TextPaint;->drawableState:[I
 
     .line 31
-    if-eq p0, v4, :cond_4
-
     .line 32
+    :cond_0
+    invoke-virtual {p1, p2, v1, v2}, Lm43;->tfhs(Landroid/content/Context;Landroid/text/TextPaint;Lpl2;)V
+
     .line 33
-    :goto_0
-    move v2, v3
-
     .line 34
-    goto :goto_2
-
     .line 35
-    :cond_1
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+    const/4 p1, 0x1
 
     .line 36
+    iput-boolean p1, p0, Ls43;->bgdu:Z
+
     .line 37
     .line 38
-    move-result-object p0
+    :cond_1
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 39
-    array-length p1, p5
-
     .line 40
-    move p2, v2
-
     .line 41
-    :goto_1
-    if-ge p2, p1, :cond_3
+    move-result-object p0
 
     .line 42
+    check-cast p0, Lr43;
+
     .line 43
-    aget p3, p5, p2
-
     .line 44
-    .line 45
-    invoke-virtual {p0, p3, v4}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    if-eqz p0, :cond_2
 
+    .line 45
     .line 46
+    invoke-interface {p0}, Lr43;->xwzp()V
+
     .line 47
     .line 48
-    move-result p3
-
     .line 49
-    if-ne p3, v4, :cond_2
+    invoke-interface {p0}, Lr43;->getState()[I
 
     .line 50
     .line 51
-    invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
-
     .line 52
-    .line 53
-    .line 54
-    goto :goto_2
-
-    .line 55
-    :cond_2
-    add-int/lit8 p2, p2, 0x1
-
-    .line 56
-    .line 57
-    goto :goto_1
-
-    .line 58
-    :cond_3
-    invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 59
-    .line 60
-    .line 61
-    goto :goto_0
-
-    .line 62
-    :cond_4
-    :goto_2
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 63
-    .line 64
-    .line 65
-    if-eqz v2, :cond_5
-
-    .line 66
-    .line 67
-    return-void
-
-    .line 68
-    :cond_5
-    const-string p0, "This component requires that you specify a valid TextAppearance attribute. Update your app theme to inherit from Theme.MaterialComponents (or a descendant)."
-
-    .line 69
-    .line 70
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 71
-    .line 72
-    .line 73
-    return-void
-.end method
-
-.method public static varargs tfhs(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p3, p4}, Ls43;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static/range {p0 .. p5}, Ls43;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
-
-    .line 5
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public static xwzp(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-    .locals 1
-
-    .line 1
-    sget-object v0, Lqc2;->ThemeEnforcement:[I
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, v0, p2, p3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
-
-    .line 4
-    .line 5
-    .line 6
     move-result-object p1
 
+    .line 53
+    invoke-interface {p0, p1}, Lr43;->onStateChange([I)Z
+
+    .line 54
+    .line 55
+    .line 56
+    :cond_2
+    return-void
+.end method
+
+.method public final xwzp(Ljava/lang/String;)V
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iget-object v1, p0, Ls43;->xwzp:Landroid/text/TextPaint;
+
+    .line 3
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    if-nez p1, :cond_0
+
+    .line 6
     .line 7
-    sget p2, Lqc2;->ThemeEnforcement_enforceMaterialTheme:I
+    move v3, v2
 
     .line 8
+    goto :goto_0
+
     .line 9
-    const/4 p3, 0x0
+    :cond_0
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     .line 10
-    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
     .line 11
     .line 12
+    move-result v3
+
     .line 13
-    move-result p2
+    invoke-virtual {v1, p1, v0, v3}, Landroid/graphics/Paint;->measureText(Ljava/lang/CharSequence;II)F
 
     .line 14
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
-
     .line 15
     .line 16
+    move-result v3
+
     .line 17
-    if-eqz p2, :cond_1
+    :goto_0
+    iput v3, p0, Ls43;->nvkl:F
 
     .line 18
     .line 19
-    new-instance p1, Landroid/util/TypedValue;
+    if-nez p1, :cond_1
 
     .line 20
     .line 21
-    invoke-direct {p1}, Landroid/util/TypedValue;-><init>()V
+    goto :goto_1
 
     .line 22
+    :cond_1
+    invoke-virtual {v1}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
+
     .line 23
     .line 24
-    invoke-virtual {p0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
-
     .line 25
-    .line 26
-    .line 27
-    move-result-object p2
+    move-result-object p1
 
+    .line 26
+    iget p1, p1, Landroid/graphics/Paint$FontMetrics;->ascent:F
+
+    .line 27
     .line 28
-    sget p3, Lf92;->isMaterialTheme:I
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
 
     .line 29
     .line 30
-    const/4 v0, 0x1
-
     .line 31
-    invoke-virtual {p2, p3, p1, v0}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
+    move-result v2
 
     .line 32
+    :goto_1
+    iput v2, p0, Ls43;->tfhs:F
+
     .line 33
     .line 34
-    move-result p2
+    iput-boolean v0, p0, Ls43;->bgdu:Z
 
     .line 35
-    if-eqz p2, :cond_0
-
     .line 36
-    .line 37
-    iget p2, p1, Landroid/util/TypedValue;->type:I
-
-    .line 38
-    .line 39
-    const/16 p3, 0x12
-
-    .line 40
-    .line 41
-    if-ne p2, p3, :cond_1
-
-    .line 42
-    .line 43
-    iget p1, p1, Landroid/util/TypedValue;->data:I
-
-    .line 44
-    .line 45
-    if-nez p1, :cond_1
-
-    .line 46
-    .line 47
-    :cond_0
-    sget-object p1, Ls43;->rqym:[I
-
-    .line 48
-    .line 49
-    const-string p2, "Theme.MaterialComponents"
-
-    .line 50
-    .line 51
-    invoke-static {p0, p1, p2}, Ls43;->nvkl(Landroid/content/Context;[ILjava/lang/String;)V
-
-    .line 52
-    .line 53
-    .line 54
-    :cond_1
-    sget-object p1, Ls43;->xwzp:[I
-
-    .line 55
-    .line 56
-    const-string p2, "Theme.AppCompat"
-
-    .line 57
-    .line 58
-    invoke-static {p0, p1, p2}, Ls43;->nvkl(Landroid/content/Context;[ILjava/lang/String;)V
-
-    .line 59
-    .line 60
-    .line 61
     return-void
 .end method

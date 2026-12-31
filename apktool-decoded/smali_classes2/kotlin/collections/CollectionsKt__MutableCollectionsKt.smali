@@ -1,6 +1,6 @@
 .class Lkotlin/collections/CollectionsKt__MutableCollectionsKt;
 .super Lkotlin/collections/CollectionsKt__MutableCollectionsJVMKt;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -120,7 +120,7 @@
     return v0
 .end method
 
-.method public static final addAll(Ljava/util/Collection;Lrp2;)Z
+.method public static final addAll(Ljava/util/Collection;Lvq2;)Z
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -129,7 +129,7 @@
             ">(",
             "Ljava/util/Collection<",
             "-TT;>;",
-            "Lrp2;",
+            "Lvq2;",
             ")Z"
         }
     .end annotation
@@ -139,7 +139,7 @@
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 42
-    invoke-interface {p1}, Lrp2;->iterator()Ljava/util/Iterator;
+    invoke-interface {p1}, Lvq2;->iterator()Ljava/util/Iterator;
 
     move-result-object p1
 
@@ -247,7 +247,7 @@
     return-object p0
 .end method
 
-.method private static final filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lgx0;Z)Z
+.method private static final filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lcy0;Z)Z
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -256,7 +256,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             "Z)Z"
         }
     .end annotation
@@ -282,7 +282,7 @@
 
     move-result-object v1
 
-    invoke-interface {p1, v1}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v1}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -305,7 +305,7 @@
     return v0
 .end method
 
-.method private static final filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/util/List;Lgx0;Z)Z
+.method private static final filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/util/List;Lcy0;Z)Z
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -314,7 +314,7 @@
             ">(",
             "Ljava/util/List<",
             "TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             "Z)Z"
         }
     .end annotation
@@ -333,7 +333,7 @@
     .line 6
     .line 7
     .line 8
-    instance-of v0, p0, Lca1;
+    instance-of v0, p0, Lab1;
 
     .line 9
     .line 10
@@ -341,7 +341,7 @@
 
     .line 11
     .line 12
-    instance-of v0, p0, Lda1;
+    instance-of v0, p0, Lbb1;
 
     .line 13
     .line 14
@@ -357,7 +357,7 @@
 
     .line 18
     .line 19
-    invoke-static {p0, p1}, Lra3;->b0(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lub3;->b0(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -370,7 +370,7 @@
     .line 24
     :cond_1
     :goto_0
-    invoke-static {p0, p1, p2}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lgx0;Z)Z
+    invoke-static {p0, p1, p2}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lcy0;Z)Z
 
     .line 25
     .line 26
@@ -412,7 +412,7 @@
     move-result-object v4
 
     .line 42
-    invoke-interface {p1, v4}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v4}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 43
     .line 44
@@ -576,7 +576,7 @@
     return-void
 .end method
 
-.method private static final minusAssign(Ljava/util/Collection;Lrp2;)V
+.method private static final minusAssign(Ljava/util/Collection;Lvq2;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -585,7 +585,7 @@
             ">(",
             "Ljava/util/Collection<",
             "-TT;>;",
-            "Lrp2;",
+            "Lvq2;",
             ")V"
         }
     .end annotation
@@ -595,7 +595,7 @@
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 13
-    invoke-static {p0, p1}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->removeAll(Ljava/util/Collection;Lrp2;)Z
+    invoke-static {p0, p1}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->removeAll(Ljava/util/Collection;Lvq2;)Z
 
     return-void
 .end method
@@ -675,7 +675,7 @@
     return-void
 .end method
 
-.method private static final plusAssign(Ljava/util/Collection;Lrp2;)V
+.method private static final plusAssign(Ljava/util/Collection;Lvq2;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -684,7 +684,7 @@
             ">(",
             "Ljava/util/Collection<",
             "-TT;>;",
-            "Lrp2;",
+            "Lvq2;",
             ")V"
         }
     .end annotation
@@ -694,7 +694,7 @@
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 13
-    invoke-static {p0, p1}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->addAll(Ljava/util/Collection;Lrp2;)Z
+    invoke-static {p0, p1}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->addAll(Ljava/util/Collection;Lvq2;)Z
 
     return-void
 .end method
@@ -733,7 +733,7 @@
         }
     .end annotation
 
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -768,7 +768,7 @@
 
     .line 5
     .line 6
-    invoke-static {p0}, Lra3;->cjea(Ljava/util/Collection;)Ljava/util/Collection;
+    invoke-static {p0}, Lub3;->cjea(Ljava/util/Collection;)Ljava/util/Collection;
 
     .line 7
     .line 8
@@ -787,7 +787,7 @@
     return p0
 .end method
 
-.method public static final removeAll(Ljava/lang/Iterable;Lgx0;)Z
+.method public static final removeAll(Ljava/lang/Iterable;Lcy0;)Z
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -796,7 +796,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")Z"
         }
     .end annotation
@@ -808,7 +808,7 @@
     const/4 v0, 0x1
 
     .line 33
-    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lgx0;Z)Z
+    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lcy0;Z)Z
 
     move-result p0
 
@@ -866,7 +866,7 @@
     .line 32
     check-cast p0, Ljava/util/Collection;
 
-    invoke-static {p0}, Lra3;->cjea(Ljava/util/Collection;)Ljava/util/Collection;
+    invoke-static {p0}, Lub3;->cjea(Ljava/util/Collection;)Ljava/util/Collection;
 
     move-result-object p0
 
@@ -877,7 +877,7 @@
     return p0
 .end method
 
-.method public static final removeAll(Ljava/util/Collection;Lrp2;)Z
+.method public static final removeAll(Ljava/util/Collection;Lvq2;)Z
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -886,7 +886,7 @@
             ">(",
             "Ljava/util/Collection<",
             "-TT;>;",
-            "Lrp2;",
+            "Lvq2;",
             ")Z"
         }
     .end annotation
@@ -896,7 +896,7 @@
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 30
-    invoke-static {p1}, Lup2;->k(Lrp2;)Ljava/util/List;
+    invoke-static {p1}, Lyq2;->k(Lvq2;)Ljava/util/List;
 
     move-result-object p1
 
@@ -1001,7 +1001,7 @@
     return v1
 .end method
 
-.method public static removeAll(Ljava/util/List;Lgx0;)Z
+.method public static removeAll(Ljava/util/List;Lcy0;)Z
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1010,7 +1010,7 @@
             ">(",
             "Ljava/util/List<",
             "TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")Z"
         }
     .end annotation
@@ -1022,7 +1022,7 @@
     const/4 v0, 0x1
 
     .line 34
-    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/util/List;Lgx0;Z)Z
+    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/util/List;Lcy0;Z)Z
 
     move-result p0
 
@@ -1261,7 +1261,7 @@
     return-object p0
 .end method
 
-.method public static final retainAll(Ljava/lang/Iterable;Lgx0;)Z
+.method public static final retainAll(Ljava/lang/Iterable;Lcy0;)Z
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1270,7 +1270,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")Z"
         }
     .end annotation
@@ -1282,7 +1282,7 @@
     const/4 v0, 0x0
 
     .line 35
-    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lgx0;Z)Z
+    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/lang/Iterable;Lcy0;Z)Z
 
     move-result p0
 
@@ -1340,7 +1340,7 @@
     .line 30
     check-cast p0, Ljava/util/Collection;
 
-    invoke-static {p0}, Lra3;->cjea(Ljava/util/Collection;)Ljava/util/Collection;
+    invoke-static {p0}, Lub3;->cjea(Ljava/util/Collection;)Ljava/util/Collection;
 
     move-result-object p0
 
@@ -1351,7 +1351,7 @@
     return p0
 .end method
 
-.method public static final retainAll(Ljava/util/Collection;Lrp2;)Z
+.method public static final retainAll(Ljava/util/Collection;Lvq2;)Z
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1360,7 +1360,7 @@
             ">(",
             "Ljava/util/Collection<",
             "-TT;>;",
-            "Lrp2;",
+            "Lvq2;",
             ")Z"
         }
     .end annotation
@@ -1370,7 +1370,7 @@
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 31
-    invoke-static {p1}, Lup2;->k(Lrp2;)Ljava/util/List;
+    invoke-static {p1}, Lyq2;->k(Lvq2;)Ljava/util/List;
 
     move-result-object p1
 
@@ -1473,7 +1473,7 @@
     return p0
 .end method
 
-.method public static final retainAll(Ljava/util/List;Lgx0;)Z
+.method public static final retainAll(Ljava/util/List;Lcy0;)Z
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1482,7 +1482,7 @@
             ">(",
             "Ljava/util/List<",
             "TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")Z"
         }
     .end annotation
@@ -1494,7 +1494,7 @@
     const/4 v0, 0x0
 
     .line 36
-    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/util/List;Lgx0;Z)Z
+    invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt__MutableCollectionsKt;->filterInPlace$CollectionsKt__MutableCollectionsKt(Ljava/util/List;Lcy0;Z)Z
 
     move-result p0
 

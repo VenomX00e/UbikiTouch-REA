@@ -1,220 +1,149 @@
 .class public final Lbr0;
-.super Landroid/view/animation/AnimationSet;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Ljava/lang/Runnable;
+
+# static fields
+.field public static final tfhs:Lbr0;
 
 
 # instance fields
-.field public a:Z
+.field public final nvkl:Z
 
-.field public b:Z
+.field public final rqym:Ljava/lang/String;
 
-.field public c:Z
-
-.field public final cjea:Landroid/view/ViewGroup;
-
-.field public final mpow:Landroid/view/View;
+.field public final xwzp:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/animation/Animation;Landroid/view/ViewGroup;Landroid/view/View;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    const/4 v0, 0x0
+    new-instance v0, Lbr0;
 
     .line 2
-    invoke-direct {p0, v0}, Landroid/view/animation/AnimationSet;-><init>(Z)V
-
     .line 3
+    const-string v1, ""
+
     .line 4
     .line 5
-    const/4 v0, 0x1
+    const/4 v2, 0x0
 
     .line 6
-    iput-boolean v0, p0, Lbr0;->c:Z
+    invoke-direct {v0, v1, v1, v2}, Lbr0;-><init>(Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 7
     .line 8
-    iput-object p2, p0, Lbr0;->cjea:Landroid/view/ViewGroup;
-
     .line 9
+    sput-object v0, Lbr0;->tfhs:Lbr0;
+
     .line 10
-    iput-object p3, p0, Lbr0;->mpow:Landroid/view/View;
-
     .line 11
-    .line 12
-    invoke-virtual {p0, p1}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {p2, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 16
-    .line 17
-    .line 18
-    return-void
-.end method
-
-
-# virtual methods
-.method public final getTransformation(JLandroid/view/animation/Transformation;)Z
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    iput-boolean v0, p0, Lbr0;->c:Z
-
-    .line 3
-    .line 4
-    iget-boolean v1, p0, Lbr0;->a:Z
-
-    .line 5
-    .line 6
-    if-eqz v1, :cond_0
-
-    .line 7
-    .line 8
-    iget-boolean p0, p0, Lbr0;->b:Z
-
-    .line 9
-    .line 10
-    xor-int/2addr p0, v0
-
-    .line 11
-    return p0
+    new-instance v0, Lbr0;
 
     .line 12
-    :cond_0
-    invoke-super {p0, p1, p2, p3}, Landroid/view/animation/AnimationSet;->getTransformation(JLandroid/view/animation/Transformation;)Z
-
     .line 13
+    const-string v1, "  "
+
     .line 14
     .line 15
-    move-result p1
+    const/4 v2, 0x1
 
     .line 16
-    if-nez p1, :cond_1
+    const-string v3, "\n"
 
     .line 17
     .line 18
-    iput-boolean v0, p0, Lbr0;->a:Z
+    invoke-direct {v0, v3, v1, v2}, Lbr0;-><init>(Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 19
     .line 20
-    iget-object p1, p0, Lbr0;->cjea:Landroid/view/ViewGroup;
-
     .line 21
-    .line 22
-    invoke-static {p1, p0}, Lfy1;->xwzp(Landroid/view/View;Ljava/lang/Runnable;)V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_1
-    return v0
+    return-void
 .end method
 
-.method public final getTransformation(JLandroid/view/animation/Transformation;F)Z
-    .locals 2
-
-    const/4 v0, 0x1
-
-    .line 26
-    iput-boolean v0, p0, Lbr0;->c:Z
-
-    .line 27
-    iget-boolean v1, p0, Lbr0;->a:Z
-
-    if-eqz v1, :cond_0
-
-    .line 28
-    iget-boolean p0, p0, Lbr0;->b:Z
-
-    xor-int/2addr p0, v0
-
-    return p0
-
-    .line 29
-    :cond_0
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/view/animation/Animation;->getTransformation(JLandroid/view/animation/Transformation;F)Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    .line 30
-    iput-boolean v0, p0, Lbr0;->a:Z
-
-    .line 31
-    iget-object p1, p0, Lbr0;->cjea:Landroid/view/ViewGroup;
-
-    invoke-static {p1, p0}, Lfy1;->xwzp(Landroid/view/View;Ljava/lang/Runnable;)V
-
-    :cond_1
-    return v0
-.end method
-
-.method public final run()V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Z)V
     .locals 2
 
     .line 1
-    iget-boolean v0, p0, Lbr0;->a:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget-object v1, p0, Lbr0;->cjea:Landroid/view/ViewGroup;
-
     .line 4
+    const-string v0, "[\r\n]*"
+
     .line 5
-    if-nez v0, :cond_0
-
     .line 6
-    .line 7
-    iget-boolean v0, p0, Lbr0;->c:Z
+    invoke-virtual {p1, v0}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
 
+    .line 7
     .line 8
     .line 9
+    move-result v0
+
+    .line 10
+    const/4 v1, 0x0
+
+    .line 11
+    if-eqz v0, :cond_1
+
+    .line 12
+    .line 13
+    const-string v0, "[ \t]*"
+
+    .line 14
+    .line 15
+    invoke-virtual {p2, v0}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
     if-eqz v0, :cond_0
 
-    .line 10
-    .line 11
-    const/4 v0, 0x0
-
-    .line 12
-    iput-boolean v0, p0, Lbr0;->c:Z
-
-    .line 13
-    .line 14
-    invoke-virtual {v1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    :cond_0
-    iget-object v0, p0, Lbr0;->mpow:Landroid/view/View;
-
-    .line 19
     .line 20
-    invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->endViewTransition(Landroid/view/View;)V
-
     .line 21
+    iput-object p1, p0, Lbr0;->xwzp:Ljava/lang/String;
+
     .line 22
     .line 23
-    const/4 v0, 0x1
+    iput-object p2, p0, Lbr0;->rqym:Ljava/lang/String;
 
     .line 24
-    iput-boolean v0, p0, Lbr0;->b:Z
-
     .line 25
+    iput-boolean p3, p0, Lbr0;->nvkl:Z
+
     .line 26
+    .line 27
     return-void
+
+    .line 28
+    :cond_0
+    const-string p0, "Only combinations of spaces and tabs are allowed in indent."
+
+    .line 29
+    .line 30
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    throw v1
+
+    .line 34
+    :cond_1
+    const-string p0, "Only combinations of \\n and \\r are allowed in newline."
+
+    .line 35
+    .line 36
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 37
+    .line 38
+    .line 39
+    throw v1
 .end method

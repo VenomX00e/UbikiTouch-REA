@@ -1,122 +1,471 @@
-.class public final enum Lp71;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lp71;
+.super Lwj3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+.implements Lyx1;
+.implements Landroid/view/View$OnAttachStateChangeListener;
 
 
-# static fields
-.field public static final synthetic a:[Lp71;
+# instance fields
+.field public final a:Ldl3;
 
-.field public static final enum cjea:Lp71;
+.field public b:Z
 
-.field public static final enum mpow:Lp71;
+.field public c:Z
+
+.field public d:Lyk3;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ldl3;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lp71;
+    iget-boolean v0, p1, Ldl3;->l:Z
 
     .line 2
     .line 3
-    const-string v1, "Width"
+    xor-int/lit8 v0, v0, 0x1
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-direct {p0, v0}, Lwj3;-><init>(I)V
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
     .line 8
+    iput-object p1, p0, Lp71;->a:Ldl3;
+
     .line 9
-    sput-object v0, Lp71;->cjea:Lp71;
-
     .line 10
-    .line 11
-    new-instance v1, Lp71;
-
-    .line 12
-    .line 13
-    const-string v2, "Height"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lp71;->mpow:Lp71;
-
-    .line 20
-    .line 21
-    filled-new-array {v0, v1}, [Lp71;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, Lp71;->a:[Lp71;
-
-    .line 26
-    .line 27
-    new-instance v0, Lej0;
-
-    .line 28
-    .line 29
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lp71;
-    .locals 1
+
+# virtual methods
+.method public final c(Landroid/view/View;Lyk3;)Lyk3;
+    .locals 5
 
     .line 1
-    const-class v0, Lp71;
+    iput-object p2, p0, Lp71;->d:Lyk3;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget-object v0, p0, Lp71;->a:Ldl3;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    iget-object v1, v0, Ldl3;->j:Lae3;
 
+    .line 6
     .line 7
-    check-cast p0, Lp71;
+    iget-object v2, p2, Lyk3;->xwzp:Lvk3;
 
     .line 8
     .line 9
+    const/16 v3, 0x8
+
+    .line 10
+    .line 11
+    invoke-virtual {v2, v3}, Lvk3;->b(I)Ll71;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v4
+
+    .line 15
+    invoke-static {v4}, Ldl2;->m(Ll71;)Lq71;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v4
+
+    .line 19
+    invoke-virtual {v1, v4}, Lae3;->cjea(Lq71;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-boolean v1, p0, Lp71;->b:Z
+
+    .line 23
+    .line 24
+    if-eqz v1, :cond_0
+
+    .line 25
+    .line 26
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 27
+    .line 28
+    const/16 v2, 0x1e
+
+    .line 29
+    .line 30
+    if-ne v1, v2, :cond_1
+
+    .line 31
+    .line 32
+    invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    .line 33
+    .line 34
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_0
+    iget-boolean p0, p0, Lp71;->c:Z
+
+    .line 37
+    .line 38
+    if-nez p0, :cond_1
+
+    .line 39
+    .line 40
+    iget-object p0, v0, Ldl3;->k:Lae3;
+
+    .line 41
+    .line 42
+    invoke-virtual {v2, v3}, Lvk3;->b(I)Ll71;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p1
+
+    .line 46
+    invoke-static {p1}, Ldl2;->m(Ll71;)Lq71;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p1
+
+    .line 50
+    invoke-virtual {p0, p1}, Lae3;->cjea(Lq71;)V
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-static {v0, p2}, Ldl3;->rqym(Ldl3;Lyk3;)V
+
+    .line 54
+    .line 55
+    .line 56
+    :cond_1
+    :goto_0
+    iget-boolean p0, v0, Ldl3;->l:Z
+
+    .line 57
+    .line 58
+    if-eqz p0, :cond_2
+
+    .line 59
+    .line 60
+    sget-object p0, Lyk3;->rqym:Lyk3;
+
+    .line 61
+    .line 62
     return-object p0
+
+    .line 63
+    :cond_2
+    return-object p2
 .end method
 
-.method public static values()[Lp71;
-    .locals 1
+.method public final nvkl(Lyk3;Ljava/util/List;)Lyk3;
+    .locals 0
 
     .line 1
-    sget-object v0, Lp71;->a:[Lp71;
+    iget-object p0, p0, Lp71;->a:Ldl3;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    invoke-static {p0, p1}, Ldl3;->rqym(Ldl3;Lyk3;)V
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    iget-boolean p0, p0, Ldl3;->l:Z
 
     .line 7
-    check-cast v0, [Lp71;
-
     .line 8
+    if-eqz p0, :cond_0
+
     .line 9
-    return-object v0
+    .line 10
+    sget-object p0, Lyk3;->rqym:Lyk3;
+
+    .line 11
+    .line 12
+    return-object p0
+
+    .line 13
+    :cond_0
+    return-object p1
+.end method
+
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->requestApplyInsets()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final rqym(Lek3;)V
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x1
+
+    .line 2
+    iput-boolean p1, p0, Lp71;->b:Z
+
+    .line 3
+    .line 4
+    iput-boolean p1, p0, Lp71;->c:Z
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final run()V
+    .locals 5
+
+    .line 1
+    iget-boolean v0, p0, Lp71;->b:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    iput-boolean v0, p0, Lp71;->b:Z
+
+    .line 7
+    .line 8
+    iput-boolean v0, p0, Lp71;->c:Z
+
+    .line 9
+    .line 10
+    iget-object v0, p0, Lp71;->d:Lyk3;
+
+    .line 11
+    .line 12
+    if-eqz v0, :cond_0
+
+    .line 13
+    .line 14
+    iget-object v1, p0, Lp71;->a:Ldl3;
+
+    .line 15
+    .line 16
+    iget-object v2, v1, Ldl3;->k:Lae3;
+
+    .line 17
+    .line 18
+    const/16 v3, 0x8
+
+    .line 19
+    .line 20
+    iget-object v4, v0, Lyk3;->xwzp:Lvk3;
+
+    .line 21
+    .line 22
+    invoke-virtual {v4, v3}, Lvk3;->b(I)Ll71;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v3
+
+    .line 26
+    invoke-static {v3}, Ldl2;->m(Ll71;)Lq71;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v3
+
+    .line 30
+    invoke-virtual {v2, v3}, Lae3;->cjea(Lq71;)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-static {v1, v0}, Ldl3;->rqym(Ldl3;Lyk3;)V
+
+    .line 34
+    .line 35
+    .line 36
+    const/4 v0, 0x0
+
+    .line 37
+    iput-object v0, p0, Lp71;->d:Lyk3;
+
+    .line 38
+    .line 39
+    :cond_0
+    return-void
+.end method
+
+.method public final tfhs(Lek3;Lr13;)Lr13;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    iput-boolean p1, p0, Lp71;->b:Z
+
+    .line 3
+    .line 4
+    return-object p2
+.end method
+
+.method public final xwzp(Lek3;)V
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-boolean v0, p0, Lp71;->b:Z
+
+    .line 3
+    .line 4
+    iput-boolean v0, p0, Lp71;->c:Z
+
+    .line 5
+    .line 6
+    iget-object v0, p0, Lp71;->d:Lyk3;
+
+    .line 7
+    .line 8
+    iget-object p1, p1, Lek3;->xwzp:Ldk3;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Ldk3;->rqym()J
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-wide v1
+
+    .line 14
+    const-wide/16 v3, 0x0
+
+    .line 15
+    .line 16
+    cmp-long p1, v1, v3
+
+    .line 17
+    .line 18
+    if-lez p1, :cond_0
+
+    .line 19
+    .line 20
+    if-eqz v0, :cond_0
+
+    .line 21
+    .line 22
+    iget-object p1, v0, Lyk3;->xwzp:Lvk3;
+
+    .line 23
+    .line 24
+    iget-object v1, p0, Lp71;->a:Ldl3;
+
+    .line 25
+    .line 26
+    iget-object v2, v1, Ldl3;->k:Lae3;
+
+    .line 27
+    .line 28
+    const/16 v3, 0x8
+
+    .line 29
+    .line 30
+    invoke-virtual {p1, v3}, Lvk3;->b(I)Ll71;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v4
+
+    .line 34
+    invoke-static {v4}, Ldl2;->m(Ll71;)Lq71;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v4
+
+    .line 38
+    invoke-virtual {v2, v4}, Lae3;->cjea(Lq71;)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v2, v1, Ldl3;->j:Lae3;
+
+    .line 42
+    .line 43
+    invoke-virtual {p1, v3}, Lvk3;->b(I)Ll71;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p1
+
+    .line 47
+    invoke-static {p1}, Ldl2;->m(Ll71;)Lq71;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p1
+
+    .line 51
+    invoke-virtual {v2, p1}, Lae3;->cjea(Lq71;)V
+
+    .line 52
+    .line 53
+    .line 54
+    invoke-static {v1, v0}, Ldl3;->rqym(Ldl3;Lyk3;)V
+
+    .line 55
+    .line 56
+    .line 57
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 58
+    iput-object p1, p0, Lp71;->d:Lyk3;
+
+    .line 59
+    .line 60
+    return-void
 .end method

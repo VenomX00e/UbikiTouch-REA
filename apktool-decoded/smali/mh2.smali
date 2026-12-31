@@ -1,122 +1,200 @@
-.class public final enum Lmh2;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lmh2;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final synthetic a:[Lmh2;
+# instance fields
+.field public final synthetic a:Z
 
-.field public static final enum cjea:Lmh2;
+.field public final synthetic bgdu:Lma3;
 
-.field public static final enum mpow:Lmh2;
+.field public final synthetic cjea:Lma3;
+
+.field public final synthetic mpow:Z
+
+.field public final nvkl:Ljava/lang/String;
+
+.field public final rqym:Ljava/lang/reflect/Field;
+
+.field public final synthetic tfhs:Ljava/lang/reflect/Method;
+
+.field public final xwzp:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/reflect/Field;Ljava/lang/reflect/Method;Lma3;Lma3;ZZ)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lmh2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "Ltr"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput-object p3, p0, Lmh2;->tfhs:Ljava/lang/reflect/Method;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-object p4, p0, Lmh2;->bgdu:Lma3;
 
     .line 7
     .line 8
+    iput-object p5, p0, Lmh2;->cjea:Lma3;
+
     .line 9
-    sput-object v0, Lmh2;->cjea:Lmh2;
-
     .line 10
+    iput-boolean p6, p0, Lmh2;->mpow:Z
+
     .line 11
-    new-instance v1, Lmh2;
-
     .line 12
+    iput-boolean p7, p0, Lmh2;->a:Z
+
     .line 13
-    const-string v2, "Rtl"
-
     .line 14
-    .line 15
-    const/4 v3, 0x1
+    iput-object p1, p0, Lmh2;->xwzp:Ljava/lang/String;
 
+    .line 15
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-object p2, p0, Lmh2;->rqym:Ljava/lang/reflect/Field;
 
     .line 17
     .line 18
-    .line 19
-    sput-object v1, Lmh2;->mpow:Lmh2;
+    invoke-virtual {p2}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
+    .line 19
     .line 20
     .line 21
-    filled-new-array {v0, v1}, [Lmh2;
+    move-result-object p1
 
     .line 22
+    iput-object p1, p0, Lmh2;->nvkl:Ljava/lang/String;
+
     .line 23
     .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, Lmh2;->a:[Lmh2;
-
-    .line 26
-    .line 27
-    new-instance v0, Lej0;
-
-    .line 28
-    .line 29
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lmh2;
-    .locals 1
+
+# virtual methods
+.method public final xwzp(Lxa1;Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    const-class v0, Lmh2;
+    iget-object v0, p0, Lmh2;->tfhs:Ljava/lang/reflect/Method;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
+    const/4 v1, 0x0
+
     .line 6
+    :try_start_0
+    invoke-virtual {v0, p2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :catch_0
+    move-exception p0
+
+    .line 12
+    const/4 p1, 0x0
+
+    .line 13
+    invoke-static {v0, p1}, Lkh2;->tfhs(Ljava/lang/reflect/AccessibleObject;Z)Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    new-instance p2, Lra1;
+
+    .line 18
+    .line 19
+    const-string v0, "Accessor "
+
+    .line 20
+    .line 21
+    const-string v1, " threw exception"
+
+    .line 22
+    .line 23
+    invoke-static {v0, p1, v1}, Lwx2;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p1
+
+    .line 27
+    invoke-virtual {p0}, Ljava/lang/reflect/InvocationTargetException;->getCause()Ljava/lang/Throwable;
+
+    .line 28
+    .line 29
+    .line 30
     move-result-object p0
 
-    .line 7
-    check-cast p0, Lmh2;
+    .line 31
+    invoke-direct {p2, p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    .line 8
-    .line 9
-    return-object p0
-.end method
+    .line 32
+    .line 33
+    .line 34
+    throw p2
 
-.method public static values()[Lmh2;
-    .locals 1
+    .line 35
+    :cond_0
+    iget-object v0, p0, Lmh2;->rqym:Ljava/lang/reflect/Field;
 
-    .line 1
-    sget-object v0, Lmh2;->a:[Lmh2;
+    .line 36
+    .line 37
+    invoke-virtual {v0, p2}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
+    .line 38
+    .line 39
+    .line 40
     move-result-object v0
 
-    .line 7
-    check-cast v0, [Lmh2;
+    .line 41
+    :goto_0
+    if-ne v0, p2, :cond_1
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 42
+    .line 43
+    return-void
+
+    .line 44
+    :cond_1
+    iget-object p2, p0, Lmh2;->xwzp:Ljava/lang/String;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1, p2}, Lxa1;->mpow(Ljava/lang/String;)V
+
+    .line 47
+    .line 48
+    .line 49
+    iget-object p0, p0, Lmh2;->bgdu:Lma3;
+
+    .line 50
+    .line 51
+    invoke-virtual {p0, p1, v0}, Lma3;->nvkl(Lxa1;Ljava/lang/Object;)V
+
+    .line 52
+    .line 53
+    .line 54
+    return-void
 .end method

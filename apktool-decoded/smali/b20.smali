@@ -1,164 +1,95 @@
-.class public final Lb20;
+.class public abstract Lb20;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Loz1;
-.implements Le50;
-
-
-# static fields
-.field public static final mpow:Lmg0;
-
-
-# instance fields
-.field public final cjea:Lmy0;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lmg0;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x1c
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Lmg0;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lb20;->mpow:Lmg0;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Lmy0;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lb20;->cjea:Lmy0;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final bridge c(Lf50;)Le50;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Lz70;->t(Le50;Lf50;)Le50;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
+.method public abstract a()La20;
 .end method
 
-.method public final f(Lux0;Ljava/lang/Object;)Ljava/lang/Object;
+.method public b()Lt32;
     .locals 0
 
     .line 1
-    invoke-interface {p1, p2, p0}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final getKey()Lf50;
-    .locals 0
-
-    .line 1
-    sget-object p0, Lb20;->mpow:Lmg0;
+    sget-object p0, Lc20;->xwzp:Lt32;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public final bridge j(Lf50;)Lg50;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Lz70;->L(Le50;Lf50;)Lg50;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
+.method public abstract bgdu()Z
 .end method
 
-.method public final bridge mpow(Lg50;)Lg50;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Lz70;->P(Le50;Lg50;)Lg50;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
+.method public abstract c()Lj50;
 .end method
 
-.method public final nvkl(Ljava/lang/Integer;)Ljava/util/List;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lb20;->cjea:Lmy0;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lmy0;->w()Ljava/util/List;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
+.method public abstract cjea()Z
 .end method
 
-.method public final tfhs()Z
+.method public abstract d()Z
+.end method
+
+.method public abstract e(Lg20;)V
+.end method
+
+.method public abstract f(Lgr1;)Lfr1;
+.end method
+
+.method public abstract g(Lg20;Lyv2;Lls1;)Lls1;
+.end method
+
+.method public abstract h(Ljava/util/Set;)V
+.end method
+
+.method public i(Liz0;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lb20;->cjea:Lmy0;
+    return-void
+.end method
 
-    .line 2
-    .line 3
-    iget-boolean p0, p0, Lmy0;->v:Z
+.method public abstract j(Lef2;)V
+.end method
 
-    .line 4
-    .line 5
-    return p0
+.method public abstract k(Lg20;)V
+.end method
+
+.method public abstract l(Lge;)Luu;
+.end method
+
+.method public m()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public abstract mpow()J
+.end method
+
+.method public n(Liz0;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public nvkl()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public abstract o(Lg20;)V
+.end method
+
+.method public abstract rqym(Lg20;Lyv2;Lqy0;)Lls1;
+.end method
+
+.method public abstract tfhs()Z
+.end method
+
+.method public abstract xwzp(Lg20;Lqy0;)V
 .end method

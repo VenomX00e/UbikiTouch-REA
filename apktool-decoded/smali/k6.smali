@@ -1,181 +1,257 @@
-.class public final Lk6;
+.class public final synthetic Lk6;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
+.implements Lqy0;
 
 
 # instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
+.field public final synthetic a:J
 
-.field public final synthetic xwzp:I
+.field public final synthetic b:J
+
+.field public final synthetic c:Lv12;
+
+.field public final synthetic cjea:F
+
+.field public final synthetic d:Lps1;
+
+.field public final synthetic mpow:F
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public synthetic constructor <init>(FFJJLv12;Lps1;)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lk6;->xwzp:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lk6;->rqym:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lk6;->cjea:F
 
+    .line 5
     .line 6
+    iput p2, p0, Lk6;->mpow:F
+
     .line 7
     .line 8
+    iput-wide p3, p0, Lk6;->a:J
+
+    .line 9
+    .line 10
+    iput-wide p5, p0, Lk6;->b:J
+
+    .line 11
+    .line 12
+    iput-object p7, p0, Lk6;->c:Lv12;
+
+    .line 13
+    .line 14
+    iput-object p8, p0, Lk6;->d:Lps1;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Lb52;Lq40;)Ljava/lang/Object;
-    .locals 8
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    iget v0, p0, Lk6;->xwzp:I
+    check-cast p1, Ljava/lang/Float;
 
     .line 2
     .line 3
-    sget-object v1, Ltb3;->xwzp:Ltb3;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 4
     .line 5
-    iget-object p0, p0, Lk6;->rqym:Ljava/lang/Object;
-
     .line 6
+    move-result p1
+
     .line 7
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Ljava/lang/Float;
 
     .line 8
     .line 9
-    .line 10
-    new-instance v0, Lcd;
+    invoke-virtual {p2}, Ljava/lang/Float;->floatValue()F
 
+    .line 10
     .line 11
     .line 12
-    check-cast p0, Ldd;
+    iget p2, p0, Lk6;->mpow:F
 
     .line 13
     .line 14
-    const/4 v2, 0x0
+    iget v0, p0, Lk6;->cjea:F
 
     .line 15
-    const/4 v3, 0x0
-
     .line 16
-    invoke-direct {v0, p0, v2, v3}, Lcd;-><init>(Ljava/lang/Object;Lq40;I)V
+    sub-float/2addr p2, v0
 
     .line 17
+    mul-float/2addr p2, p1
+
     .line 18
+    add-float/2addr p2, v0
+
     .line 19
-    invoke-static {p1, v0, p2}, Lz70;->a(Lb52;Lux0;Lq40;)Ljava/lang/Object;
+    sget-object v0, Ln6;->rqym:[I
 
     .line 20
     .line 21
-    .line 22
-    move-result-object p0
+    iget-object v0, p0, Lk6;->c:Lv12;
 
+    .line 22
     .line 23
-    sget-object p1, Lq50;->cjea:Lq50;
+    invoke-virtual {v0, p2}, Lv12;->r(F)V
 
     .line 24
     .line 25
-    if-ne p0, p1, :cond_0
-
     .line 26
-    .line 27
-    move-object v1, p0
+    iget-wide v0, p0, Lk6;->a:J
 
+    .line 27
     .line 28
-    :cond_0
-    return-object v1
+    const/16 p2, 0x20
 
     .line 29
-    :pswitch_0
-    check-cast p0, Lsr1;
-
     .line 30
-    .line 31
-    new-instance v3, La5;
+    shr-long v2, v0, p2
 
+    .line 31
     .line 32
+    long-to-int v2, v2
+
     .line 33
-    const/4 v0, 0x1
+    invoke-static {v2}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 34
-    invoke-direct {v3, p0, v0}, La5;-><init>(Lsr1;I)V
-
     .line 35
     .line 36
+    move-result v2
+
     .line 37
-    new-instance v4, Ln5;
+    iget-wide v3, p0, Lk6;->b:J
 
     .line 38
     .line 39
-    invoke-direct {v4, p0, v0}, Ln5;-><init>(Lsr1;I)V
+    shr-long v5, v3, p2
 
     .line 40
     .line 41
+    long-to-int v5, v5
+
     .line 42
-    new-instance v5, Ln5;
+    invoke-static {v5}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 43
     .line 44
-    const/4 v2, 0x2
-
     .line 45
-    invoke-direct {v5, p0, v2}, Ln5;-><init>(Lsr1;I)V
+    move-result v5
 
     .line 46
+    invoke-static {v2, v5, p1}, Lg80;->J(FFF)F
+
     .line 47
     .line 48
-    new-instance v6, Lx5;
-
     .line 49
+    move-result v2
+
     .line 50
-    invoke-direct {v6, p1, v0, p0}, Lx5;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    const-wide v5, 0xffffffffL
 
     .line 51
     .line 52
     .line 53
-    move-object v2, p1
-
     .line 54
-    move-object v7, p2
-
     .line 55
-    invoke-static/range {v2 .. v7}, Lrd0;->xwzp(Lb52;Lgx0;Lex0;Lex0;Lux0;Lq40;)Ljava/lang/Object;
+    and-long/2addr v0, v5
 
     .line 56
+    long-to-int v0, v0
+
     .line 57
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
     .line 58
-    move-result-object p0
-
     .line 59
-    sget-object p1, Lq50;->cjea:Lq50;
-
     .line 60
+    move-result v0
+
     .line 61
-    if-ne p0, p1, :cond_1
+    and-long/2addr v3, v5
 
     .line 62
+    long-to-int v1, v3
+
     .line 63
-    move-object v1, p0
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 64
-    :cond_1
-    return-object v1
-
     .line 65
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 66
+    move-result v1
+
+    .line 67
+    invoke-static {v0, v1, p1}, Lg80;->J(FFF)F
+
+    .line 68
+    .line 69
+    .line 70
+    move-result p1
+
+    .line 71
+    invoke-static {v2}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v0
+
+    .line 75
+    int-to-long v0, v0
+
+    .line 76
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 77
+    .line 78
+    .line 79
+    move-result p1
+
+    .line 80
+    int-to-long v2, p1
+
+    .line 81
+    shl-long p1, v0, p2
+
+    .line 82
+    .line 83
+    and-long v0, v2, v5
+
+    .line 84
+    .line 85
+    or-long/2addr p1, v0
+
+    .line 86
+    iget-object p0, p0, Lk6;->d:Lps1;
+
+    .line 87
+    .line 88
+    invoke-static {p0, p1, p2}, Ln6;->b(Lps1;J)V
+
+    .line 89
+    .line 90
+    .line 91
+    sget-object p0, Lwc3;->xwzp:Lwc3;
+
+    .line 92
+    .line 93
+    return-object p0
 .end method

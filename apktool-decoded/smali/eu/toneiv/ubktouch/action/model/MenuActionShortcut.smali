@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/lang/Comparable;
@@ -54,7 +54,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lqk;->d(I)I
+    invoke-static {v0}, Ltk;->c(I)I
 
     .line 4
     .line 5
@@ -302,16 +302,16 @@
 
     .line 11
     .line 12
-    new-instance v0, Lj9;
+    new-instance v0, Ll9;
 
     .line 13
     .line 14
-    invoke-direct {v0, p0, v1, p1}, Lj9;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, p0, v1, p1}, Ll9;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 15
     .line 16
     .line 17
-    invoke-static {v1, v0}, Lne0;->rqym(Ljava/lang/String;Lme0;)Landroid/graphics/drawable/Drawable;
+    invoke-static {v1, v0}, Lff0;->rqym(Ljava/lang/String;Lef0;)Landroid/graphics/drawable/Drawable;
 
     .line 18
     .line 19
@@ -324,11 +324,11 @@
 
     .line 22
     .line 23
-    sget p1, Lda2;->ic_broken_image_24dp:I
+    sget p1, Lza2;->ic_broken_image_24dp:I
 
     .line 24
     .line 25
-    new-instance v0, Lxz0;
+    new-instance v0, Lw01;
 
     .line 26
     .line 27
@@ -336,12 +336,12 @@
 
     .line 28
     .line 29
-    invoke-direct {v0, p0, v1}, Lxz0;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, p0, v1}, Lw01;-><init>(Landroid/content/Context;I)V
 
     .line 30
     .line 31
     .line 32
-    invoke-static {p1, v0}, Lph2;->nvkl(ILoh2;)Landroid/graphics/drawable/Drawable;
+    invoke-static {p1, v0}, Lsi2;->nvkl(ILri2;)Landroid/graphics/drawable/Drawable;
 
     .line 33
     .line 34
@@ -367,13 +367,13 @@
             "Landroid/graphics/drawable/Drawable;",
             ")",
             "Ljava/util/concurrent/CompletableFuture<",
-            "Lon1;",
+            "Lpo1;",
             ">;"
         }
     .end annotation
 
     .line 1
-    invoke-static {p1, p0}, Lqk;->n(Landroid/content/Context;Leu/toneiv/ubktouch/action/model/MenuAction;)Ljava/util/concurrent/CompletableFuture;
+    invoke-static {p1, p0}, Ltk;->m(Landroid/content/Context;Leu/toneiv/ubktouch/action/model/MenuAction;)Ljava/util/concurrent/CompletableFuture;
 
     .line 2
     .line 3
@@ -381,7 +381,7 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lkm1;
+    new-instance v1, Lkn1;
 
     .line 6
     .line 7
@@ -406,7 +406,7 @@
     move-object v7, p5
 
     .line 14
-    invoke-direct/range {v1 .. v8}, Lkm1;-><init>(Ljava/lang/Object;Ljava/lang/Object;IILjava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v1 .. v8}, Lkn1;-><init>(Ljava/lang/Object;Ljava/lang/Object;IILjava/lang/Object;Ljava/lang/Object;I)V
 
     .line 15
     .line 16
@@ -453,7 +453,7 @@
     .line 13
     .line 14
     .line 15
-    invoke-static {p1}, Lx3;->p(Landroid/content/Context;)Lx3;
+    invoke-static {p1}, Lz3;->n(Landroid/content/Context;)Lz3;
 
     .line 16
     .line 17
@@ -461,11 +461,11 @@
     move-result-object v1
 
     .line 19
-    sget-object v2, Lm6;->b:Lm6;
+    sget-object v2, Lo6;->b:Lo6;
 
     .line 20
     .line 21
-    invoke-virtual {v1, v2}, Lx3;->x(Lm6;)V
+    invoke-virtual {v1, v2}, Lz3;->v(Lo6;)V
     :try_end_0
     .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
@@ -492,11 +492,11 @@
 
     .line 29
     :catch_2
-    sget p0, Lub2;->unknown_error_encountered_:I
+    sget p0, Lqc2;->unknown_error_encountered_:I
 
     .line 30
     .line 31
-    invoke-static {p1, p0, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p1, p0, v0}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 32
     .line 33
@@ -509,7 +509,7 @@
 
     .line 36
     .line 37
-    invoke-static {v2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 38
     .line 39
@@ -517,7 +517,7 @@
     move-result-object v2
 
     .line 41
-    invoke-virtual {v2, v1}, Lb53;->rqym(Ljava/lang/Exception;)V
+    invoke-virtual {v2, v1}, Li63;->rqym(Ljava/lang/Exception;)V
 
     .line 42
     .line 43
@@ -534,11 +534,11 @@
 
     .line 49
     .line 50
-    sget p0, Lub2;->activity_not_found_exception:I
+    sget p0, Lqc2;->activity_not_found_exception:I
 
     .line 51
     .line 52
-    invoke-static {p1, p0, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p1, p0, v0}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 53
     .line 54
@@ -583,7 +583,7 @@
 
     .line 73
     .line 74
-    invoke-static {p1, v1}, Lu61;->cjea(Landroid/content/Context;Ljava/lang/String;)I
+    invoke-static {p1, v1}, Lt71;->cjea(Landroid/content/Context;Ljava/lang/String;)I
 
     .line 75
     .line 76
@@ -607,16 +607,16 @@
 
     .line 84
     .line 85
-    invoke-static {p1, p0, v1, p1}, Lyv1;->l(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;Landroid/content/Context;)V
+    invoke-static {p1, p0, v1, p1}, Lvw1;->m(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;Landroid/content/Context;)V
 
     .line 86
     .line 87
     .line 88
-    sget p0, Lub2;->call_permission_not_allowed:I
+    sget p0, Lqc2;->call_permission_not_allowed:I
 
     .line 89
     .line 90
-    invoke-static {p1, p0, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p1, p0, v0}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 91
     .line 92
@@ -625,11 +625,11 @@
 
     .line 94
     :cond_1
-    sget p0, Lub2;->unknown_error_encountered_:I
+    sget p0, Lqc2;->unknown_error_encountered_:I
 
     .line 95
     .line 96
-    invoke-static {p1, p0, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p1, p0, v0}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 97
     .line 98
@@ -643,7 +643,7 @@
     .locals 2
 
     .line 1
-    invoke-static {p0, p1}, Lqk;->r(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+    invoke-static {p0, p1}, Ltk;->q(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
 
     .line 2
     .line 3
@@ -727,7 +727,7 @@
 
     .line 36
     .line 37
-    invoke-static {p2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p2}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 38
     .line 39
@@ -743,7 +743,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {p2, p0, v1, p1}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p2, p0, v1, p1}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -764,7 +764,7 @@
 
     .line 54
     .line 55
-    invoke-static {p0, p1, p2, p2}, Ld01;->cjea(Landroid/content/Context;Ljava/lang/String;II)Landroid/graphics/drawable/Drawable;
+    invoke-static {p0, p1, p2, p2}, Lc11;->cjea(Landroid/content/Context;Ljava/lang/String;II)Landroid/graphics/drawable/Drawable;
 
     .line 56
     .line 57
@@ -779,11 +779,11 @@
     .locals 1
 
     .line 1
-    sget v0, Lda2;->ic_broken_image_24dp:I
+    sget v0, Lza2;->ic_broken_image_24dp:I
 
     .line 2
     .line 3
-    invoke-static {p0, v0}, Lqc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p0, v0}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 4
     .line 5
@@ -794,7 +794,7 @@
     return-object p0
 .end method
 
-.method private synthetic lambda$getMenuItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lon1;
+.method private synthetic lambda$getMenuItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lpo1;
     .locals 10
 
     .line 1
@@ -802,7 +802,7 @@
 
     .line 2
     .line 3
-    new-instance v0, Lon1;
+    new-instance v0, Lpo1;
 
     .line 4
     .line 5
@@ -832,7 +832,7 @@
 
     .line 14
     .line 15
-    invoke-direct/range {v0 .. v8}, Lon1;-><init>(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;ZLjava/lang/String;)V
+    invoke-direct/range {v0 .. v8}, Lpo1;-><init>(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;ZLjava/lang/String;)V
 
     .line 16
     .line 17
@@ -841,7 +841,7 @@
 
     .line 19
     :cond_0
-    new-instance v1, Lon1;
+    new-instance v1, Lpo1;
 
     .line 20
     .line 21
@@ -870,7 +870,7 @@
     move-object v7, p5
 
     .line 30
-    invoke-direct/range {v1 .. v9}, Lon1;-><init>(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;ZLjava/lang/String;)V
+    invoke-direct/range {v1 .. v9}, Lpo1;-><init>(Landroid/content/Context;ILeu/toneiv/ubktouch/action/model/MenuAction;ILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;ZLjava/lang/String;)V
 
     .line 31
     .line 32
@@ -994,11 +994,11 @@
     .line 48
     .line 49
     .line 50
-    sget v0, Lub2;->shortcut_blocked_app_opened:I
+    sget v0, Lqc2;->shortcut_blocked_app_opened:I
 
     .line 51
     .line 52
-    invoke-static {p1, v0, p0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p1, v0, p0}, Ltk1;->W(Landroid/content/Context;II)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1019,7 +1019,7 @@
 
     .line 59
     .line 60
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 61
     .line 62
@@ -1027,7 +1027,7 @@
     move-result-object v0
 
     .line 64
-    invoke-virtual {v0, p1}, Lb53;->rqym(Ljava/lang/Exception;)V
+    invoke-virtual {v0, p1}, Li63;->rqym(Ljava/lang/Exception;)V
 
     .line 65
     .line 66
@@ -1062,11 +1062,11 @@
     return-object p0
 .end method
 
-.method public static synthetic tfhs(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lon1;
+.method public static synthetic tfhs(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lpo1;
     .locals 0
 
     .line 1
-    invoke-direct/range {p0 .. p6}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->lambda$getMenuItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lon1;
+    invoke-direct/range {p0 .. p6}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->lambda$getMenuItemCompletable$0(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lpo1;
 
     .line 2
     .line 3
@@ -1098,27 +1098,28 @@
     .locals 2
 
     .line 1
-    new-instance v0, Luj1;
+    new-instance v0, Lmt0;
 
     .line 2
     .line 3
-    const/4 v1, 0x6
+    const/16 v1, 0xc
 
     .line 4
-    invoke-direct {v0, p0, v1, p1}, Luj1;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
-
     .line 5
+    invoke-direct {v0, p0, v1, p1}, Lmt0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+
     .line 6
     .line 7
-    sget-object p1, Li72;->tfhs:Lra;
-
     .line 8
-    .line 9
-    invoke-static {p0, v0, p1}, Li72;->mpow(Leu/toneiv/ubktouch/action/model/MenuAction;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+    sget-object p1, Lg82;->tfhs:Lta;
 
+    .line 9
     .line 10
+    invoke-static {p0, v0, p1}, Lg82;->mpow(Leu/toneiv/ubktouch/action/model/MenuAction;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+
     .line 11
     .line 12
+    .line 13
     return-void
 .end method
 
@@ -1526,7 +1527,7 @@
             "Leu/toneiv/ubktouch/model/preferences/AllPref;",
             "I)",
             "Ljava/util/concurrent/CompletableFuture<",
-            "Lon1;",
+            "Lpo1;",
             ">;"
         }
     .end annotation
@@ -1590,7 +1591,7 @@
             "Leu/toneiv/ubktouch/model/preferences/AllPref;",
             ")",
             "Ljava/util/concurrent/CompletableFuture<",
-            "Lon1;",
+            "Lpo1;",
             ">;"
         }
     .end annotation
@@ -1890,7 +1891,7 @@
 
     .line 13
     .line 14
-    invoke-static {v3}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v3}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 15
     .line 16
@@ -1909,7 +1910,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {v3, v2, v5, v4}, Lb53;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v3, v2, v5, v4}, Li63;->d(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 24
     .line 25

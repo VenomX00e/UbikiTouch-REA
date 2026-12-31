@@ -1,104 +1,60 @@
 .class public final Lne1;
-.super Ljava/io/OutputStream;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public cjea:J
+.field public final xwzp:Lqd;
 
 
-# virtual methods
-.method public final write(I)V
-    .locals 4
-
-    .line 28
-    iget-wide v0, p0, Lne1;->cjea:J
-
-    const-wide/16 v2, 0x1
-
-    add-long/2addr v0, v2
-
-    iput-wide v0, p0, Lne1;->cjea:J
-
-    return-void
-.end method
-
-.method public final write([B)V
-    .locals 4
-
-    .line 27
-    iget-wide v0, p0, Lne1;->cjea:J
-
-    array-length p1, p1
-
-    int-to-long v2, p1
-
-    add-long/2addr v0, v2
-
-    iput-wide v0, p0, Lne1;->cjea:J
-
-    return-void
-.end method
-
-.method public final write([BII)V
-    .locals 2
+# direct methods
+.method public constructor <init>(Lcy0;)V
+    .locals 3
 
     .line 1
-    if-ltz p2, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    array-length v0, p1
-
     .line 4
-    if-gt p2, v0, :cond_0
+    new-instance v0, Lqd;
 
     .line 5
     .line 6
-    if-ltz p3, :cond_0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 7
     .line 8
-    add-int/2addr p2, p3
-
     .line 9
-    array-length p1, p1
+    new-instance v1, Lus1;
 
     .line 10
-    if-gt p2, p1, :cond_0
-
     .line 11
+    const/16 v2, 0x10
+
     .line 12
-    if-ltz p2, :cond_0
-
     .line 13
+    new-array v2, v2, [Ll81;
+
     .line 14
-    iget-wide p1, p0, Lne1;->cjea:J
-
     .line 15
+    invoke-direct {v1, v2}, Lus1;-><init>([Ljava/lang/Object;)V
+
     .line 16
-    int-to-long v0, p3
-
     .line 17
-    add-long/2addr p1, v0
-
     .line 18
-    iput-wide p1, p0, Lne1;->cjea:J
+    iput-object v1, v0, Lqd;->mpow:Ljava/lang/Object;
 
     .line 19
     .line 20
-    return-void
+    iput-object v0, p0, Lne1;->xwzp:Lqd;
 
     .line 21
-    :cond_0
-    new-instance p0, Ljava/lang/IndexOutOfBoundsException;
-
     .line 22
-    .line 23
-    invoke-direct {p0}, Ljava/lang/IndexOutOfBoundsException;-><init>()V
+    invoke-interface {p1, p0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 23
     .line 24
     .line 25
-    .line 26
-    throw p0
+    return-void
 .end method

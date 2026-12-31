@@ -1,189 +1,258 @@
-.class public abstract Lmg;
+.class public final Lmg;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/View$OnLayoutChangeListener;
 
 
-# static fields
-.field public static final bgdu:Landroid/view/animation/DecelerateInterpolator;
+# instance fields
+.field public final synthetic bgdu:I
 
-.field public static final nvkl:Ldk0;
+.field public final synthetic nvkl:Landroid/content/Context;
 
-.field public static final rqym:Ldk0;
+.field public final synthetic rqym:Lmj2;
 
-.field public static final tfhs:Ldk0;
+.field public final synthetic tfhs:I
 
-.field public static final xwzp:Landroid/view/animation/LinearInterpolator;
+.field public final synthetic xwzp:Landroid/view/View;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Landroid/view/View;Lmj2;Landroid/content/Context;II)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/view/animation/LinearInterpolator;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/view/animation/LinearInterpolator;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lmg;->xwzp:Landroid/view/View;
+
     .line 5
     .line 6
-    sput-object v0, Lmg;->xwzp:Landroid/view/animation/LinearInterpolator;
+    iput-object p2, p0, Lmg;->rqym:Lmj2;
 
     .line 7
     .line 8
-    new-instance v0, Ldk0;
+    iput-object p3, p0, Lmg;->nvkl:Landroid/content/Context;
 
     .line 9
     .line 10
-    const/4 v1, 0x1
+    iput p4, p0, Lmg;->tfhs:I
 
     .line 11
-    invoke-direct {v0, v1}, Ldk0;-><init>(I)V
-
     .line 12
+    iput p5, p0, Lmg;->bgdu:I
+
     .line 13
     .line 14
-    sput-object v0, Lmg;->rqym:Ldk0;
-
-    .line 15
-    .line 16
-    new-instance v0, Ldk0;
-
-    .line 17
-    .line 18
-    const/4 v1, 0x0
-
-    .line 19
-    invoke-direct {v0, v1}, Ldk0;-><init>(I)V
-
-    .line 20
-    .line 21
-    .line 22
-    sput-object v0, Lmg;->nvkl:Ldk0;
-
-    .line 23
-    .line 24
-    new-instance v0, Ldk0;
-
-    .line 25
-    .line 26
-    sget-object v1, Ldk0;->bgdu:[F
-
-    .line 27
-    .line 28
-    invoke-direct {v0, v1}, Ldk0;-><init>([F)V
-
-    .line 29
-    .line 30
-    .line 31
-    sput-object v0, Lmg;->tfhs:Ldk0;
-
-    .line 32
-    .line 33
-    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
-
-    .line 34
-    .line 35
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
-    .line 36
-    .line 37
-    .line 38
-    sput-object v0, Lmg;->bgdu:Landroid/view/animation/DecelerateInterpolator;
-
-    .line 39
-    .line 40
     return-void
 .end method
 
-.method public static nvkl(IFI)I
-    .locals 0
+
+# virtual methods
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+    .locals 2
 
     .line 1
-    sub-int/2addr p2, p0
-
-    .line 2
-    int-to-float p2, p2
-
-    .line 3
-    mul-float/2addr p1, p2
-
-    .line 4
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p1
-
-    .line 8
-    add-int/2addr p1, p0
-
-    .line 9
-    return p1
-.end method
-
-.method public static rqym(FFFFF)F
-    .locals 1
-
-    .line 1
-    cmpg-float v0, p4, p2
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 
     .line 2
     .line 3
-    if-gtz v0, :cond_0
-
     .line 4
-    .line 5
-    return p0
+    iget-object p2, p0, Lmg;->xwzp:Landroid/view/View;
 
+    .line 5
     .line 6
-    :cond_0
-    cmpl-float v0, p4, p3
+    const/4 p3, 0x0
 
     .line 7
-    .line 8
-    if-ltz v0, :cond_1
+    invoke-virtual {p2, p3}, Landroid/view/View;->setVisibility(I)V
 
+    .line 8
     .line 9
     .line 10
-    return p1
+    iget-object p4, p0, Lmg;->rqym:Lmj2;
 
     .line 11
-    :cond_1
-    sub-float/2addr p4, p2
-
     .line 12
-    sub-float/2addr p3, p2
+    iget p5, p4, Lmj2;->cjea:I
 
     .line 13
-    div-float/2addr p4, p3
-
     .line 14
-    invoke-static {p0, p1, p4}, Lmg;->xwzp(FFF)F
+    iget p6, p4, Lmj2;->mpow:I
 
     .line 15
     .line 16
+    iget p7, p4, Lmj2;->a:I
+
     .line 17
-    move-result p0
-
     .line 18
-    return p0
-.end method
+    iget p4, p4, Lmj2;->b:I
 
-.method public static xwzp(FFF)F
-    .locals 0
+    .line 19
+    .line 20
+    iget-object p8, p0, Lmg;->nvkl:Landroid/content/Context;
 
-    .line 1
-    invoke-static {p1, p0, p2, p0}, Lrw2;->nvkl(FFFF)F
+    .line 21
+    .line 22
+    invoke-virtual {p8}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p8
 
-    .line 5
-    return p0
+    .line 26
+    const p9, 0x10e0002
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {p8, p9}, Landroid/content/res/Resources;->getInteger(I)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p8
+
+    .line 33
+    mul-int/2addr p7, p7
+
+    .line 34
+    mul-int/2addr p4, p4
+
+    .line 35
+    add-int/2addr p4, p7
+
+    .line 36
+    int-to-double v0, p4
+
+    .line 37
+    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-wide v0
+
+    .line 41
+    double-to-float p4, v0
+
+    .line 42
+    const/4 p7, 0x0
+
+    .line 43
+    invoke-static {p1, p5, p6, p7, p4}, Landroid/view/ViewAnimationUtils;->createCircularReveal(Landroid/view/View;IIFF)Landroid/animation/Animator;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p1
+
+    .line 47
+    int-to-long p4, p8
+
+    .line 48
+    invoke-virtual {p1, p4, p5}, Landroid/animation/Animator;->setDuration(J)Landroid/animation/Animator;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p1
+
+    .line 52
+    new-instance p6, Lyk0;
+
+    .line 53
+    .line 54
+    const/4 p7, 0x1
+
+    .line 55
+    invoke-direct {p6, p7}, Lyk0;-><init>(I)V
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {p1, p6}, Landroid/animation/Animator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {p1}, Landroid/animation/Animator;->start()V
+
+    .line 62
+    .line 63
+    .line 64
+    new-instance p1, Landroid/animation/ValueAnimator;
+
+    .line 65
+    .line 66
+    invoke-direct {p1}, Landroid/animation/ValueAnimator;-><init>()V
+
+    .line 67
+    .line 68
+    .line 69
+    iget p6, p0, Lmg;->tfhs:I
+
+    .line 70
+    .line 71
+    iget p0, p0, Lmg;->bgdu:I
+
+    .line 72
+    .line 73
+    filled-new-array {p6, p0}, [I
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p0
+
+    .line 77
+    invoke-virtual {p1, p0}, Landroid/animation/ValueAnimator;->setIntValues([I)V
+
+    .line 78
+    .line 79
+    .line 80
+    new-instance p0, Landroid/animation/ArgbEvaluator;
+
+    .line 81
+    .line 82
+    invoke-direct {p0}, Landroid/animation/ArgbEvaluator;-><init>()V
+
+    .line 83
+    .line 84
+    .line 85
+    invoke-virtual {p1, p0}, Landroid/animation/ValueAnimator;->setEvaluator(Landroid/animation/TypeEvaluator;)V
+
+    .line 86
+    .line 87
+    .line 88
+    new-instance p0, Lng;
+
+    .line 89
+    .line 90
+    invoke-direct {p0, p3, p2}, Lng;-><init>(ILjava/lang/Object;)V
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {p1, p0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    .line 94
+    .line 95
+    .line 96
+    invoke-virtual {p1, p4, p5}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    .line 97
+    .line 98
+    .line 99
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
+
+    .line 100
+    .line 101
+    .line 102
+    return-void
 .end method

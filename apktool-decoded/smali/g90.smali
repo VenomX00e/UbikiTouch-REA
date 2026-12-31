@@ -1,36 +1,274 @@
-.class public interface abstract Lg90;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lg90;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Laf1;
+
+# instance fields
+.field public final synthetic bgdu:Ll90;
+
+.field public final synthetic nvkl:Landroid/view/View;
+
+.field public final synthetic rqym:Landroidx/recyclerview/widget/mpow;
+
+.field public final synthetic tfhs:Landroid/view/ViewPropertyAnimator;
+
+.field public final synthetic xwzp:I
+
+
+# direct methods
+.method public constructor <init>(Ll90;Landroidx/recyclerview/widget/mpow;Landroid/view/View;Landroid/view/ViewPropertyAnimator;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Lg90;->xwzp:I
+
+    .line 16
+    iput-object p1, p0, Lg90;->bgdu:Ll90;
+
+    iput-object p2, p0, Lg90;->rqym:Landroidx/recyclerview/widget/mpow;
+
+    iput-object p3, p0, Lg90;->nvkl:Landroid/view/View;
+
+    iput-object p4, p0, Lg90;->tfhs:Landroid/view/ViewPropertyAnimator;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll90;Landroidx/recyclerview/widget/mpow;Landroid/view/ViewPropertyAnimator;Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lg90;->xwzp:I
+
+    .line 3
+    .line 4
+    iput-object p1, p0, Lg90;->bgdu:Ll90;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lg90;->rqym:Landroidx/recyclerview/widget/mpow;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lg90;->tfhs:Landroid/view/ViewPropertyAnimator;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lg90;->nvkl:Landroid/view/View;
+
+    .line 11
+    .line 12
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
 
 
 # virtual methods
-.method public nvkl(Lbf1;)V
-    .locals 0
+.method public onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 1
 
     .line 1
+    iget v0, p0, Lg90;->xwzp:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationCancel(Landroid/animation/Animator;)V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
+
+    .line 10
+    :pswitch_0
+    iget-object p0, p0, Lg90;->nvkl:Landroid/view/View;
+
+    .line 11
+    .line 12
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public rqym(Lbf1;)V
-    .locals 0
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 4
 
     .line 1
+    iget p1, p0, Lg90;->xwzp:I
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lg90;->rqym:Landroidx/recyclerview/widget/mpow;
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lg90;->bgdu:Ll90;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    iget-object v3, p0, Lg90;->tfhs:Landroid/view/ViewPropertyAnimator;
+
+    .line 9
+    .line 10
+    packed-switch p1, :pswitch_data_0
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {v3, v2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/tfhs;->nvkl(Landroidx/recyclerview/widget/mpow;)V
+
+    .line 17
+    .line 18
+    .line 19
+    iget-object p0, v1, Ll90;->h:Ljava/util/ArrayList;
+
+    .line 20
+    .line 21
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {v1}, Ll90;->b()V
+
+    .line 25
+    .line 26
+    .line 27
     return-void
+
+    .line 28
+    :pswitch_0
+    invoke-virtual {v3, v2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object p0, p0, Lg90;->nvkl:Landroid/view/View;
+
+    .line 32
+    .line 33
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 34
+    .line 35
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/tfhs;->nvkl(Landroidx/recyclerview/widget/mpow;)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object p0, v1, Ll90;->j:Ljava/util/ArrayList;
+
+    .line 42
+    .line 43
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v1}, Ll90;->b()V
+
+    .line 47
+    .line 48
+    .line 49
+    return-void
+
+    .line 50
+    nop
+
+    .line 51
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public tfhs(Lbf1;)V
+.method public final onAnimationStart(Landroid/animation/Animator;)V
     .locals 0
 
     .line 1
-    return-void
-.end method
+    iget p1, p0, Lg90;->xwzp:I
 
-.method public xwzp(Lbf1;)V
-    .locals 0
+    .line 2
+    .line 3
+    packed-switch p1, :pswitch_data_0
 
-    .line 1
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lg90;->bgdu:Ll90;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
     return-void
+
+    .line 12
+    :pswitch_0
+    iget-object p0, p0, Lg90;->bgdu:Ll90;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

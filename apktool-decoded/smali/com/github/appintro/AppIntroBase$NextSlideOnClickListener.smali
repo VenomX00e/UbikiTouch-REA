@@ -1,6 +1,6 @@
 .class final Lcom/github/appintro/AppIntroBase$NextSlideOnClickListener;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
@@ -229,7 +229,7 @@
 
     .line 80
     .line 81
-    invoke-static {p0}, Lr71;->J(Ljava/lang/String;)V
+    invoke-static {p0}, Lq81;->J(Ljava/lang/String;)V
 
     .line 82
     .line 83
@@ -242,7 +242,7 @@
 
     .line 86
     .line 87
-    invoke-static {p0}, Lr71;->J(Ljava/lang/String;)V
+    invoke-static {p0}, Lq81;->J(Ljava/lang/String;)V
 
     .line 88
     .line 89

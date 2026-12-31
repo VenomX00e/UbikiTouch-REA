@@ -1,306 +1,289 @@
-.class public final synthetic Lvh;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lvh;
+.super Landroid/widget/CheckedTextView;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final a:Lwj;
 
-.field public final synthetic mpow:Landroid/content/Context;
+.field public b:Lwi;
+
+.field public final cjea:Lwh;
+
+.field public final mpow:Ly9;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;I)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 8
 
     .line 1
-    iput p2, p0, Lvh;->cjea:I
+    sget v5, Lda2;->checkedTextViewStyle:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lvh;->mpow:Landroid/content/Context;
+    invoke-static {p1}, Lx63;->xwzp(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
+    invoke-direct {p0, p1, p2, v5}, Landroid/widget/CheckedTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
     .line 7
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 10
-
-    .line 1
-    iget v0, p0, Lvh;->cjea:I
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lvh;->mpow:Landroid/content/Context;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    new-instance v0, Ls72;
-
     .line 9
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
     .line 10
-    const/4 v1, 0x0
-
     .line 11
-    invoke-direct {v0, v1}, Ls72;-><init>(I)V
-
     .line 12
-    .line 13
-    .line 14
-    sget-object v2, Lpq3;->a:Ly90;
+    move-result-object p1
 
+    .line 13
+    invoke-static {p0, p1}, La63;->xwzp(Landroid/view/View;Landroid/content/Context;)V
+
+    .line 14
     .line 15
     .line 16
-    invoke-static {p0, v0, v2, v1}, Lpq3;->O(Landroid/content/Context;Ljava/util/concurrent/Executor;Lt72;Z)V
+    new-instance p1, Lwj;
 
     .line 17
     .line 18
+    invoke-direct {p1, p0}, Lwj;-><init>(Landroid/widget/TextView;)V
+
     .line 19
-    return-void
-
     .line 20
-    :pswitch_0
-    new-instance v3, Ljava/util/concurrent/ThreadPoolExecutor;
-
     .line 21
+    iput-object p1, p0, Lvh;->a:Lwj;
+
     .line 22
-    new-instance v9, Ljava/util/concurrent/LinkedBlockingQueue;
-
     .line 23
-    .line 24
-    invoke-direct {v9}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>()V
+    invoke-virtual {p1, p2, v5}, Lwj;->cjea(Landroid/util/AttributeSet;I)V
 
+    .line 24
     .line 25
     .line 26
+    invoke-virtual {p1}, Lwj;->rqym()V
+
     .line 27
-    const/4 v4, 0x0
-
     .line 28
-    const/4 v5, 0x1
-
     .line 29
-    const-wide/16 v6, 0x0
+    new-instance p1, Ly9;
 
     .line 30
     .line 31
-    sget-object v8, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+    invoke-direct {p1, p0}, Ly9;-><init>(Landroid/view/View;)V
 
     .line 32
     .line 33
-    invoke-direct/range {v3 .. v9}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;)V
-
     .line 34
+    iput-object p1, p0, Lvh;->mpow:Ly9;
+
     .line 35
     .line 36
-    new-instance v0, Lvh;
+    invoke-virtual {p1, p2, v5}, Ly9;->e(Landroid/util/AttributeSet;I)V
 
     .line 37
     .line 38
-    const/4 v1, 0x3
-
     .line 39
-    invoke-direct {v0, p0, v1}, Lvh;-><init>(Landroid/content/Context;I)V
+    new-instance p1, Lwh;
 
     .line 40
     .line 41
-    .line 42
-    invoke-virtual {v3, v0}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
+    invoke-direct {p1, p0}, Lwh;-><init>(Landroid/widget/TextView;)V
 
+    .line 42
     .line 43
     .line 44
-    .line 45
-    return-void
+    iput-object p1, p0, Lvh;->cjea:Lwh;
 
+    .line 45
     .line 46
-    :pswitch_1
-    invoke-static {p0}, Lai;->k(Landroid/content/Context;)V
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 47
     .line 48
     .line 49
-    return-void
+    move-result-object p1
 
     .line 50
-    :pswitch_2
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    sget-object v0, Lsd2;->CheckedTextView:[I
 
     .line 51
     .line 52
-    const/4 v1, 0x1
+    const/4 v6, 0x0
 
     .line 53
-    const/16 v2, 0x21
+    invoke-static {v5, v6, p1, p2, v0}, Lr72;->d(IILandroid/content/Context;Landroid/util/AttributeSet;[I)Lr72;
 
     .line 54
     .line 55
-    if-lt v0, v2, :cond_3
-
     .line 56
+    move-result-object p1
+
     .line 57
-    new-instance v3, Landroid/content/ComponentName;
+    iget-object v0, p1, Lr72;->a:Ljava/lang/Object;
 
     .line 58
     .line 59
-    const-string v4, "androidx.appcompat.app.AppLocalesMetadataHolderService"
+    move-object v7, v0
 
     .line 60
-    .line 61
-    invoke-direct {v3, p0, v4}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    check-cast v7, Landroid/content/res/TypedArray;
 
+    .line 61
     .line 62
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
     .line 63
     .line 64
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
     .line 65
-    .line 66
-    .line 67
-    move-result-object v4
+    move-result-object v1
 
+    .line 66
+    sget-object v2, Lsd2;->CheckedTextView:[I
+
+    .line 67
     .line 68
-    invoke-virtual {v4, v3}, Landroid/content/pm/PackageManager;->getComponentEnabledSetting(Landroid/content/ComponentName;)I
+    iget-object v0, p1, Lr72;->a:Ljava/lang/Object;
 
     .line 69
     .line 70
+    move-object v4, v0
+
     .line 71
-    move-result v4
+    check-cast v4, Landroid/content/res/TypedArray;
 
     .line 72
-    if-eq v4, v1, :cond_3
-
     .line 73
+    move-object v0, p0
+
     .line 74
-    if-lt v0, v2, :cond_0
+    move-object v3, p2
 
     .line 75
-    .line 76
-    invoke-static {}, Lai;->rqym()Ljava/lang/Object;
+    invoke-static/range {v0 .. v5}, Lag3;->f(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
 
+    .line 76
     .line 77
     .line 78
-    .line 79
-    move-result-object v0
+    :try_start_0
+    sget p0, Lsd2;->CheckedTextView_checkMarkCompat:I
 
+    .line 79
     .line 80
-    if-eqz v0, :cond_1
+    invoke-virtual {v7, p0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     .line 81
     .line 82
-    invoke-static {v0}, Lxh;->xwzp(Ljava/lang/Object;)Landroid/os/LocaleList;
-
     .line 83
-    .line 84
-    .line 85
-    move-result-object v0
+    move-result p0
 
+    .line 84
+    if-eqz p0, :cond_0
+
+    .line 85
     .line 86
-    new-instance v2, Lwh1;
+    sget p0, Lsd2;->CheckedTextView_checkMarkCompat:I
 
     .line 87
     .line 88
-    new-instance v4, Lxh1;
+    invoke-virtual {v7, p0, v6}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     .line 89
     .line 90
-    invoke-direct {v4, v0}, Lxh1;-><init>(Landroid/os/LocaleList;)V
-
     .line 91
-    .line 92
-    .line 93
-    invoke-direct {v2, v4}, Lwh1;-><init>(Lxh1;)V
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 92
+    if-eqz p0, :cond_0
+
+    .line 93
     .line 94
+    :try_start_1
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
     .line 95
     .line 96
-    goto :goto_0
-
     .line 97
-    :cond_0
-    sget-object v2, Lai;->a:Lwh1;
+    move-result-object p2
 
     .line 98
-    .line 99
-    if-eqz v2, :cond_1
+    invoke-static {p2, p0}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
+    .line 99
     .line 100
     .line 101
-    goto :goto_0
+    move-result-object p0
 
     .line 102
-    :cond_1
-    sget-object v2, Lwh1;->rqym:Lwh1;
+    invoke-virtual {v0, p0}, Lvh;->setCheckMarkDrawable(Landroid/graphics/drawable/Drawable;)V
+    :try_end_1
+    .catch Landroid/content/res/Resources$NotFoundException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 103
     .line 104
-    :goto_0
-    invoke-virtual {v2}, Lwh1;->nvkl()Z
-
     .line 105
+    goto :goto_0
+
     .line 106
+    :catchall_0
+    move-exception v0
+
     .line 107
-    move-result v0
+    move-object p0, v0
 
     .line 108
-    if-eqz v0, :cond_2
+    goto :goto_1
 
     .line 109
-    .line 110
-    invoke-static {p0}, Lra3;->V(Landroid/content/Context;)Ljava/lang/String;
+    :catch_0
+    :cond_0
+    :try_start_2
+    sget p0, Lsd2;->CheckedTextView_android_checkMark:I
 
+    .line 110
     .line 111
+    invoke-virtual {v7, p0}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
     .line 112
     .line 113
-    move-result-object v0
-
     .line 114
-    const-string v2, "locale"
+    move-result p0
 
     .line 115
-    .line 116
-    invoke-virtual {p0, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    if-eqz p0, :cond_1
 
+    .line 116
     .line 117
+    sget p0, Lsd2;->CheckedTextView_android_checkMark:I
+
     .line 118
     .line 119
-    move-result-object v2
+    invoke-virtual {v7, p0, v6}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     .line 120
-    if-eqz v2, :cond_2
-
     .line 121
     .line 122
-    invoke-static {v0}, Lwh;->xwzp(Ljava/lang/String;)Landroid/os/LocaleList;
+    move-result p0
 
     .line 123
+    if-eqz p0, :cond_1
+
     .line 124
     .line 125
-    move-result-object v0
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 126
-    invoke-static {v2, v0}, Lxh;->rqym(Ljava/lang/Object;Landroid/os/LocaleList;)V
-
     .line 127
     .line 128
+    move-result-object p2
+
     .line 129
-    :cond_2
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+    invoke-static {p2, p0}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 130
     .line 131
@@ -308,23 +291,817 @@
     move-result-object p0
 
     .line 133
-    invoke-virtual {p0, v3, v1, v1}, Landroid/content/pm/PackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;II)V
+    invoke-virtual {v0, p0}, Lvh;->setCheckMarkDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 134
     .line 135
     .line 136
-    :cond_3
-    sput-boolean v1, Lai;->d:Z
+    :cond_1
+    :goto_0
+    sget p0, Lsd2;->CheckedTextView_checkMarkTint:I
 
     .line 137
     .line 138
-    return-void
+    invoke-virtual {v7, p0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     .line 139
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 140
+    .line 141
+    move-result p0
+
+    .line 142
+    if-eqz p0, :cond_2
+
+    .line 143
+    .line 144
+    sget p0, Lsd2;->CheckedTextView_checkMarkTint:I
+
+    .line 145
+    .line 146
+    invoke-virtual {p1, p0}, Lr72;->cjea(I)Landroid/content/res/ColorStateList;
+
+    .line 147
+    .line 148
+    .line 149
+    move-result-object p0
+
+    .line 150
+    invoke-virtual {v0, p0}, Landroid/widget/CheckedTextView;->setCheckMarkTintList(Landroid/content/res/ColorStateList;)V
+
+    .line 151
+    .line 152
+    .line 153
+    :cond_2
+    sget p0, Lsd2;->CheckedTextView_checkMarkTintMode:I
+
+    .line 154
+    .line 155
+    invoke-virtual {v7, p0}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    .line 156
+    .line 157
+    .line 158
+    move-result p0
+
+    .line 159
+    if-eqz p0, :cond_3
+
+    .line 160
+    .line 161
+    sget p0, Lsd2;->CheckedTextView_checkMarkTintMode:I
+
+    .line 162
+    .line 163
+    const/4 p2, -0x1
+
+    .line 164
+    invoke-virtual {v7, p0, p2}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    .line 165
+    .line 166
+    .line 167
+    move-result p0
+
+    .line 168
+    const/4 p2, 0x0
+
+    .line 169
+    invoke-static {p0, p2}, Lkf0;->nvkl(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+
+    .line 170
+    .line 171
+    .line 172
+    move-result-object p0
+
+    .line 173
+    invoke-virtual {v0, p0}, Landroid/widget/CheckedTextView;->setCheckMarkTintMode(Landroid/graphics/PorterDuff$Mode;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 174
+    .line 175
+    .line 176
+    :cond_3
+    invoke-virtual {p1}, Lr72;->f()V
+
+    .line 177
+    .line 178
+    .line 179
+    invoke-direct {v0}, Lvh;->getEmojiTextViewHelper()Lwi;
+
+    .line 180
+    .line 181
+    .line 182
+    move-result-object p0
+
+    .line 183
+    invoke-virtual {p0, v3, v5}, Lwi;->rqym(Landroid/util/AttributeSet;I)V
+
+    .line 184
+    .line 185
+    .line 186
+    return-void
+
+    .line 187
+    :goto_1
+    invoke-virtual {p1}, Lr72;->f()V
+
+    .line 188
+    .line 189
+    .line 190
+    throw p0
+.end method
+
+.method private getEmojiTextViewHelper()Lwi;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lvh;->b:Lwi;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lwi;
+
+    .line 6
+    .line 7
+    invoke-direct {v0, p0}, Lwi;-><init>(Landroid/widget/TextView;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Lvh;->b:Lwi;
+
+    .line 11
+    .line 12
+    :cond_0
+    iget-object p0, p0, Lvh;->b:Lwi;
+
+    .line 13
+    .line 14
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final drawableStateChanged()V
+    .locals 1
+
+    .line 1
+    invoke-super {p0}, Landroid/widget/CheckedTextView;->drawableStateChanged()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lvh;->a:Lwj;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Lwj;->rqym()V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    iget-object v0, p0, Lvh;->mpow:Ly9;
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Ly9;->rqym()V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_1
+    iget-object p0, p0, Lvh;->cjea:Lwh;
+
+    .line 19
+    .line 20
+    if-eqz p0, :cond_2
+
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Lwh;->rqym()V
+
+    .line 23
+    .line 24
+    .line 25
+    :cond_2
+    return-void
+.end method
+
+.method public getCustomSelectionActionModeCallback()Landroid/view/ActionMode$Callback;
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Landroid/widget/TextView;->getCustomSelectionActionModeCallback()Landroid/view/ActionMode$Callback;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-static {p0}, Leo2;->s(Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode$Callback;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getSupportBackgroundTintList()Landroid/content/res/ColorStateList;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->mpow:Ly9;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ly9;->b()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public getSupportBackgroundTintMode()Landroid/graphics/PorterDuff$Mode;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->mpow:Ly9;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ly9;->c()Landroid/graphics/PorterDuff$Mode;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public getSupportCheckMarkTintList()Landroid/content/res/ColorStateList;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->cjea:Lwh;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lwh;->xwzp:Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    return-object p0
+
+    .line 8
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getSupportCheckMarkTintMode()Landroid/graphics/PorterDuff$Mode;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->cjea:Lwh;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lwh;->rqym:Landroid/graphics/PorterDuff$Mode;
+
+    .line 6
+    .line 7
+    return-object p0
+
+    .line 8
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public getSupportCompoundDrawablesTintList()Landroid/content/res/ColorStateList;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->a:Lwj;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lwj;->tfhs()Landroid/content/res/ColorStateList;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public getSupportCompoundDrawablesTintMode()Landroid/graphics/PorterDuff$Mode;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->a:Lwj;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lwj;->bgdu()Landroid/graphics/PorterDuff$Mode;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
+    .locals 1
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/view/View;->onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {p1, v0, p0}, Ltr3;->C(Landroid/view/inputmethod/EditorInfo;Landroid/view/inputmethod/InputConnection;Landroid/widget/TextView;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-object v0
+.end method
+
+.method public setAllCaps(Z)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setAllCaps(Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0}, Lvh;->getEmojiTextViewHelper()Lwi;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    invoke-virtual {p0, p1}, Lwi;->nvkl(Z)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lvh;->mpow:Ly9;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ly9;->g()V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    return-void
+.end method
+
+.method public setBackgroundResource(I)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/view/View;->setBackgroundResource(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lvh;->mpow:Ly9;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1}, Ly9;->h(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    return-void
+.end method
+
+.method public setCheckMarkDrawable(I)V
+    .locals 1
+
+    .line 23
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lvh;->setCheckMarkDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+.end method
+
+.method public setCheckMarkDrawable(Landroid/graphics/drawable/Drawable;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/widget/CheckedTextView;->setCheckMarkDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lvh;->cjea:Lwh;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_1
+
+    .line 7
+    .line 8
+    iget-boolean p1, p0, Lwh;->bgdu:Z
+
+    .line 9
+    .line 10
+    if-eqz p1, :cond_0
+
+    .line 11
+    .line 12
+    const/4 p1, 0x0
+
+    .line 13
+    iput-boolean p1, p0, Lwh;->bgdu:Z
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    const/4 p1, 0x1
+
+    .line 17
+    iput-boolean p1, p0, Lwh;->bgdu:Z
+
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Lwh;->rqym()V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_1
+    return-void
+.end method
+
+.method public final setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lvh;->a:Lwj;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lwj;->rqym()V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    return-void
+.end method
+
+.method public final setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lvh;->a:Lwj;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lwj;->rqym()V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    return-void
+.end method
+
+.method public setCustomSelectionActionModeCallback(Landroid/view/ActionMode$Callback;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1, p0}, Leo2;->u(Landroid/view/ActionMode$Callback;Landroid/widget/TextView;)Landroid/view/ActionMode$Callback;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setCustomSelectionActionModeCallback(Landroid/view/ActionMode$Callback;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public setEmojiCompatEnabled(Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lvh;->getEmojiTextViewHelper()Lwi;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p0, p1}, Lwi;->tfhs(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public setSupportBackgroundTintList(Landroid/content/res/ColorStateList;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->mpow:Ly9;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Ly9;->n(Landroid/content/res/ColorStateList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public setSupportBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->mpow:Ly9;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Ly9;->o(Landroid/graphics/PorterDuff$Mode;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public setSupportCheckMarkTintList(Landroid/content/res/ColorStateList;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->cjea:Lwh;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iput-object p1, p0, Lwh;->xwzp:Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    const/4 p1, 0x1
+
+    .line 8
+    iput-boolean p1, p0, Lwh;->nvkl:Z
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Lwh;->rqym()V
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    return-void
+.end method
+
+.method public setSupportCheckMarkTintMode(Landroid/graphics/PorterDuff$Mode;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->cjea:Lwh;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iput-object p1, p0, Lwh;->rqym:Landroid/graphics/PorterDuff$Mode;
+
+    .line 6
+    .line 7
+    const/4 p1, 0x1
+
+    .line 8
+    iput-boolean p1, p0, Lwh;->tfhs:Z
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Lwh;->rqym()V
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    return-void
+.end method
+
+.method public setSupportCompoundDrawablesTintList(Landroid/content/res/ColorStateList;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->a:Lwj;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lwj;->d(Landroid/content/res/ColorStateList;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lwj;->rqym()V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public setSupportCompoundDrawablesTintMode(Landroid/graphics/PorterDuff$Mode;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lvh;->a:Lwj;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lwj;->e(Landroid/graphics/PorterDuff$Mode;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lwj;->rqym()V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public final setTextAppearance(Landroid/content/Context;I)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2}, Landroid/widget/TextView;->setTextAppearance(Landroid/content/Context;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lvh;->a:Lwj;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1, p2}, Lwj;->mpow(Landroid/content/Context;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    return-void
 .end method

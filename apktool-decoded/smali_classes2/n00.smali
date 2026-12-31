@@ -1,62 +1,19 @@
 .class public final Ln00;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lq40;
-
-
-# static fields
-.field public static final a:Ln00;
-
-.field public static final mpow:Ln00;
+.implements Ljava/util/Comparator;
 
 
 # instance fields
 .field public final synthetic cjea:I
 
+.field public final synthetic mpow:Lcy0;
+
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ln00;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1}, Ln00;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Ln00;->mpow:Ln00;
-
-    .line 8
-    .line 9
-    new-instance v0, Ln00;
-
-    .line 10
-    .line 11
-    const/4 v1, 0x1
-
-    .line 12
-    invoke-direct {v0, v1}, Ln00;-><init>(I)V
-
-    .line 13
-    .line 14
-    .line 15
-    sput-object v0, Ln00;->a:Ln00;
-
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(ILcy0;)V
     .locals 0
 
     .line 1
@@ -64,106 +21,21 @@
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Ln00;->mpow:Lcy0;
 
     .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
-    return-void
-.end method
-
-.method private final xwzp(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final getContext()Lg50;
-    .locals 1
-
-    .line 1
-    iget p0, p0, Ln00;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object p0, Lth0;->cjea:Lth0;
-
-    .line 7
-    .line 8
-    return-object p0
-
-    .line 9
-    :pswitch_0
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 10
-    .line 11
-    const-string v0, "This continuation is already complete"
-
-    .line 12
-    .line 13
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 14
-    .line 15
-    .line 16
-    throw p0
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final resumeWith(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ln00;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 8
-    .line 9
-    const-string p1, "This continuation is already complete"
-
-    .line 10
-    .line 11
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    throw p0
-
-    .line 15
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public toString()Ljava/lang/String;
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 1
 
     .line 1
@@ -171,33 +43,89 @@
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Ln00;->mpow:Lcy0;
 
     .line 4
     .line 5
-    .line 6
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    packed-switch v0, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
+    invoke-interface {p0, p2}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 9
-    move-result-object p0
-
     .line 10
-    return-object p0
-
     .line 11
-    :pswitch_0
-    const-string p0, "This continuation is already complete"
+    move-result-object p2
 
     .line 12
-    .line 13
-    return-object p0
+    check-cast p2, Ljava/lang/Comparable;
 
+    .line 13
     .line 14
-    nop
+    invoke-interface {p0, p1}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    check-cast p0, Ljava/lang/Comparable;
+
+    .line 19
+    .line 20
+    invoke-static {p2, p0}, Llm3;->s(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p0
+
+    .line 24
+    return p0
+
+    .line 25
+    :pswitch_0
+    invoke-interface {p0, p1}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    check-cast p1, Ljava/lang/Comparable;
+
+    .line 30
+    .line 31
+    invoke-interface {p0, p2}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p0
+
+    .line 35
+    check-cast p0, Ljava/lang/Comparable;
+
+    .line 36
+    .line 37
+    invoke-static {p1, p0}, Llm3;->s(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p0
+
+    .line 41
+    return p0
+
+    .line 42
+    nop
+
+    .line 43
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

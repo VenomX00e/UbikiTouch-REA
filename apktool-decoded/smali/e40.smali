@@ -1,663 +1,358 @@
 .class public final Le40;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lb23;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ld40;
-.implements Lf40;
+.implements Lqy0;
 
 
 # instance fields
-.field public a:I
-
 .field public b:I
 
-.field public c:Landroid/net/Uri;
+.field public synthetic c:Ljava/lang/Object;
 
-.field public final synthetic cjea:I
+.field public final synthetic d:Lf40;
 
-.field public d:Landroid/os/Bundle;
+.field public final synthetic e:Lmd3;
 
-.field public mpow:Landroid/content/ClipData;
+.field public final synthetic f:Lzs;
+
+.field public final synthetic g:J
 
 
 # direct methods
-.method public synthetic constructor <init>()V
-    .locals 1
-
-    .line 98
-    const/4 v0, 0x0
-
-    iput v0, p0, Le40;->cjea:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public constructor <init>(Le40;)V
-    .locals 4
+.method public constructor <init>(Lf40;Lmd3;Lzs;JLt40;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    iput-object p1, p0, Le40;->d:Lf40;
 
     .line 2
-    iput v0, p0, Le40;->cjea:I
-
     .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Le40;->e:Lmd3;
 
+    .line 4
     .line 5
+    iput-object p3, p0, Le40;->f:Lzs;
+
     .line 6
     .line 7
-    iget-object v1, p1, Le40;->mpow:Landroid/content/ClipData;
+    iput-wide p4, p0, Le40;->g:J
 
     .line 8
     .line 9
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 p1, 0x2
 
     .line 10
+    invoke-direct {p0, p1, p6}, Lb23;-><init>(ILt40;)V
+
     .line 11
     .line 12
-    iput-object v1, p0, Le40;->mpow:Landroid/content/ClipData;
-
     .line 13
-    .line 14
-    iget v1, p1, Le40;->a:I
-
-    .line 15
-    .line 16
-    const/4 v2, 0x0
-
-    .line 17
-    if-ltz v1, :cond_2
-
-    .line 18
-    .line 19
-    const/4 v3, 0x5
-
-    .line 20
-    if-gt v1, v3, :cond_1
-
-    .line 21
-    .line 22
-    iput v1, p0, Le40;->a:I
-
-    .line 23
-    .line 24
-    iget v1, p1, Le40;->b:I
-
-    .line 25
-    .line 26
-    and-int/lit8 v2, v1, 0x1
-
-    .line 27
-    .line 28
-    if-ne v2, v1, :cond_0
-
-    .line 29
-    .line 30
-    iput v1, p0, Le40;->b:I
-
-    .line 31
-    .line 32
-    iget-object v0, p1, Le40;->c:Landroid/net/Uri;
-
-    .line 33
-    .line 34
-    iput-object v0, p0, Le40;->c:Landroid/net/Uri;
-
-    .line 35
-    .line 36
-    iget-object p1, p1, Le40;->d:Landroid/os/Bundle;
-
-    .line 37
-    .line 38
-    iput-object p1, p0, Le40;->d:Landroid/os/Bundle;
-
-    .line 39
-    .line 40
     return-void
-
-    .line 41
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    .line 42
-    .line 43
-    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object p1
-
-    .line 47
-    invoke-static {v0}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object v0
-
-    .line 51
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 52
-    .line 53
-    const-string v2, "Requested flags 0x"
-
-    .line 54
-    .line 55
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 59
-    .line 60
-    .line 61
-    const-string p1, ", but only 0x"
-
-    .line 62
-    .line 63
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 64
-    .line 65
-    .line 66
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 67
-    .line 68
-    .line 69
-    const-string p1, " are allowed"
-
-    .line 70
-    .line 71
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 72
-    .line 73
-    .line 74
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p1
-
-    .line 78
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 79
-    .line 80
-    .line 81
-    throw p0
-
-    .line 82
-    :cond_1
-    sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    .line 83
-    .line 84
-    const-string p0, "source is out of range of [0, 5] (too high)"
-
-    .line 85
-    .line 86
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 87
-    .line 88
-    .line 89
-    throw v2
-
-    .line 90
-    :cond_2
-    sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    .line 91
-    .line 92
-    const-string p0, "source is out of range of [0, 5] (too low)"
-
-    .line 93
-    .line 94
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 95
-    .line 96
-    .line 97
-    throw v2
 .end method
 
 
 # virtual methods
-.method public a()Landroid/view/ContentInfo;
-    .locals 0
+.method public final create(Ljava/lang/Object;Lt40;)Lt40;
+    .locals 7
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public build()Lg40;
-    .locals 2
-
-    .line 1
-    new-instance v0, Lg40;
+    new-instance v0, Le40;
 
     .line 2
     .line 3
-    new-instance v1, Le40;
+    iget-object v3, p0, Le40;->f:Lzs;
 
     .line 4
     .line 5
-    invoke-direct {v1, p0}, Le40;-><init>(Le40;)V
+    iget-wide v4, p0, Le40;->g:J
 
     .line 6
     .line 7
-    .line 8
-    invoke-direct {v0, v1}, Lg40;-><init>(Lf40;)V
+    iget-object v1, p0, Le40;->d:Lf40;
 
-    .line 9
-    .line 10
-    .line 11
-    return-object v0
-.end method
-
-.method public f(Landroid/net/Uri;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Le40;->c:Landroid/net/Uri;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public g()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Le40;->a:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public l(I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Le40;->b:I
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public mpow()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Le40;->b:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public setExtras(Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Le40;->d:Landroid/os/Bundle;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public toString()Ljava/lang/String;
-    .locals 5
-
-    .line 1
-    iget v0, p0, Le40;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 7
     .line 8
     .line 9
-    move-result-object p0
+    iget-object v2, p0, Le40;->e:Lmd3;
 
     .line 10
-    return-object p0
-
     .line 11
-    :pswitch_0
-    iget-object v0, p0, Le40;->c:Landroid/net/Uri;
+    move-object v6, p2
 
     .line 12
-    .line 13
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-direct/range {v0 .. v6}, Le40;-><init>(Lf40;Lmd3;Lzs;JLt40;)V
 
+    .line 13
     .line 14
     .line 15
-    const-string v2, "ContentInfoCompat{clip="
+    iput-object p1, v0, Le40;->c:Ljava/lang/Object;
 
     .line 16
     .line 17
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return-object v0
+.end method
 
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ls50;
+
+    .line 2
+    .line 3
+    check-cast p2, Lt40;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1, p2}, Le40;->create(Ljava/lang/Object;Lt40;)Lt40;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p0, Le40;
+
+    .line 10
+    .line 11
+    sget-object p1, Lwc3;->xwzp:Lwc3;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Le40;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 14
+
+    .line 1
+    iget-object v2, p0, Le40;->d:Lf40;
+
+    .line 2
+    .line 3
+    iget-object v8, v2, Lf40;->r:Lts;
+
+    .line 4
+    .line 5
+    sget-object v9, Lt50;->cjea:Lt50;
+
+    .line 6
+    .line 7
+    iget v0, p0, Le40;->b:I
+
+    .line 8
+    .line 9
+    const/4 v10, 0x1
+
+    .line 10
+    const/4 v11, 0x0
+
+    .line 11
+    const/4 v12, 0x0
+
+    .line 12
+    if-eqz v0, :cond_1
+
+    .line 13
+    .line 14
+    if-ne v0, v10, :cond_0
+
+    .line 15
+    .line 16
+    :try_start_0
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
+    :try_end_0
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 17
     .line 18
     .line 19
+    goto :goto_0
+
     .line 20
-    iget-object v2, p0, Le40;->mpow:Landroid/content/ClipData;
+    :catchall_0
+    move-exception v0
 
     .line 21
+    move-object p0, v0
+
     .line 22
-    invoke-virtual {v2}, Landroid/content/ClipData;->getDescription()Landroid/content/ClipDescription;
+    goto :goto_2
 
     .line 23
+    :catch_0
+    move-exception v0
+
     .line 24
+    move-object p0, v0
+
     .line 25
-    move-result-object v2
+    move-object v12, p0
 
     .line 26
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    goto :goto_1
 
     .line 27
+    :cond_0
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
     .line 28
     .line 29
-    const-string v2, ", source="
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 30
     .line 31
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 32
-    .line 33
-    .line 34
-    iget v2, p0, Le40;->a:I
+    return-object v12
 
+    .line 33
+    :cond_1
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
+
+    .line 34
     .line 35
     .line 36
-    if-eqz v2, :cond_5
+    iget-object p1, p0, Le40;->c:Ljava/lang/Object;
 
     .line 37
     .line 38
-    const/4 v3, 0x1
+    check-cast p1, Ls50;
 
     .line 39
-    if-eq v2, v3, :cond_4
-
     .line 40
+    invoke-interface {p1}, Ls50;->bgdu()Lj50;
+
     .line 41
-    const/4 v3, 0x2
-
     .line 42
-    if-eq v2, v3, :cond_3
-
     .line 43
+    move-result-object p1
+
     .line 44
-    const/4 v3, 0x3
+    invoke-static {p1}, Lp81;->y(Lj50;)Ly91;
 
     .line 45
-    if-eq v2, v3, :cond_2
-
     .line 46
     .line 47
-    const/4 v3, 0x4
+    move-result-object v6
 
     .line 48
-    if-eq v2, v3, :cond_1
+    :try_start_1
+    iput-boolean v10, v2, Lf40;->u:Z
 
     .line 49
     .line 50
-    const/4 v3, 0x5
+    iget-object p1, v2, Lf40;->n:Ldp2;
 
     .line 51
-    if-eq v2, v3, :cond_0
-
     .line 52
-    .line 53
-    invoke-static {v2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    sget-object v13, Lws1;->cjea:Lws1;
 
+    .line 53
     .line 54
+    new-instance v0, Ld40;
+
     .line 55
     .line 56
-    move-result-object v2
+    iget-object v1, p0, Le40;->e:Lmd3;
 
     .line 57
-    goto :goto_0
-
     .line 58
-    :cond_0
-    const-string v2, "SOURCE_PROCESS_TEXT"
+    iget-object v3, p0, Le40;->f:Lzs;
 
     .line 59
     .line 60
-    goto :goto_0
+    iget-wide v4, p0, Le40;->g:J
 
     .line 61
-    :cond_1
-    const-string v2, "SOURCE_AUTOFILL"
-
     .line 62
+    const/4 v7, 0x0
+
     .line 63
-    goto :goto_0
+    invoke-direct/range {v0 .. v7}, Ld40;-><init>(Lmd3;Lf40;Lzs;JLy91;Lt40;)V
 
     .line 64
-    :cond_2
-    const-string v2, "SOURCE_DRAG_AND_DROP"
-
     .line 65
     .line 66
-    goto :goto_0
+    iput v10, p0, Le40;->b:I
 
     .line 67
-    :cond_3
-    const-string v2, "SOURCE_INPUT_METHOD"
-
     .line 68
+    invoke-virtual {p1, v13, v0, p0}, Ldp2;->mpow(Lws1;Lqy0;Lu40;)Ljava/lang/Object;
+
     .line 69
-    goto :goto_0
-
     .line 70
-    :cond_4
-    const-string v2, "SOURCE_CLIPBOARD"
-
     .line 71
+    move-result-object p0
+
     .line 72
-    goto :goto_0
+    if-ne p0, v9, :cond_2
 
     .line 73
-    :cond_5
-    const-string v2, "SOURCE_APP"
-
     .line 74
+    return-object v9
+
     .line 75
+    :cond_2
     :goto_0
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8}, Lts;->rqym()V
+    :try_end_1
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 76
     .line 77
     .line 78
-    const-string v2, ", flags="
+    iput-boolean v11, v2, Lf40;->u:Z
 
     .line 79
     .line 80
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v12}, Lts;->xwzp(Ljava/util/concurrent/CancellationException;)V
 
     .line 81
     .line 82
     .line 83
-    iget v2, p0, Le40;->b:I
+    iput-boolean v11, v2, Lf40;->s:Z
 
     .line 84
     .line 85
-    and-int/lit8 v3, v2, 0x1
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     .line 86
     .line 87
-    if-eqz v3, :cond_6
+    return-object p0
 
     .line 88
+    :goto_1
+    :try_start_2
+    throw v12
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
     .line 89
-    const-string v2, "FLAG_CONVERT_TO_PLAIN_TEXT"
+    :goto_2
+    iput-boolean v11, v2, Lf40;->u:Z
 
     .line 90
     .line 91
-    goto :goto_1
+    invoke-virtual {v8, v12}, Lts;->xwzp(Ljava/util/concurrent/CancellationException;)V
 
     .line 92
-    :cond_6
-    invoke-static {v2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
     .line 93
     .line 94
+    iput-boolean v11, v2, Lf40;->s:Z
+
     .line 95
-    move-result-object v2
-
     .line 96
-    :goto_1
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 97
-    .line 98
-    .line 99
-    const-string v2, ""
-
-    .line 100
-    .line 101
-    if-nez v0, :cond_7
-
-    .line 102
-    .line 103
-    move-object v0, v2
-
-    .line 104
-    goto :goto_2
-
-    .line 105
-    :cond_7
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    .line 106
-    .line 107
-    const-string v4, ", hasLinkUri("
-
-    .line 108
-    .line 109
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 110
-    .line 111
-    .line 112
-    invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
-
-    .line 113
-    .line 114
-    .line 115
-    move-result-object v0
-
-    .line 116
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
-
-    .line 117
-    .line 118
-    .line 119
-    move-result v0
-
-    .line 120
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 121
-    .line 122
-    .line 123
-    const-string v0, ")"
-
-    .line 124
-    .line 125
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 126
-    .line 127
-    .line 128
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object v0
-
-    .line 132
-    :goto_2
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 133
-    .line 134
-    .line 135
-    iget-object p0, p0, Le40;->d:Landroid/os/Bundle;
-
-    .line 136
-    .line 137
-    if-nez p0, :cond_8
-
-    .line 138
-    .line 139
-    goto :goto_3
-
-    .line 140
-    :cond_8
-    const-string v2, ", hasExtras"
-
-    .line 141
-    .line 142
-    :goto_3
-    const-string p0, "}"
-
-    .line 143
-    .line 144
-    invoke-static {v1, v2, p0}, Lyv1;->i(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 145
-    .line 146
-    .line 147
-    move-result-object p0
-
-    .line 148
-    return-object p0
-
-    .line 149
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public xwzp()Landroid/content/ClipData;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Le40;->mpow:Landroid/content/ClipData;
-
-    .line 2
-    .line 3
-    return-object p0
+    throw p0
 .end method

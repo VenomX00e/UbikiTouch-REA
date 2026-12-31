@@ -1,9 +1,9 @@
 .class public Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;
-.super Lph;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lrh;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lh31;
+.implements Lg41;
 
 
 # static fields
@@ -11,7 +11,7 @@
 
 
 # instance fields
-.field public a:Ld41;
+.field public a:Lc51;
 
 .field public cjea:Ljava/lang/String;
 
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
@@ -67,7 +67,7 @@
     .line 17
     .line 18
     :try_start_0
-    sget p1, Lub2;->select_an_icon:I
+    sget p1, Lqc2;->select_an_icon:I
 
     .line 19
     .line 20
@@ -91,7 +91,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {p0, p1, v0}, La10;->startActivityForResult(Landroid/content/Intent;I)V
+    invoke-virtual {p0, p1, v0}, Ld10;->startActivityForResult(Landroid/content/Intent;I)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -102,14 +102,14 @@
 
     .line 34
     :catch_0
-    sget p1, Lub2;->unable_to_perform_the_action_sorry_for_inconvenience:I
+    sget p1, Lqc2;->unable_to_perform_the_action_sorry_for_inconvenience:I
 
     .line 35
     .line 36
     const/4 v0, 0x1
 
     .line 37
-    invoke-static {p0, p1, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    invoke-static {p0, p1, v0}, Ltk1;->W(Landroid/content/Context;II)V
 
     .line 38
     .line 39
@@ -171,7 +171,7 @@
 
     .line 22
     .line 23
-    invoke-static {p1}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 24
     .line 25
@@ -191,7 +191,7 @@
     move-result-object v0
 
     .line 33
-    invoke-virtual {p1, p2, v0}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p2, v0}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 34
     .line 35
@@ -200,7 +200,7 @@
 
     .line 37
     .line 38
-    const/4 p2, 0x5
+    const/4 p2, 0x7
 
     .line 39
     invoke-direct {p1, p0, p3, p0, p2}, Ld2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
@@ -208,14 +208,14 @@
     .line 40
     .line 41
     .line 42
-    new-instance p2, Lk70;
+    new-instance p2, Lr70;
 
     .line 43
     .line 44
     const/4 p3, 0x1
 
     .line 45
-    invoke-direct {p2, p0, p3}, Lk70;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;I)V
+    invoke-direct {p2, p0, p3}, Lr70;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;I)V
 
     .line 46
     .line 47
@@ -224,7 +224,7 @@
 
     .line 49
     .line 50
-    invoke-static {p3, p1, p2}, Li72;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+    invoke-static {p3, p1, p2}, Lg82;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
 
     .line 51
     .line 52
@@ -284,7 +284,7 @@
 
     .line 17
     .line 18
-    invoke-static {p1, v0}, Lqj1;->cjea(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, Lpk1;->cjea(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 19
     .line 20
@@ -344,7 +344,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {v0}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->getComponentName()Landroid/content/ComponentName;
+    invoke-virtual {v0}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->getIconRef()Ljava/lang/String;
 
     .line 47
     .line 48
@@ -352,375 +352,367 @@
     move-result-object p1
 
     .line 50
-    invoke-virtual {p1}, Landroid/content/ComponentName;->getPackageName()Ljava/lang/String;
+    :cond_1
+    sget-object v0, Ltk;->xwzp:Ljava/util/Map;
 
     .line 51
     .line 52
-    .line 53
-    move-result-object p1
-
-    .line 54
-    :cond_1
-    sget-object v0, Lqk;->xwzp:Ljava/util/Map;
-
-    .line 55
-    .line 56
     invoke-static {p1}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->generateHash(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 57
-    .line 58
-    .line 59
+    .line 53
+    .line 54
+    .line 55
     move-result-object v0
 
-    .line 60
+    .line 56
     const/4 v2, 0x0
 
-    .line 61
+    .line 57
     if-eqz v0, :cond_2
 
+    .line 58
+    .line 59
+    invoke-static {p0, v0}, Ltk;->q(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+
+    .line 60
+    .line 61
     .line 62
+    move-result-object v0
+
     .line 63
-    invoke-static {p0, v0}, Lqk;->r(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
 
     .line 64
     .line 65
     .line 66
-    move-result-object v0
-
-    .line 67
-    invoke-virtual {v0}, Ljava/io/File;->exists()Z
-
-    .line 68
-    .line 69
-    .line 70
     move-result v0
 
-    .line 71
+    .line 67
     goto :goto_1
 
-    .line 72
+    .line 68
     :cond_2
     move v0, v2
 
-    .line 73
+    .line 69
     :goto_1
     const/4 v3, 0x2
 
-    .line 74
+    .line 70
     if-eqz v0, :cond_3
 
-    .line 75
-    .line 76
+    .line 71
+    .line 72
     const/4 v4, 0x3
 
+    .line 73
+    new-array v4, v4, [Lb8;
+
+    .line 74
+    .line 75
+    new-instance v5, Lb8;
+
+    .line 76
     .line 77
-    new-array v4, v4, [Lz7;
+    sget v6, Lqc2;->restore_original_icon:I
 
     .line 78
     .line 79
-    new-instance v5, Lz7;
+    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 80
     .line 81
-    sget v6, Lub2;->restore_original_icon:I
-
     .line 82
+    move-result-object v6
+
     .line 83
-    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    sget v7, Lza2;->ic_restore_36dp:I
 
     .line 84
     .line 85
-    .line 86
-    move-result-object v6
-
-    .line 87
-    sget v7, Lda2;->ic_restore_36dp:I
-
-    .line 88
-    .line 89
     invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v7
+
+    .line 89
+    invoke-direct {v5, v6, v7, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 90
     .line 91
     .line 92
-    move-result-object v7
+    aput-object v5, v4, v2
 
     .line 93
-    invoke-direct {v5, v6, v7, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
-
     .line 94
+    new-instance v5, Lb8;
+
     .line 95
     .line 96
-    aput-object v5, v4, v2
+    sget v6, Lqc2;->choose_from_gallery:I
 
     .line 97
     .line 98
-    new-instance v5, Lz7;
+    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 99
     .line 100
-    sget v6, Lub2;->choose_from_gallery:I
-
     .line 101
+    move-result-object v6
+
     .line 102
-    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    sget v7, Lza2;->ic_image_36dp:I
 
     .line 103
     .line 104
-    .line 105
-    move-result-object v6
-
-    .line 106
-    sget v7, Lda2;->ic_image_36dp:I
-
-    .line 107
-    .line 108
     invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v7
+
+    .line 108
+    invoke-direct {v5, v6, v7, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 109
     .line 110
     .line 111
-    move-result-object v7
+    aput-object v5, v4, v1
 
     .line 112
-    invoke-direct {v5, v6, v7, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
-
     .line 113
+    new-instance v1, Lb8;
+
     .line 114
     .line 115
-    aput-object v5, v4, v1
+    sget v5, Lqc2;->select_an_icon:I
 
     .line 116
     .line 117
-    new-instance v1, Lz7;
+    invoke-virtual {p0, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 118
     .line 119
-    sget v5, Lub2;->select_an_icon:I
-
     .line 120
+    move-result-object v5
+
     .line 121
-    invoke-virtual {p0, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    sget v6, Lza2;->ic_image_36dp:I
 
     .line 122
     .line 123
-    .line 124
-    move-result-object v5
-
-    .line 125
-    sget v6, Lda2;->ic_image_36dp:I
-
-    .line 126
-    .line 127
     invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-object v6
+
+    .line 127
+    invoke-direct {v1, v5, v6, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 128
     .line 129
     .line 130
-    move-result-object v6
-
-    .line 131
-    invoke-direct {v1, v5, v6, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
-
-    .line 132
-    .line 133
-    .line 134
     aput-object v1, v4, v3
 
-    .line 135
-    .line 136
+    .line 131
+    .line 132
     goto :goto_2
 
-    .line 137
+    .line 133
     :cond_3
-    new-array v4, v3, [Lz7;
+    new-array v4, v3, [Lb8;
+
+    .line 134
+    .line 135
+    new-instance v5, Lb8;
+
+    .line 136
+    .line 137
+    sget v6, Lqc2;->choose_from_gallery:I
 
     .line 138
     .line 139
-    new-instance v5, Lz7;
+    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 140
     .line 141
-    sget v6, Lub2;->choose_from_gallery:I
-
     .line 142
+    move-result-object v6
+
     .line 143
-    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    sget v7, Lza2;->ic_image_36dp:I
 
     .line 144
     .line 145
-    .line 146
-    move-result-object v6
-
-    .line 147
-    sget v7, Lda2;->ic_image_36dp:I
-
-    .line 148
-    .line 149
     invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object v7
+
+    .line 149
+    invoke-direct {v5, v6, v7, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 150
     .line 151
     .line 152
-    move-result-object v7
+    aput-object v5, v4, v2
 
     .line 153
-    invoke-direct {v5, v6, v7, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
-
     .line 154
+    new-instance v5, Lb8;
+
     .line 155
     .line 156
-    aput-object v5, v4, v2
+    sget v6, Lqc2;->select_an_icon:I
 
     .line 157
     .line 158
-    new-instance v5, Lz7;
+    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 159
     .line 160
-    sget v6, Lub2;->select_an_icon:I
-
     .line 161
+    move-result-object v6
+
     .line 162
-    invoke-virtual {p0, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    sget v7, Lza2;->ic_image_36dp:I
 
     .line 163
     .line 164
-    .line 165
-    move-result-object v6
-
-    .line 166
-    sget v7, Lda2;->ic_image_36dp:I
-
-    .line 167
-    .line 168
     invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 165
+    .line 166
+    .line 167
+    move-result-object v7
+
+    .line 168
+    invoke-direct {v5, v6, v7, v3}, Lb8;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
 
     .line 169
     .line 170
     .line 171
-    move-result-object v7
+    aput-object v5, v4, v1
 
     .line 172
-    invoke-direct {v5, v6, v7, v3}, Lz7;-><init>(Ljava/lang/String;Ljava/lang/Integer;I)V
-
     .line 173
+    :goto_2
+    new-instance v1, Lua;
+
     .line 174
     .line 175
-    aput-object v5, v4, v1
+    invoke-direct {v1, p0, p0, v4, v4}, Lua;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;[Lb8;[Lb8;)V
 
     .line 176
     .line 177
-    :goto_2
-    new-instance v1, Lsa;
-
     .line 178
-    .line 179
-    invoke-direct {v1, p0, p0, v4, v4}, Lsa;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;[Lz7;[Lz7;)V
+    new-instance v3, Landroid/view/ContextThemeWrapper;
 
+    .line 179
     .line 180
+    sget v4, Lhd2;->AppTheme:I
+
     .line 181
     .line 182
-    new-instance v3, Landroid/view/ContextThemeWrapper;
+    invoke-direct {v3, p0, v4}, Landroid/view/ContextThemeWrapper;-><init>(Landroid/content/Context;I)V
 
     .line 183
     .line 184
-    sget v4, Llc2;->AppTheme:I
-
     .line 185
-    .line 186
-    invoke-direct {v3, p0, v4}, Landroid/view/ContextThemeWrapper;-><init>(Landroid/content/Context;I)V
+    new-instance v4, Lgl1;
 
+    .line 186
     .line 187
+    invoke-direct {v4, v3, v2}, Lgl1;-><init>(Landroid/content/Context;I)V
+
     .line 188
     .line 189
-    new-instance v4, Lik1;
-
     .line 190
-    .line 191
-    invoke-direct {v4, v3, v2}, Lik1;-><init>(Landroid/content/Context;I)V
+    sget v3, Lqc2;->edit_icon:I
 
+    .line 191
     .line 192
+    invoke-virtual {p0, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
     .line 193
     .line 194
-    sget v3, Lub2;->edit_icon:I
-
     .line 195
+    move-result-object v3
+
     .line 196
-    invoke-virtual {p0, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    iget-object v5, v4, Lbb;->a:Ljava/lang/Object;
 
     .line 197
     .line 198
-    .line 199
-    move-result-object v3
+    check-cast v5, Lxa;
 
+    .line 199
     .line 200
-    iget-object v5, v4, Lza;->a:Ljava/lang/Object;
+    iput-object v3, v5, Lxa;->tfhs:Ljava/lang/CharSequence;
 
     .line 201
     .line 202
-    check-cast v5, Lva;
+    new-instance v3, Ls70;
 
     .line 203
     .line 204
-    iput-object v3, v5, Lva;->tfhs:Ljava/lang/CharSequence;
+    invoke-direct {v3, v2, p0}, Ls70;-><init>(ILjava/lang/Object;)V
 
     .line 205
     .line 206
-    new-instance v3, Ll70;
-
     .line 207
-    .line 208
-    invoke-direct {v3, v2, p0}, Ll70;-><init>(ILjava/lang/Object;)V
+    iput-object v3, v5, Lxa;->f:Landroid/content/DialogInterface$OnCancelListener;
 
+    .line 208
     .line 209
+    new-instance v3, Lt7;
+
     .line 210
     .line 211
-    iput-object v3, v5, Lva;->f:Landroid/content/DialogInterface$OnCancelListener;
+    invoke-direct {v3, p0, v0, p1}, Lt7;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;ZLjava/lang/String;)V
 
     .line 212
     .line 213
-    new-instance v3, Lr7;
-
     .line 214
-    .line 215
-    invoke-direct {v3, p0, v0, p1}, Lr7;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;ZLjava/lang/String;)V
+    invoke-virtual {v4, v1, v3}, Lgl1;->k(Landroid/widget/ArrayAdapter;Landroid/content/DialogInterface$OnClickListener;)V
 
+    .line 215
     .line 216
     .line 217
-    .line 218
-    invoke-virtual {v4, v1, v3}, Lik1;->k(Landroid/widget/ArrayAdapter;Landroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {v4}, Lbb;->j()Lcb;
 
+    .line 218
     .line 219
     .line 220
-    .line 221
-    invoke-virtual {v4}, Lza;->j()Lab;
+    new-instance p1, Lc51;
 
+    .line 221
     .line 222
+    new-instance v0, Lr70;
+
     .line 223
     .line 224
-    new-instance p1, Ld41;
+    invoke-direct {v0, p0, v2}, Lr70;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;I)V
 
     .line 225
     .line 226
-    new-instance v0, Lk70;
-
     .line 227
-    .line 228
-    invoke-direct {v0, p0, v2}, Lk70;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;I)V
+    invoke-direct {p1, p0, v0}, Lc51;-><init>(Lrh;Ljava/lang/Runnable;)V
 
+    .line 228
     .line 229
     .line 230
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;->a:Lc51;
+
     .line 231
-    invoke-direct {p1, p0, v0}, Ld41;-><init>(Lph;Ljava/lang/Runnable;)V
-
     .line 232
-    .line 233
-    .line 234
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;->a:Ld41;
-
-    .line 235
-    .line 236
     return-void
 .end method
 
@@ -728,7 +720,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, La10;->onNewIntent(Landroid/content/Intent;)V
+    invoke-super {p0, p1}, Ld10;->onNewIntent(Landroid/content/Intent;)V
 
     .line 2
     .line 3
@@ -792,7 +784,7 @@
 
     .line 15
     .line 16
-    const/16 v1, 0x17
+    const/16 v1, 0x18
 
     .line 17
     .line 18
@@ -801,14 +793,14 @@
     .line 19
     .line 20
     .line 21
-    new-instance p1, Lk70;
+    new-instance p1, Lr70;
 
     .line 22
     .line 23
     const/4 v1, 0x2
 
     .line 24
-    invoke-direct {p1, p0, v1}, Lk70;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;I)V
+    invoke-direct {p1, p0, v1}, Lr70;-><init>(Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;I)V
 
     .line 25
     .line 26
@@ -817,7 +809,7 @@
 
     .line 28
     .line 29
-    invoke-static {v1, v0, p1}, Li72;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+    invoke-static {v1, v0, p1}, Lg82;->a(Ljava/lang/String;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
 
     .line 30
     .line 31
@@ -831,19 +823,19 @@
     return-void
 .end method
 
-.method public final xwzp()Lqd;
+.method public final xwzp()Lsd;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;->a:Ld41;
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/CustomIconUtil;->a:Lc51;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ld41;->cjea:Lph;
+    iget-object p0, p0, Lc51;->cjea:Lrh;
 
     .line 4
     .line 5
-    invoke-static {p0}, Lc41;->xwzp(Landroid/content/Context;)Lqd;
+    invoke-static {p0}, Lb51;->xwzp(Landroid/content/Context;)Lsd;
 
     .line 6
     .line 7

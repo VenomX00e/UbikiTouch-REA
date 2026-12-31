@@ -1,32 +1,55 @@
 .class public Lsh;
-.super Landroid/widget/CheckBox;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Landroid/widget/AutoCompleteTextView;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Lv53;
+
+# static fields
+.field public static final b:[I
 
 
 # instance fields
-.field public final a:Luj;
+.field public final a:Laj;
 
-.field public b:Lui;
+.field public final cjea:Ly9;
 
-.field public final cjea:Luh;
-
-.field public final mpow:Lw9;
+.field public final mpow:Lwj;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-static {p1}, Ls53;->xwzp(Landroid/content/Context;)V
+    const v0, 0x1010176
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0, p1, p2, p3}, Landroid/widget/CheckBox;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    filled-new-array {v0}, [I
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    sput-object v0, Lsh;->b:[I
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 3
+
+    .line 1
+    invoke-static {p1}, Lx63;->xwzp(Landroid/content/Context;)V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0, p1, p2, p3}, Landroid/widget/AutoCompleteTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 5
     .line 6
@@ -39,117 +62,233 @@
     move-result-object p1
 
     .line 11
-    invoke-static {p0, p1}, Lt43;->xwzp(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p0, p1}, La63;->xwzp(Landroid/view/View;Landroid/content/Context;)V
 
     .line 12
     .line 13
     .line 14
-    new-instance p1, Luh;
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 15
     .line 16
-    invoke-direct {p1, p0}, Luh;-><init>(Landroid/widget/TextView;)V
-
     .line 17
+    move-result-object p1
+
     .line 18
+    const/4 v0, 0x0
+
     .line 19
-    iput-object p1, p0, Lsh;->cjea:Luh;
+    sget-object v1, Lsh;->b:[I
 
     .line 20
     .line 21
-    invoke-virtual {p1, p2, p3}, Luh;->nvkl(Landroid/util/AttributeSet;I)V
+    invoke-static {p3, v0, p1, p2, v1}, Lr72;->d(IILandroid/content/Context;Landroid/util/AttributeSet;[I)Lr72;
 
     .line 22
     .line 23
     .line 24
-    new-instance p1, Lw9;
+    move-result-object p1
 
     .line 25
-    .line 26
-    invoke-direct {p1, p0}, Lw9;-><init>(Landroid/view/View;)V
+    iget-object v1, p1, Lr72;->a:Ljava/lang/Object;
 
+    .line 26
     .line 27
+    check-cast v1, Landroid/content/res/TypedArray;
+
     .line 28
     .line 29
-    iput-object p1, p0, Lsh;->mpow:Lw9;
+    invoke-virtual {v1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     .line 30
     .line 31
-    invoke-virtual {p1, p2, p3}, Lw9;->e(Landroid/util/AttributeSet;I)V
-
     .line 32
+    move-result v1
+
     .line 33
+    if-eqz v1, :cond_0
+
     .line 34
-    new-instance p1, Luj;
-
     .line 35
-    .line 36
-    invoke-direct {p1, p0}, Luj;-><init>(Landroid/widget/TextView;)V
+    invoke-virtual {p1, v0}, Lr72;->mpow(I)Landroid/graphics/drawable/Drawable;
 
+    .line 36
     .line 37
     .line 38
+    move-result-object v0
+
     .line 39
-    iput-object p1, p0, Lsh;->a:Luj;
+    invoke-virtual {p0, v0}, Landroid/widget/AutoCompleteTextView;->setDropDownBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 40
     .line 41
-    invoke-virtual {p1, p2, p3}, Luj;->cjea(Landroid/util/AttributeSet;I)V
-
     .line 42
+    :cond_0
+    invoke-virtual {p1}, Lr72;->f()V
+
     .line 43
     .line 44
-    invoke-direct {p0}, Lsh;->getEmojiTextViewHelper()Lui;
-
     .line 45
+    new-instance p1, Ly9;
+
     .line 46
     .line 47
-    move-result-object p0
+    invoke-direct {p1, p0}, Ly9;-><init>(Landroid/view/View;)V
 
     .line 48
-    invoke-virtual {p0, p2, p3}, Lui;->rqym(Landroid/util/AttributeSet;I)V
-
     .line 49
     .line 50
+    iput-object p1, p0, Lsh;->cjea:Ly9;
+
     .line 51
+    .line 52
+    invoke-virtual {p1, p2, p3}, Ly9;->e(Landroid/util/AttributeSet;I)V
+
+    .line 53
+    .line 54
+    .line 55
+    new-instance p1, Lwj;
+
+    .line 56
+    .line 57
+    invoke-direct {p1, p0}, Lwj;-><init>(Landroid/widget/TextView;)V
+
+    .line 58
+    .line 59
+    .line 60
+    iput-object p1, p0, Lsh;->mpow:Lwj;
+
+    .line 61
+    .line 62
+    invoke-virtual {p1, p2, p3}, Lwj;->cjea(Landroid/util/AttributeSet;I)V
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-virtual {p1}, Lwj;->rqym()V
+
+    .line 66
+    .line 67
+    .line 68
+    new-instance p1, Laj;
+
+    .line 69
+    .line 70
+    const/16 v0, 0xb
+
+    .line 71
+    .line 72
+    invoke-direct {p1, p0, v0}, Laj;-><init>(Landroid/widget/EditText;I)V
+
+    .line 73
+    .line 74
+    .line 75
+    iput-object p1, p0, Lsh;->a:Laj;
+
+    .line 76
+    .line 77
+    invoke-virtual {p1, p2, p3}, Laj;->t(Landroid/util/AttributeSet;I)V
+
+    .line 78
+    .line 79
+    .line 80
+    invoke-virtual {p0}, Landroid/widget/TextView;->getKeyListener()Landroid/text/method/KeyListener;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object p2
+
+    .line 84
+    instance-of p3, p2, Landroid/text/method/NumberKeyListener;
+
+    .line 85
+    .line 86
+    if-nez p3, :cond_2
+
+    .line 87
+    .line 88
+    invoke-super {p0}, Landroid/view/View;->isFocusable()Z
+
+    .line 89
+    .line 90
+    .line 91
+    move-result p3
+
+    .line 92
+    invoke-super {p0}, Landroid/view/View;->isClickable()Z
+
+    .line 93
+    .line 94
+    .line 95
+    move-result v0
+
+    .line 96
+    invoke-super {p0}, Landroid/view/View;->isLongClickable()Z
+
+    .line 97
+    .line 98
+    .line 99
+    move-result v1
+
+    .line 100
+    invoke-super {p0}, Landroid/widget/TextView;->getInputType()I
+
+    .line 101
+    .line 102
+    .line 103
+    move-result v2
+
+    .line 104
+    invoke-virtual {p1, p2}, Laj;->s(Landroid/text/method/KeyListener;)Landroid/text/method/KeyListener;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object p1
+
+    .line 108
+    if-ne p1, p2, :cond_1
+
+    .line 109
+    .line 110
+    goto :goto_0
+
+    .line 111
+    :cond_1
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setKeyListener(Landroid/text/method/KeyListener;)V
+
+    .line 112
+    .line 113
+    .line 114
+    invoke-super {p0, v2}, Landroid/widget/TextView;->setRawInputType(I)V
+
+    .line 115
+    .line 116
+    .line 117
+    invoke-super {p0, p3}, Landroid/view/View;->setFocusable(Z)V
+
+    .line 118
+    .line 119
+    .line 120
+    invoke-super {p0, v0}, Landroid/view/View;->setClickable(Z)V
+
+    .line 121
+    .line 122
+    .line 123
+    invoke-super {p0, v1}, Landroid/view/View;->setLongClickable(Z)V
+
+    .line 124
+    .line 125
+    .line 126
+    :cond_2
+    :goto_0
     return-void
-.end method
-
-.method private getEmojiTextViewHelper()Lui;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lsh;->b:Lui;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lui;
-
-    .line 6
-    .line 7
-    invoke-direct {v0, p0}, Lui;-><init>(Landroid/widget/TextView;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lsh;->b:Lui;
-
-    .line 11
-    .line 12
-    :cond_0
-    iget-object p0, p0, Lsh;->b:Lui;
-
-    .line 13
-    .line 14
-    return-object p0
 .end method
 
 
 # virtual methods
-.method public drawableStateChanged()V
+.method public final drawableStateChanged()V
     .locals 1
 
     .line 1
@@ -158,7 +297,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lsh;->mpow:Lw9;
+    iget-object v0, p0, Lsh;->cjea:Ly9;
 
     .line 5
     .line 6
@@ -166,13 +305,13 @@
 
     .line 7
     .line 8
-    invoke-virtual {v0}, Lw9;->rqym()V
+    invoke-virtual {v0}, Ly9;->rqym()V
 
     .line 9
     .line 10
     .line 11
     :cond_0
-    iget-object p0, p0, Lsh;->a:Luj;
+    iget-object p0, p0, Lsh;->mpow:Lwj;
 
     .line 12
     .line 13
@@ -180,7 +319,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {p0}, Luj;->rqym()V
+    invoke-virtual {p0}, Lwj;->rqym()V
 
     .line 16
     .line 17
@@ -189,11 +328,34 @@
     return-void
 .end method
 
+.method public getCustomSelectionActionModeCallback()Landroid/view/ActionMode$Callback;
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Landroid/widget/TextView;->getCustomSelectionActionModeCallback()Landroid/view/ActionMode$Callback;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-static {p0}, Leo2;->s(Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode$Callback;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
 .method public getSupportBackgroundTintList()Landroid/content/res/ColorStateList;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->mpow:Lw9;
+    iget-object p0, p0, Lsh;->cjea:Ly9;
 
     .line 2
     .line 3
@@ -201,7 +363,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lw9;->b()Landroid/content/res/ColorStateList;
+    invoke-virtual {p0}, Ly9;->b()Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
@@ -223,7 +385,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->mpow:Lw9;
+    iget-object p0, p0, Lsh;->cjea:Ly9;
 
     .line 2
     .line 3
@@ -231,7 +393,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lw9;->c()Landroid/graphics/PorterDuff$Mode;
+    invoke-virtual {p0}, Ly9;->c()Landroid/graphics/PorterDuff$Mode;
 
     .line 6
     .line 7
@@ -249,67 +411,15 @@
     return-object p0
 .end method
 
-.method public getSupportButtonTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lsh;->cjea:Luh;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Luh;->xwzp:Landroid/content/res/ColorStateList;
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public getSupportButtonTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lsh;->cjea:Luh;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Luh;->rqym:Landroid/graphics/PorterDuff$Mode;
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 9
-    return-object p0
-.end method
-
 .method public getSupportCompoundDrawablesTintList()Landroid/content/res/ColorStateList;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->a:Luj;
+    iget-object p0, p0, Lsh;->mpow:Lwj;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Luj;->tfhs()Landroid/content/res/ColorStateList;
+    invoke-virtual {p0}, Lwj;->tfhs()Landroid/content/res/ColorStateList;
 
     .line 4
     .line 5
@@ -324,11 +434,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->a:Luj;
+    iget-object p0, p0, Lsh;->mpow:Lwj;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Luj;->bgdu()Landroid/graphics/PorterDuff$Mode;
+    invoke-virtual {p0}, Lwj;->bgdu()Landroid/graphics/PorterDuff$Mode;
 
     .line 4
     .line 5
@@ -339,29 +449,36 @@
     return-object p0
 .end method
 
-.method public setAllCaps(Z)V
-    .locals 0
+.method public onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
+    .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Landroid/widget/TextView;->setAllCaps(Z)V
+    invoke-super {p0, p1}, Landroid/view/View;->onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Lsh;->getEmojiTextViewHelper()Lui;
+    move-result-object v0
 
     .line 5
+    invoke-static {p1, v0, p0}, Ltr3;->C(Landroid/view/inputmethod/EditorInfo;Landroid/view/inputmethod/InputConnection;Landroid/widget/TextView;)V
+
     .line 6
     .line 7
-    move-result-object p0
-
     .line 8
-    invoke-virtual {p0, p1}, Lui;->nvkl(Z)V
+    iget-object p0, p0, Lsh;->a:Laj;
 
     .line 9
     .line 10
+    invoke-virtual {p0, v0, p1}, Laj;->v(Landroid/view/inputmethod/InputConnection;Landroid/view/inputmethod/EditorInfo;)Lvh0;
+
     .line 11
-    return-void
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
 .end method
 
 .method public setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
@@ -373,7 +490,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lsh;->mpow:Lw9;
+    iget-object p0, p0, Lsh;->cjea:Ly9;
 
     .line 5
     .line 6
@@ -381,7 +498,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lw9;->g()V
+    invoke-virtual {p0}, Ly9;->g()V
 
     .line 9
     .line 10
@@ -399,7 +516,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lsh;->mpow:Lw9;
+    iget-object p0, p0, Lsh;->cjea:Ly9;
 
     .line 5
     .line 6
@@ -407,7 +524,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0, p1}, Lw9;->h(I)V
+    invoke-virtual {p0, p1}, Ly9;->h(I)V
 
     .line 9
     .line 10
@@ -416,76 +533,7 @@
     return-void
 .end method
 
-.method public setButtonDrawable(I)V
-    .locals 1
-
-    .line 23
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-static {v0, p1}, Lqc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Lsh;->setButtonDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    return-void
-.end method
-
-.method public setButtonDrawable(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/CompoundButton;->setButtonDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lsh;->cjea:Luh;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_1
-
-    .line 7
-    .line 8
-    iget-boolean p1, p0, Luh;->bgdu:Z
-
-    .line 9
-    .line 10
-    if-eqz p1, :cond_0
-
-    .line 11
-    .line 12
-    const/4 p1, 0x0
-
-    .line 13
-    iput-boolean p1, p0, Luh;->bgdu:Z
-
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    :cond_0
-    const/4 p1, 0x1
-
-    .line 17
-    iput-boolean p1, p0, Luh;->bgdu:Z
-
-    .line 18
-    .line 19
-    invoke-virtual {p0}, Luh;->xwzp()V
-
-    .line 20
-    .line 21
-    .line 22
-    :cond_1
-    return-void
-.end method
-
-.method public setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+.method public final setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
     .locals 0
 
     .line 1
@@ -494,7 +542,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lsh;->a:Luj;
+    iget-object p0, p0, Lsh;->mpow:Lwj;
 
     .line 5
     .line 6
@@ -502,7 +550,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Luj;->rqym()V
+    invoke-virtual {p0}, Lwj;->rqym()V
 
     .line 9
     .line 10
@@ -511,7 +559,7 @@
     return-void
 .end method
 
-.method public setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+.method public final setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
     .locals 0
 
     .line 1
@@ -520,7 +568,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lsh;->a:Luj;
+    iget-object p0, p0, Lsh;->mpow:Lwj;
 
     .line 5
     .line 6
@@ -528,7 +576,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Luj;->rqym()V
+    invoke-virtual {p0}, Lwj;->rqym()V
 
     .line 9
     .line 10
@@ -537,19 +585,19 @@
     return-void
 .end method
 
-.method public setEmojiCompatEnabled(Z)V
+.method public setCustomSelectionActionModeCallback(Landroid/view/ActionMode$Callback;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lsh;->getEmojiTextViewHelper()Lui;
+    invoke-static {p1, p0}, Leo2;->u(Landroid/view/ActionMode$Callback;Landroid/widget/TextView;)Landroid/view/ActionMode$Callback;
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    move-result-object p1
 
     .line 5
-    invoke-virtual {p0, p1}, Lui;->tfhs(Z)V
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setCustomSelectionActionModeCallback(Landroid/view/ActionMode$Callback;)V
 
     .line 6
     .line 7
@@ -557,11 +605,11 @@
     return-void
 .end method
 
-.method public setFilters([Landroid/text/InputFilter;)V
+.method public setDropDownBackgroundResource(I)V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lsh;->getEmojiTextViewHelper()Lui;
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 2
     .line 3
@@ -569,7 +617,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {v0, p1}, Lui;->xwzp([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+    invoke-static {v0, p1}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
@@ -577,7 +625,7 @@
     move-result-object p1
 
     .line 9
-    invoke-super {p0, p1}, Landroid/widget/TextView;->setFilters([Landroid/text/InputFilter;)V
+    invoke-virtual {p0, p1}, Landroid/widget/AutoCompleteTextView;->setDropDownBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 10
     .line 11
@@ -585,11 +633,51 @@
     return-void
 .end method
 
+.method public setEmojiCompatEnabled(Z)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lsh;->a:Laj;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Laj;->y(Z)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public setKeyListener(Landroid/text/method/KeyListener;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lsh;->a:Laj;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Laj;->s(Landroid/text/method/KeyListener;)Landroid/text/method/KeyListener;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setKeyListener(Landroid/text/method/KeyListener;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
 .method public setSupportBackgroundTintList(Landroid/content/res/ColorStateList;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->mpow:Lw9;
+    iget-object p0, p0, Lsh;->cjea:Ly9;
 
     .line 2
     .line 3
@@ -597,7 +685,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Lw9;->n(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Ly9;->n(Landroid/content/res/ColorStateList;)V
 
     .line 6
     .line 7
@@ -610,7 +698,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->mpow:Lw9;
+    iget-object p0, p0, Lsh;->cjea:Ly9;
 
     .line 2
     .line 3
@@ -618,75 +706,11 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Lw9;->o(Landroid/graphics/PorterDuff$Mode;)V
+    invoke-virtual {p0, p1}, Ly9;->o(Landroid/graphics/PorterDuff$Mode;)V
 
     .line 6
     .line 7
     .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportButtonTintList(Landroid/content/res/ColorStateList;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lsh;->cjea:Luh;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iput-object p1, p0, Luh;->xwzp:Landroid/content/res/ColorStateList;
-
-    .line 6
-    .line 7
-    const/4 p1, 0x1
-
-    .line 8
-    iput-boolean p1, p0, Luh;->nvkl:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Luh;->xwzp()V
-
-    .line 11
-    .line 12
-    .line 13
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportButtonTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lsh;->cjea:Luh;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iput-object p1, p0, Luh;->rqym:Landroid/graphics/PorterDuff$Mode;
-
-    .line 6
-    .line 7
-    const/4 p1, 0x1
-
-    .line 8
-    iput-boolean p1, p0, Luh;->tfhs:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Luh;->xwzp()V
-
-    .line 11
-    .line 12
-    .line 13
     :cond_0
     return-void
 .end method
@@ -695,16 +719,16 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->a:Luj;
+    iget-object p0, p0, Lsh;->mpow:Lwj;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Luj;->d(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p1}, Lwj;->d(Landroid/content/res/ColorStateList;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Luj;->rqym()V
+    invoke-virtual {p0}, Lwj;->rqym()V
 
     .line 7
     .line 8
@@ -716,19 +740,45 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lsh;->a:Luj;
+    iget-object p0, p0, Lsh;->mpow:Lwj;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Luj;->e(Landroid/graphics/PorterDuff$Mode;)V
+    invoke-virtual {p0, p1}, Lwj;->e(Landroid/graphics/PorterDuff$Mode;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Luj;->rqym()V
+    invoke-virtual {p0}, Lwj;->rqym()V
 
     .line 7
     .line 8
     .line 9
+    return-void
+.end method
+
+.method public final setTextAppearance(Landroid/content/Context;I)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2}, Landroid/widget/TextView;->setTextAppearance(Landroid/content/Context;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lsh;->mpow:Lwj;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1, p2}, Lwj;->mpow(Landroid/content/Context;I)V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
     return-void
 .end method

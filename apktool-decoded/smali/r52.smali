@@ -1,37 +1,70 @@
-.class public abstract Lr52;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lr52;
+.super Ljava/util/concurrent/CancellationException;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public static final rqym(Ljava/lang/String;)V
-    .locals 1
+.method public constructor <init>(J)V
+    .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/IllegalStateException;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    const-string v1, "Timed out waiting for "
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 6
-    throw v0
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    .line 11
+    const-string p1, " ms"
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    invoke-direct {p0, p1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
 .end method
 
-.method public static final xwzp(Ljava/lang/String;)V
+
+# virtual methods
+.method public final fillInStackTrace()Ljava/lang/Throwable;
     .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    sget-object v0, Lub3;->f:[Ljava/lang/StackTraceElement;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
 
     .line 4
     .line 5
     .line 6
-    throw v0
+    return-object p0
 .end method

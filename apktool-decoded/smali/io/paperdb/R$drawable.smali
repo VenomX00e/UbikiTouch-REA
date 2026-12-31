@@ -188,33 +188,33 @@
 
 .field public static btn_radio_on_to_off_mtrl_animation:I = 0x7f0800c2
 
-.field public static notification_action_background:I = 0x7f0802e6
+.field public static notification_action_background:I = 0x7f0802e9
 
-.field public static notification_bg:I = 0x7f0802e7
+.field public static notification_bg:I = 0x7f0802ea
 
-.field public static notification_bg_low:I = 0x7f0802e8
+.field public static notification_bg_low:I = 0x7f0802eb
 
-.field public static notification_bg_low_normal:I = 0x7f0802e9
+.field public static notification_bg_low_normal:I = 0x7f0802ec
 
-.field public static notification_bg_low_pressed:I = 0x7f0802ea
+.field public static notification_bg_low_pressed:I = 0x7f0802ed
 
-.field public static notification_bg_normal:I = 0x7f0802eb
+.field public static notification_bg_normal:I = 0x7f0802ee
 
-.field public static notification_bg_normal_pressed:I = 0x7f0802ec
+.field public static notification_bg_normal_pressed:I = 0x7f0802ef
 
-.field public static notification_icon_background:I = 0x7f0802ed
+.field public static notification_icon_background:I = 0x7f0802f0
 
-.field public static notification_template_icon_bg:I = 0x7f0802ef
+.field public static notification_template_icon_bg:I = 0x7f0802f2
 
-.field public static notification_template_icon_low_bg:I = 0x7f0802f0
+.field public static notification_template_icon_low_bg:I = 0x7f0802f3
 
-.field public static notification_tile_bg:I = 0x7f0802f1
+.field public static notification_tile_bg:I = 0x7f0802f4
 
-.field public static notify_panel_notification_icon_bg:I = 0x7f0802f2
+.field public static notify_panel_notification_icon_bg:I = 0x7f0802f5
 
-.field public static tooltip_frame_dark:I = 0x7f08033a
+.field public static tooltip_frame_dark:I = 0x7f080342
 
-.field public static tooltip_frame_light:I = 0x7f08033b
+.field public static tooltip_frame_light:I = 0x7f080343
 
 
 # direct methods

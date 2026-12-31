@@ -1,16 +1,16 @@
 .class public final Lel;
-.super Lkotlin/collections/FloatIterator;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lkotlin/collections/ByteIterator;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final cjea:[F
+.field public final cjea:[B
 
 .field public mpow:I
 
 
 # direct methods
-.method public constructor <init>([F)V
+.method public constructor <init>([B)V
     .locals 0
 
     .line 1
@@ -19,12 +19,12 @@
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Lkotlin/collections/FloatIterator;-><init>()V
+    invoke-direct {p0}, Lkotlin/collections/ByteIterator;-><init>()V
 
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lel;->cjea:[F
+    iput-object p1, p0, Lel;->cjea:[B
 
     .line 8
     .line 9
@@ -41,7 +41,7 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lel;->cjea:[F
+    iget-object p0, p0, Lel;->cjea:[B
 
     .line 4
     .line 5
@@ -65,12 +65,12 @@
     return p0
 .end method
 
-.method public final nextFloat()F
+.method public final nextByte()B
     .locals 3
 
     .line 1
     :try_start_0
-    iget-object v0, p0, Lel;->cjea:[F
+    iget-object v0, p0, Lel;->cjea:[B
 
     .line 2
     .line 3
@@ -86,7 +86,7 @@
 
     .line 8
     .line 9
-    aget p0, v0, v1
+    aget-byte p0, v0, v1
     :try_end_0
     .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
 

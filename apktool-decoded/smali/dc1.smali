@@ -1,162 +1,238 @@
 .class public final Ldc1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic nvkl:Ljava/lang/Object;
+.field public final nvkl:Z
 
-.field public final synthetic rqym:Lec1;
+.field public final rqym:I
 
-.field public final synthetic xwzp:I
+.field public final xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lec1;Ljava/lang/Object;I)V
+.method public constructor <init>(IIZ)V
     .locals 0
 
     .line 1
-    iput p3, p0, Ldc1;->xwzp:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ldc1;->rqym:Lec1;
-
     .line 4
+    iput p1, p0, Ldc1;->xwzp:I
+
     .line 5
-    iput-object p2, p0, Ldc1;->nvkl:Ljava/lang/Object;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Ldc1;->rqym:I
 
+    .line 7
     .line 8
+    iput-boolean p3, p0, Ldc1;->nvkl:Z
+
     .line 9
     .line 10
     return-void
 .end method
 
-.method private final xwzp()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
 
 # virtual methods
-.method public final nvkl()Z
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Ldc1;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Ldc1;
+
+    .line 12
+    .line 13
+    iget v1, p0, Ldc1;->xwzp:I
+
+    .line 14
+    .line 15
+    iget v3, p1, Ldc1;->xwzp:I
+
+    .line 16
+    .line 17
+    if-eq v1, v3, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
+    iget v1, p0, Ldc1;->rqym:I
+
+    .line 21
+    .line 22
+    iget v3, p1, Ldc1;->rqym:I
+
+    .line 23
+    .line 24
+    if-eq v1, v3, :cond_3
+
+    .line 25
+    .line 26
+    return v2
+
+    .line 27
+    :cond_3
+    iget-boolean p0, p0, Ldc1;->nvkl:Z
+
+    .line 28
+    .line 29
+    iget-boolean p1, p1, Ldc1;->nvkl:Z
+
+    .line 30
+    .line 31
+    if-eq p0, p1, :cond_4
+
+    .line 32
+    .line 33
+    return v2
+
+    .line 34
+    :cond_4
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
 
     .line 1
     iget v0, p0, Ldc1;->xwzp:I
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
-    packed-switch v0, :pswitch_data_0
-
     .line 5
     .line 6
+    move-result v0
+
     .line 7
-    invoke-virtual {p0}, Ldc1;->rqym()Lwb1;
+    const/16 v1, 0x1f
 
     .line 8
     .line 9
+    mul-int/2addr v0, v1
+
     .line 10
-    move-result-object p0
+    iget v2, p0, Ldc1;->rqym:I
 
     .line 11
-    if-eqz p0, :cond_0
-
     .line 12
-    .line 13
-    iget-object p0, p0, Lwb1;->cjea:Le22;
+    invoke-static {v2, v0, v1}, Lwx2;->bgdu(III)I
 
+    .line 13
     .line 14
     .line 15
-    if-eqz p0, :cond_0
+    move-result v0
 
     .line 16
-    .line 17
-    invoke-virtual {p0}, Le22;->nvkl()Z
+    iget-boolean p0, p0, Ldc1;->nvkl:Z
 
+    .line 17
     .line 18
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
+
     .line 19
     .line 20
-    move-result v1
-
     .line 21
-    :cond_0
-    :pswitch_0
-    return v1
+    move-result p0
 
     .line 22
-    nop
+    add-int/2addr p0, v0
 
     .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method
 
-.method public rqym()Lwb1;
-    .locals 2
+.method public final toString()Ljava/lang/String;
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Ldc1;->rqym:Lec1;
+    const-string v0, ", end="
 
     .line 2
     .line 3
-    iget-object v1, v0, Lec1;->h:Lnr1;
+    const-string v1, ", isRtl="
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldc1;->nvkl:Ljava/lang/Object;
+    iget v2, p0, Ldc1;->xwzp:I
 
     .line 6
     .line 7
-    invoke-virtual {v1, p0}, Lnr1;->mpow(Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v3, "BidiRun(start="
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p0
+    iget v4, p0, Ldc1;->rqym:I
 
+    .line 10
     .line 11
-    check-cast p0, Lqb1;
+    invoke-static {v2, v3, v4, v0, v1}, Lwx2;->g(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 12
     .line 13
-    if-eqz p0, :cond_0
-
     .line 14
+    move-result-object v0
+
     .line 15
-    iget-object v0, v0, Lec1;->d:Lnr1;
+    iget-boolean p0, p0, Ldc1;->nvkl:Z
 
     .line 16
     .line 17
-    invoke-virtual {v0, p0}, Lnr1;->mpow(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     .line 18
     .line 19
     .line 20
-    move-result-object p0
+    const-string p0, ")"
 
     .line 21
-    check-cast p0, Lwb1;
-
     .line 22
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 23
-    return-object p0
-
     .line 24
-    :cond_0
-    const/4 p0, 0x0
-
     .line 25
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p0
+
+    .line 29
     return-object p0
 .end method

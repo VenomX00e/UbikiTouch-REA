@@ -1,66 +1,25 @@
-.class public final Lng3;
+.class public abstract Lng3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lif2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final rqym(Landroid/view/View;)V
+# static fields
+.field public static final synthetic xwzp:I
+
+
+# direct methods
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    sget-object v0, Lyk3;->rqym:Lyk3;
 
     .line 2
     .line 3
+    invoke-virtual {v0}, Lyk3;->mpow()Landroid/view/WindowInsets;
+
     .line 4
-    move-result-object p0
-
     .line 5
-    check-cast p0, Lhf2;
-
     .line 6
-    .line 7
-    iget p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    .line 8
-    .line 9
-    const/4 v0, -0x1
-
-    .line 10
-    if-ne p1, v0, :cond_0
-
-    .line 11
-    .line 12
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    .line 13
-    .line 14
-    if-ne p0, v0, :cond_0
-
-    .line 15
-    .line 16
-    return-void
-
-    .line 17
-    :cond_0
-    const-string p0, "Pages must fill the whole ViewPager2 (use match_parent)"
-
-    .line 18
-    .line 19
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
-
-    .line 20
-    .line 21
-    .line 22
-    return-void
-.end method
-
-.method public final tfhs(Landroid/view/View;)V
-    .locals 0
-
-    .line 1
     return-void
 .end method

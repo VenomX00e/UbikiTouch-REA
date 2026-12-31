@@ -1,270 +1,143 @@
-.class public final Lxb0;
+.class public final synthetic Lxb0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lop1;
-
-
-# static fields
-.field public static final mpow:Lxb0;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic cjea:I
 
+.field public final synthetic mpow:Lhy;
+
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lhy;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lxb0;
+    iput p2, p0, Lxb0;->cjea:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lxb0;->mpow:Lhy;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lxb0;->cjea:I
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lxb0;-><init>(I)V
+    iget-object p0, p0, Lxb0;->mpow:Lhy;
 
     .line 5
     .line 6
-    .line 7
-    sput-object v0, Lxb0;->mpow:Lxb0;
+    packed-switch v0, :pswitch_data_0
 
+    .line 7
     .line 8
     .line 9
+    iget-object p0, p0, Lhy;->b:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    check-cast p0, Lo70;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Lo70;->x()V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
-.end method
 
-.method public synthetic constructor <init>(I)V
-    .locals 0
+    .line 17
+    :pswitch_0
+    iget-object v0, p0, Lhy;->b:Ljava/lang/Object;
 
-    .line 1
-    iput p1, p0, Lxb0;->cjea:I
+    .line 18
+    .line 19
+    check-cast v0, Lo70;
 
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 20
+    .line 21
+    iget-object p0, p0, Lhy;->mpow:Ljava/lang/Object;
 
-    .line 4
-    .line 5
-    .line 6
+    .line 22
+    .line 23
+    check-cast p0, Leu/toneiv/ubktouch/action/model/AppScreen;
+
+    .line 24
+    .line 25
+    const/4 v2, 0x0
+
+    .line 26
+    invoke-virtual {v0, p0, v1, v2}, Lo70;->s(Leu/toneiv/ubktouch/action/model/AppScreen;ZLtf2;)V
+
+    .line 27
+    .line 28
+    .line 29
     return-void
-.end method
 
+    .line 30
+    :pswitch_1
+    iget-object v0, p0, Lhy;->b:Ljava/lang/Object;
 
-# virtual methods
-.method public final c(Lf50;)Le50;
-    .locals 1
+    .line 31
+    .line 32
+    check-cast v0, Lo70;
 
-    .line 1
-    iget v0, p0, Lxb0;->cjea:I
+    .line 33
+    .line 34
+    iget-object v2, p0, Lhy;->mpow:Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    .line 35
+    .line 36
+    check-cast v2, Leu/toneiv/ubktouch/action/model/AppScreen;
 
-    .line 4
-    .line 5
-    .line 6
-    invoke-static {p0, p1}, Lz70;->t(Le50;Lf50;)Le50;
+    .line 37
+    .line 38
+    iget-object p0, p0, Lhy;->a:Ljava/lang/Object;
 
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
+    .line 39
+    .line 40
+    check-cast p0, Ltf2;
 
-    .line 10
-    return-object p0
+    .line 41
+    .line 42
+    invoke-virtual {v0, v2, v1, p0}, Lo70;->s(Leu/toneiv/ubktouch/action/model/AppScreen;ZLtf2;)V
 
-    .line 11
-    :pswitch_0
-    invoke-static {p0, p1}, Lz70;->t(Le50;Lf50;)Le50;
+    .line 43
+    .line 44
+    .line 45
+    return-void
 
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-
-    .line 16
+    .line 46
     nop
 
-    .line 17
+    .line 47
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final f(Lux0;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lxb0;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-interface {p1, p2, p0}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-
-    .line 11
-    :pswitch_0
-    invoke-interface {p1, p2, p0}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final j(Lf50;)Lg50;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lxb0;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-static {p0, p1}, Lz70;->L(Le50;Lf50;)Lg50;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-
-    .line 11
-    :pswitch_0
-    invoke-static {p0, p1}, Lz70;->L(Le50;Lf50;)Lg50;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final k()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lxb0;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    const/high16 p0, 0x3f800000    # 1.0f
-
-    .line 7
-    .line 8
-    return p0
-
-    .line 9
-    :pswitch_0
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final mpow(Lg50;)Lg50;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lxb0;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-static {p0, p1}, Lz70;->P(Le50;Lg50;)Lg50;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-
-    .line 11
-    :pswitch_0
-    invoke-static {p0, p1}, Lz70;->P(Le50;Lg50;)Lg50;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

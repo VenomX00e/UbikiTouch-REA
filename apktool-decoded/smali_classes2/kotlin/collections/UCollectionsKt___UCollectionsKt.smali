@@ -1,6 +1,6 @@
 .class Lkotlin/collections/UCollectionsKt___UCollectionsKt;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -22,7 +22,7 @@
         value = {
             "(",
             "Ljava/lang/Iterable<",
-            "Lfb3;",
+            "Lic3;",
             ">;)I"
         }
     .end annotation
@@ -68,7 +68,7 @@
     move-result-object v2
 
     .line 20
-    check-cast v2, Lfb3;
+    check-cast v2, Lic3;
 
     .line 21
     .line 22
@@ -97,7 +97,7 @@
         value = {
             "(",
             "Ljava/lang/Iterable<",
-            "Lhb3;",
+            "Lkc3;",
             ">;)I"
         }
     .end annotation
@@ -140,7 +140,7 @@
     move-result-object v1
 
     .line 19
-    check-cast v1, Lhb3;
+    check-cast v1, Lkc3;
 
     .line 20
     .line 21
@@ -166,7 +166,7 @@
         value = {
             "(",
             "Ljava/lang/Iterable<",
-            "Ljb3;",
+            "Lmc3;",
             ">;)J"
         }
     .end annotation
@@ -213,7 +213,7 @@
     move-result-object v4
 
     .line 21
-    check-cast v4, Ljb3;
+    check-cast v4, Lmc3;
 
     .line 22
     .line 23
@@ -238,7 +238,7 @@
         value = {
             "(",
             "Ljava/lang/Iterable<",
-            "Llb3;",
+            "Loc3;",
             ">;)I"
         }
     .end annotation
@@ -284,7 +284,7 @@
     move-result-object v2
 
     .line 20
-    check-cast v2, Llb3;
+    check-cast v2, Loc3;
 
     .line 21
     .line 22
@@ -317,7 +317,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "Lfb3;",
+            "Lic3;",
             ">;)[B"
         }
     .end annotation
@@ -375,7 +375,7 @@
     move-result-object v3
 
     .line 26
-    check-cast v3, Lfb3;
+    check-cast v3, Lic3;
 
     .line 27
     .line 28
@@ -408,7 +408,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "Lhb3;",
+            "Lkc3;",
             ">;)[I"
         }
     .end annotation
@@ -466,7 +466,7 @@
     move-result-object v3
 
     .line 26
-    check-cast v3, Lhb3;
+    check-cast v3, Lkc3;
 
     .line 27
     .line 28
@@ -499,7 +499,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "Ljb3;",
+            "Lmc3;",
             ">;)[J"
         }
     .end annotation
@@ -554,7 +554,7 @@
     move-result-object v2
 
     .line 25
-    check-cast v2, Ljb3;
+    check-cast v2, Lmc3;
 
     .line 26
     .line 27
@@ -591,7 +591,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "Llb3;",
+            "Loc3;",
             ">;)[S"
         }
     .end annotation
@@ -649,7 +649,7 @@
     move-result-object v3
 
     .line 26
-    check-cast v3, Llb3;
+    check-cast v3, Loc3;
 
     .line 27
     .line 28

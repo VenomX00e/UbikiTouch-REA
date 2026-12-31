@@ -1,343 +1,564 @@
-.class public final synthetic Lkm1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lkm1;
+.super Landroidx/appcompat/widget/AppCompatRadioButton;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Ljava/util/function/Function;
+
+# static fields
+.field public static final e:I
+
+.field public static final f:[[I
 
 
 # instance fields
-.field public final synthetic bgdu:Ljava/lang/Object;
+.field public c:Landroid/content/res/ColorStateList;
 
-.field public final synthetic cjea:Ljava/lang/Object;
-
-.field public final synthetic mpow:Ljava/lang/Object;
-
-.field public final synthetic nvkl:I
-
-.field public final synthetic rqym:Ljava/lang/Object;
-
-.field public final synthetic tfhs:I
-
-.field public final synthetic xwzp:I
+.field public d:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;IILjava/lang/Object;Ljava/lang/Object;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    iput p7, p0, Lkm1;->xwzp:I
+    sget v0, Led2;->Widget_MaterialComponents_CompoundButton_RadioButton:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lkm1;->mpow:Ljava/lang/Object;
+    sput v0, Lkm1;->e:I
 
     .line 4
     .line 5
-    iput-object p2, p0, Lkm1;->rqym:Ljava/lang/Object;
+    const v0, 0x101009e
 
     .line 6
     .line 7
-    iput p3, p0, Lkm1;->nvkl:I
-
     .line 8
-    .line 9
-    iput p4, p0, Lkm1;->tfhs:I
+    const v1, 0x10100a0
 
+    .line 9
     .line 10
     .line 11
-    iput-object p5, p0, Lkm1;->bgdu:Ljava/lang/Object;
+    filled-new-array {v0, v1}, [I
 
     .line 12
     .line 13
-    iput-object p6, p0, Lkm1;->cjea:Ljava/lang/Object;
-
     .line 14
+    move-result-object v2
+
     .line 15
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const v3, -0x10100a0
 
     .line 16
     .line 17
     .line 18
+    filled-new-array {v0, v3}, [I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    const v4, -0x101009e
+
+    .line 23
+    .line 24
+    .line 25
+    filled-new-array {v4, v1}, [I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
+
+    .line 29
+    filled-new-array {v4, v3}, [I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v3
+
+    .line 33
+    filled-new-array {v2, v0, v1, v3}, [[I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    sput-object v0, Lkm1;->f:[[I
+
+    .line 38
+    .line 39
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 6
+
+    .line 1
+    sget v3, Lda2;->radioButtonStyle:I
+
+    .line 2
+    .line 3
+    sget v4, Lkm1;->e:I
+
+    .line 4
+    .line 5
+    invoke-static {p1, p2, v3, v4}, Ltm1;->rqym(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-direct {p0, p1, p2, v3}, Landroidx/appcompat/widget/AppCompatRadioButton;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    sget-object v2, Lmd2;->MaterialRadioButton:[I
+
+    .line 17
+    .line 18
+    const/4 p1, 0x0
+
+    .line 19
+    new-array v5, p1, [I
+
+    .line 20
+    .line 21
+    move-object v1, p2
+
+    .line 22
+    invoke-static/range {v0 .. v5}, Lz53;->tfhs(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p2
+
+    .line 26
+    sget v1, Lmd2;->MaterialRadioButton_buttonTint:I
+
+    .line 27
+    .line 28
+    invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    if-eqz v1, :cond_0
+
+    .line 33
+    .line 34
+    sget v1, Lmd2;->MaterialRadioButton_buttonTint:I
+
+    .line 35
+    .line 36
+    invoke-static {v0, p2, v1}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v1
+
+    .line 40
+    invoke-virtual {p0, v1}, Landroid/widget/CompoundButton;->setButtonTintList(Landroid/content/res/ColorStateList;)V
+
+    .line 41
+    .line 42
+    .line 43
+    :cond_0
+    sget v1, Lmd2;->MaterialRadioButton_rippleColor:I
+
+    .line 44
+    .line 45
+    invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    if-eqz v1, :cond_1
+
+    .line 50
+    .line 51
+    sget v1, Lmd2;->MaterialRadioButton_rippleColor:I
+
+    .line 52
+    .line 53
+    invoke-static {v0, p2, v1}, Lsc;->o(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object v0
+
+    .line 57
+    invoke-direct {p0, v0}, Lkm1;->setRippleColor(Landroid/content/res/ColorStateList;)V
+
+    .line 58
+    .line 59
+    .line 60
+    :cond_1
+    sget v0, Lmd2;->MaterialRadioButton_useMaterialThemeColors:I
+
+    .line 61
+    .line 62
+    invoke-virtual {p2, v0, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    .line 63
+    .line 64
+    .line 65
+    move-result p1
+
+    .line 66
+    iput-boolean p1, p0, Lkm1;->d:Z
+
+    .line 67
+    .line 68
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+.end method
+
+.method private getMaterialThemeColorsTintList()Landroid/content/res/ColorStateList;
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lkm1;->c:Landroid/content/res/ColorStateList;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    sget v0, Lda2;->colorControlActivated:I
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    invoke-static {v0, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    invoke-static {v1, v0}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    sget v1, Lca2;->colorOnSurface:I
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v2
+
+    .line 25
+    invoke-static {v1, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
+
+    .line 29
+    invoke-static {v2, v1}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v1
+
+    .line 33
+    sget v2, Lca2;->colorSurface:I
+
+    .line 34
+    .line 35
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v3
+
+    .line 39
+    invoke-static {v2, p0}, Llm3;->e0(ILandroid/view/View;)Landroid/util/TypedValue;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v2
+
+    .line 43
+    invoke-static {v3, v2}, Ltr3;->H(Landroid/content/Context;Landroid/util/TypedValue;)I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v2
+
+    .line 47
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 48
+    .line 49
+    invoke-static {v2, v3, v0}, Ltr3;->z(IFI)I
+
+    .line 50
+    .line 51
+    .line 52
+    move-result v0
+
+    .line 53
+    const v3, 0x3f0a3d71    # 0.54f
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-static {v2, v3, v1}, Ltr3;->z(IFI)I
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v3
+
+    .line 60
+    const v4, 0x3ec28f5c    # 0.38f
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-static {v2, v4, v1}, Ltr3;->z(IFI)I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v5
+
+    .line 67
+    invoke-static {v2, v4, v1}, Ltr3;->z(IFI)I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
+
+    .line 71
+    filled-new-array {v0, v3, v5, v1}, [I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    new-instance v1, Landroid/content/res/ColorStateList;
+
+    .line 76
+    .line 77
+    sget-object v2, Lkm1;->f:[[I
+
+    .line 78
+    .line 79
+    invoke-direct {v1, v2, v0}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
+
+    .line 80
+    .line 81
+    .line 82
+    iput-object v1, p0, Lkm1;->c:Landroid/content/res/ColorStateList;
+
+    .line 83
+    .line 84
+    :cond_0
+    iget-object p0, p0, Lkm1;->c:Landroid/content/res/ColorStateList;
+
+    .line 85
+    .line 86
+    return-object p0
+.end method
+
+.method private setRippleColor(Landroid/content/res/ColorStateList;)V
+    .locals 1
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 2
+    .line 3
+    goto :goto_0
+
+    .line 4
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    instance-of v0, p0, Landroid/graphics/drawable/DrawableWrapper;
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_1
+
+    .line 11
+    .line 12
+    check-cast p0, Landroid/graphics/drawable/DrawableWrapper;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Landroid/graphics/drawable/DrawableWrapper;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    :cond_1
+    instance-of v0, p0, Landroid/graphics/drawable/RippleDrawable;
+
+    .line 19
+    .line 20
+    if-eqz v0, :cond_2
+
+    .line 21
+    .line 22
+    check-cast p0, Landroid/graphics/drawable/RippleDrawable;
+
+    .line 23
+    .line 24
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/RippleDrawable;->setColor(Landroid/content/res/ColorStateList;)V
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_2
+    :goto_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+.method public final onAttachedToWindow()V
+    .locals 1
 
     .line 1
-    iget v0, p0, Lkm1;->xwzp:I
+    invoke-super {p0}, Landroid/view/View;->onAttachedToWindow()V
 
     .line 2
     .line 3
-    iget-object v1, p0, Lkm1;->cjea:Ljava/lang/Object;
+    .line 4
+    iget-boolean v0, p0, Lkm1;->d:Z
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->getButtonTintList()Landroid/content/res/ColorStateList;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    if-nez v0, :cond_0
+
+    .line 13
+    .line 14
+    const/4 v0, 0x1
+
+    .line 15
+    invoke-virtual {p0, v0}, Lkm1;->setUseMaterialThemeColors(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public setUseMaterialThemeColors(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Lkm1;->d:Z
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
 
     .line 4
     .line 5
-    iget-object v2, p0, Lkm1;->bgdu:Ljava/lang/Object;
+    invoke-direct {p0}, Lkm1;->getMaterialThemeColorsTintList()Landroid/content/res/ColorStateList;
 
     .line 6
     .line 7
-    iget-object v3, p0, Lkm1;->rqym:Ljava/lang/Object;
-
     .line 8
+    move-result-object p1
+
     .line 9
-    iget-object v4, p0, Lkm1;->mpow:Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroid/widget/CompoundButton;->setButtonTintList(Landroid/content/res/ColorStateList;)V
 
     .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
-
     .line 12
+    return-void
+
     .line 13
+    :cond_0
+    const/4 p1, 0x0
+
     .line 14
-    check-cast v4, Lx83;
+    invoke-virtual {p0, p1}, Landroid/widget/CompoundButton;->setButtonTintList(Landroid/content/res/ColorStateList;)V
 
     .line 15
     .line 16
-    check-cast v3, Ljava/lang/String;
-
     .line 17
-    .line 18
-    check-cast v2, Ljava/lang/String;
-
-    .line 19
-    .line 20
-    check-cast v1, Lon1;
-
-    .line 21
-    .line 22
-    check-cast p1, Leu/toneiv/ubktouch/action/model/MenuAction;
-
-    .line 23
-    .line 24
-    invoke-interface {p1, v3}, Leu/toneiv/ubktouch/action/model/MenuAction;->setPackage(Ljava/lang/String;)V
-
-    .line 25
-    .line 26
-    .line 27
-    iget-object v0, v4, Ly83;->rqym:Landroid/content/Context;
-
-    .line 28
-    .line 29
-    iget-object v3, v4, Ly83;->a:Leu/toneiv/ubktouch/model/preferences/AllPref;
-
-    .line 30
-    .line 31
-    iget v5, p0, Lkm1;->nvkl:I
-
-    .line 32
-    .line 33
-    iget p0, p0, Lkm1;->tfhs:I
-
-    .line 34
-    .line 35
-    invoke-interface {p1, v0, v5, p0, v3}, Leu/toneiv/ubktouch/action/model/MenuAction;->getPieItemCompletable(Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;)Ljava/util/concurrent/CompletableFuture;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p0
-
-    .line 39
-    new-instance p1, Ls83;
-
-    .line 40
-    .line 41
-    invoke-direct {p1, v4, v2, v1, v5}, Ls83;-><init>(Lx83;Ljava/lang/String;Lon1;I)V
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/CompletableFuture;->thenAccept(Ljava/util/function/Consumer;)Ljava/util/concurrent/CompletableFuture;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p0
-
-    .line 48
-    return-object p0
-
-    .line 49
-    :pswitch_0
-    move-object v0, v4
-
-    .line 50
-    check-cast v0, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;
-
-    .line 51
-    .line 52
-    check-cast v3, Landroid/content/Context;
-
-    .line 53
-    .line 54
-    move-object v4, v2
-
-    .line 55
-    check-cast v4, Leu/toneiv/ubktouch/model/preferences/AllPref;
-
-    .line 56
-    .line 57
-    move-object v5, v1
-
-    .line 58
-    check-cast v5, Landroid/graphics/drawable/Drawable;
-
-    .line 59
-    .line 60
-    move-object v6, p1
-
-    .line 61
-    check-cast v6, Landroid/graphics/drawable/Drawable;
-
-    .line 62
-    .line 63
-    iget v2, p0, Lkm1;->nvkl:I
-
-    .line 64
-    .line 65
-    move-object v1, v3
-
-    .line 66
-    iget v3, p0, Lkm1;->tfhs:I
-
-    .line 67
-    .line 68
-    invoke-static/range {v0 .. v6}, Leu/toneiv/ubktouch/action/model/MenuActionShortcut;->tfhs(Leu/toneiv/ubktouch/action/model/MenuActionShortcut;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lon1;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p0
-
-    .line 72
-    return-object p0
-
-    .line 73
-    :pswitch_1
-    move-object v0, v4
-
-    .line 74
-    check-cast v0, Leu/toneiv/ubktouch/action/model/MenuActionCommand;
-
-    .line 75
-    .line 76
-    check-cast v3, Landroid/content/Context;
-
-    .line 77
-    .line 78
-    move-object v4, v2
-
-    .line 79
-    check-cast v4, Leu/toneiv/ubktouch/model/preferences/AllPref;
-
-    .line 80
-    .line 81
-    move-object v5, v1
-
-    .line 82
-    check-cast v5, Landroid/graphics/drawable/Drawable;
-
-    .line 83
-    .line 84
-    move-object v6, p1
-
-    .line 85
-    check-cast v6, Landroid/graphics/drawable/Drawable;
-
-    .line 86
-    .line 87
-    iget v2, p0, Lkm1;->nvkl:I
-
-    .line 88
-    .line 89
-    move-object v1, v3
-
-    .line 90
-    iget v3, p0, Lkm1;->tfhs:I
-
-    .line 91
-    .line 92
-    invoke-static/range {v0 .. v6}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->nvkl(Leu/toneiv/ubktouch/action/model/MenuActionCommand;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lon1;
-
-    .line 93
-    .line 94
-    .line 95
-    move-result-object p0
-
-    .line 96
-    return-object p0
-
-    .line 97
-    :pswitch_2
-    move-object v0, v4
-
-    .line 98
-    check-cast v0, Leu/toneiv/ubktouch/action/model/MenuActionApp;
-
-    .line 99
-    .line 100
-    check-cast v3, Landroid/content/Context;
-
-    .line 101
-    .line 102
-    move-object v4, v2
-
-    .line 103
-    check-cast v4, Leu/toneiv/ubktouch/model/preferences/AllPref;
-
-    .line 104
-    .line 105
-    move-object v5, v1
-
-    .line 106
-    check-cast v5, Landroid/graphics/drawable/Drawable;
-
-    .line 107
-    .line 108
-    move-object v6, p1
-
-    .line 109
-    check-cast v6, Landroid/graphics/drawable/Drawable;
-
-    .line 110
-    .line 111
-    iget v2, p0, Lkm1;->nvkl:I
-
-    .line 112
-    .line 113
-    iget p0, p0, Lkm1;->tfhs:I
-
-    .line 114
-    .line 115
-    move-object v1, v3
-
-    .line 116
-    move v3, p0
-
-    .line 117
-    invoke-static/range {v0 .. v6}, Leu/toneiv/ubktouch/action/model/MenuActionApp;->rqym(Leu/toneiv/ubktouch/action/model/MenuActionApp;Landroid/content/Context;IILeu/toneiv/ubktouch/model/preferences/AllPref;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)Lon1;
-
-    .line 118
-    .line 119
-    .line 120
-    move-result-object p0
-
-    .line 121
-    return-object p0
-
-    .line 122
-    nop
-
-    .line 123
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

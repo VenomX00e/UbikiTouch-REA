@@ -1,12 +1,8 @@
-.class public abstract Lj92;
+.class public interface abstract Lj92;
 .super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static cardview_dark_background:I = 0x7f06003e
-
-.field public static cardview_light_background:I = 0x7f06003f
-
-.field public static cardview_shadow_end_color:I = 0x7f060040
-
-.field public static cardview_shadow_start_color:I = 0x7f060041
+# virtual methods
+.method public abstract xwzp(Ldr;Ljava/util/List;)V
+.end method

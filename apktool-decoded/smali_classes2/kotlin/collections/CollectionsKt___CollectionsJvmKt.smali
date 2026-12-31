@@ -1,6 +1,6 @@
 .class Lkotlin/collections/CollectionsKt___CollectionsJvmKt;
 .super Lkotlin/collections/CollectionsKt__ReversedViewsKt;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -155,7 +155,7 @@
 
 .method public static final synthetic max(Ljava/lang/Iterable;)Ljava/lang/Comparable;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -170,7 +170,7 @@
 
 .method public static final synthetic max(Ljava/lang/Iterable;)Ljava/lang/Double;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -192,7 +192,7 @@
 
 .method public static final synthetic max(Ljava/lang/Iterable;)Ljava/lang/Float;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -205,7 +205,7 @@
     return-object p0
 .end method
 
-.method public static final synthetic maxBy(Ljava/lang/Iterable;Lgx0;)Ljava/lang/Object;
+.method public static final synthetic maxBy(Ljava/lang/Iterable;Lcy0;)Ljava/lang/Object;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -216,16 +216,16 @@
             "-TR;>;>(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")TT;"
         }
     .end annotation
 
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
-    invoke-static {p0, p1}, Lrw2;->m(Ljava/lang/Iterable;Lgx0;)Ljava/util/Iterator;
+    invoke-static {p0, p1}, Lwx2;->m(Ljava/lang/Iterable;Lcy0;)Ljava/util/Iterator;
 
     .line 2
     .line 3
@@ -276,7 +276,7 @@
 
     .line 24
     :cond_1
-    invoke-interface {p1, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -297,7 +297,7 @@
     move-result-object v2
 
     .line 34
-    invoke-interface {p1, v2}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 35
     .line 36
@@ -345,7 +345,7 @@
 
 .method public static final synthetic maxWith(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/lang/Object;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -372,7 +372,7 @@
 
 .method public static final synthetic min(Ljava/lang/Iterable;)Ljava/lang/Comparable;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -387,7 +387,7 @@
 
 .method public static final synthetic min(Ljava/lang/Iterable;)Ljava/lang/Double;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -409,7 +409,7 @@
 
 .method public static final synthetic min(Ljava/lang/Iterable;)Ljava/lang/Float;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -422,7 +422,7 @@
     return-object p0
 .end method
 
-.method public static final synthetic minBy(Ljava/lang/Iterable;Lgx0;)Ljava/lang/Object;
+.method public static final synthetic minBy(Ljava/lang/Iterable;Lcy0;)Ljava/lang/Object;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -433,16 +433,16 @@
             "-TR;>;>(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")TT;"
         }
     .end annotation
 
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
-    invoke-static {p0, p1}, Lrw2;->m(Ljava/lang/Iterable;Lgx0;)Ljava/util/Iterator;
+    invoke-static {p0, p1}, Lwx2;->m(Ljava/lang/Iterable;Lcy0;)Ljava/util/Iterator;
 
     .line 2
     .line 3
@@ -493,7 +493,7 @@
 
     .line 24
     :cond_1
-    invoke-interface {p1, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -514,7 +514,7 @@
     move-result-object v2
 
     .line 34
-    invoke-interface {p1, v2}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 35
     .line 36
@@ -562,7 +562,7 @@
 
 .method public static final synthetic minWith(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/lang/Object;
     .locals 0
-    .annotation runtime Lia0;
+    .annotation runtime Lpa0;
     .end annotation
 
     .line 1
@@ -613,7 +613,7 @@
     return-void
 .end method
 
-.method private static final sumOfBigDecimal(Ljava/lang/Iterable;Lgx0;)Ljava/math/BigDecimal;
+.method private static final sumOfBigDecimal(Ljava/lang/Iterable;Lcy0;)Ljava/math/BigDecimal;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -622,7 +622,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")",
             "Ljava/math/BigDecimal;"
         }
@@ -685,7 +685,7 @@
     move-result-object v1
 
     .line 30
-    invoke-interface {p1, v1}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v1}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -717,7 +717,7 @@
     return-object v0
 .end method
 
-.method private static final sumOfBigInteger(Ljava/lang/Iterable;Lgx0;)Ljava/math/BigInteger;
+.method private static final sumOfBigInteger(Ljava/lang/Iterable;Lcy0;)Ljava/math/BigInteger;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -726,7 +726,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lgx0;",
+            "Lcy0;",
             ")",
             "Ljava/math/BigInteger;"
         }
@@ -789,7 +789,7 @@
     move-result-object v1
 
     .line 30
-    invoke-interface {p1, v1}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v1}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 31
     .line 32

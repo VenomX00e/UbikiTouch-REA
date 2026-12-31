@@ -1,897 +1,1017 @@
-.class public final synthetic Ls30;
+.class public final Ls30;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lkw1;
-.implements Lcg0;
-.implements Lbx1;
-.implements Ltu2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final xwzp:J
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(J)V
     .locals 0
 
     .line 1
-    iput p1, p0, Ls30;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-wide p1, p0, Ls30;->xwzp:J
+
     .line 5
     .line 6
     return-void
 .end method
 
-.method public static synthetic a(Ljava/lang/String;F)V
-    .locals 2
+.method public static final a(J)I
+    .locals 3
 
     .line 1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    const-wide/16 v0, 0x3
 
     .line 2
     .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
+    and-long/2addr v0, p0
 
     .line 4
+    long-to-int v0, v0
+
     .line 5
-    invoke-direct {v1, p0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    and-int/lit8 v1, v0, 0x1
 
     .line 6
     .line 7
+    const/4 v2, 0x1
+
     .line 8
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    shl-int/2addr v1, v2
 
     .line 9
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw v0
-.end method
-
-.method public static synthetic b(Ljava/lang/String;II)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    const-string p0, ", required: "
+    and-int/lit8 v0, v0, 0x2
 
     .line 10
     .line 11
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    shr-int/2addr v0, v2
 
     .line 12
+    mul-int/lit8 v0, v0, 0x3
+
     .line 13
     .line 14
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    add-int/2addr v0, v1
 
     .line 15
+    add-int/lit8 v0, v0, 0xd
+
     .line 16
     .line 17
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    shl-int v0, v2, v0
 
     .line 18
     .line 19
+    sub-int/2addr v0, v2
+
     .line 20
-    move-result-object p0
-
-    .line 21
-    new-instance p1, Lcom/esotericsoftware/kryo/KryoException;
-
-    .line 22
-    .line 23
-    invoke-direct {p1, p0}, Lcom/esotericsoftware/kryo/KryoException;-><init>(Ljava/lang/String;)V
-
-    .line 24
-    .line 25
-    .line 26
-    throw p1
-.end method
-
-.method public static synthetic bgdu(Ljava/lang/Object;Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    .line 14
-    .line 15
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw p1
-.end method
-
-.method public static synthetic cjea(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 2
-    .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 4
-    .line 5
-    invoke-direct {v1, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p0
-
-    .line 18
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 19
-    .line 20
-    .line 21
-    throw v0
-.end method
-
-.method public static synthetic e(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    const-string p0, "."
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const/16 v1, 0x21
 
     .line 21
     .line 22
+    shr-long/2addr p0, v1
+
     .line 23
-    move-result-object p0
+    long-to-int p0, p0
 
     .line 24
-    new-instance p1, Ljava/lang/RuntimeException;
+    and-int/2addr p0, v0
 
     .line 25
-    .line 26
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    throw p1
-.end method
-
-.method public static synthetic f(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 2
-    .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 4
-    .line 5
-    invoke-direct {v1, p0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v1, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-virtual {v1, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p0
-
-    .line 24
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 25
-    .line 26
-    .line 27
-    throw v0
-.end method
-
-.method public static synthetic g(Ljava/lang/StringBuilder;Ljava/lang/Object;Ljava/lang/Throwable;)V
-    .locals 1
-
-    .line 1
-    const-string v0, " ("
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    const-string p1, ")"
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p0
-
-    .line 18
-    new-instance p1, Lcom/esotericsoftware/kryo/KryoException;
-
-    .line 19
-    .line 20
-    invoke-direct {p1, p0, p2}, Lcom/esotericsoftware/kryo/KryoException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 21
-    .line 22
-    .line 23
-    throw p1
-.end method
-
-.method public static synthetic h()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lp00;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw v0
-.end method
-
-.method public static synthetic i(ILjava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    .line 14
-    .line 15
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw p1
-.end method
-
-.method public static synthetic j(Ljava/lang/Object;Ljava/lang/String;)V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 2
-    .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 4
-    .line 5
-    invoke-direct {v1, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p0
-
-    .line 19
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 20
-    .line 21
-    .line 22
-    throw v0
-.end method
-
-.method public static synthetic k(Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    throw v0
-.end method
-
-.method public static synthetic l(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
-
-    .line 2
-    .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 4
-    .line 5
-    invoke-direct {v1, p0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v1, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p0
-
-    .line 21
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 22
-    .line 23
-    .line 24
-    throw v0
-.end method
-
-.method public static synthetic m()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/util/NoSuchElementException;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw v0
-.end method
-
-.method public static synthetic mpow(Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/IndexOutOfBoundsException;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    throw v0
-.end method
-
-.method public static synthetic n(Ljava/lang/Object;Ljava/lang/String;)V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 2
-    .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 4
-    .line 5
-    invoke-direct {v1, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw v0
-.end method
-
-.method public static synthetic o(Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    throw v0
-.end method
-
-.method public static synthetic p(Ljava/lang/Object;Ljava/lang/String;)V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
-
-    .line 2
-    .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 4
-    .line 5
-    invoke-direct {v1, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw v0
-.end method
-
-.method public static synthetic q(Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    throw v0
-.end method
-
-.method public static synthetic r(Ljava/lang/Object;Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    .line 14
-    .line 15
-    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw p1
-.end method
-
-.method public static synthetic rqym()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/ClassCastException;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/ClassCastException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw v0
-.end method
-
-.method public static synthetic tfhs(ILjava/lang/String;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    .line 14
-    .line 15
-    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw p1
-.end method
-
-
-# virtual methods
-.method public c(Landroid/view/View;Lvj3;)Lvj3;
-    .locals 2
-
-    .line 1
-    const/16 p0, 0x287
-
-    .line 2
-    .line 3
-    iget-object p2, p2, Lvj3;->xwzp:Lsj3;
-
-    .line 4
-    .line 5
-    invoke-virtual {p2, p0}, Lsj3;->b(I)Lm61;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    iget p2, p0, Lm61;->xwzp:I
-
-    .line 10
-    .line 11
-    iget v0, p0, Lm61;->rqym:I
-
-    .line 12
-    .line 13
-    iget v1, p0, Lm61;->nvkl:I
-
-    .line 14
-    .line 15
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 16
-    .line 17
-    invoke-virtual {p1, p2, v0, v1, p0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 18
-    .line 19
-    .line 20
-    sget-object p0, Lvj3;->rqym:Lvj3;
-
-    .line 21
-    .line 22
-    return-object p0
-.end method
-
-.method public d()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget p0, p0, Ls30;->cjea:I
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance p0, Ljava/util/TreeMap;
-
-    .line 7
-    .line 8
-    invoke-direct {p0}, Ljava/util/TreeMap;-><init>()V
-
-    .line 9
-    .line 10
-    .line 11
-    return-object p0
-
-    .line 12
-    :pswitch_0
-    new-instance p0, Ljava/util/LinkedHashMap;
-
-    .line 13
-    .line 14
-    invoke-direct {p0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    .line 15
-    .line 16
-    .line 17
-    return-object p0
-
-    .line 18
-    :pswitch_1
-    new-instance p0, Lqg1;
-
-    .line 19
-    .line 20
-    const/4 v0, 0x1
-
-    .line 21
-    invoke-direct {p0, v0}, Lqg1;-><init>(Z)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-object p0
-
-    .line 25
-    :pswitch_2
-    new-instance p0, Ljava/util/ArrayDeque;
+    if-nez p0, :cond_0
 
     .line 26
     .line 27
-    invoke-direct {p0}, Ljava/util/ArrayDeque;-><init>()V
+    const p0, 0x7fffffff
 
     .line 28
     .line 29
     .line 30
-    return-object p0
+    return p0
 
     .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
+    :cond_0
+    sub-int/2addr p0, v2
 
-.method public nvkl()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
+    .line 32
     return p0
 .end method
 
-.method public xwzp(F)F
+.method public static final b(J)I
+    .locals 3
+
+    .line 1
+    const-wide/16 v0, 0x3
+
+    .line 2
+    .line 3
+    and-long/2addr v0, p0
+
+    .line 4
+    long-to-int v0, v0
+
+    .line 5
+    and-int/lit8 v1, v0, 0x1
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    shl-int/2addr v1, v2
+
+    .line 9
+    and-int/lit8 v0, v0, 0x2
+
+    .line 10
+    .line 11
+    shr-int/2addr v0, v2
+
+    .line 12
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 13
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    rsub-int/lit8 v1, v0, 0x12
+
+    .line 16
+    .line 17
+    shl-int v1, v2, v1
+
+    .line 18
+    .line 19
+    sub-int/2addr v1, v2
+
+    .line 20
+    add-int/lit8 v0, v0, 0xf
+
+    .line 21
+    .line 22
+    shr-long/2addr p0, v0
+
+    .line 23
+    long-to-int p0, p0
+
+    .line 24
+    and-int/2addr p0, v1
+
+    .line 25
+    return p0
+.end method
+
+.method public static final bgdu(J)Z
+    .locals 5
+
+    .line 1
+    const-wide/16 v0, 0x3
+
+    .line 2
+    .line 3
+    and-long/2addr v0, p0
+
+    .line 4
+    long-to-int v0, v0
+
+    .line 5
+    and-int/lit8 v1, v0, 0x1
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    shl-int/2addr v1, v2
+
+    .line 9
+    and-int/lit8 v0, v0, 0x2
+
+    .line 10
+    .line 11
+    shr-int/2addr v0, v2
+
+    .line 12
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 13
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    rsub-int/lit8 v1, v0, 0x12
+
+    .line 16
+    .line 17
+    shl-int v1, v2, v1
+
+    .line 18
+    .line 19
+    sub-int/2addr v1, v2
+
+    .line 20
+    add-int/lit8 v3, v0, 0xf
+
+    .line 21
+    .line 22
+    shr-long v3, p0, v3
+
+    .line 23
+    .line 24
+    long-to-int v3, v3
+
+    .line 25
+    and-int/2addr v3, v1
+
+    .line 26
+    add-int/lit8 v0, v0, 0x2e
+
+    .line 27
+    .line 28
+    shr-long/2addr p0, v0
+
+    .line 29
+    long-to-int p0, p0
+
+    .line 30
+    and-int/2addr p0, v1
+
+    .line 31
+    if-nez p0, :cond_0
+
+    .line 32
+    .line 33
+    const p0, 0x7fffffff
+
+    .line 34
+    .line 35
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_0
+    sub-int/2addr p0, v2
+
+    .line 38
+    :goto_0
+    if-ne v3, p0, :cond_1
+
+    .line 39
+    .line 40
+    return v2
+
+    .line 41
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 42
+    return p0
+.end method
+
+.method public static final c(J)I
+    .locals 4
+
+    .line 1
+    const-wide/16 v0, 0x3
+
+    .line 2
+    .line 3
+    and-long/2addr v0, p0
+
+    .line 4
+    long-to-int v0, v0
+
+    .line 5
+    and-int/lit8 v1, v0, 0x1
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    shl-int/2addr v1, v2
+
+    .line 9
+    const/4 v3, 0x2
+
+    .line 10
+    and-int/2addr v0, v3
+
+    .line 11
+    shr-int/2addr v0, v2
+
+    .line 12
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 13
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    add-int/lit8 v0, v0, 0xd
+
+    .line 16
+    .line 17
+    shl-int v0, v2, v0
+
+    .line 18
+    .line 19
+    sub-int/2addr v0, v2
+
+    .line 20
+    shr-long/2addr p0, v3
+
+    .line 21
+    long-to-int p0, p0
+
+    .line 22
+    and-int/2addr p0, v0
+
+    .line 23
+    return p0
+.end method
+
+.method public static final cjea(J)Z
+    .locals 5
+
+    .line 1
+    const-wide/16 v0, 0x3
+
+    .line 2
+    .line 3
+    and-long/2addr v0, p0
+
+    .line 4
+    long-to-int v0, v0
+
+    .line 5
+    and-int/lit8 v1, v0, 0x1
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    shl-int/2addr v1, v2
+
+    .line 9
+    const/4 v3, 0x2
+
+    .line 10
+    and-int/2addr v0, v3
+
+    .line 11
+    shr-int/2addr v0, v2
+
+    .line 12
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 13
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    add-int/lit8 v0, v0, 0xd
+
+    .line 16
+    .line 17
+    shl-int v0, v2, v0
+
+    .line 18
+    .line 19
+    sub-int/2addr v0, v2
+
+    .line 20
+    shr-long v3, p0, v3
+
+    .line 21
+    .line 22
+    long-to-int v1, v3
+
+    .line 23
+    and-int/2addr v1, v0
+
+    .line 24
+    const/16 v3, 0x21
+
+    .line 25
+    .line 26
+    shr-long/2addr p0, v3
+
+    .line 27
+    long-to-int p0, p0
+
+    .line 28
+    and-int/2addr p0, v0
+
+    .line 29
+    if-nez p0, :cond_0
+
+    .line 30
+    .line 31
+    const p0, 0x7fffffff
+
+    .line 32
+    .line 33
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_0
+    sub-int/2addr p0, v2
+
+    .line 36
+    :goto_0
+    if-ne v1, p0, :cond_1
+
+    .line 37
+    .line 38
+    return v2
+
+    .line 39
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 40
+    return p0
+.end method
+
+.method public static d(J)Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    invoke-static {p0, p1}, Ls30;->a(J)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const-string v1, "Infinity"
+
+    .line 6
+    .line 7
+    const v2, 0x7fffffff
+
+    .line 8
+    .line 9
+    .line 10
+    if-ne v0, v2, :cond_0
+
+    .line 11
+    .line 12
+    move-object v0, v1
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    :goto_0
+    invoke-static {p0, p1}, Ls30;->mpow(J)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v3
+
+    .line 22
+    if-ne v3, v2, :cond_1
+
+    .line 23
+    .line 24
+    goto :goto_1
+
+    .line 25
+    :cond_1
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
+
+    .line 29
+    :goto_1
+    invoke-static {p0, p1}, Ls30;->c(J)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v2
+
+    .line 33
+    invoke-static {p0, p1}, Ls30;->b(J)I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p0
+
+    .line 37
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    const-string v3, "Constraints(minWidth = "
+
+    .line 40
+    .line 41
+    invoke-direct {p1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {p1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 45
+    .line 46
+    .line 47
+    const-string v2, ", maxWidth = "
+
+    .line 48
+    .line 49
+    invoke-virtual {p1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 53
+    .line 54
+    .line 55
+    const-string v0, ", minHeight = "
+
+    .line 56
+    .line 57
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 58
+    .line 59
+    .line 60
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 61
+    .line 62
+    .line 63
+    const-string p0, ", maxHeight = "
+
+    .line 64
+    .line 65
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 69
+    .line 70
+    .line 71
+    const-string p0, ")"
+
+    .line 72
+    .line 73
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object p0
+
+    .line 80
+    return-object p0
+.end method
+
+.method public static final mpow(J)I
+    .locals 3
+
+    .line 1
+    const-wide/16 v0, 0x3
+
+    .line 2
+    .line 3
+    and-long/2addr v0, p0
+
+    .line 4
+    long-to-int v0, v0
+
+    .line 5
+    and-int/lit8 v1, v0, 0x1
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    shl-int/2addr v1, v2
+
+    .line 9
+    and-int/lit8 v0, v0, 0x2
+
+    .line 10
+    .line 11
+    shr-int/2addr v0, v2
+
+    .line 12
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 13
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    rsub-int/lit8 v1, v0, 0x12
+
+    .line 16
+    .line 17
+    shl-int v1, v2, v1
+
+    .line 18
+    .line 19
+    sub-int/2addr v1, v2
+
+    .line 20
+    add-int/lit8 v0, v0, 0x2e
+
+    .line 21
+    .line 22
+    shr-long/2addr p0, v0
+
+    .line 23
+    long-to-int p0, p0
+
+    .line 24
+    and-int/2addr p0, v1
+
+    .line 25
+    if-nez p0, :cond_0
+
+    .line 26
+    .line 27
+    const p0, 0x7fffffff
+
+    .line 28
+    .line 29
+    .line 30
+    return p0
+
+    .line 31
+    :cond_0
+    sub-int/2addr p0, v2
+
+    .line 32
+    return p0
+.end method
+
+.method public static final nvkl(J)Z
+    .locals 3
+
+    .line 1
+    const-wide/16 v0, 0x3
+
+    .line 2
+    .line 3
+    and-long/2addr v0, p0
+
+    .line 4
+    long-to-int v0, v0
+
+    .line 5
+    and-int/lit8 v1, v0, 0x1
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    shl-int/2addr v1, v2
+
+    .line 9
+    and-int/lit8 v0, v0, 0x2
+
+    .line 10
+    .line 11
+    shr-int/2addr v0, v2
+
+    .line 12
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 13
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    rsub-int/lit8 v1, v0, 0x12
+
+    .line 16
+    .line 17
+    shl-int v1, v2, v1
+
+    .line 18
+    .line 19
+    sub-int/2addr v1, v2
+
+    .line 20
+    add-int/lit8 v0, v0, 0x2e
+
+    .line 21
+    .line 22
+    shr-long/2addr p0, v0
+
+    .line 23
+    long-to-int p0, p0
+
+    .line 24
+    and-int/2addr p0, v1
+
+    .line 25
+    if-eqz p0, :cond_0
+
+    .line 26
+    .line 27
+    return v2
+
+    .line 28
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 29
+    return p0
+.end method
+
+.method public static final rqym(JJ)Z
     .locals 0
 
     .line 1
-    return p1
+    cmp-long p0, p0, p2
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+.end method
+
+.method public static final tfhs(J)Z
+    .locals 3
+
+    .line 1
+    const-wide/16 v0, 0x3
+
+    .line 2
+    .line 3
+    and-long/2addr v0, p0
+
+    .line 4
+    long-to-int v0, v0
+
+    .line 5
+    and-int/lit8 v1, v0, 0x1
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    shl-int/2addr v1, v2
+
+    .line 9
+    and-int/lit8 v0, v0, 0x2
+
+    .line 10
+    .line 11
+    shr-int/2addr v0, v2
+
+    .line 12
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 13
+    .line 14
+    add-int/2addr v0, v1
+
+    .line 15
+    add-int/lit8 v0, v0, 0xd
+
+    .line 16
+    .line 17
+    shl-int v0, v2, v0
+
+    .line 18
+    .line 19
+    sub-int/2addr v0, v2
+
+    .line 20
+    const/16 v1, 0x21
+
+    .line 21
+    .line 22
+    shr-long/2addr p0, v1
+
+    .line 23
+    long-to-int p0, p0
+
+    .line 24
+    and-int/2addr p0, v0
+
+    .line 25
+    if-eqz p0, :cond_0
+
+    .line 26
+    .line 27
+    return v2
+
+    .line 28
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 29
+    return p0
+.end method
+
+.method public static xwzp(IIJ)J
+    .locals 1
+
+    .line 1
+    invoke-static {p2, p3}, Ls30;->a(J)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-static {p2, p3}, Ls30;->mpow(J)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p2
+
+    .line 9
+    if-lt v0, p0, :cond_0
+
+    .line 10
+    .line 11
+    if-lt p2, p1, :cond_0
+
+    .line 12
+    .line 13
+    if-ltz p0, :cond_0
+
+    .line 14
+    .line 15
+    if-ltz p1, :cond_0
+
+    .line 16
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    const-string p3, "maxWidth must be >= than minWidth,\nmaxHeight must be >= than minHeight,\nminWidth and minHeight must be >= 0"
+
+    .line 19
+    .line 20
+    invoke-static {p3}, Lw61;->xwzp(Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    :goto_0
+    invoke-static {p0, v0, p1, p2}, Lu30;->mpow(IIII)J
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-wide p0
+
+    .line 27
+    return-wide p0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, Ls30;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    check-cast p1, Ls30;
+
+    .line 7
+    .line 8
+    iget-wide v0, p1, Ls30;->xwzp:J
+
+    .line 9
+    .line 10
+    iget-wide p0, p0, Ls30;->xwzp:J
+
+    .line 11
+    .line 12
+    cmp-long p0, p0, v0
+
+    .line 13
+    .line 14
+    if-eqz p0, :cond_1
+
+    .line 15
+    .line 16
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 17
+    return p0
+
+    .line 18
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 19
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Ls30;->xwzp:J
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Ls30;->xwzp:J
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ls30;->d(J)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

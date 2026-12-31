@@ -165,8 +165,9 @@
     <string name="age_signals_open_play_store">Открыть Play Маркет</string>
     <string name="age_signals_verification_message">Закон вашего региона требует, чтобы Google Play подтвердил вашу возрастную группу, прежде чем передавать её приложениям. Откройте Play Маркет, чтобы выполнить этот шаг.</string>
     <string name="age_signals_verification_title">Требуется подтверждение возраста</string>
+    <string name="all_other_apps">Все остальные приложения</string>
+    <string name="all_other_apps_summary">Приложения без своих настроек</string>
     <string name="all_tips_have_been_restored">Все трюки были восстановлены</string>
-    <string name="an_action_has_been_found">Действие найдено</string>
     <string name="androidx_compose_foundation_autofill">Автозаполнение</string>
     <string name="androidx_compose_ui_autofill">Автозаполнение</string>
     <string name="angle_menu_item_summary">Установите угол жеста для каждого элемента</string>
@@ -237,9 +238,19 @@
     <string name="badge_next_max">Достигнут высший значок. Огромное спасибо!</string>
     <string name="badge_none">Пока нет вкладов. Здесь появится история вашей поддержки.</string>
     <string name="badge_tips_detail">Чаевые: Бронза %1$d · Серебро %2$d · Золото %3$d</string>
+    <string name="blacklist_hidden_triggers_all">Все</string>
+    <string name="blacklist_hidden_triggers_count">%1$d из %2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Скрытые триггеры: %1$d из %2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">Включая добавленные позже</string>
+    <string name="blacklist_hide_all_triggers_title">Скрыть все триггеры</string>
     <string name="blacklist_recent_apps_subtitle">Недавние приложения / Черный список</string>
     <string name="blacklist_recent_apps_summary">Управление черным списком приложений, которые не должны появляться в недавних приложениях</string>
     <string name="blacklist_recent_apps_title">Черный список</string>
+    <string name="blacklist_remove_from_list">Удалить из списка</string>
+    <string name="blacklist_tap_trigger_hint">Нажмите на триггер, чтобы скрыть или показать его</string>
+    <string name="blacklist_trigger_active">Активен</string>
+    <string name="blacklist_trigger_hidden">Скрыт</string>
+    <string name="blacklist_triggers_hint">Нажмите на приложение, чтобы выбрать скрываемые триггеры</string>
     <string name="blacklisted_apps_summary">UbikiTouch будет отключен, если текущее приложение является одним из выбранных</string>
     <string name="blacklisted_apps_title">Чёрный список</string>
     <string name="bluetooth_connect_permission">Разрешение на подключение Bluetooth</string>
@@ -497,6 +508,8 @@ UbikiTouch блокирует лишь несколько явно опасны�
     <string name="curve_size_width_ratio_title">Размер по ширине</string>
     <string name="custom_action_and_preferences">Настраиваемые действия и предпочтения</string>
     <string name="custom_action_appearance">Внешний вид</string>
+    <string name="custom_action_feedback_all_summary">Отображение курсора при выполнении пользовательского действия. Если отключено, он скрыт для всех действий.</string>
+    <string name="custom_action_feedback_disabled">Отключено для всех действий в дополнительных настройках пользовательских действий</string>
     <string name="custom_action_feedback_summary">Отображение курсора при выполнении действия</string>
     <string name="custom_action_feedback_title">Feedback cursor</string>
     <string name="custom_actions">Пользовательские действия</string>
@@ -531,8 +544,6 @@ UbikiTouch блокирует лишь несколько явно опасны�
     <string name="disabled_male">Отключено</string>
     <string name="disabled_press_and_hold_to_enable">Отключено. Нажмите и удерживайте, чтобы включить.</string>
     <string name="do_not_show_again">Не показывать снова</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Вы хотите записать действие нажатия для приложения:
- - %1$s"</string>
     <string name="double_click">Двойной щелчок</string>
     <string name="download_adb">Скачать ADB</string>
     <string name="download_and_install_adb_explanation">&lt;b>Загрузка и установка ADB на вашем компьютере&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - Как установить ADB на Windows, MacOS и Linux&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux.</string>
@@ -541,11 +552,8 @@ UbikiTouch блокирует лишь несколько явно опасны�
     <string name="drag">Перетаскивание</string>
     <string name="drag_friction_summary">По умолчанию 10</string>
     <string name="drag_friction_title">Сопротивление отскоку</string>
-    <string name="drag_on_screen_to_edit_coord">Перетащите мышью по экрану для редактирования координат</string>
     <string name="drag_tension_Summary">По умолчанию 200</string>
     <string name="drag_tension_title">Сопротивление растягивающему усилию</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">Перетащите значок проверки на соответствующий значок для выхода</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">Перетащите значок проверки на соответствующий значок, чтобы сохранить или отменить проверку</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">Исправлено : нижняя часть экрана</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">Динамический : определяется при активации трекера</string>
     <string name="dynamic_vertical_reference_point_title">Вертикальная контрольная точка</string>
@@ -560,6 +568,11 @@ UbikiTouch блокирует лишь несколько явно опасны�
     <string name="edges_advanced_settings_title">Дополнительные настройки</string>
     <string name="edit_coord">Редактировать координаты</string>
     <string name="edit_icon">Редактирование значка</string>
+    <string name="edit_touch_curved_message">Координаты изогнутого свайпа нельзя изменить</string>
+    <string name="edit_touch_point_coordinates">Позиция: %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Перетащите точку, чтобы переместить её</string>
+    <string name="edit_touch_swipe_coordinates">Начало: %1$d, %2$d · Конец: %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Перетащите оба конца, чтобы переместить их</string>
     <string name="enable">Включить</string>
     <string name="enable_accessibility_dialog_text">Для использования этой функции, вы должны включить UbikiTouch в службе специальных возможностей</string>
     <string name="enable_accessibility_dialog_title">Включить UbikiTouch в службе специальных возможностей</string>
@@ -794,10 +807,16 @@ UbikiTouch блокирует лишь несколько явно опасны�
     <string name="menu_actions">Действия меню</string>
     <string name="menu_actions_summary">Определение действий в меню</string>
     <string name="menu_actions_title">Действия меню</string>
+    <string name="menu_angles_handle_description">Граница</string>
+    <string name="menu_angles_hint">Перетаскивайте маркеры, чтобы изменить углы. Пунктирные области: нет действия</string>
     <string name="menu_edge_menus_preference_summary">Свип-акция, Свип-акция и Держись.</string>
     <string name="menu_edge_menus_reference_title">Выберите действия из меню</string>
     <string name="menu_edges_preference_summary">Налево, направо, налево, вниз</string>
     <string name="menu_edges_preference_title">Сторона</string>
+    <string name="menu_fan_change_icon_hint">Удерживайте действие, чтобы изменить его значок, если он настраивается</string>
+    <string name="menu_fan_inner_ring">Внутреннее кольцо: %1$s</string>
+    <string name="menu_fan_item_description">Позиция %1$d, %2$s: %3$s</string>
+    <string name="menu_fan_outer_ring">Внешнее кольцо: %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">Выбор цвета для эффекта светящегося ореола для главного меню</string>
     <string name="menu_glowing_halo_effect_color_title">Цвет эффекта светящегося ореола</string>
     <string name="menu_glowing_halo_effect_strength_summary">Установка силы эффекта светящегося ореола для главного меню</string>
@@ -908,7 +927,6 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="no_data_available">Нет доступных данных</string>
     <string name="no_destination_selected">Место назначения не выбрано</string>
     <string name="no_events_could_be_recorded">События не могут быть записаны</string>
-    <string name="no_events_could_be_recorded_please_try_again">События не могут быть записаны, пожалуйста, попробуйте еще раз.</string>
     <string name="no_events_could_be_recorded_select_current_application">События не могут быть записаны. Выберите текущее приложение, чтобы выделить его, затем повторите попытку.</string>
     <string name="no_favorite_apps_data">Избранные приложения не заданы</string>
     <string name="no_files_currently_available">В настоящее время нет доступных файлов</string>
@@ -1014,6 +1032,10 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="previous_app_native">Нативное предыдущее приложение</string>
     <string name="previous_app_root">Предыдущее приложение (Root)</string>
     <string name="previous_app_shizuku">Предыдущее приложение (Shizuku)</string>
+    <string name="priority_order_app_actions">Пользовательские действия приложения</string>
+    <string name="priority_order_app_default">Действие приложения по умолчанию</string>
+    <string name="priority_order_summary">Какое действие выполняется в каждом приложении</string>
+    <string name="priority_order_title">Порядок приоритета</string>
     <string name="privacy_description">"Ваша конфиденциальность очень важна для нас, и мы не занимаемся перепродажей личной информации.
 
 "<b>UbikiTouch</b>" не отображает рекламу и не собирает статистику использования или личные данные.
@@ -1062,6 +1084,7 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="pro_trial_remaining">Осталось %1$d из %2$d жестов курсора</string>
     <string name="pro_trial_title">Попробуйте версию Pro</string>
     <string name="pro_version">Pro версия</string>
+    <string name="pro_version_not_available_for_purchase">Версию Pro сейчас нельзя купить. Повторите попытку позже.</string>
     <string name="progress_bar_color_and_transparency_summary">Настройка цвета и прозрачности индикатора выполнения</string>
     <string name="progress_bar_color_and_transparency_title">Цвет и прозрачность индикатора выполнения</string>
     <string name="purchase_pro_advantage">Вы откроете все функции и поддержите дальнейшую разработку</string>
@@ -1073,7 +1096,6 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="question_accessibility_disabled">Служба специальных возможностей отключается время от времени</string>
     <string name="question_accessibility_lag">Служба специальных возможностей замедляет моё устройство</string>
     <string name="question_action_app_launch_is_not_working">Когда я пытаюсь запустить другое приложение, оно не всегда работает</string>
-    <string name="question_app_limited_android_version_prior_nougat">Приложение ограничено для моей версии Android</string>
     <string name="question_could_not_find_answers_to_my_questions">Я не смог найти ответы на свои вопросы</string>
     <string name="question_cursor_not_working">Щелчок по курсору не работает или прекращает работать по истечении определенного периода времени</string>
     <string name="question_custom_actions_stopped_working_app_update">Мои пользовательские действия перестали внезапно работать</string>
@@ -1100,9 +1122,29 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="record_action_1">Записать действие 1</string>
     <string name="record_action_2">Записать действие 2</string>
     <string name="record_action_3">Записать действие 3</string>
-    <string name="record_an_action_click_on_item">"Готовы к записи.
-Нажмите на соответствующий элемент."</string>
-    <string name="record_touch_action">Записать действие нажатия</string>
+    <string name="record_detected_gesture">Жест</string>
+    <string name="record_detected_list">Список</string>
+    <string name="record_detected_message">Нажмите на то, которое нужно записать</string>
+    <string name="record_detected_selected">Выбрано</string>
+    <string name="record_detected_type_button">Кнопка</string>
+    <string name="record_detected_type_checkbox">Флажок</string>
+    <string name="record_detected_type_dropdown">Раскрывающийся список</string>
+    <string name="record_detected_type_field">Текстовое поле</string>
+    <string name="record_detected_type_image">Изображение</string>
+    <string name="record_detected_type_item">Элемент</string>
+    <string name="record_detected_type_radio">Вариант</string>
+    <string name="record_detected_type_slider">Ползунок</string>
+    <string name="record_detected_type_switch">Переключатель</string>
+    <string name="record_last_click">Последний клик</string>
+    <string name="record_last_click_message">Позиция последнего клика в приложении. Выполните жест, чтобы заменить её.</string>
+    <string name="record_nothing_found_message">Выполните вместо этого жест: нажмите или проведите в любом месте. Переместите эту панель, если она мешает.</string>
+    <string name="record_nothing_found_title">Действия не найдены</string>
+    <string name="record_touch_redo_message">Повторите жест, чтобы заменить его</string>
+    <string name="record_touch_start_message">Нажмите или проведите в любом месте. Переместите эту панель, если она мешает.</string>
+    <string name="record_touch_start_title">Выполните жест для записи</string>
+    <string name="record_use_app">К приложению</string>
+    <string name="record_use_app_message">Перейдите к элементу для записи. Действия появятся через несколько секунд после последнего касания.</string>
+    <string name="record_use_app_show">Показать действия</string>
     <string name="rectangle">Прямоугольник</string>
     <string name="rectangle_with_round_corners">Прямоугольник с круглыми углами</string>
     <string name="recurring_bronze_price">x,xx € в месяц</string>
@@ -1134,7 +1176,6 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="reset_button">Сброс</string>
     <string name="reset_calibration">Сброс калибровки</string>
     <string name="resource_name">Название ресурса</string>
-    <string name="resource_name_x">Название ресурса: %1$s</string>
     <string name="response_accessibility_disabled">"Это поведение может наблюдаться на некоторых устройствах и не зависит от нас. Вы можете попробовать отключить оптимизацию батареи для UbikiTouch.
 
 Настройки > Батарея > Меню > Оптимизация батареи (или ссылка ниже).
@@ -1145,7 +1186,6 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="response_accessibility_lag">Это известная проблема с системой Android, которая затрагивает ограниченное количество устройств. В данный момент нет решения, как это исправить. Извините за это.</string>
     <string name="response_action_app_launch_is_not_working">"На устройствах Xiaomi для открытия приложения из меню необходимо получить дополнительное разрешение.
 Для этого: Настройки перехода > Управление приложениями > Выберите UbikiTouch > Другие разрешения > Всплывающее окно дисплея во время работы в фоновом режиме."</string>
-    <string name="response_app_limited_android_version_prior_nougat">Многие функции UbikiTouch требуют версии Android 7.0+. В предыдущих версиях невозможно получить имена окон, что затрудняет идентификацию экрана, и невозможно моделировать жест, делая невозможными некоторые настраиваемые действия. Приложение остается работоспособным для \"обычных\" действий, таких как кнопка назад, недавние приложения, переключение Bluetooth, …</string>
     <string name="response_could_not_find_answers_to_my_questions">Вы можете найти FAQ по адресу, указанному ниже</string>
     <string name="response_cursor_not_working">"Вы можете попробовать следующие решения:
 - перезапустить службу доступности
@@ -1203,7 +1243,6 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="screen_text_edit">Используйте с осторожностью! Вы можете изменить значение, используемое для идентификации ресурса. Можно использовать регулярные выражения.</string>
     <string name="screen_title">Название экрана</string>
     <string name="screen_title_edit">Используйте с осторожностью! Вы можете изменить значение, используемое для определения местоположения экрана. Можно использовать регулярные выражения.</string>
-    <string name="screen_title_x">Название экрана: %1$s</string>
     <string name="scroll_backward">Прокрутка назад</string>
     <string name="scroll_forward">Прокрутка вперед</string>
     <string name="search">Поиск</string>
@@ -1239,10 +1278,8 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="section_toggles">Переключатели</string>
     <string name="section_volume">Громкость</string>
     <string name="secure_settings_title">Запись настроек безопасности</string>
-    <string name="select_action_below">Выберите действие, указанное ниже</string>
     <string name="select_an_icon">Выберите значок</string>
     <string name="select_input_method">Выберите способ ввода</string>
-    <string name="select_one_of_x_actions_below">Выберите одно из {0} действий, перечисленных ниже</string>
     <string name="selected">Выбрано</string>
     <string name="selected_menu">Выбранное меню</string>
     <string name="send_log_body">Спасибо за ваше участие. Мы обязуемся не использовать ваш адрес электронной почты.</string>
@@ -1391,14 +1428,6 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="text_action_x">Текстовое действие: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">Адрес был скопирован в буфер обмена</string>
     <string name="the_command_has_been_copied_to_the_clipboard">Команда была скопирована в буфер обмена</string>
-    <string name="the_following_action_has_been_found">"Следующее действие было найдено:
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"Следующее действие было найдено:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">Вторичное действие отключено, потому что расстояние автоматического срабатывания меньше, чем расстояние срабатывания вторичного действия</string>
     <string name="the_service_is_not_yet_available_please_try_again">Сервис недоступен. Попробуйте еще раз.</string>
     <string name="the_tile_has_been_successfully_added">Плитка успешно добавлена</string>
@@ -1411,8 +1440,6 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="this_option_is_unavailable_because_keep_accessibility_running">Эта опция недоступна, поскольку на странице необходимых разрешений включена опция \"Поддерживать доступность\".</string>
     <string name="this_procedure_will_adjust_the_brightness">Эта процедура несколько раз подряд изменит яркость экрана, чтобы сравнить ваш ползунок с системным. Она начинается с целевого значения 10%, как только вы нажмёте «Начать».</string>
     <string name="this_rotation_is_not_available_on_your_system">Этот поворот недоступен в вашей системе</string>
-    <string name="thumb_color_and_transparency_summary">Настройка цвета и прозрачности большого пальца ползунка</string>
-    <string name="thumb_color_and_transparency_title">Цвет и прозрачность большого пальца слайдера</string>
     <string name="tip_billing_unavailable">Оплата через Google Play недоступна на этом устройстве.</string>
     <string name="tip_bronze_title">Бронза</string>
     <string name="tip_desc">Поддерживайте UbikiTouch так часто, как хотите!</string>
@@ -1435,10 +1462,11 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="toggle_brightness_mode">Яркость</string>
     <string name="toggle_flashlight">Включение фонарика</string>
     <string name="toggle_gps">GPS</string>
+    <string name="toggle_media_sound">Звук медиа вкл/выкл</string>
     <string name="toggle_navigation_bar">Переключить панель навигации</string>
     <string name="toggle_screen_autorotate">Автоповорот экрана</string>
-    <string name="toggle_sound">Звук вкл/выкл</string>
-    <string name="toggle_sound_vibrate">Звук / Вибрация</string>
+    <string name="toggle_sound">Звонок вкл/без звука</string>
+    <string name="toggle_sound_vibrate">Звонок вкл/вибрация</string>
     <string name="toggle_split_screen">Разделение экрана</string>
     <string name="toggle_wifi">Wifi</string>
     <string name="top">Сверху</string>
@@ -1479,6 +1507,8 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="tracker_fling_effect_none">Нет</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Эффект прокрутки</string>
+    <string name="tracker_fling_sensitivity_summary">Высокие значения позволяют бросить трекер более медленным или коротким движением</string>
+    <string name="tracker_fling_sensitivity_title">Чувствительность броска</string>
     <string name="tracker_glowing_halo_effect_category_title">Эффект светящегося ореола на трекере</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">Выбор цвета для эффекта светящегося ореола на трекере с включенным автонажатием</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">Цвет эффекта светящегося ореола на трекере при включенном автоматическом клике</string>
@@ -1496,6 +1526,17 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="tracker_glowing_halo_effect_strength_long_click_title">Сила эффекта светящегося ореола на трекере при длительном нажатии</string>
     <string name="tracker_glowing_halo_effect_strength_summary">Установка силы эффекта светящегося ореола на трекере</string>
     <string name="tracker_glowing_halo_effect_strength_title">Сила эффекта светящегося ореола на трекере</string>
+    <string name="tracker_limit_screen_left_lower">Слева, нижняя половина</string>
+    <string name="tracker_limit_screen_left_upper">Слева, верхняя половина</string>
+    <string name="tracker_limit_screen_mode_title">Запускать действие, когда курсор</string>
+    <string name="tracker_limit_screen_mode_touch">Касается края экрана</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">Касается края экрана, затем по клику</string>
+    <string name="tracker_limit_screen_right_lower">Справа, нижняя половина</string>
+    <string name="tracker_limit_screen_right_upper">Справа, верхняя половина</string>
+    <string name="tracker_limit_screen_summary">Действия при касании курсором края или угла</string>
+    <string name="tracker_limit_screen_title">Действия у краёв экрана</string>
+    <string name="tracker_limit_screen_zones_summary">Нажмите на край или угол экрана, чтобы выбрать действие</string>
+    <string name="tracker_limit_screen_zones_title">Действие каждой зоны</string>
     <string name="tracker_long_click_and_drag_drag">Перетаскивание</string>
     <string name="tracker_long_click_and_drag_none">Нет</string>
     <string name="tracker_long_click_and_drag_title">Действие при длительном нажатии и перетаскивании</string>
@@ -1554,6 +1595,7 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="trigger_click_title">Звук и вибрация при нажатии</string>
     <string name="trigger_delete_title">Удалить триггер</string>
     <string name="trigger_double_click_title">Звук и вибрация при двойном клике</string>
+    <string name="trigger_gestures_hint">Нажмите на жест, чтобы изменить его действие</string>
     <string name="trigger_left_status_summary_disable">Левой триггер отключен</string>
     <string name="trigger_left_status_summary_enable">Включен левый триггер</string>
     <string name="trigger_left_status_title">Статус левого триггера</string>
@@ -1620,26 +1662,30 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="tuto5_description">Отлично ! Теперь триггер <b>Действие 1</b> $ на простом нажатии</string>
     <string name="tuto5_description_2">Записанное действие будет выглядеть как это в настройках. Вы можете стереть, организовать или переименовать конкретное действие.</string>
     <string name="tuto5_title">Запись действия</string>
-    <string name="tuto6_description">Это действие называется <b>Текстовым действием</b>".
+    <string name="tuto6_switch_description">Это действие называется <b>Текстовым действием</b>".
 
-Вы можете записать несколько действий для определенного экрана, первое найденное действие будет выполнено, а остальные будут проигнорированы.
-Это может быть полезно для таких действий, как "<b>Пометить как прочитанное</b> / <b>Пометить как непрочитанное</b>"…
+Вы можете записать несколько действий для определенного экрана: первое найденное действие выполняется, а остальные игнорируются. Это может быть полезно для таких действий, как "<b>Пометить как прочитанное</b> / <b>Пометить как непрочитанное</b>"…
 
-Вы можете проверить эту функцию, записав и выполнив два альтернативных действия для переключателя ниже"</string>
+Проверьте эту функцию на переключателе ниже:
+1. Запишите его текущее состояние
+2. Коснитесь переключателя, чтобы изменить его состояние
+3. Запишите его новое состояние
+
+Затем выполните действие несколько раз: переключатель каждый раз меняет состояние."</string>
     <string name="tuto6_title">Запись действия</string>
     <string name="tuto7_description">"Готово !
 
 Теперь вы можете вызвать это действие, определенное его координатой, простым щелчком мыши."</string>
-    <string name="tuto7_description_alt">Некоторые элементы не могут быть идентифицированы по тексту. В этом случае через несколько секунд <b>UbikiTouch</b>" предложит записать позиционное действие, определяемое его координатой.
+    <string name="tuto7_gesture_description">"Некоторые элементы нельзя идентифицировать по тексту. В этом случае действия не найдены, и вместо этого можно выполнить жест: действие определяется своими координатами.
 
-Проверьте эту функцию, записав действие на изображении ниже."</string>
+Проверьте эту функцию: запустите запись, нажмите на изображение ниже и сохраните."</string>
     <string name="tuto7_title">Запись действия</string>
-    <string name="tuto8_description">"В некоторых ситуациях лучше иметь список доступных элементов в окне, а не нажимать на них.
+    <string name="tuto8_title">Запись действия</string>
+    <string name="tuto8_use_app_description">Если найдено несколько действий, нажмите на нужное или выберите его через <b>Список</b>. <b>Жест</b>" записывает клик или свайп в любом месте экрана.
 
-Для этого запустите запись и подождите несколько секунд, не взаимодействуя с экраном: в окне отобразятся все доступные для нажатия элементы, а также будет возможность записать "<b>Действие с координатой</b>".
+Если элемент для записи ещё не отображается (в меню, на другом экране…), выберите "<b>К приложению</b> и перейдите к этому элементу: действия появятся через несколько секунд после последнего касания или сразу по кнопке <b>Показать действия</b>. Если у последнего нажатого элемента нет текста, <b>Последний клик</b>" записывает его позицию.
 
 Не стесняйтесь тестировать эту функцию после окончания обучения."</string>
-    <string name="tuto8_title">Запись действия</string>
     <string name="tuto9_description">"Мы почти у цели. Еще кое-что: для каждого экрана и наборов действий вы можете определить зависимость между действиями. Другими словами, вы можете выполнить действие одно за другим.
 
 Например, эти действия позволяют переключать учетные записи в Gmail одним жестом:"</string>
@@ -1688,6 +1734,7 @@ Samsung и Xiaomi начиная с Android 11: разрешение WRITE_SECUR
     <string name="use_web_adb">&lt;b>Почти готово&lt;/b>: Вы можете использовать ADB, ничего не устанавливая, благодаря браузеру.&lt;br/>&lt;br/>Для этого с помощью компьютера перейдите по следующему адресу:&lt;br/>https://ubikitouch.toneiv.eu/adb</string>
     <string name="used_by_action">"Используется в действии: "</string>
     <string name="used_by_actions">"Используется действиями: "</string>
+    <string name="user_denied_shizuku_authorisation">Пользователь отказал в авторизации Shizuku</string>
     <string name="v7_preference_off">ВЫКЛ.</string>
     <string name="v7_preference_on">ВКЛ.</string>
     <string name="variant_group_collapsed">Свёрнуто</string>

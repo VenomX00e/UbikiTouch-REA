@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/ui/intro/ActivityTuto;
 .super Lcom/github/appintro/AppIntro;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -12,13 +12,13 @@
 
 .field public b:Landroid/content/IntentFilter;
 
-.field public c:Lq6;
+.field public c:Ls6;
 
 .field public cjea:Landroid/content/SharedPreferences$Editor;
 
 .field public final d:Ljava/util/ArrayList;
 
-.field public final e:Lh2;
+.field public final e:Li2;
 
 .field public mpow:Z
 
@@ -46,19 +46,19 @@
 
     .line 10
     .line 11
-    new-instance v0, Lh2;
+    new-instance v0, Li2;
 
     .line 12
     .line 13
     const/4 v1, 0x3
 
     .line 14
-    invoke-direct {v0, v1, p0}, Lh2;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Li2;-><init>(ILjava/lang/Object;)V
 
     .line 15
     .line 16
     .line 17
-    iput-object v0, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->e:Lh2;
+    iput-object v0, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->e:Li2;
 
     .line 18
     .line 19
@@ -76,7 +76,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p0}, Lr62;->k(Landroid/content/Context;)Landroid/content/SharedPreferences$Editor;
+    invoke-static {p0}, Lo72;->k(Landroid/content/Context;)Landroid/content/SharedPreferences$Editor;
 
     .line 5
     .line 6
@@ -92,7 +92,7 @@
 
     .line 11
     .line 12
-    invoke-static {p1}, Lr62;->r(Leu/toneiv/preference/AppSettings;)Z
+    invoke-static {p1}, Lo72;->r(Leu/toneiv/preference/AppSettings;)Z
 
     .line 13
     .line 14
@@ -109,7 +109,7 @@
     .line 19
     .line 20
     .line 21
-    invoke-virtual {p0, p1}, Lph;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Lrh;->findViewById(I)Landroid/view/View;
 
     .line 22
     .line 23
@@ -129,11 +129,11 @@
     .line 29
     .line 30
     .line 31
-    sget-object v1, Lxe3;->xwzp:Ljava/util/WeakHashMap;
+    sget-object v1, Lag3;->xwzp:Ljava/util/WeakHashMap;
 
     .line 32
     .line 33
-    invoke-static {p1, v0}, Loe3;->nvkl(Landroid/view/View;Lbx1;)V
+    invoke-static {p1, v0}, Lrf3;->nvkl(Landroid/view/View;Lyx1;)V
 
     .line 34
     .line 35
@@ -163,7 +163,7 @@
     move-result-object p1
 
     .line 49
-    invoke-static {p0, p1}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    invoke-static {p0, p1}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
 
     .line 50
     .line 51
@@ -177,7 +177,7 @@
     .line 55
     .line 56
     .line 57
-    sget v0, Ll92;->icons_tint:I
+    sget v0, Lia2;->icons_tint:I
 
     .line 58
     .line 59
@@ -194,7 +194,7 @@
     .line 64
     .line 65
     .line 66
-    sget v0, Ll92;->icons_tint:I
+    sget v0, Lia2;->icons_tint:I
 
     .line 67
     .line 68
@@ -229,7 +229,7 @@
 
     .line 82
     .line 83
-    sget v0, Lub2;->app_name:I
+    sget v0, Lqc2;->app_name:I
 
     .line 84
     .line 85
@@ -246,7 +246,7 @@
     .line 90
     .line 91
     .line 92
-    sget v0, Lub2;->tuto_intro:I
+    sget v0, Lqc2;->tuto_intro:I
 
     .line 93
     .line 94
@@ -271,7 +271,7 @@
     .line 103
     .line 104
     .line 105
-    sget v0, Lda2;->ic_app_logo_50dp:I
+    sget v0, Lza2;->ic_app_logo_50dp:I
 
     .line 106
     .line 107
@@ -280,7 +280,7 @@
     .line 108
     .line 109
     .line 110
-    sget v0, Ll92;->primary:I
+    sget v0, Lia2;->primary:I
 
     .line 111
     .line 112
@@ -376,11 +376,11 @@
     .line 157
     .line 158
     :goto_0
-    new-instance p1, Luw0;
+    new-instance p1, Lqx0;
 
     .line 159
     .line 160
-    invoke-direct {p1}, Luw0;-><init>()V
+    invoke-direct {p1}, Lqx0;-><init>()V
 
     .line 161
     .line 162
@@ -390,11 +390,11 @@
     .line 164
     .line 165
     .line 166
-    new-instance p1, Llv0;
+    new-instance p1, Lhw0;
 
     .line 167
     .line 168
-    invoke-direct {p1}, Llv0;-><init>()V
+    invoke-direct {p1}, Lhw0;-><init>()V
 
     .line 169
     .line 170
@@ -404,11 +404,11 @@
     .line 172
     .line 173
     .line 174
-    new-instance p1, Lpw0;
+    new-instance p1, Llx0;
 
     .line 175
     .line 176
-    invoke-direct {p1}, Lpw0;-><init>()V
+    invoke-direct {p1}, Llx0;-><init>()V
 
     .line 177
     .line 178
@@ -431,7 +431,7 @@
 
     .line 187
     .line 188
-    sget v0, Lub2;->app_name:I
+    sget v0, Lqc2;->app_name:I
 
     .line 189
     .line 190
@@ -448,7 +448,7 @@
     .line 195
     .line 196
     .line 197
-    sget v0, Lub2;->tuto_intro:I
+    sget v0, Lqc2;->tuto_intro:I
 
     .line 198
     .line 199
@@ -473,7 +473,7 @@
     .line 208
     .line 209
     .line 210
-    sget v0, Lda2;->ic_app_logo_50dp:I
+    sget v0, Lza2;->ic_app_logo_50dp:I
 
     .line 211
     .line 212
@@ -482,7 +482,7 @@
     .line 213
     .line 214
     .line 215
-    sget v0, Ll92;->primary:I
+    sget v0, Lia2;->primary:I
 
     .line 216
     .line 217
@@ -512,11 +512,11 @@
     .line 229
     .line 230
     .line 231
-    new-instance p1, Luw0;
+    new-instance p1, Lqx0;
 
     .line 232
     .line 233
-    invoke-direct {p1}, Luw0;-><init>()V
+    invoke-direct {p1}, Lqx0;-><init>()V
 
     .line 234
     .line 235
@@ -531,7 +531,7 @@
     .line 240
     .line 241
     :cond_2
-    sget v0, Lub2;->app_name:I
+    sget v0, Lqc2;->app_name:I
 
     .line 242
     .line 243
@@ -548,7 +548,7 @@
     .line 248
     .line 249
     .line 250
-    sget v0, Lub2;->tuto_intro:I
+    sget v0, Lqc2;->tuto_intro:I
 
     .line 251
     .line 252
@@ -573,7 +573,7 @@
     .line 261
     .line 262
     .line 263
-    sget v0, Lda2;->ic_app_logo_50dp:I
+    sget v0, Lza2;->ic_app_logo_50dp:I
 
     .line 264
     .line 265
@@ -582,7 +582,7 @@
     .line 266
     .line 267
     .line 268
-    sget v0, Ll92;->primary:I
+    sget v0, Lia2;->primary:I
 
     .line 269
     .line 270
@@ -755,11 +755,11 @@
 
     .line 349
     .line 350
-    new-instance p1, Luw0;
+    new-instance p1, Lqx0;
 
     .line 351
     .line 352
-    invoke-direct {p1}, Luw0;-><init>()V
+    invoke-direct {p1}, Lqx0;-><init>()V
 
     .line 353
     .line 354
@@ -770,11 +770,11 @@
     .line 357
     .line 358
     :cond_6
-    new-instance p1, Llv0;
+    new-instance p1, Lhw0;
 
     .line 359
     .line 360
-    invoke-direct {p1}, Llv0;-><init>()V
+    invoke-direct {p1}, Lhw0;-><init>()V
 
     .line 361
     .line 362
@@ -785,11 +785,11 @@
     .line 365
     .line 366
     :goto_3
-    new-instance p1, Lrv0;
+    new-instance p1, Lnw0;
 
     .line 367
     .line 368
-    invoke-direct {p1}, Lrv0;-><init>()V
+    invoke-direct {p1}, Lnw0;-><init>()V
 
     .line 369
     .line 370
@@ -799,11 +799,11 @@
     .line 372
     .line 373
     .line 374
-    new-instance p1, Luv0;
+    new-instance p1, Lqw0;
 
     .line 375
     .line 376
-    invoke-direct {p1}, Luv0;-><init>()V
+    invoke-direct {p1}, Lqw0;-><init>()V
 
     .line 377
     .line 378
@@ -813,11 +813,11 @@
     .line 380
     .line 381
     .line 382
-    new-instance p1, Lzv0;
+    new-instance p1, Lvw0;
 
     .line 383
     .line 384
-    invoke-direct {p1}, Lzv0;-><init>()V
+    invoke-direct {p1}, Lvw0;-><init>()V
 
     .line 385
     .line 386
@@ -827,11 +827,11 @@
     .line 388
     .line 389
     .line 390
-    new-instance p1, Lcw0;
+    new-instance p1, Lyw0;
 
     .line 391
     .line 392
-    invoke-direct {p1}, Lcw0;-><init>()V
+    invoke-direct {p1}, Lyw0;-><init>()V
 
     .line 393
     .line 394
@@ -841,11 +841,11 @@
     .line 396
     .line 397
     .line 398
-    new-instance p1, Lgw0;
+    new-instance p1, Lcx0;
 
     .line 399
     .line 400
-    invoke-direct {p1}, Lgw0;-><init>()V
+    invoke-direct {p1}, Lcx0;-><init>()V
 
     .line 401
     .line 402
@@ -855,11 +855,11 @@
     .line 404
     .line 405
     .line 406
-    new-instance p1, Llw0;
+    new-instance p1, Lhx0;
 
     .line 407
     .line 408
-    invoke-direct {p1}, Llw0;-><init>()V
+    invoke-direct {p1}, Lhx0;-><init>()V
 
     .line 409
     .line 410
@@ -869,11 +869,11 @@
     .line 412
     .line 413
     .line 414
-    new-instance p1, Lmw0;
+    new-instance p1, Lix0;
 
     .line 415
     .line 416
-    invoke-direct {p1}, Lmw0;-><init>()V
+    invoke-direct {p1}, Lix0;-><init>()V
 
     .line 417
     .line 418
@@ -883,11 +883,11 @@
     .line 420
     .line 421
     .line 422
-    new-instance p1, Lpw0;
+    new-instance p1, Llx0;
 
     .line 423
     .line 424
-    invoke-direct {p1}, Lpw0;-><init>()V
+    invoke-direct {p1}, Llx0;-><init>()V
 
     .line 425
     .line 426
@@ -908,7 +908,7 @@
     .line 434
     .line 435
     .line 436
-    sget p1, Ll92;->icons_tint:I
+    sget p1, Lia2;->icons_tint:I
 
     .line 437
     .line 438
@@ -925,7 +925,7 @@
     .line 443
     .line 444
     .line 445
-    sget p1, Ll92;->icons_tint:I
+    sget p1, Lia2;->icons_tint:I
 
     .line 446
     .line 447
@@ -952,7 +952,7 @@
     .line 458
     .line 459
     .line 460
-    sget p1, Ll92;->icons_tint:I
+    sget p1, Lia2;->icons_tint:I
 
     .line 461
     .line 462
@@ -982,7 +982,7 @@
     move-result-object p1
 
     .line 476
-    sget v0, Ll92;->primary:I
+    sget v0, Lia2;->primary:I
 
     .line 477
     .line 478
@@ -994,7 +994,7 @@
     move-result v0
 
     .line 482
-    sget-object v1, Ld01;->xwzp:Landroid/graphics/Paint;
+    sget-object v1, Lc11;->xwzp:Ljava/lang/Object;
 
     .line 483
     .line 484
@@ -1018,11 +1018,11 @@
     move-result-object p1
 
     .line 494
-    new-instance v1, Lc01;
+    new-instance v1, Lb11;
 
     .line 495
     .line 496
-    invoke-direct {v1, v0}, Lc01;-><init>(I)V
+    invoke-direct {v1, v0}, Lb11;-><init>(I)V
 
     .line 497
     .line 498
@@ -1042,7 +1042,7 @@
     .line 505
     .line 506
     :goto_5
-    sget p1, Ll92;->primary:I
+    sget p1, Lia2;->primary:I
 
     .line 507
     .line 508
@@ -1086,23 +1086,23 @@
     .line 528
     .line 529
     .line 530
-    new-instance p1, Lq6;
+    new-instance p1, Ls6;
 
     .line 531
     .line 532
     const/4 v0, 0x6
 
     .line 533
-    invoke-direct {p1, p0, v0}, Lq6;-><init>(Lph;I)V
+    invoke-direct {p1, p0, v0}, Ls6;-><init>(Lrh;I)V
 
     .line 534
     .line 535
     .line 536
-    iput-object p1, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->c:Lq6;
+    iput-object p1, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->c:Ls6;
 
     .line 537
     .line 538
-    invoke-virtual {p0}, La10;->getOnBackPressedDispatcher()Lkx1;
+    invoke-virtual {p0}, Ld10;->getOnBackPressedDispatcher()Lhy1;
 
     .line 539
     .line 540
@@ -1110,11 +1110,11 @@
     move-result-object p1
 
     .line 542
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->c:Lq6;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->c:Ls6;
 
     .line 543
     .line 544
-    invoke-virtual {p1, p0, v0}, Lkx1;->xwzp(Lbf1;Lcx1;)V
+    invoke-virtual {p1, p0, v0}, Lhy1;->xwzp(Lzf1;Lzx1;)V
 
     .line 545
     .line 546
@@ -1126,7 +1126,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Lph;->onDestroy()V
+    invoke-super {p0}, Lrh;->onDestroy()V
 
     .line 2
     .line 3
@@ -1143,7 +1143,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Lgl3;->l(Landroid/content/Context;)V
+    invoke-static {p0}, Llm3;->m(Landroid/content/Context;)V
 
     .line 11
     .line 12
@@ -1173,7 +1173,7 @@
     move-result-object v0
 
     .line 26
-    invoke-static {p0, v0}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    invoke-static {p0, v0}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
 
     .line 27
     .line 28
@@ -1195,7 +1195,7 @@
 
     .line 5
     .line 6
-    invoke-static {p1}, Lr62;->L(Landroid/content/SharedPreferences$Editor;)V
+    invoke-static {p1}, Lo72;->L(Landroid/content/SharedPreferences$Editor;)V
 
     .line 7
     .line 8
@@ -1217,7 +1217,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->e:Lh2;
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->e:Li2;
 
     .line 5
     .line 6
@@ -1248,11 +1248,11 @@
     const/4 v2, 0x0
 
     .line 8
-    iget-object v3, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->e:Lh2;
+    iget-object v3, p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->e:Li2;
 
     .line 9
     .line 10
-    invoke-static {p0, v3, v0, v2, v1}, Lu61;->r(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;I)Landroid/content/Intent;
+    invoke-static {p0, v3, v0, v2, v1}, Lt71;->r(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;I)Landroid/content/Intent;
 
     .line 11
     .line 12
@@ -1273,7 +1273,7 @@
 
     .line 5
     .line 6
-    sget v0, Llc2;->AppTheme:I
+    sget v0, Lhd2;->AppTheme:I
 
     .line 7
     .line 8
@@ -1282,36 +1282,36 @@
     .line 9
     .line 10
     .line 11
-    new-instance v0, Lik1;
+    new-instance v0, Lgl1;
 
     .line 12
     .line 13
-    sget v1, Llc2;->AppTheme_MaterialAlertDialog_Modern:I
+    sget v1, Lhd2;->AppTheme_MaterialAlertDialog_Modern:I
 
     .line 14
     .line 15
-    invoke-direct {v0, p1, v1}, Lik1;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, p1, v1}, Lgl1;-><init>(Landroid/content/Context;I)V
 
     .line 16
     .line 17
     .line 18
-    sget p1, Lub2;->are_you_sure_you_want_to_quit_this_tutorial:I
+    sget p1, Lqc2;->are_you_sure_you_want_to_quit_this_tutorial:I
 
     .line 19
     .line 20
-    invoke-virtual {v0, p1}, Lik1;->l(I)V
+    invoke-virtual {v0, p1}, Lgl1;->l(I)V
 
     .line 21
     .line 22
     .line 23
-    new-instance p1, Ls9;
+    new-instance p1, Lu9;
 
     .line 24
     .line 25
     const/4 v1, 0x1
 
     .line 26
-    invoke-direct {p1, p0, v1}, Ls9;-><init>(Leu/toneiv/ubktouch/ui/intro/ActivityTuto;I)V
+    invoke-direct {p1, p0, v1}, Lu9;-><init>(Leu/toneiv/ubktouch/ui/intro/ActivityTuto;I)V
 
     .line 27
     .line 28
@@ -1321,24 +1321,24 @@
     .line 30
     .line 31
     .line 32
-    invoke-virtual {v0, p0, p1}, Lik1;->p(ILandroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {v0, p0, p1}, Lgl1;->p(ILandroid/content/DialogInterface$OnClickListener;)V
 
     .line 33
     .line 34
     .line 35
-    sget p0, Lub2;->cancel_button:I
+    sget p0, Lqc2;->cancel_button:I
 
     .line 36
     .line 37
     const/4 p1, 0x0
 
     .line 38
-    invoke-virtual {v0, p0, p1}, Lik1;->m(ILandroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {v0, p0, p1}, Lgl1;->m(ILandroid/content/DialogInterface$OnClickListener;)V
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v0}, Lik1;->mpow()Lab;
+    invoke-virtual {v0}, Lgl1;->mpow()Lcb;
 
     .line 42
     .line 43
@@ -1389,7 +1389,7 @@
     .line 15
     .line 16
     :cond_1
-    instance-of p1, p2, Luw0;
+    instance-of p1, p2, Lqx0;
 
     .line 17
     .line 18
@@ -1400,11 +1400,11 @@
     move-object p1, p2
 
     .line 21
-    check-cast p1, Luw0;
+    check-cast p1, Lqx0;
 
     .line 22
     .line 23
-    invoke-virtual {p1}, Luw0;->cjea()Z
+    invoke-virtual {p1}, Lqx0;->mpow()Z
 
     .line 24
     .line 25
@@ -1414,7 +1414,7 @@
     .line 27
     .line 28
     :cond_2
-    instance-of p1, p2, Llv0;
+    instance-of p1, p2, Lhw0;
 
     .line 29
     .line 30
@@ -1425,7 +1425,7 @@
     move-object p1, p2
 
     .line 33
-    check-cast p1, Llv0;
+    check-cast p1, Lhw0;
 
     .line 34
     .line 35
@@ -1437,7 +1437,7 @@
     move-result-object v0
 
     .line 39
-    sget v1, Lub2;->tuto_name_alt:I
+    sget v1, Lqc2;->tuto_name_alt:I
 
     .line 40
     .line 41
@@ -1527,7 +1527,7 @@
     const/4 v4, 0x1
 
     .line 85
-    invoke-static {v0, v1, v4}, Lhk;->xwzp(Landroid/content/Context;Ljava/lang/String;Z)V
+    invoke-static {v0, v1, v4}, Ljk;->xwzp(Landroid/content/Context;Ljava/lang/String;Z)V
 
     .line 86
     .line 87
@@ -1575,7 +1575,7 @@
     move-result-object v1
 
     .line 111
-    invoke-static {v0, v1, v4}, Lhk;->xwzp(Landroid/content/Context;Ljava/lang/String;Z)V
+    invoke-static {v0, v1, v4}, Ljk;->xwzp(Landroid/content/Context;Ljava/lang/String;Z)V
 
     .line 112
     .line 113
@@ -1588,7 +1588,7 @@
     move-result-object p1
 
     .line 118
-    invoke-static {p1, v3}, Lgl3;->k(Landroid/content/Context;I)V
+    invoke-static {p1, v3}, Llm3;->l(Landroid/content/Context;I)V
 
     .line 119
     .line 120
@@ -1598,7 +1598,7 @@
     .line 122
     .line 123
     :cond_3
-    instance-of p1, p2, Lrv0;
+    instance-of p1, p2, Lnw0;
 
     .line 124
     .line 125
@@ -1609,11 +1609,11 @@
     move-object p1, p2
 
     .line 128
-    check-cast p1, Lrv0;
+    check-cast p1, Lnw0;
 
     .line 129
     .line 130
-    invoke-virtual {p1}, Lrv0;->cjea()V
+    invoke-virtual {p1}, Lnw0;->cjea()V
 
     .line 131
     .line 132
@@ -1623,7 +1623,7 @@
     .line 134
     .line 135
     :cond_4
-    instance-of p1, p2, Luv0;
+    instance-of p1, p2, Lqw0;
 
     .line 136
     .line 137
@@ -1634,7 +1634,7 @@
     move-object p1, p2
 
     .line 140
-    check-cast p1, Luv0;
+    check-cast p1, Lqw0;
 
     .line 141
     .line 142
@@ -1646,7 +1646,7 @@
     move-result-object v0
 
     .line 146
-    sget v1, Lub2;->tuto_name_alt:I
+    sget v1, Lqc2;->tuto_name_alt:I
 
     .line 147
     .line 148
@@ -1688,7 +1688,7 @@
     .line 166
     .line 167
     :cond_5
-    instance-of p1, p2, Lzv0;
+    instance-of p1, p2, Lvw0;
 
     .line 168
     .line 169
@@ -1699,11 +1699,11 @@
     move-object p1, p2
 
     .line 172
-    check-cast p1, Lzv0;
+    check-cast p1, Lvw0;
 
     .line 173
     .line 174
-    invoke-virtual {p1}, Lzv0;->cjea()V
+    invoke-virtual {p1}, Lvw0;->cjea()V
 
     .line 175
     .line 176
@@ -1713,7 +1713,7 @@
     .line 178
     .line 179
     :cond_6
-    instance-of p1, p2, Lcw0;
+    instance-of p1, p2, Lyw0;
 
     .line 180
     .line 181
@@ -1724,7 +1724,7 @@
     move-object p1, p2
 
     .line 184
-    check-cast p1, Lcw0;
+    check-cast p1, Lyw0;
 
     .line 185
     .line 186
@@ -1736,7 +1736,7 @@
     move-result-object v0
 
     .line 190
-    sget v1, Lub2;->tuto_name_alt:I
+    sget v1, Lqc2;->tuto_name_alt:I
 
     .line 191
     .line 192
@@ -1781,7 +1781,7 @@
     move-result-object p1
 
     .line 213
-    invoke-static {p1}, Lhk;->rqym(Landroid/content/Context;)V
+    invoke-static {p1}, Ljk;->rqym(Landroid/content/Context;)V
 
     .line 214
     .line 215
@@ -1790,7 +1790,7 @@
 
     .line 217
     :cond_7
-    instance-of p1, p2, Lgw0;
+    instance-of p1, p2, Lcx0;
 
     .line 218
     .line 219
@@ -1801,11 +1801,11 @@
     move-object p1, p2
 
     .line 222
-    check-cast p1, Lgw0;
+    check-cast p1, Lcx0;
 
     .line 223
     .line 224
-    invoke-virtual {p1}, Lgw0;->cjea()V
+    invoke-virtual {p1}, Lcx0;->cjea()V
 
     .line 225
     .line 226
@@ -1814,7 +1814,7 @@
 
     .line 228
     :cond_8
-    instance-of p1, p2, Llw0;
+    instance-of p1, p2, Lhx0;
 
     .line 229
     .line 230
@@ -1825,7 +1825,7 @@
     move-object p1, p2
 
     .line 233
-    check-cast p1, Llw0;
+    check-cast p1, Lhx0;
 
     .line 234
     .line 235
@@ -1837,7 +1837,7 @@
     move-result-object v0
 
     .line 239
-    sget v1, Lub2;->tuto_name_alt:I
+    sget v1, Lqc2;->tuto_name_alt:I
 
     .line 240
     .line 241
@@ -1878,7 +1878,7 @@
 
     .line 259
     :cond_9
-    instance-of p1, p2, Lmw0;
+    instance-of p1, p2, Lix0;
 
     .line 260
     .line 261
@@ -1889,7 +1889,7 @@
     move-object p1, p2
 
     .line 264
-    check-cast p1, Lmw0;
+    check-cast p1, Lix0;
 
     .line 265
     .line 266
@@ -1901,7 +1901,7 @@
     move-result-object v0
 
     .line 270
-    sget v1, Lub2;->tuto_name_alt:I
+    sget v1, Lqc2;->tuto_name_alt:I
 
     .line 271
     .line 272
@@ -1946,7 +1946,7 @@
     move-result-object p1
 
     .line 293
-    invoke-static {p1}, Lhk;->rqym(Landroid/content/Context;)V
+    invoke-static {p1}, Ljk;->rqym(Landroid/content/Context;)V
 
     .line 294
     .line 295
@@ -1955,7 +1955,7 @@
 
     .line 297
     :cond_a
-    instance-of p1, p2, Lpw0;
+    instance-of p1, p2, Llx0;
 
     .line 298
     .line 299
@@ -1966,7 +1966,7 @@
     move-object p1, p2
 
     .line 302
-    check-cast p1, Lpw0;
+    check-cast p1, Llx0;
 
     .line 303
     .line 304
@@ -1978,7 +1978,7 @@
     move-result-object v0
 
     .line 308
-    sget v1, Lub2;->tuto_name_alt:I
+    sget v1, Lqc2;->tuto_name_alt:I
 
     .line 309
     .line 310
@@ -2070,7 +2070,7 @@
 
     .line 20
     .line 21
-    instance-of p1, p0, Luw0;
+    instance-of p1, p0, Lqx0;
 
     .line 22
     .line 23
@@ -2078,11 +2078,11 @@
 
     .line 24
     .line 25
-    check-cast p0, Luw0;
+    check-cast p0, Lqx0;
 
     .line 26
     .line 27
-    invoke-virtual {p0}, Luw0;->cjea()Z
+    invoke-virtual {p0}, Lqx0;->mpow()Z
 
     .line 28
     .line 29
@@ -2091,7 +2091,7 @@
 
     .line 31
     :cond_2
-    instance-of p1, p0, Lrv0;
+    instance-of p1, p0, Lnw0;
 
     .line 32
     .line 33
@@ -2099,11 +2099,11 @@
 
     .line 34
     .line 35
-    check-cast p0, Lrv0;
+    check-cast p0, Lnw0;
 
     .line 36
     .line 37
-    invoke-virtual {p0}, Lrv0;->cjea()V
+    invoke-virtual {p0}, Lnw0;->cjea()V
 
     .line 38
     .line 39
@@ -2112,7 +2112,7 @@
 
     .line 41
     :cond_3
-    instance-of p1, p0, Lzv0;
+    instance-of p1, p0, Lvw0;
 
     .line 42
     .line 43
@@ -2120,11 +2120,11 @@
 
     .line 44
     .line 45
-    check-cast p0, Lzv0;
+    check-cast p0, Lvw0;
 
     .line 46
     .line 47
-    invoke-virtual {p0}, Lzv0;->cjea()V
+    invoke-virtual {p0}, Lvw0;->cjea()V
 
     .line 48
     .line 49
@@ -2133,7 +2133,7 @@
 
     .line 51
     :cond_4
-    instance-of p1, p0, Lcw0;
+    instance-of p1, p0, Lyw0;
 
     .line 52
     .line 53
@@ -2141,7 +2141,7 @@
 
     .line 54
     .line 55
-    check-cast p0, Lcw0;
+    check-cast p0, Lyw0;
 
     .line 56
     .line 57
@@ -2153,7 +2153,7 @@
     move-result-object p1
 
     .line 61
-    sget v0, Lub2;->tuto_name_alt:I
+    sget v0, Lqc2;->tuto_name_alt:I
 
     .line 62
     .line 63
@@ -2198,7 +2198,7 @@
     move-result-object p0
 
     .line 84
-    invoke-static {p0}, Lhk;->rqym(Landroid/content/Context;)V
+    invoke-static {p0}, Ljk;->rqym(Landroid/content/Context;)V
 
     .line 85
     .line 86
@@ -2207,7 +2207,7 @@
 
     .line 88
     :cond_5
-    instance-of p1, p0, Lgw0;
+    instance-of p1, p0, Lcx0;
 
     .line 89
     .line 90
@@ -2215,11 +2215,11 @@
 
     .line 91
     .line 92
-    check-cast p0, Lgw0;
+    check-cast p0, Lcx0;
 
     .line 93
     .line 94
-    invoke-virtual {p0}, Lgw0;->cjea()V
+    invoke-virtual {p0}, Lcx0;->cjea()V
 
     .line 95
     .line 96
@@ -2228,7 +2228,7 @@
 
     .line 98
     :cond_6
-    instance-of p1, p0, Lmw0;
+    instance-of p1, p0, Lix0;
 
     .line 99
     .line 100
@@ -2236,7 +2236,7 @@
 
     .line 101
     .line 102
-    check-cast p0, Lmw0;
+    check-cast p0, Lix0;
 
     .line 103
     .line 104
@@ -2248,7 +2248,7 @@
     move-result-object p1
 
     .line 108
-    sget v0, Lub2;->tuto_name_alt:I
+    sget v0, Lqc2;->tuto_name_alt:I
 
     .line 109
     .line 110
@@ -2293,7 +2293,7 @@
     move-result-object p0
 
     .line 131
-    invoke-static {p0}, Lhk;->rqym(Landroid/content/Context;)V
+    invoke-static {p0}, Ljk;->rqym(Landroid/content/Context;)V
 
     .line 132
     .line 133

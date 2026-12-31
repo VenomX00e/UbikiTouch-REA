@@ -1,144 +1,90 @@
 .class public final Lxh3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Landroid/view/View$BaseSavedState;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Landroid/view/View$OnTouchListener;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lxh3;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public a:Landroid/os/Parcelable;
 
-.field public final synthetic mpow:Lzh3;
+.field public cjea:I
+
+.field public mpow:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lzh3;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p2, p0, Lxh3;->cjea:I
+    new-instance v0, Ly12;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lxh3;->mpow:Lzh3;
+    const/16 v1, 0x9
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v1}, Ly12;-><init>(I)V
 
     .line 6
     .line 7
     .line 8
+    sput-object v0, Lxh3;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
+.method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 1
 
     .line 1
-    iget p1, p0, Lxh3;->cjea:I
+    invoke-super {p0, p1, p2}, Landroid/view/View$BaseSavedState;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    iget-object p0, p0, Lxh3;->mpow:Lzh3;
-
     .line 4
+    iget v0, p0, Lxh3;->cjea:I
+
     .line 5
-    const/high16 v0, -0x40800000    # -1.0f
-
     .line 6
-    .line 7
-    packed-switch p1, :pswitch_data_0
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getActionMasked()I
+    iget v0, p0, Lxh3;->mpow:I
 
+    .line 10
     .line 11
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 12
     .line 13
-    move-result p1
-
     .line 14
-    const/4 p2, 0x4
+    iget-object p0, p0, Lxh3;->a:Landroid/os/Parcelable;
 
     .line 15
-    if-ne p1, p2, :cond_0
-
     .line 16
-    .line 17
-    iget-object p1, p0, Lzh3;->A:Landroid/os/Handler;
+    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
 
+    .line 17
     .line 18
     .line 19
-    iget-object p2, p0, Lzh3;->E:Lwh3;
-
-    .line 20
-    .line 21
-    invoke-virtual {p1, p2}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
-
-    .line 22
-    .line 23
-    .line 24
-    iput v0, p0, Lzh3;->I:F
-
-    .line 25
-    .line 26
-    iput v0, p0, Lzh3;->J:F
-
-    .line 27
-    .line 28
-    invoke-virtual {p0}, Lzh3;->mpow()V
-
-    .line 29
-    .line 30
-    .line 31
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 32
-    return p0
-
-    .line 33
-    :pswitch_0
-    iget-object p1, p0, Lzh3;->A:Landroid/os/Handler;
-
-    .line 34
-    .line 35
-    iget-object p2, p0, Lzh3;->E:Lwh3;
-
-    .line 36
-    .line 37
-    invoke-virtual {p1, p2}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
-
-    .line 38
-    .line 39
-    .line 40
-    iput v0, p0, Lzh3;->I:F
-
-    .line 41
-    .line 42
-    iput v0, p0, Lzh3;->J:F
-
-    .line 43
-    .line 44
-    invoke-virtual {p0}, Lzh3;->mpow()V
-
-    .line 45
-    .line 46
-    .line 47
-    const/4 p0, 0x0
-
-    .line 48
-    return p0
-
-    .line 49
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

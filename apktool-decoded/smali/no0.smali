@@ -1,226 +1,111 @@
-.class public final enum Lno0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class final Lno0;
+.super Lfq1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lfq1;"
+    }
+.end annotation
 
 
 # static fields
-.field public static final enum a:Lno0;
-
-.field public static final synthetic b:[Lno0;
-
-.field public static final enum cjea:Lno0;
-
-.field public static final enum mpow:Lno0;
+.field public static final xwzp:Lno0;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 1
 
     .line 1
     new-instance v0, Lno0;
 
     .line 2
     .line 3
-    const-string v1, "Active"
+    invoke-direct {v0}, Lno0;-><init>()V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    sput-object v0, Lno0;->xwzp:Lno0;
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lno0;->cjea:Lno0;
-
-    .line 10
-    .line 11
-    new-instance v1, Lno0;
-
-    .line 12
-    .line 13
-    const-string v2, "ActiveParent"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lno0;->mpow:Lno0;
-
-    .line 20
-    .line 21
-    new-instance v2, Lno0;
-
-    .line 22
-    .line 23
-    const-string v3, "Captured"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    new-instance v3, Lno0;
-
-    .line 30
-    .line 31
-    const-string v4, "Inactive"
-
-    .line 32
-    .line 33
-    const/4 v5, 0x3
-
-    .line 34
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 35
-    .line 36
-    .line 37
-    sput-object v3, Lno0;->a:Lno0;
-
-    .line 38
-    .line 39
-    filled-new-array {v0, v1, v2, v3}, [Lno0;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v0
-
-    .line 43
-    sput-object v0, Lno0;->b:[Lno0;
-
-    .line 44
-    .line 45
-    new-instance v0, Lej0;
-
-    .line 46
-    .line 47
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lno0;
-    .locals 1
+.method private constructor <init>()V
+    .locals 0
 
     .line 1
-    const-class v0, Lno0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lno0;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lno0;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lno0;->b:[Lno0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lno0;
-
-    .line 8
-    .line 9
-    return-object v0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp()Z
-    .locals 2
+.method public final bridge synthetic bgdu(Lzp1;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+    check-cast p1, Lpo0;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    if-ne p1, p0, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p0, 0x1
+
+    .line 4
+    return p0
+
+    .line 5
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 6
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    const p0, -0x72ff26c6
 
     .line 2
     .line 3
     .line 4
-    move-result p0
+    return p0
+.end method
 
+.method public final tfhs()Lzp1;
+    .locals 0
+
+    .line 1
+    new-instance p0, Lpo0;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lpo0;-><init>()V
+
+    .line 4
     .line 5
-    const/4 v0, 0x1
-
     .line 6
-    if-eqz p0, :cond_2
-
-    .line 7
-    .line 8
-    if-eq p0, v0, :cond_1
-
-    .line 9
-    .line 10
-    const/4 v1, 0x2
-
-    .line 11
-    if-eq p0, v1, :cond_2
-
-    .line 12
-    .line 13
-    const/4 v0, 0x3
-
-    .line 14
-    if-ne p0, v0, :cond_0
-
-    .line 15
-    .line 16
-    goto :goto_0
-
-    .line 17
-    :cond_0
-    invoke-static {}, Ls30;->h()V
-
-    .line 18
-    .line 19
-    .line 20
-    const/4 p0, 0x0
-
-    .line 21
-    return p0
-
-    .line 22
-    :cond_1
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 23
-    return p0
-
-    .line 24
-    :cond_2
-    return v0
+    return-object p0
 .end method

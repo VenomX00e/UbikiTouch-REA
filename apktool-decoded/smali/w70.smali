@@ -1,146 +1,35 @@
 .class public final Lw70;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lw70;",
-            ">;"
-        }
-    .end annotation
-.end field
+.implements Ljava/io/Closeable;
 
 
 # instance fields
-.field public final cjea:J
+.field public a:Lg92;
 
+.field public b:Lhk0;
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.field public c:Lg92;
 
-    .line 1
-    new-instance v0, Le4;
+.field public cjea:Lg92;
 
-    .line 2
-    .line 3
-    const/16 v1, 0xa
+.field public d:Lg92;
 
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Le4;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lw70;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(J)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-wide p1, p0, Lw70;->cjea:J
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public mpow:Ld1;
 
 
 # virtual methods
-.method public final describeContents()I
+.method public final close()V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 5
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lw70;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Lw70;
-
-    .line 12
-    .line 13
-    iget-wide v3, p0, Lw70;->cjea:J
-
-    .line 14
-    .line 15
-    iget-wide p0, p1, Lw70;->cjea:J
-
-    .line 16
-    .line 17
-    cmp-long p0, v3, p0
-
-    .line 18
-    .line 19
-    if-nez p0, :cond_2
-
-    .line 20
-    .line 21
-    return v0
-
-    .line 22
-    :cond_2
-    return v2
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Lw70;->cjea:J
+    iget-object p0, p0, Lw70;->c:Lg92;
 
     .line 2
     .line 3
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-interface {p0}, Lg92;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -148,37 +37,14 @@
     move-result-object p0
 
     .line 7
-    filled-new-array {p0}, [Ljava/lang/Object;
+    check-cast p0, Lvl2;
 
     .line 8
     .line 9
+    invoke-virtual {p0}, Lvl2;->close()V
+
     .line 10
-    move-result-object p0
-
     .line 11
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
     .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Lw70;->cjea:J
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method

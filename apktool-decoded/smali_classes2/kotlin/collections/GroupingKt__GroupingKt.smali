@@ -1,6 +1,6 @@
 .class Lkotlin/collections/GroupingKt__GroupingKt;
 .super Lkotlin/collections/GroupingKt__GroupingJVMKt;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -16,7 +16,7 @@
     return-void
 .end method
 
-.method public static final aggregate(Lkotlin/collections/Grouping;Lwx0;)Ljava/util/Map;
+.method public static final aggregate(Lkotlin/collections/Grouping;Lsy0;)Ljava/util/Map;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -29,7 +29,7 @@
             ">(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;",
-            "Lwx0;",
+            "Lsy0;",
             ")",
             "Ljava/util/Map<",
             "TK;TR;>;"
@@ -136,7 +136,7 @@
     move-result-object v5
 
     .line 49
-    invoke-interface {p1, v3, v4, v2, v5}, Lwx0;->nvkl(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v3, v4, v2, v5}, Lsy0;->nvkl(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -156,7 +156,7 @@
     return-object v0
 .end method
 
-.method public static final aggregateTo(Lkotlin/collections/Grouping;Ljava/util/Map;Lwx0;)Ljava/util/Map;
+.method public static final aggregateTo(Lkotlin/collections/Grouping;Ljava/util/Map;Lsy0;)Ljava/util/Map;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -171,7 +171,7 @@
             "-TK;TR;>;>(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;TM;",
-            "Lwx0;",
+            "Lsy0;",
             ")TM;"
         }
     .end annotation
@@ -272,7 +272,7 @@
     move-result-object v4
 
     .line 47
-    invoke-interface {p2, v2, v3, v1, v4}, Lwx0;->nvkl(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v2, v3, v1, v4}, Lsy0;->nvkl(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -450,7 +450,7 @@
     return-object p1
 .end method
 
-.method public static final fold(Lkotlin/collections/Grouping;Ljava/lang/Object;Lux0;)Ljava/util/Map;
+.method public static final fold(Lkotlin/collections/Grouping;Ljava/lang/Object;Lqy0;)Ljava/util/Map;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -463,7 +463,7 @@
             ">(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;TR;",
-            "Lux0;",
+            "Lqy0;",
             ")",
             "Ljava/util/Map<",
             "TK;TR;>;"
@@ -528,7 +528,7 @@
 
     .line 63
     :cond_1
-    invoke-interface {p2, v4, v2}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v4, v2}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -541,7 +541,7 @@
     return-object v0
 .end method
 
-.method public static final fold(Lkotlin/collections/Grouping;Lux0;Lvx0;)Ljava/util/Map;
+.method public static final fold(Lkotlin/collections/Grouping;Lqy0;Lry0;)Ljava/util/Map;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -554,8 +554,8 @@
             ">(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;",
-            "Lux0;",
-            "Lvx0;",
+            "Lqy0;",
+            "Lry0;",
             ")",
             "Ljava/util/Map<",
             "TK;TR;>;"
@@ -648,7 +648,7 @@
 
     .line 44
     .line 45
-    invoke-interface {p1, v3, v2}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v3, v2}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 46
     .line 47
@@ -657,7 +657,7 @@
 
     .line 49
     :cond_0
-    invoke-interface {p2, v3, v4, v2}, Lvx0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v3, v4, v2}, Lry0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -677,7 +677,7 @@
     return-object v0
 .end method
 
-.method public static final foldTo(Lkotlin/collections/Grouping;Ljava/util/Map;Ljava/lang/Object;Lux0;)Ljava/util/Map;
+.method public static final foldTo(Lkotlin/collections/Grouping;Ljava/util/Map;Ljava/lang/Object;Lqy0;)Ljava/util/Map;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -692,7 +692,7 @@
             "-TK;TR;>;>(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;TM;TR;",
-            "Lux0;",
+            "Lqy0;",
             ")TM;"
         }
     .end annotation
@@ -752,7 +752,7 @@
 
     .line 60
     :cond_1
-    invoke-interface {p3, v3, v1}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, v3, v1}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -765,7 +765,7 @@
     return-object p1
 .end method
 
-.method public static final foldTo(Lkotlin/collections/Grouping;Ljava/util/Map;Lux0;Lvx0;)Ljava/util/Map;
+.method public static final foldTo(Lkotlin/collections/Grouping;Ljava/util/Map;Lqy0;Lry0;)Ljava/util/Map;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -780,8 +780,8 @@
             "-TK;TR;>;>(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;TM;",
-            "Lux0;",
-            "Lvx0;",
+            "Lqy0;",
+            "Lry0;",
             ")TM;"
         }
     .end annotation
@@ -868,7 +868,7 @@
 
     .line 42
     .line 43
-    invoke-interface {p2, v2, v1}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v2, v1}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 44
     .line 45
@@ -877,7 +877,7 @@
 
     .line 47
     :cond_0
-    invoke-interface {p3, v2, v3, v1}, Lvx0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, v2, v3, v1}, Lry0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -897,7 +897,7 @@
     return-object p1
 .end method
 
-.method public static final reduce(Lkotlin/collections/Grouping;Lvx0;)Ljava/util/Map;
+.method public static final reduce(Lkotlin/collections/Grouping;Lry0;)Ljava/util/Map;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -908,7 +908,7 @@
             ">(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;",
-            "Lvx0;",
+            "Lry0;",
             ")",
             "Ljava/util/Map<",
             "TK;TS;>;"
@@ -1000,7 +1000,7 @@
 
     .line 43
     :cond_0
-    invoke-interface {p1, v3, v4, v2}, Lvx0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v3, v4, v2}, Lry0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 44
     .line 45
@@ -1021,7 +1021,7 @@
     return-object v0
 .end method
 
-.method public static final reduceTo(Lkotlin/collections/Grouping;Ljava/util/Map;Lvx0;)Ljava/util/Map;
+.method public static final reduceTo(Lkotlin/collections/Grouping;Ljava/util/Map;Lry0;)Ljava/util/Map;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1034,7 +1034,7 @@
             "-TK;TS;>;>(",
             "Lkotlin/collections/Grouping<",
             "TT;+TK;>;TM;",
-            "Lvx0;",
+            "Lry0;",
             ")TM;"
         }
     .end annotation
@@ -1120,7 +1120,7 @@
 
     .line 41
     :cond_0
-    invoke-interface {p2, v2, v3, v1}, Lvx0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v2, v3, v1}, Lry0;->xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 42
     .line 43

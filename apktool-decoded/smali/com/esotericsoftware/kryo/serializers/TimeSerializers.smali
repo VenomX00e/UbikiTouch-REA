@@ -1,6 +1,6 @@
 .class public final Lcom/esotericsoftware/kryo/serializers/TimeSerializers;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -60,7 +60,7 @@
 
     .line 9
     .line 10
-    invoke-static {}, Ltt2;->mpow()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->mpow()Ljava/lang/Class;
 
     .line 11
     .line 12
@@ -99,7 +99,7 @@
 
     .line 29
     .line 30
-    invoke-static {}, Ltt2;->w()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->w()Ljava/lang/Class;
 
     .line 31
     .line 32
@@ -138,7 +138,7 @@
 
     .line 49
     .line 50
-    invoke-static {}, Ltt2;->l()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->l()Ljava/lang/Class;
 
     .line 51
     .line 52
@@ -177,7 +177,7 @@
 
     .line 69
     .line 70
-    invoke-static {}, Ltt2;->m()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->m()Ljava/lang/Class;
 
     .line 71
     .line 72
@@ -216,7 +216,7 @@
 
     .line 89
     .line 90
-    invoke-static {}, Ltt2;->n()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->n()Ljava/lang/Class;
 
     .line 91
     .line 92
@@ -255,7 +255,7 @@
 
     .line 109
     .line 110
-    invoke-static {}, Ltt2;->o()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->o()Ljava/lang/Class;
 
     .line 111
     .line 112
@@ -294,7 +294,7 @@
 
     .line 129
     .line 130
-    invoke-static {}, Ltt2;->k()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->k()Ljava/lang/Class;
 
     .line 131
     .line 132
@@ -333,7 +333,7 @@
 
     .line 149
     .line 150
-    invoke-static {}, Ltt2;->p()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->p()Ljava/lang/Class;
 
     .line 151
     .line 152
@@ -372,7 +372,7 @@
 
     .line 169
     .line 170
-    invoke-static {}, Ltt2;->q()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->q()Ljava/lang/Class;
 
     .line 171
     .line 172
@@ -411,7 +411,7 @@
 
     .line 189
     .line 190
-    invoke-static {}, Ltt2;->r()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->r()Ljava/lang/Class;
 
     .line 191
     .line 192
@@ -450,7 +450,7 @@
 
     .line 209
     .line 210
-    invoke-static {}, Ltt2;->s()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->s()Ljava/lang/Class;
 
     .line 211
     .line 212
@@ -489,7 +489,7 @@
 
     .line 229
     .line 230
-    invoke-static {}, Ltt2;->t()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->t()Ljava/lang/Class;
 
     .line 231
     .line 232
@@ -528,7 +528,7 @@
 
     .line 249
     .line 250
-    invoke-static {}, Ltt2;->u()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->u()Ljava/lang/Class;
 
     .line 251
     .line 252
@@ -567,7 +567,7 @@
 
     .line 269
     .line 270
-    invoke-static {}, Ltt2;->v()Ljava/lang/Class;
+    invoke-static {}, Lbk2;->v()Ljava/lang/Class;
 
     .line 271
     .line 272

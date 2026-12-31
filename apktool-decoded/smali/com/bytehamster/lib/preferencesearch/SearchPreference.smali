@@ -1,13 +1,13 @@
 .class public Lcom/bytehamster/lib/preferencesearch/SearchPreference;
 .super Landroidx/preference/Preference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final cjea:Lco2;
+.field public final cjea:Lgp2;
 
 .field public final mpow:Ljava/lang/String;
 
@@ -22,16 +22,16 @@
     .line 2
     .line 3
     .line 4
-    new-instance p1, Lco2;
+    new-instance p1, Lgp2;
 
     .line 5
     .line 6
-    invoke-direct {p1}, Lco2;-><init>()V
+    invoke-direct {p1}, Lgp2;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    iput-object p1, p0, Lcom/bytehamster/lib/preferencesearch/SearchPreference;->cjea:Lco2;
+    iput-object p1, p0, Lcom/bytehamster/lib/preferencesearch/SearchPreference;->cjea:Lgp2;
 
     .line 10
     .line 11
@@ -42,7 +42,7 @@
 
     .line 13
     .line 14
-    sget v0, Lgb2;->searchpreference_preference:I
+    sget v0, Lcc2;->searchpreference_preference:I
 
     .line 15
     .line 16
@@ -59,7 +59,7 @@
     move-result-object v0
 
     .line 23
-    sget v1, Le92;->textHint:I
+    sget v1, Lba2;->textHint:I
 
     .line 24
     .line 25
@@ -130,7 +130,7 @@
     move-result-object v2
 
     .line 58
-    iput-object v2, p1, Lco2;->g:Ljava/lang/String;
+    iput-object v2, p1, Lgp2;->g:Ljava/lang/String;
 
     .line 59
     .line 60
@@ -148,7 +148,7 @@
     move-result-object v0
 
     .line 67
-    sget v2, Le92;->textClearHistory:I
+    sget v2, Lba2;->textClearHistory:I
 
     .line 68
     .line 69
@@ -196,7 +196,7 @@
     move-result-object v2
 
     .line 91
-    iput-object v2, p1, Lco2;->e:Ljava/lang/String;
+    iput-object v2, p1, Lgp2;->e:Ljava/lang/String;
 
     .line 92
     .line 93
@@ -214,7 +214,7 @@
     move-result-object v0
 
     .line 100
-    sget v2, Le92;->textNoResults:I
+    sget v2, Lba2;->textNoResults:I
 
     .line 101
     .line 102
@@ -262,7 +262,7 @@
     move-result-object v2
 
     .line 124
-    iput-object v2, p1, Lco2;->f:Ljava/lang/String;
+    iput-object v2, p1, Lgp2;->f:Ljava/lang/String;
 
     .line 125
     .line 126
@@ -280,7 +280,7 @@
     move-result-object v0
 
     .line 133
-    sget v2, Le92;->textClearInput:I
+    sget v2, Lba2;->textClearInput:I
 
     .line 134
     .line 135
@@ -328,7 +328,7 @@
     move-result-object v2
 
     .line 157
-    iput-object v2, p1, Lco2;->h:Ljava/lang/String;
+    iput-object v2, p1, Lgp2;->h:Ljava/lang/String;
 
     .line 158
     .line 159
@@ -346,7 +346,7 @@
     move-result-object p0
 
     .line 166
-    sget v0, Le92;->textMore:I
+    sget v0, Lba2;->textMore:I
 
     .line 167
     .line 168
@@ -394,7 +394,7 @@
     move-result-object p2
 
     .line 190
-    iput-object p2, p1, Lco2;->i:Ljava/lang/String;
+    iput-object p2, p1, Lgp2;->i:Ljava/lang/String;
 
     .line 191
     .line 192
@@ -409,15 +409,15 @@
 
 
 # virtual methods
-.method public final onBindViewHolder(Lp62;)V
+.method public final onBindViewHolder(Lm72;)V
     .locals 3
 
     .line 1
-    sget v0, Lma2;->search:I
+    sget v0, Lib2;->search:I
 
     .line 2
     .line 3
-    invoke-virtual {p1, v0}, Lp62;->xwzp(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Lm72;->xwzp(I)Landroid/view/View;
 
     .line 4
     .line 5
@@ -461,11 +461,11 @@
     .line 25
     .line 26
     :cond_0
-    sget v0, Lma2;->search_card:I
+    sget v0, Lib2;->search_card:I
 
     .line 27
     .line 28
-    invoke-virtual {p1, v0}, Lp62;->xwzp(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Lm72;->xwzp(I)Landroid/view/View;
 
     .line 29
     .line 30
@@ -503,11 +503,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/bytehamster/lib/preferencesearch/SearchPreference;->cjea:Lco2;
+    iget-object p0, p0, Lcom/bytehamster/lib/preferencesearch/SearchPreference;->cjea:Lgp2;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lco2;->xwzp()Lko2;
+    invoke-virtual {p0}, Lgp2;->rqym()Lop2;
 
     .line 4
     .line 5

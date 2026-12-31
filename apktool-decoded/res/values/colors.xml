@@ -159,6 +159,7 @@
     <color name="tp_card_stroke">#dde2e8</color>
     <color name="tp_chevron">#8a94a3</color>
     <color name="tp_dashed_stroke">#94a3b8</color>
+    <color name="tp_hidden_fg">#b42318</color>
     <color name="tp_icon_amber_bg">#fef3c7</color>
     <color name="tp_icon_amber_fg">#92400e</color>
     <color name="tp_icon_background">#e8edf3</color>

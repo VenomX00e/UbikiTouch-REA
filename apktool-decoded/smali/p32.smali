@@ -1,51 +1,87 @@
-.class public final Lp32;
-.super Lv70;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lp32;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/function/UnaryOperator;
 
 
 # instance fields
-.field public g:F
+.field public final synthetic rqym:Z
 
-.field public h:F
-
-.field public i:I
-
-.field public j:I
-
-.field public k:I
-
-.field public l:F
-
-.field public m:F
-
-.field public n:F
-
-.field public o:F
-
-.field public p:Z
+.field public final synthetic xwzp:I
 
 
-# virtual methods
-.method public final xwzp(Lcj0;)V
+# direct methods
+.method public synthetic constructor <init>(ZI)V
     .locals 0
 
     .line 1
-    check-cast p1, Lq32;
+    iput p2, p0, Lp32;->xwzp:I
 
     .line 2
     .line 3
-    if-nez p1, :cond_0
+    iput-boolean p1, p0, Lp32;->rqym:Z
 
     .line 4
     .line 5
-    return-void
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    :cond_0
-    invoke-virtual {p0, p1}, Lv70;->rqym(Lcj0;)V
-
     .line 7
     .line 8
-    .line 9
     return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lp32;->xwzp:I
+
+    .line 2
+    .line 3
+    iget-boolean p0, p0, Lp32;->rqym:Z
+
+    .line 4
+    .line 5
+    check-cast p1, Ln32;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    iput-boolean p0, p1, Ln32;->cjea:Z
+
+    .line 11
+    .line 12
+    return-object p1
+
+    .line 13
+    :pswitch_0
+    iput-boolean p0, p1, Ln32;->rqym:Z
+
+    .line 14
+    .line 15
+    return-object p1
+
+    .line 16
+    :pswitch_1
+    iput-boolean p0, p1, Ln32;->xwzp:Z
+
+    .line 17
+    .line 18
+    return-object p1
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

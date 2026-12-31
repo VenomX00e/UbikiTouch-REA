@@ -1,18 +1,14 @@
 .class public final Lkn;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final nvkl:Ljava/util/Set;
-
-.field public final rqym:J
-
 .field public final xwzp:J
 
 
 # direct methods
-.method public constructor <init>(JJLjava/util/Set;)V
+.method public constructor <init>(J)V
     .locals 0
 
     .line 1
@@ -25,21 +21,194 @@
 
     .line 5
     .line 6
-    iput-wide p3, p0, Lkn;->rqym:J
+    return-void
+.end method
+
+.method public static xwzp(Ljava/io/BufferedReader;)Lkn;
+    .locals 3
+
+    .line 1
+    new-instance v0, Landroid/util/JsonReader;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Landroid/util/JsonReader;-><init>(Ljava/io/Reader;)V
+
+    .line 4
+    .line 5
+    .line 6
+    :try_start_0
+    invoke-virtual {v0}, Landroid/util/JsonReader;->beginObject()V
 
     .line 7
     .line 8
-    iput-object p5, p0, Lkn;->nvkl:Ljava/util/Set;
-
     .line 9
+    :goto_0
+    invoke-virtual {v0}, Landroid/util/JsonReader;->hasNext()Z
+
     .line 10
-    return-void
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    if-eqz p0, :cond_2
+
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Landroid/util/JsonReader;->nextName()Ljava/lang/String;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    const-string v1, "nextRequestWaitMillis"
+
+    .line 20
+    .line 21
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p0
+
+    .line 25
+    if-eqz p0, :cond_1
+
+    .line 26
+    .line 27
+    invoke-virtual {v0}, Landroid/util/JsonReader;->peek()Landroid/util/JsonToken;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p0
+
+    .line 31
+    sget-object v1, Landroid/util/JsonToken;->STRING:Landroid/util/JsonToken;
+
+    .line 32
+    .line 33
+    if-ne p0, v1, :cond_0
+
+    .line 34
+    .line 35
+    invoke-virtual {v0}, Landroid/util/JsonReader;->nextString()Ljava/lang/String;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object p0
+
+    .line 39
+    invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-wide v1
+
+    .line 43
+    new-instance p0, Lkn;
+
+    .line 44
+    .line 45
+    invoke-direct {p0, v1, v2}, Lkn;-><init>(J)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Landroid/util/JsonReader;->close()V
+
+    .line 49
+    .line 50
+    .line 51
+    return-object p0
+
+    .line 52
+    :catchall_0
+    move-exception p0
+
+    .line 53
+    goto :goto_1
+
+    .line 54
+    :cond_0
+    :try_start_1
+    invoke-virtual {v0}, Landroid/util/JsonReader;->nextLong()J
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-wide v1
+
+    .line 58
+    new-instance p0, Lkn;
+
+    .line 59
+    .line 60
+    invoke-direct {p0, v1, v2}, Lkn;-><init>(J)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-virtual {v0}, Landroid/util/JsonReader;->close()V
+
+    .line 64
+    .line 65
+    .line 66
+    return-object p0
+
+    .line 67
+    :cond_1
+    :try_start_2
+    invoke-virtual {v0}, Landroid/util/JsonReader;->skipValue()V
+
+    .line 68
+    .line 69
+    .line 70
+    goto :goto_0
+
+    .line 71
+    :cond_2
+    new-instance p0, Ljava/io/IOException;
+
+    .line 72
+    .line 73
+    const-string v1, "Response is missing nextRequestWaitMillis field."
+
+    .line 74
+    .line 75
+    invoke-direct {p0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 76
+    .line 77
+    .line 78
+    throw p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 79
+    :goto_1
+    invoke-virtual {v0}, Landroid/util/JsonReader;->close()V
+
+    .line 80
+    .line 81
+    .line 82
+    throw p0
 .end method
 
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 7
+    .locals 5
 
     .line 1
     const/4 v0, 0x1
@@ -72,130 +241,56 @@
 
     .line 13
     .line 14
-    iget-wide v5, p1, Lkn;->xwzp:J
+    iget-wide p0, p1, Lkn;->xwzp:J
 
     .line 15
     .line 16
-    cmp-long v1, v3, v5
+    cmp-long p0, v3, p0
 
     .line 17
     .line 18
-    if-nez v1, :cond_1
+    if-nez p0, :cond_1
 
     .line 19
     .line 20
-    iget-wide v3, p0, Lkn;->rqym:J
-
-    .line 21
-    .line 22
-    iget-wide v5, p1, Lkn;->rqym:J
-
-    .line 23
-    .line 24
-    cmp-long v1, v3, v5
-
-    .line 25
-    .line 26
-    if-nez v1, :cond_1
-
-    .line 27
-    .line 28
-    iget-object p0, p0, Lkn;->nvkl:Ljava/util/Set;
-
-    .line 29
-    .line 30
-    iget-object p1, p1, Lkn;->nvkl:Ljava/util/Set;
-
-    .line 31
-    .line 32
-    invoke-interface {p0, p1}, Ljava/util/Set;->equals(Ljava/lang/Object;)Z
-
-    .line 33
-    .line 34
-    .line 35
-    move-result p0
-
-    .line 36
-    if-eqz p0, :cond_1
-
-    .line 37
-    .line 38
     return v0
 
-    .line 39
+    .line 21
     :cond_1
     return v2
 .end method
 
 .method public final hashCode()I
-    .locals 7
+    .locals 5
 
     .line 1
-    iget-wide v0, p0, Lkn;->xwzp:J
+    const/16 v0, 0x20
 
     .line 2
     .line 3
-    const/16 v2, 0x20
+    iget-wide v1, p0, Lkn;->xwzp:J
 
     .line 4
     .line 5
-    ushr-long v3, v0, v2
+    ushr-long v3, v1, v0
 
     .line 6
     .line 7
-    xor-long/2addr v0, v3
+    xor-long v0, v3, v1
 
     .line 8
-    long-to-int v0, v0
-
     .line 9
-    const v1, 0xf4243
+    long-to-int p0, v0
 
     .line 10
+    const v0, 0xf4243
+
     .line 11
     .line 12
-    xor-int/2addr v0, v1
-
     .line 13
-    mul-int/2addr v0, v1
-
-    .line 14
-    iget-wide v3, p0, Lkn;->rqym:J
-
-    .line 15
-    .line 16
-    ushr-long v5, v3, v2
-
-    .line 17
-    .line 18
-    xor-long v2, v5, v3
-
-    .line 19
-    .line 20
-    long-to-int v2, v2
-
-    .line 21
-    xor-int/2addr v0, v2
-
-    .line 22
-    mul-int/2addr v0, v1
-
-    .line 23
-    iget-object p0, p0, Lkn;->nvkl:Ljava/util/Set;
-
-    .line 24
-    .line 25
-    invoke-interface {p0}, Ljava/util/Set;->hashCode()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p0
-
-    .line 29
     xor-int/2addr p0, v0
 
-    .line 30
+    .line 14
     return p0
 .end method
 
@@ -207,7 +302,7 @@
 
     .line 2
     .line 3
-    const-string v1, "ConfigValue{delta="
+    const-string v1, "LogResponse{nextRequestWaitMillis="
 
     .line 4
     .line 5
@@ -225,58 +320,22 @@
     .line 11
     .line 12
     .line 13
-    const-string v1, ", maxAllowedDelay="
+    const-string p0, "}"
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
     .line 18
-    iget-wide v1, p0, Lkn;->rqym:J
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
     .line 21
-    .line 22
-    .line 23
-    const-string v1, ", flags="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object p0, p0, Lkn;->nvkl:Ljava/util/Set;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string p0, "}"
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 39
-    .line 40
-    .line 41
     move-result-object p0
 
-    .line 42
+    .line 22
     return-object p0
 .end method

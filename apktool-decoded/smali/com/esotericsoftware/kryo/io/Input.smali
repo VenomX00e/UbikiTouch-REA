@@ -1,6 +1,6 @@
 .class public Lcom/esotericsoftware/kryo/io/Input;
 .super Ljava/io/InputStream;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -89,7 +89,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -117,7 +117,7 @@
     :cond_0
     const-string p0, "inputStream cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -2824,7 +2824,7 @@
 
     .line 49
     .line 50
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 51
     .line 52
@@ -3059,7 +3059,7 @@
 
     .line 40
     .line 41
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 42
     .line 43
@@ -5100,7 +5100,7 @@
 
     .line 90
     .line 91
-    invoke-static {v0, p0, p1}, Ls30;->b(Ljava/lang/String;II)V
+    invoke-static {v0, p0, p1}, Lv30;->d(Ljava/lang/String;II)V
 
     .line 92
     .line 93
@@ -5199,7 +5199,7 @@
 
     .line 22
     .line 23
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 24
     .line 25

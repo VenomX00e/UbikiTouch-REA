@@ -1,6 +1,6 @@
 .class public Lcom/appyvet/materialrangebar/RangeBar;
 .super Landroid/view/View;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -24,15 +24,15 @@
 
 .field public J:I
 
-.field public K:Lz32;
+.field public K:Lw42;
 
-.field public L:Lz32;
+.field public L:Lw42;
 
-.field public M:Lyo;
+.field public M:Lcp;
 
-.field public N:Lr20;
+.field public N:Lu20;
 
-.field public O:Lnd2;
+.field public O:Lie2;
 
 .field public final P:Ljava/util/HashMap;
 
@@ -120,7 +120,7 @@
 
 .field public final q:I
 
-.field public q0:Lpd2;
+.field public q0:Lke2;
 
 .field public final r:I
 
@@ -499,7 +499,7 @@
 
     .line 173
     .line 174
-    new-instance v4, Ly90;
+    new-instance v4, Lfa0;
 
     .line 175
     .line 176
@@ -507,12 +507,12 @@
 
     .line 177
     .line 178
-    invoke-direct {v4, v2}, Ly90;-><init>(I)V
+    invoke-direct {v4, v2}, Lfa0;-><init>(I)V
 
     .line 179
     .line 180
     .line 181
-    iput-object v4, v1, Lcom/appyvet/materialrangebar/RangeBar;->q0:Lpd2;
+    iput-object v4, v1, Lcom/appyvet/materialrangebar/RangeBar;->q0:Lke2;
 
     .line 182
     .line 183
@@ -538,7 +538,7 @@
     .line 193
     .line 194
     :cond_0
-    sget-object v2, Loc2;->RangeBar:[I
+    sget-object v2, Lkd2;->RangeBar:[I
 
     .line 195
     .line 196
@@ -559,7 +559,7 @@
 
     .line 204
     :try_start_0
-    sget v4, Loc2;->RangeBar_mrb_tickStart:I
+    sget v4, Lkd2;->RangeBar_mrb_tickStart:I
 
     .line 205
     .line 206
@@ -571,7 +571,7 @@
     move-result v4
 
     .line 210
-    sget v5, Loc2;->RangeBar_mrb_tickEnd:I
+    sget v5, Lkd2;->RangeBar_mrb_tickEnd:I
 
     .line 211
     .line 212
@@ -583,7 +583,7 @@
     move-result v5
 
     .line 216
-    sget v9, Loc2;->RangeBar_mrb_tickInterval:I
+    sget v9, Lkd2;->RangeBar_mrb_tickInterval:I
 
     .line 217
     .line 218
@@ -595,7 +595,7 @@
     move-result v9
 
     .line 222
-    sget v11, Loc2;->RangeBar_mrb_minThumbDistance:I
+    sget v11, Lkd2;->RangeBar_mrb_minThumbDistance:I
 
     .line 223
     .line 224
@@ -662,7 +662,7 @@
 
     .line 251
     .line 252
-    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
@@ -722,7 +722,7 @@
     .line 275
     .line 276
     :try_start_3
-    invoke-interface/range {v0 .. v5}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v0 .. v5}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 277
     .line 278
@@ -801,7 +801,7 @@
 
     .line 305
     :goto_1
-    sget v0, Loc2;->RangeBar_mrb_tickHeight:I
+    sget v0, Lkd2;->RangeBar_mrb_tickHeight:I
 
     .line 306
     .line 307
@@ -825,7 +825,7 @@
 
     .line 316
     .line 317
-    sget v0, Loc2;->RangeBar_mrb_barWeight:I
+    sget v0, Lkd2;->RangeBar_mrb_barWeight:I
 
     .line 318
     .line 319
@@ -849,7 +849,7 @@
 
     .line 328
     .line 329
-    sget v0, Loc2;->RangeBar_mrb_thumbSize:I
+    sget v0, Lkd2;->RangeBar_mrb_thumbSize:I
 
     .line 330
     .line 331
@@ -873,7 +873,7 @@
 
     .line 340
     .line 341
-    sget v0, Loc2;->RangeBar_mrb_thumbBoundarySize:I
+    sget v0, Lkd2;->RangeBar_mrb_thumbBoundarySize:I
 
     .line 342
     .line 343
@@ -897,7 +897,7 @@
 
     .line 352
     .line 353
-    sget v0, Loc2;->RangeBar_mrb_connectingLineWeight:I
+    sget v0, Lkd2;->RangeBar_mrb_connectingLineWeight:I
 
     .line 354
     .line 355
@@ -921,7 +921,7 @@
 
     .line 364
     .line 365
-    sget v0, Loc2;->RangeBar_mrb_pinRadius:I
+    sget v0, Lkd2;->RangeBar_mrb_pinRadius:I
 
     .line 366
     .line 367
@@ -949,7 +949,7 @@
 
     .line 378
     .line 379
-    sget v0, Loc2;->RangeBar_mrb_pinPadding:I
+    sget v0, Lkd2;->RangeBar_mrb_pinPadding:I
 
     .line 380
     .line 381
@@ -973,7 +973,7 @@
 
     .line 390
     .line 391
-    sget v0, Loc2;->RangeBar_mrb_rangeBarPaddingBottom:I
+    sget v0, Lkd2;->RangeBar_mrb_rangeBarPaddingBottom:I
 
     .line 392
     .line 393
@@ -1001,7 +1001,7 @@
 
     .line 404
     .line 405
-    sget v0, Loc2;->RangeBar_mrb_rangeBarColor:I
+    sget v0, Lkd2;->RangeBar_mrb_rangeBarColor:I
 
     .line 406
     .line 407
@@ -1022,7 +1022,7 @@
 
     .line 415
     .line 416
-    sget v0, Loc2;->RangeBar_mrb_pinTextColor:I
+    sget v0, Lkd2;->RangeBar_mrb_pinTextColor:I
 
     .line 417
     .line 418
@@ -1041,7 +1041,7 @@
 
     .line 424
     .line 425
-    sget v0, Loc2;->RangeBar_mrb_pinColor:I
+    sget v0, Lkd2;->RangeBar_mrb_pinColor:I
 
     .line 426
     .line 427
@@ -1070,7 +1070,7 @@
 
     .line 439
     .line 440
-    sget v0, Loc2;->RangeBar_mrb_thumbColor:I
+    sget v0, Lkd2;->RangeBar_mrb_thumbColor:I
 
     .line 441
     .line 442
@@ -1086,7 +1086,7 @@
 
     .line 447
     .line 448
-    sget v2, Loc2;->RangeBar_mrb_leftThumbColor:I
+    sget v2, Lkd2;->RangeBar_mrb_leftThumbColor:I
 
     .line 449
     .line 450
@@ -1102,7 +1102,7 @@
 
     .line 455
     .line 456
-    sget v0, Loc2;->RangeBar_mrb_rightThumbColor:I
+    sget v0, Lkd2;->RangeBar_mrb_rightThumbColor:I
 
     .line 457
     .line 458
@@ -1122,7 +1122,7 @@
 
     .line 465
     .line 466
-    sget v0, Loc2;->RangeBar_mrb_thumbBoundaryColor:I
+    sget v0, Lkd2;->RangeBar_mrb_thumbBoundaryColor:I
 
     .line 467
     .line 468
@@ -1171,7 +1171,7 @@
 
     .line 490
     .line 491
-    sget v0, Loc2;->RangeBar_mrb_tickDefaultColor:I
+    sget v0, Lkd2;->RangeBar_mrb_tickDefaultColor:I
 
     .line 492
     .line 493
@@ -1195,7 +1195,7 @@
 
     .line 502
     .line 503
-    sget v0, Loc2;->RangeBar_mrb_tickColors:I
+    sget v0, Lkd2;->RangeBar_mrb_tickColors:I
 
     .line 504
     .line 505
@@ -1349,7 +1349,7 @@
 
     .line 575
     .line 576
-    sget v0, Loc2;->RangeBar_mrb_tickLabelColor:I
+    sget v0, Lkd2;->RangeBar_mrb_tickLabelColor:I
 
     .line 577
     .line 578
@@ -1374,7 +1374,7 @@
 
     .line 588
     .line 589
-    sget v0, Loc2;->RangeBar_mrb_tickLabelSelectedColor:I
+    sget v0, Lkd2;->RangeBar_mrb_tickLabelSelectedColor:I
 
     .line 590
     .line 591
@@ -1398,7 +1398,7 @@
 
     .line 600
     .line 601
-    sget v0, Loc2;->RangeBar_mrb_tickBottomLabels:I
+    sget v0, Lkd2;->RangeBar_mrb_tickBottomLabels:I
 
     .line 602
     .line 603
@@ -1414,7 +1414,7 @@
 
     .line 608
     .line 609
-    sget v0, Loc2;->RangeBar_mrb_tickTopLabels:I
+    sget v0, Lkd2;->RangeBar_mrb_tickTopLabels:I
 
     .line 610
     .line 611
@@ -1430,7 +1430,7 @@
 
     .line 616
     .line 617
-    sget v0, Loc2;->RangeBar_mrb_tickDefaultLabel:I
+    sget v0, Lkd2;->RangeBar_mrb_tickDefaultLabel:I
 
     .line 618
     .line 619
@@ -1462,7 +1462,7 @@
 
     .line 630
     .line 631
-    sget v0, Loc2;->RangeBar_mrb_connectingLineColor:I
+    sget v0, Lkd2;->RangeBar_mrb_connectingLineColor:I
 
     .line 632
     .line 633
@@ -1483,7 +1483,7 @@
 
     .line 641
     .line 642
-    sget v2, Loc2;->RangeBar_mrb_connectingLineColors:I
+    sget v2, Lkd2;->RangeBar_mrb_connectingLineColors:I
 
     .line 643
     .line 644
@@ -1637,7 +1637,7 @@
 
     .line 717
     .line 718
-    sget v0, Loc2;->RangeBar_mrb_rangeBar:I
+    sget v0, Lkd2;->RangeBar_mrb_rangeBar:I
 
     .line 719
     .line 720
@@ -1653,7 +1653,7 @@
 
     .line 725
     .line 726
-    sget v0, Loc2;->RangeBar_mrb_temporaryPins:I
+    sget v0, Lkd2;->RangeBar_mrb_temporaryPins:I
 
     .line 727
     .line 728
@@ -1669,7 +1669,7 @@
 
     .line 733
     .line 734
-    sget v0, Loc2;->RangeBar_mrb_rangeBar_rounded:I
+    sget v0, Lkd2;->RangeBar_mrb_rangeBar_rounded:I
 
     .line 735
     .line 736
@@ -1692,7 +1692,7 @@
 
     .line 744
     .line 745
-    sget v2, Loc2;->RangeBar_mrb_pinMinFont:I
+    sget v2, Lkd2;->RangeBar_mrb_pinMinFont:I
 
     .line 746
     .line 747
@@ -1712,7 +1712,7 @@
 
     .line 754
     .line 755
-    sget v2, Loc2;->RangeBar_mrb_pinMaxFont:I
+    sget v2, Lkd2;->RangeBar_mrb_pinMaxFont:I
 
     .line 756
     .line 757
@@ -1736,7 +1736,7 @@
 
     .line 766
     .line 767
-    sget v2, Loc2;->RangeBar_mrb_tickLabelSize:I
+    sget v2, Lkd2;->RangeBar_mrb_tickLabelSize:I
 
     .line 768
     .line 769
@@ -1755,7 +1755,7 @@
 
     .line 775
     .line 776
-    sget v0, Loc2;->RangeBar_mrb_rangeBar:I
+    sget v0, Lkd2;->RangeBar_mrb_rangeBar:I
 
     .line 777
     .line 778
@@ -1771,7 +1771,7 @@
 
     .line 783
     .line 784
-    sget v0, Loc2;->RangeBar_mrb_onlyOnDrag:I
+    sget v0, Lkd2;->RangeBar_mrb_onlyOnDrag:I
 
     .line 785
     .line 786
@@ -1910,11 +1910,11 @@
 
     .line 5
     .line 6
-    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 7
     .line 8
-    iget-boolean v3, v2, Lz32;->mpow:Z
+    iget-boolean v3, v2, Lw42;->mpow:Z
 
     .line 9
     .line 10
@@ -1922,7 +1922,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p0, v2}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lz32;)V
+    invoke-virtual {p0, v2}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lw42;)V
 
     .line 13
     .line 14
@@ -1937,11 +1937,11 @@
     .line 17
     .line 18
     :cond_1
-    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 19
     .line 20
-    iget-boolean v3, v2, Lz32;->mpow:Z
+    iget-boolean v3, v2, Lw42;->mpow:Z
 
     .line 21
     .line 22
@@ -1949,7 +1949,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p0, v2}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lz32;)V
+    invoke-virtual {p0, v2}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lw42;)V
 
     .line 25
     .line 26
@@ -1973,15 +1973,15 @@
 
     .line 34
     .line 35
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 36
     .line 37
-    iget v0, v0, Lz32;->b:F
+    iget v0, v0, Lw42;->b:F
 
     .line 38
     .line 39
-    iget v2, v2, Lz32;->b:F
+    iget v2, v2, Lw42;->b:F
 
     .line 40
     .line 41
@@ -2018,11 +2018,11 @@
     .line 55
     :cond_4
     :goto_1
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 56
     .line 57
-    iget v0, v0, Lz32;->b:F
+    iget v0, v0, Lw42;->b:F
 
     .line 58
     .line 59
@@ -2113,15 +2113,15 @@
 
     .line 95
     .line 96
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 97
     .line 98
-    iput p1, v0, Lz32;->b:F
+    iput p1, v0, Lw42;->b:F
 
     .line 99
     .line 100
-    invoke-virtual {p0, v0}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lz32;)V
+    invoke-virtual {p0, v0}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lw42;)V
 
     .line 101
     .line 102
@@ -2130,15 +2130,15 @@
 
     .line 104
     :cond_8
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 105
     .line 106
-    iput p1, v0, Lz32;->b:F
+    iput p1, v0, Lw42;->b:F
 
     .line 107
     .line 108
-    invoke-virtual {p0, v0}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lz32;)V
+    invoke-virtual {p0, v0}, Lcom/appyvet/materialrangebar/RangeBar;->c(Lw42;)V
 
     .line 109
     .line 110
@@ -2152,15 +2152,15 @@
 
     .line 114
     .line 115
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 116
     .line 117
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 118
     .line 119
-    invoke-virtual {p1, v0}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {p1, v0}, Lcp;->nvkl(Lw42;)I
 
     .line 120
     .line 121
@@ -2179,15 +2179,15 @@
 
     .line 126
     :goto_6
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 127
     .line 128
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 129
     .line 130
-    invoke-virtual {p1, v0}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {p1, v0}, Lcp;->nvkl(Lw42;)I
 
     .line 131
     .line 132
@@ -2220,7 +2220,7 @@
 
     .line 145
     .line 146
-    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 147
     .line 148
@@ -2251,7 +2251,7 @@
     move-object v3, p0
 
     .line 161
-    invoke-interface/range {v2 .. v7}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v2 .. v7}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 162
     .line 163
@@ -2261,7 +2261,7 @@
 
     .line 165
     .line 166
-    iget-object p0, v3, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object p0, v3, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 167
     .line 168
@@ -2269,7 +2269,7 @@
 
     .line 169
     .line 170
-    invoke-interface {p0, v3}, Lnd2;->onTouchEnded(Lcom/appyvet/materialrangebar/RangeBar;)V
+    invoke-interface {p0, v3}, Lie2;->onTouchEnded(Lcom/appyvet/materialrangebar/RangeBar;)V
 
     .line 171
     .line 172
@@ -2278,7 +2278,7 @@
     return-void
 .end method
 
-.method public final b(Lz32;)V
+.method public final b(Lw42;)V
     .locals 5
 
     .line 1
@@ -2339,11 +2339,11 @@
     move-result-object v0
 
     .line 27
-    new-instance v3, Lmd2;
+    new-instance v3, Lhe2;
 
     .line 28
     .line 29
-    invoke-direct {v3, p0, v1, p1}, Lmd2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v3, p0, v1, p1}, Lhe2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 30
     .line 31
@@ -2359,11 +2359,11 @@
     .line 37
     .line 38
     :cond_1
-    iput-boolean v2, p1, Lz32;->mpow:Z
+    iput-boolean v2, p1, Lw42;->mpow:Z
 
     .line 39
     .line 40
-    iput-boolean v2, p1, Lz32;->s:Z
+    iput-boolean v2, p1, Lw42;->s:Z
 
     .line 41
     .line 42
@@ -2412,15 +2412,15 @@
     return p0
 .end method
 
-.method public final c(Lz32;)V
+.method public final c(Lw42;)V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {v0, p1}, Lcp;->nvkl(Lw42;)I
 
     .line 4
     .line 5
@@ -2428,14 +2428,14 @@
     move-result v1
 
     .line 7
-    iget v2, v0, Lyo;->bgdu:F
+    iget v2, v0, Lcp;->bgdu:F
 
     .line 8
     .line 9
     int-to-float v1, v1
 
     .line 10
-    iget v0, v0, Lyo;->b:F
+    iget v0, v0, Lcp;->b:F
 
     .line 11
     .line 12
@@ -2445,15 +2445,15 @@
     add-float/2addr v1, v2
 
     .line 14
-    iput v1, p1, Lz32;->b:F
+    iput v1, p1, Lw42;->b:F
 
     .line 15
     .line 16
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 17
     .line 18
-    invoke-virtual {v0, p1}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {v0, p1}, Lcp;->nvkl(Lw42;)I
 
     .line 19
     .line 20
@@ -2469,7 +2469,7 @@
     move-result-object v0
 
     .line 26
-    iput-object v0, p1, Lz32;->e:Ljava/lang/String;
+    iput-object v0, p1, Lw42;->e:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -2517,11 +2517,11 @@
     move-result-object v0
 
     .line 48
-    new-instance v2, Lmd2;
+    new-instance v2, Lhe2;
 
     .line 49
     .line 50
-    invoke-direct {v2, p0, v3, p1}, Lmd2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v2, p0, v3, p1}, Lhe2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 51
     .line 52
@@ -2546,22 +2546,22 @@
     .line 62
     .line 63
     :goto_0
-    iput-boolean v1, p1, Lz32;->mpow:Z
+    iput-boolean v1, p1, Lw42;->mpow:Z
 
     .line 64
     .line 65
     return-void
 .end method
 
-.method public final cjea(Lz32;F)V
+.method public final cjea(Lw42;F)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 2
     .line 3
-    iget v1, v0, Lyo;->bgdu:F
+    iget v1, v0, Lcp;->bgdu:F
 
     .line 4
     .line 5
@@ -2573,7 +2573,7 @@
 
     .line 8
     .line 9
-    iget v0, v0, Lyo;->cjea:F
+    iget v0, v0, Lcp;->cjea:F
 
     .line 10
     .line 11
@@ -2593,7 +2593,7 @@
 
     .line 17
     .line 18
-    iput p2, p1, Lz32;->b:F
+    iput p2, p1, Lw42;->b:F
 
     .line 19
     .line 20
@@ -2702,7 +2702,7 @@
     .line 41
     .line 42
     .line 43
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 44
     .line 45
@@ -2741,7 +2741,7 @@
     move-object v1, p0
 
     .line 62
-    invoke-interface/range {v0 .. v5}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v0 .. v5}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 63
     .line 64
@@ -2754,7 +2754,7 @@
 
     .line 67
     :goto_0
-    iget-object p0, v1, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object p0, v1, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 68
     .line 69
@@ -2762,7 +2762,7 @@
 
     .line 70
     .line 71
-    invoke-interface {p0, v1}, Lnd2;->onTouchEnded(Lcom/appyvet/materialrangebar/RangeBar;)V
+    invoke-interface {p0, v1}, Lie2;->onTouchEnded(Lcom/appyvet/materialrangebar/RangeBar;)V
 
     .line 72
     .line 73
@@ -2950,7 +2950,7 @@
     add-int/2addr v2, v1
 
     .line 30
-    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 31
     .line 32
@@ -2965,18 +2965,18 @@
     move-result v0
 
     .line 37
-    iget v3, v1, Lyo;->bgdu:F
+    iget v3, v1, Lcp;->bgdu:F
 
     .line 38
     .line 39
-    iget v4, v1, Lyo;->cjea:F
+    iget v4, v1, Lcp;->cjea:F
 
     .line 40
     .line 41
     sub-float/2addr v4, v3
 
     .line 42
-    iget v1, v1, Lyo;->a:I
+    iget v1, v1, Lcp;->a:I
 
     .line 43
     .line 44
@@ -2999,7 +2999,7 @@
 
     .line 50
     .line 51
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 52
     .line 53
@@ -3023,18 +3023,18 @@
     move-result v1
 
     .line 63
-    iget v2, v0, Lyo;->bgdu:F
+    iget v2, v0, Lcp;->bgdu:F
 
     .line 64
     .line 65
-    iget v3, v0, Lyo;->cjea:F
+    iget v3, v0, Lcp;->cjea:F
 
     .line 66
     .line 67
     sub-float/2addr v3, v2
 
     .line 68
-    iget v0, v0, Lyo;->a:I
+    iget v0, v0, Lcp;->a:I
 
     .line 69
     .line 70
@@ -3238,7 +3238,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 4
     .line 5
@@ -3246,7 +3246,7 @@
 
     .line 6
     .line 7
-    iget-boolean v0, v1, Lz32;->mpow:Z
+    iget-boolean v0, v1, Lw42;->mpow:Z
 
     .line 8
     .line 9
@@ -3254,11 +3254,11 @@
 
     .line 10
     .line 11
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 12
     .line 13
-    invoke-virtual {v0, p1, p2}, Lz32;->rqym(FF)Z
+    invoke-virtual {v0, p1, p2}, Lw42;->rqym(FF)Z
 
     .line 14
     .line 15
@@ -3270,11 +3270,11 @@
 
     .line 18
     .line 19
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 20
     .line 21
-    invoke-virtual {p0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->b(Lz32;)V
+    invoke-virtual {p0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->b(Lw42;)V
 
     .line 22
     .line 23
@@ -3283,11 +3283,11 @@
 
     .line 25
     :cond_0
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 26
     .line 27
-    iget-boolean v0, v0, Lz32;->mpow:Z
+    iget-boolean v0, v0, Lw42;->mpow:Z
 
     .line 28
     .line 29
@@ -3295,11 +3295,11 @@
 
     .line 30
     .line 31
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 32
     .line 33
-    invoke-virtual {v0, p1, p2}, Lz32;->rqym(FF)Z
+    invoke-virtual {v0, p1, p2}, Lw42;->rqym(FF)Z
 
     .line 34
     .line 35
@@ -3311,11 +3311,11 @@
 
     .line 38
     .line 39
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 40
     .line 41
-    invoke-virtual {p0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->b(Lz32;)V
+    invoke-virtual {p0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->b(Lw42;)V
 
     .line 42
     .line 43
@@ -3324,7 +3324,7 @@
 
     .line 45
     :cond_1
-    invoke-virtual {v1, p1, p2}, Lz32;->rqym(FF)Z
+    invoke-virtual {v1, p1, p2}, Lw42;->rqym(FF)Z
 
     .line 46
     .line 47
@@ -3336,11 +3336,11 @@
 
     .line 50
     .line 51
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 52
     .line 53
-    invoke-virtual {p0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->b(Lz32;)V
+    invoke-virtual {p0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->b(Lw42;)V
 
     .line 54
     .line 55
@@ -3354,7 +3354,7 @@
 
     .line 58
     .line 59
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 60
     .line 61
@@ -3362,7 +3362,7 @@
 
     .line 62
     .line 63
-    invoke-interface {p1, p0}, Lnd2;->onTouchStarted(Lcom/appyvet/materialrangebar/RangeBar;)V
+    invoke-interface {p1, p0}, Lie2;->onTouchStarted(Lcom/appyvet/materialrangebar/RangeBar;)V
 
     .line 64
     .line 65
@@ -3441,16 +3441,16 @@
 
     .line 29
     .line 30
-    new-instance v0, Lz32;
+    new-instance v0, Lw42;
 
     .line 31
     .line 32
-    invoke-direct {v0, v1}, Lz32;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Lw42;-><init>(Landroid/content/Context;)V
 
     .line 33
     .line 34
     .line 35
-    iput-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iput-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 36
     .line 37
@@ -3490,22 +3490,22 @@
 
     .line 54
     .line 55
-    invoke-virtual/range {v0 .. v12}, Lz32;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
+    invoke-virtual/range {v0 .. v12}, Lw42;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
 
     .line 56
     .line 57
     .line 58
     :cond_1
-    new-instance v0, Lz32;
+    new-instance v0, Lw42;
 
     .line 59
     .line 60
-    invoke-direct {v0, v1}, Lz32;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Lw42;-><init>(Landroid/content/Context;)V
 
     .line 61
     .line 62
     .line 63
-    iput-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iput-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 64
     .line 65
@@ -3545,7 +3545,7 @@
 
     .line 82
     .line 83
-    invoke-virtual/range {v0 .. v12}, Lz32;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
+    invoke-virtual/range {v0 .. v12}, Lw42;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
 
     .line 84
     .line 85
@@ -3574,7 +3574,7 @@
 
     .line 97
     .line 98
-    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 99
     .line 100
@@ -3605,7 +3605,7 @@
     add-float/2addr v4, v0
 
     .line 111
-    iput v4, v2, Lz32;->b:F
+    iput v4, v2, Lw42;->b:F
 
     .line 112
     .line 113
@@ -3617,12 +3617,12 @@
     move-result-object v3
 
     .line 117
-    iput-object v3, v2, Lz32;->e:Ljava/lang/String;
+    iput-object v3, v2, Lw42;->e:Ljava/lang/String;
 
     .line 118
     .line 119
     :cond_2
-    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v2, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 120
     .line 121
@@ -3653,7 +3653,7 @@
     add-float/2addr v4, v0
 
     .line 132
-    iput v4, v2, Lz32;->b:F
+    iput v4, v2, Lw42;->b:F
 
     .line 133
     .line 134
@@ -3665,7 +3665,7 @@
     move-result-object v0
 
     .line 138
-    iput-object v0, v2, Lz32;->e:Ljava/lang/String;
+    iput-object v0, v2, Lw42;->e:Ljava/lang/String;
 
     .line 139
     .line 140
@@ -3690,23 +3690,23 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v1, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 7
     .line 8
-    iget v2, v1, Lyo;->bgdu:F
+    iget v2, v1, Lcp;->bgdu:F
 
     .line 9
     .line 10
-    iget v3, v1, Lyo;->mpow:F
+    iget v3, v1, Lcp;->mpow:F
 
     .line 11
     .line 12
-    iget v4, v1, Lyo;->cjea:F
+    iget v4, v1, Lcp;->cjea:F
 
     .line 13
     .line 14
-    iget-object v6, v1, Lyo;->rqym:Landroid/graphics/Paint;
+    iget-object v6, v1, Lcp;->rqym:Landroid/graphics/Paint;
 
     .line 15
     .line 16
@@ -3726,7 +3726,7 @@
 
     .line 23
     .line 24
-    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->N:Lr20;
+    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->N:Lu20;
 
     .line 25
     .line 26
@@ -3734,15 +3734,15 @@
 
     .line 27
     .line 28
-    iget-object v1, v0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v1, v0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 29
     .line 30
-    iget-object v3, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v3, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 31
     .line 32
-    iget-object v6, v2, Lr20;->nvkl:Landroid/graphics/Paint;
+    iget-object v6, v2, Lu20;->nvkl:Landroid/graphics/Paint;
 
     .line 33
     .line 34
@@ -3757,7 +3757,7 @@
     int-to-float v10, v4
 
     .line 39
-    iget v9, v2, Lr20;->tfhs:F
+    iget v9, v2, Lu20;->tfhs:F
 
     .line 40
     .line 41
@@ -3765,11 +3765,11 @@
 
     .line 42
     .line 43
-    iget-object v12, v2, Lr20;->xwzp:[I
+    iget-object v12, v2, Lu20;->xwzp:[I
 
     .line 44
     .line 45
-    iget-object v13, v2, Lr20;->rqym:[F
+    iget-object v13, v2, Lu20;->rqym:[F
 
     .line 46
     .line 47
@@ -3793,15 +3793,15 @@
     .line 55
     .line 56
     .line 57
-    iget v1, v1, Lz32;->b:F
+    iget v1, v1, Lw42;->b:F
 
     .line 58
     .line 59
-    iget v2, v2, Lr20;->tfhs:F
+    iget v2, v2, Lu20;->tfhs:F
 
     .line 60
     .line 61
-    iget v4, v3, Lz32;->b:F
+    iget v4, v3, Lw42;->b:F
 
     .line 62
     .line 63
@@ -3831,7 +3831,7 @@
 
     .line 74
     .line 75
-    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 76
     .line 77
@@ -3839,25 +3839,25 @@
 
     .line 78
     .line 79
-    iget-object v4, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v4, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 80
     .line 81
-    iget-object v5, v0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v5, v0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 82
     .line 83
-    invoke-virtual {v2, v1, v3, v4, v5}, Lyo;->rqym(Landroid/graphics/Canvas;FLz32;Lz32;)V
+    invoke-virtual {v2, v1, v3, v4, v5}, Lcp;->rqym(Landroid/graphics/Canvas;FLw42;Lw42;)V
 
     .line 84
     .line 85
     .line 86
     :cond_0
-    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 87
     .line 88
-    invoke-virtual {v2, v1}, Lz32;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v2, v1}, Lw42;->draw(Landroid/graphics/Canvas;)V
 
     .line 89
     .line 90
@@ -3878,11 +3878,11 @@
     move-result v3
 
     .line 98
-    iget-object v4, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v4, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 99
     .line 100
-    iget-object v6, v2, Lr20;->nvkl:Landroid/graphics/Paint;
+    iget-object v6, v2, Lu20;->nvkl:Landroid/graphics/Paint;
 
     .line 101
     .line 102
@@ -3897,7 +3897,7 @@
     int-to-float v10, v5
 
     .line 107
-    iget v9, v2, Lr20;->tfhs:F
+    iget v9, v2, Lu20;->tfhs:F
 
     .line 108
     .line 109
@@ -3905,11 +3905,11 @@
 
     .line 110
     .line 111
-    iget-object v12, v2, Lr20;->xwzp:[I
+    iget-object v12, v2, Lu20;->xwzp:[I
 
     .line 112
     .line 113
-    iget-object v13, v2, Lr20;->rqym:[F
+    iget-object v13, v2, Lu20;->rqym:[F
 
     .line 114
     .line 115
@@ -3933,11 +3933,11 @@
     .line 123
     .line 124
     .line 125
-    iget v2, v2, Lr20;->tfhs:F
+    iget v2, v2, Lu20;->tfhs:F
 
     .line 126
     .line 127
-    iget v4, v4, Lz32;->b:F
+    iget v4, v4, Lw42;->b:F
 
     .line 128
     .line 129
@@ -3966,7 +3966,7 @@
 
     .line 139
     .line 140
-    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v2, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 141
     .line 142
@@ -3974,25 +3974,25 @@
 
     .line 143
     .line 144
-    iget-object v4, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v4, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 145
     .line 146
     const/4 v5, 0x0
 
     .line 147
-    invoke-virtual {v2, v1, v3, v4, v5}, Lyo;->rqym(Landroid/graphics/Canvas;FLz32;Lz32;)V
+    invoke-virtual {v2, v1, v3, v4, v5}, Lcp;->rqym(Landroid/graphics/Canvas;FLw42;Lw42;)V
 
     .line 148
     .line 149
     .line 150
     :cond_2
     :goto_0
-    iget-object v0, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v0, v0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 151
     .line 152
-    invoke-virtual {v0, v1}, Lz32;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v0, v1}, Lw42;->draw(Landroid/graphics/Canvas;)V
 
     .line 153
     .line 154
@@ -4821,7 +4821,7 @@
     .line 317
     .line 318
     .line 319
-    iget-object v4, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v4, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 320
     .line 321
@@ -4860,7 +4860,7 @@
     move-object v5, p0
 
     .line 338
-    invoke-interface/range {v4 .. v9}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v4 .. v9}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 339
     .line 340
@@ -4923,7 +4923,7 @@
 
     .line 367
     .line 368
-    invoke-static {v0, v3, v2, p1, v1}, Lrw2;->g(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v3, v2, p1, v1}, Lwx2;->g(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 369
     .line 370
@@ -5556,20 +5556,20 @@
 
     .line 28
     .line 29
-    new-instance v0, Lz32;
+    new-instance v0, Lw42;
 
     .line 30
     .line 31
-    invoke-direct {v0, v3}, Lz32;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v3}, Lw42;-><init>(Landroid/content/Context;)V
 
     .line 32
     .line 33
     .line 34
-    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 35
     .line 36
-    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 37
     .line 38
@@ -5609,26 +5609,26 @@
 
     .line 55
     .line 56
-    invoke-virtual/range {v2 .. v14}, Lz32;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
+    invoke-virtual/range {v2 .. v14}, Lw42;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
 
     .line 57
     .line 58
     .line 59
     :cond_0
-    new-instance v0, Lz32;
+    new-instance v0, Lw42;
 
     .line 60
     .line 61
-    invoke-direct {v0, v3}, Lz32;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v3}, Lw42;-><init>(Landroid/content/Context;)V
 
     .line 62
     .line 63
     .line 64
-    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 65
     .line 66
-    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 67
     .line 68
@@ -5668,7 +5668,7 @@
 
     .line 85
     .line 86
-    invoke-virtual/range {v2 .. v14}, Lz32;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
+    invoke-virtual/range {v2 .. v14}, Lw42;->xwzp(Landroid/content/Context;FFIIFIIFFFZ)V
 
     .line 87
     .line 88
@@ -5707,7 +5707,7 @@
 
     .line 104
     .line 105
-    new-instance v2, Lyo;
+    new-instance v2, Lcp;
 
     .line 106
     .line 107
@@ -5790,7 +5790,7 @@
 
     .line 145
     .line 146
-    invoke-direct/range {v2 .. v19}, Lyo;-><init>(Landroid/content/Context;FFFIFILjava/util/List;FIZII[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Ljava/lang/String;F)V
+    invoke-direct/range {v2 .. v19}, Lcp;-><init>(Landroid/content/Context;FFFIFILjava/util/List;FIZII[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Ljava/lang/String;F)V
 
     .line 147
     .line 148
@@ -5804,7 +5804,7 @@
     move v6, v5
 
     .line 152
-    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 153
     .line 154
@@ -5821,7 +5821,7 @@
     .line 159
     .line 160
     .line 161
-    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 162
     .line 163
@@ -5852,7 +5852,7 @@
     add-float/2addr v5, v4
 
     .line 174
-    iput v5, v0, Lz32;->b:F
+    iput v5, v0, Lw42;->b:F
 
     .line 175
     .line 176
@@ -5864,12 +5864,12 @@
     move-result-object v3
 
     .line 180
-    iput-object v3, v0, Lz32;->e:Ljava/lang/String;
+    iput-object v3, v0, Lw42;->e:Ljava/lang/String;
 
     .line 181
     .line 182
     :cond_1
-    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 183
     .line 184
@@ -5900,7 +5900,7 @@
     add-float/2addr v5, v4
 
     .line 195
-    iput v5, v0, Lz32;->b:F
+    iput v5, v0, Lw42;->b:F
 
     .line 196
     .line 197
@@ -5912,7 +5912,7 @@
     move-result-object v2
 
     .line 201
-    iput-object v2, v0, Lz32;->e:Ljava/lang/String;
+    iput-object v2, v0, Lw42;->e:Ljava/lang/String;
 
     .line 202
     .line 203
@@ -5924,15 +5924,15 @@
 
     .line 206
     .line 207
-    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 208
     .line 209
-    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 210
     .line 211
-    invoke-virtual {v0, v2}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {v0, v2}, Lcp;->nvkl(Lw42;)I
 
     .line 212
     .line 213
@@ -5948,15 +5948,15 @@
 
     .line 217
     :goto_0
-    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v2, v1, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 218
     .line 219
-    iget-object v3, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v3, v1, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 220
     .line 221
-    invoke-virtual {v2, v3}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {v2, v3}, Lcp;->nvkl(Lw42;)I
 
     .line 222
     .line 223
@@ -5981,7 +5981,7 @@
     .line 232
     .line 233
     :cond_3
-    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 234
     .line 235
@@ -6024,13 +6024,13 @@
 
     .line 253
     .line 254
-    invoke-interface/range {v0 .. v5}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v0 .. v5}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 255
     .line 256
     .line 257
     :cond_4
-    new-instance v0, Lr20;
+    new-instance v0, Lu20;
 
     .line 258
     .line 259
@@ -6042,12 +6042,12 @@
 
     .line 262
     .line 263
-    invoke-direct {v0, v6, v2, v3}, Lr20;-><init>(FFLjava/util/ArrayList;)V
+    invoke-direct {v0, v6, v2, v3}, Lu20;-><init>(FFLjava/util/ArrayList;)V
 
     .line 264
     .line 265
     .line 266
-    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->N:Lr20;
+    iput-object v0, v1, Lcom/appyvet/materialrangebar/RangeBar;->N:Lu20;
 
     .line 267
     .line 268
@@ -6352,11 +6352,11 @@
 
     .line 141
     .line 142
-    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 143
     .line 144
-    iget-boolean v3, v3, Lz32;->mpow:Z
+    iget-boolean v3, v3, Lw42;->mpow:Z
 
     .line 145
     .line 146
@@ -6388,11 +6388,11 @@
 
     .line 157
     .line 158
-    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 159
     .line 160
-    iget-boolean v3, v3, Lz32;->mpow:Z
+    iget-boolean v3, v3, Lw42;->mpow:Z
 
     .line 161
     .line 162
@@ -6421,11 +6421,11 @@
 
     .line 172
     .line 173
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 174
     .line 175
-    iget-boolean v3, v0, Lz32;->mpow:Z
+    iget-boolean v3, v0, Lw42;->mpow:Z
 
     .line 176
     .line 177
@@ -6433,7 +6433,7 @@
 
     .line 178
     .line 179
-    invoke-virtual {p0, v0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lz32;F)V
+    invoke-virtual {p0, v0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lw42;F)V
 
     .line 180
     .line 181
@@ -6442,11 +6442,11 @@
 
     .line 183
     :cond_7
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 184
     .line 185
-    iget-boolean v3, v0, Lz32;->mpow:Z
+    iget-boolean v3, v0, Lw42;->mpow:Z
 
     .line 186
     .line 187
@@ -6454,7 +6454,7 @@
 
     .line 188
     .line 189
-    invoke-virtual {p0, v0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lz32;F)V
+    invoke-virtual {p0, v0, p1}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lw42;F)V
 
     .line 190
     .line 191
@@ -6469,19 +6469,19 @@
 
     .line 195
     .line 196
-    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 197
     .line 198
-    iget v4, v3, Lz32;->b:F
+    iget v4, v3, Lw42;->b:F
 
     .line 199
     .line 200
-    iget-object v5, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v5, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 201
     .line 202
-    iget v6, v5, Lz32;->b:F
+    iget v6, v5, Lw42;->b:F
 
     .line 203
     .line 204
@@ -6493,11 +6493,11 @@
 
     .line 207
     .line 208
-    iput-object v5, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iput-object v5, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 209
     .line 210
-    iput-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iput-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 211
     .line 212
@@ -6506,15 +6506,15 @@
 
     .line 213
     .line 214
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 215
     .line 216
-    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 217
     .line 218
-    invoke-virtual {v0, v3}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {v0, v3}, Lcp;->nvkl(Lw42;)I
 
     .line 219
     .line 220
@@ -6530,15 +6530,15 @@
 
     .line 224
     :goto_3
-    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 225
     .line 226
-    iget-object v4, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object v4, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 227
     .line 228
-    invoke-virtual {v3, v4}, Lyo;->nvkl(Lz32;)I
+    invoke-virtual {v3, v4}, Lcp;->nvkl(Lw42;)I
 
     .line 229
     .line 230
@@ -6587,19 +6587,19 @@
 
     .line 250
     .line 251
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 252
     .line 253
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 254
     .line 255
-    iget v0, v0, Lyo;->bgdu:F
+    iget v0, v0, Lcp;->bgdu:F
 
     .line 256
     .line 257
-    invoke-virtual {p0, p1, v0}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lz32;F)V
+    invoke-virtual {p0, p1, v0}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lw42;F)V
 
     .line 258
     .line 259
@@ -6634,19 +6634,19 @@
 
     .line 272
     .line 273
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 274
     .line 275
-    iget-object v4, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iget-object v4, p0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 276
     .line 277
-    iget v4, v4, Lyo;->cjea:F
+    iget v4, v4, Lcp;->cjea:F
 
     .line 278
     .line 279
-    invoke-virtual {p0, p1, v4}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lz32;F)V
+    invoke-virtual {p0, p1, v4}, Lcom/appyvet/materialrangebar/RangeBar;->cjea(Lw42;F)V
 
     .line 280
     .line 281
@@ -6697,7 +6697,7 @@
 
     .line 300
     .line 301
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 302
     .line 303
@@ -6709,12 +6709,12 @@
     move-result-object v0
 
     .line 307
-    iput-object v0, p1, Lz32;->e:Ljava/lang/String;
+    iput-object v0, p1, Lw42;->e:Ljava/lang/String;
 
     .line 308
     .line 309
     :cond_f
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 310
     .line 311
@@ -6730,11 +6730,11 @@
     move-result-object v0
 
     .line 317
-    iput-object v0, p1, Lz32;->e:Ljava/lang/String;
+    iput-object v0, p1, Lw42;->e:Ljava/lang/String;
 
     .line 318
     .line 319
-    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v3, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 320
     .line 321
@@ -6773,7 +6773,7 @@
     move-object v4, p0
 
     .line 338
-    invoke-interface/range {v3 .. v8}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v3 .. v8}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 339
     .line 340
@@ -6990,7 +6990,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lr20;
+    new-instance v0, Lu20;
 
     .line 2
     .line 3
@@ -7010,12 +7010,12 @@
 
     .line 10
     .line 11
-    invoke-direct {v0, v1, v2, v3}, Lr20;-><init>(FFLjava/util/ArrayList;)V
+    invoke-direct {v0, v1, v2, v3}, Lu20;-><init>(FFLjava/util/ArrayList;)V
 
     .line 12
     .line 13
     .line 14
-    iput-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->N:Lr20;
+    iput-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->N:Lu20;
 
     .line 15
     .line 16
@@ -7347,11 +7347,11 @@
     return-void
 .end method
 
-.method public setFormatter(Le31;)V
+.method public setFormatter(Ld41;)V
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lz32;
+    iget-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->K:Lw42;
 
     .line 2
     .line 3
@@ -7365,7 +7365,7 @@
     .line 7
     .line 8
     :cond_0
-    iget-object p0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lz32;
+    iget-object p0, p0, Lcom/appyvet/materialrangebar/RangeBar;->L:Lw42;
 
     .line 9
     .line 10
@@ -7409,11 +7409,11 @@
     return-void
 .end method
 
-.method public setOnRangeBarChangeListener(Lnd2;)V
+.method public setOnRangeBarChangeListener(Lie2;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iput-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 2
     .line 3
@@ -7479,18 +7479,18 @@
     return-void
 .end method
 
-.method public setPinTextFormatter(Lpd2;)V
+.method public setPinTextFormatter(Lke2;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->q0:Lpd2;
+    iput-object p1, p0, Lcom/appyvet/materialrangebar/RangeBar;->q0:Lke2;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public setPinTextListener(Lod2;)V
+.method public setPinTextListener(Lje2;)V
     .locals 0
 
     .line 1
@@ -7570,7 +7570,7 @@
     .line 17
     .line 18
     .line 19
-    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 20
     .line 21
@@ -7609,7 +7609,7 @@
     move-object v2, p0
 
     .line 38
-    invoke-interface/range {v1 .. v6}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v1 .. v6}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 39
     .line 40
@@ -7639,58 +7639,44 @@
     move-object v2, p0
 
     .line 51
-    new-instance p0, Ljava/lang/IllegalArgumentException;
+    const-string p0, "Pin index "
 
     .line 52
     .line 53
-    const-string v0, "Pin index "
+    const-string v0, " is out of bounds. Check that it is greater than the minimum (0) and less than the maximum value ("
 
     .line 54
     .line 55
-    const-string v1, " is out of bounds. Check that it is greater than the minimum (0) and less than the maximum value ("
+    invoke-static {p1, p0, v0}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 56
     .line 57
-    invoke-static {p1, v0, v1}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 58
-    .line 59
-    .line 60
-    move-result-object p1
+    move-result-object p0
 
+    .line 59
+    iget p1, v2, Lcom/appyvet/materialrangebar/RangeBar;->J:I
+
+    .line 60
     .line 61
-    iget v0, v2, Lcom/appyvet/materialrangebar/RangeBar;->J:I
+    const-string v0, ")"
 
     .line 62
     .line 63
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1, v0}, Lvw1;->i(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
 
     .line 64
     .line 65
     .line 66
-    const-string v0, ")"
+    move-result-object p0
 
     .line 67
-    .line 68
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
+    .line 68
     .line 69
     .line 70
-    .line 71
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object p1
-
-    .line 75
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 76
-    .line 77
-    .line 78
-    throw p0
+    return-void
 .end method
 
 .method public setSeekPinByValue(F)V
@@ -7759,7 +7745,7 @@
     .line 28
     .line 29
     .line 30
-    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v0, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 31
     .line 32
@@ -7798,7 +7784,7 @@
     move-object v1, p0
 
     .line 49
-    invoke-interface/range {v0 .. v5}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v0 .. v5}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 50
     .line 51
@@ -8185,7 +8171,7 @@
 
     .line 26
     .line 27
-    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 28
     .line 29
@@ -8216,7 +8202,7 @@
     move-object v2, p0
 
     .line 42
-    invoke-interface/range {v1 .. v6}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v1 .. v6}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 43
     .line 44
@@ -8268,7 +8254,7 @@
 
     .line 65
     .line 66
-    iget-object v8, v2, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v8, v2, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 67
     .line 68
@@ -8299,7 +8285,7 @@
     move-object v9, v2
 
     .line 81
-    invoke-interface/range {v8 .. v13}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v8 .. v13}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 82
     .line 83
@@ -8323,7 +8309,7 @@
 
     .line 92
     .line 93
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 94
     .line 95
@@ -8406,7 +8392,7 @@
 
     .line 25
     .line 26
-    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 27
     .line 28
@@ -8437,7 +8423,7 @@
     move-object v2, p0
 
     .line 41
-    invoke-interface/range {v1 .. v6}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v1 .. v6}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 42
     .line 43
@@ -8489,7 +8475,7 @@
 
     .line 64
     .line 65
-    iget-object v8, v2, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v8, v2, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 66
     .line 67
@@ -8520,7 +8506,7 @@
     move-object v9, v2
 
     .line 80
-    invoke-interface/range {v8 .. v13}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v8 .. v13}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 81
     .line 82
@@ -8544,7 +8530,7 @@
 
     .line 91
     .line 92
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 93
     .line 94
@@ -8643,7 +8629,7 @@
 
     .line 25
     .line 26
-    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v1, p0, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 27
     .line 28
@@ -8674,7 +8660,7 @@
     move-object v2, p0
 
     .line 41
-    invoke-interface/range {v1 .. v6}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v1 .. v6}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 42
     .line 43
@@ -8726,7 +8712,7 @@
 
     .line 64
     .line 65
-    iget-object v8, v2, Lcom/appyvet/materialrangebar/RangeBar;->O:Lnd2;
+    iget-object v8, v2, Lcom/appyvet/materialrangebar/RangeBar;->O:Lie2;
 
     .line 66
     .line 67
@@ -8757,7 +8743,7 @@
     move-object v9, v2
 
     .line 80
-    invoke-interface/range {v8 .. v13}, Lnd2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
+    invoke-interface/range {v8 .. v13}, Lie2;->onRangeChangeListener(Lcom/appyvet/materialrangebar/RangeBar;IILjava/lang/String;Ljava/lang/String;)V
 
     .line 81
     .line 82
@@ -8781,7 +8767,7 @@
 
     .line 91
     .line 92
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 93
     .line 94
@@ -8919,11 +8905,11 @@
     .line 50
     :cond_2
     :goto_1
-    iget-object p0, p0, Lcom/appyvet/materialrangebar/RangeBar;->q0:Lpd2;
+    iget-object p0, p0, Lcom/appyvet/materialrangebar/RangeBar;->q0:Lke2;
 
     .line 51
     .line 52
-    check-cast p0, Ly90;
+    check-cast p0, Lfa0;
 
     .line 53
     .line 54
@@ -8973,7 +8959,7 @@
 
     .line 2
     .line 3
-    new-instance v1, Lyo;
+    new-instance v1, Lcp;
 
     .line 4
     .line 5
@@ -9093,12 +9079,12 @@
 
     .line 62
     .line 63
-    invoke-direct/range {v1 .. v18}, Lyo;-><init>(Landroid/content/Context;FFFIFILjava/util/List;FIZII[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Ljava/lang/String;F)V
+    invoke-direct/range {v1 .. v18}, Lcp;-><init>(Landroid/content/Context;FFFIFILjava/util/List;FIZII[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Ljava/lang/String;F)V
 
     .line 64
     .line 65
     .line 66
-    iput-object v1, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lyo;
+    iput-object v1, v0, Lcom/appyvet/materialrangebar/RangeBar;->M:Lcp;
 
     .line 67
     .line 68

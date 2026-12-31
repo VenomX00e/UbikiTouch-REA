@@ -1,0 +1,121 @@
+.class public final Lm00;
+.super Landroid/hardware/camera2/CameraManager$TorchCallback;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final synthetic nvkl:Landroid/hardware/camera2/CameraManager;
+
+.field public final synthetic rqym:Ljava/lang/String;
+
+.field public xwzp:I
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Landroid/hardware/camera2/CameraManager;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lm00;->rqym:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lm00;->nvkl:Landroid/hardware/camera2/CameraManager;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Landroid/hardware/camera2/CameraManager$TorchCallback;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 p1, 0x0
+
+    .line 9
+    iput p1, p0, Lm00;->xwzp:I
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onTorchModeChanged(Ljava/lang/String;Z)V
+    .locals 1
+
+    .line 1
+    invoke-super {p0, p1, p2}, Landroid/hardware/camera2/CameraManager$TorchCallback;->onTorchModeChanged(Ljava/lang/String;Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lm00;->rqym:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
+
+    .line 10
+    if-eqz v0, :cond_1
+
+    .line 11
+    .line 12
+    :try_start_0
+    iget v0, p0, Lm00;->xwzp:I
+
+    .line 13
+    .line 14
+    if-nez v0, :cond_0
+
+    .line 15
+    .line 16
+    iget-object v0, p0, Lm00;->nvkl:Landroid/hardware/camera2/CameraManager;
+
+    .line 17
+    .line 18
+    xor-int/lit8 p2, p2, 0x1
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p1, p2}, Landroid/hardware/camera2/CameraManager;->setTorchMode(Ljava/lang/String;Z)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 21
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :catch_0
+    move-exception p1
+
+    .line 25
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    :goto_0
+    iget p1, p0, Lm00;->xwzp:I
+
+    .line 29
+    .line 30
+    add-int/lit8 p1, p1, 0x1
+
+    .line 31
+    .line 32
+    iput p1, p0, Lm00;->xwzp:I
+
+    .line 33
+    .line 34
+    :cond_1
+    return-void
+.end method

@@ -1,197 +1,296 @@
-.class public final synthetic Lon0;
+.class public final Lon0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lgx0;
+.implements Lmn0;
 
 
 # instance fields
-.field public final synthetic a:Lrn0;
+.field public final nvkl:J
 
-.field public final synthetic cjea:I
+.field public final rqym:Lug0;
 
-.field public final synthetic mpow:Lpn0;
+.field public final tfhs:J
+
+.field public final xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lpn0;Lrn0;I)V
-    .locals 0
+.method public constructor <init>(ILug0;)V
+    .locals 2
 
     .line 1
-    iput p3, p0, Lon0;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lon0;->mpow:Lpn0;
-
     .line 4
+    iput p1, p0, Lon0;->xwzp:I
+
     .line 5
-    iput-object p2, p0, Lon0;->a:Lrn0;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lon0;->rqym:Lug0;
 
+    .line 7
     .line 8
+    int-to-long p1, p1
+
     .line 9
+    const-wide/32 v0, 0xf4240
+
     .line 10
+    .line 11
+    .line 12
+    mul-long/2addr p1, v0
+
+    .line 13
+    iput-wide p1, p0, Lon0;->nvkl:J
+
+    .line 14
+    .line 15
+    const-wide/16 p1, 0x0
+
+    .line 16
+    .line 17
+    iput-wide p1, p0, Lon0;->tfhs:J
+
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 4
+.method public final nvkl(JFFF)F
+    .locals 9
 
     .line 1
-    iget v0, p0, Lon0;->cjea:I
+    iget-wide v1, p0, Lon0;->tfhs:J
 
     .line 2
     .line 3
-    sget-object v1, Ltb3;->xwzp:Ltb3;
+    sub-long v1, p1, v1
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    const-wide/16 v3, 0x0
 
     .line 6
-    iget-object v3, p0, Lon0;->a:Lrn0;
-
     .line 7
+    cmp-long v5, v1, v3
+
     .line 8
-    iget-object p0, p0, Lon0;->mpow:Lpn0;
-
     .line 9
-    .line 10
-    check-cast p1, Lc42;
+    if-gez v5, :cond_0
 
+    .line 10
     .line 11
+    move-wide v1, v3
+
     .line 12
-    packed-switch v0, :pswitch_data_0
+    :cond_0
+    iget-wide v5, p0, Lon0;->nvkl:J
 
     .line 13
     .line 14
+    cmp-long v7, v1, v5
+
     .line 15
-    if-eqz p1, :cond_0
-
     .line 16
+    if-lez v7, :cond_1
+
     .line 17
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 18
+    move-wide v6, v5
+
     .line 19
-    .line 20
-    invoke-virtual {p1}, Lc42;->N()I
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v2
-
-    .line 24
-    invoke-virtual {p1}, Lc42;->M()I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p1
-
-    .line 28
     goto :goto_0
 
+    .line 20
+    :cond_1
+    move-wide v6, v1
+
+    .line 21
+    :goto_0
+    cmp-long v1, v6, v3
+
+    .line 22
+    .line 23
+    if-nez v1, :cond_2
+
+    .line 24
+    .line 25
+    return p5
+
+    .line 26
+    :cond_2
+    const-wide/32 v1, 0xf4240
+
+    .line 27
+    .line 28
     .line 29
-    :cond_0
-    move p1, v2
+    sub-long v1, v6, v1
 
     .line 30
-    :goto_0
-    invoke-static {v2, p1}, Lx61;->xwzp(II)J
-
     .line 31
+    move-object v0, p0
+
     .line 32
+    move v3, p3
+
     .line 33
-    move-result-wide v2
+    move v4, p4
 
     .line 34
-    new-instance p1, Lx61;
+    move v5, p5
 
     .line 35
-    .line 36
-    invoke-direct {p1, v2, v3}, Lx61;-><init>(J)V
+    invoke-virtual/range {v0 .. v5}, Lon0;->rqym(JFFF)F
 
+    .line 36
     .line 37
     .line 38
+    move-result v8
+
     .line 39
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-wide v1, v6
 
     .line 40
+    invoke-virtual/range {v0 .. v5}, Lon0;->rqym(JFFF)F
+
     .line 41
     .line 42
-    return-object v1
-
     .line 43
-    :pswitch_0
-    if-eqz p1, :cond_1
+    move-result v0
 
     .line 44
+    sub-float/2addr v0, v8
+
     .line 45
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/high16 v1, 0x447a0000    # 1000.0f
 
     .line 46
     .line 47
+    mul-float/2addr v0, v1
+
     .line 48
-    invoke-virtual {p1}, Lc42;->N()I
+    return v0
+.end method
 
-    .line 49
-    .line 50
-    .line 51
-    move-result v2
+.method public final rqym(JFFF)F
+    .locals 3
 
-    .line 52
-    invoke-virtual {p1}, Lc42;->M()I
+    .line 1
+    iget-wide v0, p0, Lon0;->tfhs:J
 
-    .line 53
-    .line 54
-    .line 55
-    move-result p1
+    .line 2
+    .line 3
+    sub-long/2addr p1, v0
 
-    .line 56
-    goto :goto_1
+    .line 4
+    const-wide/16 v0, 0x0
 
-    .line 57
+    .line 5
+    .line 6
+    cmp-long p5, p1, v0
+
+    .line 7
+    .line 8
+    if-gez p5, :cond_0
+
+    .line 9
+    .line 10
+    move-wide p1, v0
+
+    .line 11
+    :cond_0
+    iget-wide v0, p0, Lon0;->nvkl:J
+
+    .line 12
+    .line 13
+    cmp-long p5, p1, v0
+
+    .line 14
+    .line 15
+    if-lez p5, :cond_1
+
+    .line 16
+    .line 17
+    move-wide p1, v0
+
+    .line 18
     :cond_1
+    iget p5, p0, Lon0;->xwzp:I
+
+    .line 19
+    .line 20
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    .line 21
+    .line 22
+    if-nez p5, :cond_2
+
+    .line 23
+    .line 24
     move p1, v2
 
-    .line 58
-    :goto_1
-    invoke-static {v2, p1}, Lx61;->xwzp(II)J
+    .line 25
+    goto :goto_0
 
-    .line 59
-    .line 60
-    .line 61
-    move-result-wide v2
+    .line 26
+    :cond_2
+    long-to-float p1, p1
 
-    .line 62
-    new-instance p1, Lx61;
+    .line 27
+    long-to-float p2, v0
 
-    .line 63
-    .line 64
-    invoke-direct {p1, v2, v3}, Lx61;-><init>(J)V
+    .line 28
+    div-float/2addr p1, p2
 
-    .line 65
-    .line 66
-    .line 67
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 29
+    :goto_0
+    iget-object p0, p0, Lon0;->rqym:Lug0;
 
-    .line 68
-    .line 69
-    .line 70
-    return-object v1
+    .line 30
+    .line 31
+    invoke-interface {p0, p1}, Lug0;->xwzp(F)F
 
-    .line 71
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    sub-float/2addr v2, p0
+
+    .line 36
+    mul-float/2addr v2, p3
+
+    .line 37
+    mul-float/2addr p4, p0
+
+    .line 38
+    add-float/2addr p4, v2
+
+    .line 39
+    return p4
+.end method
+
+.method public final tfhs(FFF)J
+    .locals 2
+
+    .line 1
+    iget-wide p1, p0, Lon0;->tfhs:J
+
+    .line 2
+    .line 3
+    iget-wide v0, p0, Lon0;->nvkl:J
+
+    .line 4
+    .line 5
+    add-long/2addr p1, v0
+
+    .line 6
+    return-wide p1
 .end method

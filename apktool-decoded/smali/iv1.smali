@@ -1,534 +1,648 @@
 .class public final Liv1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljv1;
+.implements Ldv1;
 
 
-# virtual methods
-.method public final a(Lqb1;)Z
-    .locals 0
+# instance fields
+.field public final cjea:Lqv1;
 
-    .line 1
-    const/4 p0, 0x1
+.field public final mpow:[I
 
-    .line 2
-    return p0
-.end method
 
-.method public final bgdu(Lqb1;JLr21;IZ)V
-    .locals 0
+# direct methods
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 2
 
     .line 1
-    invoke-virtual/range {p1 .. p6}, Lqb1;->u(JLr21;IZ)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
+    new-instance v0, Lqv1;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, p1}, Lqv1;-><init>(Landroid/view/View;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-boolean v1, v0, Lqv1;->tfhs:Z
+
+    .line 10
+    .line 11
+    if-eqz v1, :cond_0
+
+    .line 12
+    .line 13
+    sget-object v1, Lag3;->xwzp:Ljava/util/WeakHashMap;
+
+    .line 14
+    .line 15
+    invoke-virtual {p1}, Landroid/view/View;->stopNestedScroll()V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    const/4 v1, 0x1
+
+    .line 19
+    iput-boolean v1, v0, Lqv1;->tfhs:Z
+
+    .line 20
+    .line 21
+    iput-object v0, p0, Liv1;->cjea:Lqv1;
+
+    .line 22
+    .line 23
+    const/4 v0, 0x2
+
+    .line 24
+    new-array v0, v0, [I
+
+    .line 25
+    .line 26
+    iput-object v0, p0, Liv1;->mpow:[I
+
+    .line 27
+    .line 28
+    sget-object p0, Lag3;->xwzp:Ljava/util/WeakHashMap;
+
+    .line 29
+    .line 30
+    invoke-virtual {p1, v1}, Landroid/view/View;->setNestedScrollingEnabled(Z)V
+
+    .line 31
+    .line 32
+    .line 33
     return-void
 .end method
 
-.method public final mpow(Lr21;Lqb1;)Z
-    .locals 8
+
+# virtual methods
+.method public final L(JJI)J
+    .locals 17
 
     .line 1
-    iget-object p0, p2, Lqb1;->D:Lgv1;
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object p0, p0, Lgv1;->bgdu:Ljava/lang/Object;
+    move-wide/from16 v1, p3
 
     .line 4
     .line 5
-    check-cast p0, Lkv1;
+    move/from16 v3, p5
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {v1, v2}, Lum1;->a(J)I
 
     .line 8
     .line 9
     .line 10
-    const/16 p2, 0x10
+    move-result v4
 
     .line 11
+    const/4 v5, 0x0
+
     .line 12
-    invoke-static {p2}, Lmv1;->mpow(I)Z
+    const/4 v6, 0x1
 
     .line 13
+    if-ne v3, v6, :cond_0
+
     .line 14
     .line 15
-    move-result v0
+    move v7, v6
 
     .line 16
-    invoke-virtual {p0, v0}, Lkv1;->H0(Z)Lyo1;
+    goto :goto_0
 
     .line 17
+    :cond_0
+    move v7, v5
+
     .line 18
+    :goto_0
+    xor-int/2addr v7, v6
+
     .line 19
-    move-result-object p0
+    iget-object v8, v0, Liv1;->cjea:Lqv1;
 
     .line 20
-    const/4 v0, 0x0
-
     .line 21
-    if-nez p0, :cond_0
+    invoke-virtual {v8, v4, v7}, Lqv1;->mpow(II)Z
 
     .line 22
     .line 23
-    goto/16 :goto_4
-
     .line 24
+    move-result v4
+
     .line 25
-    :cond_0
-    iget-boolean v1, p0, Lyo1;->l:Z
+    if-eqz v4, :cond_2
 
     .line 26
     .line 27
-    if-eqz v1, :cond_a
+    iget-object v4, v0, Liv1;->mpow:[I
 
     .line 28
     .line 29
-    iget-object v1, p0, Lyo1;->cjea:Lyo1;
+    invoke-static {v4, v5}, Lkotlin/collections/ArraysKt;->n([II)V
 
     .line 30
     .line 31
-    iget-boolean v1, v1, Lyo1;->l:Z
-
     .line 32
+    const/16 v7, 0x20
+
     .line 33
-    if-nez v1, :cond_1
-
     .line 34
-    .line 35
-    const-string v1, "visitLocalDescendants called on an unattached node"
+    shr-long v8, v1, v7
 
+    .line 35
     .line 36
+    long-to-int v8, v8
+
     .line 37
-    invoke-static {v1}, Lv51;->rqym(Ljava/lang/String;)V
+    invoke-static {v8}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 38
     .line 39
     .line 40
-    :cond_1
-    iget-object p0, p0, Lyo1;->cjea:Lyo1;
+    move-result v8
 
     .line 41
-    .line 42
-    iget v1, p0, Lyo1;->b:I
+    invoke-static {v8}, Lum1;->e(F)I
 
+    .line 42
     .line 43
     .line 44
-    and-int/2addr v1, p2
+    move-result v12
 
     .line 45
-    if-eqz v1, :cond_a
+    const-wide v8, 0xffffffffL
 
     .line 46
     .line 47
-    :goto_0
-    if-eqz p0, :cond_a
-
     .line 48
     .line 49
-    iget v1, p0, Lyo1;->a:I
-
     .line 50
-    .line 51
-    and-int/2addr v1, p2
+    and-long v10, v1, v8
 
+    .line 51
     .line 52
-    if-eqz v1, :cond_9
+    long-to-int v10, v10
 
     .line 53
+    invoke-static {v10}, Ljava/lang/Float;->intBitsToFloat(I)F
+
     .line 54
-    const/4 v1, 0x0
-
     .line 55
-    move-object v2, p0
-
     .line 56
-    move-object v3, v1
+    move-result v10
 
     .line 57
-    :goto_1
-    if-eqz v2, :cond_9
+    invoke-static {v10}, Lum1;->e(F)I
 
     .line 58
     .line 59
-    instance-of v4, v2, La52;
-
     .line 60
+    move-result v13
+
     .line 61
-    const/4 v5, 0x1
+    shr-long v10, p1, v7
 
     .line 62
-    if-eqz v4, :cond_2
-
     .line 63
+    long-to-int v7, v10
+
     .line 64
-    check-cast v2, La52;
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 65
     .line 66
-    invoke-interface {v2}, La52;->J()Z
-
     .line 67
+    move-result v7
+
     .line 68
+    invoke-static {v7}, Lum1;->e(F)I
+
     .line 69
-    move-result v2
-
     .line 70
-    if-eqz v2, :cond_8
-
     .line 71
+    move-result v10
+
     .line 72
-    iget-object p0, p1, Lr21;->cjea:Lhr1;
+    and-long v7, p1, v8
 
     .line 73
     .line 74
-    iget p0, p0, Lhr1;->rqym:I
+    long-to-int v7, v7
 
     .line 75
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
+
     .line 76
-    sub-int/2addr p0, v5
-
     .line 77
-    iput p0, p1, Lr21;->a:I
-
     .line 78
+    move-result v7
+
     .line 79
-    return v5
+    invoke-static {v7}, Lum1;->e(F)I
 
     .line 80
-    :cond_2
-    iget v4, v2, Lyo1;->a:I
-
     .line 81
     .line 82
-    and-int/2addr v4, p2
+    move-result v11
 
     .line 83
-    if-eqz v4, :cond_8
+    if-ne v3, v6, :cond_1
 
     .line 84
     .line 85
-    instance-of v4, v2, Lx90;
+    move v5, v6
 
     .line 86
+    :cond_1
+    xor-int/lit8 v15, v5, 0x1
+
     .line 87
-    if-eqz v4, :cond_8
-
     .line 88
-    .line 89
-    move-object v4, v2
+    iget-object v3, v0, Liv1;->mpow:[I
 
+    .line 89
     .line 90
-    check-cast v4, Lx90;
+    const/4 v14, 0x0
 
     .line 91
+    iget-object v9, v0, Liv1;->cjea:Lqv1;
+
     .line 92
-    iget-object v4, v4, Lx90;->n:Lyo1;
-
     .line 93
-    .line 94
-    move v6, v0
+    move-object/from16 v16, v3
 
+    .line 94
     .line 95
-    :goto_2
-    if-eqz v4, :cond_7
+    invoke-virtual/range {v9 .. v16}, Lqv1;->tfhs(IIII[II[I)Z
 
     .line 96
     .line 97
-    iget v7, v4, Lyo1;->a:I
-
     .line 98
+    invoke-static {v12, v13, v4, v1, v2}, Lum1;->b(II[IJ)J
+
     .line 99
-    and-int/2addr v7, p2
-
     .line 100
-    if-eqz v7, :cond_6
-
     .line 101
+    move-result-wide v0
+
     .line 102
-    add-int/lit8 v6, v6, 0x1
+    return-wide v0
 
     .line 103
+    :cond_2
+    const-wide/16 v0, 0x0
+
     .line 104
-    if-ne v6, v5, :cond_3
-
     .line 105
-    .line 106
-    move-object v2, v4
-
-    .line 107
-    goto :goto_3
-
-    .line 108
-    :cond_3
-    if-nez v3, :cond_4
-
-    .line 109
-    .line 110
-    new-instance v3, Lxr1;
-
-    .line 111
-    .line 112
-    new-array v7, p2, [Lyo1;
-
-    .line 113
-    .line 114
-    invoke-direct {v3, v7}, Lxr1;-><init>([Ljava/lang/Object;)V
-
-    .line 115
-    .line 116
-    .line 117
-    :cond_4
-    if-eqz v2, :cond_5
-
-    .line 118
-    .line 119
-    invoke-virtual {v3, v2}, Lxr1;->rqym(Ljava/lang/Object;)V
-
-    .line 120
-    .line 121
-    .line 122
-    move-object v2, v1
-
-    .line 123
-    :cond_5
-    invoke-virtual {v3, v4}, Lxr1;->rqym(Ljava/lang/Object;)V
-
-    .line 124
-    .line 125
-    .line 126
-    :cond_6
-    :goto_3
-    iget-object v4, v4, Lyo1;->d:Lyo1;
-
-    .line 127
-    .line 128
-    goto :goto_2
-
-    .line 129
-    :cond_7
-    if-ne v6, v5, :cond_8
-
-    .line 130
-    .line 131
-    goto :goto_1
-
-    .line 132
-    :cond_8
-    invoke-static {v3}, Lgl3;->c(Lxr1;)Lyo1;
-
-    .line 133
-    .line 134
-    .line 135
-    move-result-object v2
-
-    .line 136
-    goto :goto_1
-
-    .line 137
-    :cond_9
-    iget-object p0, p0, Lyo1;->d:Lyo1;
-
-    .line 138
-    .line 139
-    goto :goto_0
-
-    .line 140
-    :cond_a
-    :goto_4
-    return v0
+    return-wide v0
 .end method
 
-.method public final nvkl()I
-    .locals 0
+.method public final N(JLt40;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    const/16 p0, 0x10
+    invoke-static {p1, p2}, Lbf3;->rqym(J)F
 
     .line 2
     .line 3
-    return p0
-.end method
-
-.method public final xwzp(Lyo1;)Z
-    .locals 6
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    move-object v0, p0
-
-    .line 3
-    :goto_0
-    const/4 v1, 0x0
-
     .line 4
-    if-eqz p1, :cond_7
+    move-result p3
 
     .line 5
-    .line 6
-    instance-of v2, p1, La52;
+    const/high16 v0, -0x40800000    # -1.0f
 
+    .line 6
     .line 7
+    mul-float/2addr p3, v0
+
     .line 8
-    if-eqz v2, :cond_0
+    invoke-static {p1, p2}, Lbf3;->nvkl(J)F
 
     .line 9
     .line 10
-    check-cast p1, La52;
-
     .line 11
+    move-result v1
+
     .line 12
-    invoke-interface {p1}, La52;->a0()V
+    mul-float/2addr v1, v0
 
     .line 13
+    iget-object p0, p0, Liv1;->cjea:Lqv1;
+
     .line 14
     .line 15
-    goto :goto_3
+    invoke-virtual {p0, p3, v1}, Lqv1;->rqym(FF)Z
 
     .line 16
-    :cond_0
-    iget v2, p1, Lyo1;->a:I
-
     .line 17
     .line 18
-    const/16 v3, 0x10
+    move-result p3
 
     .line 19
-    .line 20
-    and-int/2addr v2, v3
+    if-nez p3, :cond_1
 
+    .line 20
     .line 21
-    if-eqz v2, :cond_6
+    invoke-static {p1, p2}, Lbf3;->rqym(J)F
 
     .line 22
     .line 23
-    instance-of v2, p1, Lx90;
+    .line 24
+    move-result p3
+
+    .line 25
+    mul-float/2addr p3, v0
+
+    .line 26
+    invoke-static {p1, p2}, Lbf3;->nvkl(J)F
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v1
+
+    .line 30
+    mul-float/2addr v1, v0
+
+    .line 31
+    const/4 v0, 0x1
+
+    .line 32
+    invoke-virtual {p0, p3, v1, v0}, Lqv1;->xwzp(FFZ)Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p0
+
+    .line 36
+    if-eqz p0, :cond_0
+
+    .line 37
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :cond_0
+    const-wide/16 p1, 0x0
+
+    .line 40
+    .line 41
+    :cond_1
+    :goto_0
+    new-instance p0, Lbf3;
+
+    .line 42
+    .line 43
+    invoke-direct {p0, p1, p2}, Lbf3;-><init>(J)V
+
+    .line 44
+    .line 45
+    .line 46
+    return-object p0
+.end method
+
+.method public final Q(JJLt40;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Liv1;->cjea:Lqv1;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-virtual {p0, p1}, Lqv1;->cjea(I)Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p2
+
+    .line 8
+    if-eqz p2, :cond_0
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1}, Lqv1;->a(I)V
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    const/4 p1, 0x1
+
+    .line 14
+    invoke-virtual {p0, p1}, Lqv1;->cjea(I)Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p2
+
+    .line 18
+    if-eqz p2, :cond_1
+
+    .line 19
+    .line 20
+    invoke-virtual {p0, p1}, Lqv1;->a(I)V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_1
+    new-instance p0, Lbf3;
 
     .line 24
     .line 25
-    if-eqz v2, :cond_6
+    const-wide/16 p1, 0x0
 
     .line 26
     .line 27
-    move-object v2, p1
+    invoke-direct {p0, p1, p2}, Lbf3;-><init>(J)V
 
     .line 28
-    check-cast v2, Lx90;
+    .line 29
+    .line 30
+    return-object p0
+.end method
+
+.method public final b(JI)J
+    .locals 10
+
+    .line 1
+    invoke-static {p1, p2}, Lum1;->a(J)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    const/4 v2, 0x1
+
+    .line 7
+    if-ne p3, v2, :cond_0
+
+    .line 8
+    .line 9
+    move v3, v2
+
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    move v3, v1
+
+    .line 12
+    :goto_0
+    xor-int/2addr v3, v2
+
+    .line 13
+    iget-object v4, p0, Liv1;->cjea:Lqv1;
+
+    .line 14
+    .line 15
+    invoke-virtual {v4, v0, v3}, Lqv1;->mpow(II)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    if-eqz v0, :cond_2
+
+    .line 20
+    .line 21
+    iget-object v0, p0, Liv1;->mpow:[I
+
+    .line 22
+    .line 23
+    invoke-static {v0, v1}, Lkotlin/collections/ArraysKt;->n([II)V
+
+    .line 24
+    .line 25
+    .line 26
+    const/16 v3, 0x20
+
+    .line 27
+    .line 28
+    shr-long v3, p1, v3
 
     .line 29
     .line 30
-    iget-object v2, v2, Lx90;->n:Lyo1;
+    long-to-int v3, v3
 
     .line 31
+    invoke-static {v3}, Ljava/lang/Float;->intBitsToFloat(I)F
+
     .line 32
-    :goto_1
-    const/4 v4, 0x1
-
     .line 33
-    if-eqz v2, :cond_5
-
     .line 34
+    move-result v3
+
     .line 35
-    iget v5, v2, Lyo1;->a:I
+    invoke-static {v3}, Lum1;->e(F)I
 
     .line 36
     .line 37
-    and-int/2addr v5, v3
-
     .line 38
-    if-eqz v5, :cond_4
+    move-result v7
 
     .line 39
-    .line 40
-    add-int/lit8 v1, v1, 0x1
+    const-wide v3, 0xffffffffL
 
+    .line 40
     .line 41
     .line 42
-    if-ne v1, v4, :cond_1
-
     .line 43
     .line 44
-    move-object p1, v2
+    and-long/2addr v3, p1
 
     .line 45
-    goto :goto_2
+    long-to-int v3, v3
 
     .line 46
-    :cond_1
-    if-nez v0, :cond_2
+    invoke-static {v3}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 47
     .line 48
-    new-instance v0, Lxr1;
-
     .line 49
+    move-result v3
+
     .line 50
-    new-array v4, v3, [Lyo1;
+    invoke-static {v3}, Lum1;->e(F)I
 
     .line 51
     .line 52
-    invoke-direct {v0, v4}, Lxr1;-><init>([Ljava/lang/Object;)V
-
     .line 53
-    .line 54
-    .line 55
-    :cond_2
-    if-eqz p1, :cond_3
+    move-result v8
 
+    .line 54
+    if-ne p3, v2, :cond_1
+
+    .line 55
     .line 56
+    move v1, v2
+
     .line 57
-    invoke-virtual {v0, p1}, Lxr1;->rqym(Ljava/lang/Object;)V
+    :cond_1
+    xor-int/lit8 v9, v1, 0x1
 
     .line 58
     .line 59
-    .line 60
-    move-object p1, p0
+    iget-object v4, p0, Liv1;->cjea:Lqv1;
 
+    .line 60
     .line 61
-    :cond_3
-    invoke-virtual {v0, v2}, Lxr1;->rqym(Ljava/lang/Object;)V
+    iget-object v5, p0, Liv1;->mpow:[I
 
     .line 62
     .line 63
+    const/4 v6, 0x0
+
     .line 64
-    :cond_4
-    :goto_2
-    iget-object v2, v2, Lyo1;->d:Lyo1;
+    invoke-virtual/range {v4 .. v9}, Lqv1;->nvkl([I[IIII)Z
 
     .line 65
     .line 66
-    goto :goto_1
-
     .line 67
-    :cond_5
-    if-ne v1, v4, :cond_6
+    invoke-static {v7, v8, v0, p1, p2}, Lum1;->b(II[IJ)J
 
     .line 68
     .line 69
-    goto :goto_0
-
     .line 70
-    :cond_6
-    :goto_3
-    invoke-static {v0}, Lgl3;->c(Lxr1;)Lyo1;
+    move-result-wide p0
 
     .line 71
+    return-wide p0
+
     .line 72
+    :cond_2
+    const-wide/16 p0, 0x0
+
     .line 73
-    move-result-object p1
-
     .line 74
-    goto :goto_0
-
-    .line 75
-    :cond_7
-    return v1
+    return-wide p0
 .end method

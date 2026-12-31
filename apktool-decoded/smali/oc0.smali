@@ -1,24 +1,54 @@
 .class public final Loc0;
-.super Ld91;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lpq1;
+
+
+# static fields
+.field public static final mpow:Loc0;
 
 
 # instance fields
-.field public final f:Llc0;
+.field public final synthetic cjea:I
 
 
 # direct methods
-.method public constructor <init>(Llc0;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Lci1;-><init>()V
+    new-instance v0, Loc0;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Loc0;->f:Llc0;
+    const/4 v1, 0x0
 
+    .line 4
+    invoke-direct {v0, v1}, Loc0;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Loc0;->mpow:Loc0;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Loc0;->cjea:I
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
     .line 5
     .line 6
     return-void
@@ -26,28 +56,215 @@
 
 
 # virtual methods
-.method public final k()Z
-    .locals 0
+.method public final c(Li50;)Lh50;
+    .locals 1
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final l(Ljava/lang/Throwable;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Loc0;->f:Llc0;
+    iget v0, p0, Loc0;->cjea:I
 
     .line 2
     .line 3
-    invoke-interface {p0}, Llc0;->xwzp()V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    return-void
+    invoke-static {p0, p1}, Lg80;->t(Lh50;Li50;)Lh50;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+
+    .line 11
+    :pswitch_0
+    invoke-static {p0, p1}, Lg80;->t(Lh50;Li50;)Lh50;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final f(Lqy0;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Loc0;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-interface {p1, p2, p0}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+
+    .line 11
+    :pswitch_0
+    invoke-interface {p1, p2, p0}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final j(Li50;)Lj50;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Loc0;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {p0, p1}, Lg80;->L(Lh50;Li50;)Lj50;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+
+    .line 11
+    :pswitch_0
+    invoke-static {p0, p1}, Lg80;->L(Lh50;Li50;)Lj50;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final k()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Loc0;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 7
+    .line 8
+    return p0
+
+    .line 9
+    :pswitch_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final mpow(Lj50;)Lj50;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Loc0;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {p0, p1}, Lg80;->P(Lh50;Lj50;)Lj50;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+
+    .line 11
+    :pswitch_0
+    invoke-static {p0, p1}, Lg80;->P(Lh50;Lj50;)Lj50;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

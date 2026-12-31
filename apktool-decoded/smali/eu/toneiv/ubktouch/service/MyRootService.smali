@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/service/MyRootService;
-.super Lyi2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lak2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -20,7 +20,7 @@
 # instance fields
 .field private final nvkl:Leu/toneiv/ubktouch/IRootService$Stub;
 
-.field private rqym:Lql0;
+.field private rqym:Lim0;
 
 
 # direct methods
@@ -103,18 +103,18 @@
     return-void
 .end method
 
-.method public static bridge synthetic j(Leu/toneiv/ubktouch/service/MyRootService;)Lql0;
+.method public static bridge synthetic j(Leu/toneiv/ubktouch/service/MyRootService;)Lim0;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/MyRootService;->rqym:Lql0;
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/MyRootService;->rqym:Lim0;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public static bridge synthetic k(Ljava/lang/String;)Lis1;
+.method public static bridge synthetic k(Ljava/lang/String;)Lft1;
     .locals 2
 
     .line 1
@@ -122,7 +122,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0, v0, v1}, Leu/toneiv/ubktouch/service/MyRootService;->p(Ljava/lang/String;J)Lis1;
+    invoke-static {p0, v0, v1}, Leu/toneiv/ubktouch/service/MyRootService;->p(Ljava/lang/String;J)Lft1;
 
     .line 4
     .line 5
@@ -157,7 +157,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0}, Lv81;->u(Ljava/lang/Process;)V
+    invoke-static {p0}, Lt91;->u(Ljava/lang/Process;)V
 
     .line 11
     .line 12
@@ -801,7 +801,7 @@
     return-object v0
 .end method
 
-.method private static p(Ljava/lang/String;J)Lis1;
+.method private static p(Ljava/lang/String;J)Lft1;
     .locals 11
 
     .line 1
@@ -870,285 +870,286 @@
 
     .line 32
     .line 33
-    new-instance v6, Luj1;
+    new-instance v6, Lmt0;
 
     .line 34
     .line 35
-    const/4 v7, 0x7
+    const/16 v7, 0xd
 
     .line 36
-    invoke-direct {v6, v4, v7, v1}, Luj1;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
-
     .line 37
+    invoke-direct {v6, v4, v7, v1}, Lmt0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+
     .line 38
     .line 39
+    .line 40
     const-string v7, "RootExecReader"
 
-    .line 40
     .line 41
+    .line 42
     invoke-direct {v5, v6, v7}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
-    .line 42
     .line 43
     .line 44
+    .line 45
     invoke-virtual {v5, v3}, Ljava/lang/Thread;->setDaemon(Z)V
 
-    .line 45
     .line 46
     .line 47
+    .line 48
     invoke-virtual {v5}, Ljava/lang/Thread;->start()V
 
-    .line 48
     .line 49
     .line 50
+    .line 51
     invoke-static {v4, p1, p2}, Leu/toneiv/ubktouch/service/MyRootService;->r(Ljava/lang/Process;J)Z
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     move-result v6
 
-    .line 54
+    .line 55
     const-wide/16 v7, 0x1f4
 
-    .line 55
     .line 56
+    .line 57
     const/4 v9, 0x0
 
-    .line 57
+    .line 58
     if-nez v6, :cond_0
 
-    .line 58
     .line 59
+    .line 60
     const-string v6, "MyRootService"
 
-    .line 60
     .line 61
-    invoke-static {v6}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
     .line 62
+    invoke-static {v6}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
     .line 63
     .line 64
+    .line 65
     move-result-object v6
 
-    .line 65
+    .line 66
     new-instance v10, Ljava/lang/StringBuilder;
 
-    .line 66
     .line 67
+    .line 68
     invoke-direct {v10, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 68
     .line 69
     .line 70
+    .line 71
     invoke-virtual {v10, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    .line 71
     .line 72
     .line 73
+    .line 74
     const-string p1, "ms), kill forc\u00e9: "
 
-    .line 74
     .line 75
+    .line 76
     invoke-virtual {v10, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 76
     .line 77
     .line 78
+    .line 79
     invoke-virtual {v10, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 79
     .line 80
     .line 81
+    .line 82
     invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 82
     .line 83
     .line 84
+    .line 85
     move-result-object p1
 
-    .line 85
+    .line 86
     new-array p2, v9, [Ljava/lang/Object;
 
-    .line 86
     .line 87
-    invoke-virtual {v6, p1, p2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
-
     .line 88
+    invoke-virtual {v6, p1, p2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
     .line 89
     .line 90
+    .line 91
     invoke-static {v4}, Leu/toneiv/ubktouch/service/MyRootService;->l(Ljava/lang/Process;)V
 
-    .line 91
     .line 92
     .line 93
+    .line 94
     invoke-static {v5, v7, v8}, Leu/toneiv/ubktouch/service/MyRootService;->m(Ljava/lang/Thread;J)V
 
-    .line 94
     .line 95
     .line 96
+    .line 97
     monitor-enter v1
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 97
-    :try_start_1
-    new-instance p1, Lis1;
-
     .line 98
+    :try_start_1
+    new-instance p1, Lft1;
+
     .line 99
+    .line 100
     new-instance p2, Ljava/util/ArrayList;
 
-    .line 100
     .line 101
+    .line 102
     invoke-direct {p2, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    .line 102
     .line 103
     .line 104
-    invoke-direct {p1, v2, p2, v3}, Lis1;-><init>(ILjava/util/ArrayList;Z)V
-
     .line 105
+    invoke-direct {p1, v2, p2, v3}, Lft1;-><init>(ILjava/util/ArrayList;Z)V
+
     .line 106
     .line 107
+    .line 108
     monitor-exit v1
 
-    .line 108
+    .line 109
     return-object p1
 
-    .line 109
+    .line 110
     :catchall_0
     move-exception p1
 
-    .line 110
+    .line 111
     monitor-exit v1
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 111
+    .line 112
     :try_start_2
     throw p1
 
-    .line 112
+    .line 113
     :catch_0
     move-exception p1
 
-    .line 113
+    .line 114
     goto :goto_0
 
-    .line 114
+    .line 115
     :cond_0
     invoke-static {v5, v7, v8}, Leu/toneiv/ubktouch/service/MyRootService;->m(Ljava/lang/Thread;J)V
 
-    .line 115
     .line 116
     .line 117
+    .line 118
     invoke-virtual {v4}, Ljava/lang/Process;->exitValue()I
 
-    .line 118
     .line 119
     .line 120
+    .line 121
     move-result p1
 
-    .line 121
+    .line 122
     monitor-enter v1
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    .line 122
-    :try_start_3
-    new-instance p2, Lis1;
-
     .line 123
+    :try_start_3
+    new-instance p2, Lft1;
+
     .line 124
+    .line 125
     new-instance v0, Ljava/util/ArrayList;
 
-    .line 125
     .line 126
+    .line 127
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    .line 127
     .line 128
     .line 129
-    invoke-direct {p2, p1, v0, v9}, Lis1;-><init>(ILjava/util/ArrayList;Z)V
-
     .line 130
+    invoke-direct {p2, p1, v0, v9}, Lft1;-><init>(ILjava/util/ArrayList;Z)V
+
     .line 131
     .line 132
+    .line 133
     monitor-exit v1
 
-    .line 133
+    .line 134
     return-object p2
 
-    .line 134
+    .line 135
     :catchall_1
     move-exception p1
 
-    .line 135
+    .line 136
     monitor-exit v1
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 136
+    .line 137
     :try_start_4
     throw p1
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
 
-    .line 137
+    .line 138
     :goto_0
     const-string p2, "MyRootService"
 
-    .line 138
     .line 139
-    invoke-static {p2}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
     .line 140
+    invoke-static {p2}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
     .line 141
     .line 142
+    .line 143
     move-result-object p2
 
-    .line 143
+    .line 144
     const-string v0, "runShell: %s"
 
-    .line 144
     .line 145
+    .line 146
     filled-new-array {p0}, [Ljava/lang/Object;
 
-    .line 146
     .line 147
     .line 148
+    .line 149
     move-result-object p0
 
-    .line 149
-    invoke-virtual {p2, p1, v0, p0}, Lb53;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
-
     .line 150
+    invoke-virtual {p2, p1, v0, p0}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+
     .line 151
     .line 152
+    .line 153
     invoke-static {v4}, Leu/toneiv/ubktouch/service/MyRootService;->l(Ljava/lang/Process;)V
 
-    .line 153
     .line 154
     .line 155
-    new-instance p0, Lis1;
-
     .line 156
+    new-instance p0, Lft1;
+
     .line 157
+    .line 158
     new-instance p1, Ljava/util/ArrayList;
 
-    .line 158
     .line 159
+    .line 160
     invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
-    .line 160
     .line 161
     .line 162
-    invoke-direct {p0, v2, p1, v3}, Lis1;-><init>(ILjava/util/ArrayList;Z)V
-
     .line 163
+    invoke-direct {p0, v2, p1, v3}, Lft1;-><init>(ILjava/util/ArrayList;Z)V
+
     .line 164
     .line 165
+    .line 166
     return-object p0
 .end method
 
@@ -1243,7 +1244,7 @@
 
     .line 42
     .line 43
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 44
     .line 45
@@ -1263,12 +1264,12 @@
     move-result-object v3
 
     .line 53
-    invoke-virtual {v1, v2, v3}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v3}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 54
     .line 55
     .line 56
-    invoke-static {p0, p1, p2, p3}, Lan2;->l(Ljava/lang/String;JI)Ltq;
+    invoke-static {p0, p1, p2, p3}, Leo2;->l(Ljava/lang/String;JI)Lxq;
 
     .line 57
     .line 58
@@ -1276,7 +1277,7 @@
     move-result-object p0
 
     .line 60
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 61
     .line 62
@@ -1284,7 +1285,7 @@
     move-result-object p1
 
     .line 64
-    iget p2, p0, Ltq;->xwzp:I
+    iget p2, p0, Lxq;->xwzp:I
 
     .line 65
     .line 66
@@ -1308,12 +1309,12 @@
 
     .line 75
     .line 76
-    invoke-virtual {p1, p3, p2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, p3, p2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 77
     .line 78
     .line 79
-    invoke-static {p0}, Lh00;->nvkl(Ltq;)Ljava/lang/String;
+    invoke-static {p0}, Lk00;->nvkl(Lxq;)Ljava/lang/String;
 
     .line 80
     .line 81
@@ -1349,7 +1350,7 @@
 
     .line 6
     .line 7
-    invoke-static {p0, p1, p2}, Lv81;->w(Ljava/lang/Process;J)Z
+    invoke-static {p0, p1, p2}, Lt91;->w(Ljava/lang/Process;J)Z
 
     .line 8
     .line 9
@@ -1445,7 +1446,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Ld53;->xwzp:Lb53;
+    sget-object v0, Lk63;->xwzp:Li63;
 
     .line 2
     .line 3
@@ -1454,7 +1455,7 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, Ld53;->nvkl:[Lc53;
+    sget-object v0, Lk63;->nvkl:[Lj63;
 
     .line 7
     .line 8
@@ -1465,7 +1466,7 @@
 
     .line 10
     .line 11
-    new-instance v0, Lql0;
+    new-instance v0, Lim0;
 
     .line 12
     .line 13
@@ -1482,16 +1483,16 @@
     .line 18
     .line 19
     .line 20
-    invoke-direct {v0, v1}, Lql0;-><init>(Ljava/io/File;)V
+    invoke-direct {v0, v1}, Lim0;-><init>(Ljava/io/File;)V
 
     .line 21
     .line 22
     .line 23
-    iput-object v0, p0, Leu/toneiv/ubktouch/service/MyRootService;->rqym:Lql0;
+    iput-object v0, p0, Leu/toneiv/ubktouch/service/MyRootService;->rqym:Lim0;
 
     .line 24
     .line 25
-    invoke-static {v0}, Ld53;->xwzp(Lql0;)V
+    invoke-static {v0}, Lk63;->xwzp(Lim0;)V
 
     .line 26
     .line 27
@@ -1508,7 +1509,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -1527,7 +1528,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0, v3, v2}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v3, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -1544,7 +1545,7 @@
     move-result p1
 
     .line 21
-    iget-object v0, p0, Leu/toneiv/ubktouch/service/MyRootService;->rqym:Lql0;
+    iget-object v0, p0, Leu/toneiv/ubktouch/service/MyRootService;->rqym:Lim0;
 
     .line 22
     .line 23
@@ -1552,7 +1553,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {v0, p1}, Lql0;->h(Z)V
+    invoke-virtual {v0, p1}, Lim0;->h(Z)V
 
     .line 26
     .line 27

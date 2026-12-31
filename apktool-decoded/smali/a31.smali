@@ -1,14 +1,10 @@
-.class public final La31;
+.class public La31;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final xwzp:I
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method private varargs constructor <init>([Ljava/lang/Object;)V
     .locals 0
 
     .line 1
@@ -17,148 +13,38 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, La31;->xwzp:I
+    new-instance p0, Ljava/lang/IllegalStateException;
 
     .line 5
     .line 6
-    return-void
-.end method
-
-.method public static xwzp(I)Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, v0, :cond_0
-
-    .line 3
-    .line 4
-    const-string p0, "Hyphens.None"
-
-    .line 5
-    .line 6
-    return-object p0
-
-    .line 7
-    :cond_0
-    const/4 v0, 0x2
-
-    .line 8
-    if-ne p0, v0, :cond_1
-
-    .line 9
-    .line 10
-    const-string p0, "Hyphens.Auto"
-
-    .line 11
-    .line 12
-    return-object p0
-
-    .line 13
-    :cond_1
-    if-nez p0, :cond_2
-
-    .line 14
-    .line 15
-    const-string p0, "Hyphens.Unspecified"
-
-    .line 16
-    .line 17
-    return-object p0
-
-    .line 18
-    :cond_2
-    const-string p0, "Invalid"
-
-    .line 19
-    .line 20
-    return-object p0
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, La31;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
-    :cond_0
-    check-cast p1, La31;
+    const-string p1, "Failed to new a instance"
 
     .line 7
     .line 8
-    iget p1, p1, La31;->xwzp:I
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 9
     .line 10
-    iget p0, p0, La31;->xwzp:I
-
     .line 11
-    .line 12
-    if-eq p0, p1, :cond_1
-
-    .line 13
-    .line 14
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 15
-    return p0
-
-    .line 16
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 17
-    return p0
+    throw p0
 .end method
 
-.method public final hashCode()I
-    .locals 0
+.method private static varargs invoke([Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget p0, p0, La31;->xwzp:I
+    new-instance p0, Ljava/lang/IllegalStateException;
 
     .line 2
     .line 3
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    const-string v0, "Failed to invoke the method"
 
     .line 4
     .line 5
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
     .line 6
-    move-result p0
-
     .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    iget p0, p0, La31;->xwzp:I
-
-    .line 2
-    .line 3
-    invoke-static {p0}, La31;->xwzp(I)Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
+    .line 8
+    throw p0
 .end method

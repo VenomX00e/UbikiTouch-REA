@@ -1,15 +1,35 @@
-.class public abstract Lsl3;
+.class public final Lsl3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:I
+.field public a:J
+
+.field public b:J
+
+.field public final bgdu:Lv12;
+
+.field public c:J
+
+.field public final cjea:Lb71;
+
+.field public d:J
+
+.field public final mpow:Lb71;
+
+.field public final nvkl:Lv12;
+
+.field public final rqym:Lz12;
+
+.field public final tfhs:Lx12;
+
+.field public final xwzp:Lz12;
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 3
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -17,112 +37,157 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lsl3;->xwzp:I
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     .line 5
     .line 6
-    return-void
-.end method
-
-.method public static mpow(Landroid/os/RemoteException;)Lcom/google/android/gms/common/api/Status;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {v0}, Lxm2;->c(Ljava/lang/Object;)Lz12;
 
     .line 7
     .line 8
     .line 9
-    move-result-object v1
+    move-result-object v0
 
     .line 10
-    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    iput-object v0, p0, Lsl3;->xwzp:Lz12;
 
     .line 11
     .line 12
-    .line 13
-    move-result-object v1
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
+    .line 13
     .line 14
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, Lxm2;->c(Ljava/lang/Object;)Lz12;
 
     .line 15
     .line 16
     .line 17
-    const-string v1, ": "
+    move-result-object v0
 
     .line 18
-    .line 19
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object v0, p0, Lsl3;->rqym:Lz12;
 
+    .line 19
     .line 20
+    new-instance v0, Lv12;
+
     .line 21
     .line 22
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
+    const/4 v1, 0x0
 
     .line 23
+    invoke-direct {v0, v1}, Lv12;-><init>(F)V
+
     .line 24
     .line 25
-    move-result-object p0
-
     .line 26
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object v0, p0, Lsl3;->nvkl:Lv12;
 
     .line 27
     .line 28
-    .line 29
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    new-instance v0, Lx12;
 
+    .line 29
     .line 30
+    const-wide/16 v1, 0x0
+
     .line 31
     .line 32
-    move-result-object p0
+    invoke-direct {v0, v1, v2}, Lx12;-><init>(J)V
 
     .line 33
-    new-instance v0, Lcom/google/android/gms/common/api/Status;
-
     .line 34
     .line 35
-    const/16 v1, 0x13
+    iput-object v0, p0, Lsl3;->tfhs:Lx12;
 
     .line 36
     .line 37
-    const/4 v2, 0x0
+    new-instance v0, Lv12;
 
     .line 38
-    invoke-direct {v0, v1, p0, v2, v2}, Lcom/google/android/gms/common/api/Status;-><init>(ILjava/lang/String;Landroid/app/PendingIntent;Ls20;)V
-
     .line 39
+    const/high16 v1, 0x3f800000    # 1.0f
+
     .line 40
     .line 41
-    return-object v0
-.end method
+    invoke-direct {v0, v1}, Lv12;-><init>(F)V
 
+    .line 42
+    .line 43
+    .line 44
+    iput-object v0, p0, Lsl3;->bgdu:Lv12;
 
-# virtual methods
-.method public abstract bgdu(Lml3;)V
-.end method
+    .line 45
+    .line 46
+    const-string v0, " source"
 
-.method public abstract cjea(Lh53;Z)V
-.end method
+    .line 47
+    .line 48
+    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-.method public abstract nvkl(Lcom/google/android/gms/common/api/Status;)V
-.end method
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v0
 
-.method public abstract rqym(Lml3;)[Lbl0;
-.end method
+    .line 52
+    new-instance v1, Lb71;
 
-.method public abstract tfhs(Ljava/lang/Exception;)V
-.end method
+    .line 53
+    .line 54
+    invoke-direct {v1, v0}, Lb71;-><init>(Ljava/lang/String;)V
 
-.method public abstract xwzp(Lml3;)Z
+    .line 55
+    .line 56
+    .line 57
+    iput-object v1, p0, Lsl3;->cjea:Lb71;
+
+    .line 58
+    .line 59
+    const-string v0, " target"
+
+    .line 60
+    .line 61
+    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p1
+
+    .line 65
+    new-instance v0, Lb71;
+
+    .line 66
+    .line 67
+    invoke-direct {v0, p1}, Lb71;-><init>(Ljava/lang/String;)V
+
+    .line 68
+    .line 69
+    .line 70
+    iput-object v0, p0, Lsl3;->mpow:Lb71;
+
+    .line 71
+    .line 72
+    const-wide/16 v0, -0x1
+
+    .line 73
+    .line 74
+    iput-wide v0, p0, Lsl3;->a:J
+
+    .line 75
+    .line 76
+    iput-wide v0, p0, Lsl3;->b:J
+
+    .line 77
+    .line 78
+    iput-wide v0, p0, Lsl3;->c:J
+
+    .line 79
+    .line 80
+    iput-wide v0, p0, Lsl3;->d:J
+
+    .line 81
+    .line 82
+    return-void
 .end method

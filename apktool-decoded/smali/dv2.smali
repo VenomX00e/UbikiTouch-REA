@@ -1,451 +1,318 @@
 .class public final Ldv2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lsv2;
 
 
 # instance fields
-.field public final xwzp:J
+.field public final synthetic nvkl:Ljv2;
+
+.field public final synthetic rqym:Ljava/lang/String;
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(J)V
+.method public synthetic constructor <init>(Ljv2;Ljava/lang/String;I)V
     .locals 0
 
     .line 1
+    iput p3, p0, Ldv2;->xwzp:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Ldv2;->nvkl:Ljv2;
+
+    .line 4
+    .line 5
+    iput-object p2, p0, Ldv2;->rqym:Ljava/lang/String;
+
+    .line 6
+    .line 7
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    iput-wide p1, p0, Ldv2;->xwzp:J
-
-    .line 5
-    .line 6
+    .line 8
+    .line 9
+    .line 10
     return-void
-.end method
-
-.method public static final nvkl(J)Z
-    .locals 7
-
-    .line 1
-    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
-
-    .line 2
-    .line 3
-    .line 4
-    .line 5
-    .line 6
-    cmp-long v0, p0, v0
-
-    .line 7
-    .line 8
-    const/4 v1, 0x0
-
-    .line 9
-    const/4 v2, 0x1
-
-    .line 10
-    if-nez v0, :cond_0
-
-    .line 11
-    .line 12
-    move v0, v2
-
-    .line 13
-    goto :goto_0
-
-    .line 14
-    :cond_0
-    move v0, v1
-
-    .line 15
-    :goto_0
-    const/16 v3, 0x20
-
-    .line 16
-    .line 17
-    shr-long v3, p0, v3
-
-    .line 18
-    .line 19
-    long-to-int v3, v3
-
-    .line 20
-    invoke-static {v3}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v3
-
-    .line 24
-    const/4 v4, 0x0
-
-    .line 25
-    cmpg-float v3, v3, v4
-
-    .line 26
-    .line 27
-    if-gtz v3, :cond_1
-
-    .line 28
-    .line 29
-    move v3, v2
-
-    .line 30
-    goto :goto_1
-
-    .line 31
-    :cond_1
-    move v3, v1
-
-    .line 32
-    :goto_1
-    or-int/2addr v0, v3
-
-    .line 33
-    const-wide v5, 0xffffffffL
-
-    .line 34
-    .line 35
-    .line 36
-    .line 37
-    .line 38
-    and-long/2addr p0, v5
-
-    .line 39
-    long-to-int p0, p0
-
-    .line 40
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 41
-    .line 42
-    .line 43
-    move-result p0
-
-    .line 44
-    cmpg-float p0, p0, v4
-
-    .line 45
-    .line 46
-    if-gtz p0, :cond_2
-
-    .line 47
-    .line 48
-    move v1, v2
-
-    .line 49
-    :cond_2
-    or-int p0, v0, v1
-
-    .line 50
-    .line 51
-    return p0
-.end method
-
-.method public static final rqym(J)F
-    .locals 4
-
-    .line 1
-    const/16 v0, 0x20
-
-    .line 2
-    .line 3
-    shr-long v0, p0, v0
-
-    .line 4
-    .line 5
-    const-wide/32 v2, 0x7fffffff
-
-    .line 6
-    .line 7
-    .line 8
-    and-long/2addr v0, v2
-
-    .line 9
-    long-to-int v0, v0
-
-    .line 10
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v0
-
-    .line 14
-    and-long/2addr p0, v2
-
-    .line 15
-    long-to-int p0, p0
-
-    .line 16
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 17
-    .line 18
-    .line 19
-    move-result p0
-
-    .line 20
-    invoke-static {v0, p0}, Ljava/lang/Math;->min(FF)F
-
-    .line 21
-    .line 22
-    .line 23
-    move-result p0
-
-    .line 24
-    return p0
-.end method
-
-.method public static tfhs(J)Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
-
-    .line 2
-    .line 3
-    .line 4
-    .line 5
-    .line 6
-    cmp-long v0, p0, v0
-
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
-
-    .line 9
-    .line 10
-    const/16 v0, 0x20
-
-    .line 11
-    .line 12
-    shr-long v0, p0, v0
-
-    .line 13
-    .line 14
-    long-to-int v0, v0
-
-    .line 15
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v0
-
-    .line 19
-    invoke-static {v0}, Lvl1;->L(F)Ljava/lang/String;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    const-wide v1, 0xffffffffL
-
-    .line 24
-    .line 25
-    .line 26
-    .line 27
-    .line 28
-    and-long/2addr p0, v1
-
-    .line 29
-    long-to-int p0, p0
-
-    .line 30
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p0
-
-    .line 34
-    invoke-static {p0}, Lvl1;->L(F)Ljava/lang/String;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p0
-
-    .line 38
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 39
-    .line 40
-    const-string v1, "Size("
-
-    .line 41
-    .line 42
-    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    const-string v0, ", "
-
-    .line 49
-    .line 50
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 51
-    .line 52
-    .line 53
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 54
-    .line 55
-    .line 56
-    const-string p0, ")"
-
-    .line 57
-    .line 58
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 59
-    .line 60
-    .line 61
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object p0
-
-    .line 65
-    return-object p0
-
-    .line 66
-    :cond_0
-    const-string p0, "Size.Unspecified"
-
-    .line 67
-    .line 68
-    return-object p0
-.end method
-
-.method public static final xwzp(JJ)Z
-    .locals 0
-
-    .line 1
-    cmp-long p0, p0, p2
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x1
-
-    .line 6
-    return p0
-
-    .line 7
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 8
-    return p0
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final rqym()V
+    .locals 5
 
     .line 1
-    instance-of v0, p1, Ldv2;
+    iget v0, p0, Ldv2;->xwzp:I
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    iget-object v1, p0, Ldv2;->nvkl:Ljv2;
 
     .line 4
     .line 5
-    goto :goto_0
+    const/4 v2, 0x0
 
     .line 6
-    :cond_0
-    check-cast p1, Ldv2;
+    const-string v3, "The Bridge is not connected. No action can be taken."
 
     .line 7
     .line 8
-    iget-wide v0, p1, Ldv2;->xwzp:J
+    const-string v4, "ShizukuController"
 
     .line 9
     .line 10
-    iget-wide p0, p0, Ldv2;->xwzp:J
+    packed-switch v0, :pswitch_data_0
 
     .line 11
     .line 12
-    cmp-long p0, p0, v0
-
     .line 13
+    new-instance v0, Lql1;
+
     .line 14
-    if-eqz p0, :cond_1
-
     .line 15
-    .line 16
-    :goto_0
-    const/4 p0, 0x0
+    const/16 v1, 0x15
 
+    .line 16
     .line 17
-    return p0
+    invoke-direct {v0, v1, p0}, Lql1;-><init>(ILjava/lang/Object;)V
 
     .line 18
-    :cond_1
-    const/4 p0, 0x1
-
     .line 19
-    return p0
-.end method
+    .line 20
+    sget-object p0, Lp2;->cjea:Lp2;
 
-.method public final hashCode()I
-    .locals 2
+    .line 21
+    .line 22
+    invoke-static {v0, p0}, Lq2;->xwzp(Ljava/lang/Runnable;Lp2;)V
 
-    .line 1
-    iget-wide v0, p0, Ldv2;->xwzp:J
+    .line 23
+    .line 24
+    .line 25
+    invoke-static {v4}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
-    .line 2
-    .line 3
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Ldv2;->xwzp:J
-
-    .line 2
-    .line 3
-    invoke-static {v0, v1}, Ldv2;->tfhs(J)Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
+    .line 26
+    .line 27
+    .line 28
     move-result-object p0
 
+    .line 29
+    new-array v0, v2, [Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    invoke-virtual {p0, v3, v0}, Li63;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 32
+    .line 33
+    .line 34
+    return-void
+
+    .line 35
+    :pswitch_0
+    iget-object p0, v1, Ljv2;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
+
+    .line 36
+    .line 37
+    sget v0, Lqc2;->shizuku_cannot_be_reached:I
+
+    .line 38
+    .line 39
+    invoke-static {p0, v0, v2}, Ltk1;->W(Landroid/content/Context;II)V
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-static {v4}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p0
+
+    .line 46
+    new-array v0, v2, [Ljava/lang/Object;
+
+    .line 47
+    .line 48
+    invoke-virtual {p0, v3, v0}, Li63;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-void
+
+    .line 52
+    :pswitch_1
+    iget-object p0, v1, Ljv2;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
+
+    .line 53
+    .line 54
+    sget v0, Lqc2;->shizuku_cannot_be_reached:I
+
+    .line 55
+    .line 56
+    invoke-static {p0, v0, v2}, Ltk1;->W(Landroid/content/Context;II)V
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-static {v4}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p0
+
+    .line 63
+    new-array v0, v2, [Ljava/lang/Object;
+
+    .line 64
+    .line 65
+    invoke-virtual {p0, v3, v0}, Li63;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 66
+    .line 67
+    .line 68
+    return-void
+
+    .line 69
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final xwzp(Leu/toneiv/ubktouch/IUserService;)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Ldv2;->xwzp:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Ldv2;->rqym:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    const-string v1, "ShizukuController"
+
+    .line 6
     .line 7
-    return-object p0
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    const/4 v1, 0x0
+
+    .line 15
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    const-string v2, "removeTaskIDFromRecentsShizuku "
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v2, v1}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-interface {p1, p0}, Leu/toneiv/ubktouch/IUserService;->removeTaskIDFromRecents(Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-void
+
+    .line 26
+    :pswitch_0
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    const-string v1, "RemoveFromRecentsAndStopAppShizuku for : %s"
+
+    .line 31
+    .line 32
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v2
+
+    .line 36
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-interface {p1, p0}, Leu/toneiv/ubktouch/IUserService;->removeFromRecentsAndStopApp(Ljava/lang/String;)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+
+    .line 43
+    :pswitch_1
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v0
+
+    .line 47
+    const-string v1, "Request for a forced stop for : %s"
+
+    .line 48
+    .line 49
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v2
+
+    .line 53
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-interface {p1, p0}, Leu/toneiv/ubktouch/IUserService;->rootStopApp(Ljava/lang/String;)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+
+    .line 60
+    nop
+
+    .line 61
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

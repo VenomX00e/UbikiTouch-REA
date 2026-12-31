@@ -1,6 +1,6 @@
 .class Lcom/esotericsoftware/kryo/serializers/TimeSerializers$ZoneOffsetSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -80,7 +80,7 @@
     move-result p0
 
     .line 13
-    invoke-static {p0}, Ll53;->n(I)Ljava/time/ZoneOffset;
+    invoke-static {p0}, Lq63;->o(I)Ljava/time/ZoneOffset;
 
     .line 14
     .line 15
@@ -96,7 +96,7 @@
 
     .line 19
     .line 20
-    invoke-static {v0}, Ll53;->n(I)Ljava/time/ZoneOffset;
+    invoke-static {v0}, Lq63;->o(I)Ljava/time/ZoneOffset;
 
     .line 21
     .line 22
@@ -111,7 +111,7 @@
     .locals 2
 
     .line 1
-    invoke-static {p1}, Ll53;->tfhs(Ljava/time/ZoneOffset;)I
+    invoke-static {p1}, Lq63;->tfhs(Ljava/time/ZoneOffset;)I
 
     .line 2
     .line 3
@@ -200,7 +200,7 @@
     .locals 0
 
     .line 25
-    invoke-static {p3}, Ll53;->o(Ljava/lang/Object;)Ljava/time/ZoneOffset;
+    invoke-static {p3}, Lq63;->p(Ljava/lang/Object;)Ljava/time/ZoneOffset;
 
     move-result-object p3
 

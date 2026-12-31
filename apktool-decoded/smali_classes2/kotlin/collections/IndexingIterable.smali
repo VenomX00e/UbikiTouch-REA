@@ -1,10 +1,10 @@
 .class public final Lkotlin/collections/IndexingIterable;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/lang/Iterable;
-.implements Lca1;
+.implements Lab1;
 
 
 # annotations
@@ -17,28 +17,28 @@
         "Ljava/lang/Iterable<",
         "Lkotlin/collections/IndexedValue<",
         "+TT;>;>;",
-        "Lca1;"
+        "Lab1;"
     }
 .end annotation
 
 
 # instance fields
-.field private final iteratorFactory:Lex0;
+.field private final iteratorFactory:Lay0;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lex0;"
+            "Lay0;"
         }
     .end annotation
 .end field
 
 
 # direct methods
-.method public constructor <init>(Lex0;)V
+.method public constructor <init>(Lay0;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lex0;",
+            "Lay0;",
             ")V"
         }
     .end annotation
@@ -54,7 +54,7 @@
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lkotlin/collections/IndexingIterable;->iteratorFactory:Lex0;
+    iput-object p1, p0, Lkotlin/collections/IndexingIterable;->iteratorFactory:Lay0;
 
     .line 8
     .line 9
@@ -79,11 +79,11 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lkotlin/collections/IndexingIterable;->iteratorFactory:Lex0;
+    iget-object p0, p0, Lkotlin/collections/IndexingIterable;->iteratorFactory:Lay0;
 
     .line 4
     .line 5
-    invoke-interface {p0}, Lex0;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, Lay0;->invoke()Ljava/lang/Object;
 
     .line 6
     .line 7

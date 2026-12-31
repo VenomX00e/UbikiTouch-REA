@@ -1,6 +1,6 @@
 .class Lcom/esotericsoftware/kryo/serializers/TimeSerializers$LocalTimeSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -164,7 +164,7 @@
 
     .line 43
     :goto_0
-    invoke-static {v0, v1, p0, v2}, Lk53;->h(IIII)Ljava/time/LocalTime;
+    invoke-static {v0, v1, p0, v2}, Lp63;->i(IIII)Ljava/time/LocalTime;
 
     .line 44
     .line 45
@@ -179,7 +179,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p1}, Lk53;->nvkl(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->nvkl(Ljava/time/LocalTime;)I
 
     .line 2
     .line 3
@@ -191,7 +191,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1}, Lk53;->u(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->u(Ljava/time/LocalTime;)I
 
     .line 8
     .line 9
@@ -203,7 +203,7 @@
 
     .line 12
     .line 13
-    invoke-static {p1}, Lk53;->r(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->r(Ljava/time/LocalTime;)I
 
     .line 14
     .line 15
@@ -215,7 +215,7 @@
 
     .line 18
     .line 19
-    invoke-static {p1}, Lk53;->w(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->w(Ljava/time/LocalTime;)I
 
     .line 20
     .line 21
@@ -235,7 +235,7 @@
 
     .line 28
     :cond_0
-    invoke-static {p1}, Lk53;->w(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->w(Ljava/time/LocalTime;)I
 
     .line 29
     .line 30
@@ -248,7 +248,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-static {p1}, Lk53;->r(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->r(Ljava/time/LocalTime;)I
 
     .line 36
     .line 37
@@ -268,7 +268,7 @@
 
     .line 44
     :cond_1
-    invoke-static {p1}, Lk53;->w(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->w(Ljava/time/LocalTime;)I
 
     .line 45
     .line 46
@@ -281,7 +281,7 @@
     .line 49
     .line 50
     .line 51
-    invoke-static {p1}, Lk53;->r(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->r(Ljava/time/LocalTime;)I
 
     .line 52
     .line 53
@@ -294,7 +294,7 @@
     .line 56
     .line 57
     .line 58
-    invoke-static {p1}, Lk53;->u(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->u(Ljava/time/LocalTime;)I
 
     .line 59
     .line 60
@@ -314,7 +314,7 @@
 
     .line 67
     :cond_2
-    invoke-static {p1}, Lk53;->w(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->w(Ljava/time/LocalTime;)I
 
     .line 68
     .line 69
@@ -327,7 +327,7 @@
     .line 72
     .line 73
     .line 74
-    invoke-static {p1}, Lk53;->r(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->r(Ljava/time/LocalTime;)I
 
     .line 75
     .line 76
@@ -340,7 +340,7 @@
     .line 79
     .line 80
     .line 81
-    invoke-static {p1}, Lk53;->u(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->u(Ljava/time/LocalTime;)I
 
     .line 82
     .line 83
@@ -353,7 +353,7 @@
     .line 86
     .line 87
     .line 88
-    invoke-static {p1}, Lk53;->v(Ljava/time/LocalTime;)I
+    invoke-static {p1}, Lp63;->v(Ljava/time/LocalTime;)I
 
     .line 89
     .line 90
@@ -411,7 +411,7 @@
     .locals 0
 
     .line 98
-    invoke-static {p3}, Lk53;->i(Ljava/lang/Object;)Ljava/time/LocalTime;
+    invoke-static {p3}, Lp63;->j(Ljava/lang/Object;)Ljava/time/LocalTime;
 
     move-result-object p3
 

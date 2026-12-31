@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/AdvancedPreference;
 .super Landroidx/preference/Preference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -378,7 +378,7 @@
     const/4 p1, 0x0
 
     .line 7
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lx52;)V
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lu62;)V
 
     .line 8
     .line 9
@@ -470,7 +470,7 @@
     const/4 p1, 0x0
 
     .line 13
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lx52;)V
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lu62;)V
 
     .line 14
     .line 15
@@ -582,11 +582,11 @@
     return p0
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 4
 
     .line 1
-    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3

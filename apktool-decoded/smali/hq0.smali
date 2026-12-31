@@ -1,6 +1,12 @@
 .class public final Lhq0;
-.super Ll42;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final rqym:I
+
+.field public final xwzp:Landroid/graphics/Typeface;
 
 
 # direct methods
@@ -8,47 +14,38 @@
     .locals 1
 
     .line 1
-    packed-switch p1, :pswitch_data_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const-string p1, "rememberCoroutineScope left the composition"
+    const/4 v0, 0x0
 
     .line 5
-    .line 6
-    const/4 v0, 0x1
+    iput-object v0, p0, Lhq0;->xwzp:Landroid/graphics/Typeface;
 
+    .line 6
     .line 7
-    invoke-direct {p0, p1, v0}, Ll42;-><init>(Ljava/lang/String;I)V
+    iput p1, p0, Lhq0;->rqym:I
 
     .line 8
     .line 9
-    .line 10
     return-void
+.end method
+
+.method public constructor <init>(Landroid/graphics/Typeface;)V
+    .locals 0
+
+    .line 10
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    :pswitch_0
-    const-string p1, "The coroutine scope left the composition"
+    iput-object p1, p0, Lhq0;->xwzp:Landroid/graphics/Typeface;
+
+    const/4 p1, 0x0
 
     .line 12
-    .line 13
-    const/4 v0, 0x1
+    iput p1, p0, Lhq0;->rqym:I
 
-    .line 14
-    invoke-direct {p0, p1, v0}, Ll42;-><init>(Ljava/lang/String;I)V
-
-    .line 15
-    .line 16
-    .line 17
     return-void
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
 .end method

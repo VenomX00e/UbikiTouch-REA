@@ -1,118 +1,115 @@
-.class public abstract Lxu0;
+.class public final synthetic Lxu0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final rqym:Lev0;
+# instance fields
+.field public final synthetic cjea:I
 
-.field public static final xwzp:Lcv0;
+.field public final synthetic mpow:Lyu0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lyu0;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lcv0;
+    iput p2, p0, Lxu0;->cjea:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lxu0;->mpow:Lyu0;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lxu0;->xwzp:Lcv0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    const/4 v0, 0x0
-
-    .line 9
-    :try_start_0
-    const-class v1, Ljv0;
-
-    .line 10
-    .line 11
-    invoke-virtual {v1, v0}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    invoke-virtual {v1, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v1
-
-    .line 19
-    check-cast v1, Lev0;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 20
-    .line 21
-    move-object v0, v1
-
-    .line 22
-    :catch_0
-    sput-object v0, Lxu0;->rqym:Lev0;
-
-    .line 23
-    .line 24
     return-void
 .end method
 
-.method public static xwzp(ILjava/util/ArrayList;)V
-    .locals 2
+
+# virtual methods
+.method public final run()V
+    .locals 3
 
     .line 1
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+    iget v0, p0, Lxu0;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    iget-object p0, p0, Lxu0;->mpow:Lyu0;
 
+    .line 4
     .line 5
-    add-int/lit8 v0, v0, -0x1
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    :goto_0
-    if-ltz v0, :cond_0
-
     .line 8
-    .line 9
-    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    new-instance v0, Landroid/content/Intent;
 
+    .line 9
     .line 10
+    iget-object v1, p0, Lxx0;->i:Landroid/content/Context;
+
     .line 11
     .line 12
-    move-result-object v1
+    const-class v2, Leu/toneiv/ubktouch/ui/settings/brightness/BrightnessCalibrationActivity;
 
     .line 13
-    check-cast v1, Landroid/view/View;
-
     .line 14
-    .line 15
-    invoke-virtual {v1, p0}, Landroid/view/View;->setVisibility(I)V
+    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
+    .line 15
     .line 16
     .line 17
-    .line 18
-    add-int/lit8 v0, v0, -0x1
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/e;->startActivity(Landroid/content/Intent;)V
 
+    .line 18
     .line 19
     .line 20
-    goto :goto_0
+    return-void
 
     .line 21
-    :cond_0
+    :pswitch_0
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    check-cast p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+
+    .line 26
+    .line 27
+    sget-object v0, Lit2;->N:Lhs2;
+
+    .line 28
+    .line 29
+    const/4 v1, 0x0
+
+    .line 30
+    invoke-virtual {p0, v0, v1}, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->k(Lit2;Z)V
+
+    .line 31
+    .line 32
+    .line 33
     return-void
+
+    .line 34
+    nop
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

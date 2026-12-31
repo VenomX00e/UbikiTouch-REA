@@ -1,38 +1,113 @@
-.class public abstract Ldw0;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final synthetic g:I
+.class public final Ldw0;
+.super Lw83;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final e:Landroid/widget/Switch;
+.field public final synthetic bgdu:Lfw0;
 
-.field public final f:Landroidx/compose/ui/platform/ComposeView;
+.field public final synthetic nvkl:Ljava/lang/Object;
+
+.field public final synthetic rqym:Ljava/util/ArrayList;
+
+.field public final synthetic tfhs:Ljava/util/ArrayList;
+
+.field public final synthetic xwzp:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lr70;Landroid/view/View;Landroid/widget/Switch;Landroidx/compose/ui/platform/ComposeView;)V
-    .locals 1
+.method public constructor <init>(Lfw0;Ljava/lang/Object;Ljava/util/ArrayList;Ljava/lang/Object;Ljava/util/ArrayList;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-direct {p0, p2, v0, p1}, Lef3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
+    .line 3
+    .line 4
+    iput-object p1, p0, Ldw0;->bgdu:Lfw0;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Ldw0;->xwzp:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Ldw0;->rqym:Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Ldw0;->nvkl:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Ldw0;->tfhs:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public final tfhs(Ls83;)V
+    .locals 3
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    iget-object v0, p0, Ldw0;->bgdu:Lfw0;
 
     .line 3
     .line 4
+    iget-object v1, p0, Ldw0;->xwzp:Ljava/lang/Object;
+
     .line 5
-    iput-object p3, p0, Ldw0;->e:Landroid/widget/Switch;
-
     .line 6
-    .line 7
-    iput-object p4, p0, Ldw0;->f:Landroidx/compose/ui/platform/ComposeView;
+    if-eqz v1, :cond_0
 
+    .line 7
     .line 8
+    iget-object v2, p0, Ldw0;->rqym:Ljava/util/ArrayList;
+
     .line 9
+    .line 10
+    invoke-virtual {v0, v1, v2, p1}, Lfw0;->l(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    iget-object v1, p0, Ldw0;->nvkl:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    if-eqz v1, :cond_1
+
+    .line 16
+    .line 17
+    iget-object p0, p0, Ldw0;->tfhs:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, p0, p1}, Lfw0;->l(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_1
+    return-void
+.end method
+
+.method public final xwzp(Ls83;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1, p0}, Ls83;->s(Lp83;)Ls83;
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method

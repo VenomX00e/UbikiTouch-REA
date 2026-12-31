@@ -1,118 +1,162 @@
-.class public final synthetic Lbd1;
+.class public final Lbd1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lux0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:Lcd1;
+.field public final synthetic nvkl:Ljava/lang/Object;
 
-.field public final synthetic b:Le10;
+.field public final synthetic rqym:Lcd1;
 
-.field public final synthetic c:I
-
-.field public final synthetic cjea:Ljava/lang/Object;
-
-.field public final synthetic mpow:I
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;ILcd1;Le10;I)V
+.method public synthetic constructor <init>(Lcd1;Ljava/lang/Object;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Lbd1;->xwzp:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lbd1;->rqym:Lcd1;
+
     .line 4
-    iput-object p1, p0, Lbd1;->cjea:Ljava/lang/Object;
-
     .line 5
+    iput-object p2, p0, Lbd1;->nvkl:Ljava/lang/Object;
+
     .line 6
-    iput p2, p0, Lbd1;->mpow:I
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lbd1;->a:Lcd1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    iput-object p4, p0, Lbd1;->b:Le10;
+    return-void
+.end method
 
-    .line 11
-    .line 12
-    iput p5, p0, Lbd1;->c:I
+.method private final xwzp()V
+    .locals 0
 
-    .line 13
-    .line 14
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final nvkl()Z
+    .locals 2
 
     .line 1
-    move-object v4, p1
+    iget v0, p0, Lbd1;->xwzp:I
 
     .line 2
-    check-cast v4, Lmy0;
-
     .line 3
+    const/4 v1, 0x1
+
     .line 4
-    check-cast p2, Ljava/lang/Integer;
+    packed-switch v0, :pswitch_data_0
 
     .line 5
     .line 6
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 7
+    invoke-virtual {p0}, Lbd1;->rqym()Luc1;
+
     .line 8
     .line 9
-    iget p1, p0, Lbd1;->c:I
-
     .line 10
+    move-result-object p0
+
     .line 11
-    or-int/lit8 p1, p1, 0x1
+    if-eqz p0, :cond_0
 
     .line 12
     .line 13
-    invoke-static {p1}, Lu61;->B(I)I
+    iget-object p0, p0, Luc1;->cjea:Lb32;
 
     .line 14
     .line 15
-    .line 16
-    move-result v5
+    if-eqz p0, :cond_0
 
+    .line 16
     .line 17
-    iget-object v0, p0, Lbd1;->cjea:Ljava/lang/Object;
+    invoke-virtual {p0}, Lb32;->nvkl()Z
 
     .line 18
     .line 19
-    iget v1, p0, Lbd1;->mpow:I
-
     .line 20
+    move-result v1
+
     .line 21
-    iget-object v2, p0, Lbd1;->a:Lcd1;
+    :cond_0
+    :pswitch_0
+    return v1
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public rqym()Luc1;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lbd1;->rqym:Lcd1;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lcd1;->h:Lks1;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lbd1;->nvkl:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    invoke-virtual {v1, p0}, Lks1;->mpow(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    check-cast p0, Loc1;
+
+    .line 12
+    .line 13
+    if-eqz p0, :cond_0
+
+    .line 14
+    .line 15
+    iget-object v0, v0, Lcd1;->d:Lks1;
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, p0}, Lks1;->mpow(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p0
+
+    .line 21
+    check-cast p0, Luc1;
 
     .line 22
     .line 23
-    iget-object v3, p0, Lbd1;->b:Le10;
+    return-object p0
 
     .line 24
+    :cond_0
+    const/4 p0, 0x0
+
     .line 25
-    invoke-static/range {v0 .. v5}, Lgl3;->mpow(Ljava/lang/Object;ILcd1;Le10;Lmy0;I)V
-
-    .line 26
-    .line 27
-    .line 28
-    sget-object p0, Ltb3;->xwzp:Ltb3;
-
-    .line 29
-    .line 30
     return-object p0
 .end method

@@ -1,80 +1,88 @@
 .class public final Lnh3;
-.super Lmh3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/Comparator;
 
 
 # virtual methods
-.method public final C(Landroid/view/View;IIII)V
-    .locals 0
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
 
     .line 1
-    invoke-static {p1, p2, p3, p4, p5}, Lta3;->j(Landroid/view/View;IIII)V
+    check-cast p1, Landroid/view/View;
 
     .line 2
     .line 3
+    check-cast p2, Landroid/view/View;
+
     .line 4
-    return-void
-.end method
-
-.method public final D(Landroid/view/View;I)V
-    .locals 0
-
-    .line 1
-    invoke-static {p1, p2}, Lta3;->i(Landroid/view/View;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final E(Landroid/view/View;Landroid/graphics/Matrix;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p1, p2}, Lmb;->m(Landroid/view/View;Landroid/graphics/Matrix;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final F(Landroid/view/ViewGroup;Landroid/graphics/Matrix;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p1, p2}, Lta3;->u(Landroid/view/View;Landroid/graphics/Matrix;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final o(Landroid/view/View;)F
-    .locals 0
-
-    .line 1
-    invoke-static {p1}, Lta3;->xwzp(Landroid/view/View;)F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
     .line 5
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p0, Lhh3;
+
+    .line 10
+    .line 11
+    invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    check-cast p1, Lhh3;
+
+    .line 16
+    .line 17
+    iget-boolean p2, p0, Lhh3;->xwzp:Z
+
+    .line 18
+    .line 19
+    iget-boolean v0, p1, Lhh3;->xwzp:Z
+
+    .line 20
+    .line 21
+    if-eq p2, v0, :cond_1
+
+    .line 22
+    .line 23
+    if-eqz p2, :cond_0
+
+    .line 24
+    .line 25
+    const/4 p0, 0x1
+
+    .line 26
     return p0
-.end method
 
-.method public final v(Landroid/view/View;F)V
-    .locals 0
+    .line 27
+    :cond_0
+    const/4 p0, -0x1
 
-    .line 1
-    invoke-static {p1, p2}, Lta3;->h(Landroid/view/View;F)V
+    .line 28
+    return p0
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
+    .line 29
+    :cond_1
+    iget p0, p0, Lhh3;->bgdu:I
+
+    .line 30
+    .line 31
+    iget p1, p1, Lhh3;->bgdu:I
+
+    .line 32
+    .line 33
+    sub-int/2addr p0, p1
+
+    .line 34
+    return p0
 .end method

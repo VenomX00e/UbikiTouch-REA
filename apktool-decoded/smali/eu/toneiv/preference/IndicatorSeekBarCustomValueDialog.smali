@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/IndicatorSeekBarCustomValueDialog;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -79,11 +79,11 @@
 
     .line 25
     .line 26
-    new-instance p3, Lik1;
+    new-instance p3, Lgl1;
 
     .line 27
     .line 28
-    invoke-direct {p3, p1, p2}, Lik1;-><init>(Landroid/content/Context;I)V
+    invoke-direct {p3, p1, p2}, Lgl1;-><init>(Landroid/content/Context;I)V
 
     .line 29
     .line 30
@@ -101,7 +101,7 @@
     .line 36
     .line 37
     .line 38
-    invoke-virtual {p3, p1, p2}, Lik1;->p(ILandroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {p3, p1, p2}, Lgl1;->p(ILandroid/content/DialogInterface$OnClickListener;)V
 
     .line 39
     .line 40
@@ -113,7 +113,7 @@
     const/4 p2, 0x0
 
     .line 44
-    invoke-virtual {p3, p1, p2}, Lik1;->o(ILs1;)V
+    invoke-virtual {p3, p1, p2}, Lgl1;->o(ILs1;)V
 
     .line 45
     .line 46
@@ -131,12 +131,12 @@
     .line 52
     .line 53
     .line 54
-    invoke-virtual {p3, p1, p2}, Lik1;->m(ILandroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {p3, p1, p2}, Lgl1;->m(ILandroid/content/DialogInterface$OnClickListener;)V
 
     .line 55
     .line 56
     .line 57
-    invoke-direct {p0, p3}, Leu/toneiv/preference/IndicatorSeekBarCustomValueDialog;->init(Lik1;)V
+    invoke-direct {p0, p3}, Leu/toneiv/preference/IndicatorSeekBarCustomValueDialog;->init(Lgl1;)V
 
     .line 58
     .line 59
@@ -200,19 +200,19 @@
     return p1
 .end method
 
-.method private init(Lik1;)V
+.method private init(Lgl1;)V
     .locals 3
 
     .line 1
-    iget-object v0, p1, Lza;->a:Ljava/lang/Object;
+    iget-object v0, p1, Lbb;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    check-cast v0, Lva;
+    check-cast v0, Lxa;
 
     .line 4
     .line 5
-    iget-object v0, v0, Lva;->xwzp:Landroid/view/ContextThemeWrapper;
+    iget-object v0, v0, Lxa;->xwzp:Landroid/view/ContextThemeWrapper;
 
     .line 6
     .line 7
@@ -239,19 +239,19 @@
     move-result-object v0
 
     .line 18
-    iget-object v1, p1, Lza;->a:Ljava/lang/Object;
+    iget-object v1, p1, Lbb;->a:Ljava/lang/Object;
 
     .line 19
     .line 20
-    check-cast v1, Lva;
+    check-cast v1, Lxa;
 
     .line 21
     .line 22
-    iput-object v0, v1, Lva;->l:Landroid/view/View;
+    iput-object v0, v1, Lxa;->l:Landroid/view/View;
 
     .line 23
     .line 24
-    invoke-virtual {p1}, Lik1;->mpow()Lab;
+    invoke-virtual {p1}, Lgl1;->mpow()Lcb;
 
     .line 25
     .line 26

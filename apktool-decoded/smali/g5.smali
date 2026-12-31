@@ -1,90 +1,66 @@
 .class public final synthetic Lg5;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lex0;
+.implements Lqy0;
 
 
 # instance fields
-.field public final synthetic a:Lsr1;
+.field public final synthetic a:Ljava/lang/Object;
 
-.field public final synthetic b:Z
+.field public final synthetic b:Ljava/lang/Object;
 
-.field public final synthetic c:[La91;
+.field public final synthetic c:Ljava/lang/Object;
 
 .field public final synthetic cjea:I
 
-.field public final synthetic d:Ly02;
+.field public final synthetic d:Ljava/lang/Object;
 
-.field public final synthetic e:Laa0;
-
-.field public final synthetic f:Ljava/util/Map;
-
-.field public final synthetic g:Ljava/util/Map;
-
-.field public final synthetic h:Lsr1;
-
-.field public final synthetic mpow:J
+.field public final synthetic mpow:I
 
 
 # direct methods
-.method public synthetic constructor <init>(JLsr1;Z[La91;Ly02;Laa0;Ljava/util/Map;Ljava/util/Map;Lsr1;I)V
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;II)V
     .locals 0
 
     .line 1
-    iput p11, p0, Lg5;->cjea:I
+    iput p6, p0, Lg5;->cjea:I
 
     .line 2
     .line 3
-    iput-wide p1, p0, Lg5;->mpow:J
+    iput-object p1, p0, Lg5;->a:Ljava/lang/Object;
 
     .line 4
     .line 5
-    iput-object p3, p0, Lg5;->a:Lsr1;
+    iput-object p2, p0, Lg5;->b:Ljava/lang/Object;
 
     .line 6
     .line 7
-    iput-boolean p4, p0, Lg5;->b:Z
+    iput-object p3, p0, Lg5;->c:Ljava/lang/Object;
 
     .line 8
     .line 9
-    iput-object p5, p0, Lg5;->c:[La91;
+    iput-object p4, p0, Lg5;->d:Ljava/lang/Object;
 
     .line 10
     .line 11
-    iput-object p6, p0, Lg5;->d:Ly02;
+    iput p5, p0, Lg5;->mpow:I
 
     .line 12
     .line 13
-    iput-object p7, p0, Lg5;->e:Laa0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 14
     .line 15
-    iput-object p8, p0, Lg5;->f:Ljava/util/Map;
-
     .line 16
-    .line 17
-    iput-object p9, p0, Lg5;->g:Ljava/util/Map;
-
-    .line 18
-    .line 19
-    iput-object p10, p0, Lg5;->h:Lsr1;
-
-    .line 20
-    .line 21
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 22
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 32
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 19
 
     .line 1
     move-object/from16 v0, p0
@@ -95,167 +71,173 @@
 
     .line 4
     .line 5
-    sget-object v2, Ltb3;->xwzp:Ltb3;
+    sget-object v2, Lwc3;->xwzp:Lwc3;
 
     .line 6
     .line 7
-    iget-object v3, v0, Lg5;->a:Lsr1;
+    iget v3, v0, Lg5;->mpow:I
 
     .line 8
     .line 9
-    packed-switch v1, :pswitch_data_0
+    iget-object v4, v0, Lg5;->d:Ljava/lang/Object;
 
     .line 10
     .line 11
-    .line 12
-    invoke-static {v3}, Ll6;->bgdu(Lsr1;)V
+    iget-object v5, v0, Lg5;->c:Ljava/lang/Object;
 
+    .line 12
     .line 13
+    iget-object v6, v0, Lg5;->b:Ljava/lang/Object;
+
     .line 14
     .line 15
-    const/high16 v13, 0x3fa00000    # 1.25f
+    iget-object v0, v0, Lg5;->a:Ljava/lang/Object;
 
     .line 16
     .line 17
-    const-wide/16 v16, 0x0
+    packed-switch v1, :pswitch_data_0
 
     .line 18
     .line 19
-    iget-boolean v4, v0, Lg5;->b:Z
-
     .line 20
+    move-object v7, v0
+
     .line 21
-    iget-object v5, v0, Lg5;->c:[La91;
+    check-cast v7, Laq1;
 
     .line 22
     .line 23
-    iget-object v6, v0, Lg5;->d:Ly02;
+    move-object v8, v6
 
     .line 24
-    .line 25
-    iget-wide v7, v0, Lg5;->mpow:J
+    check-cast v8, Lal;
 
+    .line 25
     .line 26
+    move-object v9, v5
+
     .line 27
-    iget-object v9, v0, Lg5;->e:Laa0;
+    check-cast v9, Lko0;
 
     .line 28
     .line 29
-    iget-object v10, v0, Lg5;->f:Ljava/util/Map;
+    move-object v10, v4
 
     .line 30
+    check-cast v10, Lh10;
+
     .line 31
-    iget-object v11, v0, Lg5;->g:Ljava/util/Map;
-
     .line 32
+    move-object/from16 v11, p1
+
     .line 33
-    iget-object v12, v0, Lg5;->h:Lsr1;
-
     .line 34
-    .line 35
-    move-wide v14, v7
+    check-cast v11, Liz0;
 
+    .line 35
     .line 36
-    invoke-static/range {v4 .. v17}, Ll6;->f(Z[La91;Ly02;JLaa0;Ljava/util/Map;Ljava/util/Map;Lsr1;FJJ)V
+    move-object/from16 v0, p2
 
     .line 37
     .line 38
-    .line 39
-    return-object v2
+    check-cast v0, Ljava/lang/Integer;
 
+    .line 39
     .line 40
-    :pswitch_0
-    invoke-static {v3}, Ll6;->bgdu(Lsr1;)V
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 41
     .line 42
     .line 43
-    const v27, 0x3f4ccccd    # 0.8f
+    or-int/lit8 v0, v3, 0x1
 
     .line 44
     .line 45
-    .line 46
-    const-wide/16 v30, 0x0
+    invoke-static {v0}, Lt71;->B(I)I
 
+    .line 46
     .line 47
     .line 48
-    iget-boolean v1, v0, Lg5;->b:Z
+    move-result v12
 
     .line 49
-    .line 50
-    iget-object v3, v0, Lg5;->c:[La91;
+    invoke-static/range {v7 .. v12}, Lxv2;->mpow(Laq1;Lal;Lko0;Lh10;Liz0;I)V
 
+    .line 50
     .line 51
     .line 52
-    iget-object v4, v0, Lg5;->d:Ly02;
+    return-object v2
 
     .line 53
+    :pswitch_0
+    move-object v13, v0
+
     .line 54
-    iget-wide v5, v0, Lg5;->mpow:J
+    check-cast v13, Lj62;
 
     .line 55
     .line 56
-    iget-object v7, v0, Lg5;->e:Laa0;
+    move-object v14, v6
 
     .line 57
-    .line 58
-    iget-object v8, v0, Lg5;->f:Ljava/util/Map;
+    check-cast v14, Lk62;
 
+    .line 58
     .line 59
+    move-object v15, v5
+
     .line 60
-    iget-object v9, v0, Lg5;->g:Ljava/util/Map;
+    check-cast v15, Lv4;
 
     .line 61
     .line 62
-    iget-object v0, v0, Lg5;->h:Lsr1;
+    move-object/from16 v16, v4
 
     .line 63
     .line 64
-    move-wide/from16 v28, v5
+    check-cast v16, Li62;
 
     .line 65
     .line 66
-    move-object/from16 v26, v0
+    move-object/from16 v17, p1
 
     .line 67
     .line 68
-    move/from16 v18, v1
+    check-cast v17, Liz0;
 
     .line 69
     .line 70
-    move-object/from16 v19, v3
+    move-object/from16 v0, p2
 
     .line 71
     .line 72
-    move-object/from16 v20, v4
+    check-cast v0, Ljava/lang/Integer;
 
     .line 73
     .line 74
-    move-wide/from16 v21, v5
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 75
     .line 76
-    move-object/from16 v23, v7
-
     .line 77
+    or-int/lit8 v0, v3, 0x1
+
     .line 78
-    move-object/from16 v24, v8
-
     .line 79
-    .line 80
-    move-object/from16 v25, v9
+    invoke-static {v0}, Lt71;->B(I)I
 
+    .line 80
     .line 81
     .line 82
-    invoke-static/range {v18 .. v31}, Ll6;->f(Z[La91;Ly02;JLaa0;Ljava/util/Map;Ljava/util/Map;Lsr1;FJJ)V
+    move-result v18
 
     .line 83
+    invoke-static/range {v13 .. v18}, Ln6;->l(Lj62;Lk62;Lv4;Li62;Liz0;I)V
+
     .line 84
     .line 85
-    return-object v2
-
     .line 86
-    nop
+    return-object v2
 
     .line 87
     :pswitch_data_0

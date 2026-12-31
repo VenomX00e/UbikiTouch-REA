@@ -1,91 +1,139 @@
-.class public abstract Lhn3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lhn3;
+.super La0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Ljava/util/Iterator;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lhn3;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final cjea:Ljava/util/List;
+
+.field public final mpow:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p1, p0, Lhn3;->cjea:I
+    new-instance v0, Lu12;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0x18
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Lu12;-><init>(I)V
+
     .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lhn3;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/util/ArrayList;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lhn3;->cjea:Ljava/util/List;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lhn3;->mpow:Ljava/lang/String;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final remove()V
-    .locals 0
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
 
     .line 1
-    iget p0, p0, Lhn3;->cjea:I
+    const/16 p2, 0x4f45
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    invoke-static {p1, p2}, Lhm2;->l(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
     .line 6
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    move-result p2
 
     .line 7
-    .line 8
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+    iget-object v0, p0, Lhn3;->cjea:Ljava/util/List;
 
+    .line 8
     .line 9
+    if-nez v0, :cond_0
+
     .line 10
     .line 11
-    throw p0
+    goto :goto_0
 
     .line 12
-    :pswitch_0
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    :cond_0
+    const/4 v1, 0x1
 
     .line 13
-    .line 14
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+    invoke-static {p1, v1}, Lhm2;->l(Landroid/os/Parcel;I)I
 
+    .line 14
     .line 15
     .line 16
+    move-result v1
+
     .line 17
-    throw p0
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
     .line 18
-    :pswitch_1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
     .line 19
     .line 20
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+    invoke-static {p1, v1}, Lhm2;->o(Landroid/os/Parcel;I)V
 
     .line 21
     .line 22
     .line 23
-    throw p0
+    :goto_0
+    const/4 v0, 0x2
 
     .line 24
-    nop
+    iget-object p0, p0, Lhn3;->mpow:Ljava/lang/String;
 
     .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 26
+    invoke-static {p1, v0, p0}, Lhm2;->f(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-static {p1, p2}, Lhm2;->o(Landroid/os/Parcel;I)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
 .end method

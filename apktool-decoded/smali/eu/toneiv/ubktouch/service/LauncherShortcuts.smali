@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/service/LauncherShortcuts;
-.super Lph;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lrh;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -20,7 +20,7 @@
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Lph;-><init>()V
+    invoke-direct {p0}, Lrh;-><init>()V
 
     .line 2
     .line 3
@@ -144,7 +144,7 @@
 
     .line 38
     .line 39
-    invoke-static {p0}, Lsu2;->y(Landroid/content/Context;)Z
+    invoke-static {p0}, Lxv2;->y(Landroid/content/Context;)Z
 
     .line 40
     .line 41
@@ -156,7 +156,7 @@
 
     .line 44
     .line 45
-    sget p1, Lub2;->pin_shortcut_not_supported:I
+    sget p1, Lqc2;->pin_shortcut_not_supported:I
 
     .line 46
     .line 47
@@ -182,11 +182,11 @@
 
     .line 58
     :cond_1
-    sget p1, Lmb2;->activity_shortcut:I
+    sget p1, Lic2;->activity_shortcut:I
 
     .line 59
     .line 60
-    invoke-static {p0, p1}, Ls70;->nvkl(Landroid/app/Activity;I)Lef3;
+    invoke-static {p0, p1}, Lz70;->nvkl(Landroid/app/Activity;I)Lhg3;
 
     .line 61
     .line 62
@@ -197,28 +197,28 @@
     move-object v5, p1
 
     .line 65
-    check-cast v5, Lh9;
+    check-cast v5, Lj9;
 
     .line 66
     .line 67
-    iget-object p1, v5, Lh9;->e:Lm63;
+    iget-object p1, v5, Lj9;->e:Lr73;
 
     .line 68
     .line 69
-    iget-object v1, v5, Lh9;->f:Landroid/widget/FrameLayout;
+    iget-object v1, v5, Lj9;->f:Landroid/widget/FrameLayout;
 
     .line 70
     .line 71
-    iget-object p1, p1, Lm63;->e:Landroidx/appcompat/widget/Toolbar;
+    iget-object p1, p1, Lr73;->e:Landroidx/appcompat/widget/Toolbar;
 
     .line 72
     .line 73
-    invoke-virtual {p0, p1}, Lph;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-virtual {p0, p1}, Lrh;->setSupportActionBar(Landroidx/appcompat/widget/Toolbar;)V
 
     .line 74
     .line 75
     .line 76
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 77
     .line 78
@@ -230,7 +230,7 @@
 
     .line 81
     .line 82
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 83
     .line 84
@@ -238,12 +238,12 @@
     move-result-object p1
 
     .line 86
-    invoke-virtual {p1, v0}, Lw2;->g(Z)V
+    invoke-virtual {p1, v0}, Ly2;->g(Z)V
 
     .line 87
     .line 88
     .line 89
-    invoke-virtual {p0}, Lph;->getSupportActionBar()Lw2;
+    invoke-virtual {p0}, Lrh;->getSupportActionBar()Ly2;
 
     .line 90
     .line 91
@@ -251,30 +251,30 @@
     move-result-object p1
 
     .line 93
-    sget v2, Lda2;->ic_close_24dp:I
+    sget v2, Lza2;->ic_close_24dp:I
 
     .line 94
     .line 95
-    invoke-virtual {p1, v2}, Lw2;->j(I)V
+    invoke-virtual {p1, v2}, Ly2;->j(I)V
 
     .line 96
     .line 97
     .line 98
     :cond_2
-    iget-object p1, v5, Lh9;->e:Lm63;
+    iget-object p1, v5, Lj9;->e:Lr73;
 
     .line 99
     .line 100
-    iget-object p1, p1, Lef3;->nvkl:Landroid/view/View;
+    iget-object p1, p1, Lhg3;->nvkl:Landroid/view/View;
 
     .line 101
     .line 102
-    invoke-static {p1}, Lqk;->T(Landroid/view/View;)V
+    invoke-static {p1}, Ltk;->U(Landroid/view/View;)V
 
     .line 103
     .line 104
     .line 105
-    invoke-static {v1}, Lqk;->V(Landroid/view/View;)V
+    invoke-static {v1}, Ltk;->W(Landroid/view/View;)V
 
     .line 106
     .line 107
@@ -287,7 +287,7 @@
     move-result-object p1
 
     .line 112
-    invoke-static {p1}, Lqk;->o(Landroid/content/Context;)Landroid/content/Context;
+    invoke-static {p1}, Ltk;->n(Landroid/content/Context;)Landroid/content/Context;
 
     .line 113
     .line 114
@@ -308,7 +308,7 @@
 
     .line 122
     .line 123
-    sget v2, Lub2;->stop_ubkitouch:I
+    sget v2, Lqc2;->stop_ubkitouch:I
 
     .line 124
     .line 125
@@ -341,7 +341,7 @@
 
     .line 139
     .line 140
-    sget v2, Lub2;->start_ubkitouch:I
+    sget v2, Lqc2;->start_ubkitouch:I
 
     .line 141
     .line 142
@@ -371,7 +371,7 @@
 
     .line 155
     .line 156
-    sget v2, Lub2;->show_cursor_left:I
+    sget v2, Lqc2;->show_cursor_left:I
 
     .line 157
     .line 158
@@ -401,7 +401,7 @@
 
     .line 171
     .line 172
-    sget v2, Lub2;->show_cursor_right:I
+    sget v2, Lqc2;->show_cursor_right:I
 
     .line 173
     .line 174
@@ -431,7 +431,7 @@
 
     .line 187
     .line 188
-    sget v2, Lub2;->navigation_bar_toggle:I
+    sget v2, Lqc2;->navigation_bar_toggle:I
 
     .line 189
     .line 190
@@ -461,7 +461,7 @@
 
     .line 203
     .line 204
-    sget v2, Lub2;->navigation_bar_show:I
+    sget v2, Lqc2;->navigation_bar_show:I
 
     .line 205
     .line 206
@@ -491,7 +491,7 @@
 
     .line 219
     .line 220
-    sget v2, Lub2;->navigation_bar_hide:I
+    sget v2, Lqc2;->navigation_bar_hide:I
 
     .line 221
     .line 222
@@ -529,7 +529,7 @@
 
     .line 239
     .line 240
-    sget v2, Lub2;->execute_action_1:I
+    sget v2, Lqc2;->execute_action_1:I
 
     .line 241
     .line 242
@@ -559,7 +559,7 @@
 
     .line 255
     .line 256
-    sget v2, Lub2;->execute_action_2:I
+    sget v2, Lqc2;->execute_action_2:I
 
     .line 257
     .line 258
@@ -585,7 +585,7 @@
 
     .line 269
     .line 270
-    sget v2, Lub2;->execute_action_3:I
+    sget v2, Lqc2;->execute_action_3:I
 
     .line 271
     .line 272
@@ -614,7 +614,7 @@
 
     .line 284
     .line 285
-    sget v2, Lub2;->record_action_1:I
+    sget v2, Lqc2;->record_action_1:I
 
     .line 286
     .line 287
@@ -644,7 +644,7 @@
 
     .line 300
     .line 301
-    sget v2, Lub2;->record_action_2:I
+    sget v2, Lqc2;->record_action_2:I
 
     .line 302
     .line 303
@@ -670,7 +670,7 @@
 
     .line 314
     .line 315
-    sget v2, Lub2;->record_action_3:I
+    sget v2, Lqc2;->record_action_3:I
 
     .line 316
     .line 317
@@ -697,7 +697,7 @@
 
     .line 328
     .line 329
-    sget v2, Lub2;->enable_trigger_left:I
+    sget v2, Lqc2;->enable_trigger_left:I
 
     .line 330
     .line 331
@@ -727,7 +727,7 @@
 
     .line 344
     .line 345
-    sget v2, Lub2;->disable_trigger_left:I
+    sget v2, Lqc2;->disable_trigger_left:I
 
     .line 346
     .line 347
@@ -757,7 +757,7 @@
 
     .line 360
     .line 361
-    sget v2, Lub2;->enable_trigger_right:I
+    sget v2, Lqc2;->enable_trigger_right:I
 
     .line 362
     .line 363
@@ -787,7 +787,7 @@
 
     .line 376
     .line 377
-    sget v2, Lub2;->disable_trigger_right:I
+    sget v2, Lqc2;->disable_trigger_right:I
 
     .line 378
     .line 379
@@ -817,7 +817,7 @@
 
     .line 392
     .line 393
-    sget v2, Lub2;->enable_trigger_bottom:I
+    sget v2, Lqc2;->enable_trigger_bottom:I
 
     .line 394
     .line 395
@@ -847,7 +847,7 @@
 
     .line 408
     .line 409
-    sget v2, Lub2;->disable_trigger_bottom:I
+    sget v2, Lqc2;->disable_trigger_bottom:I
 
     .line 410
     .line 411
@@ -900,7 +900,7 @@
 
     .line 437
     .line 438
-    invoke-static {v2}, Lqk;->d(I)I
+    invoke-static {v2}, Ltk;->c(I)I
 
     .line 439
     .line 440
@@ -961,7 +961,7 @@
     .line 469
     .line 470
     .line 471
-    sget v2, Lub2;->please_wait:I
+    sget v2, Lqc2;->please_wait:I
 
     .line 472
     .line 473
@@ -979,7 +979,7 @@
 
     .line 480
     .line 481
-    invoke-static {p1}, Lqk;->d(I)I
+    invoke-static {p1}, Ltk;->c(I)I
 
     .line 482
     .line 483
@@ -1006,19 +1006,19 @@
 
     .line 495
     .line 496
-    invoke-static {p1}, Lqk;->d(I)I
+    invoke-static {p1}, Ltk;->c(I)I
 
     .line 497
     .line 498
     .line 499
-    new-instance v1, Ly7;
+    new-instance v1, La8;
 
     .line 500
     .line 501
     move-object v2, p0
 
     .line 502
-    invoke-direct/range {v1 .. v6}, Ly7;-><init>(Leu/toneiv/ubktouch/service/LauncherShortcuts;Ljava/util/ArrayList;Landroid/content/Context;Lh9;Landroid/widget/LinearLayout;)V
+    invoke-direct/range {v1 .. v6}, La8;-><init>(Leu/toneiv/ubktouch/service/LauncherShortcuts;Ljava/util/ArrayList;Landroid/content/Context;Lj9;Landroid/widget/LinearLayout;)V
 
     .line 503
     .line 504
@@ -1048,7 +1048,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0}, Lph;->onDestroy()V
+    invoke-super {p0}, Lrh;->onDestroy()V
 
     .line 7
     .line 8

@@ -1,52 +1,21 @@
 .class public final Lhv2;
-.super La0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lhv2;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Lsv2;
 
 
 # instance fields
-.field public final cjea:Ljava/util/List;
+.field public final synthetic nvkl:Ljv2;
 
-.field public final mpow:I
+.field public final synthetic rqym:Z
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lpm3;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x14
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Lpm3;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lhv2;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(ILjava/util/ArrayList;)V
+.method public constructor <init>(Ljv2;IZ)V
     .locals 0
 
     .line 1
@@ -55,101 +24,89 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lhv2;->cjea:Ljava/util/List;
+    iput-object p1, p0, Lhv2;->nvkl:Ljv2;
 
     .line 5
     .line 6
-    iput p1, p0, Lhv2;->mpow:I
+    iput p2, p0, Lhv2;->xwzp:I
 
     .line 7
     .line 8
+    iput-boolean p3, p0, Lhv2;->rqym:Z
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final rqym()V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    new-instance v0, Lql1;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
-    .line 4
-    return v0
+    const/16 v1, 0x16
 
+    .line 4
     .line 5
-    :cond_0
-    instance-of v1, p1, Lhv2;
+    invoke-direct {v0, v1, p0}, Lql1;-><init>(ILjava/lang/Object;)V
 
     .line 6
     .line 7
-    const/4 v2, 0x0
-
     .line 8
-    if-nez v1, :cond_1
+    sget-object p0, Lp2;->cjea:Lp2;
 
     .line 9
     .line 10
-    return v2
+    invoke-static {v0, p0}, Lq2;->xwzp(Ljava/lang/Runnable;Lp2;)V
 
     .line 11
-    :cond_1
-    check-cast p1, Lhv2;
-
     .line 12
     .line 13
-    iget-object v1, p0, Lhv2;->cjea:Ljava/util/List;
+    const-string p0, "ShizukuController"
 
     .line 14
     .line 15
-    iget-object v3, p1, Lhv2;->cjea:Ljava/util/List;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, Lqc3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
-
     .line 18
+    move-result-object p0
+
     .line 19
+    const/4 v0, 0x0
+
     .line 20
-    move-result v1
+    new-array v0, v0, [Ljava/lang/Object;
 
     .line 21
-    if-eqz v1, :cond_2
-
     .line 22
+    const-string v1, "The Bridge is not connected. No action can be taken."
+
     .line 23
-    iget p0, p0, Lhv2;->mpow:I
-
     .line 24
-    .line 25
-    iget p1, p1, Lhv2;->mpow:I
+    invoke-virtual {p0, v1, v0}, Li63;->nvkl(Ljava/lang/String;[Ljava/lang/Object;)V
 
+    .line 25
     .line 26
     .line 27
-    if-ne p0, p1, :cond_2
-
-    .line 28
-    .line 29
-    return v0
-
-    .line 30
-    :cond_2
-    return v2
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 1
+.method public final xwzp(Leu/toneiv/ubktouch/IUserService;)V
+    .locals 3
 
     .line 1
-    iget v0, p0, Lhv2;->mpow:I
+    const-string v0, "ShizukuController"
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 4
     .line 5
@@ -157,86 +114,59 @@
     move-result-object v0
 
     .line 7
-    iget-object p0, p0, Lhv2;->cjea:Ljava/util/List;
+    const/4 v1, 0x0
 
     .line 8
-    .line 9
-    filled-new-array {p0, v0}, [Ljava/lang/Object;
+    new-array v1, v1, [Ljava/lang/Object;
 
+    .line 9
     .line 10
+    const-string v2, "removeAllFromRecentAppsShizuku"
+
     .line 11
     .line 12
-    move-result-object p0
+    invoke-virtual {v0, v2, v1}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 13
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
     .line 14
     .line 15
+    iget-boolean v0, p0, Lhv2;->rqym:Z
+
     .line 16
-    move-result p0
-
     .line 17
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 2
-
-    .line 1
-    invoke-static {p1}, Lra3;->i(Ljava/lang/Object;)V
-
-    .line 2
-    .line 3
-    .line 4
-    const/16 p2, 0x4f45
-
-    .line 5
-    .line 6
-    invoke-static {p1, p2}, Lel2;->l(Landroid/os/Parcel;I)I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p2
-
-    .line 10
-    const/4 v0, 0x1
-
-    .line 11
-    iget-object v1, p0, Lhv2;->cjea:Ljava/util/List;
-
-    .line 12
-    .line 13
-    invoke-static {p1, v0, v1}, Lel2;->h(Landroid/os/Parcel;ILjava/util/List;)V
-
-    .line 14
-    .line 15
-    .line 16
-    const/4 v0, 0x4
-
-    .line 17
-    const/4 v1, 0x2
+    iget v1, p0, Lhv2;->xwzp:I
 
     .line 18
-    invoke-static {p1, v1, v0}, Lel2;->k(Landroid/os/Parcel;II)V
-
     .line 19
+    invoke-interface {p1, v1, v0}, Leu/toneiv/ubktouch/IUserService;->getRecents(IZ)Ljava/util/List;
+
     .line 20
     .line 21
-    iget p0, p0, Lhv2;->mpow:I
-
     .line 22
+    move-result-object p1
+
     .line 23
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    new-instance v0, Le8;
 
     .line 24
     .line 25
-    .line 26
-    invoke-static {p1, p2}, Lel2;->o(Landroid/os/Parcel;I)V
+    const/16 v2, 0xb
 
+    .line 26
     .line 27
+    invoke-direct {v0, p0, p1, v1, v2}, Le8;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
+
     .line 28
     .line 29
+    .line 30
+    sget-object p0, Lp2;->cjea:Lp2;
+
+    .line 31
+    .line 32
+    invoke-static {v0, p0}, Lq2;->xwzp(Ljava/lang/Runnable;Lp2;)V
+
+    .line 33
+    .line 34
+    .line 35
     return-void
 .end method

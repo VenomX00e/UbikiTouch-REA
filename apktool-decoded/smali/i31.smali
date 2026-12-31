@@ -1,134 +1,127 @@
-.class public final enum Li31;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Li31;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;
 
 
-# static fields
-.field public static final synthetic a:[Li31;
+# instance fields
+.field public final synthetic a:Lx40;
 
-.field public static final enum cjea:Li31;
+.field public final synthetic cjea:I
 
-.field public static final enum mpow:Li31;
+.field public final synthetic mpow:Landroid/view/View;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(Lx40;Landroid/view/View;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Li31;
+    iput p3, p0, Li31;->cjea:I
 
     .line 2
     .line 3
-    const-string v1, "HIDE"
+    iput-object p1, p0, Li31;->a:Lx40;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    iput-object p2, p0, Li31;->mpow:Landroid/view/View;
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
     .line 9
-    sput-object v0, Li31;->cjea:Li31;
-
     .line 10
-    .line 11
-    new-instance v1, Li31;
-
-    .line 12
-    .line 13
-    const-string v2, "SHOW"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    new-instance v2, Li31;
-
-    .line 20
-    .line 21
-    const-string v3, "STICKY"
-
-    .line 22
-    .line 23
-    const/4 v4, 0x2
-
-    .line 24
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 25
-    .line 26
-    .line 27
-    sput-object v2, Li31;->mpow:Li31;
-
-    .line 28
-    .line 29
-    filled-new-array {v0, v1, v2}, [Li31;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v0
-
-    .line 33
-    sput-object v0, Li31;->a:[Li31;
-
-    .line 34
-    .line 35
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Li31;
-    .locals 1
+
+# virtual methods
+.method public final onTouchExplorationStateChanged(Z)V
+    .locals 3
 
     .line 1
-    const-class v0, Li31;
+    iget v0, p0, Li31;->cjea:I
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    const/4 v1, 0x1
 
     .line 4
+    iget-object v2, p0, Li31;->mpow:Landroid/view/View;
+
     .line 5
     .line 6
-    move-result-object p0
+    iget-object p0, p0, Li31;->a:Lx40;
 
     .line 7
-    check-cast p0, Li31;
-
     .line 8
+    packed-switch v0, :pswitch_data_0
+
     .line 9
-    return-object p0
-.end method
+    .line 10
+    .line 11
+    check-cast p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;
 
-.method public static values()[Li31;
-    .locals 1
+    .line 12
+    .line 13
+    if-eqz p1, :cond_0
 
-    .line 1
-    sget-object v0, Li31;->a:[Li31;
+    .line 14
+    .line 15
+    iget p1, p0, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->h:I
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Li31;->clone()Ljava/lang/Object;
+    .line 16
+    .line 17
+    if-ne p1, v1, :cond_0
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 18
+    .line 19
+    invoke-virtual {p0, v2}, Lcom/google/android/material/behavior/HideViewOnScrollBehavior;->q(Landroid/view/View;)V
 
-    .line 7
-    check-cast v0, [Li31;
+    .line 20
+    .line 21
+    .line 22
+    :cond_0
+    return-void
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 23
+    :pswitch_0
+    check-cast p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
+
+    .line 24
+    .line 25
+    sget v0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->l:I
+
+    .line 26
+    .line 27
+    if-eqz p1, :cond_1
+
+    .line 28
+    .line 29
+    iget p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:I
+
+    .line 30
+    .line 31
+    if-ne p1, v1, :cond_1
+
+    .line 32
+    .line 33
+    invoke-virtual {p0, v2}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->p(Landroid/view/View;)V
+
+    .line 34
+    .line 35
+    .line 36
+    :cond_1
+    return-void
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

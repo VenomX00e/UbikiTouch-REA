@@ -1,73 +1,46 @@
 .class public final Liu1;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public synthetic a:Ljava/lang/Object;
-
-.field public final synthetic b:Lju1;
-
-.field public c:I
-
-
-# direct methods
-.method public constructor <init>(Lju1;Lr40;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Liu1;->b:Lju1;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p2}, Lr40;-><init>(Lq40;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.super Lun1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final addSubMenu(IIILjava/lang/CharSequence;)Landroid/view/SubMenu;
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Liu1;->a:Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2, p3, p4}, Lun1;->xwzp(IIILjava/lang/CharSequence;)Lro1;
 
     .line 2
     .line 3
-    iget p1, p0, Liu1;->c:I
-
     .line 4
+    move-result-object p1
+
     .line 5
-    const/high16 v0, -0x80000000
+    new-instance p2, Luu1;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    iget-object p3, p0, Lun1;->xwzp:Landroid/content/Context;
 
     .line 8
-    iput p1, p0, Liu1;->c:I
-
     .line 9
-    .line 10
-    iget-object p1, p0, Liu1;->b:Lju1;
+    invoke-direct {p2, p3, p0, p1}, Lx03;-><init>(Landroid/content/Context;Lun1;Lro1;)V
 
+    .line 10
     .line 11
     .line 12
-    const-wide/16 v0, 0x0
+    iput-object p2, p1, Lro1;->h:Lx03;
 
     .line 13
     .line 14
-    invoke-virtual {p1, v0, v1, p0}, Lju1;->rqym(JLr40;)Ljava/lang/Object;
+    iget-object p0, p1, Lro1;->bgdu:Ljava/lang/CharSequence;
 
     .line 15
     .line 16
-    .line 17
-    move-result-object p0
+    invoke-virtual {p2, p0}, Lx03;->setHeaderTitle(Ljava/lang/CharSequence;)Landroid/view/SubMenu;
 
+    .line 17
     .line 18
-    return-object p0
+    .line 19
+    return-object p2
 .end method

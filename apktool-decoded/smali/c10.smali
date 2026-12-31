@@ -1,116 +1,73 @@
-.class public Lc10;
-.super Landroid/app/Dialog;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lc10;
+.super Landroid/app/Activity;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lbf1;
-.implements Llx1;
-.implements Lbm2;
+.implements Lzf1;
+.implements Lhb1;
 
 
 # instance fields
-.field public final a:Lkx1;
+.field private final extraDataMap:Lew2;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lew2;"
+        }
+    .end annotation
+.end field
 
-.field public cjea:Ldf1;
-
-.field public final mpow:Lyl2;
+.field private final lifecycleRegistry:Lbg1;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;I)V
-    .locals 1
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Landroid/app/Activity;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0, p1, p2}, Landroid/app/Dialog;-><init>(Landroid/content/Context;I)V
+    new-instance v0, Lew2;
 
     .line 5
     .line 6
+    const/4 v1, 0x0
+
     .line 7
-    new-instance p1, Lam2;
+    invoke-direct {v0, v1}, Lew2;-><init>(I)V
 
     .line 8
     .line 9
-    new-instance p2, Lee;
-
     .line 10
+    iput-object v0, p0, Lc10;->extraDataMap:Lew2;
+
     .line 11
-    const/16 v0, 0x14
-
     .line 12
+    new-instance v0, Lbg1;
+
     .line 13
-    invoke-direct {p2, v0, p0}, Lee;-><init>(ILjava/lang/Object;)V
-
     .line 14
-    .line 15
-    .line 16
-    invoke-direct {p1, p0, p2}, Lam2;-><init>(Lbm2;Lee;)V
+    const/4 v1, 0x1
 
+    .line 15
+    invoke-direct {v0, p0, v1}, Lbg1;-><init>(Lzf1;Z)V
+
+    .line 16
     .line 17
     .line 18
+    iput-object v0, p0, Lc10;->lifecycleRegistry:Lbg1;
+
     .line 19
-    new-instance p2, Lyl2;
-
     .line 20
-    .line 21
-    invoke-direct {p2, p1}, Lyl2;-><init>(Lam2;)V
-
-    .line 22
-    .line 23
-    .line 24
-    iput-object p2, p0, Lc10;->mpow:Lyl2;
-
-    .line 25
-    .line 26
-    new-instance p1, Lkx1;
-
-    .line 27
-    .line 28
-    new-instance p2, Lk;
-
-    .line 29
-    .line 30
-    const/16 v0, 0x11
-
-    .line 31
-    .line 32
-    invoke-direct {p2, v0, p0}, Lk;-><init>(ILjava/lang/Object;)V
-
-    .line 33
-    .line 34
-    .line 35
-    invoke-direct {p1, p2}, Lkx1;-><init>(Ljava/lang/Runnable;)V
-
-    .line 36
-    .line 37
-    .line 38
-    iput-object p1, p0, Lc10;->a:Lkx1;
-
-    .line 39
-    .line 40
-    return-void
-.end method
-
-.method public static xwzp(Lc10;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Dialog;->onBackPressed()V
-
-    .line 2
-    .line 3
-    .line 4
     return-void
 .end method
 
 
 # virtual methods
-.method public addContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-    .locals 0
+.method public dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    .locals 2
 
     .line 1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -118,76 +75,13 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lc10;->nvkl()V
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
     .line 5
     .line 6
     .line 7
-    invoke-super {p0, p1, p2}, Landroid/app/Dialog;->addContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final getLifecycle()Lve1;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lc10;->rqym()Ldf1;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final getOnBackPressedDispatcher()Lkx1;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lc10;->a:Lkx1;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final getSavedStateRegistry()Lxl2;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lc10;->mpow:Lyl2;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lyl2;->rqym:Lxl2;
-
-    .line 4
-    .line 5
-    return-object p0
-.end method
-
-.method public final nvkl()V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
-
-    .line 2
-    .line 3
-    .line 4
     move-result-object v0
 
-    .line 5
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 6
-    .line 7
     .line 8
     invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
@@ -202,471 +96,469 @@
     .line 13
     .line 14
     .line 15
-    sget v1, Lga2;->view_tree_lifecycle_owner:I
+    invoke-static {v0, p1}, Lub3;->s(Landroid/view/View;Landroid/view/KeyEvent;)Z
 
     .line 16
     .line 17
-    invoke-virtual {v0, v1, p0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
-
     .line 18
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+    move-result v1
 
+    .line 19
+    if-eqz v1, :cond_0
+
+    .line 20
     .line 21
+    const/4 p0, 0x1
+
     .line 22
+    return p0
+
     .line 23
-    move-result-object v0
+    :cond_0
+    invoke-static {p0, v0, p0, p1}, Lub3;->t(Lhb1;Landroid/view/View;Landroid/view/Window$Callback;Landroid/view/KeyEvent;)Z
 
     .line 24
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 25
     .line 26
+    move-result p0
+
     .line 27
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v0
-
-    .line 31
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 32
-    .line 33
-    .line 34
-    sget v1, Lcb2;->view_tree_on_back_pressed_dispatcher_owner:I
-
-    .line 35
-    .line 36
-    invoke-virtual {v0, v1, p0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
-
-    .line 37
-    .line 38
-    .line 39
-    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v0
-
-    .line 43
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v0
-
-    .line 50
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 51
-    .line 52
-    .line 53
-    sget v1, Lka2;->view_tree_saved_state_registry_owner:I
-
-    .line 54
-    .line 55
-    invoke-virtual {v0, v1, p0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
-
-    .line 56
-    .line 57
-    .line 58
-    return-void
+    return p0
 .end method
 
-.method public final onBackPressed()V
-    .locals 0
+.method public dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lc10;->a:Lkx1;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lkx1;->rqym()V
-
     .line 4
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
     .line 5
     .line 6
-    return-void
+    .line 7
+    move-result-object v0
+
+    .line 8
+    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-static {v0, p1}, Lub3;->s(Landroid/view/View;Landroid/view/KeyEvent;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    if-eqz v0, :cond_0
+
+    .line 20
+    .line 21
+    const/4 p0, 0x1
+
+    .line 22
+    return p0
+
+    .line 23
+    :cond_0
+    invoke-super {p0, p1}, Landroid/app/Activity;->dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    return p0
+.end method
+
+.method public getExtraData(Ljava/lang/Class;)Ly00;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ly00;",
+            ">(",
+            "Ljava/lang/Class<",
+            "TT;>;)TT;"
+        }
+    .end annotation
+
+    .annotation runtime Lpa0;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lc10;->extraDataMap:Lew2;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lew2;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    const/4 p1, 0x0
+
+    .line 11
+    if-nez p0, :cond_0
+
+    .line 12
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    invoke-static {}, Lv30;->rqym()V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object p1
 .end method
 
 .method public onCreate(Landroid/os/Bundle;)V
-    .locals 4
+    .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Landroid/app/Dialog;->onCreate(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
     .line 4
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    sget p1, Lii2;->mpow:I
 
     .line 5
     .line 6
-    const/16 v1, 0x21
+    invoke-static {p0}, Lgi2;->rqym(Landroid/app/Activity;)V
 
     .line 7
     .line 8
-    if-lt v0, v1, :cond_0
+    .line 9
+    return-void
+.end method
+
+.method public onSaveInstanceState(Landroid/os/Bundle;)V
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lc10;->lifecycleRegistry:Lbg1;
+
+    .line 5
+    .line 6
+    sget-object v1, Lsf1;->a:Lsf1;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
     .line 10
-    invoke-static {p0}, Lx0;->e(Lc10;)Landroid/window/OnBackInvokedDispatcher;
-
     .line 11
+    const-string v2, "setCurrentState"
+
     .line 12
     .line 13
-    move-result-object v0
+    invoke-virtual {v0, v2}, Lbg1;->tfhs(Ljava/lang/String;)V
 
     .line 14
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 15
     .line 16
-    .line 17
-    iget-object v1, p0, Lc10;->a:Lkx1;
+    invoke-virtual {v0, v1}, Lbg1;->cjea(Lsf1;)V
 
+    .line 17
     .line 18
     .line 19
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-super {p0, p1}, Landroid/app/Activity;->onSaveInstanceState(Landroid/os/Bundle;)V
 
     .line 20
     .line 21
     .line 22
-    iput-object v0, v1, Lkx1;->bgdu:Landroid/window/OnBackInvokedDispatcher;
+    return-void
+.end method
 
+.method public putExtraData(Ly00;)V
+    .locals 0
+    .annotation runtime Lpa0;
+    .end annotation
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    throw p0
+.end method
+
+.method public rqym()V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lc10;->finish()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final shouldDumpInternalState([Ljava/lang/String;)Z
+    .locals 2
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    const/4 v0, 0x0
+
+    .line 3
+    if-eqz p1, :cond_5
+
+    .line 4
+    .line 5
+    array-length v1, p1
+
+    .line 6
+    if-nez v1, :cond_0
+
+    .line 7
+    .line 8
+    goto :goto_1
+
+    .line 9
+    :cond_0
+    aget-object p1, p1, v0
+
+    .line 10
+    .line 11
+    invoke-virtual {p1}, Ljava/lang/String;->hashCode()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    sparse-switch v1, :sswitch_data_0
+
+    .line 16
+    .line 17
+    .line 18
+    goto :goto_1
+
+    .line 19
+    :sswitch_0
+    const-string v1, "--autofill"
+
+    .line 20
+    .line 21
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 22
     .line 23
     .line 24
-    iget-boolean v0, v1, Lkx1;->mpow:Z
+    move-result p1
 
     .line 25
+    if-nez p1, :cond_1
+
     .line 26
-    invoke-virtual {v1, v0}, Lkx1;->nvkl(Z)V
-
     .line 27
+    goto :goto_1
+
     .line 28
+    :cond_1
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 29
-    :cond_0
-    iget-object v0, p0, Lc10;->mpow:Lyl2;
-
     .line 30
+    const/16 v1, 0x1a
+
     .line 31
-    iget-object v0, v0, Lyl2;->xwzp:Lam2;
-
     .line 32
-    .line 33
-    iget-object v1, v0, Lam2;->xwzp:Lbm2;
+    if-lt p1, v1, :cond_5
 
+    .line 33
     .line 34
+    :goto_0
+    move v0, p0
+
     .line 35
-    iget-boolean v2, v0, Lam2;->bgdu:Z
+    goto :goto_1
 
     .line 36
+    :sswitch_1
+    const-string v1, "--contentcapture"
+
     .line 37
-    if-nez v2, :cond_1
-
     .line 38
-    .line 39
-    invoke-virtual {v0}, Lam2;->xwzp()V
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    .line 39
     .line 40
     .line 41
+    move-result p1
+
     .line 42
-    :cond_1
-    invoke-interface {v1}, Lbf1;->getLifecycle()Lve1;
+    if-nez p1, :cond_2
 
     .line 43
     .line 44
+    goto :goto_1
+
     .line 45
-    move-result-object v2
+    :cond_2
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 46
-    check-cast v2, Ldf1;
-
     .line 47
+    const/16 v1, 0x1d
+
     .line 48
-    iget-object v2, v2, Ldf1;->nvkl:Lue1;
-
     .line 49
-    .line 50
-    sget-object v3, Lue1;->b:Lue1;
+    if-lt p1, v1, :cond_5
 
+    .line 50
     .line 51
+    goto :goto_0
+
     .line 52
-    invoke-virtual {v2, v3}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+    :sswitch_2
+    const-string v1, "--list-dumpables"
 
     .line 53
     .line 54
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 55
-    move-result v2
-
     .line 56
-    if-gez v2, :cond_4
-
     .line 57
+    move-result p1
+
     .line 58
-    iget-boolean v1, v0, Lam2;->mpow:Z
+    if-nez p1, :cond_3
 
     .line 59
     .line 60
-    if-nez v1, :cond_3
+    goto :goto_1
 
     .line 61
-    .line 62
-    const/4 v1, 0x0
+    :sswitch_3
+    const-string v1, "--dump-dumpable"
 
+    .line 62
     .line 63
-    if-eqz p1, :cond_2
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 64
     .line 65
-    const-string v2, "androidx.lifecycle.BundlableSavedStateRegistry.key"
-
     .line 66
+    move-result p1
+
     .line 67
-    invoke-virtual {p1, v2}, Landroid/os/BaseBundle;->containsKey(Ljava/lang/String;)Z
+    if-nez p1, :cond_3
 
     .line 68
     .line 69
+    goto :goto_1
+
     .line 70
-    move-result v3
+    :cond_3
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 71
-    if-eqz v3, :cond_2
-
     .line 72
-    .line 73
-    invoke-static {v2, p1}, Lul2;->a(Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
+    const/16 v1, 0x21
 
+    .line 73
     .line 74
+    if-lt p1, v1, :cond_5
+
     .line 75
     .line 76
-    move-result-object v1
+    goto :goto_0
 
     .line 77
-    :cond_2
-    iput-object v1, v0, Lam2;->cjea:Landroid/os/Bundle;
+    :sswitch_4
+    const-string v1, "--translation"
 
     .line 78
     .line 79
-    const/4 p1, 0x1
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 80
-    iput-boolean p1, v0, Lam2;->mpow:Z
-
     .line 81
     .line 82
-    invoke-virtual {p0}, Lc10;->rqym()Ldf1;
+    move-result p1
 
     .line 83
+    if-nez p1, :cond_4
+
     .line 84
     .line 85
-    move-result-object p0
+    goto :goto_1
 
     .line 86
-    sget-object p1, Lte1;->ON_CREATE:Lte1;
+    :cond_4
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 87
     .line 88
-    invoke-virtual {p0, p1}, Ldf1;->bgdu(Lte1;)V
+    const/16 v1, 0x1f
 
     .line 89
     .line 90
-    .line 91
-    return-void
+    if-lt p1, v1, :cond_5
 
+    .line 91
     .line 92
-    :cond_3
-    const-string p0, "SavedStateRegistry was already restored."
+    goto :goto_0
 
     .line 93
+    :cond_5
+    :goto_1
+    xor-int/2addr p0, v0
+
     .line 94
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    return p0
 
     .line 95
-    .line 96
-    .line 97
-    return-void
-
-    .line 98
-    :cond_4
-    invoke-interface {v1}, Lbf1;->getLifecycle()Lve1;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object p0
-
-    .line 102
-    check-cast p0, Ldf1;
-
-    .line 103
-    .line 104
-    iget-object p0, p0, Ldf1;->nvkl:Lue1;
-
-    .line 105
-    .line 106
-    const-string p1, "performRestore cannot be called when owner is "
-
-    .line 107
-    .line 108
-    invoke-static {p0, p1}, Lg42;->mpow(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 109
-    .line 110
-    .line 111
-    return-void
+    :sswitch_data_0
+    .sparse-switch
+        -0x2673d6ef -> :sswitch_4
+        0x5fd0f67 -> :sswitch_3
+        0x1c2b8816 -> :sswitch_2
+        0x4519f64d -> :sswitch_1
+        0x56b9c952 -> :sswitch_0
+    .end sparse-switch
 .end method
 
-.method public final onSaveInstanceState()Landroid/os/Bundle;
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Dialog;->onSaveInstanceState()Landroid/os/Bundle;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p0, p0, Lc10;->mpow:Lyl2;
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, v0}, Lyl2;->rqym(Landroid/os/Bundle;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-object v0
-.end method
-
-.method public final onStart()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Dialog;->onStart()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Lc10;->rqym()Ldf1;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p0
-
-    .line 8
-    sget-object v0, Lte1;->ON_RESUME:Lte1;
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, v0}, Ldf1;->bgdu(Lte1;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public onStop()V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Lc10;->rqym()Ldf1;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    sget-object v1, Lte1;->ON_DESTROY:Lte1;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0, v1}, Ldf1;->bgdu(Lte1;)V
-
-    .line 8
-    .line 9
-    .line 10
-    const/4 v0, 0x0
-
-    .line 11
-    iput-object v0, p0, Lc10;->cjea:Ldf1;
-
-    .line 12
-    .line 13
-    invoke-super {p0}, Landroid/app/Dialog;->onStop()V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public final rqym()Ldf1;
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lc10;->cjea:Ldf1;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Ldf1;
-
-    .line 6
-    .line 7
-    const/4 v1, 0x1
-
-    .line 8
-    invoke-direct {v0, p0, v1}, Ldf1;-><init>(Lbf1;Z)V
-
-    .line 9
-    .line 10
-    .line 11
-    iput-object v0, p0, Lc10;->cjea:Ldf1;
-
-    .line 12
-    .line 13
-    :cond_0
-    return-object v0
-.end method
-
-.method public setContentView(I)V
-    .locals 0
-
-    .line 11
-    invoke-virtual {p0}, Lc10;->nvkl()V
-
-    .line 12
-    invoke-super {p0, p1}, Landroid/app/Dialog;->setContentView(I)V
-
-    return-void
-.end method
-
-.method public setContentView(Landroid/view/View;)V
+.method public superDispatchKeyEvent(Landroid/view/KeyEvent;)Z
     .locals 0
 
     .line 1
@@ -675,29 +567,13 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lc10;->nvkl()V
+    invoke-super {p0, p1}, Landroid/app/Activity;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
 
     .line 5
     .line 6
     .line 7
-    invoke-super {p0, p1}, Landroid/app/Dialog;->setContentView(Landroid/view/View;)V
+    move-result p0
 
     .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public setContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-    .locals 0
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 13
-    invoke-virtual {p0}, Lc10;->nvkl()V
-
-    .line 14
-    invoke-super {p0, p1, p2}, Landroid/app/Dialog;->setContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    return-void
+    return p0
 .end method

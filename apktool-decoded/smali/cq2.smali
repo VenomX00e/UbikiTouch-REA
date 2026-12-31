@@ -1,44 +1,32 @@
-.class public final enum Lcq2;
-.super Lcs2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lcq2;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final xwzp(Landroid/content/Context;)Lbx0;
+# static fields
+.field public static final xwzp:Ljava/util/concurrent/atomic/AtomicInteger;
+
+
+# direct methods
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    move-result-object v0
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
 
     .line 5
-    iget-object v1, p0, Lcs2;->a:Ljava/lang/String;
-
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Lcs2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
+    sput-object v0, Lcq2;->xwzp:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    iget p0, p0, Lcs2;->cjea:I
-
-    .line 12
-    .line 13
-    invoke-static {p0, v0, v1, p1}, Lmu0;->h(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lmu0;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
+    return-void
 .end method

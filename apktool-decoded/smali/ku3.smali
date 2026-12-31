@@ -1,214 +1,188 @@
 .class public final Lku3;
-.super Los3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lms3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field private static final zzb:Lku3;
 
 
 # instance fields
-.field public final synthetic a:Lpp3;
+.field private zzd:I
 
-.field public final synthetic mpow:Landroid/os/IBinder;
+.field private zze:Z
+
+.field private zzf:Z
 
 
 # direct methods
-.method public constructor <init>(Lpp3;Landroid/os/IBinder;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-object p2, p0, Lku3;->mpow:Landroid/os/IBinder;
+    new-instance v0, Lku3;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lku3;->a:Lpp3;
+    invoke-direct {v0}, Lms3;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Los3;-><init>()V
-
     .line 6
+    sput-object v0, Lku3;->zzb:Lku3;
+
     .line 7
     .line 8
+    const-class v1, Lku3;
+
+    .line 9
+    .line 10
+    invoke-static {v1, v0}, Lms3;->cjea(Ljava/lang/Class;Lms3;)V
+
+    .line 11
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp()V
-    .locals 5
+.method public final c(I)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lku3;->mpow:Landroid/os/IBinder;
+    add-int/lit8 p1, p1, -0x1
 
     .line 2
     .line 3
-    invoke-static {v0}, Lcom/google/android/play/core/review/internal/zze;->zzb(Landroid/os/IBinder;)Lcom/google/android/play/core/review/internal/zzf;
+    if-eqz p1, :cond_4
 
     .line 4
     .line 5
+    const/4 p0, 0x2
+
     .line 6
-    move-result-object v0
+    if-eq p1, p0, :cond_3
 
     .line 7
-    iget-object p0, p0, Lku3;->a:Lpp3;
-
     .line 8
+    const/4 p0, 0x3
+
     .line 9
-    iget-object p0, p0, Lpp3;->rqym:Ljava/lang/Object;
+    if-eq p1, p0, :cond_2
 
     .line 10
     .line 11
-    check-cast p0, Luu3;
+    const/4 p0, 0x4
 
     .line 12
-    .line 13
-    iput-object v0, p0, Luu3;->f:Lcom/google/android/play/core/review/internal/zzf;
+    if-eq p1, p0, :cond_1
 
+    .line 13
     .line 14
+    const/4 p0, 0x5
+
     .line 15
-    iget-object v0, p0, Luu3;->rqym:Lzr3;
+    if-ne p1, p0, :cond_0
 
     .line 16
     .line 17
-    const/4 v1, 0x0
+    sget-object p0, Lku3;->zzb:Lku3;
 
     .line 18
-    new-array v2, v1, [Ljava/lang/Object;
-
     .line 19
+    return-object p0
+
     .line 20
-    const-string v3, "linkToDeath"
+    :cond_0
+    const/4 p0, 0x0
 
     .line 21
+    throw p0
+
     .line 22
-    invoke-virtual {v0, v3, v2}, Lzr3;->xwzp(Ljava/lang/String;[Ljava/lang/Object;)V
+    :cond_1
+    new-instance p0, Lfr3;
 
     .line 23
     .line 24
+    sget-object p1, Lku3;->zzb:Lku3;
+
     .line 25
-    :try_start_0
-    iget-object v2, p0, Luu3;->f:Lcom/google/android/play/core/review/internal/zzf;
-
     .line 26
-    .line 27
-    invoke-interface {v2}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
+    invoke-direct {p0, p1}, Lls3;-><init>(Lms3;)V
 
+    .line 27
     .line 28
     .line 29
+    return-object p0
+
     .line 30
-    move-result-object v2
+    :cond_2
+    new-instance p0, Lku3;
 
     .line 31
-    iget-object v3, p0, Luu3;->c:Lbt3;
-
     .line 32
-    .line 33
-    invoke-interface {v2, v3, v1}, Landroid/os/IBinder;->linkToDeath(Landroid/os/IBinder$DeathRecipient;I)V
-    :try_end_0
-    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-direct {p0}, Lms3;-><init>()V
 
+    .line 33
     .line 34
     .line 35
+    return-object p0
+
     .line 36
-    goto :goto_0
+    :cond_3
+    const-string p0, "zze"
 
     .line 37
-    :catch_0
-    new-array v2, v1, [Ljava/lang/Object;
-
     .line 38
-    .line 39
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string p1, "zzf"
 
+    .line 39
     .line 40
+    const-string v0, "zzd"
+
     .line 41
     .line 42
-    const-string v3, "PlayCore"
+    filled-new-array {v0, p0, p1}, [Ljava/lang/Object;
 
     .line 43
     .line 44
-    const/4 v4, 0x6
-
     .line 45
-    invoke-static {v3, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result-object p0
 
     .line 46
+    sget-object p1, Lku3;->zzb:Lku3;
+
     .line 47
     .line 48
-    move-result v3
+    new-instance v0, Let3;
 
     .line 49
-    if-eqz v3, :cond_0
-
     .line 50
+    const-string v1, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001\u1007\u0000\u0002\u1007\u0001"
+
     .line 51
-    iget-object v0, v0, Lzr3;->xwzp:Ljava/lang/String;
-
     .line 52
-    .line 53
-    const-string v3, "linkToDeath failed"
+    invoke-direct {v0, p1, v1, p0}, Let3;-><init>(Lzr3;Ljava/lang/String;[Ljava/lang/Object;)V
 
+    .line 53
     .line 54
     .line 55
-    invoke-static {v0, v3, v2}, Lzr3;->nvkl(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    return-object v0
 
     .line 56
-    .line 57
-    .line 58
-    :cond_0
-    :goto_0
-    iput-boolean v1, p0, Luu3;->mpow:Z
+    :cond_4
+    const/4 p0, 0x1
 
+    .line 57
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    .line 58
     .line 59
     .line 60
-    iget-object v0, p0, Luu3;->tfhs:Ljava/util/ArrayList;
+    move-result-object p0
 
     .line 61
-    .line 62
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 63
-    .line 64
-    .line 65
-    move-result v2
-
-    .line 66
-    :goto_1
-    if-ge v1, v2, :cond_1
-
-    .line 67
-    .line 68
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v3
-
-    .line 72
-    add-int/lit8 v1, v1, 0x1
-
-    .line 73
-    .line 74
-    check-cast v3, Ljava/lang/Runnable;
-
-    .line 75
-    .line 76
-    invoke-interface {v3}, Ljava/lang/Runnable;->run()V
-
-    .line 77
-    .line 78
-    .line 79
-    goto :goto_1
-
-    .line 80
-    :cond_1
-    iget-object p0, p0, Luu3;->tfhs:Ljava/util/ArrayList;
-
-    .line 81
-    .line 82
-    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
-
-    .line 83
-    .line 84
-    .line 85
-    return-void
+    return-object p0
 .end method

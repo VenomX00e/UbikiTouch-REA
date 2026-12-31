@@ -1,166 +1,189 @@
-.class public Lqj3;
-.super Lpj3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lqj3;
+.super Lkl2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final q:Lvj3;
+# instance fields
+.field public final synthetic rqym:Lsj3;
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lsj3;I)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Lxi3;->bgdu()Landroid/view/WindowInsets;
+    iput p2, p0, Lqj3;->xwzp:I
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    iput-object p1, p0, Lqj3;->rqym:Lsj3;
 
+    .line 4
     .line 5
-    const/4 v1, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {v1, v0}, Lvj3;->a(Landroid/view/View;Landroid/view/WindowInsets;)Lvj3;
-
     .line 7
     .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    sput-object v0, Lqj3;->q:Lvj3;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public constructor <init>(Lvj3;Landroid/view/WindowInsets;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Lpj3;-><init>(Lvj3;Landroid/view/WindowInsets;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public constructor <init>(Lvj3;Lqj3;)V
-    .locals 0
-
-    .line 5
-    invoke-direct {p0, p1, p2}, Lpj3;-><init>(Lvj3;Lpj3;)V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public b(I)Lm61;
-    .locals 0
+.method public final xwzp()V
+    .locals 3
 
     .line 1
-    iget-object p0, p0, Lkj3;->nvkl:Landroid/view/WindowInsets;
+    iget v0, p0, Lqj3;->xwzp:I
 
     .line 2
     .line 3
-    invoke-static {p1}, Luj3;->xwzp(I)I
+    const/4 v1, 0x0
 
     .line 4
+    iget-object p0, p0, Lqj3;->rqym:Lsj3;
+
     .line 5
     .line 6
-    move-result p1
+    packed-switch v0, :pswitch_data_0
 
     .line 7
-    invoke-static {p0, p1}, Lxi3;->g(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
-
     .line 8
     .line 9
-    .line 10
-    move-result-object p0
+    iput-object v1, p0, Lsj3;->l:Lai3;
 
+    .line 10
     .line 11
-    invoke-static {p0}, Lm61;->tfhs(Landroid/graphics/Insets;)Lm61;
+    iget-object p0, p0, Lsj3;->tfhs:Landroidx/appcompat/widget/ActionBarContainer;
 
     .line 12
     .line 13
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
     .line 14
-    move-result-object p0
-
     .line 15
-    return-object p0
-.end method
-
-.method public c(I)Lm61;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkj3;->nvkl:Landroid/view/WindowInsets;
-
-    .line 2
-    .line 3
-    invoke-static {p1}, Luj3;->xwzp(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    invoke-static {p0, p1}, Lxi3;->nvkl(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    invoke-static {p0}, Lm61;->tfhs(Landroid/graphics/Insets;)Lm61;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-.end method
-
-.method public i(Landroid/view/View;)V
-    .locals 0
-
-    .line 1
+    .line 16
     return-void
-.end method
 
-.method public n(I)Z
-    .locals 0
+    .line 17
+    :pswitch_0
+    iget-boolean v0, p0, Lsj3;->h:Z
 
-    .line 1
-    iget-object p0, p0, Lkj3;->nvkl:Landroid/view/WindowInsets;
+    .line 18
+    .line 19
+    if-eqz v0, :cond_0
 
-    .line 2
-    .line 3
-    invoke-static {p1}, Luj3;->xwzp(I)I
+    .line 20
+    .line 21
+    iget-object v0, p0, Lsj3;->mpow:Landroid/view/View;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
+    .line 22
+    .line 23
+    if-eqz v0, :cond_0
 
-    .line 7
-    invoke-static {p0, p1}, Lxi3;->e(Landroid/view/WindowInsets;I)Z
+    .line 24
+    .line 25
+    const/4 v2, 0x0
 
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
+    .line 26
+    invoke-virtual {v0, v2}, Landroid/view/View;->setTranslationY(F)V
 
-    .line 11
-    return p0
+    .line 27
+    .line 28
+    .line 29
+    iget-object v0, p0, Lsj3;->tfhs:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0, v2}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_0
+    iget-object v0, p0, Lsj3;->tfhs:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 35
+    .line 36
+    const/16 v2, 0x8
+
+    .line 37
+    .line 38
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/ActionBarContainer;->setVisibility(I)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v0, p0, Lsj3;->tfhs:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 42
+    .line 43
+    const/4 v2, 0x0
+
+    .line 44
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/ActionBarContainer;->setTransitioning(Z)V
+
+    .line 45
+    .line 46
+    .line 47
+    iput-object v1, p0, Lsj3;->l:Lai3;
+
+    .line 48
+    .line 49
+    iget-object v0, p0, Lsj3;->d:Laj;
+
+    .line 50
+    .line 51
+    if-eqz v0, :cond_1
+
+    .line 52
+    .line 53
+    iget-object v2, p0, Lsj3;->c:Lrj3;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v2}, Laj;->mpow(Ln4;)V
+
+    .line 56
+    .line 57
+    .line 58
+    iput-object v1, p0, Lsj3;->c:Lrj3;
+
+    .line 59
+    .line 60
+    iput-object v1, p0, Lsj3;->d:Laj;
+
+    .line 61
+    .line 62
+    :cond_1
+    iget-object p0, p0, Lsj3;->nvkl:Landroidx/appcompat/widget/ActionBarOverlayLayout;
+
+    .line 63
+    .line 64
+    if-eqz p0, :cond_2
+
+    .line 65
+    .line 66
+    sget-object v0, Lag3;->xwzp:Ljava/util/WeakHashMap;
+
+    .line 67
+    .line 68
+    invoke-virtual {p0}, Landroid/view/View;->requestApplyInsets()V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_2
+    return-void
+
+    .line 72
+    nop
+
+    .line 73
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

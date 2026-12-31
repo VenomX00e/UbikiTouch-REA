@@ -1,195 +1,350 @@
-.class public final synthetic Lvg2;
+.class public final Lvg2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lex0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic a:Lll2;
+.field public a:Z
 
-.field public final synthetic b:Ljava/lang/String;
+.field public b:Z
 
-.field public final synthetic c:Ljava/lang/Object;
+.field public bgdu:I
 
-.field public final synthetic cjea:Lgl2;
+.field public c:Z
 
-.field public final synthetic d:[Ljava/lang/Object;
+.field public cjea:Z
 
-.field public final synthetic mpow:Lem2;
+.field public d:Z
 
+.field public e:I
 
-# direct methods
-.method public synthetic constructor <init>(Lgl2;Lem2;Lll2;Ljava/lang/String;Ljava/lang/Object;[Ljava/lang/Object;)V
-    .locals 0
+.field public f:J
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public g:I
 
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lvg2;->cjea:Lgl2;
+.field public mpow:Z
 
-    .line 5
-    .line 6
-    iput-object p2, p0, Lvg2;->mpow:Lem2;
+.field public nvkl:I
 
-    .line 7
-    .line 8
-    iput-object p3, p0, Lvg2;->a:Lll2;
+.field public rqym:I
 
-    .line 9
-    .line 10
-    iput-object p4, p0, Lvg2;->b:Ljava/lang/String;
+.field public tfhs:I
 
-    .line 11
-    .line 12
-    iput-object p5, p0, Lvg2;->c:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Lvg2;->d:[Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    return-void
-.end method
+.field public xwzp:I
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 5
+.method public final rqym()I
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lvg2;->cjea:Lgl2;
+    iget-boolean v0, p0, Lvg2;->mpow:Z
 
     .line 2
     .line 3
-    iget-object v1, v0, Lgl2;->mpow:Lll2;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    iget-object v2, p0, Lvg2;->a:Lll2;
+    iget v0, p0, Lvg2;->rqym:I
 
     .line 6
     .line 7
-    const/4 v3, 0x1
+    iget p0, p0, Lvg2;->nvkl:I
 
     .line 8
-    if-eq v1, v2, :cond_0
+    .line 9
+    sub-int/2addr v0, p0
+
+    .line 10
+    return v0
+
+    .line 11
+    :cond_0
+    iget p0, p0, Lvg2;->bgdu:I
+
+    .line 12
+    .line 13
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "State{mTargetPosition="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lvg2;->xwzp:I
 
     .line 9
     .line 10
-    iput-object v2, v0, Lgl2;->mpow:Lll2;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
-    move v1, v3
-
     .line 13
-    goto :goto_0
+    const-string v1, ", mData=null, mItemCount="
 
     .line 14
-    :cond_0
-    const/4 v1, 0x0
-
     .line 15
-    :goto_0
-    iget-object v2, v0, Lgl2;->a:Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    iget-object v4, p0, Lvg2;->b:Ljava/lang/String;
-
     .line 18
-    .line 19
-    invoke-static {v2, v4}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    iget v1, p0, Lvg2;->bgdu:I
 
+    .line 19
     .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 21
     .line 22
-    move-result v2
-
     .line 23
-    if-nez v2, :cond_1
+    const-string v1, ", mIsMeasuring="
 
     .line 24
     .line 25
-    iput-object v4, v0, Lgl2;->a:Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 26
     .line 27
-    goto :goto_1
-
     .line 28
-    :cond_1
-    move v3, v1
+    iget-boolean v1, p0, Lvg2;->b:Z
 
     .line 29
-    :goto_1
-    iget-object v1, p0, Lvg2;->mpow:Lem2;
-
     .line 30
-    .line 31
-    iput-object v1, v0, Lgl2;->cjea:Lem2;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
+    .line 31
     .line 32
     .line 33
-    iget-object v1, p0, Lvg2;->c:Ljava/lang/Object;
+    const-string v1, ", mPreviousLayoutItemCount="
 
     .line 34
     .line 35
-    iput-object v1, v0, Lgl2;->b:Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 36
     .line 37
-    iget-object p0, p0, Lvg2;->d:[Ljava/lang/Object;
-
     .line 38
+    iget v1, p0, Lvg2;->rqym:I
+
     .line 39
-    iput-object p0, v0, Lgl2;->c:[Ljava/lang/Object;
-
     .line 40
-    .line 41
-    iget-object p0, v0, Lgl2;->d:Lkl2;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 41
     .line 42
     .line 43
-    if-eqz p0, :cond_2
+    const-string v1, ", mDeletedInvisibleItemCountSincePreviousLayout="
 
     .line 44
     .line 45
-    if-eqz v3, :cond_2
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 46
     .line 47
-    check-cast p0, Ld82;
-
     .line 48
-    .line 49
-    invoke-virtual {p0}, Ld82;->j()V
+    iget v1, p0, Lvg2;->nvkl:I
 
+    .line 49
     .line 50
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 51
     .line 52
-    const/4 p0, 0x0
-
     .line 53
-    iput-object p0, v0, Lgl2;->d:Lkl2;
+    const-string v1, ", mStructureChanged="
 
     .line 54
     .line 55
-    invoke-virtual {v0}, Lgl2;->xwzp()V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 56
     .line 57
     .line 58
-    :cond_2
-    sget-object p0, Ltb3;->xwzp:Ltb3;
+    iget-boolean v1, p0, Lvg2;->cjea:Z
 
     .line 59
     .line 60
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 61
+    .line 62
+    .line 63
+    const-string v1, ", mInPreLayout="
+
+    .line 64
+    .line 65
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    iget-boolean v1, p0, Lvg2;->mpow:Z
+
+    .line 69
+    .line 70
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 71
+    .line 72
+    .line 73
+    const-string v1, ", mRunSimpleAnimations="
+
+    .line 74
+    .line 75
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 76
+    .line 77
+    .line 78
+    iget-boolean v1, p0, Lvg2;->c:Z
+
+    .line 79
+    .line 80
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 81
+    .line 82
+    .line 83
+    const-string v1, ", mRunPredictiveAnimations="
+
+    .line 84
+    .line 85
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 86
+    .line 87
+    .line 88
+    iget-boolean p0, p0, Lvg2;->d:Z
+
+    .line 89
+    .line 90
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 91
+    .line 92
+    .line 93
+    const/16 p0, 0x7d
+
+    .line 94
+    .line 95
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 96
+    .line 97
+    .line 98
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 99
+    .line 100
+    .line 101
+    move-result-object p0
+
+    .line 102
     return-object p0
+.end method
+
+.method public final xwzp(I)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lvg2;->tfhs:I
+
+    .line 2
+    .line 3
+    and-int/2addr v0, p1
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    return-void
+
+    .line 7
+    :cond_0
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 8
+    .line 9
+    invoke-static {p1}, Ljava/lang/Integer;->toBinaryString(I)Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    iget p0, p0, Lvg2;->tfhs:I
+
+    .line 14
+    .line 15
+    invoke-static {p0}, Ljava/lang/Integer;->toBinaryString(I)Ljava/lang/String;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    const-string v2, "Layout state should be one of "
+
+    .line 22
+    .line 23
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 27
+    .line 28
+    .line 29
+    const-string p1, " but it is "
+
+    .line 30
+    .line 31
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 42
+    .line 43
+    .line 44
+    throw v0
 .end method

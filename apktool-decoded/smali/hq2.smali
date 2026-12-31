@@ -1,44 +1,31 @@
-.class public final enum Lhq2;
-.super Lcs2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lhq2;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final xwzp(Landroid/content/Context;)Lbx0;
-    .locals 2
+# instance fields
+.field public final rqym:Le81;
+
+.field public final xwzp:Lfq2;
+
+
+# direct methods
+.method public constructor <init>(Lfq2;Le81;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iput-object p1, p0, Lhq2;->xwzp:Lfq2;
 
     .line 5
-    iget-object v1, p0, Lcs2;->a:Ljava/lang/String;
-
     .line 6
+    iput-object p2, p0, Lhq2;->rqym:Le81;
+
     .line 7
-    invoke-virtual {p0, p1}, Lcs2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
-
     .line 8
-    .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    iget p0, p0, Lcs2;->cjea:I
-
-    .line 12
-    .line 13
-    invoke-static {p0, v0, v1, p1}, Les0;->h(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Les0;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
+    return-void
 .end method

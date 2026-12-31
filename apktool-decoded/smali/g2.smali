@@ -1,6 +1,6 @@
 .class public final synthetic Lg2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/util/function/Consumer;
@@ -36,7 +36,7 @@
 
 # virtual methods
 .method public final accept(Ljava/lang/Object;)V
-    .locals 4
+    .locals 3
 
     .line 1
     iget v0, p0, Lg2;->xwzp:I
@@ -46,225 +46,191 @@
     const/4 v1, 0x0
 
     .line 4
-    const/4 v2, 0x1
-
-    .line 5
     iget-object p0, p0, Lg2;->rqym:Leu/toneiv/ubktouch/service/AccessibleService;
 
+    .line 5
     .line 6
-    .line 7
-    check-cast p1, Lm4;
+    check-cast p1, Lo4;
 
+    .line 7
     .line 8
-    .line 9
     packed-switch v0, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lf01;
+
     .line 12
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lgz0;
-
     .line 13
-    .line 14
-    const/16 p1, 0x2000
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 14
     .line 15
     .line 16
-    invoke-virtual {p0, p1}, Lgz0;->tfhs(I)V
+    new-instance p1, La01;
 
     .line 17
     .line 18
-    .line 19
-    return-void
+    const/16 v0, 0x2000
 
+    .line 19
     .line 20
-    :pswitch_0
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lgz0;
+    invoke-direct {p1, p0, v0, v1}, La01;-><init>(Lf01;II)V
 
     .line 21
     .line 22
-    invoke-virtual {p0, v2}, Lgz0;->d(I)V
-
     .line 23
+    const-string v0, "performAction"
+
     .line 24
     .line 25
-    return-void
+    invoke-virtual {p0, v0, p1}, Lf01;->mpow(Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 26
-    :pswitch_1
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lgz0;
-
     .line 27
     .line 28
-    invoke-virtual {p0, v1}, Lgz0;->d(I)V
-
-    .line 29
-    .line 30
-    .line 31
     return-void
 
+    .line 29
+    :pswitch_0
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lf01;
+
+    .line 30
+    .line 31
+    const/4 p1, 0x1
+
     .line 32
-    :pswitch_2
-    sget-object v0, Leu/toneiv/ubktouch/service/AccessibleService;->O:Leu/toneiv/ubktouch/service/AccessibleService;
+    invoke-virtual {p0, p1}, Lf01;->a(I)V
 
     .line 33
     .line 34
-    check-cast p1, Lr3;
-
     .line 35
+    return-void
+
     .line 36
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->s:Lh70;
+    :pswitch_1
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lf01;
 
     .line 37
     .line 38
-    iget-object v0, p1, Lr3;->xwzp:Ljava/util/ArrayList;
+    invoke-virtual {p0, v1}, Lf01;->a(I)V
 
     .line 39
     .line 40
-    iget v2, p1, Lr3;->rqym:I
-
     .line 41
+    return-void
+
     .line 42
-    iget-boolean p1, p1, Lr3;->nvkl:Z
+    :pswitch_2
+    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lf01;
 
     .line 43
     .line 44
-    iget-object v3, p0, Lh70;->f:Lie0;
+    iget-object p1, p0, Lf01;->bgdu:Leu/toneiv/ubktouch/service/AccessibleService;
 
     .line 45
     .line 46
-    invoke-virtual {v3, v1}, Lie0;->rqym(Z)V
+    const/4 v0, 0x3
 
     .line 47
+    invoke-virtual {p1, v0}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+
     .line 48
     .line 49
-    new-instance v1, Lk60;
-
     .line 50
+    move-result p1
+
     .line 51
-    invoke-direct {v1, p0, v2, v0, p1}, Lk60;-><init>(Lh70;ILjava/util/ArrayList;Z)V
+    if-nez p1, :cond_0
 
     .line 52
     .line 53
+    iget-object p1, p0, Lf01;->cjea:Leu/toneiv/ubktouch/service/AccessibleService;
+
     .line 54
-    sget-object p0, Ln2;->cjea:Ln2;
-
     .line 55
-    .line 56
-    invoke-static {v1, p0}, Lo2;->xwzp(Ljava/lang/Runnable;Ln2;)V
+    invoke-static {p1}, Llm3;->L(Landroid/content/Context;)V
 
+    .line 56
     .line 57
     .line 58
-    .line 59
-    return-void
-
-    .line 60
-    :pswitch_3
-    iget-object p0, p0, Leu/toneiv/ubktouch/service/AccessibleService;->C:Lgz0;
-
-    .line 61
-    .line 62
-    iget-object p1, p0, Lgz0;->bgdu:Leu/toneiv/ubktouch/service/AccessibleService;
-
-    .line 63
-    .line 64
-    const/4 v0, 0x3
-
-    .line 65
-    invoke-virtual {p1, v0}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
-
-    .line 66
-    .line 67
-    .line 68
-    move-result p1
-
-    .line 69
-    if-nez p1, :cond_0
-
-    .line 70
-    .line 71
-    iget-object p1, p0, Lgz0;->cjea:Leu/toneiv/ubktouch/service/AccessibleService;
-
-    .line 72
-    .line 73
-    invoke-static {p1}, Lgl3;->K(Landroid/content/Context;)V
-
-    .line 74
-    .line 75
-    .line 76
     :cond_0
     new-instance p1, Landroid/os/Handler;
 
-    .line 77
-    .line 78
+    .line 59
+    .line 60
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
-    .line 79
-    .line 80
-    .line 81
+    .line 61
+    .line 62
+    .line 63
     move-result-object v0
 
-    .line 82
+    .line 64
     invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 65
+    .line 66
+    .line 67
+    new-instance v0, Lb01;
+
+    .line 68
+    .line 69
+    const/16 v1, 0xa
+
+    .line 70
+    .line 71
+    invoke-direct {v0, p0, v1}, Lb01;-><init>(Lf01;I)V
+
+    .line 72
+    .line 73
+    .line 74
+    iget-object p0, p0, Lf01;->a:Leu/toneiv/ubktouch/model/preferences/AllPref;
+
+    .line 75
+    .line 76
+    invoke-virtual {p0}, Leu/toneiv/ubktouch/model/preferences/AllPref;->getMainPref()Leu/toneiv/ubktouch/model/preferences/MainPref;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object p0
+
+    .line 80
+    sget-object v1, Leu/toneiv/preference/AppSettings;->DELAY_ALT_TAB:Leu/toneiv/preference/AppSettings;
+
+    .line 81
+    .line 82
+    invoke-virtual {p0, v1}, Leu/toneiv/ubktouch/model/preferences/MainPref;->getInt(Leu/toneiv/preference/AppSettings;)Ljava/lang/Integer;
 
     .line 83
     .line 84
     .line 85
-    new-instance v0, Ldz0;
+    move-result-object p0
 
     .line 86
-    .line 87
-    invoke-direct {v0, p0, v2}, Ldz0;-><init>(Lgz0;I)V
-
-    .line 88
-    .line 89
-    .line 90
-    iget-object p0, p0, Lgz0;->a:Leu/toneiv/ubktouch/model/preferences/AllPref;
-
-    .line 91
-    .line 92
-    invoke-virtual {p0}, Leu/toneiv/ubktouch/model/preferences/AllPref;->getMainPref()Leu/toneiv/ubktouch/model/preferences/MainPref;
-
-    .line 93
-    .line 94
-    .line 95
-    move-result-object p0
-
-    .line 96
-    sget-object v1, Leu/toneiv/preference/AppSettings;->DELAY_ALT_TAB:Leu/toneiv/preference/AppSettings;
-
-    .line 97
-    .line 98
-    invoke-virtual {p0, v1}, Leu/toneiv/ubktouch/model/preferences/MainPref;->getInt(Leu/toneiv/preference/AppSettings;)Ljava/lang/Integer;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object p0
-
-    .line 102
     invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
-    .line 103
-    .line 104
-    .line 105
+    .line 87
+    .line 88
+    .line 89
     move-result p0
 
-    .line 106
+    .line 90
     int-to-long v1, p0
 
-    .line 107
+    .line 91
     invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 108
-    .line 109
-    .line 110
+    .line 92
+    .line 93
+    .line 94
     return-void
 
-    .line 111
+    .line 95
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_3
         :pswitch_2
         :pswitch_1
         :pswitch_0

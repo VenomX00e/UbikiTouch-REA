@@ -1,72 +1,243 @@
 .class public final Lm71;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lwj3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final nvkl:Lx3;
+.field public final a:Landroid/view/View;
 
-.field public final rqym:I
+.field public b:I
 
-.field public final xwzp:I
+.field public c:I
+
+.field public final d:[I
 
 
 # direct methods
-.method public constructor <init>(IILx3;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, v0}, Lwj3;-><init>(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    const/4 v0, 0x2
+
+    .line 6
+    new-array v0, v0, [I
+
+    .line 7
+    .line 8
+    iput-object v0, p0, Lm71;->d:[I
+
+    .line 9
+    .line 10
+    iput-object p1, p0, Lm71;->a:Landroid/view/View;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public final nvkl(Lyk3;Ljava/util/List;)Lyk3;
+    .locals 2
+
+    .line 1
+    invoke-interface {p2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lm71;->xwzp:I
+    move-result-object p2
 
     .line 5
-    .line 6
-    iput p2, p0, Lm71;->rqym:I
+    :cond_0
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Lm71;->nvkl:Lx3;
+    move-result v0
 
     .line 9
+    if-eqz v0, :cond_1
+
     .line 10
-    if-ltz p1, :cond_0
-
     .line 11
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
     .line 12
-    goto :goto_0
-
     .line 13
-    :cond_0
-    const-string p0, "startIndex should be >= 0"
-
     .line 14
+    move-result-object v0
+
     .line 15
-    invoke-static {p0}, Ly51;->xwzp(Ljava/lang/String;)V
+    check-cast v0, Lek3;
 
     .line 16
     .line 17
+    iget-object v1, v0, Lek3;->xwzp:Ldk3;
+
     .line 18
-    :goto_0
-    if-lez p2, :cond_1
-
     .line 19
+    invoke-virtual {v1}, Ldk3;->tfhs()I
+
     .line 20
-    return-void
-
     .line 21
-    :cond_1
-    const-string p0, "size should be > 0"
-
     .line 22
+    move-result v1
+
     .line 23
-    invoke-static {p0}, Ly51;->xwzp(Ljava/lang/String;)V
+    and-int/lit8 v1, v1, 0x8
 
     .line 24
     .line 25
+    if-eqz v1, :cond_0
+
     .line 26
+    .line 27
+    iget p2, p0, Lm71;->c:I
+
+    .line 28
+    .line 29
+    iget-object v0, v0, Lek3;->xwzp:Ldk3;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0}, Ldk3;->nvkl()F
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v0
+
+    .line 35
+    const/4 v1, 0x0
+
+    .line 36
+    invoke-static {p2, v0, v1}, Log;->nvkl(IFI)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p2
+
+    .line 40
+    int-to-float p2, p2
+
+    .line 41
+    iget-object p0, p0, Lm71;->a:Landroid/view/View;
+
+    .line 42
+    .line 43
+    invoke-virtual {p0, p2}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_1
+    return-object p1
+.end method
+
+.method public final rqym(Lek3;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lm71;->a:Landroid/view/View;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lm71;->d:[I
+
+    .line 4
+    .line 5
+    invoke-virtual {p1, v0}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 p1, 0x1
+
+    .line 9
+    aget p1, v0, p1
+
+    .line 10
+    .line 11
+    iput p1, p0, Lm71;->b:I
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final tfhs(Lek3;Lr13;)Lr13;
+    .locals 2
+
+    .line 1
+    iget-object p1, p0, Lm71;->a:Landroid/view/View;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lm71;->d:[I
+
+    .line 4
+    .line 5
+    invoke-virtual {p1, v0}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    aget v0, v0, v1
+
+    .line 10
+    .line 11
+    iget v1, p0, Lm71;->b:I
+
+    .line 12
+    .line 13
+    sub-int/2addr v1, v0
+
+    .line 14
+    iput v1, p0, Lm71;->c:I
+
+    .line 15
+    .line 16
+    int-to-float p0, v1
+
+    .line 17
+    invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-object p2
+.end method
+
+.method public final xwzp(Lek3;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lm71;->a:Landroid/view/View;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method

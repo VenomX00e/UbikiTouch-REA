@@ -1,6 +1,6 @@
 .class Lcom/esotericsoftware/kryo/serializers/TimeSerializers$YearSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -91,7 +91,7 @@
     move-result p0
 
     .line 6
-    invoke-static {p0}, Ll53;->g(I)Ljava/time/Year;
+    invoke-static {p0}, Lq63;->h(I)Ljava/time/Year;
 
     .line 7
     .line 8
@@ -106,7 +106,7 @@
     .locals 0
 
     .line 10
-    invoke-static {p3}, Ll53;->h(Ljava/lang/Object;)Ljava/time/Year;
+    invoke-static {p3}, Lq63;->i(Ljava/lang/Object;)Ljava/time/Year;
 
     move-result-object p3
 
@@ -119,7 +119,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p3}, Ll53;->rqym(Ljava/time/Year;)I
+    invoke-static {p3}, Lq63;->rqym(Ljava/time/Year;)I
 
     .line 2
     .line 3

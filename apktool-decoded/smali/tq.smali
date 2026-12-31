@@ -1,126 +1,307 @@
 .class public final Ltq;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lyg3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public nvkl:Z
+.field public volatile nvkl:Ljava/lang/Object;
 
-.field public rqym:Ljava/lang/Object;
+.field public volatile rqym:Ljava/lang/Object;
 
-.field public xwzp:I
+.field public final xwzp:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(ILjava/lang/String;Z)V
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ltq;->xwzp:Ljava/lang/Object;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Ltq;->xwzp:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Ltq;->rqym:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    iput-boolean p3, p0, Ltq;->nvkl:Z
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public nvkl()V
-    .locals 1
+.method public rqym()Z
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Ltq;->rqym:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Landroidx/appcompat/widget/ActionBarContextView;
-
-    .line 4
-    .line 5
-    invoke-static {v0}, Landroidx/appcompat/widget/ActionBarContextView;->xwzp(Landroidx/appcompat/widget/ActionBarContextView;)V
-
-    .line 6
-    .line 7
-    .line 8
     const/4 v0, 0x0
 
-    .line 9
-    iput-boolean v0, p0, Ltq;->nvkl:Z
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public rqym()V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
     .line 2
-    iput-boolean v0, p0, Ltq;->nvkl:Z
+    :try_start_0
+    iget-object p0, p0, Ltq;->xwzp:Ljava/lang/Object;
 
     .line 3
     .line 4
-    return-void
-.end method
+    check-cast p0, Landroid/content/Context;
 
-.method public xwzp()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Ltq;->nvkl:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
     .line 5
-    return-void
-
     .line 6
-    :cond_0
-    iget-object v0, p0, Ltq;->rqym:Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
     .line 7
     .line 8
-    check-cast v0, Landroidx/appcompat/widget/ActionBarContextView;
+    .line 9
+    move-result-object v1
+
+    .line 10
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    const/16 v2, 0x80
+
+    .line 15
+    .line 16
+    invoke-virtual {v1, p0, v2}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p0
+
+    .line 20
+    iget-object p0, p0, Landroid/content/pm/ApplicationInfo;->metaData:Landroid/os/Bundle;
+
+    .line 21
+    .line 22
+    const-string v1, "com.google.android.play.billingclient.enableBillingOverridesTesting"
+
+    .line 23
+    .line 24
+    invoke-virtual {p0, v1, v0}, Landroid/os/BaseBundle;->getBoolean(Ljava/lang/String;Z)Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 28
+    return p0
+
+    .line 29
+    :catch_0
+    const-string p0, "BillingClient"
+
+    .line 30
+    .line 31
+    invoke-static {p0}, Lop3;->a(Ljava/lang/String;)V
+
+    .line 32
+    .line 33
+    .line 34
+    return v0
+.end method
+
+.method public xwzp()Luq;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Ltq;->xwzp:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroid/content/Context;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    if-eqz v0, :cond_5
+
+    .line 7
+    .line 8
+    iget-object v2, p0, Ltq;->nvkl:Ljava/lang/Object;
 
     .line 9
     .line 10
-    const/4 v1, 0x0
+    check-cast v2, Lj92;
 
     .line 11
-    iput-object v1, v0, Landroidx/appcompat/widget/ActionBarContextView;->d:Lwg3;
-
     .line 12
+    if-eqz v2, :cond_4
+
     .line 13
-    iget p0, p0, Ltq;->xwzp:I
-
     .line 14
-    .line 15
-    invoke-static {v0, p0}, Landroidx/appcompat/widget/ActionBarContextView;->rqym(Landroidx/appcompat/widget/ActionBarContextView;I)V
+    iget-object v2, p0, Ltq;->rqym:Ljava/lang/Object;
 
+    .line 15
     .line 16
+    check-cast v2, Lfa0;
+
     .line 17
     .line 18
-    return-void
+    if-eqz v2, :cond_3
+
+    .line 19
+    .line 20
+    iget-object v1, p0, Ltq;->rqym:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    check-cast v1, Lfa0;
+
+    .line 23
+    .line 24
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 25
+    .line 26
+    .line 27
+    iget-object v1, p0, Ltq;->nvkl:Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    check-cast v1, Lj92;
+
+    .line 30
+    .line 31
+    iget-object v2, p0, Ltq;->rqym:Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    check-cast v2, Lfa0;
+
+    .line 34
+    .line 35
+    if-eqz v1, :cond_1
+
+    .line 36
+    .line 37
+    iget-object v1, p0, Ltq;->nvkl:Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    check-cast v1, Lj92;
+
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Ltq;->rqym()Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v3
+
+    .line 45
+    if-eqz v3, :cond_0
+
+    .line 46
+    .line 47
+    new-instance v3, Lvq3;
+
+    .line 48
+    .line 49
+    invoke-direct {v3, v2, v0, v1, p0}, Lvq3;-><init>(Lfa0;Landroid/content/Context;Lj92;Ltq;)V
+
+    .line 50
+    .line 51
+    .line 52
+    return-object v3
+
+    .line 53
+    :cond_0
+    new-instance v3, Luq;
+
+    .line 54
+    .line 55
+    invoke-direct {v3, v2, v0, v1, p0}, Luq;-><init>(Lfa0;Landroid/content/Context;Lj92;Ltq;)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-object v3
+
+    .line 59
+    :cond_1
+    invoke-virtual {p0}, Ltq;->rqym()Z
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v1
+
+    .line 63
+    if-eqz v1, :cond_2
+
+    .line 64
+    .line 65
+    new-instance v1, Lvq3;
+
+    .line 66
+    .line 67
+    invoke-direct {v1, v2, v0, p0}, Lvq3;-><init>(Lfa0;Landroid/content/Context;Ltq;)V
+
+    .line 68
+    .line 69
+    .line 70
+    return-object v1
+
+    .line 71
+    :cond_2
+    new-instance v1, Luq;
+
+    .line 72
+    .line 73
+    invoke-direct {v1, v2, v0, p0}, Luq;-><init>(Lfa0;Landroid/content/Context;Ltq;)V
+
+    .line 74
+    .line 75
+    .line 76
+    return-object v1
+
+    .line 77
+    :cond_3
+    const-string p0, "Pending purchases for one-time products must be supported."
+
+    .line 78
+    .line 79
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 80
+    .line 81
+    .line 82
+    return-object v1
+
+    .line 83
+    :cond_4
+    const-string p0, "Please provide a valid listener for purchases updates."
+
+    .line 84
+    .line 85
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 86
+    .line 87
+    .line 88
+    return-object v1
+
+    .line 89
+    :cond_5
+    const-string p0, "Please provide a valid Context."
+
+    .line 90
+    .line 91
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 92
+    .line 93
+    .line 94
+    return-object v1
 .end method

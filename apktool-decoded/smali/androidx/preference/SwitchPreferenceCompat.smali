@@ -1,12 +1,12 @@
 .class public Landroidx/preference/SwitchPreferenceCompat;
 .super Landroidx/preference/TwoStatePreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
 .field public final a:Ljava/lang/String;
 
-.field public final cjea:Lpk;
+.field public final cjea:Lsk;
 
 .field public final mpow:Ljava/lang/String;
 
@@ -16,7 +16,7 @@
     .locals 4
 
     .line 1
-    sget v0, Lc92;->switchPreferenceCompatStyle:I
+    sget v0, Lz92;->switchPreferenceCompatStyle:I
 
     .line 2
     .line 3
@@ -28,23 +28,23 @@
     .line 5
     .line 6
     .line 7
-    new-instance v2, Lpk;
+    new-instance v2, Lsk;
 
     .line 8
     .line 9
     const/4 v3, 0x3
 
     .line 10
-    invoke-direct {v2, v3, p0}, Lpk;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, p0}, Lsk;-><init>(ILjava/lang/Object;)V
 
     .line 11
     .line 12
     .line 13
-    iput-object v2, p0, Landroidx/preference/SwitchPreferenceCompat;->cjea:Lpk;
+    iput-object v2, p0, Landroidx/preference/SwitchPreferenceCompat;->cjea:Lsk;
 
     .line 14
     .line 15
-    sget-object v2, Led2;->SwitchPreferenceCompat:[I
+    sget-object v2, Lzd2;->SwitchPreferenceCompat:[I
 
     .line 16
     .line 17
@@ -56,11 +56,11 @@
     move-result-object p1
 
     .line 21
-    sget p2, Led2;->SwitchPreferenceCompat_summaryOn:I
+    sget p2, Lzd2;->SwitchPreferenceCompat_summaryOn:I
 
     .line 22
     .line 23
-    sget v0, Led2;->SwitchPreferenceCompat_android_summaryOn:I
+    sget v0, Lzd2;->SwitchPreferenceCompat_android_summaryOn:I
 
     .line 24
     .line 25
@@ -90,11 +90,11 @@
     .line 36
     .line 37
     .line 38
-    sget p2, Led2;->SwitchPreferenceCompat_summaryOff:I
+    sget p2, Lzd2;->SwitchPreferenceCompat_summaryOff:I
 
     .line 39
     .line 40
-    sget v0, Led2;->SwitchPreferenceCompat_android_summaryOff:I
+    sget v0, Lzd2;->SwitchPreferenceCompat_android_summaryOff:I
 
     .line 41
     .line 42
@@ -124,11 +124,11 @@
     .line 53
     .line 54
     .line 55
-    sget p2, Led2;->SwitchPreferenceCompat_switchTextOn:I
+    sget p2, Lzd2;->SwitchPreferenceCompat_switchTextOn:I
 
     .line 56
     .line 57
-    sget v0, Led2;->SwitchPreferenceCompat_android_switchTextOn:I
+    sget v0, Lzd2;->SwitchPreferenceCompat_android_switchTextOn:I
 
     .line 58
     .line 59
@@ -162,11 +162,11 @@
     .line 72
     .line 73
     .line 74
-    sget p2, Led2;->SwitchPreferenceCompat_switchTextOff:I
+    sget p2, Lzd2;->SwitchPreferenceCompat_switchTextOff:I
 
     .line 75
     .line 76
-    sget v0, Led2;->SwitchPreferenceCompat_android_switchTextOff:I
+    sget v0, Lzd2;->SwitchPreferenceCompat_android_switchTextOff:I
 
     .line 77
     .line 78
@@ -200,11 +200,11 @@
     .line 91
     .line 92
     .line 93
-    sget p2, Led2;->SwitchPreferenceCompat_disableDependentsState:I
+    sget p2, Lzd2;->SwitchPreferenceCompat_disableDependentsState:I
 
     .line 94
     .line 95
-    sget v0, Led2;->SwitchPreferenceCompat_android_disableDependentsState:I
+    sget v0, Lzd2;->SwitchPreferenceCompat_android_disableDependentsState:I
 
     .line 96
     .line 97
@@ -318,7 +318,7 @@
     .line 36
     .line 37
     .line 38
-    iget-object p0, p0, Landroidx/preference/SwitchPreferenceCompat;->cjea:Lpk;
+    iget-object p0, p0, Landroidx/preference/SwitchPreferenceCompat;->cjea:Lsk;
 
     .line 39
     .line 40
@@ -331,20 +331,20 @@
     return-void
 .end method
 
-.method public final onBindViewHolder(Lp62;)V
+.method public final onBindViewHolder(Lm72;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
     .line 4
-    sget v0, Lia2;->switchWidget:I
+    sget v0, Leb2;->switchWidget:I
 
     .line 5
     .line 6
-    invoke-virtual {p1, v0}, Lp62;->xwzp(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Lm72;->xwzp(I)Landroid/view/View;
 
     .line 7
     .line 8
@@ -357,7 +357,7 @@
     .line 11
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Landroidx/preference/TwoStatePreference;->syncSummaryView(Lp62;)V
+    invoke-virtual {p0, p1}, Landroidx/preference/TwoStatePreference;->syncSummaryView(Lm72;)V
 
     .line 14
     .line 15
@@ -414,7 +414,7 @@
 
     .line 23
     :cond_0
-    sget v0, Lia2;->switchWidget:I
+    sget v0, Leb2;->switchWidget:I
 
     .line 24
     .line 25

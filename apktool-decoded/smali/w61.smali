@@ -1,28 +1,37 @@
 .class public abstract Lw61;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final synthetic xwzp:I
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public static final rqym(Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lxq1;
+    new-instance v0, Ljava/lang/IllegalStateException;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 4
-    invoke-direct {v0, v1}, Lxq1;-><init>(I)V
-
     .line 5
     .line 6
-    .line 7
-    return-void
+    throw v0
+.end method
+
+.method public static final xwzp(Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    throw v0
 .end method

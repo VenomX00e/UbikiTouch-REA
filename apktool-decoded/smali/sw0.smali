@@ -1,501 +1,314 @@
 .class public final Lsw0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lrw0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+
+# static fields
+.field public static final g:Landroid/util/SparseIntArray;
 
 
 # instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Luw0;
+.field public f:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Luw0;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iput p2, p0, Lsw0;->cjea:I
+    new-instance v0, Landroid/util/SparseIntArray;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lsw0;->mpow:Luw0;
+    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
+    sput-object v0, Lsw0;->g:Landroid/util/SparseIntArray;
+
     .line 7
     .line 8
+    sget v1, Lpb2;->main:I
+
+    .line 9
+    .line 10
+    const/4 v2, 0x1
+
+    .line 11
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 12
+    .line 13
+    .line 14
+    sget v1, Lpb2;->title:I
+
+    .line 15
+    .line 16
+    const/4 v2, 0x2
+
+    .line 17
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 18
+    .line 19
+    .line 20
+    sget v1, Lpb2;->description:I
+
+    .line 21
+    .line 22
+    const/4 v2, 0x3
+
+    .line 23
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 24
+    .line 25
+    .line 26
+    sget v1, Lpb2;->list:I
+
+    .line 27
+    .line 28
+    const/4 v2, 0x4
+
+    .line 29
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 30
+    .line 31
+    .line 32
     return-void
 .end method
 
-
-# virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 12
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 5
 
     .line 1
-    iget p1, p0, Lsw0;->cjea:I
+    const/4 v0, 0x5
 
     .line 2
-    .line 3
-    const/4 v0, 0x1
+    sget-object v1, Lsw0;->g:Landroid/util/SparseIntArray;
 
+    .line 3
     .line 4
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
     .line 5
-    const-wide/16 v2, 0x0
+    invoke-static {p1, v0, v2, v1}, Lhg3;->mpow(Landroid/view/View;ILr72;Landroid/util/SparseIntArray;)[Ljava/lang/Object;
 
     .line 6
     .line 7
-    const-string v4, "ACCESSIBILITY_PERMISSIONS_REQUEST_DATE"
-
     .line 8
+    move-result-object v0
+
     .line 9
-    iget-object v5, p0, Lsw0;->mpow:Luw0;
+    const/4 v1, 0x3
 
     .line 10
-    .line 11
-    const/4 v6, 0x0
+    aget-object v1, v0, v1
 
+    .line 11
     .line 12
-    packed-switch p1, :pswitch_data_0
+    check-cast v1, Landroid/widget/TextView;
 
     .line 13
     .line 14
+    const/4 v1, 0x4
+
     .line 15
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    aget-object v1, v0, v1
 
     .line 16
     .line 17
-    .line 18
-    move-result-object p1
+    check-cast v1, Landroid/widget/TextView;
 
+    .line 18
     .line 19
-    invoke-static {v1, v4, p1, v6}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    const/4 v1, 0x1
 
     .line 20
+    aget-object v1, v0, v1
+
     .line 21
     .line 22
-    new-instance p1, Lq22;
+    check-cast v1, Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 23
     .line 24
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x2
 
     .line 25
+    aget-object v1, v0, v1
+
     .line 26
     .line 27
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+    check-cast v1, Landroid/widget/TextView;
 
     .line 28
     .line 29
+    const/4 v1, 0x0
+
     .line 30
-    move-result-object v1
+    invoke-direct {p0, p1, v1, v2}, Lhg3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
 
     .line 31
-    invoke-virtual {p1, v1}, Lq22;->xwzp(Landroid/content/Context;)V
-
     .line 32
     .line 33
+    const-wide/16 v3, -0x1
+
     .line 34
-    new-instance v1, Lr22;
-
     .line 35
-    .line 36
-    invoke-direct {v1, p1}, Lr22;-><init>(Lq22;)V
+    iput-wide v3, p0, Lsw0;->f:J
 
+    .line 36
     .line 37
+    aget-object v0, v0, v1
+
     .line 38
     .line 39
-    iget-boolean p1, v1, Lr22;->b:Z
+    check-cast v0, Landroid/widget/ScrollView;
 
     .line 40
     .line 41
-    if-eqz p1, :cond_0
+    invoke-virtual {v0, v2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
     .line 42
     .line 43
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
-
     .line 44
+    invoke-virtual {p0, p1}, Lhg3;->b(Landroid/view/View;)V
+
     .line 45
     .line 46
-    move-result-object p1
-
     .line 47
-    iget v2, v5, Luw0;->a:I
+    monitor-enter p0
 
     .line 48
+    const-wide/16 v0, 0x1
+
     .line 49
-    new-instance v3, Ln7;
-
     .line 50
-    .line 51
-    const/16 v4, 0xc
+    :try_start_0
+    iput-wide v0, p0, Lsw0;->f:J
 
+    .line 51
     .line 52
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 53
-    invoke-direct {v3, v4, p0}, Ln7;-><init>(ILjava/lang/Object;)V
+    invoke-virtual {p0}, Lhg3;->a()V
 
     .line 54
     .line 55
     .line 56
-    invoke-static {p1, v1, v0, v2, v3}, Lgl3;->y(Landroidx/fragment/app/j;Lr22;IILti2;)V
+    return-void
 
     .line 57
+    :catchall_0
+    move-exception p1
+
     .line 58
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 59
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final tfhs()Z
+    .locals 4
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    iget-wide v0, p0, Lsw0;->f:J
+
+    .line 3
+    .line 4
+    const-wide/16 v2, 0x0
+
+    .line 5
+    .line 6
+    cmp-long v0, v0, v2
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    const/4 v0, 0x1
+
+    .line 11
+    monitor-exit p0
+
+    .line 12
+    return v0
+
+    .line 13
+    :catchall_0
+    move-exception v0
+
+    .line 14
     goto :goto_0
 
-    .line 60
+    .line 15
     :cond_0
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
+    monitor-exit p0
 
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p0
+    .line 16
+    const/4 p0, 0x0
 
-    .line 64
-    sget p1, Lub2;->write_secure_settings_not_granted:I
+    .line 17
+    return p0
 
-    .line 65
-    .line 66
-    invoke-static {p0, p1, v6}, Lvj1;->W(Landroid/content/Context;II)V
-
-    .line 67
-    .line 68
-    .line 69
+    .line 18
     :goto_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 19
+    throw v0
+.end method
+
+.method public final xwzp()V
+    .locals 2
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    const-wide/16 v0, 0x0
+
+    .line 3
+    .line 4
+    :try_start_0
+    iput-wide v0, p0, Lsw0;->f:J
+
+    .line 5
+    .line 6
+    monitor-exit p0
+
+    .line 7
     return-void
 
-    .line 70
-    :pswitch_0
-    iput-boolean v0, v5, Luw0;->mpow:Z
-
-    .line 71
-    .line 72
-    iget-object p1, v5, Luw0;->cjea:Lvw0;
-
-    .line 73
-    .line 74
-    iget-object p1, p1, Lvw0;->e:Lcom/google/android/material/button/MaterialButton;
-
-    .line 75
-    .line 76
-    const/16 v0, 0x8
-
-    .line 77
-    .line 78
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 79
-    .line 80
-    .line 81
-    iget-object p1, v5, Luw0;->cjea:Lvw0;
-
-    .line 82
-    .line 83
-    iget-object p1, p1, Lvw0;->g:Lcom/google/android/material/button/MaterialButton;
-
-    .line 84
-    .line 85
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 86
-    .line 87
-    .line 88
-    iget-object p1, v5, Luw0;->cjea:Lvw0;
-
-    .line 89
-    .line 90
-    iget-object p1, p1, Lvw0;->f:Lcom/google/android/material/button/MaterialButton;
-
-    .line 91
-    .line 92
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 93
-    .line 94
-    .line 95
-    iget-object p1, v5, Luw0;->cjea:Lvw0;
-
-    .line 96
-    .line 97
-    iget-object p1, p1, Lvw0;->h:Lcom/google/android/material/button/MaterialButton;
-
-    .line 98
-    .line 99
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 100
-    .line 101
-    .line 102
-    iget-object p1, v5, Luw0;->cjea:Lvw0;
-
-    .line 103
-    .line 104
-    iget-object p1, p1, Lvw0;->i:Landroid/widget/TextView;
-
-    .line 105
-    .line 106
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 107
-    .line 108
-    .line 109
-    iget-object p1, v5, Luw0;->cjea:Lvw0;
-
-    .line 110
-    .line 111
-    iget-object p1, p1, Lvw0;->m:Landroid/widget/ProgressBar;
-
-    .line 112
-    .line 113
-    invoke-virtual {p1, v6}, Landroid/view/View;->setVisibility(I)V
-
-    .line 114
-    .line 115
-    .line 116
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
-
-    .line 117
-    .line 118
-    .line 119
-    move-result-object p1
-
-    .line 120
-    sget-object v0, Leu/toneiv/preference/AppSettings;->SHIZUKU_PERMISSION_SWITCH:Leu/toneiv/preference/AppSettings;
-
-    .line 121
-    .line 122
-    sget-object v7, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 123
-    .line 124
-    invoke-static {p1, v0, v7}, Lr62;->P(Landroid/content/Context;Leu/toneiv/preference/AppSettings;Ljava/lang/Object;)V
-
-    .line 125
-    .line 126
-    .line 127
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-object p1
-
-    .line 131
-    invoke-static {v1, v4, p1, v6}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
-
-    .line 132
-    .line 133
-    .line 134
-    new-instance p1, Lq22;
-
-    .line 135
-    .line 136
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    .line 137
-    .line 138
-    .line 139
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
-
-    .line 140
-    .line 141
-    .line 142
-    move-result-object v0
-
-    .line 143
-    invoke-virtual {p1, v0}, Lq22;->xwzp(Landroid/content/Context;)V
-
-    .line 144
-    .line 145
-    .line 146
-    new-instance v7, Lr22;
-
-    .line 147
-    .line 148
-    invoke-direct {v7, p1}, Lr22;-><init>(Lq22;)V
-
-    .line 149
-    .line 150
-    .line 151
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
-
-    .line 152
-    .line 153
-    .line 154
-    move-result-object v6
-
-    .line 155
-    iget v9, v5, Luw0;->a:I
-
-    .line 156
-    .line 157
-    new-instance v10, Ltw0;
-
-    .line 158
-    .line 159
-    invoke-direct {v10, p0}, Ltw0;-><init>(Lsw0;)V
-
-    .line 160
-    .line 161
-    .line 162
-    new-instance v11, Ltw0;
-
-    .line 163
-    .line 164
-    invoke-direct {v11, p0}, Ltw0;-><init>(Lsw0;)V
-
-    .line 165
-    .line 166
-    .line 167
-    const/4 v8, 0x3
-
-    .line 168
-    invoke-static/range {v6 .. v11}, Lgl3;->x(Landroidx/fragment/app/j;Lr22;IILrx1;Lti2;)V
-
-    .line 169
-    .line 170
-    .line 171
-    return-void
-
-    .line 172
-    :pswitch_1
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 173
-    .line 174
-    .line 175
-    move-result-object p1
-
-    .line 176
-    invoke-static {v1, v4, p1, v6}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
-
-    .line 177
-    .line 178
-    .line 179
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
-
-    .line 180
-    .line 181
-    .line 182
-    move-result-object p1
-
-    .line 183
-    sget-object v0, Leu/toneiv/preference/AppSettings;->ROOT_PERMISSION_SWITCH:Leu/toneiv/preference/AppSettings;
-
-    .line 184
-    .line 185
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 186
-    .line 187
-    invoke-static {p1, v0, v1}, Lr62;->P(Landroid/content/Context;Leu/toneiv/preference/AppSettings;Ljava/lang/Object;)V
-
-    .line 188
-    .line 189
-    .line 190
-    new-instance p1, Lq22;
-
-    .line 191
-    .line 192
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    .line 193
-    .line 194
-    .line 195
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireContext()Landroid/content/Context;
-
-    .line 196
-    .line 197
-    .line 198
-    move-result-object v0
-
-    .line 199
-    invoke-virtual {p1, v0}, Lq22;->xwzp(Landroid/content/Context;)V
-
-    .line 200
-    .line 201
-    .line 202
-    new-instance v0, Lr22;
-
-    .line 203
-    .line 204
-    invoke-direct {v0, p1}, Lr22;-><init>(Lq22;)V
-
-    .line 205
-    .line 206
-    .line 207
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
-
-    .line 208
-    .line 209
-    .line 210
-    move-result-object p1
-
-    .line 211
-    iget v1, v5, Luw0;->a:I
-
-    .line 212
-    .line 213
-    new-instance v2, Ln7;
-
-    .line 214
-    .line 215
-    const/16 v3, 0xb
-
-    .line 216
-    .line 217
-    invoke-direct {v2, v3, p0}, Ln7;-><init>(ILjava/lang/Object;)V
-
-    .line 218
-    .line 219
-    .line 220
-    const/4 p0, 0x2
-
-    .line 221
-    invoke-static {p1, v0, p0, v1, v2}, Lgl3;->y(Landroidx/fragment/app/j;Lr22;IILti2;)V
-
-    .line 222
-    .line 223
-    .line 224
-    return-void
-
-    .line 225
-    :pswitch_2
-    invoke-virtual {v5}, Landroidx/fragment/app/e;->requireActivity()Landroidx/fragment/app/j;
-
-    .line 226
-    .line 227
-    .line 228
-    move-result-object p0
-
-    .line 229
-    iget p1, v5, Luw0;->a:I
-
-    .line 230
-    .line 231
-    invoke-static {p0, p1}, Lgl3;->N(Landroidx/fragment/app/j;I)V
-
-    .line 232
-    .line 233
-    .line 234
-    return-void
-
-    .line 235
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    :catchall_0
+    move-exception v0
+
+    .line 9
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 10
+    throw v0
 .end method

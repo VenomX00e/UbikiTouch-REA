@@ -1,72 +1,115 @@
 .class public final Lsg2;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lnvkl;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lsg2;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
-
-.field public final synthetic b:Lzo;
-
-.field public c:I
+.field public a:Landroid/os/Parcelable;
 
 
 # direct methods
-.method public constructor <init>(Lzo;Lr40;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lsg2;->b:Lzo;
+    new-instance v0, Ly12;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lr40;-><init>(Lq40;)V
+    const/4 v1, 0x6
 
     .line 4
+    invoke-direct {v0, v1}, Ly12;-><init>(I)V
+
     .line 5
     .line 6
+    .line 7
+    sput-object v0, Lsg2;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lnvkl;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+
+    .line 2
+    .line 3
+    .line 4
+    if-eqz p2, :cond_0
+
+    .line 5
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const-class p2, Landroidx/recyclerview/widget/bgdu;
+
+    .line 8
+    .line 9
+    invoke-virtual {p2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p2
+
+    .line 13
+    :goto_0
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    iput-object p1, p0, Lsg2;->a:Landroid/os/Parcelable;
+
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lsg2;->a:Ljava/lang/Object;
+    invoke-super {p0, p1, p2}, Lnvkl;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    iget p1, p0, Lsg2;->c:I
-
     .line 4
-    .line 5
-    const/high16 v0, -0x80000000
+    iget-object p0, p0, Lsg2;->a:Landroid/os/Parcelable;
 
+    .line 5
     .line 6
+    const/4 p2, 0x0
+
     .line 7
-    or-int/2addr p1, v0
+    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
 
     .line 8
-    iput p1, p0, Lsg2;->c:I
-
     .line 9
     .line 10
-    iget-object p1, p0, Lsg2;->b:Lzo;
-
-    .line 11
-    .line 12
-    const/4 v0, 0x0
-
-    .line 13
-    invoke-virtual {p1, v0, p0}, Lzo;->xwzp(FLr40;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
+    return-void
 .end method

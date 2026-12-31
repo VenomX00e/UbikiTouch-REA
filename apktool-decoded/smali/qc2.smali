@@ -3,5682 +3,4540 @@
 
 
 # static fields
-.field public static AppBarLayout:[I = null
+.field public static a_rooted_device_is_required:I = 0x7f130000
 
-.field public static AppBarLayoutStates:[I = null
+.field public static abc_action_bar_home_description:I = 0x7f130001
 
-.field public static AppBarLayoutStates_state_collapsed:I = 0x0
+.field public static abc_action_bar_up_description:I = 0x7f130002
 
-.field public static AppBarLayoutStates_state_collapsible:I = 0x1
+.field public static abc_action_menu_overflow_description:I = 0x7f130003
 
-.field public static AppBarLayoutStates_state_liftable:I = 0x2
+.field public static abc_action_mode_done:I = 0x7f130004
 
-.field public static AppBarLayoutStates_state_lifted:I = 0x3
+.field public static abc_activity_chooser_view_see_all:I = 0x7f130005
 
-.field public static AppBarLayout_Layout:[I = null
+.field public static abc_activitychooserview_choose_application:I = 0x7f130006
 
-.field public static AppBarLayout_Layout_layout_scrollEffect:I = 0x0
+.field public static abc_capital_off:I = 0x7f130007
 
-.field public static AppBarLayout_Layout_layout_scrollFlags:I = 0x1
+.field public static abc_capital_on:I = 0x7f130008
 
-.field public static AppBarLayout_Layout_layout_scrollInterpolator:I = 0x2
+.field public static abc_menu_alt_shortcut_label:I = 0x7f130009
 
-.field public static AppBarLayout_android_background:I = 0x0
+.field public static abc_menu_ctrl_shortcut_label:I = 0x7f13000a
 
-.field public static AppBarLayout_android_keyboardNavigationCluster:I = 0x2
+.field public static abc_menu_delete_shortcut_label:I = 0x7f13000b
 
-.field public static AppBarLayout_android_touchscreenBlocksFocus:I = 0x1
+.field public static abc_menu_enter_shortcut_label:I = 0x7f13000c
 
-.field public static AppBarLayout_elevation:I = 0x3
+.field public static abc_menu_function_shortcut_label:I = 0x7f13000d
 
-.field public static AppBarLayout_expanded:I = 0x4
+.field public static abc_menu_meta_shortcut_label:I = 0x7f13000e
 
-.field public static AppBarLayout_liftOnScroll:I = 0x5
+.field public static abc_menu_shift_shortcut_label:I = 0x7f13000f
 
-.field public static AppBarLayout_liftOnScrollColor:I = 0x6
+.field public static abc_menu_space_shortcut_label:I = 0x7f130010
 
-.field public static AppBarLayout_liftOnScrollTargetViewId:I = 0x7
+.field public static abc_menu_sym_shortcut_label:I = 0x7f130011
 
-.field public static AppBarLayout_statusBarForeground:I = 0x8
+.field public static abc_prepend_shortcut_label:I = 0x7f130012
 
-.field public static Badge:[I = null
+.field public static abc_search_hint:I = 0x7f130013
 
-.field public static Badge_autoAdjustToWithinGrandparentBounds:I = 0x0
+.field public static abc_searchview_description_clear:I = 0x7f130014
 
-.field public static Badge_backgroundColor:I = 0x1
+.field public static abc_searchview_description_query:I = 0x7f130015
 
-.field public static Badge_badgeFixedEdge:I = 0x2
+.field public static abc_searchview_description_search:I = 0x7f130016
 
-.field public static Badge_badgeGravity:I = 0x3
+.field public static abc_searchview_description_submit:I = 0x7f130017
 
-.field public static Badge_badgeHeight:I = 0x4
+.field public static abc_searchview_description_voice:I = 0x7f130018
 
-.field public static Badge_badgeRadius:I = 0x5
+.field public static abc_shareactionprovider_share_with:I = 0x7f130019
 
-.field public static Badge_badgeShapeAppearance:I = 0x6
+.field public static abc_shareactionprovider_share_with_application:I = 0x7f13001a
 
-.field public static Badge_badgeShapeAppearanceOverlay:I = 0x7
+.field public static abc_toolbar_collapse_description:I = 0x7f13001b
 
-.field public static Badge_badgeText:I = 0x8
+.field public static about:I = 0x7f13001c
 
-.field public static Badge_badgeTextAppearance:I = 0x9
+.field public static about_open_source_libraries:I = 0x7f13001d
 
-.field public static Badge_badgeTextColor:I = 0xa
+.field public static accel_curve_horizontal_summary:I = 0x7f13001e
 
-.field public static Badge_badgeVerticalPadding:I = 0xb
+.field public static accel_curve_horizontal_title:I = 0x7f13001f
 
-.field public static Badge_badgeWidePadding:I = 0xc
+.field public static accel_curve_vertical_summary:I = 0x7f130020
 
-.field public static Badge_badgeWidth:I = 0xd
+.field public static accel_curve_vertical_title:I = 0x7f130021
 
-.field public static Badge_badgeWithTextHeight:I = 0xe
+.field public static accel_max_gain_horizontal_summary:I = 0x7f130022
 
-.field public static Badge_badgeWithTextRadius:I = 0xf
+.field public static accel_max_gain_horizontal_title:I = 0x7f130023
 
-.field public static Badge_badgeWithTextShapeAppearance:I = 0x10
+.field public static accel_max_gain_vertical_summary:I = 0x7f130024
 
-.field public static Badge_badgeWithTextShapeAppearanceOverlay:I = 0x11
+.field public static accel_max_gain_vertical_title:I = 0x7f130025
 
-.field public static Badge_badgeWithTextWidth:I = 0x12
+.field public static accel_min_gain_horizontal_summary:I = 0x7f130026
 
-.field public static Badge_horizontalOffset:I = 0x13
+.field public static accel_min_gain_horizontal_title:I = 0x7f130027
 
-.field public static Badge_horizontalOffsetWithText:I = 0x14
+.field public static accel_min_gain_vertical_summary:I = 0x7f130028
 
-.field public static Badge_largeFontVerticalOffsetAdjustment:I = 0x15
+.field public static accel_min_gain_vertical_title:I = 0x7f130029
 
-.field public static Badge_maxCharacterCount:I = 0x16
+.field public static accessibility_block_physical_buttons_description:I = 0x7f13002a
 
-.field public static Badge_maxNumber:I = 0x17
+.field public static accessibility_block_physical_buttons_label:I = 0x7f13002b
 
-.field public static Badge_number:I = 0x18
+.field public static accessibility_block_physical_buttons_sum:I = 0x7f13002c
 
-.field public static Badge_offsetAlignmentMode:I = 0x19
+.field public static accessibility_permission_is_needed_for_this_feature:I = 0x7f13002d
 
-.field public static Badge_verticalOffset:I = 0x1a
+.field public static accessibility_request:I = 0x7f13002e
 
-.field public static Badge_verticalOffsetWithText:I = 0x1b
+.field public static accessibility_screen_sub_menu_warning:I = 0x7f13002f
 
-.field public static BaseProgressIndicator:[I = null
+.field public static accessibility_service_description:I = 0x7f130030
 
-.field public static BaseProgressIndicator_android_indeterminate:I = 0x0
+.field public static accessibility_service_description_cursor:I = 0x7f130031
 
-.field public static BaseProgressIndicator_hideAnimationBehavior:I = 0x1
+.field public static accessibility_service_scripts_summary:I = 0x7f130032
 
-.field public static BaseProgressIndicator_indeterminateAnimatorDurationScale:I = 0x2
+.field public static accessibility_service_summary:I = 0x7f130033
 
-.field public static BaseProgressIndicator_indicatorColor:I = 0x3
+.field public static accessiblity_permission:I = 0x7f130034
 
-.field public static BaseProgressIndicator_indicatorTrackGapSize:I = 0x4
+.field public static accessiblity_permission_and_notification_policy_permission:I = 0x7f130035
 
-.field public static BaseProgressIndicator_minHideDelay:I = 0x5
+.field public static accessiblity_permission_and_system_write_permission:I = 0x7f130036
 
-.field public static BaseProgressIndicator_showAnimationBehavior:I = 0x6
+.field public static accessiblity_permission_and_usage_stats_permission:I = 0x7f130037
 
-.field public static BaseProgressIndicator_showDelay:I = 0x7
+.field public static accessiblity_permission_disabled:I = 0x7f130038
 
-.field public static BaseProgressIndicator_trackColor:I = 0x8
+.field public static action_category_apps:I = 0x7f130039
 
-.field public static BaseProgressIndicator_trackCornerRadius:I = 0x9
+.field public static action_category_controls:I = 0x7f13003a
 
-.field public static BaseProgressIndicator_trackThickness:I = 0xa
+.field public static action_category_cursor:I = 0x7f13003b
 
-.field public static BaseProgressIndicator_waveAmplitude:I = 0xb
+.field public static action_category_custom:I = 0x7f13003c
 
-.field public static BaseProgressIndicator_waveAmplitudeRampProgressMax:I = 0xc
+.field public static action_category_navigation:I = 0x7f13003d
 
-.field public static BaseProgressIndicator_waveAmplitudeRampProgressMin:I = 0xd
+.field public static action_category_system:I = 0x7f13003e
 
-.field public static BaseProgressIndicator_waveSpeed:I = 0xe
+.field public static action_category_text:I = 0x7f13003f
 
-.field public static BaseProgressIndicator_wavelength:I = 0xf
+.field public static action_drag:I = 0x7f130040
 
-.field public static BaseProgressIndicator_wavelengthDeterminate:I = 0x10
+.field public static action_edit_close:I = 0x7f130041
 
-.field public static BaseProgressIndicator_wavelengthIndeterminate:I = 0x11
+.field public static action_edit_decrease:I = 0x7f130042
 
-.field public static BottomAppBar:[I = null
+.field public static action_edit_duration:I = 0x7f130043
 
-.field public static BottomAppBar_addElevationShadow:I = 0x0
+.field public static action_edit_increase:I = 0x7f130044
 
-.field public static BottomAppBar_backgroundTint:I = 0x1
+.field public static action_edit_range_error:I = 0x7f130045
 
-.field public static BottomAppBar_elevation:I = 0x2
+.field public static action_edit_save:I = 0x7f130046
 
-.field public static BottomAppBar_fabAlignmentMode:I = 0x3
+.field public static action_edit_title:I = 0x7f130047
 
-.field public static BottomAppBar_fabAlignmentModeEndMargin:I = 0x4
+.field public static action_edit_unit_ms:I = 0x7f130048
 
-.field public static BottomAppBar_fabAnchorMode:I = 0x5
+.field public static action_import:I = 0x7f130049
 
-.field public static BottomAppBar_fabAnimationMode:I = 0x6
+.field public static action_log_title:I = 0x7f13004a
 
-.field public static BottomAppBar_fabCradleMargin:I = 0x7
+.field public static action_new:I = 0x7f13004c
 
-.field public static BottomAppBar_fabCradleRoundedCornerRadius:I = 0x8
+.field public static action_not_available_in_debug_mode:I = 0x7f13004d
 
-.field public static BottomAppBar_fabCradleVerticalOffset:I = 0x9
+.field public static action_not_available_on_lock_screen:I = 0x7f13004e
 
-.field public static BottomAppBar_hideOnScroll:I = 0xa
+.field public static action_search:I = 0x7f13004f
 
-.field public static BottomAppBar_menuAlignmentMode:I = 0xb
+.field public static action_share:I = 0x7f130050
 
-.field public static BottomAppBar_navigationIconTint:I = 0xc
+.field public static action_successfully_completed:I = 0x7f130051
 
-.field public static BottomAppBar_paddingBottomSystemWindowInsets:I = 0xd
+.field public static action_tree_center:I = 0x7f130052
 
-.field public static BottomAppBar_paddingLeftSystemWindowInsets:I = 0xe
+.field public static action_tree_clear_selection:I = 0x7f130053
 
-.field public static BottomAppBar_paddingRightSystemWindowInsets:I = 0xf
+.field public static action_tree_copy_child:I = 0x7f130054
 
-.field public static BottomAppBar_removeEmbeddedFabElevation:I = 0x10
+.field public static action_tree_copy_sibling:I = 0x7f130055
 
-.field public static BottomNavigationView:[I = null
+.field public static action_tree_delete:I = 0x7f130056
 
-.field public static BottomNavigationView_android_minHeight:I = 0x0
+.field public static action_tree_edit:I = 0x7f130057
 
-.field public static BottomNavigationView_compatShadowEnabled:I = 0x1
+.field public static action_tree_edit_coordinates:I = 0x7f130058
 
-.field public static BottomNavigationView_itemHorizontalTranslationEnabled:I = 0x2
+.field public static action_tree_indent:I = 0x7f130059
 
-.field public static BottomNavigationView_shapeAppearance:I = 0x3
+.field public static action_tree_move_left:I = 0x7f13005a
 
-.field public static BottomNavigationView_shapeAppearanceOverlay:I = 0x4
+.field public static action_tree_move_right:I = 0x7f13005b
 
-.field public static BottomSheetBehavior_Layout:[I = null
+.field public static action_tree_node_menu:I = 0x7f13005c
 
-.field public static BottomSheetBehavior_Layout_android_elevation:I = 0x2
+.field public static action_tree_outdent:I = 0x7f13005d
 
-.field public static BottomSheetBehavior_Layout_android_maxHeight:I = 0x1
+.field public static action_tree_port_in:I = 0x7f13005e
 
-.field public static BottomSheetBehavior_Layout_android_maxWidth:I = 0x0
+.field public static action_tree_port_ko:I = 0x7f13005f
 
-.field public static BottomSheetBehavior_Layout_backgroundTint:I = 0x3
+.field public static action_tree_port_ok:I = 0x7f130060
 
-.field public static BottomSheetBehavior_Layout_behavior_autoExpandOnRequestChildRectangleOffscreen:I = 0x4
+.field public static action_tree_port_start:I = 0x7f130061
 
-.field public static BottomSheetBehavior_Layout_behavior_draggable:I = 0x5
+.field public static action_tree_redo:I = 0x7f130062
 
-.field public static BottomSheetBehavior_Layout_behavior_draggableOnNestedScroll:I = 0x6
+.field public static action_tree_rename:I = 0x7f130063
 
-.field public static BottomSheetBehavior_Layout_behavior_expandedOffset:I = 0x7
+.field public static action_tree_reorganize:I = 0x7f130064
 
-.field public static BottomSheetBehavior_Layout_behavior_fitToContents:I = 0x8
+.field public static action_tree_type_click:I = 0x7f130065
 
-.field public static BottomSheetBehavior_Layout_behavior_halfExpandedRatio:I = 0x9
+.field public static action_tree_type_long_click:I = 0x7f130066
 
-.field public static BottomSheetBehavior_Layout_behavior_hideable:I = 0xa
+.field public static action_tree_type_swipe_bottom:I = 0x7f130067
 
-.field public static BottomSheetBehavior_Layout_behavior_multipleScrollingChildrenSupported:I = 0xb
+.field public static action_tree_type_swipe_custom:I = 0x7f130068
 
-.field public static BottomSheetBehavior_Layout_behavior_peekHeight:I = 0xc
+.field public static action_tree_type_swipe_left:I = 0x7f130069
 
-.field public static BottomSheetBehavior_Layout_behavior_saveFlags:I = 0xd
+.field public static action_tree_type_swipe_right:I = 0x7f13006a
 
-.field public static BottomSheetBehavior_Layout_behavior_significantVelocityThreshold:I = 0xe
+.field public static action_tree_type_swipe_top:I = 0x7f13006b
 
-.field public static BottomSheetBehavior_Layout_behavior_skipCollapsed:I = 0xf
+.field public static action_tree_undo:I = 0x7f13006c
 
-.field public static BottomSheetBehavior_Layout_gestureInsetBottomIgnored:I = 0x10
+.field public static action_tree_untitled_action:I = 0x7f13006d
 
-.field public static BottomSheetBehavior_Layout_marginLeftSystemWindowInsets:I = 0x11
+.field public static action_tree_zoom_in:I = 0x7f13006e
 
-.field public static BottomSheetBehavior_Layout_marginRightSystemWindowInsets:I = 0x12
+.field public static action_tree_zoom_out:I = 0x7f13006f
 
-.field public static BottomSheetBehavior_Layout_marginTopSystemWindowInsets:I = 0x13
+.field public static action_type_app_switch:I = 0x7f130070
 
-.field public static BottomSheetBehavior_Layout_paddingBottomSystemWindowInsets:I = 0x14
+.field public static action_type_assistant:I = 0x7f130071
 
-.field public static BottomSheetBehavior_Layout_paddingLeftSystemWindowInsets:I = 0x15
+.field public static action_type_back:I = 0x7f130072
 
-.field public static BottomSheetBehavior_Layout_paddingRightSystemWindowInsets:I = 0x16
+.field public static action_type_brightness:I = 0x7f130073
 
-.field public static BottomSheetBehavior_Layout_paddingTopSystemWindowInsets:I = 0x17
+.field public static action_type_clear_all_recents:I = 0x7f130074
 
-.field public static BottomSheetBehavior_Layout_shapeAppearance:I = 0x18
+.field public static action_type_clipboard:I = 0x7f130075
 
-.field public static BottomSheetBehavior_Layout_shapeAppearanceOverlay:I = 0x19
+.field public static action_type_cursor:I = 0x7f130076
 
-.field public static BottomSheetBehavior_Layout_shouldRemoveExpandedCorners:I = 0x1a
+.field public static action_type_custom:I = 0x7f130077
 
-.field public static Carousel:[I = null
+.field public static action_type_global_search:I = 0x7f130078
 
-.field public static Carousel_carousel_alignment:I = 0x0
+.field public static action_type_info:I = 0x7f130079
 
-.field public static Carousel_carousel_backwardTransition:I = 0x1
+.field public static action_type_keyboard_switch:I = 0x7f13007a
 
-.field public static Carousel_carousel_emptyViewsBehavior:I = 0x2
+.field public static action_type_kill_and_restart_app:I = 0x7f13007b
 
-.field public static Carousel_carousel_firstView:I = 0x3
+.field public static action_type_kill_app:I = 0x7f13007c
 
-.field public static Carousel_carousel_forwardTransition:I = 0x4
+.field public static action_type_launch_app:I = 0x7f13007d
 
-.field public static Carousel_carousel_infinite:I = 0x5
+.field public static action_type_lock_screen:I = 0x7f13007e
 
-.field public static Carousel_carousel_nextState:I = 0x6
+.field public static action_type_music:I = 0x7f13007f
 
-.field public static Carousel_carousel_previousState:I = 0x7
+.field public static action_type_notifications:I = 0x7f130080
 
-.field public static Carousel_carousel_touchUpMode:I = 0x8
+.field public static action_type_power_menu:I = 0x7f130081
 
-.field public static Carousel_carousel_touchUp_dampeningFactor:I = 0x9
+.field public static action_type_quick_settings:I = 0x7f130082
 
-.field public static Carousel_carousel_touchUp_velocityThreshold:I = 0xa
+.field public static action_type_recent_apps:I = 0x7f130083
 
-.field public static Chip:[I = null
+.field public static action_type_remove_recent:I = 0x7f130084
 
-.field public static ChipGroup:[I = null
+.field public static action_type_screenshot:I = 0x7f130085
 
-.field public static ChipGroup_checkedChip:I = 0x0
+.field public static action_type_scroll:I = 0x7f130086
 
-.field public static ChipGroup_chipSpacing:I = 0x1
+.field public static action_type_sound:I = 0x7f130087
 
-.field public static ChipGroup_chipSpacingHorizontal:I = 0x2
+.field public static action_type_split_screen:I = 0x7f130088
 
-.field public static ChipGroup_chipSpacingVertical:I = 0x3
+.field public static action_type_system_settings:I = 0x7f130089
 
-.field public static ChipGroup_selectionRequired:I = 0x4
+.field public static action_type_text_cursor:I = 0x7f13008a
 
-.field public static ChipGroup_singleLine:I = 0x5
+.field public static action_type_toggle:I = 0x7f13008b
 
-.field public static ChipGroup_singleSelection:I = 0x6
+.field public static action_type_volume:I = 0x7f13008c
 
-.field public static Chip_android_checkable:I = 0x6
+.field public static actions:I = 0x7f13008d
 
-.field public static Chip_android_ellipsize:I = 0x3
+.field public static actions_1:I = 0x7f13008e
 
-.field public static Chip_android_fontVariationSettings:I = 0x7
+.field public static actions_2:I = 0x7f13008f
 
-.field public static Chip_android_maxWidth:I = 0x4
+.field public static actions_3:I = 0x7f130090
 
-.field public static Chip_android_text:I = 0x5
+.field public static actions_daily_average:I = 0x7f130091
 
-.field public static Chip_android_textAppearance:I = 0x0
+.field public static actions_recent_apps_classic_subtitle:I = 0x7f130092
 
-.field public static Chip_android_textColor:I = 0x2
+.field public static actions_recent_apps_subtitle:I = 0x7f130093
 
-.field public static Chip_android_textSize:I = 0x1
+.field public static actions_root_recent_apps_subtitle:I = 0x7f130094
 
-.field public static Chip_checkedIcon:I = 0x8
+.field public static actions_shizuku_recent_apps_subtitle:I = 0x7f130095
 
-.field public static Chip_checkedIconEnabled:I = 0x9
+.field public static activate_service:I = 0x7f130096
 
-.field public static Chip_checkedIconTint:I = 0xa
+.field public static activity_not_found_exception:I = 0x7f130097
 
-.field public static Chip_checkedIconVisible:I = 0xb
+.field public static adb:I = 0x7f130098
 
-.field public static Chip_chipBackgroundColor:I = 0xc
+.field public static adb_cmd_line_grant_write_secure:I = 0x7f130099
 
-.field public static Chip_chipCornerRadius:I = 0xd
+.field public static adb_cmd_line_list_devices:I = 0x7f13009a
 
-.field public static Chip_chipEndPadding:I = 0xe
+.field public static adb_grant_1:I = 0x7f13009b
 
-.field public static Chip_chipIcon:I = 0xf
+.field public static adb_grant_1_button:I = 0x7f13009c
 
-.field public static Chip_chipIconEnabled:I = 0x10
+.field public static adb_grant_1_sum:I = 0x7f13009d
 
-.field public static Chip_chipIconSize:I = 0x11
+.field public static adb_grant_2:I = 0x7f13009e
 
-.field public static Chip_chipIconTint:I = 0x12
+.field public static adb_grant_2_button:I = 0x7f13009f
 
-.field public static Chip_chipIconVisible:I = 0x13
+.field public static adb_grant_2_sum:I = 0x7f1300a0
 
-.field public static Chip_chipMinHeight:I = 0x14
+.field public static adb_grant_3:I = 0x7f1300a1
 
-.field public static Chip_chipMinTouchTargetSize:I = 0x15
+.field public static adb_grant_3_sum:I = 0x7f1300a2
 
-.field public static Chip_chipStartPadding:I = 0x16
+.field public static adb_grant_4:I = 0x7f1300a3
 
-.field public static Chip_chipStrokeColor:I = 0x17
+.field public static adb_grant_4_desc:I = 0x7f1300a4
 
-.field public static Chip_chipStrokeWidth:I = 0x18
+.field public static adb_grant_4_sum:I = 0x7f1300a5
 
-.field public static Chip_chipSurfaceColor:I = 0x19
+.field public static adb_grant_4_toast:I = 0x7f1300a6
 
-.field public static Chip_closeIcon:I = 0x1a
+.field public static adb_grant_title:I = 0x7f1300a7
 
-.field public static Chip_closeIconEnabled:I = 0x1b
+.field public static adb_is_installed:I = 0x7f1300a8
 
-.field public static Chip_closeIconEndPadding:I = 0x1c
+.field public static adb_is_running:I = 0x7f1300a9
 
-.field public static Chip_closeIconSize:I = 0x1d
+.field public static adb_step_x_of_y:I = 0x7f1300aa
 
-.field public static Chip_closeIconStartPadding:I = 0x1e
+.field public static adb_tool_explanation:I = 0x7f1300ab
 
-.field public static Chip_closeIconTint:I = 0x1f
+.field public static add_application:I = 0x7f1300ac
 
-.field public static Chip_closeIconVisible:I = 0x20
+.field public static add_blacklisted_app_subtitle:I = 0x7f1300ad
 
-.field public static Chip_ensureMinTouchTargetSize:I = 0x21
+.field public static add_blacklisted_app_title:I = 0x7f1300ae
 
-.field public static Chip_fontVariationSettings:I = 0x22
+.field public static add_custom_broadcast:I = 0x7f1300af
 
-.field public static Chip_hideMotionSpec:I = 0x23
+.field public static add_custom_root_command:I = 0x7f1300b0
 
-.field public static Chip_iconEndPadding:I = 0x24
+.field public static add_custom_shizuku_command:I = 0x7f1300b1
 
-.field public static Chip_iconStartPadding:I = 0x25
+.field public static add_favorite_app_subtitle:I = 0x7f1300b2
 
-.field public static Chip_rippleColor:I = 0x26
+.field public static add_favorite_app_title:I = 0x7f1300b3
 
-.field public static Chip_shapeAppearance:I = 0x27
+.field public static add_trigger:I = 0x7f1300b4
 
-.field public static Chip_shapeAppearanceOverlay:I = 0x28
+.field public static add_trigger_dialog_message:I = 0x7f1300b5
 
-.field public static Chip_showMotionSpec:I = 0x29
+.field public static additional_authorization_required:I = 0x7f1300b6
 
-.field public static Chip_textEndPadding:I = 0x2a
+.field public static adjust_alarm_volume_with_slider:I = 0x7f1300b7
 
-.field public static Chip_textStartPadding:I = 0x2b
+.field public static adjust_brightness_with_slider:I = 0x7f1300b8
 
-.field public static CircularProgressIndicator:[I = null
+.field public static adjust_media_volume_with_slider:I = 0x7f1300b9
 
-.field public static CircularProgressIndicator_indeterminateAnimationTypeCircular:I = 0x0
+.field public static adjust_notification_volume_with_slider:I = 0x7f1300ba
 
-.field public static CircularProgressIndicator_indeterminateTrackVisible:I = 0x1
+.field public static adjust_ringtone_volume_with_slider:I = 0x7f1300bb
 
-.field public static CircularProgressIndicator_indicatorDirectionCircular:I = 0x2
+.field public static adjust_system_volume_with_slider:I = 0x7f1300bc
 
-.field public static CircularProgressIndicator_indicatorInset:I = 0x3
+.field public static advanced_permissions_title:I = 0x7f1300bd
 
-.field public static CircularProgressIndicator_indicatorSize:I = 0x4
+.field public static advanced_settings_animation_summary:I = 0x7f1300be
 
-.field public static ClockFaceView:[I = null
+.field public static advanced_settings_main_summary:I = 0x7f1300bf
 
-.field public static ClockFaceView_clockFaceBackgroundColor:I = 0x0
+.field public static advanced_settings_size_summary:I = 0x7f1300c0
 
-.field public static ClockFaceView_clockNumberTextColor:I = 0x1
+.field public static advanced_settings_subtitle:I = 0x7f1300c1
 
-.field public static ClockHandView:[I = null
+.field public static advanced_settings_title:I = 0x7f1300c2
 
-.field public static ClockHandView_clockHandColor:I = 0x0
+.field public static age_signals_later:I = 0x7f1300c3
 
-.field public static ClockHandView_materialCircleRadius:I = 0x1
+.field public static age_signals_open_play_store:I = 0x7f1300c4
 
-.field public static ClockHandView_selectorSize:I = 0x2
+.field public static age_signals_verification_message:I = 0x7f1300c5
 
-.field public static CollapsingToolbarLayout:[I = null
+.field public static age_signals_verification_title:I = 0x7f1300c6
 
-.field public static CollapsingToolbarLayout_Layout:[I = null
+.field public static all_other_apps:I = 0x7f1300c7
 
-.field public static CollapsingToolbarLayout_Layout_layout_collapseMode:I = 0x0
+.field public static all_other_apps_empty_summary:I = 0x7f1300c8
 
-.field public static CollapsingToolbarLayout_Layout_layout_collapseParallaxMultiplier:I = 0x1
+.field public static all_other_apps_help:I = 0x7f1300c9
 
-.field public static CollapsingToolbarLayout_collapsedSubtitleTextAppearance:I = 0x0
+.field public static all_other_apps_summary:I = 0x7f1300ca
 
-.field public static CollapsingToolbarLayout_collapsedSubtitleTextColor:I = 0x1
+.field public static all_tips_have_been_restored:I = 0x7f1300cb
 
-.field public static CollapsingToolbarLayout_collapsedTitleGravity:I = 0x2
+.field public static an_action_has_been_found:I = 0x7f1300cc
 
-.field public static CollapsingToolbarLayout_collapsedTitleGravityMode:I = 0x3
+.field public static androidx_compose_foundation_autofill:I = 0x7f1300cd
 
-.field public static CollapsingToolbarLayout_collapsedTitleTextAppearance:I = 0x4
+.field public static androidx_compose_ui_autofill:I = 0x7f1300ce
 
-.field public static CollapsingToolbarLayout_collapsedTitleTextColor:I = 0x5
+.field public static androidx_startup:I = 0x7f1300cf
 
-.field public static CollapsingToolbarLayout_contentScrim:I = 0x6
+.field public static angle_menu_free_zone:I = 0x7f1300d0
 
-.field public static CollapsingToolbarLayout_expandedSubtitleTextAppearance:I = 0x7
+.field public static angle_menu_item_summary:I = 0x7f1300d1
 
-.field public static CollapsingToolbarLayout_expandedSubtitleTextColor:I = 0x8
+.field public static angle_menu_item_title:I = 0x7f1300d2
 
-.field public static CollapsingToolbarLayout_expandedTitleGravity:I = 0x9
+.field public static animation_follow_touch_summary_off:I = 0x7f1300d3
 
-.field public static CollapsingToolbarLayout_expandedTitleMargin:I = 0xa
+.field public static animation_follow_touch_summary_on:I = 0x7f1300d4
 
-.field public static CollapsingToolbarLayout_expandedTitleMarginBottom:I = 0xb
+.field public static animation_follow_touch_title:I = 0x7f1300d5
 
-.field public static CollapsingToolbarLayout_expandedTitleMarginEnd:I = 0xc
+.field public static animation_period_summary:I = 0x7f1300d6
 
-.field public static CollapsingToolbarLayout_expandedTitleMarginStart:I = 0xd
+.field public static animation_period_title:I = 0x7f1300d7
 
-.field public static CollapsingToolbarLayout_expandedTitleMarginTop:I = 0xe
+.field public static animation_presets_title:I = 0x7f1300d8
 
-.field public static CollapsingToolbarLayout_expandedTitleSpacing:I = 0xf
+.field public static app_icon:I = 0x7f1300d9
 
-.field public static CollapsingToolbarLayout_expandedTitleTextAppearance:I = 0x10
+.field public static app_intro_back_button:I = 0x7f1300da
 
-.field public static CollapsingToolbarLayout_expandedTitleTextColor:I = 0x11
+.field public static app_intro_done_button:I = 0x7f1300db
 
-.field public static CollapsingToolbarLayout_extraMultilineHeightEnabled:I = 0x12
+.field public static app_intro_image_content_description:I = 0x7f1300dc
 
-.field public static CollapsingToolbarLayout_forceApplySystemWindowInsetTop:I = 0x13
+.field public static app_intro_next_button:I = 0x7f1300dd
 
-.field public static CollapsingToolbarLayout_maxLines:I = 0x14
+.field public static app_intro_skip_button:I = 0x7f1300de
 
-.field public static CollapsingToolbarLayout_scrimAnimationDuration:I = 0x15
+.field public static app_is_not_running:I = 0x7f1300df
 
-.field public static CollapsingToolbarLayout_scrimVisibleHeightTrigger:I = 0x16
+.field public static app_name:I = 0x7f1300e0
 
-.field public static CollapsingToolbarLayout_statusBarScrim:I = 0x17
+.field public static app_package:I = 0x7f1300e1
 
-.field public static CollapsingToolbarLayout_subtitle:I = 0x18
+.field public static app_unknown:I = 0x7f1300e2
 
-.field public static CollapsingToolbarLayout_subtitleMaxLines:I = 0x19
+.field public static appbar_scrolling_view_behavior:I = 0x7f1300e3
 
-.field public static CollapsingToolbarLayout_title:I = 0x1a
+.field public static appearance:I = 0x7f1300e4
 
-.field public static CollapsingToolbarLayout_titleCollapseMode:I = 0x1b
+.field public static appearance_favorite_apps_subtitle:I = 0x7f1300e5
 
-.field public static CollapsingToolbarLayout_titleEnabled:I = 0x1c
+.field public static appearance_recent_apps_subtitle:I = 0x7f1300e6
 
-.field public static CollapsingToolbarLayout_titleMaxLines:I = 0x1d
+.field public static appearance_sliders_subtitle:I = 0x7f1300e7
 
-.field public static CollapsingToolbarLayout_titlePositionInterpolator:I = 0x1e
+.field public static apply_button:I = 0x7f1300e8
 
-.field public static CollapsingToolbarLayout_titleTextEllipsize:I = 0x1f
+.field public static apply_to:I = 0x7f1300e9
 
-.field public static CollapsingToolbarLayout_toolbarId:I = 0x20
+.field public static apps:I = 0x7f1300ea
 
-.field public static DockedToolbar:[I = null
+.field public static are_you_sure_you_want_to_delete_all_actions_associated_with_this_app:I = 0x7f1300eb
 
-.field public static DockedToolbar_backgroundTint:I = 0x0
+.field public static are_you_sure_you_want_to_import_from_this_file_all_actions_will_be_replaced:I = 0x7f1300ec
 
-.field public static DockedToolbar_paddingBottomSystemWindowInsets:I = 0x1
+.field public static are_you_sure_you_want_to_import_x_all_actions_will_be_replaced:I = 0x7f1300ed
 
-.field public static DockedToolbar_paddingTopSystemWindowInsets:I = 0x2
+.field public static are_you_sure_you_want_to_quit_this_tutorial:I = 0x7f1300ee
 
-.field public static ExtendedFloatingActionButton:[I = null
+.field public static are_you_sure_you_want_to_remove_this_trigger:I = 0x7f1300ef
 
-.field public static ExtendedFloatingActionButton_Behavior_Layout:[I = null
+.field public static are_you_sure_you_want_to_replace_this_menu:I = 0x7f1300f0
 
-.field public static ExtendedFloatingActionButton_Behavior_Layout_behavior_autoHide:I = 0x0
+.field public static assistant:I = 0x7f1300f1
 
-.field public static ExtendedFloatingActionButton_Behavior_Layout_behavior_autoShrink:I = 0x1
+.field public static at_least_x_percent_of_the_screen:I = 0x7f1300f2
 
-.field public static ExtendedFloatingActionButton_collapsedSize:I = 0x0
+.field public static authorisation_denied_please_open_shizuku_to_correct_this:I = 0x7f1300f3
 
-.field public static ExtendedFloatingActionButton_elevation:I = 0x1
+.field public static auto_click_state_color_title:I = 0x7f1300f4
 
-.field public static ExtendedFloatingActionButton_extendMotionSpec:I = 0x2
+.field public static auto_cursor:I = 0x7f1300f5
 
-.field public static ExtendedFloatingActionButton_extendStrategy:I = 0x3
+.field public static auto_cursor_behaviour_subtitle:I = 0x7f1300f6
 
-.field public static ExtendedFloatingActionButton_hideMotionSpec:I = 0x4
+.field public static auto_cursor_behaviour_summary:I = 0x7f1300f7
 
-.field public static ExtendedFloatingActionButton_showMotionSpec:I = 0x5
+.field public static auto_cursor_behaviour_title:I = 0x7f1300f8
 
-.field public static ExtendedFloatingActionButton_shrinkMotionSpec:I = 0x6
+.field public static auto_cursor_color_subtitle:I = 0x7f1300f9
 
-.field public static FloatingActionButton:[I = null
+.field public static auto_cursor_color_summary:I = 0x7f1300fa
 
-.field public static FloatingActionButton_Behavior_Layout:[I = null
+.field public static auto_cursor_color_title:I = 0x7f1300fb
 
-.field public static FloatingActionButton_Behavior_Layout_behavior_autoHide:I = 0x0
+.field public static auto_cursor_size_appearance_subtitle:I = 0x7f1300fc
 
-.field public static FloatingActionButton_android_enabled:I = 0x0
+.field public static auto_cursor_size_appearance_summary:I = 0x7f1300fd
 
-.field public static FloatingActionButton_backgroundTint:I = 0x1
+.field public static auto_cursor_size_appearance_title:I = 0x7f1300fe
 
-.field public static FloatingActionButton_backgroundTintMode:I = 0x2
+.field public static auto_cursor_summary:I = 0x7f1300ff
 
-.field public static FloatingActionButton_borderWidth:I = 0x3
+.field public static auto_cursor_title:I = 0x7f130100
 
-.field public static FloatingActionButton_elevation:I = 0x4
+.field public static auto_triggerring_action_category_title:I = 0x7f130101
 
-.field public static FloatingActionButton_ensureMinTouchTargetSize:I = 0x5
+.field public static autostart_service_summary:I = 0x7f130102
 
-.field public static FloatingActionButton_fabCustomSize:I = 0x6
+.field public static autostart_service_title:I = 0x7f130103
 
-.field public static FloatingActionButton_fabSize:I = 0x7
+.field public static autostart_settings:I = 0x7f130104
 
-.field public static FloatingActionButton_hideMotionSpec:I = 0x8
+.field public static back_button:I = 0x7f130105
 
-.field public static FloatingActionButton_hoveredFocusedTranslationZ:I = 0x9
+.field public static back_gesture_category_title:I = 0x7f130106
 
-.field public static FloatingActionButton_maxImageSize:I = 0xa
+.field public static back_gesture_edges_summary_off:I = 0x7f130107
 
-.field public static FloatingActionButton_pressedTranslationZ:I = 0xb
+.field public static back_gesture_edges_summary_on:I = 0x7f130108
 
-.field public static FloatingActionButton_rippleColor:I = 0xc
+.field public static back_gesture_edges_title:I = 0x7f130109
 
-.field public static FloatingActionButton_shapeAppearance:I = 0xd
+.field public static back_gesture_info_summary:I = 0x7f13010a
 
-.field public static FloatingActionButton_shapeAppearanceOverlay:I = 0xe
+.field public static back_gesture_info_title:I = 0x7f13010b
 
-.field public static FloatingActionButton_showMotionSpec:I = 0xf
+.field public static back_gesture_not_gestural:I = 0x7f13010c
 
-.field public static FloatingActionButton_useCompatPadding:I = 0x10
+.field public static back_gesture_permission_required:I = 0x7f13010d
 
-.field public static FloatingToolbar:[I = null
+.field public static badge_explanation:I = 0x7f13010e
 
-.field public static FloatingToolbar_backgroundTint:I = 0x0
+.field public static badge_level_champion:I = 0x7f13010f
 
-.field public static FloatingToolbar_marginBottomSystemWindowInsets:I = 0x1
+.field public static badge_level_fan:I = 0x7f130110
 
-.field public static FloatingToolbar_marginLeftSystemWindowInsets:I = 0x2
+.field public static badge_level_legend:I = 0x7f130111
 
-.field public static FloatingToolbar_marginRightSystemWindowInsets:I = 0x3
+.field public static badge_level_none:I = 0x7f130112
 
-.field public static FloatingToolbar_marginTopSystemWindowInsets:I = 0x4
+.field public static badge_level_patron:I = 0x7f130113
 
-.field public static FlowLayout:[I = null
+.field public static badge_level_supporter:I = 0x7f130114
 
-.field public static FlowLayout_horizontalItemSpacing:I = 0x0
+.field public static badge_next_max:I = 0x7f130115
 
-.field public static FlowLayout_lineSpacing:I = 0x1
+.field public static badge_none:I = 0x7f130116
 
-.field public static FocusRingDrawable:[I = null
+.field public static badge_tips_detail:I = 0x7f130117
 
-.field public static FocusRingDrawable_focusRingsEnabled:I = 0x0
+.field public static blacklist_hidden_triggers_all:I = 0x7f130118
 
-.field public static FocusRingDrawable_focusRingsInnerStrokeColor:I = 0x1
+.field public static blacklist_hidden_triggers_count:I = 0x7f130119
 
-.field public static FocusRingDrawable_focusRingsInnerStrokeInset:I = 0x2
+.field public static blacklist_hidden_triggers_summary:I = 0x7f13011a
 
-.field public static FocusRingDrawable_focusRingsInnerStrokeWidth:I = 0x3
+.field public static blacklist_hide_all_triggers_summary:I = 0x7f13011b
 
-.field public static FocusRingDrawable_focusRingsInset:I = 0x4
+.field public static blacklist_hide_all_triggers_title:I = 0x7f13011c
 
-.field public static FocusRingDrawable_focusRingsOuterStrokeColor:I = 0x5
+.field public static blacklist_recent_apps_subtitle:I = 0x7f13011d
 
-.field public static FocusRingDrawable_focusRingsOuterStrokeWidth:I = 0x6
+.field public static blacklist_recent_apps_summary:I = 0x7f13011e
 
-.field public static FocusRingDrawable_focusRingsRadius:I = 0x7
+.field public static blacklist_recent_apps_title:I = 0x7f13011f
 
-.field public static FocusRingDrawable_focusRingsShapeAppearance:I = 0x8
+.field public static blacklist_remove_from_list:I = 0x7f130120
 
-.field public static ForegroundLinearLayout:[I = null
+.field public static blacklist_show_navbar_summary:I = 0x7f130121
 
-.field public static ForegroundLinearLayout_android_foreground:I = 0x0
+.field public static blacklist_tap_trigger_hint:I = 0x7f130122
 
-.field public static ForegroundLinearLayout_android_foregroundGravity:I = 0x1
+.field public static blacklist_trigger_active:I = 0x7f130123
 
-.field public static ForegroundLinearLayout_foregroundInsidePadding:I = 0x2
+.field public static blacklist_trigger_hidden:I = 0x7f130124
 
-.field public static Insets:[I = null
+.field public static blacklist_triggers_hint:I = 0x7f130125
 
-.field public static Insets_marginBottomSystemWindowInsets:I = 0x0
+.field public static blacklisted_apps_summary:I = 0x7f130126
 
-.field public static Insets_marginLeftSystemWindowInsets:I = 0x1
+.field public static blacklisted_apps_title:I = 0x7f130127
 
-.field public static Insets_marginRightSystemWindowInsets:I = 0x2
+.field public static bluetooth_connect_permission:I = 0x7f130128
 
-.field public static Insets_marginTopSystemWindowInsets:I = 0x3
+.field public static bluetooth_connect_permission_not_allowed:I = 0x7f130129
 
-.field public static Insets_paddingBottomSystemWindowInsets:I = 0x4
+.field public static bottom:I = 0x7f13012a
 
-.field public static Insets_paddingLeftSystemWindowInsets:I = 0x5
+.field public static bottom_menu_0_title:I = 0x7f13012b
 
-.field public static Insets_paddingRightSystemWindowInsets:I = 0x6
+.field public static bottom_menu_1_title:I = 0x7f13012c
 
-.field public static Insets_paddingStartSystemWindowInsets:I = 0x7
+.field public static bottom_menu_2_title:I = 0x7f13012d
 
-.field public static Insets_paddingTopSystemWindowInsets:I = 0x8
+.field public static bottom_menu_3_title:I = 0x7f13012e
 
-.field public static LinearProgressIndicator:[I = null
+.field public static bottom_right:I = 0x7f13012f
 
-.field public static LinearProgressIndicator_indeterminateAnimationType:I = 0x0
+.field public static bottom_sheet_behavior:I = 0x7f130130
 
-.field public static LinearProgressIndicator_indicatorDirectionLinear:I = 0x1
+.field public static bottom_side:I = 0x7f130131
 
-.field public static LinearProgressIndicator_trackInnerCornerRadius:I = 0x2
+.field public static bottom_side_subtitle:I = 0x7f130132
 
-.field public static LinearProgressIndicator_trackStopIndicatorPadding:I = 0x3
+.field public static bottom_sub_menu_0_title:I = 0x7f130133
 
-.field public static LinearProgressIndicator_trackStopIndicatorSize:I = 0x4
+.field public static bottom_sub_menu_1_title:I = 0x7f130134
 
-.field public static ListItemCardView:[I = null
+.field public static bottom_sub_menu_2_title:I = 0x7f130135
 
-.field public static ListItemCardViewStates:[I = null
+.field public static bottom_sub_menu_3_title:I = 0x7f130136
 
-.field public static ListItemCardViewStates_state_swiped:I = 0x0
+.field public static bottom_trigger_keyboard_summary:I = 0x7f130137
 
-.field public static ListItemCardView_swipeEnabled:I = 0x0
+.field public static bottom_trigger_keyboard_title:I = 0x7f130138
 
-.field public static ListItemRevealLayout:[I = null
+.field public static bottomsheet_action_collapse:I = 0x7f130139
 
-.field public static ListItemRevealLayout_minChildWidth:I = 0x0
+.field public static bottomsheet_action_collapse_description:I = 0x7f13013a
 
-.field public static ListItemRevealLayout_primaryActionSwipeMode:I = 0x1
+.field public static bottomsheet_action_expand:I = 0x7f13013b
 
-.field public static LoadingIndicator:[I = null
+.field public static bottomsheet_action_expand_description:I = 0x7f13013c
 
-.field public static LoadingIndicator_containerColor:I = 0x0
+.field public static bottomsheet_action_expand_halfway:I = 0x7f13013d
 
-.field public static LoadingIndicator_containerHeight:I = 0x1
+.field public static bottomsheet_action_half_expand_description:I = 0x7f13013e
 
-.field public static LoadingIndicator_containerWidth:I = 0x2
+.field public static bottomsheet_drag_handle_content_description:I = 0x7f13013f
 
-.field public static LoadingIndicator_indicatorColor:I = 0x3
+.field public static bottomsheet_state_collapsed:I = 0x7f130140
 
-.field public static LoadingIndicator_indicatorSize:I = 0x4
+.field public static bottomsheet_state_expanded:I = 0x7f130141
 
-.field public static LoadingIndicator_minHideDelay:I = 0x5
+.field public static bottomsheet_state_half_expanded:I = 0x7f130142
 
-.field public static LoadingIndicator_showDelay:I = 0x6
+.field public static brightness_slider_auto_button_position_title:I = 0x7f130143
 
-.field public static MaterialAlertDialog:[I = null
+.field public static brightness_slider_auto_button_summary:I = 0x7f130144
 
-.field public static MaterialAlertDialogTheme:[I = null
+.field public static brightness_slider_auto_button_title:I = 0x7f130145
 
-.field public static MaterialAlertDialogTheme_materialAlertDialogBodyTextStyle:I = 0x0
+.field public static brightness_slider_calibration_summary:I = 0x7f130146
 
-.field public static MaterialAlertDialogTheme_materialAlertDialogButtonSpacerVisibility:I = 0x1
+.field public static brightness_slider_calibration_title:I = 0x7f130147
 
-.field public static MaterialAlertDialogTheme_materialAlertDialogTheme:I = 0x2
+.field public static brigthness_slider:I = 0x7f130148
 
-.field public static MaterialAlertDialogTheme_materialAlertDialogTitleIconStyle:I = 0x3
+.field public static broadcast:I = 0x7f130149
 
-.field public static MaterialAlertDialogTheme_materialAlertDialogTitlePanelStyle:I = 0x4
+.field public static broadcast_action_hint:I = 0x7f13014a
 
-.field public static MaterialAlertDialogTheme_materialAlertDialogTitleTextStyle:I = 0x5
+.field public static broadcast_action_label:I = 0x7f13014b
 
-.field public static MaterialAlertDialog_backgroundInsetBottom:I = 0x0
+.field public static broadcast_delete:I = 0x7f13014c
 
-.field public static MaterialAlertDialog_backgroundInsetEnd:I = 0x1
+.field public static broadcast_delete_confirm_message:I = 0x7f13014d
 
-.field public static MaterialAlertDialog_backgroundInsetStart:I = 0x2
+.field public static broadcast_delete_confirm_title:I = 0x7f13014e
 
-.field public static MaterialAlertDialog_backgroundInsetTop:I = 0x3
+.field public static broadcast_dialog_title_edit:I = 0x7f13014f
 
-.field public static MaterialAlertDialog_backgroundTint:I = 0x4
+.field public static broadcast_dialog_title_new:I = 0x7f130150
 
-.field public static MaterialAutoCompleteTextView:[I = null
+.field public static broadcast_error_action_invalid:I = 0x7f130151
 
-.field public static MaterialAutoCompleteTextView_android_inputType:I = 0x0
+.field public static broadcast_error_action_reserved:I = 0x7f130152
 
-.field public static MaterialAutoCompleteTextView_android_popupElevation:I = 0x1
+.field public static broadcast_error_delete:I = 0x7f130153
 
-.field public static MaterialAutoCompleteTextView_dropDownBackgroundTint:I = 0x2
+.field public static broadcast_error_extra_key_duplicate:I = 0x7f130154
 
-.field public static MaterialAutoCompleteTextView_simpleItemLayout:I = 0x3
+.field public static broadcast_error_extra_key_invalid:I = 0x7f130155
 
-.field public static MaterialAutoCompleteTextView_simpleItemSelectedColor:I = 0x4
+.field public static broadcast_error_extra_value_invalid:I = 0x7f130156
 
-.field public static MaterialAutoCompleteTextView_simpleItemSelectedRippleColor:I = 0x5
+.field public static broadcast_error_invalid_config:I = 0x7f130157
 
-.field public static MaterialAutoCompleteTextView_simpleItems:I = 0x6
+.field public static broadcast_error_name_duplicate:I = 0x7f130158
 
-.field public static MaterialButton:[I = null
+.field public static broadcast_error_name_empty:I = 0x7f130159
 
-.field public static MaterialButtonGroup:[I = null
+.field public static broadcast_error_name_too_long:I = 0x7f13015a
 
-.field public static MaterialButtonGroup_Layout:[I = null
+.field public static broadcast_error_not_allowed:I = 0x7f13015b
 
-.field public static MaterialButtonGroup_Layout_layout_overflowIcon:I = 0x0
+.field public static broadcast_error_package_invalid:I = 0x7f13015c
 
-.field public static MaterialButtonGroup_Layout_layout_overflowText:I = 0x1
+.field public static broadcast_error_package_reserved:I = 0x7f13015d
 
-.field public static MaterialButtonGroup_android_enabled:I = 0x0
+.field public static broadcast_error_save:I = 0x7f13015e
 
-.field public static MaterialButtonGroup_android_spacing:I = 0x1
+.field public static broadcast_error_too_many_extras:I = 0x7f13015f
 
-.field public static MaterialButtonGroup_buttonSizeChange:I = 0x2
+.field public static broadcast_extra_add:I = 0x7f130160
 
-.field public static MaterialButtonGroup_innerCornerSize:I = 0x3
+.field public static broadcast_extra_key_hint:I = 0x7f130161
 
-.field public static MaterialButtonGroup_overflowButtonIcon:I = 0x4
+.field public static broadcast_extra_remove:I = 0x7f130162
 
-.field public static MaterialButtonGroup_overflowMode:I = 0x5
+.field public static broadcast_extra_title:I = 0x7f130163
 
-.field public static MaterialButtonGroup_shapeAppearance:I = 0x6
+.field public static broadcast_extra_value_hint:I = 0x7f130164
 
-.field public static MaterialButtonGroup_shapeAppearanceOverlay:I = 0x7
+.field public static broadcast_extra_value_hint_boolean:I = 0x7f130165
 
-.field public static MaterialButtonToggleGroup:[I = null
+.field public static broadcast_extras_label:I = 0x7f130166
 
-.field public static MaterialButtonToggleGroup_android_enabled:I = 0x0
+.field public static broadcast_name_hint:I = 0x7f130167
 
-.field public static MaterialButtonToggleGroup_android_spacing:I = 0x1
+.field public static broadcast_name_label:I = 0x7f130168
 
-.field public static MaterialButtonToggleGroup_checkedButton:I = 0x2
+.field public static broadcast_no_app:I = 0x7f130169
 
-.field public static MaterialButtonToggleGroup_innerCornerSize:I = 0x3
+.field public static broadcast_package_help:I = 0x7f13016a
 
-.field public static MaterialButtonToggleGroup_selectionRequired:I = 0x4
+.field public static broadcast_package_hint:I = 0x7f13016b
 
-.field public static MaterialButtonToggleGroup_shapeAppearance:I = 0x5
+.field public static broadcast_package_label:I = 0x7f13016c
 
-.field public static MaterialButtonToggleGroup_shapeAppearanceOverlay:I = 0x6
+.field public static broadcast_package_pick:I = 0x7f13016d
 
-.field public static MaterialButtonToggleGroup_singleSelection:I = 0x7
+.field public static broadcast_pick_app_title:I = 0x7f13016e
 
-.field public static MaterialButton_android_background:I = 0x0
+.field public static broadcast_save:I = 0x7f13016f
 
-.field public static MaterialButton_android_checkable:I = 0x6
+.field public static broadcast_test:I = 0x7f130170
 
-.field public static MaterialButton_android_checked:I = 0x1
+.field public static broadcast_test_sent:I = 0x7f130171
 
-.field public static MaterialButton_android_insetBottom:I = 0x5
+.field public static broadcasts:I = 0x7f130172
 
-.field public static MaterialButton_android_insetLeft:I = 0x2
+.field public static button_dont_ask:I = 0x7f130173
 
-.field public static MaterialButton_android_insetRight:I = 0x3
+.field public static button_feedback:I = 0x7f130174
 
-.field public static MaterialButton_android_insetTop:I = 0x4
+.field public static button_yes:I = 0x7f130175
 
-.field public static MaterialButton_backgroundTint:I = 0x7
+.field public static calibration_reset:I = 0x7f130176
 
-.field public static MaterialButton_backgroundTintMode:I = 0x8
+.field public static call_notification_answer_action:I = 0x7f130177
 
-.field public static MaterialButton_cornerRadius:I = 0x9
+.field public static call_notification_answer_video_action:I = 0x7f130178
 
-.field public static MaterialButton_elevation:I = 0xa
+.field public static call_notification_decline_action:I = 0x7f130179
 
-.field public static MaterialButton_icon:I = 0xb
+.field public static call_notification_hang_up_action:I = 0x7f13017a
 
-.field public static MaterialButton_iconGravity:I = 0xc
+.field public static call_notification_incoming_text:I = 0x7f13017b
 
-.field public static MaterialButton_iconPadding:I = 0xd
+.field public static call_notification_ongoing_text:I = 0x7f13017c
 
-.field public static MaterialButton_iconSize:I = 0xe
+.field public static call_notification_screening_text:I = 0x7f13017d
 
-.field public static MaterialButton_iconTint:I = 0xf
+.field public static call_permission:I = 0x7f13017e
 
-.field public static MaterialButton_iconTintMode:I = 0x10
+.field public static call_permission_not_allowed:I = 0x7f13017f
 
-.field public static MaterialButton_opticalCenterEnabled:I = 0x11
+.field public static cancel:I = 0x7f130180
 
-.field public static MaterialButton_rippleColor:I = 0x12
+.field public static cancel_button:I = 0x7f130181
 
-.field public static MaterialButton_secondaryIcon:I = 0x13
+.field public static cannot_be_deleted_you_must_keep_at_least_2_points:I = 0x7f130182
 
-.field public static MaterialButton_secondaryIconGravity:I = 0x14
+.field public static cannot_continue_maximum_number_for_this_side_reached:I = 0x7f130183
 
-.field public static MaterialButton_secondaryIconTint:I = 0x15
+.field public static cannot_continue_no_room_left_to_insert_new_trigger:I = 0x7f130184
 
-.field public static MaterialButton_secondaryIconTintMode:I = 0x16
+.field public static cast_authorization_required:I = 0x7f130185
 
-.field public static MaterialButton_shapeAppearance:I = 0x17
+.field public static category_features:I = 0x7f130186
 
-.field public static MaterialButton_shapeAppearanceOverlay:I = 0x18
+.field public static category_system:I = 0x7f130187
 
-.field public static MaterialButton_strokeColor:I = 0x19
+.field public static chained_actions:I = 0x7f130188
 
-.field public static MaterialButton_strokeWidth:I = 0x1a
+.field public static changelog_name:I = 0x7f130189
 
-.field public static MaterialButton_toggleCheckedStateOnClick:I = 0x1b
+.field public static changelog_open_full:I = 0x7f13018a
 
-.field public static MaterialCalendar:[I = null
+.field public static character_counter_content_description:I = 0x7f13018b
 
-.field public static MaterialCalendarItem:[I = null
+.field public static character_counter_overflowed_content_description:I = 0x7f13018c
 
-.field public static MaterialCalendarItem_android_insetBottom:I = 0x3
+.field public static character_counter_pattern:I = 0x7f13018d
 
-.field public static MaterialCalendarItem_android_insetLeft:I = 0x0
+.field public static chart_bar_detail:I = 0x7f13018e
 
-.field public static MaterialCalendarItem_android_insetRight:I = 0x1
+.field public static chart_bar_detail_saved:I = 0x7f13018f
 
-.field public static MaterialCalendarItem_android_insetTop:I = 0x2
+.field public static chart_by_day_title:I = 0x7f130190
 
-.field public static MaterialCalendarItem_itemFillColor:I = 0x4
+.field public static chart_by_type_title:I = 0x7f130191
 
-.field public static MaterialCalendarItem_itemShapeAppearance:I = 0x5
+.field public static chart_legend_entry:I = 0x7f130192
 
-.field public static MaterialCalendarItem_itemShapeAppearanceOverlay:I = 0x6
+.field public static chart_no_data:I = 0x7f130193
 
-.field public static MaterialCalendarItem_itemStrokeColor:I = 0x7
+.field public static chart_pie_center:I = 0x7f130194
 
-.field public static MaterialCalendarItem_itemStrokeWidth:I = 0x8
+.field public static chart_pie_detail:I = 0x7f130195
 
-.field public static MaterialCalendarItem_itemTextColor:I = 0x9
+.field public static chart_tap_hint:I = 0x7f130196
 
-.field public static MaterialCalendar_android_windowFullscreen:I = 0x0
+.field public static chinese:I = 0x7f130197
 
-.field public static MaterialCalendar_backgroundTint:I = 0x1
+.field public static choose_a_file:I = 0x7f130198
 
-.field public static MaterialCalendar_dayInvalidStyle:I = 0x2
+.field public static choose_a_shortcut:I = 0x7f130199
 
-.field public static MaterialCalendar_daySelectedStyle:I = 0x3
+.field public static choose_action:I = 0x7f13019a
 
-.field public static MaterialCalendar_dayStyle:I = 0x4
+.field public static choose_app:I = 0x7f13019b
 
-.field public static MaterialCalendar_dayTodayStyle:I = 0x5
+.field public static choose_elements_to_copy:I = 0x7f13019c
 
-.field public static MaterialCalendar_nestedScrollable:I = 0x6
+.field public static choose_from_gallery:I = 0x7f13019d
 
-.field public static MaterialCalendar_rangeFillColor:I = 0x7
+.field public static classic_version:I = 0x7f13019e
 
-.field public static MaterialCalendar_yearSelectedStyle:I = 0x8
+.field public static clear_all:I = 0x7f13019f
 
-.field public static MaterialCalendar_yearStyle:I = 0x9
+.field public static clear_all_recent_apps_summary:I = 0x7f1301a0
 
-.field public static MaterialCalendar_yearTodayStyle:I = 0xa
+.field public static clear_all_recent_apps_title:I = 0x7f1301a1
 
-.field public static MaterialCardView:[I = null
+.field public static clear_text_end_icon_content_description:I = 0x7f1301a2
 
-.field public static MaterialCardView_android_checkable:I = 0x0
+.field public static click:I = 0x7f1301a3
 
-.field public static MaterialCardView_cardForegroundColor:I = 0x1
+.field public static click_anywhere_on_the_screen_to_record_desired_touch_action:I = 0x7f1301a4
 
-.field public static MaterialCardView_checkedIcon:I = 0x2
+.field public static click_back_again_to_exit:I = 0x7f1301a5
 
-.field public static MaterialCardView_checkedIconGravity:I = 0x3
+.field public static click_here_to_record_a_touch_action:I = 0x7f1301a6
 
-.field public static MaterialCardView_checkedIconMargin:I = 0x4
+.field public static click_state_color_title:I = 0x7f1301a7
 
-.field public static MaterialCardView_checkedIconSize:I = 0x5
+.field public static clipboard_copy:I = 0x7f1301a8
 
-.field public static MaterialCardView_checkedIconTint:I = 0x6
+.field public static clipboard_cut:I = 0x7f1301a9
 
-.field public static MaterialCardView_rippleColor:I = 0x7
+.field public static clipboard_paste:I = 0x7f1301aa
 
-.field public static MaterialCardView_shapeAppearance:I = 0x8
+.field public static clipboard_select_all:I = 0x7f1301ab
 
-.field public static MaterialCardView_shapeAppearanceOverlay:I = 0x9
+.field public static close:I = 0x7f1301ac
 
-.field public static MaterialCardView_state_dragged:I = 0xa
+.field public static close_and_disable_log_recording:I = 0x7f1301ad
 
-.field public static MaterialCardView_strokeColor:I = 0xb
+.field public static close_drawer:I = 0x7f1301ae
 
-.field public static MaterialCardView_strokeWidth:I = 0xc
+.field public static close_sheet:I = 0x7f1301af
 
-.field public static MaterialCheckBox:[I = null
+.field public static color_and_transparency:I = 0x7f1301b0
 
-.field public static MaterialCheckBoxStates:[I = null
+.field public static cols_favorite_apps_title:I = 0x7f1301b1
 
-.field public static MaterialCheckBoxStates_state_error:I = 0x0
+.field public static cols_recent_apps_title:I = 0x7f1301b2
 
-.field public static MaterialCheckBoxStates_state_indeterminate:I = 0x1
+.field public static command_already_running:I = 0x7f1301b3
 
-.field public static MaterialCheckBox_android_button:I = 0x0
+.field public static command_delete_confirm_title:I = 0x7f1301b4
 
-.field public static MaterialCheckBox_buttonCompat:I = 0x1
+.field public static command_dialog_title_edit_root:I = 0x7f1301b5
 
-.field public static MaterialCheckBox_buttonIcon:I = 0x2
+.field public static command_dialog_title_edit_shizuku:I = 0x7f1301b6
 
-.field public static MaterialCheckBox_buttonIconTint:I = 0x3
+.field public static command_dialog_title_new_root:I = 0x7f1301b7
 
-.field public static MaterialCheckBox_buttonIconTintMode:I = 0x4
+.field public static command_dialog_title_new_shizuku:I = 0x7f1301b8
 
-.field public static MaterialCheckBox_buttonTint:I = 0x5
+.field public static command_error_blocked_device:I = 0x7f1301b9
 
-.field public static MaterialCheckBox_centerIfNoTextEnabled:I = 0x6
+.field public static command_error_blocked_self:I = 0x7f1301ba
 
-.field public static MaterialCheckBox_checkedState:I = 0x7
+.field public static command_error_delete:I = 0x7f1301bb
 
-.field public static MaterialCheckBox_errorAccessibilityLabel:I = 0x8
+.field public static command_error_empty:I = 0x7f1301bc
 
-.field public static MaterialCheckBox_errorShown:I = 0x9
+.field public static command_error_invalid_chars:I = 0x7f1301bd
 
-.field public static MaterialCheckBox_rippleColor:I = 0xa
+.field public static command_error_invalid_config:I = 0x7f1301be
 
-.field public static MaterialCheckBox_useMaterialThemeColors:I = 0xb
+.field public static command_error_save:I = 0x7f1301bf
 
-.field public static MaterialDivider:[I = null
+.field public static command_error_too_long:I = 0x7f1301c0
 
-.field public static MaterialDivider_dividerColor:I = 0x0
+.field public static command_failed_toast:I = 0x7f1301c1
 
-.field public static MaterialDivider_dividerInsetEnd:I = 0x1
+.field public static command_help_root:I = 0x7f1301c2
 
-.field public static MaterialDivider_dividerInsetStart:I = 0x2
+.field public static command_help_shizuku:I = 0x7f1301c3
 
-.field public static MaterialDivider_dividerThickness:I = 0x3
+.field public static command_hint:I = 0x7f1301c4
 
-.field public static MaterialDivider_lastItemDecorated:I = 0x4
+.field public static command_label:I = 0x7f1301c5
 
-.field public static MaterialRadioButton:[I = null
+.field public static command_name_hint:I = 0x7f1301c6
 
-.field public static MaterialRadioButton_buttonTint:I = 0x0
+.field public static command_result_error:I = 0x7f1301c7
 
-.field public static MaterialRadioButton_rippleColor:I = 0x1
+.field public static command_result_failed:I = 0x7f1301c8
 
-.field public static MaterialRadioButton_useMaterialThemeColors:I = 0x2
+.field public static command_result_no_output:I = 0x7f1301c9
 
-.field public static MaterialShape:[I = null
+.field public static command_result_success:I = 0x7f1301ca
 
-.field public static MaterialShape_shapeAppearance:I = 0x0
+.field public static command_result_timeout:I = 0x7f1301cb
 
-.field public static MaterialShape_shapeAppearanceOverlay:I = 0x1
+.field public static command_result_title:I = 0x7f1301cc
 
-.field public static MaterialSpring:[I = null
+.field public static command_result_truncated:I = 0x7f1301cd
 
-.field public static MaterialSpring_damping:I = 0x0
+.field public static command_result_unavailable_root:I = 0x7f1301ce
 
-.field public static MaterialSpring_stiffness:I = 0x1
+.field public static command_result_unavailable_shizuku:I = 0x7f1301cf
 
-.field public static MaterialSwitch:[I = null
+.field public static command_warning_accept:I = 0x7f1301d0
 
-.field public static MaterialSwitch_thumbIcon:I = 0x0
+.field public static command_warning_message_root:I = 0x7f1301d1
 
-.field public static MaterialSwitch_thumbIconSize:I = 0x1
+.field public static command_warning_message_shizuku:I = 0x7f1301d2
 
-.field public static MaterialSwitch_thumbIconTint:I = 0x2
+.field public static command_warning_short:I = 0x7f1301d3
 
-.field public static MaterialSwitch_thumbIconTintMode:I = 0x3
+.field public static command_warning_title:I = 0x7f1301d4
 
-.field public static MaterialSwitch_trackDecoration:I = 0x4
+.field public static common_google_play_services_enable_button:I = 0x7f1301d5
 
-.field public static MaterialSwitch_trackDecorationTint:I = 0x5
+.field public static common_google_play_services_enable_text:I = 0x7f1301d6
 
-.field public static MaterialSwitch_trackDecorationTintMode:I = 0x6
+.field public static common_google_play_services_enable_title:I = 0x7f1301d7
 
-.field public static MaterialTextAppearance:[I = null
+.field public static common_google_play_services_install_button:I = 0x7f1301d8
 
-.field public static MaterialTextAppearance_android_fontVariationSettings:I = 0x1
+.field public static common_google_play_services_install_text:I = 0x7f1301d9
 
-.field public static MaterialTextAppearance_android_letterSpacing:I = 0x0
+.field public static common_google_play_services_install_title:I = 0x7f1301da
 
-.field public static MaterialTextAppearance_android_lineHeight:I = 0x2
+.field public static common_google_play_services_notification_channel_name:I = 0x7f1301db
 
-.field public static MaterialTextAppearance_fontVariationSettings:I = 0x3
+.field public static common_google_play_services_notification_ticker:I = 0x7f1301dc
 
-.field public static MaterialTextAppearance_lineHeight:I = 0x4
+.field public static common_google_play_services_unknown_issue:I = 0x7f1301dd
 
-.field public static MaterialTextView:[I = null
+.field public static common_google_play_services_unsupported_text:I = 0x7f1301de
 
-.field public static MaterialTextView_android_lineHeight:I = 0x1
+.field public static common_google_play_services_update_button:I = 0x7f1301df
 
-.field public static MaterialTextView_android_textAppearance:I = 0x0
+.field public static common_google_play_services_update_text:I = 0x7f1301e0
 
-.field public static MaterialTextView_lineHeight:I = 0x2
+.field public static common_google_play_services_update_title:I = 0x7f1301e1
 
-.field public static MaterialTimePicker:[I = null
+.field public static common_google_play_services_updating_text:I = 0x7f1301e2
 
-.field public static MaterialTimePicker_backgroundTint:I = 0x0
+.field public static common_google_play_services_wear_update_text:I = 0x7f1301e3
 
-.field public static MaterialTimePicker_clockIcon:I = 0x1
+.field public static common_open_on_phone:I = 0x7f1301e4
 
-.field public static MaterialTimePicker_keyboardIcon:I = 0x2
+.field public static common_signin_button_text:I = 0x7f1301e5
 
-.field public static MaterialToolbar:[I = null
+.field public static common_signin_button_text_long:I = 0x7f1301e6
 
-.field public static MaterialToolbar_logoAdjustViewBounds:I = 0x0
+.field public static compass:I = 0x7f1301e7
 
-.field public static MaterialToolbar_logoScaleType:I = 0x1
+.field public static compatibility_with_native_android_system_gesture_summary:I = 0x7f1301e8
 
-.field public static MaterialToolbar_navigationIconTint:I = 0x2
+.field public static compatibility_with_native_android_system_gesture_summary_no_rotation:I = 0x7f1301e9
 
-.field public static MaterialToolbar_shapeAppearance:I = 0x3
+.field public static compatibility_with_native_android_system_gesture_title:I = 0x7f1301ea
 
-.field public static MaterialToolbar_shapeAppearanceOverlay:I = 0x4
+.field public static configure_menus_and_triggers:I = 0x7f1301eb
 
-.field public static MaterialToolbar_subtitleCentered:I = 0x5
+.field public static connect_usb:I = 0x7f1301ec
 
-.field public static MaterialToolbar_titleCentered:I = 0x6
+.field public static connect_usb_explanation_step1:I = 0x7f1301ed
 
-.field public static NavigationBarActiveIndicator:[I = null
+.field public static connect_usb_explanation_step2:I = 0x7f1301ee
 
-.field public static NavigationBarActiveIndicator_android_color:I = 0x2
+.field public static contact_us:I = 0x7f1301ef
 
-.field public static NavigationBarActiveIndicator_android_height:I = 0x0
+.field public static coordinate_action:I = 0x7f1301f0
 
-.field public static NavigationBarActiveIndicator_android_width:I = 0x1
+.field public static copy:I = 0x7f1301f1
 
-.field public static NavigationBarActiveIndicator_expandedActiveIndicatorPaddingBottom:I = 0x3
+.field public static copy_address:I = 0x7f1301f2
 
-.field public static NavigationBarActiveIndicator_expandedActiveIndicatorPaddingEnd:I = 0x4
+.field public static copy_command:I = 0x7f1301f3
 
-.field public static NavigationBarActiveIndicator_expandedActiveIndicatorPaddingStart:I = 0x5
+.field public static copy_from_an_app:I = 0x7f1301f4
 
-.field public static NavigationBarActiveIndicator_expandedActiveIndicatorPaddingTop:I = 0x6
+.field public static cpv_custom:I = 0x7f1301f5
 
-.field public static NavigationBarActiveIndicator_expandedHeight:I = 0x7
+.field public static cpv_default_title:I = 0x7f1301f6
 
-.field public static NavigationBarActiveIndicator_expandedMarginHorizontal:I = 0x8
+.field public static cpv_presets:I = 0x7f1301f7
 
-.field public static NavigationBarActiveIndicator_expandedWidth:I = 0x9
+.field public static cpv_select:I = 0x7f1301f8
 
-.field public static NavigationBarActiveIndicator_marginHorizontal:I = 0xa
+.field public static cpv_transparency:I = 0x7f1301f9
 
-.field public static NavigationBarActiveIndicator_shapeAppearance:I = 0xb
+.field public static crash_channel_id:I = 0x7f1301fa
 
-.field public static NavigationBarView:[I = null
+.field public static crash_mail_body:I = 0x7f1301fb
 
-.field public static NavigationBarView_activeIndicatorLabelPadding:I = 0x0
+.field public static current_configuration_will_be_deleted_and_replaced_by_the_selected_one:I = 0x7f1301fc
 
-.field public static NavigationBarView_backgroundTint:I = 0x1
+.field public static current_point:I = 0x7f1301fd
 
-.field public static NavigationBarView_elevation:I = 0x2
+.field public static cursor:I = 0x7f1301fe
 
-.field public static NavigationBarView_horizontalItemTextAppearanceActive:I = 0x3
+.field public static cursor_appearance_circle:I = 0x7f1301ff
 
-.field public static NavigationBarView_horizontalItemTextAppearanceInactive:I = 0x4
+.field public static cursor_appearance_classic_cursor:I = 0x7f130200
 
-.field public static NavigationBarView_iconLabelHorizontalSpacing:I = 0x5
+.field public static cursor_appearance_modern_cursor:I = 0x7f130201
 
-.field public static NavigationBarView_itemActiveIndicatorStyle:I = 0x6
+.field public static cursor_auto_click_title:I = 0x7f130202
 
-.field public static NavigationBarView_itemBackground:I = 0x7
+.field public static cursor_click_effect_bounce:I = 0x7f130203
 
-.field public static NavigationBarView_itemGravity:I = 0x8
+.field public static cursor_click_effect_none:I = 0x7f130204
 
-.field public static NavigationBarView_itemIconGravity:I = 0x9
+.field public static cursor_click_effect_title:I = 0x7f130205
 
-.field public static NavigationBarView_itemIconSize:I = 0xa
+.field public static cursor_click_outside_menu:I = 0x7f130206
 
-.field public static NavigationBarView_itemIconTint:I = 0xb
+.field public static cursor_click_outside_remove_cursor:I = 0x7f130207
 
-.field public static NavigationBarView_itemPaddingBottom:I = 0xc
+.field public static cursor_click_outside_second_finger_cancel_long_click:I = 0x7f130208
 
-.field public static NavigationBarView_itemPaddingTop:I = 0xd
+.field public static cursor_click_outside_second_finger_cancel_long_click_or_remove_cursor:I = 0x7f130209
 
-.field public static NavigationBarView_itemRippleColor:I = 0xe
+.field public static cursor_click_outside_second_finger_cancel_next_auto_click:I = 0x7f13020a
 
-.field public static NavigationBarView_itemTextAppearanceActive:I = 0xf
+.field public static cursor_click_outside_second_finger_cancel_next_auto_click_or_long_click:I = 0x7f13020b
 
-.field public static NavigationBarView_itemTextAppearanceActiveBoldEnabled:I = 0x10
+.field public static cursor_click_outside_second_finger_menu:I = 0x7f13020c
 
-.field public static NavigationBarView_itemTextAppearanceInactive:I = 0x11
+.field public static cursor_click_outside_second_finger_remove_cursor:I = 0x7f13020d
 
-.field public static NavigationBarView_itemTextColor:I = 0x12
+.field public static cursor_click_outside_second_finger_switch_auto_click_state:I = 0x7f13020e
 
-.field public static NavigationBarView_labelFontScalingEnabled:I = 0x13
+.field public static cursor_click_outside_switch_auto_click_state:I = 0x7f13020f
 
-.field public static NavigationBarView_labelMaxLines:I = 0x14
+.field public static cursor_click_outside_title:I = 0x7f130210
 
-.field public static NavigationBarView_labelVisibilityMode:I = 0x15
+.field public static cursor_color_and_transparency_auto_click_on_summary:I = 0x7f130211
 
-.field public static NavigationBarView_measureBottomPaddingFromLabelBaseline:I = 0x16
+.field public static cursor_color_and_transparency_auto_click_on_title:I = 0x7f130212
 
-.field public static NavigationBarView_menu:I = 0x17
+.field public static cursor_color_and_transparency_click_summary:I = 0x7f130213
 
-.field public static NavigationRailView:[I = null
+.field public static cursor_color_and_transparency_click_title:I = 0x7f130214
 
-.field public static NavigationRailView_collapsedItemMinHeight:I = 0x0
+.field public static cursor_color_and_transparency_long_click_summary:I = 0x7f130215
 
-.field public static NavigationRailView_contentMarginTop:I = 0x1
+.field public static cursor_color_and_transparency_long_click_title:I = 0x7f130216
 
-.field public static NavigationRailView_expanded:I = 0x2
+.field public static cursor_color_and_transparency_summary:I = 0x7f130217
 
-.field public static NavigationRailView_expandedItemMinHeight:I = 0x3
+.field public static cursor_color_and_transparency_title:I = 0x7f130218
 
-.field public static NavigationRailView_expandedMaxWidth:I = 0x4
+.field public static cursor_color_title:I = 0x7f130219
 
-.field public static NavigationRailView_expandedMinWidth:I = 0x5
+.field public static cursor_compatibility_mode_summary:I = 0x7f13021a
 
-.field public static NavigationRailView_headerLayout:I = 0x6
+.field public static cursor_compatibility_mode_title:I = 0x7f13021b
 
-.field public static NavigationRailView_headerMarginBottom:I = 0x7
+.field public static cursor_delay_summary:I = 0x7f13021c
 
-.field public static NavigationRailView_itemMinHeight:I = 0x8
+.field public static cursor_delay_title:I = 0x7f13021d
 
-.field public static NavigationRailView_itemSpacing:I = 0x9
+.field public static cursor_double_click_title:I = 0x7f13021e
 
-.field public static NavigationRailView_menuGravity:I = 0xa
+.field public static cursor_fling_title:I = 0x7f13021f
 
-.field public static NavigationRailView_paddingBottomSystemWindowInsets:I = 0xb
+.field public static cursor_fling_tracker_summary:I = 0x7f130220
 
-.field public static NavigationRailView_paddingStartSystemWindowInsets:I = 0xc
+.field public static cursor_fling_tracker_title:I = 0x7f130221
 
-.field public static NavigationRailView_paddingTopSystemWindowInsets:I = 0xd
+.field public static cursor_getting_started_faq:I = 0x7f130222
 
-.field public static NavigationRailView_scrollingEnabled:I = 0xe
+.field public static cursor_getting_started_summary:I = 0x7f130223
 
-.field public static NavigationRailView_shapeAppearance:I = 0xf
+.field public static cursor_getting_started_title:I = 0x7f130224
 
-.field public static NavigationRailView_shapeAppearanceOverlay:I = 0x10
+.field public static cursor_long_click_drag_title:I = 0x7f130225
 
-.field public static NavigationRailView_submenuDividersEnabled:I = 0x11
+.field public static cursor_long_click_title:I = 0x7f130226
 
-.field public static NavigationView:[I = null
+.field public static cursor_longclick_delay_summary:I = 0x7f130227
 
-.field public static NavigationView_android_background:I = 0x1
+.field public static cursor_longclick_delay_title:I = 0x7f130228
 
-.field public static NavigationView_android_fitsSystemWindows:I = 0x2
+.field public static cursor_pointer_appearance_title:I = 0x7f130229
 
-.field public static NavigationView_android_layout_gravity:I = 0x0
+.field public static cursor_reference_point_title:I = 0x7f13022a
 
-.field public static NavigationView_android_maxWidth:I = 0x3
+.field public static cursor_ring_color_and_transparency_auto_click_on_summary:I = 0x7f13022b
 
-.field public static NavigationView_bottomInsetScrimEnabled:I = 0x4
+.field public static cursor_ring_color_and_transparency_auto_click_on_title:I = 0x7f13022c
 
-.field public static NavigationView_dividerInsetEnd:I = 0x5
+.field public static cursor_ring_color_and_transparency_click_summary:I = 0x7f13022d
 
-.field public static NavigationView_dividerInsetStart:I = 0x6
+.field public static cursor_ring_color_and_transparency_click_title:I = 0x7f13022e
 
-.field public static NavigationView_drawerLayoutCornerSize:I = 0x7
+.field public static cursor_ring_color_and_transparency_long_click_summary:I = 0x7f13022f
 
-.field public static NavigationView_elevation:I = 0x8
+.field public static cursor_ring_color_and_transparency_long_click_title:I = 0x7f130230
 
-.field public static NavigationView_endInsetScrimEnabled:I = 0x9
+.field public static cursor_ring_color_and_transparency_summary:I = 0x7f130231
 
-.field public static NavigationView_headerLayout:I = 0xa
+.field public static cursor_ring_color_and_transparency_title:I = 0x7f130232
 
-.field public static NavigationView_itemBackground:I = 0xb
+.field public static cursor_sensitivity_title:I = 0x7f130233
 
-.field public static NavigationView_itemHorizontalPadding:I = 0xc
+.field public static cursor_size_summary:I = 0x7f130234
 
-.field public static NavigationView_itemIconPadding:I = 0xd
+.field public static cursor_size_title:I = 0x7f130235
 
-.field public static NavigationView_itemIconSize:I = 0xe
+.field public static cursor_trail_effect_curve:I = 0x7f130236
 
-.field public static NavigationView_itemIconTint:I = 0xf
+.field public static cursor_trail_effect_ghost:I = 0x7f130237
 
-.field public static NavigationView_itemMaxLines:I = 0x10
+.field public static cursor_trail_effect_none:I = 0x7f130238
 
-.field public static NavigationView_itemRippleColor:I = 0x11
+.field public static cursor_trail_effect_summary:I = 0x7f130239
 
-.field public static NavigationView_itemShapeAppearance:I = 0x12
+.field public static cursor_trail_effect_title:I = 0x7f13023a
 
-.field public static NavigationView_itemShapeAppearanceOverlay:I = 0x13
+.field public static curve:I = 0x7f13023b
 
-.field public static NavigationView_itemShapeFillColor:I = 0x14
+.field public static curve_amplitude_length_ratio_summary:I = 0x7f13023c
 
-.field public static NavigationView_itemShapeInsetBottom:I = 0x15
+.field public static curve_amplitude_length_ratio_title:I = 0x7f13023d
 
-.field public static NavigationView_itemShapeInsetEnd:I = 0x16
+.field public static curve_amplitude_width_ratio_summary:I = 0x7f13023e
 
-.field public static NavigationView_itemShapeInsetStart:I = 0x17
+.field public static curve_amplitude_width_ratio_title:I = 0x7f13023f
 
-.field public static NavigationView_itemShapeInsetTop:I = 0x18
+.field public static curve_animation_preset_dynamic:I = 0x7f130240
 
-.field public static NavigationView_itemTextAppearance:I = 0x19
+.field public static curve_animation_preset_normal:I = 0x7f130241
 
-.field public static NavigationView_itemTextAppearanceActiveBoldEnabled:I = 0x1a
+.field public static curve_animation_preset_smooth:I = 0x7f130242
 
-.field public static NavigationView_itemTextColor:I = 0x1b
+.field public static curve_appearance:I = 0x7f130243
 
-.field public static NavigationView_itemVerticalPadding:I = 0x1c
+.field public static curve_glowing_halo_effect_category_title:I = 0x7f130244
 
-.field public static NavigationView_menu:I = 0x1d
+.field public static curve_menu_color_title:I = 0x7f130245
 
-.field public static NavigationView_shapeAppearance:I = 0x1e
+.field public static curve_settings:I = 0x7f130246
 
-.field public static NavigationView_shapeAppearanceOverlay:I = 0x1f
+.field public static curve_settings_animation_subtitle:I = 0x7f130247
 
-.field public static NavigationView_startInsetScrimEnabled:I = 0x20
+.field public static curve_settings_behaviour_subtitle:I = 0x7f130248
 
-.field public static NavigationView_subheaderColor:I = 0x21
+.field public static curve_settings_size_subtitle:I = 0x7f130249
 
-.field public static NavigationView_subheaderInsetEnd:I = 0x22
+.field public static curve_size_length_ratio_summary:I = 0x7f13024a
 
-.field public static NavigationView_subheaderInsetStart:I = 0x23
+.field public static curve_size_length_ratio_title:I = 0x7f13024b
 
-.field public static NavigationView_subheaderTextAppearance:I = 0x24
+.field public static curve_size_width_ratio_summary:I = 0x7f13024c
 
-.field public static NavigationView_topInsetScrimEnabled:I = 0x25
+.field public static curve_size_width_ratio_title:I = 0x7f13024d
 
-.field public static OverflowLinearLayout:[I = null
+.field public static custom_action_and_preferences:I = 0x7f13024e
 
-.field public static OverflowLinearLayout_Layout:[I = null
+.field public static custom_action_appearance:I = 0x7f13024f
 
-.field public static OverflowLinearLayout_Layout_layout_overflowIcon:I = 0x0
+.field public static custom_action_feedback_all_summary:I = 0x7f130250
 
-.field public static OverflowLinearLayout_Layout_layout_overflowText:I = 0x1
+.field public static custom_action_feedback_disabled:I = 0x7f130251
 
-.field public static OverflowLinearLayout_overflowButtonIcon:I = 0x0
+.field public static custom_action_feedback_summary:I = 0x7f130252
 
-.field public static RadialViewGroup:[I = null
+.field public static custom_action_feedback_title:I = 0x7f130253
 
-.field public static RadialViewGroup_materialCircleRadius:I = 0x0
+.field public static custom_actions:I = 0x7f130254
 
-.field public static RangeSlider:[I = null
+.field public static custom_actions_advanced_settings_subtitle:I = 0x7f130255
 
-.field public static RangeSlider_minSeparation:I = 0x0
+.field public static custom_actions_preference_summary:I = 0x7f130256
 
-.field public static RangeSlider_values:I = 0x1
+.field public static custom_actions_preference_title:I = 0x7f130257
 
-.field public static ScrimInsetsFrameLayout:[I = null
+.field public static customize_actions_1_subtitle:I = 0x7f130258
 
-.field public static ScrimInsetsFrameLayout_insetForeground:I = 0x0
+.field public static customize_actions_2_subtitle:I = 0x7f130259
 
-.field public static ScrollingViewBehavior_Layout:[I = null
+.field public static customize_actions_3_subtitle:I = 0x7f13025a
 
-.field public static ScrollingViewBehavior_Layout_behavior_overlapTop:I = 0x0
+.field public static customized:I = 0x7f13025b
 
-.field public static SearchBar:[I = null
+.field public static dark_mode:I = 0x7f13025c
 
-.field public static SearchBar_adaptiveMaxWidthEnabled:I = 0x4
+.field public static dark_mode_toggle_description:I = 0x7f13025d
 
-.field public static SearchBar_android_hint:I = 0x3
+.field public static default_action_by_app_summary:I = 0x7f13025e
 
-.field public static SearchBar_android_maxWidth:I = 0x1
+.field public static default_action_by_app_title:I = 0x7f13025f
 
-.field public static SearchBar_android_text:I = 0x2
+.field public static default_action_category_title:I = 0x7f130260
 
-.field public static SearchBar_android_textAppearance:I = 0x0
+.field public static default_action_summary:I = 0x7f130261
 
-.field public static SearchBar_backgroundTint:I = 0x5
+.field public static default_action_title:I = 0x7f130262
 
-.field public static SearchBar_defaultMarginsEnabled:I = 0x6
+.field public static default_error_message:I = 0x7f130263
 
-.field public static SearchBar_defaultScrollFlagsEnabled:I = 0x7
+.field public static default_language:I = 0x7f130264
 
-.field public static SearchBar_elevation:I = 0x8
+.field public static default_popup_window_title:I = 0x7f130265
 
-.field public static SearchBar_endSiblingViewId:I = 0x9
+.field public static define_license_Apache_2_0:I = 0x7f130266
 
-.field public static SearchBar_forceDefaultNavigationOnClickListener:I = 0xa
+.field public static define_license_bsd_2:I = 0x7f130267
 
-.field public static SearchBar_hideNavigationIcon:I = 0xb
+.field public static define_license_bsd_3:I = 0x7f130268
 
-.field public static SearchBar_liftOnScroll:I = 0xc
+.field public static define_license_cc0_10:I = 0x7f130269
 
-.field public static SearchBar_liftOnScrollColor:I = 0xd
+.field public static define_license_cc30:I = 0x7f13026a
 
-.field public static SearchBar_navigationIconTint:I = 0xe
+.field public static define_license_lgpl_3_0:I = 0x7f13026b
 
-.field public static SearchBar_startSiblingViewId:I = 0xf
+.field public static define_license_mit:I = 0x7f13026c
 
-.field public static SearchBar_strokeColor:I = 0x10
+.field public static delay_for_action_xms_long_click_to_modify:I = 0x7f13026d
 
-.field public static SearchBar_strokeWidth:I = 0x11
+.field public static delete:I = 0x7f13026e
 
-.field public static SearchBar_textCentered:I = 0x12
+.field public static delete_this_point:I = 0x7f13026f
 
-.field public static SearchBar_tintNavigationIcon:I = 0x13
+.field public static description:I = 0x7f130270
 
-.field public static SearchView:[I = null
+.field public static deutsch:I = 0x7f130271
 
-.field public static SearchView_android_focusable:I = 0x1
+.field public static did_you_know:I = 0x7f130272
 
-.field public static SearchView_android_hint:I = 0x4
+.field public static direct_dial:I = 0x7f130273
 
-.field public static SearchView_android_imeOptions:I = 0x6
+.field public static disable_app_keyboard_summary:I = 0x7f130274
 
-.field public static SearchView_android_inputType:I = 0x5
+.field public static disable_app_keyboard_title:I = 0x7f130275
 
-.field public static SearchView_android_maxWidth:I = 0x2
+.field public static disable_trigger_bottom:I = 0x7f130276
 
-.field public static SearchView_android_text:I = 0x3
+.field public static disable_trigger_left:I = 0x7f130277
 
-.field public static SearchView_android_textAppearance:I = 0x0
+.field public static disable_trigger_right:I = 0x7f130278
 
-.field public static SearchView_animateMenuItems:I = 0x7
+.field public static disabled:I = 0x7f130279
 
-.field public static SearchView_animateNavigationIcon:I = 0x8
+.field public static disabled_female:I = 0x7f13027a
 
-.field public static SearchView_autoShowKeyboard:I = 0x9
+.field public static disabled_male:I = 0x7f13027b
 
-.field public static SearchView_backHandlingEnabled:I = 0xa
+.field public static disabled_press_and_hold_to_enable:I = 0x7f13027c
 
-.field public static SearchView_backgroundTint:I = 0xb
+.field public static do_not_show_again:I = 0x7f13027d
 
-.field public static SearchView_closeIcon:I = 0xc
+.field public static do_you_want_to_record_a_touch_action_for_the_app:I = 0x7f13027e
 
-.field public static SearchView_commitIcon:I = 0xd
+.field public static double_click:I = 0x7f13027f
 
-.field public static SearchView_containedAnimationEnabled:I = 0xe
+.field public static download_adb:I = 0x7f130280
 
-.field public static SearchView_defaultQueryHint:I = 0xf
+.field public static download_and_install_adb_explanation:I = 0x7f130281
 
-.field public static SearchView_dividerVisible:I = 0x10
+.field public static dp_in_landscape:I = 0x7f130282
 
-.field public static SearchView_goIcon:I = 0x11
+.field public static dp_in_portrait:I = 0x7f130283
 
-.field public static SearchView_headerLayout:I = 0x12
+.field public static drag:I = 0x7f130284
 
-.field public static SearchView_hideNavigationIcon:I = 0x13
+.field public static drag_friction_summary:I = 0x7f130285
 
-.field public static SearchView_iconifiedByDefault:I = 0x14
+.field public static drag_friction_title:I = 0x7f130286
 
-.field public static SearchView_layout:I = 0x15
+.field public static drag_on_screen_to_edit_coord:I = 0x7f130287
 
-.field public static SearchView_queryBackground:I = 0x16
+.field public static drag_tension_Summary:I = 0x7f130288
 
-.field public static SearchView_queryHint:I = 0x17
+.field public static drag_tension_title:I = 0x7f130289
 
-.field public static SearchView_searchHintIcon:I = 0x18
+.field public static drag_the_check_icon_over_the_relevant_icon_to_exit:I = 0x7f13028a
 
-.field public static SearchView_searchIcon:I = 0x19
+.field public static drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel:I = 0x7f13028b
 
-.field public static SearchView_searchPrefixText:I = 0x1a
+.field public static dropdown_menu:I = 0x7f13028c
 
-.field public static SearchView_submitBackground:I = 0x1b
+.field public static duration_days:I = 0x7f13028d
 
-.field public static SearchView_suggestionRowLayout:I = 0x1c
+.field public static duration_hours:I = 0x7f13028e
 
-.field public static SearchView_useDrawerArrowDrawable:I = 0x1d
+.field public static duration_minutes:I = 0x7f13028f
 
-.field public static SearchView_voiceIcon:I = 0x1e
+.field public static duration_seconds:I = 0x7f130290
 
-.field public static ShapeAppearance:[I = null
+.field public static dutch:I = 0x7f130291
 
-.field public static ShapeAppearance_cornerFamily:I = 0x0
+.field public static dynamic_vertical_reference_point_bottom_screen:I = 0x7f130292
 
-.field public static ShapeAppearance_cornerFamilyBottomLeft:I = 0x1
+.field public static dynamic_vertical_reference_point_origin_point_tracker:I = 0x7f130293
 
-.field public static ShapeAppearance_cornerFamilyBottomRight:I = 0x2
+.field public static dynamic_vertical_reference_point_title:I = 0x7f130294
 
-.field public static ShapeAppearance_cornerFamilyTopLeft:I = 0x3
+.field public static dynamic_vertical_reference_point_top_screen:I = 0x7f130295
 
-.field public static ShapeAppearance_cornerFamilyTopRight:I = 0x4
+.field public static edge_center:I = 0x7f130296
 
-.field public static ShapeAppearance_cornerSize:I = 0x5
+.field public static edge_reveal_color_summary:I = 0x7f130297
 
-.field public static ShapeAppearance_cornerSizeBottomLeft:I = 0x6
+.field public static edge_reveal_color_title:I = 0x7f130298
 
-.field public static ShapeAppearance_cornerSizeBottomRight:I = 0x7
+.field public static edge_reveal_summary_off:I = 0x7f130299
 
-.field public static ShapeAppearance_cornerSizeTopLeft:I = 0x8
+.field public static edge_reveal_summary_on:I = 0x7f13029a
 
-.field public static ShapeAppearance_cornerSizeTopRight:I = 0x9
+.field public static edge_reveal_title:I = 0x7f13029b
 
-.field public static ShapeableImageView:[I = null
+.field public static edge_shape:I = 0x7f13029c
 
-.field public static ShapeableImageView_contentPadding:I = 0x0
+.field public static edges_advanced_settings_subtitle:I = 0x7f13029d
 
-.field public static ShapeableImageView_contentPaddingBottom:I = 0x1
+.field public static edges_advanced_settings_title:I = 0x7f13029e
 
-.field public static ShapeableImageView_contentPaddingEnd:I = 0x2
+.field public static edit_coord:I = 0x7f13029f
 
-.field public static ShapeableImageView_contentPaddingLeft:I = 0x3
+.field public static edit_icon:I = 0x7f1302a0
 
-.field public static ShapeableImageView_contentPaddingRight:I = 0x4
+.field public static edit_permission_adb:I = 0x7f1302a1
 
-.field public static ShapeableImageView_contentPaddingStart:I = 0x5
+.field public static edit_touch_curved_message:I = 0x7f1302a2
 
-.field public static ShapeableImageView_contentPaddingTop:I = 0x6
+.field public static edit_touch_point_coordinates:I = 0x7f1302a3
 
-.field public static ShapeableImageView_shapeAppearance:I = 0x7
+.field public static edit_touch_point_message:I = 0x7f1302a4
 
-.field public static ShapeableImageView_shapeAppearanceOverlay:I = 0x8
+.field public static edit_touch_swipe_coordinates:I = 0x7f1302a5
 
-.field public static ShapeableImageView_strokeColor:I = 0x9
+.field public static edit_touch_swipe_message:I = 0x7f1302a6
 
-.field public static ShapeableImageView_strokeWidth:I = 0xa
+.field public static enable:I = 0x7f1302a7
 
-.field public static SideSheetBehavior_Layout:[I = null
+.field public static enable_accessibility_dialog_text:I = 0x7f1302a8
 
-.field public static SideSheetBehavior_Layout_android_elevation:I = 0x2
+.field public static enable_accessibility_dialog_title:I = 0x7f1302a9
 
-.field public static SideSheetBehavior_Layout_android_maxHeight:I = 0x1
+.field public static enable_root_features:I = 0x7f1302aa
 
-.field public static SideSheetBehavior_Layout_android_maxWidth:I = 0x0
+.field public static enable_shizuku_features:I = 0x7f1302ab
 
-.field public static SideSheetBehavior_Layout_backgroundTint:I = 0x3
+.field public static enable_trigger_bottom:I = 0x7f1302ac
 
-.field public static SideSheetBehavior_Layout_behavior_draggable:I = 0x4
+.field public static enable_trigger_left:I = 0x7f1302ad
 
-.field public static SideSheetBehavior_Layout_coplanarSiblingViewId:I = 0x5
+.field public static enable_trigger_right:I = 0x7f1302ae
 
-.field public static SideSheetBehavior_Layout_shapeAppearance:I = 0x6
+.field public static enable_usb_debugging:I = 0x7f1302af
 
-.field public static SideSheetBehavior_Layout_shapeAppearanceOverlay:I = 0x7
+.field public static enable_usb_debugging_explanation:I = 0x7f1302b0
 
-.field public static Slider:[I = null
+.field public static enable_usb_debugging_explanation_step1:I = 0x7f1302b1
 
-.field public static Slider_android_enabled:I = 0x0
+.field public static enable_usb_debugging_explanation_step2:I = 0x7f1302b2
 
-.field public static Slider_android_orientation:I = 0x2
+.field public static enabled:I = 0x7f1302b3
 
-.field public static Slider_android_stepSize:I = 0x3
+.field public static english:I = 0x7f1302b4
 
-.field public static Slider_android_value:I = 0x1
+.field public static enter_a_target_percentage_to_test:I = 0x7f1302b5
 
-.field public static Slider_android_valueFrom:I = 0x4
+.field public static enter_custom_value:I = 0x7f1302b6
 
-.field public static Slider_android_valueTo:I = 0x5
+.field public static enter_description:I = 0x7f1302b7
 
-.field public static Slider_centered:I = 0x6
+.field public static enter_feedback_message:I = 0x7f1302b8
 
-.field public static Slider_continuousModeTickCount:I = 0x7
+.field public static enter_feedback_message_displayed_when_action_is_executed:I = 0x7f1302b9
 
-.field public static Slider_haloColor:I = 0x8
+.field public static enter_screen_title:I = 0x7f1302ba
 
-.field public static Slider_haloRadius:I = 0x9
+.field public static enter_the_percentage_shown_on_the_system_bar:I = 0x7f1302bb
 
-.field public static Slider_labelBehavior:I = 0xa
+.field public static error_a11y_label:I = 0x7f1302bc
 
-.field public static Slider_labelStyle:I = 0xb
+.field public static error_icon_content_description:I = 0x7f1302bd
 
-.field public static Slider_minTouchTargetSize:I = 0xc
+.field public static eula:I = 0x7f1302be
 
-.field public static Slider_thumbColor:I = 0xd
+.field public static eula_description:I = 0x7f1302bf
 
-.field public static Slider_thumbElevation:I = 0xe
+.field public static event_successfully_recorded:I = 0x7f1302c0
 
-.field public static Slider_thumbHeight:I = 0xf
+.field public static execute_action_1:I = 0x7f1302c1
 
-.field public static Slider_thumbRadius:I = 0x10
+.field public static execute_action_2:I = 0x7f1302c2
 
-.field public static Slider_thumbStrokeColor:I = 0x11
+.field public static execute_action_3:I = 0x7f1302c3
 
-.field public static Slider_thumbStrokeWidth:I = 0x12
+.field public static expand_button_title:I = 0x7f1302c4
 
-.field public static Slider_thumbTrackGapSize:I = 0x13
+.field public static exponential_cursor_category_title:I = 0x7f1302c5
 
-.field public static Slider_thumbWidth:I = 0x14
+.field public static exponential_cursor_movement_summary:I = 0x7f1302c6
 
-.field public static Slider_tickColor:I = 0x15
+.field public static exponential_cursor_movement_title:I = 0x7f1302c7
 
-.field public static Slider_tickColorActive:I = 0x16
+.field public static export_actions_summary:I = 0x7f1302c8
 
-.field public static Slider_tickColorInactive:I = 0x17
+.field public static export_actions_title:I = 0x7f1302c9
 
-.field public static Slider_tickRadiusActive:I = 0x18
+.field public static export_custom_actions_and_preferences_summary:I = 0x7f1302ca
 
-.field public static Slider_tickRadiusInactive:I = 0x19
+.field public static export_custom_actions_and_preferences_title:I = 0x7f1302cb
 
-.field public static Slider_tickVisibilityMode:I = 0x1a
+.field public static export_preferences_summary:I = 0x7f1302cc
 
-.field public static Slider_tickVisible:I = 0x1b
+.field public static export_preferences_title:I = 0x7f1302cd
 
-.field public static Slider_trackColor:I = 0x1c
+.field public static exposed_dropdown_menu_content_description:I = 0x7f1302ce
 
-.field public static Slider_trackColorActive:I = 0x1d
+.field public static extra_points:I = 0x7f1302cf
 
-.field public static Slider_trackColorInactive:I = 0x1e
+.field public static fab_transformation_scrim_behavior:I = 0x7f1302d0
 
-.field public static Slider_trackCornerSize:I = 0x1f
+.field public static fab_transformation_sheet_behavior:I = 0x7f1302d1
 
-.field public static Slider_trackHeight:I = 0x20
+.field public static fake:I = 0x7f1302d2
 
-.field public static Slider_trackIconActiveColor:I = 0x21
+.field public static fake_with_toast:I = 0x7f1302d3
 
-.field public static Slider_trackIconActiveEnd:I = 0x22
+.field public static favorite_apps:I = 0x7f1302d4
 
-.field public static Slider_trackIconActiveStart:I = 0x23
+.field public static favorite_apps_empty_cell:I = 0x7f1302d5
 
-.field public static Slider_trackIconInactiveColor:I = 0x24
+.field public static favorite_apps_position_title:I = 0x7f1302d6
 
-.field public static Slider_trackIconInactiveEnd:I = 0x25
+.field public static favorite_apps_remove_from_cell:I = 0x7f1302d7
 
-.field public static Slider_trackIconInactiveStart:I = 0x26
+.field public static favorite_apps_size_appearance_summary:I = 0x7f1302d8
 
-.field public static Slider_trackIconSize:I = 0x27
+.field public static favorite_apps_size_appearance_title:I = 0x7f1302d9
 
-.field public static Slider_trackInsideCornerSize:I = 0x28
+.field public static favorite_apps_subtitle:I = 0x7f1302da
 
-.field public static Slider_trackStopIndicatorSize:I = 0x29
+.field public static favorite_apps_summary:I = 0x7f1302db
 
-.field public static Snackbar:[I = null
+.field public static favorite_apps_title:I = 0x7f1302dc
 
-.field public static SnackbarLayout:[I = null
+.field public static feature_is_available_in_pro_version:I = 0x7f1302dd
 
-.field public static SnackbarLayout_actionTextColorAlpha:I = 0x1
+.field public static feature_not_available_for_your_android_version:I = 0x7f1302de
 
-.field public static SnackbarLayout_android_maxWidth:I = 0x0
+.field public static feature_not_available_in_android_eleven:I = 0x7f1302df
 
-.field public static SnackbarLayout_animationMode:I = 0x2
+.field public static feature_only_available_for_rooted_devices:I = 0x7f1302e0
 
-.field public static SnackbarLayout_backgroundOverlayColorAlpha:I = 0x3
+.field public static feature_unavailable_on_this_device:I = 0x7f1302e1
 
-.field public static SnackbarLayout_backgroundTint:I = 0x4
+.field public static feedback_message:I = 0x7f1302e2
 
-.field public static SnackbarLayout_backgroundTintMode:I = 0x5
+.field public static file_has_been_successfully_generated_x:I = 0x7f1302e3
 
-.field public static SnackbarLayout_elevation:I = 0x6
+.field public static file_has_been_successfully_imported:I = 0x7f1302e4
 
-.field public static SnackbarLayout_maxActionInlineWidth:I = 0x7
+.field public static file_has_been_successfully_imported_however_only_x_apps_are_allowed_in_free_version:I = 0x7f1302e5
 
-.field public static SnackbarLayout_shapeAppearance:I = 0x8
+.field public static file_has_been_successfully_saved:I = 0x7f1302e6
 
-.field public static SnackbarLayout_shapeAppearanceOverlay:I = 0x9
+.field public static file_x_has_been_successfully_imported:I = 0x7f1302e7
 
-.field public static Snackbar_snackbarButtonStyle:I = 0x0
+.field public static file_x_has_been_successfully_imported_however_only_x_apps_are_allowed_in_free_version:I = 0x7f1302e8
 
-.field public static Snackbar_snackbarCloseButtonStyle:I = 0x1
+.field public static free_gestures_remaining_summary:I = 0x7f1302e9
 
-.field public static Snackbar_snackbarStyle:I = 0x2
+.field public static free_gestures_remaining_title:I = 0x7f1302ea
 
-.field public static Snackbar_snackbarTextViewStyle:I = 0x3
+.field public static free_version:I = 0x7f1302eb
 
-.field public static StateListSizeChange:[I = null
+.field public static free_version_limits_execution_for_x_app:I = 0x7f1302ec
 
-.field public static StateListSizeChange_widthChange:I = 0x0
+.field public static french:I = 0x7f1302ed
 
-.field public static SwitchMaterial:[I = null
+.field public static general_options:I = 0x7f1302ee
 
-.field public static SwitchMaterial_useMaterialThemeColors:I = 0x0
+.field public static generic_music_player:I = 0x7f1302ef
 
-.field public static TabItem:[I = null
+.field public static gesture_and_navigation_bar_subtitle:I = 0x7f1302f0
 
-.field public static TabItem_android_icon:I = 0x0
+.field public static gesture_and_navigation_bar_summary:I = 0x7f1302f1
 
-.field public static TabItem_android_layout:I = 0x1
+.field public static gesture_and_navigation_bar_title:I = 0x7f1302f2
 
-.field public static TabItem_android_text:I = 0x2
+.field public static gesture_count_label:I = 0x7f1302f3
 
-.field public static TabLayout:[I = null
+.field public static go_pro_pay_one_keep_it_forever:I = 0x7f1302f4
 
-.field public static TabLayout_tabBackground:I = 0x0
+.field public static go_to_settings:I = 0x7f1302f5
 
-.field public static TabLayout_tabContentStart:I = 0x1
+.field public static google_play_music:I = 0x7f1302f6
 
-.field public static TabLayout_tabGravity:I = 0x2
+.field public static grant_permission:I = 0x7f1302f7
 
-.field public static TabLayout_tabIconTint:I = 0x3
+.field public static grant_permission_in_a_few_simple_steps:I = 0x7f1302f8
 
-.field public static TabLayout_tabIconTintMode:I = 0x4
+.field public static grant_permission_manually:I = 0x7f1302f9
 
-.field public static TabLayout_tabIndicator:I = 0x5
+.field public static grant_permission_with_adb:I = 0x7f1302fa
 
-.field public static TabLayout_tabIndicatorAnimationDuration:I = 0x6
+.field public static grant_permission_with_adb_title_explanation_step1:I = 0x7f1302fb
 
-.field public static TabLayout_tabIndicatorAnimationMode:I = 0x7
+.field public static grant_permission_with_adb_title_explanation_step2:I = 0x7f1302fc
 
-.field public static TabLayout_tabIndicatorColor:I = 0x8
+.field public static grant_permission_with_root:I = 0x7f1302fd
 
-.field public static TabLayout_tabIndicatorFullWidth:I = 0x9
+.field public static grant_permission_with_shizuku:I = 0x7f1302fe
 
-.field public static TabLayout_tabIndicatorGravity:I = 0xa
+.field public static grant_permission_with_write_secure_settings:I = 0x7f1302ff
 
-.field public static TabLayout_tabIndicatorHeight:I = 0xb
+.field public static grid_size:I = 0x7f130300
 
-.field public static TabLayout_tabInlineLabel:I = 0xc
+.field public static group_apps:I = 0x7f130301
 
-.field public static TabLayout_tabMaxWidth:I = 0xd
+.field public static group_media:I = 0x7f130302
 
-.field public static TabLayout_tabMinWidth:I = 0xe
+.field public static group_my_actions:I = 0x7f130303
 
-.field public static TabLayout_tabMode:I = 0xf
+.field public static group_settings:I = 0x7f130304
 
-.field public static TabLayout_tabPadding:I = 0x10
+.field public static group_system:I = 0x7f130305
 
-.field public static TabLayout_tabPaddingBottom:I = 0x11
+.field public static help:I = 0x7f130306
 
-.field public static TabLayout_tabPaddingEnd:I = 0x12
+.field public static help_collapsed:I = 0x7f130307
 
-.field public static TabLayout_tabPaddingStart:I = 0x13
+.field public static help_expanded:I = 0x7f130308
 
-.field public static TabLayout_tabPaddingTop:I = 0x14
+.field public static help_summary:I = 0x7f130309
 
-.field public static TabLayout_tabRippleColor:I = 0x15
+.field public static help_title:I = 0x7f13030a
 
-.field public static TabLayout_tabSelectedTextAppearance:I = 0x16
+.field public static hide_bottom_view_on_scroll_behavior:I = 0x7f13030b
 
-.field public static TabLayout_tabSelectedTextColor:I = 0x17
+.field public static hide_service:I = 0x7f13030c
 
-.field public static TabLayout_tabTextAppearance:I = 0x18
+.field public static home:I = 0x7f13030d
 
-.field public static TabLayout_tabTextColor:I = 0x19
+.field public static horizontal:I = 0x7f13030e
 
-.field public static TabLayout_tabUnboundedRipple:I = 0x1a
+.field public static horizontal_move_sensitivity_summary:I = 0x7f13030f
 
-.field public static TextInputEditText:[I = null
+.field public static horizontal_move_sensitivity_title:I = 0x7f130310
 
-.field public static TextInputEditText_textInputLayoutFocusedRectEnabled:I = 0x0
+.field public static horizontal_trigger_position_title:I = 0x7f130311
 
-.field public static TextInputLayout:[I = null
+.field public static hungarian:I = 0x7f130312
 
-.field public static TextInputLayout_android_enabled:I = 0x0
+.field public static i_understand:I = 0x7f130313
 
-.field public static TextInputLayout_android_hint:I = 0x4
+.field public static icd_action_cancel:I = 0x7f130314
 
-.field public static TextInputLayout_android_maxEms:I = 0x5
+.field public static icd_action_clear:I = 0x7f130315
 
-.field public static TextInputLayout_android_maxWidth:I = 0x2
+.field public static icd_action_select:I = 0x7f130316
 
-.field public static TextInputLayout_android_minEms:I = 0x6
+.field public static icd_category_arrows:I = 0x7f130317
 
-.field public static TextInputLayout_android_minWidth:I = 0x3
+.field public static icd_category_arts:I = 0x7f130318
 
-.field public static TextInputLayout_android_textColorHint:I = 0x1
+.field public static icd_category_audio:I = 0x7f130319
 
-.field public static TextInputLayout_boxBackgroundColor:I = 0x7
+.field public static icd_category_buildings:I = 0x7f13031a
 
-.field public static TextInputLayout_boxBackgroundMode:I = 0x8
+.field public static icd_category_computer:I = 0x7f13031b
 
-.field public static TextInputLayout_boxCollapsedPaddingTop:I = 0x9
+.field public static icd_category_finance:I = 0x7f13031c
 
-.field public static TextInputLayout_boxCornerRadiusBottomEnd:I = 0xa
+.field public static icd_category_food:I = 0x7f13031d
 
-.field public static TextInputLayout_boxCornerRadiusBottomStart:I = 0xb
+.field public static icd_category_home:I = 0x7f13031e
 
-.field public static TextInputLayout_boxCornerRadiusTopEnd:I = 0xc
+.field public static icd_category_leisure:I = 0x7f13031f
 
-.field public static TextInputLayout_boxCornerRadiusTopStart:I = 0xd
+.field public static icd_category_nature:I = 0x7f130320
 
-.field public static TextInputLayout_boxStrokeColor:I = 0xe
+.field public static icd_category_people:I = 0x7f130321
 
-.field public static TextInputLayout_boxStrokeErrorColor:I = 0xf
+.field public static icd_category_photo_video:I = 0x7f130322
 
-.field public static TextInputLayout_boxStrokeWidth:I = 0x10
+.field public static icd_category_science:I = 0x7f130323
 
-.field public static TextInputLayout_boxStrokeWidthFocused:I = 0x11
+.field public static icd_category_sports:I = 0x7f130324
 
-.field public static TextInputLayout_counterEnabled:I = 0x12
+.field public static icd_category_symbols:I = 0x7f130325
 
-.field public static TextInputLayout_counterMaxLength:I = 0x13
+.field public static icd_category_technology:I = 0x7f130326
 
-.field public static TextInputLayout_counterOverflowTextAppearance:I = 0x14
+.field public static icd_category_time:I = 0x7f130327
 
-.field public static TextInputLayout_counterOverflowTextColor:I = 0x15
+.field public static icd_category_tools:I = 0x7f130328
 
-.field public static TextInputLayout_counterTextAppearance:I = 0x16
+.field public static icd_category_transport:I = 0x7f130329
 
-.field public static TextInputLayout_counterTextColor:I = 0x17
+.field public static icd_max_sel_message:I = 0x7f13032a
 
-.field public static TextInputLayout_cursorColor:I = 0x18
+.field public static icd_no_result:I = 0x7f13032b
 
-.field public static TextInputLayout_cursorErrorColor:I = 0x19
+.field public static icd_search_hint:I = 0x7f13032c
 
-.field public static TextInputLayout_endIconCheckable:I = 0x1a
+.field public static icd_title:I = 0x7f13032d
 
-.field public static TextInputLayout_endIconContentDescription:I = 0x1b
+.field public static icon:I = 0x7f13032e
 
-.field public static TextInputLayout_endIconDrawable:I = 0x1c
+.field public static icon_content_description:I = 0x7f13032f
 
-.field public static TextInputLayout_endIconMinSize:I = 0x1d
+.field public static icon_size_favorite_apps_title:I = 0x7f130330
 
-.field public static TextInputLayout_endIconMode:I = 0x1e
+.field public static icon_size_recent_apps_title:I = 0x7f130331
 
-.field public static TextInputLayout_endIconScaleType:I = 0x1f
+.field public static icon_size_title:I = 0x7f130332
 
-.field public static TextInputLayout_endIconTint:I = 0x20
+.field public static icon_with_persistent_notification_summary:I = 0x7f130333
 
-.field public static TextInputLayout_endIconTintMode:I = 0x21
+.field public static icon_with_persistent_notification_title:I = 0x7f130334
 
-.field public static TextInputLayout_errorAccessibilityLiveRegion:I = 0x22
+.field public static icons:I = 0x7f130335
 
-.field public static TextInputLayout_errorContentDescription:I = 0x23
+.field public static idle_glowing_halo_effect_color_summary:I = 0x7f130336
 
-.field public static TextInputLayout_errorEnabled:I = 0x24
+.field public static idle_glowing_halo_effect_color_title:I = 0x7f130337
 
-.field public static TextInputLayout_errorIconDrawable:I = 0x25
+.field public static idle_glowing_halo_effect_strength_summary:I = 0x7f130338
 
-.field public static TextInputLayout_errorIconTint:I = 0x26
+.field public static idle_glowing_halo_effect_strength_title:I = 0x7f130339
 
-.field public static TextInputLayout_errorIconTintMode:I = 0x27
+.field public static idle_menu:I = 0x7f13033a
 
-.field public static TextInputLayout_errorTextAppearance:I = 0x28
+.field public static idle_state_color_title:I = 0x7f13033b
 
-.field public static TextInputLayout_errorTextColor:I = 0x29
+.field public static if_the_application_does_not_start_on_boot_you_could_check_for_advice_specific_to_your_device_at_dontkillmyapp:I = 0x7f13033c
 
-.field public static TextInputLayout_expandedHintEnabled:I = 0x2a
+.field public static if_you_have_declined_the_request_you_must_enable_it_manually_in_your_manager:I = 0x7f13033d
 
-.field public static TextInputLayout_helperText:I = 0x2b
+.field public static if_you_have_previously_saved_a_different_choice_it_may_be_necessary_to_completely_restart_the_application_via_a_force_stop:I = 0x7f13033e
 
-.field public static TextInputLayout_helperTextEnabled:I = 0x2c
+.field public static if_you_want_to_use_oogle_chrome_tab_group_view_in_google_hrome:I = 0x7f13033f
 
-.field public static TextInputLayout_helperTextTextAppearance:I = 0x2d
+.field public static import_actions_summary:I = 0x7f130340
 
-.field public static TextInputLayout_helperTextTextColor:I = 0x2e
+.field public static import_actions_title:I = 0x7f130341
 
-.field public static TextInputLayout_hintAnimationEnabled:I = 0x2f
+.field public static import_custom_actions_and_preferences_summary:I = 0x7f130342
 
-.field public static TextInputLayout_hintEnabled:I = 0x30
+.field public static import_custom_actions_and_preferences_title:I = 0x7f130343
 
-.field public static TextInputLayout_hintMaxLines:I = 0x31
+.field public static import_file:I = 0x7f130344
 
-.field public static TextInputLayout_hintTextAppearance:I = 0x32
+.field public static import_menu:I = 0x7f130345
 
-.field public static TextInputLayout_hintTextColor:I = 0x33
+.field public static import_preferences_please_wait:I = 0x7f130346
 
-.field public static TextInputLayout_passwordToggleContentDescription:I = 0x34
+.field public static import_preferences_summary:I = 0x7f130347
 
-.field public static TextInputLayout_passwordToggleDrawable:I = 0x35
+.field public static import_preferences_title:I = 0x7f130348
 
-.field public static TextInputLayout_passwordToggleEnabled:I = 0x36
+.field public static important_information:I = 0x7f130349
 
-.field public static TextInputLayout_passwordToggleTint:I = 0x37
+.field public static impossible_to_perform_the_action_please_check_that_service_is_activated:I = 0x7f13034a
 
-.field public static TextInputLayout_passwordToggleTintMode:I = 0x38
+.field public static impossible_to_perform_the_action_please_check_that_service_is_activated_please_click_here:I = 0x7f13034b
 
-.field public static TextInputLayout_placeholderText:I = 0x39
+.field public static impossible_to_perform_the_action_please_search_stats_permission_in_your_phone_settings:I = 0x7f13034c
 
-.field public static TextInputLayout_placeholderTextAppearance:I = 0x3a
+.field public static in_order_for_the_changes_to_take_effect_please_restart_the_app:I = 0x7f13034d
 
-.field public static TextInputLayout_placeholderTextColor:I = 0x3b
+.field public static in_progress:I = 0x7f13034e
 
-.field public static TextInputLayout_prefixText:I = 0x3c
+.field public static indeterminate:I = 0x7f13034f
 
-.field public static TextInputLayout_prefixTextAppearance:I = 0x3d
+.field public static info:I = 0x7f130350
 
-.field public static TextInputLayout_prefixTextColor:I = 0x3e
+.field public static info_long:I = 0x7f130351
 
-.field public static TextInputLayout_shapeAppearance:I = 0x3f
+.field public static info_short:I = 0x7f130352
 
-.field public static TextInputLayout_shapeAppearanceOverlay:I = 0x40
+.field public static install_adb_on_my_computer:I = 0x7f130353
 
-.field public static TextInputLayout_startIconCheckable:I = 0x41
+.field public static interaction_type:I = 0x7f130354
 
-.field public static TextInputLayout_startIconContentDescription:I = 0x42
+.field public static interval:I = 0x7f130355
 
-.field public static TextInputLayout_startIconDrawable:I = 0x43
+.field public static invalid_number:I = 0x7f130356
 
-.field public static TextInputLayout_startIconMinSize:I = 0x44
+.field public static italian:I = 0x7f130357
 
-.field public static TextInputLayout_startIconScaleType:I = 0x45
+.field public static item_view_role_description:I = 0x7f130358
 
-.field public static TextInputLayout_startIconTint:I = 0x46
+.field public static japanese:I = 0x7f130359
 
-.field public static TextInputLayout_startIconTintMode:I = 0x47
+.field public static json_files_swipe_hint:I = 0x7f13035a
 
-.field public static TextInputLayout_suffixText:I = 0x48
+.field public static keep_accessibility_running_summary:I = 0x7f13035b
 
-.field public static TextInputLayout_suffixTextAppearance:I = 0x49
+.field public static keep_accessibility_running_summary_full:I = 0x7f13035c
 
-.field public static TextInputLayout_suffixTextColor:I = 0x4a
+.field public static keep_accessibility_running_title:I = 0x7f13035d
 
-.field public static ThemeEnforcement:[I = null
+.field public static keyboard_options:I = 0x7f13035e
 
-.field public static ThemeEnforcement_android_textAppearance:I = 0x0
+.field public static kill:I = 0x7f13035f
 
-.field public static ThemeEnforcement_enforceMaterialTheme:I = 0x1
+.field public static kill_and_restart:I = 0x7f130360
 
-.field public static ThemeEnforcement_enforceTextAppearance:I = 0x2
+.field public static kill_current_app_root:I = 0x7f130361
 
-.field public static Tooltip:[I = null
+.field public static kill_current_app_shizuku:I = 0x7f130362
 
-.field public static Tooltip_android_layout_margin:I = 0x3
+.field public static label_accessibility_disabled:I = 0x7f130363
 
-.field public static Tooltip_android_minHeight:I = 0x5
+.field public static label_accessibility_lag:I = 0x7f130364
 
-.field public static Tooltip_android_minWidth:I = 0x4
+.field public static label_accessibility_url:I = 0x7f130365
 
-.field public static Tooltip_android_padding:I = 0x2
+.field public static label_background_color_and_transparency_summary:I = 0x7f130366
 
-.field public static Tooltip_android_text:I = 0x6
+.field public static label_background_color_and_transparency_title:I = 0x7f130367
 
-.field public static Tooltip_android_textAppearance:I = 0x0
+.field public static label_color_and_transparency_summary:I = 0x7f130368
 
-.field public static Tooltip_android_textColor:I = 0x1
+.field public static label_color_and_transparency_title:I = 0x7f130369
 
-.field public static Tooltip_backgroundTint:I = 0x7
+.field public static label_constant_notification:I = 0x7f13036a
 
-.field public static Tooltip_showMarker:I = 0x8
+.field public static label_faq_url:I = 0x7f13036b
 
+.field public static left:I = 0x7f13036c
 
-# direct methods
-.method public static constructor <clinit>()V
-    .locals 13
+.field public static left_menu_0_title:I = 0x7f13036d
 
-    .line 1
-    const/16 v0, 0x9
+.field public static left_menu_1_title:I = 0x7f13036e
 
-    .line 2
-    .line 3
-    new-array v1, v0, [I
+.field public static left_menu_2_title:I = 0x7f13036f
 
-    .line 4
-    .line 5
-    fill-array-data v1, :array_0
+.field public static left_menu_3_title:I = 0x7f130370
 
-    .line 6
-    .line 7
-    .line 8
-    sput-object v1, Lqc2;->AppBarLayout:[I
+.field public static left_side:I = 0x7f130371
 
-    .line 9
-    .line 10
-    const v1, 0x7f0405aa
+.field public static left_side_subtitle:I = 0x7f130372
 
-    .line 11
-    .line 12
-    .line 13
-    const v2, 0x7f0405ab
+.field public static left_sub_menu_0_title:I = 0x7f130373
 
-    .line 14
-    .line 15
-    .line 16
-    const v3, 0x7f0405a5
+.field public static left_sub_menu_1_title:I = 0x7f130374
 
-    .line 17
-    .line 18
-    .line 19
-    const v4, 0x7f0405a6
+.field public static left_sub_menu_2_title:I = 0x7f130375
 
-    .line 20
-    .line 21
-    .line 22
-    filled-new-array {v3, v4, v1, v2}, [I
+.field public static left_sub_menu_3_title:I = 0x7f130376
 
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v1
+.field public static less_or_equal:I = 0x7f130377
 
-    .line 26
-    sput-object v1, Lqc2;->AppBarLayoutStates:[I
+.field public static library_android_material_author:I = 0x7f130378
 
-    .line 27
-    .line 28
-    const v1, 0x7f0403b3
+.field public static library_android_material_authorWebsite:I = 0x7f130379
 
-    .line 29
-    .line 30
-    .line 31
-    const v2, 0x7f0403b4
+.field public static library_android_material_libraryDescription:I = 0x7f13037a
 
-    .line 32
-    .line 33
-    .line 34
-    const v3, 0x7f0403b2
+.field public static library_android_material_libraryName:I = 0x7f13037b
 
-    .line 35
-    .line 36
-    .line 37
-    filled-new-array {v3, v1, v2}, [I
+.field public static library_android_material_libraryWebsite:I = 0x7f13037c
 
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v1
+.field public static library_android_material_licenseId:I = 0x7f13037d
 
-    .line 41
-    sput-object v1, Lqc2;->AppBarLayout_Layout:[I
+.field public static library_androidx_annotation_author:I = 0x7f13037e
 
-    .line 42
-    .line 43
-    const/16 v1, 0x1c
+.field public static library_androidx_annotation_authorWebsite:I = 0x7f13037f
 
-    .line 44
-    .line 45
-    new-array v1, v1, [I
+.field public static library_androidx_annotation_libraryDescription:I = 0x7f130380
 
-    .line 46
-    .line 47
-    fill-array-data v1, :array_1
+.field public static library_androidx_annotation_libraryName:I = 0x7f130381
 
-    .line 48
-    .line 49
-    .line 50
-    sput-object v1, Lqc2;->Badge:[I
+.field public static library_androidx_annotation_libraryWebsite:I = 0x7f130382
 
-    .line 51
-    .line 52
-    const/16 v1, 0x12
+.field public static library_androidx_annotation_licenseId:I = 0x7f130383
 
-    .line 53
-    .line 54
-    new-array v1, v1, [I
+.field public static library_androidx_appcompat_author:I = 0x7f130384
 
-    .line 55
-    .line 56
-    fill-array-data v1, :array_2
+.field public static library_androidx_appcompat_authorWebsite:I = 0x7f130385
 
-    .line 57
-    .line 58
-    .line 59
-    sput-object v1, Lqc2;->BaseProgressIndicator:[I
+.field public static library_androidx_appcompat_libraryDescription:I = 0x7f130386
 
-    .line 60
-    .line 61
-    const/16 v1, 0x11
+.field public static library_androidx_appcompat_libraryName:I = 0x7f130387
 
-    .line 62
-    .line 63
-    new-array v1, v1, [I
+.field public static library_androidx_appcompat_libraryWebsite:I = 0x7f130388
 
-    .line 64
-    .line 65
-    fill-array-data v1, :array_3
+.field public static library_androidx_appcompat_licenseId:I = 0x7f130389
 
-    .line 66
-    .line 67
-    .line 68
-    sput-object v1, Lqc2;->BottomAppBar:[I
+.field public static library_androidx_cardview_author:I = 0x7f13038a
 
-    .line 69
-    .line 70
-    const v1, 0x1010140
+.field public static library_androidx_cardview_authorWebsite:I = 0x7f13038b
 
-    .line 71
-    .line 72
-    .line 73
-    const v2, 0x7f040151
+.field public static library_androidx_cardview_libraryDescription:I = 0x7f13038c
 
-    .line 74
-    .line 75
-    .line 76
-    const v3, 0x7f040331
+.field public static library_androidx_cardview_libraryName:I = 0x7f13038d
 
-    .line 77
-    .line 78
-    .line 79
-    const v4, 0x7f04054a
+.field public static library_androidx_cardview_libraryWebsite:I = 0x7f13038e
 
-    .line 80
-    .line 81
-    .line 82
-    const v5, 0x7f040555
+.field public static library_androidx_cardview_licenseId:I = 0x7f13038f
 
-    .line 83
-    .line 84
-    .line 85
-    filled-new-array {v1, v2, v3, v4, v5}, [I
+.field public static library_androidx_constraint_layout_author:I = 0x7f130390
 
-    .line 86
-    .line 87
-    .line 88
-    move-result-object v1
+.field public static library_androidx_constraint_layout_authorWebsite:I = 0x7f130391
 
-    .line 89
-    sput-object v1, Lqc2;->BottomNavigationView:[I
+.field public static library_androidx_constraint_layout_libraryDescription:I = 0x7f130392
 
-    .line 90
-    .line 91
-    const/16 v1, 0x1b
+.field public static library_androidx_constraint_layout_libraryName:I = 0x7f130393
 
-    .line 92
-    .line 93
-    new-array v1, v1, [I
+.field public static library_androidx_constraint_layout_libraryWebsite:I = 0x7f130394
 
-    .line 94
-    .line 95
-    fill-array-data v1, :array_4
+.field public static library_androidx_constraint_layout_licenseId:I = 0x7f130395
 
-    .line 96
-    .line 97
-    .line 98
-    sput-object v1, Lqc2;->BottomSheetBehavior_Layout:[I
+.field public static library_androidx_core_author:I = 0x7f130396
 
-    .line 99
-    .line 100
-    const/16 v1, 0xb
+.field public static library_androidx_core_authorWebsite:I = 0x7f130397
 
-    .line 101
-    .line 102
-    new-array v1, v1, [I
+.field public static library_androidx_core_libraryDescription:I = 0x7f130398
 
-    .line 103
-    .line 104
-    fill-array-data v1, :array_5
+.field public static library_androidx_core_libraryName:I = 0x7f130399
 
-    .line 105
-    .line 106
-    .line 107
-    sput-object v1, Lqc2;->Carousel:[I
+.field public static library_androidx_core_libraryWebsite:I = 0x7f13039a
 
-    .line 108
-    .line 109
-    const/16 v1, 0x2c
+.field public static library_androidx_core_licenseId:I = 0x7f13039b
 
-    .line 110
-    .line 111
-    new-array v1, v1, [I
+.field public static library_androidx_core_splashscreen_author:I = 0x7f13039c
 
-    .line 112
-    .line 113
-    fill-array-data v1, :array_6
+.field public static library_androidx_core_splashscreen_authorWebsite:I = 0x7f13039d
 
-    .line 114
-    .line 115
-    .line 116
-    sput-object v1, Lqc2;->Chip:[I
+.field public static library_androidx_core_splashscreen_libraryDescription:I = 0x7f13039e
 
-    .line 117
-    .line 118
-    const/4 v1, 0x7
+.field public static library_androidx_core_splashscreen_libraryName:I = 0x7f13039f
 
-    .line 119
-    new-array v2, v1, [I
+.field public static library_androidx_core_splashscreen_libraryWebsite:I = 0x7f1303a0
 
-    .line 120
-    .line 121
-    fill-array-data v2, :array_7
+.field public static library_androidx_core_splashscreen_licenseId:I = 0x7f1303a1
 
-    .line 122
-    .line 123
-    .line 124
-    sput-object v2, Lqc2;->ChipGroup:[I
+.field public static library_androidx_gridlayout_author:I = 0x7f1303a2
 
-    .line 125
-    .line 126
-    const v2, 0x7f0402f7
+.field public static library_androidx_gridlayout_authorWebsite:I = 0x7f1303a3
 
-    .line 127
-    .line 128
-    .line 129
-    const v3, 0x7f0402f8
+.field public static library_androidx_gridlayout_libraryDescription:I = 0x7f1303a4
 
-    .line 130
-    .line 131
-    .line 132
-    const v6, 0x7f0402f0
+.field public static library_androidx_gridlayout_libraryName:I = 0x7f1303a5
 
-    .line 133
-    .line 134
-    .line 135
-    const v7, 0x7f0402f3
+.field public static library_androidx_gridlayout_libraryWebsite:I = 0x7f1303a6
 
-    .line 136
-    .line 137
-    .line 138
-    const v8, 0x7f0402f5
+.field public static library_androidx_gridlayout_licenseId:I = 0x7f1303a7
 
-    .line 139
-    .line 140
-    .line 141
-    filled-new-array {v6, v7, v8, v2, v3}, [I
+.field public static library_androidx_preference_author:I = 0x7f1303a8
 
-    .line 142
-    .line 143
-    .line 144
-    move-result-object v2
+.field public static library_androidx_preference_authorWebsite:I = 0x7f1303a9
 
-    .line 145
-    sput-object v2, Lqc2;->CircularProgressIndicator:[I
+.field public static library_androidx_preference_libraryDescription:I = 0x7f1303aa
 
-    .line 146
-    .line 147
-    const v2, 0x7f0400f1
+.field public static library_androidx_preference_libraryName:I = 0x7f1303ab
 
-    .line 148
-    .line 149
-    .line 150
-    const v3, 0x7f0400f4
+.field public static library_androidx_preference_libraryWebsite:I = 0x7f1303ac
 
-    .line 151
-    .line 152
-    .line 153
-    filled-new-array {v2, v3}, [I
+.field public static library_androidx_preference_licenseId:I = 0x7f1303ad
 
-    .line 154
-    .line 155
-    .line 156
-    move-result-object v2
+.field public static library_appintro_author:I = 0x7f1303ae
 
-    .line 157
-    sput-object v2, Lqc2;->ClockFaceView:[I
+.field public static library_appintro_authorWebsite:I = 0x7f1303af
 
-    .line 158
-    .line 159
-    const v2, 0x7f040548
+.field public static library_appintro_libraryDescription:I = 0x7f1303b0
 
-    .line 160
-    .line 161
-    .line 162
-    const v3, 0x7f0400f2
+.field public static library_appintro_libraryName:I = 0x7f1303b1
 
-    .line 163
-    .line 164
-    .line 165
-    const v6, 0x7f04040b
+.field public static library_appintro_libraryWebsite:I = 0x7f1303b2
 
-    .line 166
-    .line 167
-    .line 168
-    filled-new-array {v3, v6, v2}, [I
+.field public static library_appintro_licenseId:I = 0x7f1303b3
 
-    .line 169
-    .line 170
-    .line 171
-    move-result-object v2
+.field public static library_boxed_vertical_seekbar_author:I = 0x7f1303b4
 
-    .line 172
-    sput-object v2, Lqc2;->ClockHandView:[I
+.field public static library_boxed_vertical_seekbar_authorWebsite:I = 0x7f1303b5
 
-    .line 173
-    .line 174
-    const/16 v2, 0x21
+.field public static library_boxed_vertical_seekbar_libraryDescription:I = 0x7f1303b6
 
-    .line 175
-    .line 176
-    new-array v2, v2, [I
+.field public static library_boxed_vertical_seekbar_libraryName:I = 0x7f1303b7
 
-    .line 177
-    .line 178
-    fill-array-data v2, :array_8
+.field public static library_boxed_vertical_seekbar_libraryWebsite:I = 0x7f1303b8
 
-    .line 179
-    .line 180
-    .line 181
-    sput-object v2, Lqc2;->CollapsingToolbarLayout:[I
+.field public static library_boxed_vertical_seekbar_licenseId:I = 0x7f1303b9
 
-    .line 182
-    .line 183
-    const v2, 0x7f040363
+.field public static library_collapsingtoolbarlayout_subtitle_author:I = 0x7f1303ba
 
-    .line 184
-    .line 185
-    .line 186
-    const v3, 0x7f040364
+.field public static library_collapsingtoolbarlayout_subtitle_authorWebsite:I = 0x7f1303bb
 
-    .line 187
-    .line 188
-    .line 189
-    filled-new-array {v2, v3}, [I
+.field public static library_collapsingtoolbarlayout_subtitle_libraryDescription:I = 0x7f1303bc
 
-    .line 190
-    .line 191
-    .line 192
-    move-result-object v2
+.field public static library_collapsingtoolbarlayout_subtitle_libraryName:I = 0x7f1303bd
 
-    .line 193
-    sput-object v2, Lqc2;->CollapsingToolbarLayout_Layout:[I
+.field public static library_collapsingtoolbarlayout_subtitle_libraryWebsite:I = 0x7f1303be
 
-    .line 194
-    .line 195
-    const v2, 0x7f04005c
+.field public static library_collapsingtoolbarlayout_subtitle_licenseId:I = 0x7f1303bf
 
-    .line 196
-    .line 197
-    .line 198
-    const v3, 0x7f0404c3
+.field public static library_colorpicker_author:I = 0x7f1303c0
 
-    .line 199
-    .line 200
-    .line 201
-    const v7, 0x7f0404ca
+.field public static library_colorpicker_authorWebsite:I = 0x7f1303c1
 
-    .line 202
-    .line 203
-    .line 204
-    filled-new-array {v2, v3, v7}, [I
+.field public static library_colorpicker_libraryDescription:I = 0x7f1303c2
 
-    .line 205
-    .line 206
-    .line 207
-    move-result-object v3
+.field public static library_colorpicker_libraryName:I = 0x7f1303c3
 
-    .line 208
-    sput-object v3, Lqc2;->DockedToolbar:[I
+.field public static library_colorpicker_libraryWebsite:I = 0x7f1303c4
 
-    .line 209
-    .line 210
-    new-array v3, v1, [I
+.field public static library_colorpicker_licenseId:I = 0x7f1303c5
 
-    .line 211
-    .line 212
-    fill-array-data v3, :array_9
+.field public static library_commons_collections_author:I = 0x7f1303c6
 
-    .line 213
-    .line 214
-    .line 215
-    sput-object v3, Lqc2;->ExtendedFloatingActionButton:[I
+.field public static library_commons_collections_authorWebsite:I = 0x7f1303c7
 
-    .line 216
-    .line 217
-    const v3, 0x7f040076
+.field public static library_commons_collections_libraryDescription:I = 0x7f1303c8
 
-    .line 218
-    .line 219
-    .line 220
-    const v7, 0x7f040075
+.field public static library_commons_collections_libraryName:I = 0x7f1303c9
 
-    .line 221
-    .line 222
-    .line 223
-    filled-new-array {v7, v3}, [I
+.field public static library_commons_collections_libraryWebsite:I = 0x7f1303ca
 
-    .line 224
-    .line 225
-    .line 226
-    move-result-object v3
+.field public static library_commons_collections_licenseId:I = 0x7f1303cb
 
-    .line 227
-    sput-object v3, Lqc2;->ExtendedFloatingActionButton_Behavior_Layout:[I
+.field public static library_compose_multiplatform_author:I = 0x7f1303cc
 
-    .line 228
-    .line 229
-    const/16 v3, 0x11
+.field public static library_compose_multiplatform_authorWebsite:I = 0x7f1303cd
 
-    .line 230
-    .line 231
-    new-array v3, v3, [I
+.field public static library_compose_multiplatform_libraryDescription:I = 0x7f1303ce
 
-    .line 232
-    .line 233
-    fill-array-data v3, :array_a
+.field public static library_compose_multiplatform_libraryName:I = 0x7f1303cf
 
-    .line 234
-    .line 235
-    .line 236
-    sput-object v3, Lqc2;->FloatingActionButton:[I
+.field public static library_compose_multiplatform_libraryWebsite:I = 0x7f1303d0
 
-    .line 237
-    .line 238
-    filled-new-array {v7}, [I
+.field public static library_compose_multiplatform_licenseId:I = 0x7f1303d1
 
-    .line 239
-    .line 240
-    .line 241
-    move-result-object v3
+.field public static library_filtermenu_author:I = 0x7f1303d2
 
-    .line 242
-    sput-object v3, Lqc2;->FloatingActionButton_Behavior_Layout:[I
+.field public static library_filtermenu_authorWebsite:I = 0x7f1303d3
 
-    .line 243
-    .line 244
-    const v3, 0x7f0403e5
+.field public static library_filtermenu_libraryDescription:I = 0x7f1303d4
 
-    .line 245
-    .line 246
-    .line 247
-    const v7, 0x7f0403e7
+.field public static library_filtermenu_libraryName:I = 0x7f1303d5
 
-    .line 248
-    .line 249
-    .line 250
-    const v8, 0x7f0403e8
+.field public static library_filtermenu_libraryWebsite:I = 0x7f1303d6
 
-    .line 251
-    .line 252
-    .line 253
-    const v9, 0x7f0403e9
+.field public static library_filtermenu_licenseId:I = 0x7f1303d7
 
-    .line 254
-    .line 255
-    .line 256
-    filled-new-array {v2, v3, v7, v8, v9}, [I
+.field public static library_flexbox_author:I = 0x7f1303d8
 
-    .line 257
-    .line 258
-    .line 259
-    move-result-object v3
+.field public static library_flexbox_authorWebsite:I = 0x7f1303d9
 
-    .line 260
-    sput-object v3, Lqc2;->FloatingToolbar:[I
+.field public static library_flexbox_libraryDescription:I = 0x7f1303da
 
-    .line 261
-    .line 262
-    const v3, 0x7f0402c2
+.field public static library_flexbox_libraryName:I = 0x7f1303db
 
-    .line 263
-    .line 264
-    .line 265
-    const v7, 0x7f0403bd
+.field public static library_flexbox_libraryWebsite:I = 0x7f1303dc
 
-    .line 266
-    .line 267
-    .line 268
-    filled-new-array {v3, v7}, [I
+.field public static library_flexbox_licenseId:I = 0x7f1303dd
 
-    .line 269
-    .line 270
-    .line 271
-    move-result-object v3
+.field public static library_gson_author:I = 0x7f1303de
 
-    .line 272
-    sput-object v3, Lqc2;->FlowLayout:[I
+.field public static library_gson_libraryDescription:I = 0x7f1303df
 
-    .line 273
-    .line 274
-    new-array v3, v0, [I
+.field public static library_gson_libraryName:I = 0x7f1303e0
 
-    .line 275
-    .line 276
-    fill-array-data v3, :array_b
+.field public static library_gson_libraryWebsite:I = 0x7f1303e1
 
-    .line 277
-    .line 278
-    .line 279
-    sput-object v3, Lqc2;->FocusRingDrawable:[I
+.field public static library_gson_licenseId:I = 0x7f1303e2
 
-    .line 280
-    .line 281
-    const v3, 0x1010200
+.field public static library_gson_repositoryLink:I = 0x7f1303e3
 
-    .line 282
-    .line 283
-    .line 284
-    const v7, 0x7f04029a
+.field public static library_hiddenapibypass_author:I = 0x7f1303e4
 
-    .line 285
-    .line 286
-    .line 287
-    const v8, 0x1010109
+.field public static library_hiddenapibypass_authorWebsite:I = 0x7f1303e5
 
-    .line 288
-    .line 289
-    .line 290
-    filled-new-array {v8, v3, v7}, [I
+.field public static library_hiddenapibypass_libraryDescription:I = 0x7f1303e6
 
-    .line 291
-    .line 292
-    .line 293
-    move-result-object v3
+.field public static library_hiddenapibypass_libraryName:I = 0x7f1303e7
 
-    .line 294
-    sput-object v3, Lqc2;->ForegroundLinearLayout:[I
+.field public static library_hiddenapibypass_libraryWebsite:I = 0x7f1303e8
 
-    .line 295
-    .line 296
-    new-array v3, v0, [I
+.field public static library_hiddenapibypass_licenseId:I = 0x7f1303e9
 
-    .line 297
-    .line 298
-    fill-array-data v3, :array_c
+.field public static library_icondialog_author:I = 0x7f1303ea
 
-    .line 299
-    .line 300
-    .line 301
-    sput-object v3, Lqc2;->Insets:[I
+.field public static library_icondialog_authorWebsite:I = 0x7f1303eb
 
-    .line 302
-    .line 303
-    const v3, 0x7f0406ad
+.field public static library_icondialog_libraryDescription:I = 0x7f1303ec
 
-    .line 304
-    .line 305
-    .line 306
-    const v7, 0x7f0406ae
+.field public static library_icondialog_libraryName:I = 0x7f1303ed
 
-    .line 307
-    .line 308
-    .line 309
-    const v8, 0x7f0402ef
+.field public static library_icondialog_libraryWebsite:I = 0x7f1303ee
 
-    .line 310
-    .line 311
-    .line 312
-    const v9, 0x7f0402f6
+.field public static library_icondialog_licenseId:I = 0x7f1303ef
 
-    .line 313
-    .line 314
-    .line 315
-    const v10, 0x7f0406ab
+.field public static library_iconpack_default_author:I = 0x7f1303f0
 
-    .line 316
-    .line 317
-    .line 318
-    filled-new-array {v8, v9, v10, v3, v7}, [I
+.field public static library_iconpack_default_authorWebsite:I = 0x7f1303f1
 
-    .line 319
-    .line 320
-    .line 321
-    move-result-object v3
+.field public static library_iconpack_default_libraryDescription:I = 0x7f1303f2
 
-    .line 322
-    sput-object v3, Lqc2;->LinearProgressIndicator:[I
+.field public static library_iconpack_default_libraryName:I = 0x7f1303f3
 
-    .line 323
-    .line 324
-    const v3, 0x7f0405d1
+.field public static library_iconpack_default_libraryWebsite:I = 0x7f1303f4
 
-    .line 325
-    .line 326
-    .line 327
-    filled-new-array {v3}, [I
+.field public static library_iconpack_default_licenseId:I = 0x7f1303f5
 
-    .line 328
-    .line 329
-    .line 330
-    move-result-object v3
+.field public static library_indicator_seekbar_author:I = 0x7f1303f6
 
-    .line 331
-    sput-object v3, Lqc2;->ListItemCardView:[I
+.field public static library_indicator_seekbar_libraryDescription:I = 0x7f1303f7
 
-    .line 332
-    .line 333
-    const v3, 0x7f0405ac
+.field public static library_indicator_seekbar_libraryName:I = 0x7f1303f8
 
-    .line 334
-    .line 335
-    .line 336
-    filled-new-array {v3}, [I
+.field public static library_indicator_seekbar_libraryWebsite:I = 0x7f1303f9
 
-    .line 337
-    .line 338
-    .line 339
-    move-result-object v3
+.field public static library_indicator_seekbar_licenseId:I = 0x7f1303fa
 
-    .line 340
-    sput-object v3, Lqc2;->ListItemCardViewStates:[I
+.field public static library_indicator_seekbar_repositoryLink:I = 0x7f1303fb
 
-    .line 341
-    .line 342
-    const v3, 0x7f04043b
+.field public static library_lawnicons_libraryDescription:I = 0x7f1303fc
 
-    .line 343
-    .line 344
-    .line 345
-    const v7, 0x7f0404f8
+.field public static library_lawnicons_libraryName:I = 0x7f1303fd
 
-    .line 346
-    .line 347
-    .line 348
-    filled-new-array {v3, v7}, [I
+.field public static library_lawnicons_libraryWebsite:I = 0x7f1303fe
 
-    .line 349
-    .line 350
-    .line 351
-    move-result-object v3
+.field public static library_lawnicons_licenseId:I = 0x7f1303ff
 
-    .line 352
-    sput-object v3, Lqc2;->ListItemRevealLayout:[I
+.field public static library_libsu_author:I = 0x7f130400
 
-    .line 353
-    .line 354
-    new-array v3, v1, [I
+.field public static library_libsu_authorWebsite:I = 0x7f130401
 
-    .line 355
-    .line 356
-    fill-array-data v3, :array_d
+.field public static library_libsu_libraryDescription:I = 0x7f130402
 
-    .line 357
-    .line 358
-    .line 359
-    sput-object v3, Lqc2;->LoadingIndicator:[I
+.field public static library_libsu_libraryName:I = 0x7f130403
 
-    .line 360
-    .line 361
-    const v3, 0x7f040057
+.field public static library_libsu_libraryWebsite:I = 0x7f130404
 
-    .line 362
-    .line 363
-    .line 364
-    const v7, 0x7f040058
+.field public static library_libsu_licenseId:I = 0x7f130405
 
-    .line 365
-    .line 366
-    .line 367
-    const v8, 0x7f040055
+.field public static library_mmkv_author:I = 0x7f130406
 
-    .line 368
-    .line 369
-    .line 370
-    const v9, 0x7f040056
+.field public static library_mmkv_authorWebsite:I = 0x7f130407
 
-    .line 371
-    .line 372
-    .line 373
-    filled-new-array {v8, v9, v3, v7, v2}, [I
+.field public static library_mmkv_libraryDescription:I = 0x7f130408
 
-    .line 374
-    .line 375
-    .line 376
-    move-result-object v3
+.field public static library_mmkv_libraryName:I = 0x7f130409
 
-    .line 377
-    sput-object v3, Lqc2;->MaterialAlertDialog:[I
+.field public static library_mmkv_libraryWebsite:I = 0x7f13040a
 
-    .line 378
-    .line 379
-    const/4 v3, 0x6
+.field public static library_mmkv_licenseId:I = 0x7f13040b
 
-    .line 380
-    new-array v3, v3, [I
+.field public static library_mmkv_repositoryLink:I = 0x7f13040c
 
-    .line 381
-    .line 382
-    fill-array-data v3, :array_e
+.field public static library_mpandroidchart_author:I = 0x7f13040d
 
-    .line 383
-    .line 384
-    .line 385
-    sput-object v3, Lqc2;->MaterialAlertDialogTheme:[I
+.field public static library_mpandroidchart_authorWebsite:I = 0x7f13040e
 
-    .line 386
-    .line 387
-    new-array v3, v1, [I
+.field public static library_mpandroidchart_libraryDescription:I = 0x7f13040f
 
-    .line 388
-    .line 389
-    fill-array-data v3, :array_f
+.field public static library_mpandroidchart_libraryName:I = 0x7f130410
 
-    .line 390
-    .line 391
-    .line 392
-    sput-object v3, Lqc2;->MaterialAutoCompleteTextView:[I
+.field public static library_mpandroidchart_libraryWebsite:I = 0x7f130411
 
-    .line 393
-    .line 394
-    const/16 v3, 0x1c
+.field public static library_mpandroidchart_licenseId:I = 0x7f130412
 
-    .line 395
-    .line 396
-    new-array v3, v3, [I
+.field public static library_multislider_author:I = 0x7f130413
 
-    .line 397
-    .line 398
-    fill-array-data v3, :array_10
+.field public static library_multislider_authorWebsite:I = 0x7f130414
 
-    .line 399
-    .line 400
-    .line 401
-    sput-object v3, Lqc2;->MaterialButton:[I
+.field public static library_multislider_libraryDescription:I = 0x7f130415
 
-    .line 402
-    .line 403
-    const/16 v3, 0x8
+.field public static library_multislider_libraryName:I = 0x7f130416
 
-    .line 404
-    .line 405
-    new-array v3, v3, [I
+.field public static library_multislider_libraryWebsite:I = 0x7f130417
 
-    .line 406
-    .line 407
-    fill-array-data v3, :array_11
+.field public static library_multislider_licenseId:I = 0x7f130418
 
-    .line 408
-    .line 409
-    .line 410
-    sput-object v3, Lqc2;->MaterialButtonGroup:[I
+.field public static library_noun_project_libraryDescription:I = 0x7f130419
 
-    .line 411
-    .line 412
-    const v3, 0x7f0403ad
+.field public static library_noun_project_libraryName:I = 0x7f13041a
 
-    .line 413
-    .line 414
-    .line 415
-    const v7, 0x7f0403ae
+.field public static library_noun_project_libraryWebsite:I = 0x7f13041b
 
-    .line 416
-    .line 417
-    .line 418
-    filled-new-array {v3, v7}, [I
+.field public static library_noun_project_licenseId:I = 0x7f13041c
 
-    .line 419
-    .line 420
-    .line 421
-    move-result-object v8
+.field public static library_paperdb_author:I = 0x7f13041d
 
-    .line 422
-    sput-object v8, Lqc2;->MaterialButtonGroup_Layout:[I
+.field public static library_paperdb_authorWebsite:I = 0x7f13041e
 
-    .line 423
-    .line 424
-    const/16 v8, 0x8
+.field public static library_paperdb_libraryDescription:I = 0x7f13041f
 
-    .line 425
-    .line 426
-    new-array v8, v8, [I
+.field public static library_paperdb_libraryName:I = 0x7f130420
 
-    .line 427
-    .line 428
-    fill-array-data v8, :array_12
+.field public static library_paperdb_libraryWebsite:I = 0x7f130421
 
-    .line 429
-    .line 430
-    .line 431
-    sput-object v8, Lqc2;->MaterialButtonToggleGroup:[I
+.field public static library_paperdb_licenseId:I = 0x7f130422
 
-    .line 432
-    .line 433
-    const/16 v8, 0xb
+.field public static library_searchpreference_author:I = 0x7f130423
 
-    .line 434
-    .line 435
-    new-array v8, v8, [I
+.field public static library_searchpreference_authorWebsite:I = 0x7f130424
 
-    .line 436
-    .line 437
-    fill-array-data v8, :array_13
+.field public static library_searchpreference_libraryDescription:I = 0x7f130425
 
-    .line 438
-    .line 439
-    .line 440
-    sput-object v8, Lqc2;->MaterialCalendar:[I
+.field public static library_searchpreference_libraryName:I = 0x7f130426
 
-    .line 441
-    .line 442
-    const/16 v8, 0xa
+.field public static library_searchpreference_libraryWebsite:I = 0x7f130427
 
-    .line 443
-    .line 444
-    new-array v8, v8, [I
+.field public static library_searchpreference_licenseId:I = 0x7f130428
 
-    .line 445
-    .line 446
-    fill-array-data v8, :array_14
+.field public static library_searchpreference_repositoryLink:I = 0x7f130429
 
-    .line 447
-    .line 448
-    .line 449
-    sput-object v8, Lqc2;->MaterialCalendarItem:[I
+.field public static library_shizuku_author:I = 0x7f13042a
 
-    .line 450
-    .line 451
-    const/16 v8, 0xd
+.field public static library_shizuku_authorWebsite:I = 0x7f13042b
 
-    .line 452
-    .line 453
-    new-array v8, v8, [I
+.field public static library_shizuku_libraryDescription:I = 0x7f13042c
 
-    .line 454
-    .line 455
-    fill-array-data v8, :array_15
+.field public static library_shizuku_libraryName:I = 0x7f13042d
 
-    .line 456
-    .line 457
-    .line 458
-    sput-object v8, Lqc2;->MaterialCardView:[I
+.field public static library_shizuku_libraryWebsite:I = 0x7f13042e
 
-    .line 459
-    .line 460
-    const/16 v8, 0xc
+.field public static library_shizuku_licenseId:I = 0x7f13042f
 
-    .line 461
-    .line 462
-    new-array v8, v8, [I
+.field public static library_zapsplat_libraryDescription:I = 0x7f130430
 
-    .line 463
-    .line 464
-    fill-array-data v8, :array_16
+.field public static library_zapsplat_libraryName:I = 0x7f130431
 
-    .line 465
-    .line 466
-    .line 467
-    sput-object v8, Lqc2;->MaterialCheckBox:[I
+.field public static library_zapsplat_libraryWebsite:I = 0x7f130432
 
-    .line 468
-    .line 469
-    const v8, 0x7f0405a8
+.field public static license_Apache_2_0_licenseDescription:I = 0x7f130433
 
-    .line 470
-    .line 471
-    .line 472
-    const v9, 0x7f0405a9
+.field public static license_Apache_2_0_licenseName:I = 0x7f130434
 
-    .line 473
-    .line 474
-    .line 475
-    filled-new-array {v8, v9}, [I
+.field public static license_Apache_2_0_licenseShortDescription:I = 0x7f130435
 
-    .line 476
-    .line 477
-    .line 478
-    move-result-object v8
+.field public static license_Apache_2_0_licenseWebsite:I = 0x7f130436
 
-    .line 479
-    sput-object v8, Lqc2;->MaterialCheckBoxStates:[I
+.field public static license_bsd_2_licenseDescription:I = 0x7f130437
 
-    .line 480
-    .line 481
-    const v8, 0x7f0401d4
+.field public static license_bsd_2_licenseName:I = 0x7f130438
 
-    .line 482
-    .line 483
-    .line 484
-    const v9, 0x7f04035a
+.field public static license_bsd_2_licenseShortDescription:I = 0x7f130439
 
-    .line 485
-    .line 486
-    .line 487
-    const v10, 0x7f0401cc
+.field public static license_bsd_2_licenseWebsite:I = 0x7f13043a
 
-    .line 488
-    .line 489
-    .line 490
-    const v11, 0x7f0401d1
+.field public static license_bsd_3_licenseDescription:I = 0x7f13043b
 
-    .line 491
-    .line 492
-    .line 493
-    const v12, 0x7f0401d2
+.field public static license_bsd_3_licenseName:I = 0x7f13043c
 
-    .line 494
-    .line 495
-    .line 496
-    filled-new-array {v10, v11, v12, v8, v9}, [I
+.field public static license_bsd_3_licenseShortDescription:I = 0x7f13043d
 
-    .line 497
-    .line 498
-    .line 499
-    move-result-object v8
+.field public static license_bsd_3_licenseWebsite:I = 0x7f13043e
 
-    .line 500
-    sput-object v8, Lqc2;->MaterialDivider:[I
+.field public static license_cc0_10_licenseDescription:I = 0x7f13043f
 
-    .line 501
-    .line 502
-    const v8, 0x7f0400aa
+.field public static license_cc0_10_licenseName:I = 0x7f130440
 
-    .line 503
-    .line 504
-    .line 505
-    const v9, 0x7f040519
+.field public static license_cc0_10_licenseShortDescription:I = 0x7f130441
 
-    .line 506
-    .line 507
-    .line 508
-    const v10, 0x7f0406c1
+.field public static license_cc0_10_licenseWebsite:I = 0x7f130442
 
-    .line 509
-    .line 510
-    .line 511
-    filled-new-array {v8, v9, v10}, [I
+.field public static license_cc30_licenseDescription:I = 0x7f130443
 
-    .line 512
-    .line 513
-    .line 514
-    move-result-object v8
+.field public static license_cc30_licenseName:I = 0x7f130444
 
-    .line 515
-    sput-object v8, Lqc2;->MaterialRadioButton:[I
+.field public static license_cc30_licenseShortDescription:I = 0x7f130445
 
-    .line 516
-    .line 517
-    filled-new-array {v4, v5}, [I
+.field public static license_cc30_licenseWebsite:I = 0x7f130446
 
-    .line 518
-    .line 519
-    .line 520
-    move-result-object v4
+.field public static license_lgpl_3_0_licenseDescription:I = 0x7f130447
 
-    .line 521
-    sput-object v4, Lqc2;->MaterialShape:[I
+.field public static license_lgpl_3_0_licenseName:I = 0x7f130448
 
-    .line 522
-    .line 523
-    const v4, 0x7f0401b0
+.field public static license_lgpl_3_0_licenseShortDescription:I = 0x7f130449
 
-    .line 524
-    .line 525
-    .line 526
-    const v5, 0x7f0405b4
+.field public static license_lgpl_3_0_licenseWebsite:I = 0x7f13044a
 
-    .line 527
-    .line 528
-    .line 529
-    filled-new-array {v4, v5}, [I
+.field public static license_mit_licenseDescription:I = 0x7f13044b
 
-    .line 530
-    .line 531
-    .line 532
-    move-result-object v4
+.field public static license_mit_licenseName:I = 0x7f13044c
 
-    .line 533
-    sput-object v4, Lqc2;->MaterialSpring:[I
+.field public static license_mit_licenseShortDescription:I = 0x7f13044d
 
-    .line 534
-    .line 535
-    new-array v4, v1, [I
+.field public static license_mit_licenseWebsite:I = 0x7f13044e
 
-    .line 536
-    .line 537
-    fill-array-data v4, :array_17
+.field public static light_mode:I = 0x7f13044f
 
-    .line 538
-    .line 539
-    .line 540
-    sput-object v4, Lqc2;->MaterialSwitch:[I
+.field public static line:I = 0x7f130450
 
-    .line 541
-    .line 542
-    const v4, 0x10104b6
+.field public static link_adb_xda:I = 0x7f130451
 
-    .line 543
-    .line 544
-    .line 545
-    const v5, 0x1010570
+.field public static link_adb_xda_url:I = 0x7f130452
 
-    .line 546
-    .line 547
-    .line 548
-    const v8, 0x101057f
+.field public static list_favorite_apps_subtitle:I = 0x7f130453
 
-    .line 549
-    .line 550
-    .line 551
-    const v9, 0x7f040296
+.field public static list_favorite_apps_summary:I = 0x7f130454
 
-    .line 552
-    .line 553
-    .line 554
-    const v11, 0x7f0403bc
+.field public static list_favorite_apps_title:I = 0x7f130455
 
-    .line 555
-    .line 556
-    .line 557
-    filled-new-array {v4, v5, v8, v9, v11}, [I
+.field public static loading_icons:I = 0x7f130456
 
-    .line 558
-    .line 559
-    .line 560
-    move-result-object v4
+.field public static lock_screen:I = 0x7f130457
 
-    .line 561
-    sput-object v4, Lqc2;->MaterialTextAppearance:[I
+.field public static log_disable_summary:I = 0x7f130458
 
-    .line 562
-    .line 563
-    const v4, 0x1010034
+.field public static log_disable_title:I = 0x7f130459
 
-    .line 564
-    .line 565
-    .line 566
-    filled-new-array {v4, v8, v11}, [I
+.field public static log_disabled:I = 0x7f13045a
 
-    .line 567
-    .line 568
-    .line 569
-    move-result-object v5
+.field public static log_enabled:I = 0x7f13045b
 
-    .line 570
-    sput-object v5, Lqc2;->MaterialTextView:[I
+.field public static log_file_is_empty:I = 0x7f13045c
 
-    .line 571
-    .line 572
-    const v5, 0x7f0400f3
+.field public static log_reset_summary:I = 0x7f13045d
 
-    .line 573
-    .line 574
-    .line 575
-    const v8, 0x7f04034f
+.field public static log_reset_title:I = 0x7f13045e
 
-    .line 576
-    .line 577
-    .line 578
-    filled-new-array {v2, v5, v8}, [I
+.field public static log_summary:I = 0x7f13045f
 
-    .line 579
-    .line 580
-    .line 581
-    move-result-object v2
+.field public static log_title:I = 0x7f130460
 
-    .line 582
-    sput-object v2, Lqc2;->MaterialTimePicker:[I
+.field public static long_click:I = 0x7f130461
 
-    .line 583
-    .line 584
-    new-array v1, v1, [I
+.field public static long_click_state_color_title:I = 0x7f130462
 
-    .line 585
-    .line 586
-    fill-array-data v1, :array_18
+.field public static long_click_to_modify:I = 0x7f130463
 
-    .line 587
-    .line 588
-    .line 589
-    sput-object v1, Lqc2;->MaterialToolbar:[I
+.field public static long_click_waiting_time_summary:I = 0x7f130464
 
-    .line 590
-    .line 591
-    const/16 v1, 0xc
+.field public static long_click_waiting_time_title:I = 0x7f130465
 
-    .line 592
-    .line 593
-    new-array v1, v1, [I
+.field public static m3_exceed_max_badge_text_suffix:I = 0x7f130466
 
-    .line 594
-    .line 595
-    fill-array-data v1, :array_19
+.field public static m3_loading_indicator_content_description:I = 0x7f130467
 
-    .line 596
-    .line 597
-    .line 598
-    sput-object v1, Lqc2;->NavigationBarActiveIndicator:[I
+.field public static m3_overflow_linear_layout_button_content_description:I = 0x7f130468
 
-    .line 599
-    .line 600
-    const/16 v1, 0x18
+.field public static m3_overflow_linear_layout_button_tooltip_text:I = 0x7f130469
 
-    .line 601
-    .line 602
-    new-array v1, v1, [I
+.field public static m3_ref_typeface_brand_medium:I = 0x7f13046a
 
-    .line 603
-    .line 604
-    fill-array-data v1, :array_1a
+.field public static m3_ref_typeface_brand_regular:I = 0x7f13046b
 
-    .line 605
-    .line 606
-    .line 607
-    sput-object v1, Lqc2;->NavigationBarView:[I
+.field public static m3_ref_typeface_plain_medium:I = 0x7f13046c
 
-    .line 608
-    .line 609
-    const/16 v1, 0x12
+.field public static m3_ref_typeface_plain_regular:I = 0x7f13046d
 
-    .line 610
-    .line 611
-    new-array v1, v1, [I
+.field public static m3_sys_motion_easing_emphasized:I = 0x7f13046e
 
-    .line 612
-    .line 613
-    fill-array-data v1, :array_1b
+.field public static m3_sys_motion_easing_emphasized_accelerate:I = 0x7f13046f
 
-    .line 614
-    .line 615
-    .line 616
-    sput-object v1, Lqc2;->NavigationRailView:[I
+.field public static m3_sys_motion_easing_emphasized_decelerate:I = 0x7f130470
 
-    .line 617
-    .line 618
-    const/16 v1, 0x26
+.field public static m3_sys_motion_easing_emphasized_path_data:I = 0x7f130471
 
-    .line 619
-    .line 620
-    new-array v1, v1, [I
+.field public static m3_sys_motion_easing_legacy:I = 0x7f130472
 
-    .line 621
-    .line 622
-    fill-array-data v1, :array_1c
+.field public static m3_sys_motion_easing_legacy_accelerate:I = 0x7f130473
 
-    .line 623
-    .line 624
-    .line 625
-    sput-object v1, Lqc2;->NavigationView:[I
+.field public static m3_sys_motion_easing_legacy_decelerate:I = 0x7f130474
 
-    .line 626
-    .line 627
-    const v1, 0x7f0404bb
+.field public static m3_sys_motion_easing_linear:I = 0x7f130475
 
-    .line 628
-    .line 629
-    .line 630
-    filled-new-array {v1}, [I
+.field public static m3_sys_motion_easing_standard:I = 0x7f130476
 
-    .line 631
-    .line 632
-    .line 633
-    move-result-object v1
+.field public static m3_sys_motion_easing_standard_accelerate:I = 0x7f130477
 
-    .line 634
-    sput-object v1, Lqc2;->OverflowLinearLayout:[I
+.field public static m3_sys_motion_easing_standard_decelerate:I = 0x7f130478
 
-    .line 635
-    .line 636
-    filled-new-array {v3, v7}, [I
+.field public static main_menu:I = 0x7f130479
 
-    .line 637
-    .line 638
-    .line 639
-    move-result-object v1
+.field public static main_screen:I = 0x7f13047a
 
-    .line 640
-    sput-object v1, Lqc2;->OverflowLinearLayout_Layout:[I
+.field public static manage_actions_summary:I = 0x7f13047b
 
-    .line 641
-    .line 642
-    filled-new-array {v6}, [I
+.field public static manage_actions_title:I = 0x7f13047c
 
-    .line 643
-    .line 644
-    .line 645
-    move-result-object v1
+.field public static manage_custom_action_backup_summary:I = 0x7f13047d
 
-    .line 646
-    sput-object v1, Lqc2;->RadialViewGroup:[I
+.field public static manage_custom_action_backup_title:I = 0x7f13047e
 
-    .line 647
-    .line 648
-    const v1, 0x7f04043f
+.field public static manage_custom_actions:I = 0x7f13047f
 
-    .line 649
-    .line 650
-    .line 651
-    const v2, 0x7f0406c3
+.field public static manage_subscription:I = 0x7f130480
 
-    .line 652
-    .line 653
-    .line 654
-    filled-new-array {v1, v2}, [I
+.field public static manage_subscription_cancelled:I = 0x7f130481
 
-    .line 655
-    .line 656
-    .line 657
-    move-result-object v1
+.field public static material_clock_display_divider:I = 0x7f130482
 
-    .line 658
-    sput-object v1, Lqc2;->RangeSlider:[I
+.field public static material_clock_toggle_content_description:I = 0x7f130483
 
-    .line 659
-    .line 660
-    const v1, 0x7f0402fd
+.field public static material_hour_24h_suffix:I = 0x7f130484
 
-    .line 661
-    .line 662
-    .line 663
-    filled-new-array {v1}, [I
+.field public static material_hour_selection:I = 0x7f130485
 
-    .line 664
-    .line 665
-    .line 666
-    move-result-object v1
+.field public static material_hour_suffix:I = 0x7f130486
 
-    .line 667
-    sput-object v1, Lqc2;->ScrimInsetsFrameLayout:[I
+.field public static material_minute_selection:I = 0x7f130487
 
-    .line 668
-    .line 669
-    const v1, 0x7f04007e
+.field public static material_minute_suffix:I = 0x7f130488
 
-    .line 670
-    .line 671
-    .line 672
-    filled-new-array {v1}, [I
+.field public static material_motion_easing_accelerated:I = 0x7f130489
 
-    .line 673
-    .line 674
-    .line 675
-    move-result-object v1
+.field public static material_motion_easing_decelerated:I = 0x7f13048a
 
-    .line 676
-    sput-object v1, Lqc2;->ScrollingViewBehavior_Layout:[I
+.field public static material_motion_easing_emphasized:I = 0x7f13048b
 
-    .line 677
-    .line 678
-    const/16 v1, 0x14
+.field public static material_motion_easing_linear:I = 0x7f13048c
 
-    .line 679
-    .line 680
-    new-array v1, v1, [I
+.field public static material_motion_easing_standard:I = 0x7f13048d
 
-    .line 681
-    .line 682
-    fill-array-data v1, :array_1d
+.field public static material_slider_range_end:I = 0x7f13048e
 
-    .line 683
-    .line 684
-    .line 685
-    sput-object v1, Lqc2;->SearchBar:[I
+.field public static material_slider_range_start:I = 0x7f13048f
 
-    .line 686
-    .line 687
-    const/16 v1, 0x1f
+.field public static material_slider_value:I = 0x7f130490
 
-    .line 688
-    .line 689
-    new-array v1, v1, [I
+.field public static material_timepicker_am:I = 0x7f130491
 
-    .line 690
-    .line 691
-    fill-array-data v1, :array_1e
+.field public static material_timepicker_clock_mode_description:I = 0x7f130492
 
-    .line 692
-    .line 693
-    .line 694
-    sput-object v1, Lqc2;->SearchView:[I
+.field public static material_timepicker_clock_mode_tooltip:I = 0x7f130493
 
-    .line 695
-    .line 696
-    const/16 v1, 0xa
+.field public static material_timepicker_hour:I = 0x7f130494
 
-    .line 697
-    .line 698
-    new-array v1, v1, [I
+.field public static material_timepicker_hour_error:I = 0x7f130495
 
-    .line 699
-    .line 700
-    fill-array-data v1, :array_1f
+.field public static material_timepicker_hour_error_24h:I = 0x7f130496
 
-    .line 701
-    .line 702
-    .line 703
-    sput-object v1, Lqc2;->ShapeAppearance:[I
+.field public static material_timepicker_minute:I = 0x7f130497
 
-    .line 704
-    .line 705
-    const/16 v1, 0xb
+.field public static material_timepicker_minute_error:I = 0x7f130498
 
-    .line 706
-    .line 707
-    new-array v1, v1, [I
+.field public static material_timepicker_pm:I = 0x7f130499
 
-    .line 708
-    .line 709
-    fill-array-data v1, :array_20
+.field public static material_timepicker_select_time:I = 0x7f13049a
 
-    .line 710
-    .line 711
-    .line 712
-    sput-object v1, Lqc2;->ShapeableImageView:[I
+.field public static material_timepicker_text_input_mode_description:I = 0x7f13049b
 
-    .line 713
-    .line 714
-    const/16 v1, 0x8
+.field public static material_timepicker_text_input_mode_tooltip:I = 0x7f13049c
 
-    .line 715
-    .line 716
-    new-array v1, v1, [I
+.field public static max_api:I = 0x7f13049d
 
-    .line 717
-    .line 718
-    fill-array-data v1, :array_21
+.field public static max_time_between_action_and_subaction_summary:I = 0x7f13049e
 
-    .line 719
-    .line 720
-    .line 721
-    sput-object v1, Lqc2;->SideSheetBehavior_Layout:[I
+.field public static max_time_between_action_and_subaction_title:I = 0x7f13049f
 
-    .line 722
-    .line 723
-    const/16 v1, 0x2a
+.field public static media_actions:I = 0x7f1304a0
 
-    .line 724
-    .line 725
-    new-array v1, v1, [I
+.field public static media_next:I = 0x7f1304a1
 
-    .line 726
-    .line 727
-    fill-array-data v1, :array_22
+.field public static media_pause:I = 0x7f1304a2
 
-    .line 728
-    .line 729
-    .line 730
-    sput-object v1, Lqc2;->Slider:[I
+.field public static media_play:I = 0x7f1304a3
 
-    .line 731
-    .line 732
-    const v1, 0x7f04057f
+.field public static media_play_pause:I = 0x7f1304a4
 
-    .line 733
-    .line 734
-    .line 735
-    const v2, 0x7f040580
+.field public static media_previous:I = 0x7f1304a5
 
-    .line 736
-    .line 737
-    .line 738
-    const v3, 0x7f04057d
+.field public static media_sound:I = 0x7f1304a6
 
-    .line 739
-    .line 740
-    .line 741
-    const v5, 0x7f04057e
+.field public static menu_action_selection_app_subtitle:I = 0x7f1304a7
 
-    .line 742
-    .line 743
-    .line 744
-    filled-new-array {v3, v5, v1, v2}, [I
+.field public static menu_action_selection_app_title:I = 0x7f1304a8
 
-    .line 745
-    .line 746
-    .line 747
-    move-result-object v1
+.field public static menu_action_selection_name:I = 0x7f1304a9
 
-    .line 748
-    sput-object v1, Lqc2;->Snackbar:[I
+.field public static menu_actions:I = 0x7f1304aa
 
-    .line 749
-    .line 750
-    const/16 v1, 0xa
+.field public static menu_actions_summary:I = 0x7f1304ab
 
-    .line 751
-    .line 752
-    new-array v1, v1, [I
+.field public static menu_actions_title:I = 0x7f1304ac
 
-    .line 753
-    .line 754
-    fill-array-data v1, :array_23
+.field public static menu_angles_handle_description:I = 0x7f1304ad
 
-    .line 755
-    .line 756
-    .line 757
-    sput-object v1, Lqc2;->SnackbarLayout:[I
+.field public static menu_angles_hint:I = 0x7f1304ae
 
-    .line 758
-    .line 759
-    const v1, 0x7f0406dc
+.field public static menu_debug:I = 0x7f1304af
 
-    .line 760
-    .line 761
-    .line 762
-    filled-new-array {v1}, [I
+.field public static menu_edge_menus_preference_summary:I = 0x7f1304b0
 
-    .line 763
-    .line 764
-    .line 765
-    move-result-object v1
+.field public static menu_edge_menus_reference_title:I = 0x7f1304b1
 
-    .line 766
-    sput-object v1, Lqc2;->StateListSizeChange:[I
+.field public static menu_edges_preference_summary:I = 0x7f1304b2
 
-    .line 767
-    .line 768
-    filled-new-array {v10}, [I
+.field public static menu_edges_preference_title:I = 0x7f1304b3
 
-    .line 769
-    .line 770
-    .line 771
-    move-result-object v1
+.field public static menu_fan_change_icon_hint:I = 0x7f1304b4
 
-    .line 772
-    sput-object v1, Lqc2;->SwitchMaterial:[I
+.field public static menu_fan_inner_ring:I = 0x7f1304b5
 
-    .line 773
-    .line 774
-    const v1, 0x1010002
+.field public static menu_fan_item_description:I = 0x7f1304b6
 
-    .line 775
-    .line 776
-    .line 777
-    const v2, 0x10100f2
+.field public static menu_fan_outer_ring:I = 0x7f1304b7
 
-    .line 778
-    .line 779
-    .line 780
-    const v3, 0x101014f
+.field public static menu_glowing_halo_effect_color_summary:I = 0x7f1304b8
 
-    .line 781
-    .line 782
-    .line 783
-    filled-new-array {v1, v2, v3}, [I
+.field public static menu_glowing_halo_effect_color_title:I = 0x7f1304b9
 
-    .line 784
-    .line 785
-    .line 786
-    move-result-object v1
+.field public static menu_glowing_halo_effect_strength_summary:I = 0x7f1304ba
 
-    .line 787
-    sput-object v1, Lqc2;->TabItem:[I
+.field public static menu_glowing_halo_effect_strength_title:I = 0x7f1304bb
 
-    .line 788
-    .line 789
-    const/16 v1, 0x1b
+.field public static menu_log:I = 0x7f1304bc
 
-    .line 790
-    .line 791
-    new-array v1, v1, [I
+.field public static menu_long_press_behaviour:I = 0x7f1304bd
 
-    .line 792
-    .line 793
-    fill-array-data v1, :array_24
+.field public static menu_options:I = 0x7f1304be
 
-    .line 794
-    .line 795
-    .line 796
-    sput-object v1, Lqc2;->TabLayout:[I
+.field public static menu_settings:I = 0x7f1304bf
 
-    .line 797
-    .line 798
-    const v1, 0x7f040644
+.field public static menu_short_press_behaviour:I = 0x7f1304c0
 
-    .line 799
-    .line 800
-    .line 801
-    filled-new-array {v1}, [I
+.field public static menu_summary:I = 0x7f1304c1
 
-    .line 802
-    .line 803
-    .line 804
-    move-result-object v1
+.field public static menu_ui_appearance_summary:I = 0x7f1304c2
 
-    .line 805
-    sput-object v1, Lqc2;->TextInputEditText:[I
+.field public static menu_ui_appearance_title:I = 0x7f1304c3
 
-    .line 806
-    .line 807
-    const/16 v1, 0x4b
+.field public static menu_ui_behaviour_summary:I = 0x7f1304c4
 
-    .line 808
-    .line 809
-    new-array v1, v1, [I
+.field public static menu_ui_behaviour_title:I = 0x7f1304c5
 
-    .line 810
-    .line 811
-    fill-array-data v1, :array_25
+.field public static menu_ui_preference_summary:I = 0x7f1304c6
 
-    .line 812
-    .line 813
-    .line 814
-    sput-object v1, Lqc2;->TextInputLayout:[I
+.field public static menu_ui_preference_title:I = 0x7f1304c7
 
-    .line 815
-    .line 816
-    const v1, 0x7f04020c
+.field public static menu_ui_template_summary:I = 0x7f1304c8
 
-    .line 817
-    .line 818
-    .line 819
-    const v2, 0x7f04020d
+.field public static menu_ui_template_title:I = 0x7f1304c9
 
-    .line 820
-    .line 821
-    .line 822
-    filled-new-array {v4, v1, v2}, [I
+.field public static menu_x_bottom:I = 0x7f1304ca
 
-    .line 823
-    .line 824
-    .line 825
-    move-result-object v1
+.field public static menu_x_left:I = 0x7f1304cb
 
-    .line 826
-    sput-object v1, Lqc2;->ThemeEnforcement:[I
+.field public static menu_x_right:I = 0x7f1304cc
 
-    .line 827
-    .line 828
-    new-array v0, v0, [I
+.field public static min_api:I = 0x7f1304cd
 
-    .line 829
-    .line 830
-    fill-array-data v0, :array_26
+.field public static min_max_api:I = 0x7f1304ce
 
-    .line 831
-    .line 832
-    .line 833
-    sput-object v0, Lqc2;->Tooltip:[I
+.field public static misc:I = 0x7f1304cf
 
-    .line 834
-    .line 835
-    return-void
+.field public static misc_backup_subtitle:I = 0x7f1304d0
 
-    .line 836
-    nop
+.field public static misc_backup_summary:I = 0x7f1304d1
 
-    .line 837
-    :array_0
-    .array-data 4
-        0x10100d4
-        0x101048f
-        0x1010540
-        0x7f0401f6
-        0x7f04021c
-        0x7f0403b8
-        0x7f0403b9
-        0x7f0403ba
-        0x7f0405af
-    .end array-data
+.field public static misc_backup_title:I = 0x7f1304d2
 
-    .line 838
-    .line 839
-    .line 840
-    .line 841
-    .line 842
-    .line 843
-    .line 844
-    .line 845
-    .line 846
-    .line 847
-    .line 848
-    .line 849
-    .line 850
-    .line 851
-    .line 852
-    .line 853
-    .line 854
-    .line 855
-    .line 856
-    .line 857
-    .line 858
-    .line 859
-    :array_1
-    .array-data 4
-        0x7f040048
-        0x7f040054
-        0x7f04005e
-        0x7f04005f
-        0x7f040060
-        0x7f040061
-        0x7f040062
-        0x7f040063
-        0x7f040065
-        0x7f040066
-        0x7f040067
-        0x7f040068
-        0x7f040069
-        0x7f04006a
-        0x7f04006b
-        0x7f04006c
-        0x7f04006d
-        0x7f04006e
-        0x7f04006f
-        0x7f0402c5
-        0x7f0402c6
-        0x7f040358
-        0x7f04042b
-        0x7f040431
-        0x7f0404ad
-        0x7f0404af
-        0x7f0406c4
-        0x7f0406c5
-    .end array-data
+.field public static misc_blacklist_subtitle:I = 0x7f1304d3
 
-    .line 860
-    .line 861
-    .line 862
-    .line 863
-    .line 864
-    .line 865
-    .line 866
-    .line 867
-    .line 868
-    .line 869
-    .line 870
-    .line 871
-    .line 872
-    .line 873
-    .line 874
-    .line 875
-    .line 876
-    .line 877
-    .line 878
-    .line 879
-    .line 880
-    .line 881
-    .line 882
-    .line 883
-    .line 884
-    .line 885
-    .line 886
-    .line 887
-    .line 888
-    .line 889
-    .line 890
-    .line 891
-    .line 892
-    .line 893
-    .line 894
-    .line 895
-    .line 896
-    .line 897
-    .line 898
-    .line 899
-    .line 900
-    .line 901
-    .line 902
-    .line 903
-    .line 904
-    .line 905
-    .line 906
-    .line 907
-    .line 908
-    .line 909
-    .line 910
-    .line 911
-    .line 912
-    .line 913
-    .line 914
-    .line 915
-    .line 916
-    .line 917
-    .line 918
-    .line 919
-    :array_2
-    .array-data 4
-        0x1010139
-        0x7f0402b5
-        0x7f0402f1
-        0x7f0402f4
-        0x7f0402f9
-        0x7f04043d
-        0x7f040563
-        0x7f040565
-        0x7f04069b
-        0x7f04069e
-        0x7f0406af
-        0x7f0406ce
-        0x7f0406cf
-        0x7f0406d0
-        0x7f0406d6
-        0x7f0406d8
-        0x7f0406d9
-        0x7f0406da
-    .end array-data
+.field public static misc_blacklist_summary:I = 0x7f1304d4
 
-    .line 920
-    .line 921
-    .line 922
-    .line 923
-    .line 924
-    .line 925
-    .line 926
-    .line 927
-    .line 928
-    .line 929
-    .line 930
-    .line 931
-    .line 932
-    .line 933
-    .line 934
-    .line 935
-    .line 936
-    .line 937
-    .line 938
-    .line 939
-    .line 940
-    .line 941
-    .line 942
-    .line 943
-    .line 944
-    .line 945
-    .line 946
-    .line 947
-    .line 948
-    .line 949
-    .line 950
-    .line 951
-    .line 952
-    .line 953
-    .line 954
-    .line 955
-    .line 956
-    .line 957
-    .line 958
-    .line 959
-    :array_3
-    .array-data 4
-        0x7f04002b
-        0x7f04005c
-        0x7f0401f6
-        0x7f04023e
-        0x7f04023f
-        0x7f040240
-        0x7f040241
-        0x7f040242
-        0x7f040243
-        0x7f040244
-        0x7f0402b9
-        0x7f040437
-        0x7f0404a5
-        0x7f0404c3
-        0x7f0404c5
-        0x7f0404c6
-        0x7f040517
-    .end array-data
+.field public static misc_blacklist_title:I = 0x7f1304d5
 
-    .line 960
-    .line 961
-    .line 962
-    .line 963
-    .line 964
-    .line 965
-    .line 966
-    .line 967
-    .line 968
-    .line 969
-    .line 970
-    .line 971
-    .line 972
-    .line 973
-    .line 974
-    .line 975
-    .line 976
-    .line 977
-    .line 978
-    .line 979
-    .line 980
-    .line 981
-    .line 982
-    .line 983
-    .line 984
-    .line 985
-    .line 986
-    .line 987
-    .line 988
-    .line 989
-    .line 990
-    .line 991
-    .line 992
-    .line 993
-    .line 994
-    .line 995
-    .line 996
-    .line 997
-    :array_4
-    .array-data 4
-        0x101011f
-        0x1010120
-        0x1010440
-        0x7f04005c
-        0x7f040074
-        0x7f040077
-        0x7f040078
-        0x7f040079
-        0x7f04007a
-        0x7f04007b
-        0x7f04007c
-        0x7f04007d
-        0x7f04007f
-        0x7f040080
-        0x7f040081
-        0x7f040082
-        0x7f04029e
-        0x7f0403e7
-        0x7f0403e8
-        0x7f0403e9
-        0x7f0404c3
-        0x7f0404c5
-        0x7f0404c6
-        0x7f0404ca
-        0x7f04054a
-        0x7f040555
-        0x7f040562
-    .end array-data
+.field public static misc_keyboard:I = 0x7f1304d6
 
-    .line 998
-    .line 999
-    .line 1000
-    .line 1001
-    .line 1002
-    .line 1003
-    .line 1004
-    .line 1005
-    .line 1006
-    .line 1007
-    .line 1008
-    .line 1009
-    .line 1010
-    .line 1011
-    .line 1012
-    .line 1013
-    .line 1014
-    .line 1015
-    .line 1016
-    .line 1017
-    .line 1018
-    .line 1019
-    .line 1020
-    .line 1021
-    .line 1022
-    .line 1023
-    .line 1024
-    .line 1025
-    .line 1026
-    .line 1027
-    .line 1028
-    .line 1029
-    .line 1030
-    .line 1031
-    .line 1032
-    .line 1033
-    .line 1034
-    .line 1035
-    .line 1036
-    .line 1037
-    .line 1038
-    .line 1039
-    .line 1040
-    .line 1041
-    .line 1042
-    .line 1043
-    .line 1044
-    .line 1045
-    .line 1046
-    .line 1047
-    .line 1048
-    .line 1049
-    .line 1050
-    .line 1051
-    .line 1052
-    .line 1053
-    .line 1054
-    .line 1055
-    :array_5
-    .array-data 4
-        0x7f0400b4
-        0x7f0400b5
-        0x7f0400b6
-        0x7f0400b7
-        0x7f0400b8
-        0x7f0400b9
-        0x7f0400ba
-        0x7f0400bb
-        0x7f0400bc
-        0x7f0400bd
-        0x7f0400be
-    .end array-data
+.field public static misc_keyboard_subtitle:I = 0x7f1304d7
 
-    .line 1056
-    .line 1057
-    .line 1058
-    .line 1059
-    .line 1060
-    .line 1061
-    .line 1062
-    .line 1063
-    .line 1064
-    .line 1065
-    .line 1066
-    .line 1067
-    .line 1068
-    .line 1069
-    .line 1070
-    .line 1071
-    .line 1072
-    .line 1073
-    .line 1074
-    .line 1075
-    .line 1076
-    .line 1077
-    .line 1078
-    .line 1079
-    .line 1080
-    .line 1081
-    :array_6
-    .array-data 4
-        0x1010034
-        0x1010095
-        0x1010098
-        0x10100ab
-        0x101011f
-        0x101014f
-        0x10101e5
-        0x1010570
-        0x7f0400c9
-        0x7f0400ca
-        0x7f0400ce
-        0x7f0400cf
-        0x7f0400d2
-        0x7f0400d3
-        0x7f0400d4
-        0x7f0400d6
-        0x7f0400d7
-        0x7f0400d8
-        0x7f0400d9
-        0x7f0400da
-        0x7f0400db
-        0x7f0400dc
-        0x7f0400e1
-        0x7f0400e2
-        0x7f0400e3
-        0x7f0400e5
-        0x7f0400f6
-        0x7f0400f7
-        0x7f0400f8
-        0x7f0400f9
-        0x7f0400fa
-        0x7f0400fb
-        0x7f0400fc
-        0x7f04020e
-        0x7f040296
-        0x7f0402b6
-        0x7f0402db
-        0x7f0402e1
-        0x7f040519
-        0x7f04054a
-        0x7f040555
-        0x7f04056b
-        0x7f04063e
-        0x7f040651
-    .end array-data
+.field public static misc_keyboard_summary:I = 0x7f1304d8
 
-    .line 1082
-    .line 1083
-    .line 1084
-    .line 1085
-    .line 1086
-    .line 1087
-    .line 1088
-    .line 1089
-    .line 1090
-    .line 1091
-    .line 1092
-    .line 1093
-    .line 1094
-    .line 1095
-    .line 1096
-    .line 1097
-    .line 1098
-    .line 1099
-    .line 1100
-    .line 1101
-    .line 1102
-    .line 1103
-    .line 1104
-    .line 1105
-    .line 1106
-    .line 1107
-    .line 1108
-    .line 1109
-    .line 1110
-    .line 1111
-    .line 1112
-    .line 1113
-    .line 1114
-    .line 1115
-    .line 1116
-    .line 1117
-    .line 1118
-    .line 1119
-    .line 1120
-    .line 1121
-    .line 1122
-    .line 1123
-    .line 1124
-    .line 1125
-    .line 1126
-    .line 1127
-    .line 1128
-    .line 1129
-    .line 1130
-    .line 1131
-    .line 1132
-    .line 1133
-    .line 1134
-    .line 1135
-    .line 1136
-    .line 1137
-    .line 1138
-    .line 1139
-    .line 1140
-    .line 1141
-    .line 1142
-    .line 1143
-    .line 1144
-    .line 1145
-    .line 1146
-    .line 1147
-    .line 1148
-    .line 1149
-    .line 1150
-    .line 1151
-    .line 1152
-    .line 1153
-    .line 1154
-    .line 1155
-    .line 1156
-    .line 1157
-    .line 1158
-    .line 1159
-    .line 1160
-    .line 1161
-    .line 1162
-    .line 1163
-    .line 1164
-    .line 1165
-    .line 1166
-    .line 1167
-    .line 1168
-    .line 1169
-    .line 1170
-    .line 1171
-    .line 1172
-    .line 1173
-    :array_7
-    .array-data 4
-        0x7f0400c8
-        0x7f0400dd
-        0x7f0400de
-        0x7f0400df
-        0x7f040547
-        0x7f040578
-        0x7f04057a
-    .end array-data
+.field public static misc_keyboard_title:I = 0x7f1304d9
 
-    .line 1174
-    .line 1175
-    .line 1176
-    .line 1177
-    .line 1178
-    .line 1179
-    .line 1180
-    .line 1181
-    .line 1182
-    .line 1183
-    .line 1184
-    .line 1185
-    .line 1186
-    .line 1187
-    .line 1188
-    .line 1189
-    .line 1190
-    .line 1191
-    :array_8
-    .array-data 4
-        0x7f040102
-        0x7f040103
-        0x7f040104
-        0x7f040105
-        0x7f040106
-        0x7f040107
-        0x7f04017b
-        0x7f040227
-        0x7f040228
-        0x7f040229
-        0x7f04022a
-        0x7f04022b
-        0x7f04022c
-        0x7f04022d
-        0x7f04022e
-        0x7f04022f
-        0x7f040230
-        0x7f040231
-        0x7f04023d
-        0x7f040298
-        0x7f040430
-        0x7f040526
-        0x7f040528
-        0x7f0405b0
-        0x7f0405be
-        0x7f0405c6
-        0x7f040677
-        0x7f040679
-        0x7f04067a
-        0x7f040682
-        0x7f040683
-        0x7f040686
-        0x7f040689
-    .end array-data
+.field public static misc_lock_screen_cat_title:I = 0x7f1304da
 
-    .line 1192
-    .line 1193
-    .line 1194
-    .line 1195
-    .line 1196
-    .line 1197
-    .line 1198
-    .line 1199
-    .line 1200
-    .line 1201
-    .line 1202
-    .line 1203
-    .line 1204
-    .line 1205
-    .line 1206
-    .line 1207
-    .line 1208
-    .line 1209
-    .line 1210
-    .line 1211
-    .line 1212
-    .line 1213
-    .line 1214
-    .line 1215
-    .line 1216
-    .line 1217
-    .line 1218
-    .line 1219
-    .line 1220
-    .line 1221
-    .line 1222
-    .line 1223
-    .line 1224
-    .line 1225
-    .line 1226
-    .line 1227
-    .line 1228
-    .line 1229
-    .line 1230
-    .line 1231
-    .line 1232
-    .line 1233
-    .line 1234
-    .line 1235
-    .line 1236
-    .line 1237
-    .line 1238
-    .line 1239
-    .line 1240
-    .line 1241
-    .line 1242
-    .line 1243
-    .line 1244
-    .line 1245
-    .line 1246
-    .line 1247
-    .line 1248
-    .line 1249
-    .line 1250
-    .line 1251
-    .line 1252
-    .line 1253
-    .line 1254
-    .line 1255
-    .line 1256
-    .line 1257
-    .line 1258
-    .line 1259
-    .line 1260
-    .line 1261
-    :array_9
-    .array-data 4
-        0x7f040101
-        0x7f0401f6
-        0x7f040233
-        0x7f040234
-        0x7f0402b6
-        0x7f04056b
-        0x7f040570
-    .end array-data
+.field public static misc_lock_screen_summary:I = 0x7f1304db
 
-    .line 1262
-    .line 1263
-    .line 1264
-    .line 1265
-    .line 1266
-    .line 1267
-    .line 1268
-    .line 1269
-    .line 1270
-    .line 1271
-    .line 1272
-    .line 1273
-    .line 1274
-    .line 1275
-    .line 1276
-    .line 1277
-    .line 1278
-    .line 1279
-    :array_a
-    .array-data 4
-        0x101000e
-        0x7f04005c
-        0x7f04005d
-        0x7f040086
-        0x7f0401f6
-        0x7f04020e
-        0x7f040245
-        0x7f040246
-        0x7f0402b6
-        0x7f0402c7
-        0x7f04042e
-        0x7f0404f7
-        0x7f040519
-        0x7f04054a
-        0x7f040555
-        0x7f04056b
-        0x7f0406be
-    .end array-data
+.field public static misc_lock_screen_title:I = 0x7f1304dc
 
-    .line 1280
-    .line 1281
-    .line 1282
-    .line 1283
-    .line 1284
-    .line 1285
-    .line 1286
-    .line 1287
-    .line 1288
-    .line 1289
-    .line 1290
-    .line 1291
-    .line 1292
-    .line 1293
-    .line 1294
-    .line 1295
-    .line 1296
-    .line 1297
-    .line 1298
-    .line 1299
-    .line 1300
-    .line 1301
-    .line 1302
-    .line 1303
-    .line 1304
-    .line 1305
-    .line 1306
-    .line 1307
-    .line 1308
-    .line 1309
-    .line 1310
-    .line 1311
-    .line 1312
-    .line 1313
-    .line 1314
-    .line 1315
-    .line 1316
-    .line 1317
-    :array_b
-    .array-data 4
-        0x7f040282
-        0x7f040283
-        0x7f040284
-        0x7f040285
-        0x7f040286
-        0x7f040287
-        0x7f040288
-        0x7f040289
-        0x7f04028a
-    .end array-data
+.field public static misc_presets:I = 0x7f1304dd
 
-    .line 1318
-    .line 1319
-    .line 1320
-    .line 1321
-    .line 1322
-    .line 1323
-    .line 1324
-    .line 1325
-    .line 1326
-    .line 1327
-    .line 1328
-    .line 1329
-    .line 1330
-    .line 1331
-    .line 1332
-    .line 1333
-    .line 1334
-    .line 1335
-    .line 1336
-    .line 1337
-    .line 1338
-    .line 1339
-    :array_c
-    .array-data 4
-        0x7f0403e5
-        0x7f0403e7
-        0x7f0403e8
-        0x7f0403e9
-        0x7f0404c3
-        0x7f0404c5
-        0x7f0404c6
-        0x7f0404c8
-        0x7f0404ca
-    .end array-data
+.field public static misc_presets_subtitle:I = 0x7f1304de
 
-    .line 1340
-    .line 1341
-    .line 1342
-    .line 1343
-    .line 1344
-    .line 1345
-    .line 1346
-    .line 1347
-    .line 1348
-    .line 1349
-    .line 1350
-    .line 1351
-    .line 1352
-    .line 1353
-    .line 1354
-    .line 1355
-    .line 1356
-    .line 1357
-    .line 1358
-    .line 1359
-    .line 1360
-    .line 1361
-    :array_d
-    .array-data 4
-        0x7f04015a
-        0x7f04015b
-        0x7f04016a
-        0x7f0402f4
-        0x7f0402f8
-        0x7f04043d
-        0x7f040565
-    .end array-data
+.field public static misc_presets_summary:I = 0x7f1304df
 
-    .line 1362
-    .line 1363
-    .line 1364
-    .line 1365
-    .line 1366
-    .line 1367
-    .line 1368
-    .line 1369
-    .line 1370
-    .line 1371
-    .line 1372
-    .line 1373
-    .line 1374
-    .line 1375
-    .line 1376
-    .line 1377
-    .line 1378
-    .line 1379
-    :array_e
-    .array-data 4
-        0x7f0403ea
-        0x7f0403eb
-        0x7f0403ec
-        0x7f0403ed
-        0x7f0403ee
-        0x7f0403ef
-    .end array-data
+.field public static misc_presets_title:I = 0x7f1304e0
 
-    .line 1380
-    .line 1381
-    .line 1382
-    .line 1383
-    .line 1384
-    .line 1385
-    .line 1386
-    .line 1387
-    .line 1388
-    .line 1389
-    .line 1390
-    .line 1391
-    .line 1392
-    .line 1393
-    .line 1394
-    .line 1395
-    :array_f
-    .array-data 4
-        0x1010220
-        0x101048c
-        0x7f0401ec
-        0x7f040573
-        0x7f040574
-        0x7f040575
-        0x7f040576
-    .end array-data
+.field public static misc_rotation:I = 0x7f1304e1
 
-    .line 1396
-    .line 1397
-    .line 1398
-    .line 1399
-    .line 1400
-    .line 1401
-    .line 1402
-    .line 1403
-    .line 1404
-    .line 1405
-    .line 1406
-    .line 1407
-    .line 1408
-    .line 1409
-    .line 1410
-    .line 1411
-    .line 1412
-    .line 1413
-    :array_10
-    .array-data 4
-        0x10100d4
-        0x1010106
-        0x10101b7
-        0x10101b8
-        0x10101b9
-        0x10101ba
-        0x10101e5
-        0x7f04005c
-        0x7f04005d
-        0x7f040186
-        0x7f0401f6
-        0x7f0402da
-        0x7f0402dc
-        0x7f0402de
-        0x7f0402df
-        0x7f0402e2
-        0x7f0402e3
-        0x7f0404b7
-        0x7f040519
-        0x7f040530
-        0x7f040531
-        0x7f040532
-        0x7f040533
-        0x7f04054a
-        0x7f040555
-        0x7f0405b5
-        0x7f0405b6
-        0x7f040688
-    .end array-data
+.field public static misc_rotation_summary:I = 0x7f1304e2
 
-    .line 1414
-    .line 1415
-    .line 1416
-    .line 1417
-    .line 1418
-    .line 1419
-    .line 1420
-    .line 1421
-    .line 1422
-    .line 1423
-    .line 1424
-    .line 1425
-    .line 1426
-    .line 1427
-    .line 1428
-    .line 1429
-    .line 1430
-    .line 1431
-    .line 1432
-    .line 1433
-    .line 1434
-    .line 1435
-    .line 1436
-    .line 1437
-    .line 1438
-    .line 1439
-    .line 1440
-    .line 1441
-    .line 1442
-    .line 1443
-    .line 1444
-    .line 1445
-    .line 1446
-    .line 1447
-    .line 1448
-    .line 1449
-    .line 1450
-    .line 1451
-    .line 1452
-    .line 1453
-    .line 1454
-    .line 1455
-    .line 1456
-    .line 1457
-    .line 1458
-    .line 1459
-    .line 1460
-    .line 1461
-    .line 1462
-    .line 1463
-    .line 1464
-    .line 1465
-    .line 1466
-    .line 1467
-    .line 1468
-    .line 1469
-    .line 1470
-    .line 1471
-    .line 1472
-    .line 1473
-    :array_11
-    .array-data 4
-        0x101000e
-        0x1010113
-        0x7f0400a7
-        0x7f0402fc
-        0x7f0404bb
-        0x7f0404bf
-        0x7f04054a
-        0x7f040555
-    .end array-data
+.field public static misc_rotation_title:I = 0x7f1304e3
 
-    .line 1474
-    .line 1475
-    .line 1476
-    .line 1477
-    .line 1478
-    .line 1479
-    .line 1480
-    .line 1481
-    .line 1482
-    .line 1483
-    .line 1484
-    .line 1485
-    .line 1486
-    .line 1487
-    .line 1488
-    .line 1489
-    .line 1490
-    .line 1491
-    .line 1492
-    .line 1493
-    :array_12
-    .array-data 4
-        0x101000e
-        0x1010113
-        0x7f0400c7
-        0x7f0402fc
-        0x7f040547
-        0x7f04054a
-        0x7f040555
-        0x7f04057a
-    .end array-data
+.field public static misc_shortcut_summary:I = 0x7f1304e4
 
-    .line 1494
-    .line 1495
-    .line 1496
-    .line 1497
-    .line 1498
-    .line 1499
-    .line 1500
-    .line 1501
-    .line 1502
-    .line 1503
-    .line 1504
-    .line 1505
-    .line 1506
-    .line 1507
-    .line 1508
-    .line 1509
-    .line 1510
-    .line 1511
-    .line 1512
-    .line 1513
-    :array_13
-    .array-data 4
-        0x101020d
-        0x7f04005c
-        0x7f0401b1
-        0x7f0401b2
-        0x7f0401b3
-        0x7f0401b4
-        0x7f0404ac
-        0x7f04050a
-        0x7f0406eb
-        0x7f0406ec
-        0x7f0406ed
-    .end array-data
+.field public static misc_shortcut_tile:I = 0x7f1304e5
 
-    .line 1514
-    .line 1515
-    .line 1516
-    .line 1517
-    .line 1518
-    .line 1519
-    .line 1520
-    .line 1521
-    .line 1522
-    .line 1523
-    .line 1524
-    .line 1525
-    .line 1526
-    .line 1527
-    .line 1528
-    .line 1529
-    .line 1530
-    .line 1531
-    .line 1532
-    .line 1533
-    .line 1534
-    .line 1535
-    .line 1536
-    .line 1537
-    .line 1538
-    .line 1539
-    :array_14
-    .array-data 4
-        0x10101b7
-        0x10101b8
-        0x10101b9
-        0x10101ba
-        0x7f04032e
-        0x7f04033c
-        0x7f04033d
-        0x7f040344
-        0x7f040345
-        0x7f04034a
-    .end array-data
+.field public static misc_sound_and_vibration_title:I = 0x7f1304e6
 
-    .line 1540
-    .line 1541
-    .line 1542
-    .line 1543
-    .line 1544
-    .line 1545
-    .line 1546
-    .line 1547
-    .line 1548
-    .line 1549
-    .line 1550
-    .line 1551
-    .line 1552
-    .line 1553
-    .line 1554
-    .line 1555
-    .line 1556
-    .line 1557
-    .line 1558
-    .line 1559
-    .line 1560
-    .line 1561
-    .line 1562
-    .line 1563
-    :array_15
-    .array-data 4
-        0x10101e5
-        0x7f0400af
-        0x7f0400c9
-        0x7f0400cb
-        0x7f0400cc
-        0x7f0400cd
-        0x7f0400ce
-        0x7f040519
-        0x7f04054a
-        0x7f040555
-        0x7f0405a7
-        0x7f0405b5
-        0x7f0405b6
-    .end array-data
+.field public static misc_summary:I = 0x7f1304e7
 
-    .line 1564
-    .line 1565
-    .line 1566
-    .line 1567
-    .line 1568
-    .line 1569
-    .line 1570
-    .line 1571
-    .line 1572
-    .line 1573
-    .line 1574
-    .line 1575
-    .line 1576
-    .line 1577
-    .line 1578
-    .line 1579
-    .line 1580
-    .line 1581
-    .line 1582
-    .line 1583
-    .line 1584
-    .line 1585
-    .line 1586
-    .line 1587
-    .line 1588
-    .line 1589
-    .line 1590
-    .line 1591
-    .line 1592
-    .line 1593
-    :array_16
-    .array-data 4
-        0x1010107
-        0x7f04009f
-        0x7f0400a1
-        0x7f0400a3
-        0x7f0400a4
-        0x7f0400aa
-        0x7f0400bf
-        0x7f0400d0
-        0x7f040211
-        0x7f040218
-        0x7f040519
-        0x7f0406c1
-    .end array-data
+.field public static misc_tile:I = 0x7f1304e8
 
-    .line 1594
-    .line 1595
-    .line 1596
-    .line 1597
-    .line 1598
-    .line 1599
-    .line 1600
-    .line 1601
-    .line 1602
-    .line 1603
-    .line 1604
-    .line 1605
-    .line 1606
-    .line 1607
-    .line 1608
-    .line 1609
-    .line 1610
-    .line 1611
-    .line 1612
-    .line 1613
-    .line 1614
-    .line 1615
-    .line 1616
-    .line 1617
-    .line 1618
-    .line 1619
-    .line 1620
-    .line 1621
-    :array_17
-    .array-data 4
-        0x7f04065b
-        0x7f04065c
-        0x7f04065d
-        0x7f04065e
-        0x7f0406a0
-        0x7f0406a1
-        0x7f0406a2
-    .end array-data
+.field public static misc_tile_summary:I = 0x7f1304e9
 
-    .line 1622
-    .line 1623
-    .line 1624
-    .line 1625
-    .line 1626
-    .line 1627
-    .line 1628
-    .line 1629
-    .line 1630
-    .line 1631
-    .line 1632
-    .line 1633
-    .line 1634
-    .line 1635
-    .line 1636
-    .line 1637
-    .line 1638
-    .line 1639
-    :array_18
-    .array-data 4
-        0x7f0403e2
-        0x7f0403e4
-        0x7f0404a5
-        0x7f04054a
-        0x7f040555
-        0x7f0405bf
-        0x7f040678
-    .end array-data
+.field public static misc_tile_title:I = 0x7f1304ea
 
-    .line 1640
-    .line 1641
-    .line 1642
-    .line 1643
-    .line 1644
-    .line 1645
-    .line 1646
-    .line 1647
-    .line 1648
-    .line 1649
-    .line 1650
-    .line 1651
-    .line 1652
-    .line 1653
-    .line 1654
-    .line 1655
-    .line 1656
-    .line 1657
-    :array_19
-    .array-data 4
-        0x1010155
-        0x1010159
-        0x10101a5
-        0x7f04021d
-        0x7f04021e
-        0x7f04021f
-        0x7f040220
-        0x7f040221
-        0x7f040224
-        0x7f040232
-        0x7f0403e6
-        0x7f04054a
-    .end array-data
+.field public static misc_triggers_subtitle:I = 0x7f1304eb
 
-    .line 1658
-    .line 1659
-    .line 1660
-    .line 1661
-    .line 1662
-    .line 1663
-    .line 1664
-    .line 1665
-    .line 1666
-    .line 1667
-    .line 1668
-    .line 1669
-    .line 1670
-    .line 1671
-    .line 1672
-    .line 1673
-    .line 1674
-    .line 1675
-    .line 1676
-    .line 1677
-    .line 1678
-    .line 1679
-    .line 1680
-    .line 1681
-    .line 1682
-    .line 1683
-    .line 1684
-    .line 1685
-    :array_1a
-    .array-data 4
-        0x7f040026
-        0x7f04005c
-        0x7f0401f6
-        0x7f0402c3
-        0x7f0402c4
-        0x7f0402dd
-        0x7f04032c
-        0x7f04032d
-        0x7f04032f
-        0x7f040332
-        0x7f040334
-        0x7f040335
-        0x7f040339
-        0x7f04033a
-        0x7f04033b
-        0x7f040347
-        0x7f040348
-        0x7f040349
-        0x7f04034a
-        0x7f040353
-        0x7f040354
-        0x7f040357
-        0x7f040434
-        0x7f040436
-    .end array-data
+.field public static mode_night_auto:I = 0x7f1304ec
 
-    .line 1686
-    .line 1687
-    .line 1688
-    .line 1689
-    .line 1690
-    .line 1691
-    .line 1692
-    .line 1693
-    .line 1694
-    .line 1695
-    .line 1696
-    .line 1697
-    .line 1698
-    .line 1699
-    .line 1700
-    .line 1701
-    .line 1702
-    .line 1703
-    .line 1704
-    .line 1705
-    .line 1706
-    .line 1707
-    .line 1708
-    .line 1709
-    .line 1710
-    .line 1711
-    .line 1712
-    .line 1713
-    .line 1714
-    .line 1715
-    .line 1716
-    .line 1717
-    .line 1718
-    .line 1719
-    .line 1720
-    .line 1721
-    .line 1722
-    .line 1723
-    .line 1724
-    .line 1725
-    .line 1726
-    .line 1727
-    .line 1728
-    .line 1729
-    .line 1730
-    .line 1731
-    .line 1732
-    .line 1733
-    .line 1734
-    .line 1735
-    .line 1736
-    .line 1737
-    :array_1b
-    .array-data 4
-        0x7f040100
-        0x7f040173
-        0x7f04021c
-        0x7f040223
-        0x7f040225
-        0x7f040226
-        0x7f0402ae
-        0x7f0402af
-        0x7f040337
-        0x7f040343
-        0x7f040438
-        0x7f0404c3
-        0x7f0404c8
-        0x7f0404ca
-        0x7f040529
-        0x7f04054a
-        0x7f040555
-        0x7f0405bc
-    .end array-data
+.field public static mode_night_off:I = 0x7f1304ed
 
-    .line 1738
-    .line 1739
-    .line 1740
-    .line 1741
-    .line 1742
-    .line 1743
-    .line 1744
-    .line 1745
-    .line 1746
-    .line 1747
-    .line 1748
-    .line 1749
-    .line 1750
-    .line 1751
-    .line 1752
-    .line 1753
-    .line 1754
-    .line 1755
-    .line 1756
-    .line 1757
-    .line 1758
-    .line 1759
-    .line 1760
-    .line 1761
-    .line 1762
-    .line 1763
-    .line 1764
-    .line 1765
-    .line 1766
-    .line 1767
-    .line 1768
-    .line 1769
-    .line 1770
-    .line 1771
-    .line 1772
-    .line 1773
-    .line 1774
-    .line 1775
-    .line 1776
-    .line 1777
-    :array_1c
-    .array-data 4
-        0x10100b3
-        0x10100d4
-        0x10100dd
-        0x101011f
-        0x7f040089
-        0x7f0401d1
-        0x7f0401d2
-        0x7f0401ea
-        0x7f0401f6
-        0x7f040209
-        0x7f0402ae
-        0x7f04032d
-        0x7f040330
-        0x7f040333
-        0x7f040334
-        0x7f040335
-        0x7f040336
-        0x7f04033b
-        0x7f04033c
-        0x7f04033d
-        0x7f04033e
-        0x7f04033f
-        0x7f040340
-        0x7f040341
-        0x7f040342
-        0x7f040346
-        0x7f040348
-        0x7f04034a
-        0x7f04034b
-        0x7f040436
-        0x7f04054a
-        0x7f040555
-        0x7f0405a0
-        0x7f0405b8
-        0x7f0405b9
-        0x7f0405ba
-        0x7f0405bb
-        0x7f040693
-    .end array-data
+.field public static mode_night_on:I = 0x7f1304ee
 
-    .line 1778
-    .line 1779
-    .line 1780
-    .line 1781
-    .line 1782
-    .line 1783
-    .line 1784
-    .line 1785
-    .line 1786
-    .line 1787
-    .line 1788
-    .line 1789
-    .line 1790
-    .line 1791
-    .line 1792
-    .line 1793
-    .line 1794
-    .line 1795
-    .line 1796
-    .line 1797
-    .line 1798
-    .line 1799
-    .line 1800
-    .line 1801
-    .line 1802
-    .line 1803
-    .line 1804
-    .line 1805
-    .line 1806
-    .line 1807
-    .line 1808
-    .line 1809
-    .line 1810
-    .line 1811
-    .line 1812
-    .line 1813
-    .line 1814
-    .line 1815
-    .line 1816
-    .line 1817
-    .line 1818
-    .line 1819
-    .line 1820
-    .line 1821
-    .line 1822
-    .line 1823
-    .line 1824
-    .line 1825
-    .line 1826
-    .line 1827
-    .line 1828
-    .line 1829
-    .line 1830
-    .line 1831
-    .line 1832
-    .line 1833
-    .line 1834
-    .line 1835
-    .line 1836
-    .line 1837
-    .line 1838
-    .line 1839
-    .line 1840
-    .line 1841
-    .line 1842
-    .line 1843
-    .line 1844
-    .line 1845
-    .line 1846
-    .line 1847
-    .line 1848
-    .line 1849
-    .line 1850
-    .line 1851
-    .line 1852
-    .line 1853
-    .line 1854
-    .line 1855
-    .line 1856
-    .line 1857
-    :array_1d
-    .array-data 4
-        0x1010034
-        0x101011f
-        0x101014f
-        0x1010150
-        0x7f04002a
-        0x7f04005c
-        0x7f0401b7
-        0x7f0401b9
-        0x7f0401f6
-        0x7f04020b
-        0x7f040299
-        0x7f0402b7
-        0x7f0403b8
-        0x7f0403b9
-        0x7f0404a5
-        0x7f0405a2
-        0x7f0405b5
-        0x7f0405b6
-        0x7f040637
-        0x7f040676
-    .end array-data
-
-    .line 1858
-    .line 1859
-    .line 1860
-    .line 1861
-    .line 1862
-    .line 1863
-    .line 1864
-    .line 1865
-    .line 1866
-    .line 1867
-    .line 1868
-    .line 1869
-    .line 1870
-    .line 1871
-    .line 1872
-    .line 1873
-    .line 1874
-    .line 1875
-    .line 1876
-    .line 1877
-    .line 1878
-    .line 1879
-    .line 1880
-    .line 1881
-    .line 1882
-    .line 1883
-    .line 1884
-    .line 1885
-    .line 1886
-    .line 1887
-    .line 1888
-    .line 1889
-    .line 1890
-    .line 1891
-    .line 1892
-    .line 1893
-    .line 1894
-    .line 1895
-    .line 1896
-    .line 1897
-    .line 1898
-    .line 1899
-    .line 1900
-    .line 1901
-    :array_1e
-    .array-data 4
-        0x1010034
-        0x10100da
-        0x101011f
-        0x101014f
-        0x1010150
-        0x1010220
-        0x1010264
-        0x7f04003d
-        0x7f04003e
-        0x7f04004b
-        0x7f040052
-        0x7f04005c
-        0x7f0400f6
-        0x7f040150
-        0x7f040159
-        0x7f0401b8
-        0x7f0401d6
-        0x7f04029f
-        0x7f0402ae
-        0x7f0402b7
-        0x7f0402e4
-        0x7f04035b
-        0x7f040500
-        0x7f040501
-        0x7f04052a
-        0x7f04052b
-        0x7f04052c
-        0x7f0405bd
-        0x7f0405cd
-        0x7f0406c0
-        0x7f0406cc
-    .end array-data
-
-    .line 1902
-    .line 1903
-    .line 1904
-    .line 1905
-    .line 1906
-    .line 1907
-    .line 1908
-    .line 1909
-    .line 1910
-    .line 1911
-    .line 1912
-    .line 1913
-    .line 1914
-    .line 1915
-    .line 1916
-    .line 1917
-    .line 1918
-    .line 1919
-    .line 1920
-    .line 1921
-    .line 1922
-    .line 1923
-    .line 1924
-    .line 1925
-    .line 1926
-    .line 1927
-    .line 1928
-    .line 1929
-    .line 1930
-    .line 1931
-    .line 1932
-    .line 1933
-    .line 1934
-    .line 1935
-    .line 1936
-    .line 1937
-    .line 1938
-    .line 1939
-    .line 1940
-    .line 1941
-    .line 1942
-    .line 1943
-    .line 1944
-    .line 1945
-    .line 1946
-    .line 1947
-    .line 1948
-    .line 1949
-    .line 1950
-    .line 1951
-    .line 1952
-    .line 1953
-    .line 1954
-    .line 1955
-    .line 1956
-    .line 1957
-    .line 1958
-    .line 1959
-    .line 1960
-    .line 1961
-    .line 1962
-    .line 1963
-    .line 1964
-    .line 1965
-    .line 1966
-    .line 1967
-    :array_1f
-    .array-data 4
-        0x7f040181
-        0x7f040182
-        0x7f040183
-        0x7f040184
-        0x7f040185
-        0x7f040187
-        0x7f040188
-        0x7f040189
-        0x7f04018a
-        0x7f04018b
-    .end array-data
-
-    .line 1968
-    .line 1969
-    .line 1970
-    .line 1971
-    .line 1972
-    .line 1973
-    .line 1974
-    .line 1975
-    .line 1976
-    .line 1977
-    .line 1978
-    .line 1979
-    .line 1980
-    .line 1981
-    .line 1982
-    .line 1983
-    .line 1984
-    .line 1985
-    .line 1986
-    .line 1987
-    .line 1988
-    .line 1989
-    .line 1990
-    .line 1991
-    :array_20
-    .array-data 4
-        0x7f040174
-        0x7f040175
-        0x7f040176
-        0x7f040177
-        0x7f040178
-        0x7f040179
-        0x7f04017a
-        0x7f04054a
-        0x7f040555
-        0x7f0405b5
-        0x7f0405b6
-    .end array-data
-
-    .line 1992
-    .line 1993
-    .line 1994
-    .line 1995
-    .line 1996
-    .line 1997
-    .line 1998
-    .line 1999
-    .line 2000
-    .line 2001
-    .line 2002
-    .line 2003
-    .line 2004
-    .line 2005
-    .line 2006
-    .line 2007
-    .line 2008
-    .line 2009
-    .line 2010
-    .line 2011
-    .line 2012
-    .line 2013
-    .line 2014
-    .line 2015
-    .line 2016
-    .line 2017
-    :array_21
-    .array-data 4
-        0x101011f
-        0x1010120
-        0x1010440
-        0x7f04005c
-        0x7f040077
-        0x7f040180
-        0x7f04054a
-        0x7f040555
-    .end array-data
-
-    .line 2018
-    .line 2019
-    .line 2020
-    .line 2021
-    .line 2022
-    .line 2023
-    .line 2024
-    .line 2025
-    .line 2026
-    .line 2027
-    .line 2028
-    .line 2029
-    .line 2030
-    .line 2031
-    .line 2032
-    .line 2033
-    .line 2034
-    .line 2035
-    .line 2036
-    .line 2037
-    :array_22
-    .array-data 4
-        0x101000e
-        0x1010024
-        0x10100c4
-        0x1010146
-        0x10102de
-        0x10102df
-        0x7f0400c0
-        0x7f04017c
-        0x7f0402ac
-        0x7f0402ad
-        0x7f040352
-        0x7f040355
-        0x7f040440
-        0x7f040658
-        0x7f040659
-        0x7f04065a
-        0x7f040660
-        0x7f040661
-        0x7f040662
-        0x7f040666
-        0x7f040669
-        0x7f04066a
-        0x7f04066b
-        0x7f04066c
-        0x7f040670
-        0x7f040671
-        0x7f040672
-        0x7f040673
-        0x7f04069b
-        0x7f04069c
-        0x7f04069d
-        0x7f04069f
-        0x7f0406a3
-        0x7f0406a4
-        0x7f0406a5
-        0x7f0406a6
-        0x7f0406a7
-        0x7f0406a8
-        0x7f0406a9
-        0x7f0406aa
-        0x7f0406ac
-        0x7f0406ae
-    .end array-data
-
-    .line 2038
-    .line 2039
-    .line 2040
-    .line 2041
-    .line 2042
-    .line 2043
-    .line 2044
-    .line 2045
-    .line 2046
-    .line 2047
-    .line 2048
-    .line 2049
-    .line 2050
-    .line 2051
-    .line 2052
-    .line 2053
-    .line 2054
-    .line 2055
-    .line 2056
-    .line 2057
-    .line 2058
-    .line 2059
-    .line 2060
-    .line 2061
-    .line 2062
-    .line 2063
-    .line 2064
-    .line 2065
-    .line 2066
-    .line 2067
-    .line 2068
-    .line 2069
-    .line 2070
-    .line 2071
-    .line 2072
-    .line 2073
-    .line 2074
-    .line 2075
-    .line 2076
-    .line 2077
-    .line 2078
-    .line 2079
-    .line 2080
-    .line 2081
-    .line 2082
-    .line 2083
-    .line 2084
-    .line 2085
-    .line 2086
-    .line 2087
-    .line 2088
-    .line 2089
-    .line 2090
-    .line 2091
-    .line 2092
-    .line 2093
-    .line 2094
-    .line 2095
-    .line 2096
-    .line 2097
-    .line 2098
-    .line 2099
-    .line 2100
-    .line 2101
-    .line 2102
-    .line 2103
-    .line 2104
-    .line 2105
-    .line 2106
-    .line 2107
-    .line 2108
-    .line 2109
-    .line 2110
-    .line 2111
-    .line 2112
-    .line 2113
-    .line 2114
-    .line 2115
-    .line 2116
-    .line 2117
-    .line 2118
-    .line 2119
-    .line 2120
-    .line 2121
-    .line 2122
-    .line 2123
-    .line 2124
-    .line 2125
-    :array_23
-    .array-data 4
-        0x101011f
-        0x7f040024
-        0x7f040041
-        0x7f040059
-        0x7f04005c
-        0x7f04005d
-        0x7f0401f6
-        0x7f040429
-        0x7f04054a
-        0x7f040555
-    .end array-data
-
-    .line 2126
-    .line 2127
-    .line 2128
-    .line 2129
-    .line 2130
-    .line 2131
-    .line 2132
-    .line 2133
-    .line 2134
-    .line 2135
-    .line 2136
-    .line 2137
-    .line 2138
-    .line 2139
-    .line 2140
-    .line 2141
-    .line 2142
-    .line 2143
-    .line 2144
-    .line 2145
-    .line 2146
-    .line 2147
-    .line 2148
-    .line 2149
-    :array_24
-    .array-data 4
-        0x7f0405da
-        0x7f0405db
-        0x7f0405dc
-        0x7f0405dd
-        0x7f0405de
-        0x7f0405df
-        0x7f0405e0
-        0x7f0405e1
-        0x7f0405e2
-        0x7f0405e3
-        0x7f0405e4
-        0x7f0405e5
-        0x7f0405e6
-        0x7f0405e7
-        0x7f0405e8
-        0x7f0405e9
-        0x7f0405ea
-        0x7f0405eb
-        0x7f0405ec
-        0x7f0405ed
-        0x7f0405ee
-        0x7f0405ef
-        0x7f0405f1
-        0x7f0405f2
-        0x7f0405f4
-        0x7f0405f5
-        0x7f0405f6
-    .end array-data
-
-    .line 2150
-    .line 2151
-    .line 2152
-    .line 2153
-    .line 2154
-    .line 2155
-    .line 2156
-    .line 2157
-    .line 2158
-    .line 2159
-    .line 2160
-    .line 2161
-    .line 2162
-    .line 2163
-    .line 2164
-    .line 2165
-    .line 2166
-    .line 2167
-    .line 2168
-    .line 2169
-    .line 2170
-    .line 2171
-    .line 2172
-    .line 2173
-    .line 2174
-    .line 2175
-    .line 2176
-    .line 2177
-    .line 2178
-    .line 2179
-    .line 2180
-    .line 2181
-    .line 2182
-    .line 2183
-    .line 2184
-    .line 2185
-    .line 2186
-    .line 2187
-    .line 2188
-    .line 2189
-    .line 2190
-    .line 2191
-    .line 2192
-    .line 2193
-    .line 2194
-    .line 2195
-    .line 2196
-    .line 2197
-    .line 2198
-    .line 2199
-    .line 2200
-    .line 2201
-    .line 2202
-    .line 2203
-    .line 2204
-    .line 2205
-    .line 2206
-    .line 2207
-    :array_25
-    .array-data 4
-        0x101000e
-        0x101009a
-        0x101011f
-        0x101013f
-        0x1010150
-        0x1010157
-        0x101015a
-        0x7f04008e
-        0x7f04008f
-        0x7f040090
-        0x7f040091
-        0x7f040092
-        0x7f040093
-        0x7f040094
-        0x7f040095
-        0x7f040096
-        0x7f040097
-        0x7f040098
-        0x7f04018c
-        0x7f04018d
-        0x7f04018e
-        0x7f04018f
-        0x7f040190
-        0x7f040191
-        0x7f0401a3
-        0x7f0401a4
-        0x7f040201
-        0x7f040202
-        0x7f040203
-        0x7f040204
-        0x7f040205
-        0x7f040206
-        0x7f040207
-        0x7f040208
-        0x7f040212
-        0x7f040213
-        0x7f040214
-        0x7f040215
-        0x7f040216
-        0x7f040217
-        0x7f040219
-        0x7f04021a
-        0x7f040222
-        0x7f0402b1
-        0x7f0402b2
-        0x7f0402b3
-        0x7f0402b4
-        0x7f0402ba
-        0x7f0402bb
-        0x7f0402bc
-        0x7f0402bd
-        0x7f0402be
-        0x7f0404ce
-        0x7f0404cf
-        0x7f0404d0
-        0x7f0404d1
-        0x7f0404d2
-        0x7f0404dd
-        0x7f0404de
-        0x7f0404df
-        0x7f0404f3
-        0x7f0404f4
-        0x7f0404f5
-        0x7f04054a
-        0x7f040555
-        0x7f040599
-        0x7f04059a
-        0x7f04059b
-        0x7f04059c
-        0x7f04059d
-        0x7f04059e
-        0x7f04059f
-        0x7f0405ca
-        0x7f0405cb
-        0x7f0405cc
-    .end array-data
-
-    .line 2208
-    .line 2209
-    .line 2210
-    .line 2211
-    .line 2212
-    .line 2213
-    .line 2214
-    .line 2215
-    .line 2216
-    .line 2217
-    .line 2218
-    .line 2219
-    .line 2220
-    .line 2221
-    .line 2222
-    .line 2223
-    .line 2224
-    .line 2225
-    .line 2226
-    .line 2227
-    .line 2228
-    .line 2229
-    .line 2230
-    .line 2231
-    .line 2232
-    .line 2233
-    .line 2234
-    .line 2235
-    .line 2236
-    .line 2237
-    .line 2238
-    .line 2239
-    .line 2240
-    .line 2241
-    .line 2242
-    .line 2243
-    .line 2244
-    .line 2245
-    .line 2246
-    .line 2247
-    .line 2248
-    .line 2249
-    .line 2250
-    .line 2251
-    .line 2252
-    .line 2253
-    .line 2254
-    .line 2255
-    .line 2256
-    .line 2257
-    .line 2258
-    .line 2259
-    .line 2260
-    .line 2261
-    .line 2262
-    .line 2263
-    .line 2264
-    .line 2265
-    .line 2266
-    .line 2267
-    .line 2268
-    .line 2269
-    .line 2270
-    .line 2271
-    .line 2272
-    .line 2273
-    .line 2274
-    .line 2275
-    .line 2276
-    .line 2277
-    .line 2278
-    .line 2279
-    .line 2280
-    .line 2281
-    .line 2282
-    .line 2283
-    .line 2284
-    .line 2285
-    .line 2286
-    .line 2287
-    .line 2288
-    .line 2289
-    .line 2290
-    .line 2291
-    .line 2292
-    .line 2293
-    .line 2294
-    .line 2295
-    .line 2296
-    .line 2297
-    .line 2298
-    .line 2299
-    .line 2300
-    .line 2301
-    .line 2302
-    .line 2303
-    .line 2304
-    .line 2305
-    .line 2306
-    .line 2307
-    .line 2308
-    .line 2309
-    .line 2310
-    .line 2311
-    .line 2312
-    .line 2313
-    .line 2314
-    .line 2315
-    .line 2316
-    .line 2317
-    .line 2318
-    .line 2319
-    .line 2320
-    .line 2321
-    .line 2322
-    .line 2323
-    .line 2324
-    .line 2325
-    .line 2326
-    .line 2327
-    .line 2328
-    .line 2329
-    .line 2330
-    .line 2331
-    .line 2332
-    .line 2333
-    .line 2334
-    .line 2335
-    .line 2336
-    .line 2337
-    .line 2338
-    .line 2339
-    .line 2340
-    .line 2341
-    .line 2342
-    .line 2343
-    .line 2344
-    .line 2345
-    .line 2346
-    .line 2347
-    .line 2348
-    .line 2349
-    .line 2350
-    .line 2351
-    .line 2352
-    .line 2353
-    .line 2354
-    .line 2355
-    .line 2356
-    .line 2357
-    .line 2358
-    .line 2359
-    .line 2360
-    .line 2361
-    :array_26
-    .array-data 4
-        0x1010034
-        0x1010098
-        0x10100d5
-        0x10100f6
-        0x101013f
-        0x1010140
-        0x101014f
-        0x7f04005c
-        0x7f04056a
-    .end array-data
-.end method
+.field public static move_cursor_end:I = 0x7f1304ef
+
+.field public static move_cursor_start:I = 0x7f1304f0
+
+.field public static mtrl_badge_numberless_content_description:I = 0x7f1304f1
+
+.field public static mtrl_button_collapsed_content_description:I = 0x7f1304f2
+
+.field public static mtrl_button_expanded_content_description:I = 0x7f1304f3
+
+.field public static mtrl_button_overflow_icon_content_description:I = 0x7f1304f4
+
+.field public static mtrl_button_snackbar_close_content_description:I = 0x7f1304f5
+
+.field public static mtrl_checkbox_button_icon_path_checked:I = 0x7f1304f6
+
+.field public static mtrl_checkbox_button_icon_path_group_name:I = 0x7f1304f7
+
+.field public static mtrl_checkbox_button_icon_path_indeterminate:I = 0x7f1304f8
+
+.field public static mtrl_checkbox_button_icon_path_name:I = 0x7f1304f9
+
+.field public static mtrl_checkbox_button_path_checked:I = 0x7f1304fa
+
+.field public static mtrl_checkbox_button_path_group_name:I = 0x7f1304fb
+
+.field public static mtrl_checkbox_button_path_name:I = 0x7f1304fc
+
+.field public static mtrl_checkbox_button_path_unchecked:I = 0x7f1304fd
+
+.field public static mtrl_checkbox_state_description_checked:I = 0x7f1304fe
+
+.field public static mtrl_checkbox_state_description_indeterminate:I = 0x7f1304ff
+
+.field public static mtrl_checkbox_state_description_unchecked:I = 0x7f130500
+
+.field public static mtrl_chip_close_icon_content_description:I = 0x7f130501
+
+.field public static mtrl_exceed_max_badge_number_content_description:I = 0x7f130502
+
+.field public static mtrl_exceed_max_badge_number_suffix:I = 0x7f130503
+
+.field public static mtrl_picker_a11y_next_month:I = 0x7f130504
+
+.field public static mtrl_picker_a11y_prev_month:I = 0x7f130505
+
+.field public static mtrl_picker_announce_current_range_selection:I = 0x7f130506
+
+.field public static mtrl_picker_announce_current_selection:I = 0x7f130507
+
+.field public static mtrl_picker_announce_current_selection_none:I = 0x7f130508
+
+.field public static mtrl_picker_cancel:I = 0x7f130509
+
+.field public static mtrl_picker_confirm:I = 0x7f13050a
+
+.field public static mtrl_picker_date_header_selected:I = 0x7f13050b
+
+.field public static mtrl_picker_date_header_title:I = 0x7f13050c
+
+.field public static mtrl_picker_date_header_unselected:I = 0x7f13050d
+
+.field public static mtrl_picker_day_of_week_column_header:I = 0x7f13050e
+
+.field public static mtrl_picker_end_date_description:I = 0x7f13050f
+
+.field public static mtrl_picker_invalid_format:I = 0x7f130510
+
+.field public static mtrl_picker_invalid_format_example:I = 0x7f130511
+
+.field public static mtrl_picker_invalid_format_use:I = 0x7f130512
+
+.field public static mtrl_picker_invalid_range:I = 0x7f130513
+
+.field public static mtrl_picker_navigate_to_current_year_description:I = 0x7f130514
+
+.field public static mtrl_picker_navigate_to_year_description:I = 0x7f130515
+
+.field public static mtrl_picker_next_month_tooltip:I = 0x7f130516
+
+.field public static mtrl_picker_out_of_range:I = 0x7f130517
+
+.field public static mtrl_picker_pane_title_calendar_view:I = 0x7f130518
+
+.field public static mtrl_picker_pane_title_year_view:I = 0x7f130519
+
+.field public static mtrl_picker_prev_month_tooltip:I = 0x7f13051a
+
+.field public static mtrl_picker_range_header_only_end_selected:I = 0x7f13051b
+
+.field public static mtrl_picker_range_header_only_start_selected:I = 0x7f13051c
+
+.field public static mtrl_picker_range_header_selected:I = 0x7f13051d
+
+.field public static mtrl_picker_range_header_title:I = 0x7f13051e
+
+.field public static mtrl_picker_range_header_unselected:I = 0x7f13051f
+
+.field public static mtrl_picker_save:I = 0x7f130520
+
+.field public static mtrl_picker_start_date_description:I = 0x7f130521
+
+.field public static mtrl_picker_text_input_date_hint:I = 0x7f130522
+
+.field public static mtrl_picker_text_input_date_range_end_hint:I = 0x7f130523
+
+.field public static mtrl_picker_text_input_date_range_start_hint:I = 0x7f130524
+
+.field public static mtrl_picker_text_input_day_abbr:I = 0x7f130525
+
+.field public static mtrl_picker_text_input_month_abbr:I = 0x7f130526
+
+.field public static mtrl_picker_text_input_year_abbr:I = 0x7f130527
+
+.field public static mtrl_picker_today_description:I = 0x7f130528
+
+.field public static mtrl_picker_toggle_to_calendar_input_mode:I = 0x7f130529
+
+.field public static mtrl_picker_toggle_to_calendar_input_mode_tooltip:I = 0x7f13052a
+
+.field public static mtrl_picker_toggle_to_day_selection:I = 0x7f13052b
+
+.field public static mtrl_picker_toggle_to_text_input_mode:I = 0x7f13052c
+
+.field public static mtrl_picker_toggle_to_text_input_mode_tooltip:I = 0x7f13052d
+
+.field public static mtrl_picker_toggle_to_year_selection:I = 0x7f13052e
+
+.field public static mtrl_switch_thumb_group_name:I = 0x7f13052f
+
+.field public static mtrl_switch_thumb_path_checked:I = 0x7f130530
+
+.field public static mtrl_switch_thumb_path_morphing:I = 0x7f130531
+
+.field public static mtrl_switch_thumb_path_name:I = 0x7f130532
+
+.field public static mtrl_switch_thumb_path_pressed:I = 0x7f130533
+
+.field public static mtrl_switch_thumb_path_unchecked:I = 0x7f130534
+
+.field public static mtrl_switch_track_decoration_path:I = 0x7f130535
+
+.field public static mtrl_switch_track_path:I = 0x7f130536
+
+.field public static mtrl_timepicker_cancel:I = 0x7f130537
+
+.field public static mtrl_timepicker_confirm:I = 0x7f130538
+
+.field public static music_player_application:I = 0x7f130539
+
+.field public static must_be_between_0_and_100:I = 0x7f13053a
+
+.field public static must_be_between_1_and_100:I = 0x7f13053b
+
+.field public static nav_rail_collapsed_a11y_label:I = 0x7f13053c
+
+.field public static nav_rail_expanded_a11y_label:I = 0x7f13053d
+
+.field public static navbar_hide_ok_with_notification:I = 0x7f13053e
+
+.field public static navbar_hide_ok_without_notification:I = 0x7f13053f
+
+.field public static navbar_no_permission_available:I = 0x7f130540
+
+.field public static navbar_permission_required_secure_settings:I = 0x7f130541
+
+.field public static navbar_permission_required_shizuku_root:I = 0x7f130542
+
+.field public static navbar_requirements_summary:I = 0x7f130543
+
+.field public static navbar_requirements_title:I = 0x7f130544
+
+.field public static navbar_root_required:I = 0x7f130545
+
+.field public static navigate_up:I = 0x7f130546
+
+.field public static navigation_bar_hide:I = 0x7f130547
+
+.field public static navigation_bar_show:I = 0x7f130548
+
+.field public static navigation_bar_state_summary_hidden:I = 0x7f130549
+
+.field public static navigation_bar_state_summary_visible:I = 0x7f13054a
+
+.field public static navigation_bar_state_title:I = 0x7f13054b
+
+.field public static navigation_bar_title:I = 0x7f13054c
+
+.field public static navigation_bar_toggle:I = 0x7f13054d
+
+.field public static navigation_menu:I = 0x7f13054e
+
+.field public static next:I = 0x7f13054f
+
+.field public static next_step:I = 0x7f130550
+
+.field public static no_action_could_be_found_for_the_current_screen:I = 0x7f130551
+
+.field public static no_action_found_in_file_x:I = 0x7f130552
+
+.field public static no_action_found_in_the_file:I = 0x7f130553
+
+.field public static no_activity_can_handle_picking_a_file:I = 0x7f130554
+
+.field public static no_activity_can_handle_this_action:I = 0x7f130555
+
+.field public static no_clickable_elements_have_been_detected_in_the_current_screen:I = 0x7f130556
+
+.field public static no_custom_action_currently_registered:I = 0x7f130557
+
+.field public static no_data_available:I = 0x7f130558
+
+.field public static no_destination_selected:I = 0x7f130559
+
+.field public static no_events_could_be_recorded:I = 0x7f13055a
+
+.field public static no_events_could_be_recorded_please_try_again:I = 0x7f13055b
+
+.field public static no_events_could_be_recorded_select_current_application:I = 0x7f13055c
+
+.field public static no_favorite_apps_data:I = 0x7f13055d
+
+.field public static no_files_currently_available:I = 0x7f13055e
+
+.field public static no_permission:I = 0x7f13055f
+
+.field public static no_recent_data:I = 0x7f130560
+
+.field public static no_results_for_current_filter:I = 0x7f130561
+
+.field public static no_source_selected:I = 0x7f130562
+
+.field public static no_text_found_at_the_selected_location:I = 0x7f130563
+
+.field public static none:I = 0x7f130564
+
+.field public static not_selected:I = 0x7f130565
+
+.field public static not_set:I = 0x7f130566
+
+.field public static nothing:I = 0x7f130567
+
+.field public static notification_policy_permission:I = 0x7f130568
+
+.field public static notification_policy_permission_not_allowed:I = 0x7f130569
+
+.field public static notification_settings:I = 0x7f13056a
+
+.field public static notifications_pane_settings:I = 0x7f13056b
+
+.field public static notifications_pane_summary_off:I = 0x7f13056c
+
+.field public static notifications_pane_summary_on:I = 0x7f13056d
+
+.field public static notifications_pane_title:I = 0x7f13056e
+
+.field public static number_1:I = 0x7f13056f
+
+.field public static number_2:I = 0x7f130570
+
+.field public static number_3:I = 0x7f130571
+
+.field public static number_4:I = 0x7f130572
+
+.field public static number_5:I = 0x7f130573
+
+.field public static observed:I = 0x7f130574
+
+.field public static observed_percentage:I = 0x7f130575
+
+.field public static ok_permission_granted:I = 0x7f130576
+
+.field public static on_the_bottom:I = 0x7f130577
+
+.field public static on_the_left:I = 0x7f130578
+
+.field public static on_the_right:I = 0x7f130579
+
+.field public static open:I = 0x7f13057a
+
+.field public static open_browser:I = 0x7f13057b
+
+.field public static open_drawer:I = 0x7f13057c
+
+.field public static open_notifications:I = 0x7f13057d
+
+.field public static open_quick_settings:I = 0x7f13057e
+
+.field public static open_the_brightness_settings:I = 0x7f13057f
+
+.field public static open_the_system_brightness_panel:I = 0x7f130580
+
+.field public static optional_permissions_summary:I = 0x7f130581
+
+.field public static optional_permissions_title:I = 0x7f130582
+
+.field public static origin_point_title:I = 0x7f130583
+
+.field public static password_toggle_content_description:I = 0x7f130584
+
+.field public static paste_left_menu_to_right:I = 0x7f130585
+
+.field public static paste_right_menu_to_left:I = 0x7f130586
+
+.field public static path_password_eye:I = 0x7f130587
+
+.field public static path_password_eye_mask_strike_through:I = 0x7f130588
+
+.field public static path_password_eye_mask_visible:I = 0x7f130589
+
+.field public static path_password_strike_through:I = 0x7f13058a
+
+.field public static permission_changed_settings_is_required:I = 0x7f13058b
+
+.field public static permission_granted:I = 0x7f13058c
+
+.field public static permission_not_granted:I = 0x7f13058d
+
+.field public static permissions_subtitle:I = 0x7f13058e
+
+.field public static permissions_summary:I = 0x7f13058f
+
+.field public static permissions_title:I = 0x7f130590
+
+.field public static persian_iran:I = 0x7f130591
+
+.field public static persistent_notification_summary:I = 0x7f130592
+
+.field public static persistent_notification_title:I = 0x7f130593
+
+.field public static pie:I = 0x7f130594
+
+.field public static pie_advanced_settings_size_summary:I = 0x7f130595
+
+.field public static pie_animation:I = 0x7f130596
+
+.field public static pie_appearance:I = 0x7f130597
+
+.field public static pie_menu_color_title:I = 0x7f130598
+
+.field public static pie_menu_inner_radius_summary:I = 0x7f130599
+
+.field public static pie_menu_inner_radius_title:I = 0x7f13059a
+
+.field public static pie_menu_outer_radius_summary:I = 0x7f13059b
+
+.field public static pie_menu_outer_radius_title:I = 0x7f13059c
+
+.field public static pie_settings:I = 0x7f13059d
+
+.field public static pie_settings_behaviour_subtitle:I = 0x7f13059e
+
+.field public static pie_settings_size_subtitle:I = 0x7f13059f
+
+.field public static pie_shortcut_image:I = 0x7f1305a0
+
+.field public static pin_shortcut_not_supported:I = 0x7f1305a1
+
+.field public static play_store:I = 0x7f1305a2
+
+.field public static playstore:I = 0x7f1305a3
+
+.field public static please_activate_at_least_one_area:I = 0x7f1305a4
+
+.field public static please_choose_a_layout:I = 0x7f1305a5
+
+.field public static please_click_here_to_activate_it:I = 0x7f1305a6
+
+.field public static please_consider_purchasing_the_pro_version:I = 0x7f1305a7
+
+.field public static please_enable_app_before_continuing:I = 0x7f1305a8
+
+.field public static please_rate:I = 0x7f1305a9
+
+.field public static please_wait:I = 0x7f1305aa
+
+.field public static points_recorded:I = 0x7f1305ab
+
+.field public static polish:I = 0x7f1305ac
+
+.field public static portuguese:I = 0x7f1305ad
+
+.field public static position_bottom_center_horizontal:I = 0x7f1305ae
+
+.field public static position_bottom_left:I = 0x7f1305af
+
+.field public static position_center_horizontal_vertical:I = 0x7f1305b0
+
+.field public static position_follow_touch:I = 0x7f1305b1
+
+.field public static position_left_center_vertical:I = 0x7f1305b2
+
+.field public static position_right_bottom:I = 0x7f1305b3
+
+.field public static position_right_center_vertical:I = 0x7f1305b4
+
+.field public static position_top_center_horizontal:I = 0x7f1305b5
+
+.field public static position_top_left:I = 0x7f1305b6
+
+.field public static position_top_right:I = 0x7f1305b7
+
+.field public static post_notification_permission:I = 0x7f1305b8
+
+.field public static power_off_dialog:I = 0x7f1305b9
+
+.field public static poweramp:I = 0x7f1305ba
+
+.field public static pref_badge_summary_none:I = 0x7f1305bb
+
+.field public static preference_copied:I = 0x7f1305bc
+
+.field public static preferences:I = 0x7f1305bd
+
+.field public static prefs_actual_language_title:I = 0x7f1305be
+
+.field public static prefs_block_physical_buttons_explanation:I = 0x7f1305bf
+
+.field public static prefs_block_physical_buttons_title:I = 0x7f1305c0
+
+.field public static prefs_language_title:I = 0x7f1305c1
+
+.field public static prefs_secure_permission_explanation:I = 0x7f1305c2
+
+.field public static prefs_secure_permission_explanation_v30:I = 0x7f1305c3
+
+.field public static prefs_themes_category_title:I = 0x7f1305c4
+
+.field public static prefs_themes_item_actual_title:I = 0x7f1305c5
+
+.field public static preset_curve_left_right_summary:I = 0x7f1305c6
+
+.field public static preset_curve_left_right_title:I = 0x7f1305c7
+
+.field public static preset_curve_left_right_wave_bottom_summary:I = 0x7f1305c8
+
+.field public static preset_curve_left_right_wave_bottom_title:I = 0x7f1305c9
+
+.field public static preset_pie_left_right_summary:I = 0x7f1305ca
+
+.field public static preset_pie_left_right_title:I = 0x7f1305cb
+
+.field public static preset_summary:I = 0x7f1305cc
+
+.field public static presets:I = 0x7f1305cd
+
+.field public static previous_app:I = 0x7f1305ce
+
+.field public static previous_app_native:I = 0x7f1305cf
+
+.field public static previous_app_root:I = 0x7f1305d0
+
+.field public static previous_app_shizuku:I = 0x7f1305d1
+
+.field public static priority_order_app_actions:I = 0x7f1305d2
+
+.field public static priority_order_app_default:I = 0x7f1305d3
+
+.field public static priority_order_summary:I = 0x7f1305d4
+
+.field public static priority_order_title:I = 0x7f1305d5
+
+.field public static privacy_description:I = 0x7f1305d6
+
+.field public static privacy_policy:I = 0x7f1305d7
+
+.field public static pro_feature_actions_desc:I = 0x7f1305d8
+
+.field public static pro_feature_actions_title:I = 0x7f1305d9
+
+.field public static pro_feature_cursor_appearance_desc:I = 0x7f1305da
+
+.field public static pro_feature_cursor_appearance_title:I = 0x7f1305db
+
+.field public static pro_feature_cursor_gestures_desc:I = 0x7f1305dc
+
+.field public static pro_feature_cursor_gestures_title:I = 0x7f1305dd
+
+.field public static pro_feature_custom_actions_desc:I = 0x7f1305de
+
+.field public static pro_feature_custom_actions_title:I = 0x7f1305df
+
+.field public static pro_feature_favorite_apps_desc:I = 0x7f1305e0
+
+.field public static pro_feature_favorite_apps_title:I = 0x7f1305e1
+
+.field public static pro_feature_icons_desc:I = 0x7f1305e2
+
+.field public static pro_feature_icons_title:I = 0x7f1305e3
+
+.field public static pro_feature_intents_desc:I = 0x7f1305e4
+
+.field public static pro_feature_intents_title:I = 0x7f1305e5
+
+.field public static pro_feature_menus_desc:I = 0x7f1305e6
+
+.field public static pro_feature_menus_title:I = 0x7f1305e7
+
+.field public static pro_feature_recent_apps_desc:I = 0x7f1305e8
+
+.field public static pro_feature_recent_apps_title:I = 0x7f1305e9
+
+.field public static pro_feature_root_shizuku_desc:I = 0x7f1305ea
+
+.field public static pro_feature_root_shizuku_title:I = 0x7f1305eb
+
+.field public static pro_feature_sliders_desc:I = 0x7f1305ec
+
+.field public static pro_feature_sliders_title:I = 0x7f1305ed
+
+.field public static pro_feature_support_desc:I = 0x7f1305ee
+
+.field public static pro_feature_support_title:I = 0x7f1305ef
+
+.field public static pro_feature_triggers_actions_desc:I = 0x7f1305f0
+
+.field public static pro_feature_triggers_actions_title:I = 0x7f1305f1
+
+.field public static pro_feature_triggers_desc:I = 0x7f1305f2
+
+.field public static pro_feature_triggers_title:I = 0x7f1305f3
+
+.field public static pro_hint_button:I = 0x7f1305f4
+
+.field public static pro_hint_text:I = 0x7f1305f5
+
+.field public static pro_hint_title:I = 0x7f1305f6
+
+.field public static pro_offer_details:I = 0x7f1305f7
+
+.field public static pro_offer_price_type:I = 0x7f1305f8
+
+.field public static pro_offer_title:I = 0x7f1305f9
+
+.field public static pro_offer_type:I = 0x7f1305fa
+
+.field public static pro_screen_subtitle:I = 0x7f1305fb
+
+.field public static pro_screen_title:I = 0x7f1305fc
+
+.field public static pro_trial_faq:I = 0x7f1305fd
+
+.field public static pro_trial_purchase:I = 0x7f1305fe
+
+.field public static pro_trial_remaining:I = 0x7f1305ff
+
+.field public static pro_trial_title:I = 0x7f130600
+
+.field public static pro_version:I = 0x7f130601
+
+.field public static pro_version_not_available_for_purchase:I = 0x7f130602
+
+.field public static progress_bar_color_and_transparency_summary:I = 0x7f130603
+
+.field public static progress_bar_color_and_transparency_title:I = 0x7f130604
+
+.field public static purchase_pro_advantage:I = 0x7f130605
+
+.field public static purchase_pro_advantage_list:I = 0x7f130606
+
+.field public static purchase_pro_done_summary:I = 0x7f130607
+
+.field public static question_accessibility_disabled:I = 0x7f130608
+
+.field public static question_accessibility_lag:I = 0x7f130609
+
+.field public static question_action_app_launch_is_not_working:I = 0x7f13060a
+
+.field public static question_app_limited_android_version_prior_nougat:I = 0x7f13060b
+
+.field public static question_constant_notification:I = 0x7f13060c
+
+.field public static question_could_not_find_answers_to_my_questions:I = 0x7f13060d
+
+.field public static question_cursor_not_working:I = 0x7f13060e
+
+.field public static question_custom_actions_stopped_working_app_update:I = 0x7f13060f
+
+.field public static question_custom_actions_stopped_working_language_swap:I = 0x7f130610
+
+.field public static quick_back_button:I = 0x7f130611
+
+.field public static quit:I = 0x7f130612
+
+.field public static range_end:I = 0x7f130613
+
+.field public static range_start:I = 0x7f130614
+
+.field public static reachability_window:I = 0x7f130615
+
+.field public static recent_apps:I = 0x7f130616
+
+.field public static recent_apps_actions_summary:I = 0x7f130617
+
+.field public static recent_apps_actions_title:I = 0x7f130618
+
+.field public static recent_apps_define_actions_summary:I = 0x7f130619
+
+.field public static recent_apps_define_actions_title:I = 0x7f13061a
+
+.field public static recent_apps_native:I = 0x7f13061b
+
+.field public static recent_apps_root:I = 0x7f13061c
+
+.field public static recent_apps_shizuku:I = 0x7f13061d
+
+.field public static recent_apps_size_appearance_summary:I = 0x7f13061e
+
+.field public static recent_apps_size_appearance_title:I = 0x7f13061f
+
+.field public static recent_apps_subtitle:I = 0x7f130620
+
+.field public static recent_apps_summary:I = 0x7f130621
+
+.field public static recent_apps_title:I = 0x7f130622
+
+.field public static recents_apps_click_action_title:I = 0x7f130623
+
+.field public static recents_apps_double_click_action_title:I = 0x7f130624
+
+.field public static recents_apps_long_click_action_title:I = 0x7f130625
+
+.field public static recents_apps_position_title:I = 0x7f130626
+
+.field public static record_action_1:I = 0x7f130627
+
+.field public static record_action_2:I = 0x7f130628
+
+.field public static record_action_3:I = 0x7f130629
+
+.field public static record_an_action_click_on_item:I = 0x7f13062a
+
+.field public static record_detected_gesture:I = 0x7f13062b
+
+.field public static record_detected_list:I = 0x7f13062c
+
+.field public static record_detected_message:I = 0x7f13062d
+
+.field public static record_detected_selected:I = 0x7f13062e
+
+.field public static record_detected_type_button:I = 0x7f13062f
+
+.field public static record_detected_type_checkbox:I = 0x7f130630
+
+.field public static record_detected_type_dropdown:I = 0x7f130631
+
+.field public static record_detected_type_field:I = 0x7f130632
+
+.field public static record_detected_type_image:I = 0x7f130633
+
+.field public static record_detected_type_item:I = 0x7f130634
+
+.field public static record_detected_type_radio:I = 0x7f130635
+
+.field public static record_detected_type_slider:I = 0x7f130636
+
+.field public static record_detected_type_switch:I = 0x7f130637
+
+.field public static record_last_click:I = 0x7f130638
+
+.field public static record_last_click_message:I = 0x7f130639
+
+.field public static record_nothing_found_message:I = 0x7f13063a
+
+.field public static record_nothing_found_title:I = 0x7f13063b
+
+.field public static record_scope_title:I = 0x7f13063c
+
+.field public static record_scope_touch_warning:I = 0x7f13063d
+
+.field public static record_scope_x:I = 0x7f13063e
+
+.field public static record_touch_action:I = 0x7f13063f
+
+.field public static record_touch_redo_message:I = 0x7f130640
+
+.field public static record_touch_start_message:I = 0x7f130641
+
+.field public static record_touch_start_title:I = 0x7f130642
+
+.field public static record_use_app:I = 0x7f130643
+
+.field public static record_use_app_message:I = 0x7f130644
+
+.field public static record_use_app_show:I = 0x7f130645
+
+.field public static recreate_db:I = 0x7f130646
+
+.field public static rectangle:I = 0x7f130647
+
+.field public static rectangle_with_round_corners:I = 0x7f130648
+
+.field public static recurring_bronze_price:I = 0x7f130649
+
+.field public static recurring_gold_price:I = 0x7f13064a
+
+.field public static recurring_price_format:I = 0x7f13064b
+
+.field public static recurring_silver_price:I = 0x7f13064c
+
+.field public static recurring_status_active:I = 0x7f13064d
+
+.field public static recurring_status_cancelled:I = 0x7f13064e
+
+.field public static recurring_status_none:I = 0x7f13064f
+
+.field public static recurring_tip_desc:I = 0x7f130650
+
+.field public static refresh_apps_title:I = 0x7f130651
+
+.field public static release:I = 0x7f130652
+
+.field public static release_friction_summary:I = 0x7f130653
+
+.field public static release_friction_title:I = 0x7f130654
+
+.field public static release_tension_summary:I = 0x7f130655
+
+.field public static release_tension_title:I = 0x7f130656
+
+.field public static remove:I = 0x7f130657
+
+.field public static remove_all_apps_from_recent_apps_root:I = 0x7f130658
+
+.field public static remove_all_apps_from_recent_apps_shizuku:I = 0x7f130659
+
+.field public static remove_and_kill:I = 0x7f13065a
+
+.field public static remove_current_app_from_recent_apps_root:I = 0x7f13065b
+
+.field public static remove_current_app_from_recent_apps_shizuku:I = 0x7f13065c
+
+.field public static remove_trigger_confirm:I = 0x7f13065d
+
+.field public static remove_trigger_title:I = 0x7f13065e
+
+.field public static reorganise_triggers:I = 0x7f13065f
+
+.field public static required_permission:I = 0x7f130660
+
+.field public static required_permissions:I = 0x7f130661
+
+.field public static reserve_at_least_x_percent:I = 0x7f130662
+
+.field public static reset:I = 0x7f130663
+
+.field public static reset_button:I = 0x7f130664
+
+.field public static reset_calibration:I = 0x7f130665
+
+.field public static resource_name:I = 0x7f130666
+
+.field public static resource_name_x:I = 0x7f130667
+
+.field public static response_accessibility_disabled:I = 0x7f130668
+
+.field public static response_accessibility_lag:I = 0x7f130669
+
+.field public static response_action_app_launch_is_not_working:I = 0x7f13066a
+
+.field public static response_app_limited_android_version_prior_nougat:I = 0x7f13066b
+
+.field public static response_constant_notification:I = 0x7f13066c
+
+.field public static response_could_not_find_answers_to_my_questions:I = 0x7f13066d
+
+.field public static response_cursor_not_working:I = 0x7f13066e
+
+.field public static response_custom_actions_stopped_working_app_update:I = 0x7f13066f
+
+.field public static response_custom_actions_stopped_working_language_swap:I = 0x7f130670
+
+.field public static restore:I = 0x7f130671
+
+.field public static restore_original_icon:I = 0x7f130672
+
+.field public static restore_purchase:I = 0x7f130673
+
+.field public static restore_purchase_not_found:I = 0x7f130674
+
+.field public static restore_purchase_pending:I = 0x7f130675
+
+.field public static restore_purchase_success:I = 0x7f130676
+
+.field public static restore_purchase_unverified:I = 0x7f130677
+
+.field public static resume:I = 0x7f130678
+
+.field public static retry:I = 0x7f130679
+
+.field public static revoke_permission_manually:I = 0x7f13067a
+
+.field public static revoke_permission_with_adb:I = 0x7f13067b
+
+.field public static revoke_permission_with_root:I = 0x7f13067c
+
+.field public static revoke_permission_with_shizuku:I = 0x7f13067d
+
+.field public static revoke_permission_with_write_secure_settings:I = 0x7f13067e
+
+.field public static right:I = 0x7f13067f
+
+.field public static right_menu_0_title:I = 0x7f130680
+
+.field public static right_menu_1_title:I = 0x7f130681
+
+.field public static right_menu_2_title:I = 0x7f130682
+
+.field public static right_menu_3_title:I = 0x7f130683
+
+.field public static right_side:I = 0x7f130684
+
+.field public static right_side_subtitle:I = 0x7f130685
+
+.field public static right_sub_menu_0_title:I = 0x7f130686
+
+.field public static right_sub_menu_1_title:I = 0x7f130687
+
+.field public static right_sub_menu_2_title:I = 0x7f130688
+
+.field public static right_sub_menu_3_title:I = 0x7f130689
+
+.field public static root_access_has_not_been_granted:I = 0x7f13068a
+
+.field public static root_command:I = 0x7f13068b
+
+.field public static root_commands:I = 0x7f13068c
+
+.field public static root_permission:I = 0x7f13068d
+
+.field public static root_permission_explanation:I = 0x7f13068e
+
+.field public static root_permission_or_system_write_permission:I = 0x7f13068f
+
+.field public static root_rights_fail:I = 0x7f130690
+
+.field public static root_shizuku_or_write_secure_settings_permission:I = 0x7f130691
+
+.field public static root_shizuku_or_write_secure_settings_permission_not_allowed:I = 0x7f130692
+
+.field public static root_version:I = 0x7f130693
+
+.field public static rows_favorite_apps_title:I = 0x7f130694
+
+.field public static rows_recent_apps_title:I = 0x7f130695
+
+.field public static russian:I = 0x7f130696
+
+.field public static save:I = 0x7f130697
+
+.field public static screen_center:I = 0x7f130698
+
+.field public static screen_rotation_0:I = 0x7f130699
+
+.field public static screen_rotation_180:I = 0x7f13069a
+
+.field public static screen_rotation_270:I = 0x7f13069b
+
+.field public static screen_rotation_90:I = 0x7f13069c
+
+.field public static screen_text_edit:I = 0x7f13069d
+
+.field public static screen_title:I = 0x7f13069e
+
+.field public static screen_title_edit:I = 0x7f13069f
+
+.field public static screen_title_x:I = 0x7f1306a0
+
+.field public static scroll_backward:I = 0x7f1306a1
+
+.field public static scroll_forward:I = 0x7f1306a2
+
+.field public static search:I = 0x7f1306a3
+
+.field public static search_menu_title:I = 0x7f1306a4
+
+.field public static searchbar_scrolling_view_behavior:I = 0x7f1306a5
+
+.field public static searchpreference_clear:I = 0x7f1306a6
+
+.field public static searchpreference_clear_history:I = 0x7f1306a7
+
+.field public static searchpreference_history_entry:I = 0x7f1306a8
+
+.field public static searchpreference_more:I = 0x7f1306a9
+
+.field public static searchpreference_no_results:I = 0x7f1306aa
+
+.field public static searchpreference_search:I = 0x7f1306ab
+
+.field public static searchview_clear_text_content_description:I = 0x7f1306ac
+
+.field public static searchview_navigation_content_description:I = 0x7f1306ad
+
+.field public static secondary_action_category_title:I = 0x7f1306ae
+
+.field public static secondary_action_distance_summary:I = 0x7f1306af
+
+.field public static secondary_action_distance_title:I = 0x7f1306b0
+
+.field public static secondary_action_waiting_time_summary:I = 0x7f1306b1
+
+.field public static secondary_action_waiting_time_title:I = 0x7f1306b2
+
+.field public static section_assistant:I = 0x7f1306b3
+
+.field public static section_badges:I = 0x7f1306b4
+
+.field public static section_brightness:I = 0x7f1306b5
+
+.field public static section_button_description:I = 0x7f1306b6
+
+.field public static section_button_media_player:I = 0x7f1306b7
+
+.field public static section_custom:I = 0x7f1306b8
+
+.field public static section_info:I = 0x7f1306b9
+
+.field public static section_navigation:I = 0x7f1306ba
+
+.field public static section_playback:I = 0x7f1306bb
+
+.field public static section_recurring_tip:I = 0x7f1306bc
+
+.field public static section_root_shizuku:I = 0x7f1306bd
+
+.field public static section_rotation:I = 0x7f1306be
+
+.field public static section_screen_system:I = 0x7f1306bf
+
+.field public static section_text:I = 0x7f1306c0
+
+.field public static section_tip:I = 0x7f1306c1
+
+.field public static section_toggles:I = 0x7f1306c2
+
+.field public static section_volume:I = 0x7f1306c3
+
+.field public static secure_settings_title:I = 0x7f1306c4
+
+.field public static seekbar_bottom:I = 0x7f1306c5
+
+.field public static seekbar_center:I = 0x7f1306c6
+
+.field public static seekbar_left:I = 0x7f1306c7
+
+.field public static seekbar_right:I = 0x7f1306c8
+
+.field public static seekbar_top:I = 0x7f1306c9
+
+.field public static seekbar_value:I = 0x7f1306ca
+
+.field public static select_action_below:I = 0x7f1306cb
+
+.field public static select_action_below_or_record_touch_action:I = 0x7f1306cc
+
+.field public static select_an_icon:I = 0x7f1306cd
+
+.field public static select_input_method:I = 0x7f1306ce
+
+.field public static select_one_of_x_actions_below:I = 0x7f1306cf
+
+.field public static select_one_of_x_actions_below_or_record_touch_action:I = 0x7f1306d0
+
+.field public static selected:I = 0x7f1306d1
+
+.field public static selected_menu:I = 0x7f1306d2
+
+.field public static send_log_body:I = 0x7f1306d3
+
+.field public static send_log_notification:I = 0x7f1306d4
+
+.field public static send_log_summary:I = 0x7f1306d5
+
+.field public static send_log_title:I = 0x7f1306d6
+
+.field public static send_mail:I = 0x7f1306d7
+
+.field public static service_activated_pending:I = 0x7f1306d8
+
+.field public static service_disabled:I = 0x7f1306d9
+
+.field public static service_enabled:I = 0x7f1306da
+
+.field public static service_hidden:I = 0x7f1306db
+
+.field public static service_hidden_pending:I = 0x7f1306dc
+
+.field public static service_status_loading_description:I = 0x7f1306dd
+
+.field public static service_status_running_summary:I = 0x7f1306de
+
+.field public static service_status_running_title:I = 0x7f1306df
+
+.field public static service_status_stopped_summary:I = 0x7f1306e0
+
+.field public static service_status_switch_description:I = 0x7f1306e1
+
+.field public static settings:I = 0x7f1306e2
+
+.field public static setup_adb_manually:I = 0x7f1306e3
+
+.field public static shizuku_cannot_be_reached:I = 0x7f1306e4
+
+.field public static shizuku_command:I = 0x7f1306e5
+
+.field public static shizuku_commands:I = 0x7f1306e6
+
+.field public static shizuku_is_not_enabled:I = 0x7f1306e7
+
+.field public static shizuku_is_not_installed:I = 0x7f1306e8
+
+.field public static shizuku_isn_t_ready_yet_please_try_again:I = 0x7f1306e9
+
+.field public static shizuku_permission:I = 0x7f1306ea
+
+.field public static shizuku_permission_denied:I = 0x7f1306eb
+
+.field public static shizuku_permission_explanation:I = 0x7f1306ec
+
+.field public static shizuku_permission_missing:I = 0x7f1306ed
+
+.field public static shizuku_service_stopped:I = 0x7f1306ee
+
+.field public static shizuku_service_stopped_description:I = 0x7f1306ef
+
+.field public static shizuku_version:I = 0x7f1306f0
+
+.field public static shizukus_malfunction:I = 0x7f1306f1
+
+.field public static shizukus_malfunction_long_text:I = 0x7f1306f2
+
+.field public static shizukus_malfunction_summary:I = 0x7f1306f3
+
+.field public static shortcut_blocked_app_opened:I = 0x7f1306f4
+
+.field public static shortcut_cursor_left_short:I = 0x7f1306f5
+
+.field public static shortcut_cursor_right_short:I = 0x7f1306f6
+
+.field public static shortcut_picker_blocked_by_android_hidden:I = 0x7f1306f7
+
+.field public static shortcut_picker_launcher_only_hidden:I = 0x7f1306f8
+
+.field public static shortcut_picker_pin_only_hidden:I = 0x7f1306f9
+
+.field public static shortcut_picker_returned_nothing:I = 0x7f1306fa
+
+.field public static shortcut_picker_unusable_hidden:I = 0x7f1306fb
+
+.field public static shortcut_start_short:I = 0x7f1306fc
+
+.field public static shortcut_stop_short:I = 0x7f1306fd
+
+.field public static shortcut_tile:I = 0x7f1306fe
+
+.field public static shortcuts:I = 0x7f1306ff
+
+.field public static show_current_app_in_recent_apps_summary:I = 0x7f130700
+
+.field public static show_current_app_in_recent_apps_title:I = 0x7f130701
+
+.field public static show_cursor_left:I = 0x7f130702
+
+.field public static show_cursor_right:I = 0x7f130703
+
+.field public static show_keyboard_options_summary:I = 0x7f130704
+
+.field public static show_keyboard_options_title:I = 0x7f130705
+
+.field public static show_navbar_for_blacklisted_apps_summary:I = 0x7f130706
+
+.field public static show_navbar_for_blacklisted_apps_title:I = 0x7f130707
+
+.field public static show_navbar_keyboard_summary:I = 0x7f130708
+
+.field public static show_navbar_keyboard_title:I = 0x7f130709
+
+.field public static show_unselected_waves_summary:I = 0x7f13070a
+
+.field public static show_unselected_waves_title:I = 0x7f13070b
+
+.field public static side_sheet_accessibility_pane_title:I = 0x7f13070c
+
+.field public static side_sheet_behavior:I = 0x7f13070d
+
+.field public static simple_click:I = 0x7f13070e
+
+.field public static size:I = 0x7f13070f
+
+.field public static size_preset_big:I = 0x7f130710
+
+.field public static size_preset_normal:I = 0x7f130711
+
+.field public static size_preset_small:I = 0x7f130712
+
+.field public static size_presets_title:I = 0x7f130713
+
+.field public static slider_appearance_summary:I = 0x7f130714
+
+.field public static slider_appearance_title:I = 0x7f130715
+
+.field public static slider_background_color_and_transparency_summary:I = 0x7f130716
+
+.field public static slider_background_color_and_transparency_title:I = 0x7f130717
+
+.field public static slider_close_summary:I = 0x7f130718
+
+.field public static slider_close_title:I = 0x7f130719
+
+.field public static slider_color_and_transparency_summary:I = 0x7f13071a
+
+.field public static slider_color_and_transparency_title:I = 0x7f13071b
+
+.field public static slider_icon_color_and_transparency_summary:I = 0x7f13071c
+
+.field public static slider_icon_color_and_transparency_title:I = 0x7f13071d
+
+.field public static slider_interaction_delay_summary:I = 0x7f13071e
+
+.field public static slider_interaction_delay_title:I = 0x7f13071f
+
+.field public static slider_label_summary:I = 0x7f130720
+
+.field public static slider_label_title:I = 0x7f130721
+
+.field public static slider_orientation_title:I = 0x7f130722
+
+.field public static slider_position_title:I = 0x7f130723
+
+.field public static snackbar_pane_title:I = 0x7f130724
+
+.field public static sorry_app_crashed:I = 0x7f130725
+
+.field public static sorry_app_crashed_you_can_help:I = 0x7f130726
+
+.field public static sorry_impossible_to_operate_in_this_environment:I = 0x7f130727
+
+.field public static sorry_shortcut_blocked_by_android:I = 0x7f130728
+
+.field public static sorry_shortcut_launcher_only:I = 0x7f130729
+
+.field public static sorry_shortcut_unavailable:I = 0x7f13072a
+
+.field public static sorry_something_seems_to_have_been_tampered_with:I = 0x7f13072b
+
+.field public static sorry_this_permission_is_required:I = 0x7f13072c
+
+.field public static sound:I = 0x7f13072d
+
+.field public static sound_and_vibration_cursor_subtitle:I = 0x7f13072e
+
+.field public static sound_and_vibration_cursor_summary:I = 0x7f13072f
+
+.field public static sound_and_vibration_cursor_title:I = 0x7f130730
+
+.field public static sound_and_vibration_favorite_apps_subtitle:I = 0x7f130731
+
+.field public static sound_and_vibration_favorite_apps_summary:I = 0x7f130732
+
+.field public static sound_and_vibration_favorite_apps_title:I = 0x7f130733
+
+.field public static sound_and_vibration_menu_subtitle:I = 0x7f130734
+
+.field public static sound_and_vibration_menu_summary:I = 0x7f130735
+
+.field public static sound_and_vibration_menu_title:I = 0x7f130736
+
+.field public static sound_and_vibration_recent_apps_subtitle:I = 0x7f130737
+
+.field public static sound_and_vibration_recent_apps_summary:I = 0x7f130738
+
+.field public static sound_and_vibration_recent_apps_title:I = 0x7f130739
+
+.field public static sound_and_vibration_trigger_subtitle:I = 0x7f13073a
+
+.field public static sound_and_vibration_trigger_summary:I = 0x7f13073b
+
+.field public static sound_and_vibration_trigger_title:I = 0x7f13073c
+
+.field public static spain:I = 0x7f13073d
+
+.field public static start:I = 0x7f13073e
+
+.field public static start_and_finish_must_have_a_minimum_distance:I = 0x7f13073f
+
+.field public static start_ubkitouch:I = 0x7f130740
+
+.field public static state_empty:I = 0x7f130741
+
+.field public static state_off:I = 0x7f130742
+
+.field public static state_on:I = 0x7f130743
+
+.field public static stats:I = 0x7f130744
+
+.field public static stats_summary:I = 0x7f130745
+
+.field public static stats_title:I = 0x7f130746
+
+.field public static status_bar_notification_info_overflow:I = 0x7f130747
+
+.field public static stop_ubkitouch:I = 0x7f130748
+
+.field public static sub_glowing_halo_effect_color_summary:I = 0x7f130749
+
+.field public static sub_glowing_halo_effect_color_title:I = 0x7f13074a
+
+.field public static sub_glowing_halo_effect_strength_summary:I = 0x7f13074b
+
+.field public static sub_glowing_halo_effect_strength_title:I = 0x7f13074c
+
+.field public static sub_menu:I = 0x7f13074d
+
+.field public static summary_collapsed_preference_list:I = 0x7f13074e
+
+.field public static support_prompt_button:I = 0x7f13074f
+
+.field public static support_prompt_button_dismiss:I = 0x7f130750
+
+.field public static support_prompt_summary:I = 0x7f130751
+
+.field public static support_prompt_summary_short:I = 0x7f130752
+
+.field public static support_prompt_title:I = 0x7f130753
+
+.field public static swipe:I = 0x7f130754
+
+.field public static swipe_and_hold:I = 0x7f130755
+
+.field public static swipe_bottom:I = 0x7f130756
+
+.field public static swipe_custom:I = 0x7f130757
+
+.field public static swipe_left:I = 0x7f130758
+
+.field public static swipe_right:I = 0x7f130759
+
+.field public static swipe_to_dismiss:I = 0x7f13075a
+
+.field public static swipe_top:I = 0x7f13075b
+
+.field public static switch_role:I = 0x7f13075c
+
+.field public static switch_theme:I = 0x7f13075d
+
+.field public static system_settings:I = 0x7f13075e
+
+.field public static system_write_permission:I = 0x7f13075f
+
+.field public static system_write_permission_not_allowed:I = 0x7f130760
+
+.field public static tab:I = 0x7f130761
+
+.field public static take_screenshot:I = 0x7f130762
+
+.field public static tap_to_open_settings:I = 0x7f130763
+
+.field public static target:I = 0x7f130764
+
+.field public static target_percent_to_be_tested:I = 0x7f130765
+
+.field public static target_sent_x:I = 0x7f130766
+
+.field public static tempate_has_been_applied_succesfully:I = 0x7f130767
+
+.field public static template:I = 0x7f130768
+
+.field public static template_percent:I = 0x7f130769
+
+.field public static temporarily_disable_triggers_10:I = 0x7f13076a
+
+.field public static temporarily_disable_triggers_30:I = 0x7f13076b
+
+.field public static temporarily_disable_triggers_5:I = 0x7f13076c
+
+.field public static temporarily_disable_triggers_x:I = 0x7f13076d
+
+.field public static test:I = 0x7f13076e
+
+.field public static test_button:I = 0x7f13076f
+
+.field public static test_switch_off:I = 0x7f130770
+
+.field public static test_switch_on:I = 0x7f130771
+
+.field public static text:I = 0x7f130772
+
+.field public static text_action_x:I = 0x7f130773
+
+.field public static the_address_has_been_copied_to_the_clipboard:I = 0x7f130774
+
+.field public static the_command_has_been_copied_to_the_clipboard:I = 0x7f130775
+
+.field public static the_following_action_has_been_found:I = 0x7f130776
+
+.field public static the_following_action_has_been_found_x1_y1_x2_y2:I = 0x7f130777
+
+.field public static the_following_action_has_been_found_x_y:I = 0x7f130778
+
+.field public static the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance:I = 0x7f130779
+
+.field public static the_service_has_been_activated_you_must_restart_the_device_for_this_to_take_effect:I = 0x7f13077a
+
+.field public static the_service_has_been_hidden_you_must_restart_the_device_for_this_to_take_effect:I = 0x7f13077b
+
+.field public static the_service_has_been_succesfully_started:I = 0x7f13077c
+
+.field public static the_service_is_not_yet_available_please_try_again:I = 0x7f13077d
+
+.field public static the_tile_has_been_successfully_added:I = 0x7f13077e
+
+.field public static the_tile_is_already_in_the_quick_settings:I = 0x7f13077f
+
+.field public static there_are_no_email_clients_installed:I = 0x7f130780
+
+.field public static this_action_is_irreversible_are_you_sure:I = 0x7f130781
+
+.field public static this_action_requires_access_to_the_telephone_to_function:I = 0x7f130782
+
+.field public static this_feature_is_not_supported:I = 0x7f130783
+
+.field public static this_icon_is_not_customizable:I = 0x7f130784
+
+.field public static this_option_is_unavailable_because_keep_accessibility_running:I = 0x7f130785
+
+.field public static this_procedure_will_adjust_the_brightness:I = 0x7f130786
+
+.field public static this_rotation_is_not_available_on_your_system:I = 0x7f130787
+
+.field public static thumb_color_and_transparency_summary:I = 0x7f130788
+
+.field public static thumb_color_and_transparency_title:I = 0x7f130789
+
+.field public static time_saved_daily_average:I = 0x7f13078a
+
+.field public static time_saved_empty:I = 0x7f13078b
+
+.field public static time_saved_explanation:I = 0x7f13078c
+
+.field public static time_saved_info_cd:I = 0x7f13078d
+
+.field public static time_saved_info_message:I = 0x7f13078e
+
+.field public static time_saved_info_ok:I = 0x7f13078f
+
+.field public static time_saved_info_title:I = 0x7f130790
+
+.field public static time_saved_label:I = 0x7f130791
+
+.field public static time_saved_reset_confirm:I = 0x7f130792
+
+.field public static time_saved_reset_message:I = 0x7f130793
+
+.field public static time_saved_reset_title:I = 0x7f130794
+
+.field public static time_saved_since:I = 0x7f130795
+
+.field public static time_saved_title:I = 0x7f130796
+
+.field public static tip_billing_unavailable:I = 0x7f130797
+
+.field public static tip_bronze_price:I = 0x7f130798
+
+.field public static tip_bronze_title:I = 0x7f130799
+
+.field public static tip_desc:I = 0x7f13079a
+
+.field public static tip_disclaimer:I = 0x7f13079b
+
+.field public static tip_error_generic:I = 0x7f13079c
+
+.field public static tip_error_manage_subscription:I = 0x7f13079d
+
+.field public static tip_error_not_ready:I = 0x7f13079e
+
+.field public static tip_error_product_unavailable:I = 0x7f13079f
+
+.field public static tip_error_retry:I = 0x7f1307a0
+
+.field public static tip_gold_price:I = 0x7f1307a1
+
+.field public static tip_gold_title:I = 0x7f1307a2
+
+.field public static tip_pending:I = 0x7f1307a3
+
+.field public static tip_silver_price:I = 0x7f1307a4
+
+.field public static tip_silver_title:I = 0x7f1307a5
+
+.field public static tip_thank_you:I = 0x7f1307a6
+
+.field public static tip_thank_you_recurring:I = 0x7f1307a7
+
+.field public static tips_summary:I = 0x7f1307a8
+
+.field public static tips_title:I = 0x7f1307a9
+
+.field public static title_tip_program:I = 0x7f1307aa
+
+.field public static to_customise_a_shortcut_icon_click_on_the_shortcut_icon_in_the_menu_actions_screen:I = 0x7f1307ab
+
+.field public static toggle_actions:I = 0x7f1307ac
+
+.field public static toggle_bluetooth:I = 0x7f1307ad
+
+.field public static toggle_brightness_mode:I = 0x7f1307ae
+
+.field public static toggle_flashlight:I = 0x7f1307af
+
+.field public static toggle_gps:I = 0x7f1307b0
+
+.field public static toggle_media_sound:I = 0x7f1307b1
+
+.field public static toggle_navigation_bar:I = 0x7f1307b2
+
+.field public static toggle_screen_autorotate:I = 0x7f1307b3
+
+.field public static toggle_sound:I = 0x7f1307b4
+
+.field public static toggle_sound_vibrate:I = 0x7f1307b5
+
+.field public static toggle_split_screen:I = 0x7f1307b6
+
+.field public static toggle_wifi:I = 0x7f1307b7
+
+.field public static tooltip_description:I = 0x7f1307b8
+
+.field public static tooltip_label:I = 0x7f1307b9
+
+.field public static top:I = 0x7f1307ba
+
+.field public static touch_action_x:I = 0x7f1307bb
+
+.field public static touch_point:I = 0x7f1307bc
+
+.field public static tracker_auto_click_after_each_move:I = 0x7f1307bd
+
+.field public static tracker_auto_click_none:I = 0x7f1307be
+
+.field public static tracker_auto_click_on_first_release:I = 0x7f1307bf
+
+.field public static tracker_auto_click_title:I = 0x7f1307c0
+
+.field public static tracker_auto_click_warning_trigger_tips:I = 0x7f1307c1
+
+.field public static tracker_click_effect_title:I = 0x7f1307c2
+
+.field public static tracker_click_outside_none:I = 0x7f1307c3
+
+.field public static tracker_click_outside_second_finger_none:I = 0x7f1307c4
+
+.field public static tracker_click_outside_second_finger_title:I = 0x7f1307c5
+
+.field public static tracker_click_outside_title:I = 0x7f1307c6
+
+.field public static tracker_color_and_transparency_auto_click_on_summary:I = 0x7f1307c7
+
+.field public static tracker_color_and_transparency_auto_click_on_title:I = 0x7f1307c8
+
+.field public static tracker_color_and_transparency_click_summary:I = 0x7f1307c9
+
+.field public static tracker_color_and_transparency_click_title:I = 0x7f1307ca
+
+.field public static tracker_color_and_transparency_long_click_summary:I = 0x7f1307cb
+
+.field public static tracker_color_and_transparency_long_click_title:I = 0x7f1307cc
+
+.field public static tracker_color_and_transparency_menu_summary:I = 0x7f1307cd
+
+.field public static tracker_color_and_transparency_menu_title:I = 0x7f1307ce
+
+.field public static tracker_color_and_transparency_summary:I = 0x7f1307cf
+
+.field public static tracker_color_and_transparency_title:I = 0x7f1307d0
+
+.field public static tracker_color_title:I = 0x7f1307d1
+
+.field public static tracker_countdown_appearance_dots:I = 0x7f1307d2
+
+.field public static tracker_countdown_appearance_none:I = 0x7f1307d3
+
+.field public static tracker_countdown_appearance_numbers:I = 0x7f1307d4
+
+.field public static tracker_countdown_appearance_title:I = 0x7f1307d5
+
+.field public static tracker_double_click_copy_text:I = 0x7f1307d6
+
+.field public static tracker_double_click_double_click:I = 0x7f1307d7
+
+.field public static tracker_double_click_menu:I = 0x7f1307d8
+
+.field public static tracker_double_click_none:I = 0x7f1307d9
+
+.field public static tracker_double_click_remove_cursor:I = 0x7f1307da
+
+.field public static tracker_double_click_switch_auto_click:I = 0x7f1307db
+
+.field public static tracker_double_click_title:I = 0x7f1307dc
+
+.field public static tracker_fling_effect_none:I = 0x7f1307dd
+
+.field public static tracker_fling_effect_overshoot:I = 0x7f1307de
+
+.field public static tracker_fling_effect_title:I = 0x7f1307df
+
+.field public static tracker_fling_sensitivity_summary:I = 0x7f1307e0
+
+.field public static tracker_fling_sensitivity_title:I = 0x7f1307e1
+
+.field public static tracker_glowing_halo_effect_category_title:I = 0x7f1307e2
+
+.field public static tracker_glowing_halo_effect_color_auto_click_on_summary:I = 0x7f1307e3
+
+.field public static tracker_glowing_halo_effect_color_auto_click_on_title:I = 0x7f1307e4
+
+.field public static tracker_glowing_halo_effect_color_click_summary:I = 0x7f1307e5
+
+.field public static tracker_glowing_halo_effect_color_click_title:I = 0x7f1307e6
+
+.field public static tracker_glowing_halo_effect_color_long_click_summary:I = 0x7f1307e7
+
+.field public static tracker_glowing_halo_effect_color_long_click_title:I = 0x7f1307e8
+
+.field public static tracker_glowing_halo_effect_color_summary:I = 0x7f1307e9
+
+.field public static tracker_glowing_halo_effect_color_title:I = 0x7f1307ea
+
+.field public static tracker_glowing_halo_effect_strength_auto_click_on_summary:I = 0x7f1307eb
+
+.field public static tracker_glowing_halo_effect_strength_auto_click_on_title:I = 0x7f1307ec
+
+.field public static tracker_glowing_halo_effect_strength_click_summary:I = 0x7f1307ed
+
+.field public static tracker_glowing_halo_effect_strength_click_title:I = 0x7f1307ee
+
+.field public static tracker_glowing_halo_effect_strength_long_click_summary:I = 0x7f1307ef
+
+.field public static tracker_glowing_halo_effect_strength_long_click_title:I = 0x7f1307f0
+
+.field public static tracker_glowing_halo_effect_strength_summary:I = 0x7f1307f1
+
+.field public static tracker_glowing_halo_effect_strength_title:I = 0x7f1307f2
+
+.field public static tracker_limit_screen_left_lower:I = 0x7f1307f3
+
+.field public static tracker_limit_screen_left_upper:I = 0x7f1307f4
+
+.field public static tracker_limit_screen_mode_title:I = 0x7f1307f5
+
+.field public static tracker_limit_screen_mode_touch:I = 0x7f1307f6
+
+.field public static tracker_limit_screen_mode_touch_and_click:I = 0x7f1307f7
+
+.field public static tracker_limit_screen_right_lower:I = 0x7f1307f8
+
+.field public static tracker_limit_screen_right_upper:I = 0x7f1307f9
+
+.field public static tracker_limit_screen_summary:I = 0x7f1307fa
+
+.field public static tracker_limit_screen_title:I = 0x7f1307fb
+
+.field public static tracker_limit_screen_zones_summary:I = 0x7f1307fc
+
+.field public static tracker_limit_screen_zones_title:I = 0x7f1307fd
+
+.field public static tracker_long_click_and_drag_drag:I = 0x7f1307fe
+
+.field public static tracker_long_click_and_drag_none:I = 0x7f1307ff
+
+.field public static tracker_long_click_and_drag_title:I = 0x7f130800
+
+.field public static tracker_long_click_click:I = 0x7f130801
+
+.field public static tracker_long_click_copy_text:I = 0x7f130802
+
+.field public static tracker_long_click_long_click:I = 0x7f130803
+
+.field public static tracker_long_click_menu:I = 0x7f130804
+
+.field public static tracker_long_click_none:I = 0x7f130805
+
+.field public static tracker_long_click_remove_cursor:I = 0x7f130806
+
+.field public static tracker_long_click_switch_auto_click:I = 0x7f130807
+
+.field public static tracker_long_click_title:I = 0x7f130808
+
+.field public static tracker_menu_color_title:I = 0x7f130809
+
+.field public static tracker_size_summary:I = 0x7f13080a
+
+.field public static tracker_size_title:I = 0x7f13080b
+
+.field public static trail_effect_title:I = 0x7f13080c
+
+.field public static translations:I = 0x7f13080d
+
+.field public static translations_description:I = 0x7f13080e
+
+.field public static translations_description_helper:I = 0x7f13080f
+
+.field public static translations_description_title:I = 0x7f130810
+
+.field public static translations_short:I = 0x7f130811
+
+.field public static trigger_actions:I = 0x7f130812
+
+.field public static trigger_actions_summary:I = 0x7f130813
+
+.field public static trigger_actions_title:I = 0x7f130814
+
+.field public static trigger_area_color_summary:I = 0x7f130815
+
+.field public static trigger_area_color_title:I = 0x7f130816
+
+.field public static trigger_area_height_ratio_summary:I = 0x7f130817
+
+.field public static trigger_area_height_ratio_title:I = 0x7f130818
+
+.field public static trigger_area_swipe_action_distance_summary:I = 0x7f130819
+
+.field public static trigger_area_swipe_action_distance_title:I = 0x7f13081a
+
+.field public static trigger_area_thickness_summary:I = 0x7f13081b
+
+.field public static trigger_area_thickness_title:I = 0x7f13081c
+
+.field public static trigger_area_width_ratio_summary:I = 0x7f13081d
+
+.field public static trigger_area_width_ratio_title:I = 0x7f13081e
+
+.field public static trigger_bottom_status_summary_disable:I = 0x7f13081f
+
+.field public static trigger_bottom_status_summary_enable:I = 0x7f130820
+
+.field public static trigger_bottom_status_title:I = 0x7f130821
+
+.field public static trigger_click_title:I = 0x7f130822
+
+.field public static trigger_delete_title:I = 0x7f130823
+
+.field public static trigger_double_click_title:I = 0x7f130824
+
+.field public static trigger_gestures_hint:I = 0x7f130825
+
+.field public static trigger_left_status_summary_disable:I = 0x7f130826
+
+.field public static trigger_left_status_summary_enable:I = 0x7f130827
+
+.field public static trigger_left_status_title:I = 0x7f130828
+
+.field public static trigger_long_click_title:I = 0x7f130829
+
+.field public static trigger_look_subtitle:I = 0x7f13082a
+
+.field public static trigger_look_summary:I = 0x7f13082b
+
+.field public static trigger_look_title:I = 0x7f13082c
+
+.field public static trigger_only:I = 0x7f13082d
+
+.field public static trigger_position_and_size_summary:I = 0x7f13082e
+
+.field public static trigger_position_and_size_title:I = 0x7f13082f
+
+.field public static trigger_right_status_summary_disable:I = 0x7f130830
+
+.field public static trigger_right_status_summary_enable:I = 0x7f130831
+
+.field public static trigger_right_status_title:I = 0x7f130832
+
+.field public static trigger_round_corner_summary:I = 0x7f130833
+
+.field public static trigger_round_corner_title:I = 0x7f130834
+
+.field public static trigger_second_action_after_waiting_time_summary:I = 0x7f130835
+
+.field public static trigger_second_action_after_waiting_time_title:I = 0x7f130836
+
+.field public static trigger_settings:I = 0x7f130837
+
+.field public static trigger_status_summary_disable:I = 0x7f130838
+
+.field public static trigger_status_summary_enable:I = 0x7f130839
+
+.field public static trigger_x_status_summary_disable:I = 0x7f13083a
+
+.field public static trigger_x_status_summary_enable:I = 0x7f13083b
+
+.field public static triggers_and_menus:I = 0x7f13083c
+
+.field public static triggers_keyboard_summary:I = 0x7f13083d
+
+.field public static triggers_keyboard_title:I = 0x7f13083e
+
+.field public static triggers_rotate_summary_off:I = 0x7f13083f
+
+.field public static triggers_rotate_summary_on:I = 0x7f130840
+
+.field public static triggers_rotate_title:I = 0x7f130841
+
+.field public static triggers_rotation_visibility_title:I = 0x7f130842
+
+.field public static triggers_shown_landscape:I = 0x7f130843
+
+.field public static triggers_shown_portrait:I = 0x7f130844
+
+.field public static triggers_shown_portrait_landscape:I = 0x7f130845
+
+.field public static turn_off_screen:I = 0x7f130846
+
+.field public static tuto10_description:I = 0x7f130847
+
+.field public static tuto10_title:I = 0x7f130848
+
+.field public static tuto1_description:I = 0x7f130849
+
+.field public static tuto1_description_2:I = 0x7f13084a
+
+.field public static tuto1_title:I = 0x7f13084b
+
+.field public static tuto2_description:I = 0x7f13084c
+
+.field public static tuto2_title:I = 0x7f13084d
+
+.field public static tuto3_description:I = 0x7f13084e
+
+.field public static tuto3_list:I = 0x7f13084f
+
+.field public static tuto3_title:I = 0x7f130850
+
+.field public static tuto4_description:I = 0x7f130851
+
+.field public static tuto5_description:I = 0x7f130852
+
+.field public static tuto5_description_2:I = 0x7f130853
+
+.field public static tuto5_title:I = 0x7f130854
+
+.field public static tuto6_switch_description:I = 0x7f130855
+
+.field public static tuto6_title:I = 0x7f130856
+
+.field public static tuto7_description:I = 0x7f130857
+
+.field public static tuto7_gesture_description:I = 0x7f130858
+
+.field public static tuto7_title:I = 0x7f130859
+
+.field public static tuto8_title:I = 0x7f13085a
+
+.field public static tuto8_use_app_description:I = 0x7f13085b
+
+.field public static tuto9_description:I = 0x7f13085c
+
+.field public static tuto9_description_2:I = 0x7f13085d
+
+.field public static tuto9_description_3:I = 0x7f13085e
+
+.field public static tuto9_title:I = 0x7f13085f
+
+.field public static tuto_accessibility_description_2:I = 0x7f130860
+
+.field public static tuto_accessibility_permission_description:I = 0x7f130861
+
+.field public static tuto_accessibility_title:I = 0x7f130862
+
+.field public static tuto_intro:I = 0x7f130863
+
+.field public static tuto_name:I = 0x7f130864
+
+.field public static tuto_name_alt:I = 0x7f130865
+
+.field public static tutorial_has_been_interrupted_do_you_want_to_resume:I = 0x7f130866
+
+.field public static tutorial_summary:I = 0x7f130867
+
+.field public static tutorial_title:I = 0x7f130868
+
+.field public static type_action:I = 0x7f130869
+
+.field public static type_click:I = 0x7f13086a
+
+.field public static ukranian:I = 0x7f13086b
+
+.field public static unable_to_connect_to_shizuku:I = 0x7f13086c
+
+.field public static unable_to_continue_free_version_limits_execution_for_x_app:I = 0x7f13086d
+
+.field public static unable_to_continue_free_version_limits_record_for_x_app:I = 0x7f13086e
+
+.field public static unable_to_continue_please_check_your_connection_before_trying_again:I = 0x7f13086f
+
+.field public static unable_to_found_preference:I = 0x7f130870
+
+.field public static unable_to_gain_root_access:I = 0x7f130871
+
+.field public static unable_to_generate_the_file_x:I = 0x7f130872
+
+.field public static unable_to_import_the_file:I = 0x7f130873
+
+.field public static unable_to_import_the_file_x:I = 0x7f130874
+
+.field public static unable_to_launch_the_appropriate_screen_please_open_manually:I = 0x7f130875
+
+.field public static unable_to_launch_this_shortcut_sorry_for_inconvenience:I = 0x7f130876
+
+.field public static unable_to_open_the_url:I = 0x7f130877
+
+.field public static unable_to_perform_the_action:I = 0x7f130878
+
+.field public static unable_to_perform_the_action_message_is_too_large:I = 0x7f130879
+
+.field public static unable_to_perform_the_action_sorry_for_inconvenience:I = 0x7f13087a
+
+.field public static unable_to_perform_this_action_android_version_n:I = 0x7f13087b
+
+.field public static unable_to_perform_this_action_position_seems_to_be_outside_limits_of_screen:I = 0x7f13087c
+
+.field public static unable_to_save_the_file:I = 0x7f13087d
+
+.field public static unable_to_share_the_file_x:I = 0x7f13087e
+
+.field public static unassigned:I = 0x7f13087f
+
+.field public static unfortunately_in_app_billing_unavailable:I = 0x7f130880
+
+.field public static unknown_error_encountered_:I = 0x7f130881
+
+.field public static upgrade_to_pro:I = 0x7f130882
+
+.field public static upper_left:I = 0x7f130883
+
+.field public static upper_right:I = 0x7f130884
+
+.field public static usage_stats_permission:I = 0x7f130885
+
+.field public static usage_stats_permission_not_allowed:I = 0x7f130886
+
+.field public static usb_debugging_enabled:I = 0x7f130887
+
+.field public static use_bottom_side_as_template:I = 0x7f130888
+
+.field public static use_left_side_as_template:I = 0x7f130889
+
+.field public static use_right_side_as_template:I = 0x7f13088a
+
+.field public static use_spring_summary:I = 0x7f13088b
+
+.field public static use_spring_title:I = 0x7f13088c
+
+.field public static use_system_default_vibration_pattern:I = 0x7f13088d
+
+.field public static use_to_alert_the_user_about_missing_settings:I = 0x7f13088e
+
+.field public static use_web_adb:I = 0x7f13088f
+
+.field public static used_by_action:I = 0x7f130890
+
+.field public static used_by_actions:I = 0x7f130891
+
+.field public static user_denied_shizuku_authorisation:I = 0x7f130892
+
+.field public static v7_preference_off:I = 0x7f130893
+
+.field public static v7_preference_on:I = 0x7f130894
+
+.field public static variant_group_collapsed:I = 0x7f130895
+
+.field public static variant_group_disable_triggers:I = 0x7f130896
+
+.field public static variant_group_expanded:I = 0x7f130897
+
+.field public static variant_group_kill_current_app:I = 0x7f130898
+
+.field public static variant_group_previous_app:I = 0x7f130899
+
+.field public static variant_group_recent_apps:I = 0x7f13089a
+
+.field public static variant_group_remove_all_from_recents:I = 0x7f13089b
+
+.field public static variant_group_remove_current_from_recents:I = 0x7f13089c
+
+.field public static version:I = 0x7f13089d
+
+.field public static vertical:I = 0x7f13089e
+
+.field public static vertical_move_sensitivity_summary:I = 0x7f13089f
+
+.field public static vertical_move_sensitivity_title:I = 0x7f1308a0
+
+.field public static vertical_trigger_position_title:I = 0x7f1308a1
+
+.field public static vibration_strength_summary:I = 0x7f1308a2
+
+.field public static vibration_strength_title:I = 0x7f1308a3
+
+.field public static view_coord:I = 0x7f1308a4
+
+.field public static voice_assitant:I = 0x7f1308a5
+
+.field public static volume_and_brightness_sliders_subtitle:I = 0x7f1308a6
+
+.field public static volume_and_brightness_sliders_summary:I = 0x7f1308a7
+
+.field public static volume_and_brightness_sliders_title:I = 0x7f1308a8
+
+.field public static volume_dnd_access_needed:I = 0x7f1308a9
+
+.field public static volume_feedback_none:I = 0x7f1308aa
+
+.field public static volume_feedback_show_ui:I = 0x7f1308ab
+
+.field public static volume_slider:I = 0x7f1308ac
+
+.field public static volume_slider_auto_selection_position_title:I = 0x7f1308ad
+
+.field public static volume_slider_selection_button_summary:I = 0x7f1308ae
+
+.field public static volume_slider_selection_button_title:I = 0x7f1308af
+
+.field public static waiting_google_play:I = 0x7f1308b0
+
+.field public static waiting_time_before_executing_action:I = 0x7f1308b1
+
+.field public static warning_navbar_hide_summary:I = 0x7f1308b2
+
+.field public static warning_navbar_hide_title:I = 0x7f1308b3
+
+.field public static warning_trigger_and_custom_actions_summary:I = 0x7f1308b4
+
+.field public static warning_trigger_and_custom_actions_title:I = 0x7f1308b5
+
+.field public static wave:I = 0x7f1308b6
+
+.field public static wave_amplitude_length_ratio_summary:I = 0x7f1308b7
+
+.field public static wave_amplitude_length_ratio_title:I = 0x7f1308b8
+
+.field public static wave_amplitude_width_ratio_summary:I = 0x7f1308b9
+
+.field public static wave_amplitude_width_ratio_title:I = 0x7f1308ba
+
+.field public static wave_appearance:I = 0x7f1308bb
+
+.field public static wave_settings:I = 0x7f1308bc
+
+.field public static wave_settings_animation_subtitle:I = 0x7f1308bd
+
+.field public static wave_settings_behaviour_subtitle:I = 0x7f1308be
+
+.field public static wave_settings_size_subtitle:I = 0x7f1308bf
+
+.field public static wave_size_length_ratio_summary:I = 0x7f1308c0
+
+.field public static wave_size_length_ratio_title:I = 0x7f1308c1
+
+.field public static wave_size_width_ratio_summary:I = 0x7f1308c2
+
+.field public static wave_size_width_ratio_title:I = 0x7f1308c3
+
+.field public static whats_new:I = 0x7f1308c4
+
+.field public static write_secure_settings:I = 0x7f1308c5
+
+.field public static write_secure_settings_not_granted:I = 0x7f1308c6
+
+.field public static write_secure_settings_permission_explanation:I = 0x7f1308c7
+
+.field public static write_secure_settings_permission_explanation_v30:I = 0x7f1308c8
+
+.field public static write_secure_settings_permission_not_allowed:I = 0x7f1308ca
+
+.field public static wrong_input:I = 0x7f1308cb
+
+.field public static x1_y1_x2_y2:I = 0x7f1308cc
+
+.field public static x_protected_apps:I = 0x7f1308cd
+
+.field public static x_requires_to_be_enable_in_protected_apps:I = 0x7f1308ce
+
+.field public static x_y:I = 0x7f1308cf
+
+.field public static you_already_own_this_item_please_restart_the_app:I = 0x7f1308d0
+
+.field public static you_can_delete_a_trigger_with_long_click_on_it:I = 0x7f1308d1
+
+.field public static you_can_duplicate_settings_from_one_side_to_another:I = 0x7f1308d2
+
+.field public static you_can_edit_icon_of_an_action_in_choose_action_menu_by_clicking_on_the_icon:I = 0x7f1308d3
+
+.field public static you_can_hide_triggers_in_edge_menu_trigger_look_color_and_transparency:I = 0x7f1308d4
+
+.field public static you_can_keep_the_cursor_on_screen_indefinitely:I = 0x7f1308d5
+
+.field public static you_can_long_click_and_drag_with_the_cursor:I = 0x7f1308d6
+
+.field public static you_can_modify_the_icon_of_a_shortcut_action_by_clicking_directly_on_the_icon_in_the_menu_below:I = 0x7f1308d7
+
+.field public static you_can_remove_an_application_from_the_list_of_recent_applications_by_long_clicking_on_its_icon:I = 0x7f1308d8
+
+.field public static you_need_to_enable_root_access_in_permissions:I = 0x7f1308d9
+
+.field public static you_need_to_enable_shizuku_access_in_permissions:I = 0x7f1308da
+
+.field public static you_seemed_to_enjoy_this_app:I = 0x7f1308db
+
+.field public static you_will_unlock_following_features:I = 0x7f1308dc
+
+.field public static your_distribution_is_inconsistent:I = 0x7f1308dd
+
+.field public static your_system_is_running_on_low_memory:I = 0x7f1308de

@@ -1,74 +1,110 @@
-.class public final Ld22;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final enum Ld22;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public a:Lgx0;
-
-.field public synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Lme;
-
-.field public d:I
+# static fields
+.field public static final synthetic cjea:[Ld22;
 
 
 # direct methods
-.method public constructor <init>(Lme;Lr40;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput-object p1, p0, Ld22;->c:Lme;
+    new-instance v0, Ld22;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lr40;-><init>(Lq40;)V
+    const-string v1, "CounterClockwise"
 
     .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance v1, Ld22;
+
+    .line 10
+    .line 11
+    const-string v2, "Clockwise"
+
+    .line 12
+    .line 13
+    const/4 v3, 0x1
+
+    .line 14
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 15
+    .line 16
+    .line 17
+    filled-new-array {v0, v1}, [Ld22;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    sput-object v0, Ld22;->cjea:[Ld22;
+
+    .line 22
+    .line 23
+    new-instance v0, Lxj0;
+
+    .line 24
+    .line 25
     return-void
 .end method
 
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method public static valueOf(Ljava/lang/String;)Ld22;
     .locals 1
 
     .line 1
-    iput-object p1, p0, Ld22;->b:Ljava/lang/Object;
+    const-class v0, Ld22;
 
     .line 2
     .line 3
-    iget p1, p0, Ld22;->d:I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
-    .line 7
-    or-int/2addr p1, v0
-
-    .line 8
-    iput p1, p0, Ld22;->d:I
-
-    .line 9
-    .line 10
-    iget-object p1, p0, Ld22;->c:Lme;
-
-    .line 11
-    .line 12
-    const/4 v0, 0x0
-
-    .line 13
-    invoke-virtual {p1, v0, p0}, Lme;->nvkl(Lgx0;Lr40;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
     move-result-object p0
 
-    .line 17
+    .line 7
+    check-cast p0, Ld22;
+
+    .line 8
+    .line 9
     return-object p0
+.end method
+
+.method public static values()[Ld22;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ld22;->cjea:[Ld22;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Ld22;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,426 +1,194 @@
-.class public final Lyi3;
-.super Landroid/view/WindowInsetsAnimation$Callback;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lyi3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public nvkl:Ljava/util/ArrayList;
-
-.field public rqym:Ljava/util/List;
-
-.field public final tfhs:Ljava/util/HashMap;
-
-.field public final xwzp:Lti3;
+# static fields
+.field public static final xwzp:Ljava/util/Map;
 
 
 # direct methods
-.method public constructor <init>(Lti3;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 11
 
     .line 1
-    iget v0, p1, Lti3;->mpow:I
+    const/high16 v0, 0x3f800000    # 1.0f
 
     .line 2
     .line 3
-    invoke-direct {p0, v0}, Landroid/view/WindowInsetsAnimation$Callback;-><init>(I)V
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 4
     .line 5
     .line 6
-    new-instance v0, Ljava/util/HashMap;
+    move-result-object v0
 
     .line 7
-    .line 8
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    sget-object v1, Lsc;->j:Lja3;
 
+    .line 8
     .line 9
+    new-instance v2, Ln12;
+
     .line 10
     .line 11
-    iput-object v0, p0, Lyi3;->tfhs:Ljava/util/HashMap;
-
-    .line 12
-    .line 13
-    iput-object p1, p0, Lyi3;->xwzp:Lti3;
-
-    .line 14
-    .line 15
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onEnd(Landroid/view/WindowInsetsAnimation;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lyi3;->xwzp:Lti3;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lyi3;->xwzp(Landroid/view/WindowInsetsAnimation;)Lbj3;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    invoke-virtual {v0, v1}, Lti3;->xwzp(Lbj3;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object p0, p0, Lyi3;->tfhs:Ljava/util/HashMap;
-
-    .line 11
-    .line 12
-    invoke-virtual {p0, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public final onPrepare(Landroid/view/WindowInsetsAnimation;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lyi3;->xwzp:Lti3;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lyi3;->xwzp(Landroid/view/WindowInsetsAnimation;)Lbj3;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    invoke-virtual {v0, p0}, Lti3;->rqym(Lbj3;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final onProgress(Landroid/view/WindowInsets;Ljava/util/List;)Landroid/view/WindowInsets;
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lyi3;->nvkl:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 6
-    .line 7
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v1
-
-    .line 11
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v2, v1, v0}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 12
     .line 13
     .line 14
-    iput-object v0, p0, Lyi3;->nvkl:Ljava/util/ArrayList;
+    sget-object v1, Lsc;->p:Lja3;
 
     .line 15
     .line 16
-    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+    new-instance v3, Ln12;
 
     .line 17
     .line 18
+    invoke-direct {v3, v1, v0}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 19
-    move-result-object v0
-
     .line 20
-    iput-object v0, p0, Lyi3;->rqym:Ljava/util/List;
-
     .line 21
-    .line 22
-    goto :goto_0
+    sget-object v1, Lsc;->o:Lja3;
 
+    .line 22
     .line 23
-    :cond_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+    new-instance v4, Ln12;
 
     .line 24
     .line 25
-    .line 26
-    :goto_0
-    invoke-interface {p2}, Ljava/util/List;->size()I
+    invoke-direct {v4, v1, v0}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 26
     .line 27
     .line 28
-    .line 29
-    move-result v0
+    sget-object v1, Lsc;->i:Lja3;
 
+    .line 29
     .line 30
-    add-int/lit8 v0, v0, -0x1
+    const v5, 0x3c23d70a    # 0.01f
 
     .line 31
     .line 32
-    :goto_1
-    if-ltz v0, :cond_1
-
     .line 33
-    .line 34
-    invoke-interface {p2, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-static {v5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
+    .line 34
     .line 35
     .line 36
+    move-result-object v5
+
     .line 37
-    move-result-object v1
+    move-object v6, v5
 
     .line 38
-    invoke-static {v1}, Lxi3;->cjea(Ljava/lang/Object;)Landroid/view/WindowInsetsAnimation;
+    new-instance v5, Ln12;
 
     .line 39
     .line 40
+    invoke-direct {v5, v1, v6}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 41
-    move-result-object v1
-
     .line 42
-    invoke-virtual {p0, v1}, Lyi3;->xwzp(Landroid/view/WindowInsetsAnimation;)Lbj3;
-
     .line 43
+    sget-object v1, Lsc;->q:Lja3;
+
     .line 44
     .line 45
-    move-result-object v2
+    new-instance v6, Ln12;
 
     .line 46
-    invoke-static {v1}, Lxi3;->xwzp(Landroid/view/WindowInsetsAnimation;)F
-
     .line 47
+    invoke-direct {v6, v1, v0}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 48
     .line 49
-    move-result v1
-
     .line 50
-    iget-object v3, v2, Lbj3;->xwzp:Laj3;
+    sget-object v1, Lsc;->m:Lja3;
 
     .line 51
     .line 52
-    invoke-virtual {v3, v1}, Laj3;->bgdu(F)V
+    new-instance v7, Ln12;
 
     .line 53
     .line 54
-    .line 55
-    iget-object v1, p0, Lyi3;->nvkl:Ljava/util/ArrayList;
+    invoke-direct {v7, v1, v0}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 55
     .line 56
     .line 57
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    sget-object v1, Lsc;->n:Lja3;
 
     .line 58
     .line 59
+    new-instance v8, Ln12;
+
     .line 60
-    add-int/lit8 v0, v0, -0x1
-
     .line 61
+    invoke-direct {v8, v1, v0}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
     .line 62
-    goto :goto_1
-
     .line 63
-    :cond_1
-    const/4 p2, 0x0
-
     .line 64
-    invoke-static {p2, p1}, Lvj3;->a(Landroid/view/View;Landroid/view/WindowInsets;)Lvj3;
+    sget-object v0, Lsc;->k:Lja3;
 
     .line 65
     .line 66
+    const v1, 0x3ecccccd    # 0.4f
+
     .line 67
-    move-result-object p1
-
     .line 68
-    iget-object p2, p0, Lyi3;->rqym:Ljava/util/List;
-
     .line 69
-    .line 70
-    iget-object p0, p0, Lyi3;->xwzp:Lti3;
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
+    .line 70
     .line 71
     .line 72
-    invoke-virtual {p0, p1, p2}, Lti3;->nvkl(Lvj3;Ljava/util/List;)Lvj3;
+    move-result-object v1
 
     .line 73
+    new-instance v9, Ln12;
+
     .line 74
     .line 75
-    move-result-object p0
+    invoke-direct {v9, v0, v1}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 76
-    invoke-virtual {p0}, Lvj3;->mpow()Landroid/view/WindowInsets;
-
     .line 77
     .line 78
+    sget-object v0, Lsc;->l:Lja3;
+
     .line 79
-    move-result-object p0
-
     .line 80
-    return-object p0
-.end method
+    new-instance v10, Ln12;
 
-.method public final onStart(Landroid/view/WindowInsetsAnimation;Landroid/view/WindowInsetsAnimation$Bounds;)Landroid/view/WindowInsetsAnimation$Bounds;
-    .locals 1
+    .line 81
+    .line 82
+    invoke-direct {v10, v0, v1}, Ln12;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    .line 1
-    invoke-virtual {p0, p1}, Lyi3;->xwzp(Landroid/view/WindowInsetsAnimation;)Lbj3;
+    .line 83
+    .line 84
+    .line 85
+    filled-new-array/range {v2 .. v10}, [Ln12;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    new-instance v0, Lh53;
-
-    .line 6
-    .line 7
-    invoke-direct {v0, p2}, Lh53;-><init>(Landroid/view/WindowInsetsAnimation$Bounds;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object p0, p0, Lyi3;->xwzp:Lti3;
-
-    .line 11
-    .line 12
-    invoke-virtual {p0, p1, v0}, Lti3;->tfhs(Lbj3;Lh53;)Lh53;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p0
-
-    .line 16
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 17
-    .line 18
-    .line 19
-    invoke-static {}, Lv0;->h()V
-
-    .line 20
-    .line 21
-    .line 22
-    iget-object p1, p0, Lh53;->mpow:Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    check-cast p1, Lm61;
-
-    .line 25
-    .line 26
-    invoke-virtual {p1}, Lm61;->bgdu()Landroid/graphics/Insets;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    iget-object p0, p0, Lh53;->a:Ljava/lang/Object;
-
-    .line 31
-    .line 32
-    check-cast p0, Lm61;
-
-    .line 33
-    .line 34
-    invoke-virtual {p0}, Lm61;->bgdu()Landroid/graphics/Insets;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p0
-
-    .line 38
-    invoke-static {p1, p0}, Lv0;->c(Landroid/graphics/Insets;Landroid/graphics/Insets;)Landroid/view/WindowInsetsAnimation$Bounds;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p0
-
-    .line 42
-    return-object p0
-.end method
-
-.method public final xwzp(Landroid/view/WindowInsetsAnimation;)Lbj3;
-    .locals 5
-
-    .line 1
-    iget-object p0, p0, Lyi3;->tfhs:Ljava/util/HashMap;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
+    .line 86
+    .line 87
+    .line 88
     move-result-object v0
 
-    .line 7
-    check-cast v0, Lbj3;
+    .line 89
+    invoke-static {v0}, Lkotlin/collections/MapsKt;->mapOf([Ln12;)Ljava/util/Map;
 
-    .line 8
-    .line 9
-    if-nez v0, :cond_0
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
 
-    .line 10
-    .line 11
-    new-instance v0, Lbj3;
+    .line 93
+    sput-object v0, Lyi3;->xwzp:Ljava/util/Map;
 
-    .line 12
-    .line 13
-    const/4 v1, 0x0
-
-    .line 14
-    const-wide/16 v2, 0x0
-
-    .line 15
-    .line 16
-    const/4 v4, 0x0
-
-    .line 17
-    invoke-direct {v0, v4, v1, v2, v3}, Lbj3;-><init>(ILandroid/view/animation/Interpolator;J)V
-
-    .line 18
-    .line 19
-    .line 20
-    new-instance v1, Lzi3;
-
-    .line 21
-    .line 22
-    invoke-direct {v1, p1}, Lzi3;-><init>(Landroid/view/WindowInsetsAnimation;)V
-
-    .line 23
-    .line 24
-    .line 25
-    iput-object v1, v0, Lbj3;->xwzp:Laj3;
-
-    .line 26
-    .line 27
-    invoke-virtual {p0, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 28
-    .line 29
-    .line 30
-    :cond_0
-    return-object v0
+    .line 94
+    .line 95
+    return-void
 .end method

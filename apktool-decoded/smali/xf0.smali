@@ -1,250 +1,32 @@
-.class public final enum Lxf0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lxf0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final enum a:Lxf0;
-
-.field public static final synthetic b:[Lxf0;
-
-.field public static final enum mpow:Lxf0;
-
-
-# instance fields
-.field public final cjea:Ljava/util/concurrent/TimeUnit;
+.field public static final xwzp:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 10
-
-    .line 1
-    new-instance v0, Lxf0;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    sget-object v2, Ljava/util/concurrent/TimeUnit;->NANOSECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 5
-    .line 6
-    const-string v3, "NANOSECONDS"
-
-    .line 7
-    .line 8
-    invoke-direct {v0, v3, v1, v2}, Lxf0;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-
-    .line 9
-    .line 10
-    .line 11
-    sput-object v0, Lxf0;->mpow:Lxf0;
-
-    .line 12
-    .line 13
-    new-instance v1, Lxf0;
-
-    .line 14
-    .line 15
-    const/4 v2, 0x1
-
-    .line 16
-    sget-object v3, Ljava/util/concurrent/TimeUnit;->MICROSECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 17
-    .line 18
-    const-string v4, "MICROSECONDS"
-
-    .line 19
-    .line 20
-    invoke-direct {v1, v4, v2, v3}, Lxf0;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-
-    .line 21
-    .line 22
-    .line 23
-    new-instance v2, Lxf0;
-
-    .line 24
-    .line 25
-    const/4 v3, 0x2
-
-    .line 26
-    sget-object v4, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 27
-    .line 28
-    const-string v5, "MILLISECONDS"
-
-    .line 29
-    .line 30
-    invoke-direct {v2, v5, v3, v4}, Lxf0;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-
-    .line 31
-    .line 32
-    .line 33
-    sput-object v2, Lxf0;->a:Lxf0;
-
-    .line 34
-    .line 35
-    new-instance v3, Lxf0;
-
-    .line 36
-    .line 37
-    const/4 v4, 0x3
-
-    .line 38
-    sget-object v5, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 39
-    .line 40
-    const-string v6, "SECONDS"
-
-    .line 41
-    .line 42
-    invoke-direct {v3, v6, v4, v5}, Lxf0;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-
-    .line 43
-    .line 44
-    .line 45
-    new-instance v4, Lxf0;
-
-    .line 46
-    .line 47
-    const/4 v5, 0x4
-
-    .line 48
-    sget-object v6, Ljava/util/concurrent/TimeUnit;->MINUTES:Ljava/util/concurrent/TimeUnit;
-
-    .line 49
-    .line 50
-    const-string v7, "MINUTES"
-
-    .line 51
-    .line 52
-    invoke-direct {v4, v7, v5, v6}, Lxf0;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-
-    .line 53
-    .line 54
-    .line 55
-    new-instance v5, Lxf0;
-
-    .line 56
-    .line 57
-    const/4 v6, 0x5
-
-    .line 58
-    sget-object v7, Ljava/util/concurrent/TimeUnit;->HOURS:Ljava/util/concurrent/TimeUnit;
-
-    .line 59
-    .line 60
-    const-string v8, "HOURS"
-
-    .line 61
-    .line 62
-    invoke-direct {v5, v8, v6, v7}, Lxf0;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-
-    .line 63
-    .line 64
-    .line 65
-    new-instance v6, Lxf0;
-
-    .line 66
-    .line 67
-    const/4 v7, 0x6
-
-    .line 68
-    sget-object v8, Ljava/util/concurrent/TimeUnit;->DAYS:Ljava/util/concurrent/TimeUnit;
-
-    .line 69
-    .line 70
-    const-string v9, "DAYS"
-
-    .line 71
-    .line 72
-    invoke-direct {v6, v9, v7, v8}, Lxf0;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-
-    .line 73
-    .line 74
-    .line 75
-    filled-new-array/range {v0 .. v6}, [Lxf0;
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-object v0
-
-    .line 79
-    sput-object v0, Lxf0;->b:[Lxf0;
-
-    .line 80
-    .line 81
-    new-instance v0, Lej0;
-
-    .line 82
-    .line 83
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Lxf0;->cjea:Ljava/util/concurrent/TimeUnit;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lxf0;
     .locals 1
 
     .line 1
-    const-class v0, Lxf0;
+    const/high16 v0, -0x67000000
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-static {v0}, Landroid/graphics/Color;->alpha(I)I
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    move-result v0
 
     .line 7
-    check-cast p0, Lxf0;
+    sput v0, Lxf0;->xwzp:I
 
     .line 8
     .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lxf0;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lxf0;->b:[Lxf0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lxf0;
-
-    .line 8
-    .line 9
-    return-object v0
+    return-void
 .end method

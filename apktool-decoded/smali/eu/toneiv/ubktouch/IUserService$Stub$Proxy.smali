@@ -1,6 +1,6 @@
 .class Leu/toneiv/ubktouch/IUserService$Stub$Proxy;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Leu/toneiv/ubktouch/IUserService;
@@ -797,7 +797,7 @@
         value = {
             "(IZ)",
             "Ljava/util/List<",
-            "Lkk;",
+            "Lmk;",
             ">;"
         }
     .end annotation
@@ -859,7 +859,7 @@
     .line 28
     .line 29
     .line 30
-    sget-object p0, Lkk;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object p0, Lmk;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 31
     .line 32
@@ -1516,7 +1516,7 @@
     throw p0
 .end method
 
-.method public previousApp()Lkk;
+.method public previousApp()Lmk;
     .locals 4
 
     .line 1
@@ -1567,7 +1567,7 @@
     .line 23
     .line 24
     .line 25
-    sget-object p0, Lkk;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object p0, Lmk;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 26
     .line 27
@@ -1599,7 +1599,7 @@
 
     .line 39
     :goto_0
-    check-cast p0, Lkk;
+    check-cast p0, Lmk;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

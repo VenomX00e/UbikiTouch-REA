@@ -1,267 +1,75 @@
-.class public final enum Lrr3;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lrr3;
+.super Lms3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final enum a:Lrr3;
+.field private static final zzb:Lrr3;
 
-.field public static final enum b:Lrr3;
 
-.field public static final enum c:Lrr3;
-
-.field public static final enum cjea:Lrr3;
-
-.field public static final enum d:Lrr3;
-
-.field public static final enum e:Lrr3;
-
-.field public static final enum f:Lrr3;
-
-.field public static final enum g:Lrr3;
-
-.field public static final enum h:Lrr3;
-
-.field public static final synthetic i:[Lrr3;
-
-.field public static final enum mpow:Lrr3;
+# instance fields
+.field private zzd:Lqs3;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 12
+    .locals 2
 
     .line 1
     new-instance v0, Lrr3;
 
     .line 2
     .line 3
-    const-string v1, "VOID"
+    invoke-direct {v0}, Lrr3;-><init>()V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    sput-object v0, Lrr3;->zzb:Lrr3;
 
     .line 7
     .line 8
+    const-class v1, Lrr3;
+
     .line 9
-    sput-object v0, Lrr3;->cjea:Lrr3;
-
     .line 10
-    .line 11
-    new-instance v1, Lrr3;
+    invoke-static {v1, v0}, Lms3;->cjea(Ljava/lang/Class;Lms3;)V
 
+    .line 11
     .line 12
     .line 13
-    const-string v2, "INT"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lrr3;->mpow:Lrr3;
-
-    .line 20
-    .line 21
-    new-instance v2, Lrr3;
-
-    .line 22
-    .line 23
-    const-string v3, "LONG"
-
-    .line 24
-    .line 25
-    const/4 v4, 0x2
-
-    .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v2, Lrr3;->a:Lrr3;
-
-    .line 30
-    .line 31
-    new-instance v3, Lrr3;
-
-    .line 32
-    .line 33
-    const-string v4, "FLOAT"
-
-    .line 34
-    .line 35
-    const/4 v5, 0x3
-
-    .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v3, Lrr3;->b:Lrr3;
-
-    .line 40
-    .line 41
-    new-instance v4, Lrr3;
-
-    .line 42
-    .line 43
-    const-string v5, "DOUBLE"
-
-    .line 44
-    .line 45
-    const/4 v6, 0x4
-
-    .line 46
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v4, Lrr3;->c:Lrr3;
-
-    .line 50
-    .line 51
-    new-instance v5, Lrr3;
-
-    .line 52
-    .line 53
-    const-string v6, "BOOLEAN"
-
-    .line 54
-    .line 55
-    const/4 v7, 0x5
-
-    .line 56
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 57
-    .line 58
-    .line 59
-    sput-object v5, Lrr3;->d:Lrr3;
-
-    .line 60
-    .line 61
-    new-instance v6, Lrr3;
-
-    .line 62
-    .line 63
-    const-string v7, "STRING"
-
-    .line 64
-    .line 65
-    const/4 v8, 0x6
-
-    .line 66
-    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 67
-    .line 68
-    .line 69
-    sput-object v6, Lrr3;->e:Lrr3;
-
-    .line 70
-    .line 71
-    new-instance v7, Lrr3;
-
-    .line 72
-    .line 73
-    sget-object v8, Lar3;->mpow:Lbr3;
-
-    .line 74
-    .line 75
-    const-string v8, "BYTE_STRING"
-
-    .line 76
-    .line 77
-    const/4 v9, 0x7
-
-    .line 78
-    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 79
-    .line 80
-    .line 81
-    sput-object v7, Lrr3;->f:Lrr3;
-
-    .line 82
-    .line 83
-    new-instance v8, Lrr3;
-
-    .line 84
-    .line 85
-    const-string v9, "ENUM"
-
-    .line 86
-    .line 87
-    const/16 v10, 0x8
-
-    .line 88
-    .line 89
-    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 90
-    .line 91
-    .line 92
-    sput-object v8, Lrr3;->g:Lrr3;
-
-    .line 93
-    .line 94
-    new-instance v9, Lrr3;
-
-    .line 95
-    .line 96
-    const-string v10, "MESSAGE"
-
-    .line 97
-    .line 98
-    const/16 v11, 0x9
-
-    .line 99
-    .line 100
-    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 101
-    .line 102
-    .line 103
-    sput-object v9, Lrr3;->h:Lrr3;
-
-    .line 104
-    .line 105
-    filled-new-array/range {v0 .. v9}, [Lrr3;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object v0
-
-    .line 109
-    sput-object v0, Lrr3;->i:[Lrr3;
-
-    .line 110
-    .line 111
     return-void
 .end method
 
-.method public static values()[Lrr3;
+.method public constructor <init>()V
     .locals 1
 
     .line 1
-    sget-object v0, Lrr3;->i:[Lrr3;
+    invoke-direct {p0}, Lms3;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {v0}, [Lrr3;->clone()Ljava/lang/Object;
+    .line 4
+    sget-object v0, Lbt3;->c:Lbt3;
+
+    .line 5
+    .line 6
+    iput-object v0, p0, Lrr3;->zzd:Lqs3;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static k()Lqr3;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lrr3;->zzb:Lrr3;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lms3;->d()Lls3;
 
     .line 4
     .line 5
@@ -269,9 +77,467 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, [Lrr3;
+    check-cast v0, Lqr3;
 
     .line 8
     .line 9
     return-object v0
+.end method
+
+.method public static l(Lrr3;Ljava/util/ArrayList;)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lrr3;->zzd:Lqs3;
+
+    .line 2
+    .line 3
+    move-object v1, v0
+
+    .line 4
+    check-cast v1, Las3;
+
+    .line 5
+    .line 6
+    iget-boolean v1, v1, Las3;->cjea:Z
+
+    .line 7
+    .line 8
+    if-nez v1, :cond_0
+
+    .line 9
+    .line 10
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    add-int/2addr v1, v1
+
+    .line 15
+    invoke-interface {v0, v1}, Lqs3;->nvkl(I)Lqs3;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    iput-object v0, p0, Lrr3;->zzd:Lqs3;
+
+    .line 20
+    .line 21
+    :cond_0
+    iget-object p0, p0, Lrr3;->zzd:Lqs3;
+
+    .line 22
+    .line 23
+    invoke-interface {p1}, Ljava/util/Collection;->size()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    instance-of v1, p0, Ljava/util/ArrayList;
+
+    .line 28
+    .line 29
+    if-eqz v1, :cond_1
+
+    .line 30
+    .line 31
+    move-object v1, p0
+
+    .line 32
+    check-cast v1, Ljava/util/ArrayList;
+
+    .line 33
+    .line 34
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v2
+
+    .line 38
+    add-int/2addr v2, v0
+
+    .line 39
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->ensureCapacity(I)V
+
+    .line 40
+    .line 41
+    .line 42
+    goto :goto_1
+
+    .line 43
+    :cond_1
+    instance-of v1, p0, Lbt3;
+
+    .line 44
+    .line 45
+    if-eqz v1, :cond_5
+
+    .line 46
+    .line 47
+    move-object v1, p0
+
+    .line 48
+    check-cast v1, Lbt3;
+
+    .line 49
+    .line 50
+    iget v2, v1, Lbt3;->a:I
+
+    .line 51
+    .line 52
+    add-int/2addr v2, v0
+
+    .line 53
+    iget-object v0, v1, Lbt3;->mpow:[Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    array-length v0, v0
+
+    .line 56
+    if-gt v2, v0, :cond_2
+
+    .line 57
+    .line 58
+    goto :goto_1
+
+    .line 59
+    :cond_2
+    const/16 v3, 0xa
+
+    .line 60
+    .line 61
+    if-eqz v0, :cond_4
+
+    .line 62
+    .line 63
+    :goto_0
+    if-ge v0, v2, :cond_3
+
+    .line 64
+    .line 65
+    mul-int/lit8 v0, v0, 0x3
+
+    .line 66
+    .line 67
+    div-int/lit8 v0, v0, 0x2
+
+    .line 68
+    .line 69
+    add-int/lit8 v0, v0, 0x1
+
+    .line 70
+    .line 71
+    invoke-static {v0, v3}, Ljava/lang/Math;->max(II)I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v0
+
+    .line 75
+    goto :goto_0
+
+    .line 76
+    :cond_3
+    iget-object v2, v1, Lbt3;->mpow:[Ljava/lang/Object;
+
+    .line 77
+    .line 78
+    invoke-static {v2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v0
+
+    .line 82
+    iput-object v0, v1, Lbt3;->mpow:[Ljava/lang/Object;
+
+    .line 83
+    .line 84
+    goto :goto_1
+
+    .line 85
+    :cond_4
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    .line 86
+    .line 87
+    .line 88
+    move-result v0
+
+    .line 89
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 90
+    .line 91
+    iput-object v0, v1, Lbt3;->mpow:[Ljava/lang/Object;
+
+    .line 92
+    .line 93
+    :cond_5
+    :goto_1
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 94
+    .line 95
+    .line 96
+    move-result v0
+
+    .line 97
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    .line 98
+    .line 99
+    .line 100
+    move-result v1
+
+    .line 101
+    const/4 v2, 0x0
+
+    .line 102
+    :goto_2
+    if-ge v2, v1, :cond_8
+
+    .line 103
+    .line 104
+    invoke-interface {p1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v3
+
+    .line 108
+    if-nez v3, :cond_7
+
+    .line 109
+    .line 110
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 111
+    .line 112
+    .line 113
+    move-result p1
+
+    .line 114
+    sub-int/2addr p1, v0
+
+    .line 115
+    const-string v1, "Element at index "
+
+    .line 116
+    .line 117
+    const-string v2, " is null."
+
+    .line 118
+    .line 119
+    invoke-static {p1, v1, v2}, Lvw1;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 120
+    .line 121
+    .line 122
+    move-result-object p1
+
+    .line 123
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 124
+    .line 125
+    .line 126
+    move-result v1
+
+    .line 127
+    :goto_3
+    add-int/lit8 v1, v1, -0x1
+
+    .line 128
+    .line 129
+    if-lt v1, v0, :cond_6
+
+    .line 130
+    .line 131
+    invoke-interface {p0, v1}, Ljava/util/List;->remove(I)Ljava/lang/Object;
+
+    .line 132
+    .line 133
+    .line 134
+    goto :goto_3
+
+    .line 135
+    :cond_6
+    invoke-static {p1}, Ld52;->b(Ljava/lang/String;)V
+
+    .line 136
+    .line 137
+    .line 138
+    return-void
+
+    .line 139
+    :cond_7
+    invoke-interface {p0, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 140
+    .line 141
+    .line 142
+    add-int/lit8 v2, v2, 0x1
+
+    .line 143
+    .line 144
+    goto :goto_2
+
+    .line 145
+    :cond_8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c(I)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    add-int/lit8 p1, p1, -0x1
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_4
+
+    .line 4
+    .line 5
+    const/4 p0, 0x2
+
+    .line 6
+    if-eq p1, p0, :cond_3
+
+    .line 7
+    .line 8
+    const/4 p0, 0x3
+
+    .line 9
+    if-eq p1, p0, :cond_2
+
+    .line 10
+    .line 11
+    const/4 p0, 0x4
+
+    .line 12
+    if-eq p1, p0, :cond_1
+
+    .line 13
+    .line 14
+    const/4 p0, 0x5
+
+    .line 15
+    if-ne p1, p0, :cond_0
+
+    .line 16
+    .line 17
+    sget-object p0, Lrr3;->zzb:Lrr3;
+
+    .line 18
+    .line 19
+    return-object p0
+
+    .line 20
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 21
+    throw p0
+
+    .line 22
+    :cond_1
+    new-instance p0, Lqr3;
+
+    .line 23
+    .line 24
+    sget-object p1, Lrr3;->zzb:Lrr3;
+
+    .line 25
+    .line 26
+    invoke-direct {p0, p1}, Lls3;-><init>(Lms3;)V
+
+    .line 27
+    .line 28
+    .line 29
+    return-object p0
+
+    .line 30
+    :cond_2
+    new-instance p0, Lrr3;
+
+    .line 31
+    .line 32
+    invoke-direct {p0}, Lrr3;-><init>()V
+
+    .line 33
+    .line 34
+    .line 35
+    return-object p0
+
+    .line 36
+    :cond_3
+    const-string p0, "zzd"
+
+    .line 37
+    .line 38
+    const-class p1, Lpr3;
+
+    .line 39
+    .line 40
+    filled-new-array {p0, p1}, [Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p0
+
+    .line 44
+    sget-object p1, Lrr3;->zzb:Lrr3;
+
+    .line 45
+    .line 46
+    new-instance v0, Let3;
+
+    .line 47
+    .line 48
+    const-string v1, "\u0004\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0000\u0001\u001b"
+
+    .line 49
+    .line 50
+    invoke-direct {v0, p1, v1, p0}, Let3;-><init>(Lzr3;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 51
+    .line 52
+    .line 53
+    return-object v0
+
+    .line 54
+    :cond_4
+    const/4 p0, 0x1
+
+    .line 55
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p0
+
+    .line 59
+    return-object p0
 .end method

@@ -1,19 +1,19 @@
 .class public final Lp3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lm4;
+.implements Lo4;
 
 
 # instance fields
 .field public final rqym:I
 
-.field public final xwzp:Landroid/graphics/Point;
+.field public final xwzp:Lmk;
 
 
 # direct methods
-.method public constructor <init>(ILandroid/graphics/Point;)V
+.method public constructor <init>(Lmk;I)V
     .locals 0
 
     .line 1
@@ -22,11 +22,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lp3;->xwzp:Landroid/graphics/Point;
+    iput p2, p0, Lp3;->rqym:I
 
     .line 5
     .line 6
-    iput p1, p0, Lp3;->rqym:I
+    iput-object p1, p0, Lp3;->xwzp:Lmk;
 
     .line 7
     .line 8

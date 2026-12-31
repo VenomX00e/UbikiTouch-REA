@@ -1,263 +1,253 @@
-.class public final Lm63;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lm63;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final g:Landroid/util/SparseIntArray;
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
-.field public final e:Landroidx/appcompat/widget/Toolbar;
+.field public final synthetic cjea:I
 
-.field public f:J
+.field public final synthetic mpow:Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/util/SparseIntArray;
+    iput p2, p0, Lm63;->cjea:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
+    iput-object p1, p0, Lm63;->mpow:Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lm63;->g:Landroid/util/SparseIntArray;
-
-    .line 7
-    .line 8
-    sget v1, Lta2;->toolbar:I
-
-    .line 9
-    .line 10
-    const/4 v2, 0x1
-
-    .line 11
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 5
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    sget-object v1, Lm63;->g:Landroid/util/SparseIntArray;
-
-    .line 3
-    .line 4
-    const/4 v2, 0x0
-
-    .line 5
-    invoke-static {p1, v0, v2, v1}, Lef3;->mpow(Landroid/view/View;ILd82;Landroid/util/SparseIntArray;)[Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
     .line 8
-    move-result-object v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    aget-object v3, v0, v1
-
-    .line 11
-    .line 12
-    check-cast v3, Lcom/google/android/material/appbar/AppBarLayout;
-
-    .line 13
-    .line 14
-    const/4 v4, 0x1
-
-    .line 15
-    aget-object v0, v0, v4
-
-    .line 16
-    .line 17
-    check-cast v0, Landroidx/appcompat/widget/Toolbar;
-
-    .line 18
-    .line 19
-    invoke-direct {p0, p1, v1, v2}, Lef3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-object v0, p0, Lm63;->e:Landroidx/appcompat/widget/Toolbar;
-
-    .line 23
-    .line 24
-    const-wide/16 v0, -0x1
-
-    .line 25
-    .line 26
-    iput-wide v0, p0, Lm63;->f:J
-
-    .line 27
-    .line 28
-    invoke-virtual {v3, v2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-virtual {p0, p1}, Lef3;->b(Landroid/view/View;)V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {p0}, Lm63;->c()V
-
-    .line 35
-    .line 36
-    .line 37
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()V
+.method public final onClick(Landroid/content/DialogInterface;I)V
     .locals 2
 
     .line 1
-    monitor-enter p0
+    iget p1, p0, Lm63;->cjea:I
 
     .line 2
-    const-wide/16 v0, 0x1
-
     .line 3
-    .line 4
-    :try_start_0
-    iput-wide v0, p0, Lm63;->f:J
+    iget-object p0, p0, Lm63;->mpow:Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;
 
+    .line 4
     .line 5
+    packed-switch p1, :pswitch_data_0
+
     .line 6
-    monitor-exit p0
+    .line 7
+    .line 8
+    sget p1, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->h:I
+
+    .line 9
+    .line 10
+    invoke-static {p0}, Lz3;->n(Landroid/content/Context;)Lz3;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    new-instance p2, Ll63;
+
+    .line 15
+    .line 16
+    const/4 v0, 0x1
+
+    .line 17
+    invoke-direct {p2, p0, v0}, Ll63;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
+
+    .line 18
+    .line 19
+    .line 20
+    iget-object p0, p1, Lz3;->b:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    move-object v0, p0
+
+    .line 23
+    check-cast v0, Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    monitor-enter v0
+
+    .line 26
+    :try_start_0
+    iget-object p0, p1, Lz3;->b:Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    check-cast p0, Ljava/util/ArrayList;
+
+    .line 29
+    .line 30
+    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
+
+    .line 31
+    .line 32
+    .line 33
+    monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 7
-    invoke-virtual {p0}, Lef3;->a()V
+    .line 34
+    iget-object p0, p1, Lz3;->a:Ljava/lang/Object;
 
-    .line 8
-    .line 9
-    .line 10
+    .line 35
+    .line 36
+    check-cast p0, Ljava/util/concurrent/ExecutorService;
+
+    .line 37
+    .line 38
+    new-instance v0, La2;
+
+    .line 39
+    .line 40
+    const/4 v1, 0x4
+
+    .line 41
+    invoke-direct {v0, p1, v1, p2}, La2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 45
+    .line 46
+    .line 47
     return-void
 
-    .line 11
+    .line 48
     :catchall_0
-    move-exception v0
+    move-exception p0
 
-    .line 12
+    .line 49
     :try_start_1
-    monitor-exit p0
+    monitor-exit v0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 13
-    throw v0
-.end method
+    .line 50
+    throw p0
 
-.method public final tfhs()Z
-    .locals 4
+    .line 51
+    :pswitch_0
+    sget p1, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->h:I
 
-    .line 1
+    .line 52
+    .line 53
+    invoke-static {p0}, Lz3;->n(Landroid/content/Context;)Lz3;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p1
+
+    .line 57
+    new-instance p2, Ll63;
+
+    .line 58
+    .line 59
+    const/4 v0, 0x2
+
+    .line 60
+    invoke-direct {p2, p0, v0}, Ll63;-><init>(Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;I)V
+
+    .line 61
+    .line 62
+    .line 63
+    iget-object p0, p1, Lz3;->b:Ljava/lang/Object;
+
+    .line 64
+    .line 65
+    check-cast p0, Ljava/util/ArrayList;
+
+    .line 66
+    .line 67
     monitor-enter p0
 
-    .line 2
-    :try_start_0
-    iget-wide v0, p0, Lm63;->f:J
+    .line 68
+    :try_start_2
+    iget-object v0, p1, Lz3;->b:Ljava/lang/Object;
 
-    .line 3
-    .line 4
-    const-wide/16 v2, 0x0
+    .line 69
+    .line 70
+    check-cast v0, Ljava/util/ArrayList;
 
-    .line 5
-    .line 6
-    cmp-long v0, v0, v2
+    .line 71
+    .line 72
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
 
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
-
-    .line 9
-    .line 10
-    const/4 v0, 0x1
-
-    .line 11
+    .line 73
+    .line 74
+    .line 75
     monitor-exit p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 12
-    return v0
+    .line 76
+    iget-object p0, p1, Lz3;->a:Ljava/lang/Object;
 
-    .line 13
-    :catchall_0
-    move-exception v0
+    .line 77
+    .line 78
+    check-cast p0, Ljava/util/concurrent/ExecutorService;
 
-    .line 14
-    goto :goto_0
+    .line 79
+    .line 80
+    new-instance v0, La2;
 
-    .line 15
-    :cond_0
-    monitor-exit p0
+    .line 81
+    .line 82
+    const/4 v1, 0x5
 
-    .line 16
-    const/4 p0, 0x0
+    .line 83
+    invoke-direct {v0, p1, v1, p2}, La2;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
-    .line 17
-    return p0
+    .line 84
+    .line 85
+    .line 86
+    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    .line 18
-    :goto_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 19
-    throw v0
-.end method
-
-.method public final xwzp()V
-    .locals 2
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    const-wide/16 v0, 0x0
-
-    .line 3
-    .line 4
-    :try_start_0
-    iput-wide v0, p0, Lm63;->f:J
-
-    .line 5
-    .line 6
-    monitor-exit p0
-
-    .line 7
+    .line 87
+    .line 88
+    .line 89
     return-void
 
-    .line 8
-    :catchall_0
-    move-exception v0
+    .line 90
+    :catchall_1
+    move-exception p1
 
-    .line 9
+    .line 91
+    :try_start_3
     monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 10
-    throw v0
+    .line 92
+    throw p1
+
+    .line 93
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

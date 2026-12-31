@@ -1,6 +1,6 @@
 .class public Lcom/esotericsoftware/kryo/util/IntMap$Entries;
 .super Lcom/esotericsoftware/kryo/util/IntMap$MapIterator;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/lang/Iterable;
@@ -198,7 +198,7 @@
 
     .line 42
     :cond_1
-    invoke-static {}, Ls30;->m()V
+    invoke-static {}, Lv30;->m()V
 
     .line 43
     .line 44

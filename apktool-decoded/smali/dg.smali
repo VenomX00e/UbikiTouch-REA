@@ -1,122 +1,61 @@
-.class public final enum Ldg;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Ldg;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final synthetic a:[Ldg;
+# instance fields
+.field public final rqym:Lou2;
 
-.field public static final enum cjea:Ldg;
-
-.field public static final enum mpow:Ldg;
+.field public final xwzp:Lz12;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>()V
+    .locals 3
 
     .line 1
-    new-instance v0, Ldg;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "BoundReached"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    new-instance v0, Lh81;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    const-wide/16 v1, 0x0
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Ldg;->cjea:Ldg;
+    invoke-direct {v0, v1, v2}, Lh81;-><init>(J)V
 
+    .line 9
     .line 10
     .line 11
-    new-instance v1, Ldg;
+    invoke-static {v0}, Lxm2;->c(Ljava/lang/Object;)Lz12;
 
     .line 12
     .line 13
-    const-string v2, "Finished"
-
     .line 14
+    move-result-object v0
+
     .line 15
-    const/4 v3, 0x1
+    iput-object v0, p0, Ldg;->xwzp:Lz12;
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
+    new-instance v0, Lou2;
+
     .line 18
     .line 19
-    sput-object v1, Ldg;->mpow:Ldg;
+    invoke-direct {v0}, Lou2;-><init>()V
 
     .line 20
     .line 21
-    filled-new-array {v0, v1}, [Ldg;
-
     .line 22
+    iput-object v0, p0, Ldg;->rqym:Lou2;
+
     .line 23
     .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, Ldg;->a:[Ldg;
-
-    .line 26
-    .line 27
-    new-instance v0, Lej0;
-
-    .line 28
-    .line 29
     return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Ldg;
-    .locals 1
-
-    .line 1
-    const-class v0, Ldg;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Ldg;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Ldg;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ldg;->a:[Ldg;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Ldg;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

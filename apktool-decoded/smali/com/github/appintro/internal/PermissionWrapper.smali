@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/internal/PermissionWrapper;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/io/Serializable;
@@ -40,7 +40,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/github/appintro/internal/PermissionWrapper$Companion;-><init>(Le80;)V
+    invoke-direct {v0, v1}, Lcom/github/appintro/internal/PermissionWrapper$Companion;-><init>(Ll80;)V
 
     .line 5
     .line 6
@@ -81,7 +81,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>([Ljava/lang/String;IZILe80;)V
+.method public synthetic constructor <init>([Ljava/lang/String;IZILl80;)V
     .locals 0
 
     and-int/lit8 p4, p4, 0x4

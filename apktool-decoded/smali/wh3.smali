@@ -1,120 +1,200 @@
 .class public final Lwh3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.super Landroidx/recyclerview/widget/RecyclerView;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:Lzh3;
+.field public final synthetic J0:Landroidx/viewpager2/widget/ViewPager2;
 
 
 # direct methods
-.method public constructor <init>(Lzh3;)V
+.method public constructor <init>(Landroidx/viewpager2/widget/ViewPager2;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lwh3;->J0:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 2
     .line 3
+    const/4 p1, 0x0
+
     .line 4
-    iput-object p1, p0, Lwh3;->cjea:Lzh3;
+    invoke-direct {p0, p2, p1}, Landroidx/recyclerview/widget/RecyclerView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 5
     .line 6
+    .line 7
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final getAccessibilityClassName()Ljava/lang/CharSequence;
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lwh3;->cjea:Lzh3;
+    iget-object v0, p0, Lwh3;->J0:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 2
     .line 3
-    iget v0, p0, Lzh3;->J:F
+    iget-object v0, v0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
     .line 4
     .line 5
-    const/high16 v1, -0x40800000    # -1.0f
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 6
     .line 7
-    cmpl-float v0, v0, v1
-
     .line 8
-    .line 9
-    if-eqz v0, :cond_1
+    invoke-super {p0}, Landroidx/recyclerview/widget/RecyclerView;->getAccessibilityClassName()Ljava/lang/CharSequence;
 
+    .line 9
     .line 10
     .line 11
-    iget-object v0, p0, Lzh3;->g:Ljava/lang/String;
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final onInitializeAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
+    .locals 1
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/view/View;->onInitializeAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lwh3;->J0:Landroidx/viewpager2/widget/ViewPager2;
+
+    .line 5
+    .line 6
+    iget v0, p0, Landroidx/viewpager2/widget/ViewPager2;->b:I
+
+    .line 7
+    .line 8
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityRecord;->setFromIndex(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget v0, p0, Landroidx/viewpager2/widget/ViewPager2;->b:I
 
     .line 12
     .line 13
-    const-string v1, "0"
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityRecord;->setToIndex(I)V
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     .line 16
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
+
     .line 17
     .line 18
-    move-result v0
+    iget-object p0, p0, Lhy;->cjea:Ljava/lang/Object;
 
     .line 19
-    iget-object v1, p0, Lzh3;->l:Labak/tr/com/boxedverticalseekbar/BoxedVertical;
-
     .line 20
+    check-cast p0, Landroidx/viewpager2/widget/ViewPager2;
+
     .line 21
-    if-eqz v0, :cond_0
-
     .line 22
-    .line 23
-    iget v0, p0, Lzh3;->I:F
+    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityRecord;->setSource(Landroid/view/View;)V
 
+    .line 23
     .line 24
     .line 25
-    invoke-virtual {p0, v0}, Lzh3;->nvkl(F)I
+    const-string p0, "androidx.viewpager.widget.ViewPager"
 
     .line 26
     .line 27
+    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityRecord;->setClassName(Ljava/lang/CharSequence;)V
+
     .line 28
-    move-result p0
-
     .line 29
-    invoke-virtual {v1, p0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->setValue(I)V
-
     .line 30
-    .line 31
-    .line 32
     return-void
+.end method
 
-    .line 33
-    :cond_0
-    iget v0, p0, Lzh3;->J:F
+.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 1
 
-    .line 34
-    .line 35
-    invoke-virtual {p0, v0}, Lzh3;->nvkl(F)I
+    .line 1
+    iget-object v0, p0, Lwh3;->J0:Landroidx/viewpager2/widget/ViewPager2;
 
-    .line 36
-    .line 37
-    .line 38
+    .line 2
+    .line 3
+    iget-boolean v0, v0, Landroidx/viewpager2/widget/ViewPager2;->p:Z
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-super {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 8
+    .line 9
+    .line 10
     move-result p0
 
-    .line 39
-    invoke-virtual {v1, p0}, Labak/tr/com/boxedverticalseekbar/BoxedVertical;->setValue(I)V
+    .line 11
+    if-eqz p0, :cond_0
 
-    .line 40
-    .line 41
-    .line 42
-    :cond_1
-    return-void
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    return p0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+.end method
+
+.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lwh3;->J0:Landroidx/viewpager2/widget/ViewPager2;
+
+    .line 2
+    .line 3
+    iget-boolean v0, v0, Landroidx/viewpager2/widget/ViewPager2;->p:Z
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-super {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    if-eqz p0, :cond_0
+
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    return p0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
 .end method

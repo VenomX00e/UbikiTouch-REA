@@ -1,14 +1,20 @@
 .class public final Lgd;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:Landroid/view/autofill/AutofillValue;
+.field public final nvkl:J
+
+.field public final rqym:Lha0;
+
+.field public final tfhs:Lf12;
+
+.field public final xwzp:Landroid/content/Context;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/autofill/AutofillValue;)V
+.method public constructor <init>(Landroid/content/Context;Lha0;JLf12;)V
     .locals 0
 
     .line 1
@@ -17,9 +23,264 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lgd;->xwzp:Landroid/view/autofill/AutofillValue;
+    iput-object p1, p0, Lgd;->xwzp:Landroid/content/Context;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lgd;->rqym:Lha0;
+
+    .line 7
+    .line 8
+    iput-wide p3, p0, Lgd;->nvkl:J
+
+    .line 9
+    .line 10
+    iput-object p5, p0, Lgd;->tfhs:Lf12;
+
+    .line 11
+    .line 12
     return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    if-eqz p1, :cond_1
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 13
+    :goto_0
+    const-class v2, Lgd;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
+
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    if-nez v1, :cond_2
+
+    .line 21
+    .line 22
+    return v2
+
+    .line 23
+    :cond_2
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 24
+    .line 25
+    .line 26
+    check-cast p1, Lgd;
+
+    .line 27
+    .line 28
+    iget-object v1, p0, Lgd;->xwzp:Landroid/content/Context;
+
+    .line 29
+    .line 30
+    iget-object v3, p1, Lgd;->xwzp:Landroid/content/Context;
+
+    .line 31
+    .line 32
+    invoke-static {v1, v3}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v1
+
+    .line 36
+    if-nez v1, :cond_3
+
+    .line 37
+    .line 38
+    return v2
+
+    .line 39
+    :cond_3
+    iget-object v1, p0, Lgd;->rqym:Lha0;
+
+    .line 40
+    .line 41
+    iget-object v3, p1, Lgd;->rqym:Lha0;
+
+    .line 42
+    .line 43
+    invoke-static {v1, v3}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v1
+
+    .line 47
+    if-nez v1, :cond_4
+
+    .line 48
+    .line 49
+    return v2
+
+    .line 50
+    :cond_4
+    iget-wide v3, p0, Lgd;->nvkl:J
+
+    .line 51
+    .line 52
+    iget-wide v5, p1, Lgd;->nvkl:J
+
+    .line 53
+    .line 54
+    invoke-static {v3, v4, v5, v6}, Laz;->nvkl(JJ)Z
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v1
+
+    .line 58
+    if-nez v1, :cond_5
+
+    .line 59
+    .line 60
+    return v2
+
+    .line 61
+    :cond_5
+    iget-object p0, p0, Lgd;->tfhs:Lf12;
+
+    .line 62
+    .line 63
+    iget-object p1, p1, Lgd;->tfhs:Lf12;
+
+    .line 64
+    .line 65
+    invoke-static {p0, p1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 66
+    .line 67
+    .line 68
+    move-result p0
+
+    .line 69
+    if-nez p0, :cond_6
+
+    .line 70
+    .line 71
+    return v2
+
+    .line 72
+    :cond_6
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lgd;->xwzp:Landroid/content/Context;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget-object v2, p0, Lgd;->rqym:Lha0;
+
+    .line 11
+    .line 12
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    add-int/2addr v2, v0
+
+    .line 17
+    mul-int/2addr v2, v1
+
+    .line 18
+    sget v0, Laz;->a:I
+
+    .line 19
+    .line 20
+    iget-wide v3, p0, Lgd;->nvkl:J
+
+    .line 21
+    .line 22
+    invoke-static {v2, v1, v3, v4}, Lwx2;->cjea(IIJ)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    iget-object p0, p0, Lgd;->tfhs:Lf12;
+
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result p0
+
+    .line 32
+    add-int/2addr p0, v0
+
+    .line 33
+    return p0
 .end method

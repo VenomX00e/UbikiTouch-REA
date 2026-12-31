@@ -1,463 +1,96 @@
 .class public final Lg8;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final j:Ld82;
-
-.field public static final k:Landroid/util/SparseIntArray;
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final e:Lj63;
+.field public final synthetic cjea:Leu/toneiv/ubktouch/action/model/MenuAction;
 
-.field public final f:Lcom/google/android/material/bottomnavigation/BottomNavigationView;
-
-.field public final g:Landroid/view/View;
-
-.field public final h:Landroidx/viewpager2/widget/ViewPager2;
-
-.field public i:J
+.field public final synthetic mpow:Lh8;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Lh8;Leu/toneiv/ubktouch/action/model/MenuAction;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ld82;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x6
-
     .line 4
-    invoke-direct {v0, v1}, Ld82;-><init>(I)V
+    iput-object p1, p0, Lg8;->mpow:Lh8;
 
     .line 5
     .line 6
-    .line 7
-    sput-object v0, Lg8;->j:Ld82;
-
-    .line 8
-    .line 9
-    const-string v1, "toolbar"
-
-    .line 10
-    .line 11
-    filled-new-array {v1}, [Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    const/4 v2, 0x2
-
-    .line 16
-    filled-new-array {v2}, [I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v2
-
-    .line 20
-    sget v3, Lmb2;->toolbar:I
-
-    .line 21
-    .line 22
-    filled-new-array {v3}, [I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v3
-
-    .line 26
-    const/4 v4, 0x0
-
-    .line 27
-    invoke-virtual {v0, v4, v1, v2, v3}, Ld82;->i(I[Ljava/lang/String;[I[I)V
-
-    .line 28
-    .line 29
-    .line 30
-    new-instance v0, Landroid/util/SparseIntArray;
-
-    .line 31
-    .line 32
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
-
-    .line 33
-    .line 34
-    .line 35
-    sput-object v0, Lg8;->k:Landroid/util/SparseIntArray;
-
-    .line 36
-    .line 37
-    sget v1, Lta2;->bottom_sheet:I
-
-    .line 38
-    .line 39
-    const/4 v2, 0x1
-
-    .line 40
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 41
-    .line 42
-    .line 43
-    sget v1, Lta2;->choose_action_content:I
-
-    .line 44
-    .line 45
-    const/4 v2, 0x3
-
-    .line 46
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 47
-    .line 48
-    .line 49
-    sget v1, Lta2;->mas_pager:I
-
-    .line 50
-    .line 51
-    const/4 v2, 0x4
-
-    .line 52
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 53
-    .line 54
-    .line 55
-    sget v1, Lta2;->bottom_navigation:I
-
-    .line 56
-    .line 57
-    const/4 v2, 0x5
-
-    .line 58
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 59
-    .line 60
-    .line 61
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 7
-
-    .line 1
-    sget-object v0, Lg8;->j:Ld82;
-
-    .line 2
-    .line 3
-    sget-object v1, Lg8;->k:Landroid/util/SparseIntArray;
-
-    .line 4
-    .line 5
-    const/4 v2, 0x6
-
-    .line 6
-    invoke-static {p1, v2, v0, v1}, Lef3;->mpow(Landroid/view/View;ILd82;Landroid/util/SparseIntArray;)[Ljava/lang/Object;
+    iput-object p2, p0, Lg8;->cjea:Leu/toneiv/ubktouch/action/model/MenuAction;
 
     .line 7
     .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    const/4 v1, 0x2
-
-    .line 11
-    aget-object v1, v0, v1
-
-    .line 12
-    .line 13
-    check-cast v1, Lj63;
-
-    .line 14
-    .line 15
-    const/4 v2, 0x5
-
-    .line 16
-    aget-object v2, v0, v2
-
-    .line 17
-    .line 18
-    check-cast v2, Lcom/google/android/material/bottomnavigation/BottomNavigationView;
-
-    .line 19
-    .line 20
-    const/4 v3, 0x1
-
-    .line 21
-    aget-object v4, v0, v3
-
-    .line 22
-    .line 23
-    check-cast v4, Landroid/view/View;
-
-    .line 24
-    .line 25
-    const/4 v5, 0x3
-
-    .line 26
-    aget-object v5, v0, v5
-
-    .line 27
-    .line 28
-    check-cast v5, Landroid/widget/LinearLayout;
-
-    .line 29
-    .line 30
-    const/4 v5, 0x0
-
-    .line 31
-    aget-object v5, v0, v5
-
-    .line 32
-    .line 33
-    check-cast v5, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
-
-    .line 34
-    .line 35
-    const/4 v6, 0x4
-
-    .line 36
-    aget-object v0, v0, v6
-
-    .line 37
-    .line 38
-    check-cast v0, Landroidx/viewpager2/widget/ViewPager2;
-
-    .line 39
-    .line 40
-    const/4 v6, 0x0
-
-    .line 41
-    invoke-direct {p0, p1, v3, v6}, Lef3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
-
-    .line 42
-    .line 43
-    .line 44
-    iput-object v1, p0, Lg8;->e:Lj63;
-
-    .line 45
-    .line 46
-    iput-object v2, p0, Lg8;->f:Lcom/google/android/material/bottomnavigation/BottomNavigationView;
-
-    .line 47
-    .line 48
-    iput-object v4, p0, Lg8;->g:Landroid/view/View;
-
-    .line 49
-    .line 50
-    iput-object v0, p0, Lg8;->h:Landroidx/viewpager2/widget/ViewPager2;
-
-    .line 51
-    .line 52
-    const-wide/16 v2, -0x1
-
-    .line 53
-    .line 54
-    iput-wide v2, p0, Lg8;->i:J
-
-    .line 55
-    .line 56
-    if-eqz v1, :cond_0
-
-    .line 57
-    .line 58
-    iput-object p0, v1, Lef3;->a:Lef3;
-
-    .line 59
-    .line 60
-    :cond_0
-    invoke-virtual {v5, v6}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-virtual {p0, p1}, Lef3;->b(Landroid/view/View;)V
-
-    .line 64
-    .line 65
-    .line 66
-    monitor-enter p0
-
-    .line 67
-    const-wide/16 v2, 0x2
-
-    .line 68
-    .line 69
-    :try_start_0
-    iput-wide v2, p0, Lg8;->i:J
-
-    .line 70
-    .line 71
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 72
-    invoke-virtual {v1}, Lj63;->c()V
-
-    .line 73
-    .line 74
-    .line 75
-    invoke-virtual {p0}, Lef3;->a()V
-
-    .line 76
-    .line 77
-    .line 78
     return-void
-
-    .line 79
-    :catchall_0
-    move-exception p1
-
-    .line 80
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 81
-    throw p1
 .end method
 
 
 # virtual methods
-.method public final tfhs()Z
-    .locals 4
+.method public final onClick(Landroid/view/View;)V
+    .locals 3
 
     .line 1
-    monitor-enter p0
+    iget-object p1, p0, Lg8;->cjea:Leu/toneiv/ubktouch/action/model/MenuAction;
 
     .line 2
-    :try_start_0
-    iget-wide v0, p0, Lg8;->i:J
-
     .line 3
-    .line 4
-    const-wide/16 v2, 0x0
+    invoke-interface {p1}, Leu/toneiv/ubktouch/action/model/MenuAction;->getType()I
 
+    .line 4
     .line 5
     .line 6
-    cmp-long v0, v0, v2
+    move-result v0
 
     .line 7
+    const/4 v1, -0x2
+
     .line 8
-    const/4 v1, 0x1
+    if-ne v0, v1, :cond_0
 
     .line 9
-    if-eqz v0, :cond_0
-
     .line 10
+    return-void
+
     .line 11
-    monitor-exit p0
+    :cond_0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 12
-    return v1
-
     .line 13
-    :catchall_0
-    move-exception v0
+    new-instance v1, Le8;
 
     .line 14
-    goto :goto_0
-
     .line 15
-    :cond_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    const/4 v2, 0x0
 
     .line 16
-    iget-object p0, p0, Lg8;->e:Lj63;
+    invoke-direct {v1, p0, p1, v0, v2}, Le8;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Lj63;->tfhs()Z
-
     .line 19
+    new-instance v0, Lf8;
+
     .line 20
     .line 21
-    move-result p0
+    invoke-direct {v0, p0, v2}, Lf8;-><init>(Lg8;I)V
 
     .line 22
-    if-eqz p0, :cond_1
-
     .line 23
     .line 24
-    return v1
+    invoke-static {p1, v1, v0}, Lg82;->mpow(Leu/toneiv/ubktouch/action/model/MenuAction;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
 
     .line 25
-    :cond_1
-    const/4 p0, 0x0
-
     .line 26
-    return p0
-
     .line 27
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 28
-    throw v0
-.end method
-
-.method public final xwzp()V
-    .locals 2
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    const-wide/16 v0, 0x0
-
-    .line 3
-    .line 4
-    :try_start_0
-    iput-wide v0, p0, Lg8;->i:J
-
-    .line 5
-    .line 6
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 7
-    iget-object p0, p0, Lg8;->e:Lj63;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Lef3;->rqym()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
-
-    .line 13
-    :catchall_0
-    move-exception v0
-
-    .line 14
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 15
-    throw v0
 .end method

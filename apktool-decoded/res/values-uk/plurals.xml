@@ -70,6 +70,12 @@
 • і багато іншого…
 Ви також підтримаєте розробника. Дякую!"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="one">Знайдено %d дію</item>
+        <item quantity="few">Знайдено %d дії</item>
+        <item quantity="many">Знайдено %d дій</item>
+        <item quantity="other">Знайдено %d дії</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="one">%1$d версія</item>
         <item quantity="few">%1$d версії</item>

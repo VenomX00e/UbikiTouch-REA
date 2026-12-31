@@ -1,36 +1,31 @@
-.class public abstract Loh1;
+.class public final Loh1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final rqym:Ljava/lang/Object;
+
+.field public final xwzp:Ljava/lang/Object;
 
 
 # direct methods
-.method public static xwzp(Lbf1;)Lqh1;
-    .locals 2
+.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lqh1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    move-object v1, p0
-
     .line 4
-    check-cast v1, Lzf3;
+    iput-object p1, p0, Loh1;->xwzp:Ljava/lang/Object;
 
     .line 5
     .line 6
-    invoke-interface {v1}, Lzf3;->getViewModelStore()Lyf3;
+    iput-object p2, p0, Loh1;->rqym:Ljava/lang/Object;
 
     .line 7
     .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    invoke-direct {v0, p0, v1}, Lqh1;-><init>(Lbf1;Lyf3;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-object v0
+    return-void
 .end method

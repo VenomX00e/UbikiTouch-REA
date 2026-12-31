@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/ChangelogPreference;
 .super Leu/toneiv/preference/AdvancedPreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -530,11 +530,11 @@
     return p0
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 6
 
     .line 1
-    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
@@ -633,7 +633,7 @@
 
     .line 48
     .line 49
-    sget v4, Lic2;->TextAppearance_MaterialComponents_Subtitle1:I
+    sget v4, Led2;->TextAppearance_MaterialComponents_Subtitle1:I
 
     .line 50
     .line 51

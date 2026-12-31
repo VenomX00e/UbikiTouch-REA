@@ -1,27 +1,27 @@
 .class public final Lx8;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/view/View$OnLongClickListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic cjea:I
 
-.field public final synthetic mpow:Ljava/lang/Object;
+.field public final synthetic mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public synthetic constructor <init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;I)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lx8;->cjea:I
+    iput p2, p0, Lx8;->cjea:I
 
     .line 2
     .line 3
-    iput-object p2, p0, Lx8;->mpow:Ljava/lang/Object;
+    iput-object p1, p0, Lx8;->mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
 
     .line 4
     .line 5
@@ -35,196 +35,119 @@
 
 
 # virtual methods
-.method public final onLongClick(Landroid/view/View;)Z
-    .locals 5
+.method public final run()V
+    .locals 4
 
     .line 1
-    iget p1, p0, Lx8;->cjea:I
+    iget v0, p0, Lx8;->cjea:I
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    const/4 v1, 0x0
 
     .line 4
-    iget-object p0, p0, Lx8;->mpow:Ljava/lang/Object;
+    iget-object p0, p0, Lx8;->mpow:Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
 
     .line 5
     .line 6
-    packed-switch p1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
     .line 7
     .line 8
     .line 9
-    check-cast p0, Lcom/jaredrummler/android/colorpicker/ColorPanelView;
+    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
 
     .line 10
     .line 11
-    invoke-virtual {p0}, Lcom/jaredrummler/android/colorpicker/ColorPanelView;->xwzp()V
-
     .line 12
-    .line 13
-    .line 14
-    return v0
+    move-result v0
 
+    .line 13
+    if-nez v0, :cond_2
+
+    .line 14
     .line 15
-    :pswitch_0
-    check-cast p0, Lzy;
+    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
 
     .line 16
     .line 17
-    iget-object p0, p0, Lzy;->rqym:Lcom/jaredrummler/android/colorpicker/ColorPanelView;
-
     .line 18
+    move-result v0
+
     .line 19
-    invoke-virtual {p0}, Lcom/jaredrummler/android/colorpicker/ColorPanelView;->xwzp()V
+    if-nez v0, :cond_2
 
     .line 20
     .line 21
-    .line 22
-    return v0
+    iget-object v0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->p:Lc3;
 
+    .line 22
     .line 23
-    :pswitch_1
-    check-cast p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+    if-eqz v0, :cond_2
 
     .line 24
     .line 25
-    const-string p1, "LOG_ENABLE"
+    iget-object v2, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->i:Landroid/graphics/drawable/Animatable;
 
     .line 26
     .line 27
-    const/4 v1, 0x0
+    if-nez v2, :cond_0
 
     .line 28
-    invoke-static {p1, v1}, Lqj1;->nvkl(Ljava/lang/String;Z)Z
-
     .line 29
-    .line 30
-    .line 31
-    move-result v2
+    goto :goto_0
 
+    .line 30
+    :cond_0
+    check-cast v2, Landroid/graphics/drawable/Drawable;
+
+    .line 31
     .line 32
-    if-nez v2, :cond_0
+    iput-object v2, v0, Lc3;->tfhs:Landroid/graphics/drawable/Drawable;
 
     .line 33
     .line 34
-    new-instance v2, Landroid/content/Intent;
+    iget-boolean v3, v0, Lc3;->bgdu:Z
 
     .line 35
     .line 36
-    const-class v3, Leu/toneiv/ubktouch/service/AccessibleService;
+    if-nez v3, :cond_1
 
     .line 37
     .line 38
-    invoke-direct {v2, p0, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    invoke-virtual {v0, v1, v2}, Lc3;->bgdu(ILandroid/graphics/drawable/Drawable;)V
 
     .line 39
     .line 40
     .line 41
-    const-string v4, "eu.toneiv.accessibilityservice.action.ACTION_CLEAR_LOGS"
+    :cond_1
+    iget-object p0, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->i:Landroid/graphics/drawable/Animatable;
 
     .line 42
     .line 43
-    invoke-virtual {v2, v4}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+    invoke-interface {p0}, Landroid/graphics/drawable/Animatable;->start()V
 
     .line 44
     .line 45
     .line 46
-    move-result-object v2
+    :cond_2
+    :goto_0
+    return-void
 
     .line 47
-    invoke-static {p0, v2}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
+    :pswitch_0
+    iput-boolean v1, p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->s:Z
 
     .line 48
     .line 49
+    return-void
+
     .line 50
-    const/4 v2, 0x0
-
-    .line 51
-    sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 52
-    .line 53
-    invoke-static {v2, p1, v4, v1}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
-
-    .line 54
-    .line 55
-    .line 56
-    sget p1, Lub2;->log_enabled:I
-
-    .line 57
-    .line 58
-    invoke-static {p0, p1, v0}, Lvj1;->W(Landroid/content/Context;II)V
-
-    .line 59
-    .line 60
-    .line 61
-    new-instance p1, Landroid/content/Intent;
-
-    .line 62
-    .line 63
-    invoke-direct {p1, p0, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 64
-    .line 65
-    .line 66
-    const-string v2, "eu.toneiv.ubktouch.INTENT_EXTRA_VALUE"
-
-    .line 67
-    .line 68
-    invoke-virtual {p1, v2, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p1
-
-    .line 72
-    const-string v0, "eu.toneiv.accessibilityservice.action.ACTION_MANAGE_LOGS"
-
-    .line 73
-    .line 74
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p1
-
-    .line 78
-    invoke-static {p0, p1}, Lqk;->h0(Landroid/content/Context;Landroid/content/Intent;)V
-
-    .line 79
-    .line 80
-    .line 81
-    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object p1
-
-    .line 85
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
-
-    .line 86
-    .line 87
-    .line 88
-    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-
-    .line 89
-    .line 90
-    .line 91
-    :cond_0
-    return v1
-
-    .line 92
     nop
 
-    .line 93
+    .line 51
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

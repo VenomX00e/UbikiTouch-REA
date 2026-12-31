@@ -1,380 +1,280 @@
-.class public abstract Lrh3;
-.super Lb30;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lrh3;
+.super Landroidx/recyclerview/widget/LinearLayoutManager;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public f:Z
-
-.field public g:Z
+.field public final synthetic C:Landroidx/viewpager2/widget/ViewPager2;
 
 
-# virtual methods
-.method public final bgdu(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+# direct methods
+.method public constructor <init>(Landroidx/viewpager2/widget/ViewPager2;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Lb30;->tfhs(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+    iput-object p1, p0, Lrh3;->C:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 2
     .line 3
+    const/4 p1, 0x1
+
     .line 4
-    return-void
-.end method
-
-.method public abstract c(Lan0;II)V
-.end method
-
-.method public mpow(Landroid/util/AttributeSet;)V
-    .locals 5
-
-    .line 1
-    invoke-super {p0, p1}, Lb30;->mpow(Landroid/util/AttributeSet;)V
-
-    .line 2
-    .line 3
-    .line 4
-    if-eqz p1, :cond_3
+    invoke-direct {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(I)V
 
     .line 5
     .line 6
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    sget-object v1, Lzc2;->ConstraintLayout_Layout:[I
-
-    .line 11
-    .line 12
-    invoke-virtual {v0, p1, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->getIndexCount()I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v0
-
-    .line 20
-    const/4 v1, 0x0
-
-    .line 21
-    :goto_0
-    if-ge v1, v0, :cond_2
-
-    .line 22
-    .line 23
-    invoke-virtual {p1, v1}, Landroid/content/res/TypedArray;->getIndex(I)I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v2
-
-    .line 27
-    sget v3, Lzc2;->ConstraintLayout_Layout_android_visibility:I
-
-    .line 28
-    .line 29
-    const/4 v4, 0x1
-
-    .line 30
-    if-ne v2, v3, :cond_0
-
-    .line 31
-    .line 32
-    iput-boolean v4, p0, Lrh3;->f:Z
-
-    .line 33
-    .line 34
-    goto :goto_1
-
-    .line 35
-    :cond_0
-    sget v3, Lzc2;->ConstraintLayout_Layout_android_elevation:I
-
-    .line 36
-    .line 37
-    if-ne v2, v3, :cond_1
-
-    .line 38
-    .line 39
-    iput-boolean v4, p0, Lrh3;->g:Z
-
-    .line 40
-    .line 41
-    :cond_1
-    :goto_1
-    add-int/lit8 v1, v1, 0x1
-
-    .line 42
-    .line 43
-    goto :goto_0
-
-    .line 44
-    :cond_2
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 45
-    .line 46
-    .line 47
-    :cond_3
     return-void
 .end method
 
-.method public final onAttachedToWindow()V
-    .locals 6
+
+# virtual methods
+.method public final J0(Lvg2;[I)V
+    .locals 3
 
     .line 1
-    invoke-super {p0}, Lb30;->onAttachedToWindow()V
+    iget-object v0, p0, Lrh3;->C:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 2
     .line 3
-    .line 4
-    iget-boolean v0, p0, Lrh3;->f:Z
+    invoke-virtual {v0}, Landroidx/viewpager2/widget/ViewPager2;->getOffscreenPageLimit()I
 
+    .line 4
     .line 5
     .line 6
-    if-nez v0, :cond_0
-
-    .line 7
-    .line 8
-    iget-boolean v0, p0, Lrh3;->g:Z
-
-    .line 9
-    .line 10
-    if-eqz v0, :cond_3
-
-    .line 11
-    .line 12
-    :cond_0
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    instance-of v1, v0, Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 17
-    .line 18
-    if-eqz v1, :cond_3
-
-    .line 19
-    .line 20
-    check-cast v0, Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 21
-    .line 22
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
-
-    .line 23
-    .line 24
-    .line 25
     move-result v1
 
+    .line 7
+    const/4 v2, -0x1
+
+    .line 8
+    if-ne v1, v2, :cond_0
+
+    .line 9
+    .line 10
+    invoke-super {p0, p1, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->J0(Lvg2;[I)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    invoke-virtual {v0}, Landroidx/viewpager2/widget/ViewPager2;->getPageSize()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    mul-int/2addr p0, v1
+
+    .line 19
+    const/4 p1, 0x0
+
+    .line 20
+    aput p0, p2, p1
+
+    .line 21
+    .line 22
+    const/4 p1, 0x1
+
+    .line 23
+    aput p0, p2, p1
+
+    .line 24
+    .line 25
+    return-void
+.end method
+
+.method public final Z(Landroidx/recyclerview/widget/cjea;Lvg2;Le1;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->Z(Landroidx/recyclerview/widget/cjea;Lvg2;Le1;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lrh3;->C:Landroidx/viewpager2/widget/ViewPager2;
+
+    .line 5
+    .line 6
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final b0(Landroidx/recyclerview/widget/cjea;Lvg2;Landroid/view/View;Le1;)V
+    .locals 7
+
+    .line 1
+    iget-object p0, p0, Lrh3;->C:Landroidx/viewpager2/widget/ViewPager2;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lhy;->cjea:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast p0, Landroidx/viewpager2/widget/ViewPager2;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Landroidx/viewpager2/widget/ViewPager2;->getOrientation()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    const/4 p2, 0x1
+
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    if-ne p1, p2, :cond_0
+
+    .line 16
+    .line 17
+    iget-object p1, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Lrh3;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-static {p3}, Landroidx/recyclerview/widget/bgdu;->K(Landroid/view/View;)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
     .line 26
-    invoke-virtual {p0}, Landroid/view/View;->getElevation()F
+    move v1, p1
 
     .line 27
+    goto :goto_0
+
     .line 28
+    :cond_0
+    move v1, v0
+
     .line 29
-    move-result v2
+    :goto_0
+    invoke-virtual {p0}, Landroidx/viewpager2/widget/ViewPager2;->getOrientation()I
 
     .line 30
-    const/4 v3, 0x0
-
     .line 31
-    :goto_0
-    iget v4, p0, Lb30;->mpow:I
-
     .line 32
+    move-result p1
+
     .line 33
-    if-ge v3, v4, :cond_3
+    if-nez p1, :cond_1
 
     .line 34
     .line 35
-    iget-object v4, p0, Lb30;->cjea:[I
+    iget-object p0, p0, Landroidx/viewpager2/widget/ViewPager2;->e:Lrh3;
 
     .line 36
     .line 37
-    aget v4, v4, v3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 38
     .line 39
-    iget-object v5, v0, Landroidx/constraintlayout/widget/ConstraintLayout;->cjea:Landroid/util/SparseArray;
-
     .line 40
-    .line 41
-    invoke-virtual {v5, v4}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+    invoke-static {p3}, Landroidx/recyclerview/widget/bgdu;->K(Landroid/view/View;)I
 
+    .line 41
     .line 42
     .line 43
+    move-result v0
+
     .line 44
-    move-result-object v4
+    :cond_1
+    move v3, v0
 
     .line 45
-    check-cast v4, Landroid/view/View;
+    const/4 v5, 0x0
 
     .line 46
+    const/4 v6, 0x0
+
     .line 47
-    if-eqz v4, :cond_2
+    const/4 v2, 0x1
 
     .line 48
+    const/4 v4, 0x1
+
     .line 49
-    iget-boolean v5, p0, Lrh3;->f:Z
+    invoke-static/range {v1 .. v6}, Ld1;->rqym(IIIIZZ)Ld1;
 
     .line 50
     .line 51
-    if-eqz v5, :cond_1
-
     .line 52
+    move-result-object p0
+
     .line 53
-    invoke-virtual {v4, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p4, p0}, Le1;->f(Ld1;)V
 
     .line 54
     .line 55
     .line 56
-    :cond_1
-    iget-boolean v5, p0, Lrh3;->g:Z
-
-    .line 57
-    .line 58
-    if-eqz v5, :cond_2
-
-    .line 59
-    .line 60
-    const/4 v5, 0x0
-
-    .line 61
-    cmpl-float v5, v2, v5
-
-    .line 62
-    .line 63
-    if-lez v5, :cond_2
-
-    .line 64
-    .line 65
-    invoke-virtual {v4}, Landroid/view/View;->getTranslationZ()F
-
-    .line 66
-    .line 67
-    .line 68
-    move-result v5
-
-    .line 69
-    add-float/2addr v5, v2
-
-    .line 70
-    invoke-virtual {v4, v5}, Landroid/view/View;->setTranslationZ(F)V
-
-    .line 71
-    .line 72
-    .line 73
-    :cond_2
-    add-int/lit8 v3, v3, 0x1
-
-    .line 74
-    .line 75
-    goto :goto_0
-
-    .line 76
-    :cond_3
     return-void
 .end method
 
-.method public setElevation(F)V
+.method public final o0(Landroidx/recyclerview/widget/cjea;Lvg2;ILandroid/os/Bundle;)Z
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Landroid/view/View;->setElevation(F)V
+    iget-object v0, p0, Lrh3;->C:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    iget-object v0, v0, Landroidx/viewpager2/widget/ViewPager2;->r:Lhy;
 
+    .line 4
     .line 5
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 6
     .line 7
-    move-result-object p1
-
     .line 8
-    if-eqz p1, :cond_0
+    invoke-super {p0, p1, p2, p3, p4}, Landroidx/recyclerview/widget/bgdu;->o0(Landroidx/recyclerview/widget/cjea;Lvg2;ILandroid/os/Bundle;)Z
 
     .line 9
     .line 10
-    instance-of v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout;
-
     .line 11
+    move-result p0
+
     .line 12
-    if-eqz v0, :cond_0
-
-    .line 13
-    .line 14
-    check-cast p1, Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 15
-    .line 16
-    invoke-virtual {p0, p1}, Lb30;->tfhs(Landroidx/constraintlayout/widget/ConstraintLayout;)V
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    return-void
+    return p0
 .end method
 
-.method public setVisibility(I)V
-    .locals 1
+.method public final t0(Landroidx/recyclerview/widget/RecyclerView;Landroid/view/View;Landroid/graphics/Rect;ZZ)Z
+    .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Landroid/view/View;->setVisibility(I)V
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p1
-
-    .line 8
-    if-eqz p1, :cond_0
-
-    .line 9
-    .line 10
-    instance-of v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 11
-    .line 12
-    if-eqz v0, :cond_0
-
-    .line 13
-    .line 14
-    check-cast p1, Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 15
-    .line 16
-    invoke-virtual {p0, p1}, Lb30;->tfhs(Landroidx/constraintlayout/widget/ConstraintLayout;)V
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    return-void
+    return p0
 .end method

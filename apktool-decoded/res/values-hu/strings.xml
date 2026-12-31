@@ -165,8 +165,9 @@ Görgessen kissé lefelé, és engedélyezze az USB hibakeresést."</string>
     <string name="age_signals_open_play_store">Play Áruház megnyitása</string>
     <string name="age_signals_verification_message">A régiód törvényei előírják, hogy a Google Play megerősítse a korcsoportodat, mielőtt megosztja az alkalmazásokkal. Nyisd meg a Play Áruházat a lépés befejezéséhez.</string>
     <string name="age_signals_verification_title">Életkor megerősítése szükséges</string>
+    <string name="all_other_apps">Minden más alkalmazás</string>
+    <string name="all_other_apps_summary">Saját beállítás nélküli alkalmazások</string>
     <string name="all_tips_have_been_restored">Az összes tipp visszaállítva</string>
-    <string name="an_action_has_been_found">Egy művelet találva</string>
     <string name="androidx_compose_foundation_autofill">Automatikus kitöltés</string>
     <string name="androidx_compose_ui_autofill">Automatikus kitöltés</string>
     <string name="angle_menu_item_summary">A gesztus szögének beállítása minden egyes elemhez</string>
@@ -234,9 +235,19 @@ WRITE_SECURE_SETTINGS engedély, Shizuku vagy root szükséges."</string>
     <string name="badge_next_max">Elérted a legmagasabb jelvényt. Nagyon köszönöm!</string>
     <string name="badge_none">Még nincs hozzájárulás. A támogatási előzményeid itt jelennek meg.</string>
     <string name="badge_tips_detail">Borravalók: Bronz %1$d · Ezüst %2$d · Arany %3$d</string>
+    <string name="blacklist_hidden_triggers_all">Összes</string>
+    <string name="blacklist_hidden_triggers_count">%1$d / %2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Rejtett fogópontok: %1$d / %2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">A később hozzáadottakat is</string>
+    <string name="blacklist_hide_all_triggers_title">Összes fogópont elrejtése</string>
     <string name="blacklist_recent_apps_subtitle">Újabb alkalmazások / Fekete lista</string>
     <string name="blacklist_recent_apps_summary">A legutóbbi alkalmazások között meg nem jelenő alkalmazások feketelistájának kezelése</string>
     <string name="blacklist_recent_apps_title">Feketelista</string>
+    <string name="blacklist_remove_from_list">Eltávolítás a listából</string>
+    <string name="blacklist_tap_trigger_hint">Koppintson egy fogópontra az elrejtéséhez vagy megjelenítéséhez</string>
+    <string name="blacklist_trigger_active">Aktív</string>
+    <string name="blacklist_trigger_hidden">Rejtett</string>
+    <string name="blacklist_triggers_hint">Koppintson egy alkalmazásra az elrejtendő fogópontok kiválasztásához</string>
     <string name="blacklisted_apps_summary">Az UbikiTouch letiltásra kerül, ha az aktuális alkalmazás a kiválasztottak egyike</string>
     <string name="blacklisted_apps_title">Feketelistás alkalmazások</string>
     <string name="bluetooth_connect_permission">Bluetooth csatlakozási engedély</string>
@@ -489,6 +500,8 @@ Köszönöm a megértést."</string>
     <string name="curve_size_width_ratio_title">Méret a szélesség szerint</string>
     <string name="custom_action_and_preferences">Egyéni műveletek és beállítások</string>
     <string name="custom_action_appearance">Megjelenés</string>
+    <string name="custom_action_feedback_all_summary">Kurzor megjelenítése egyéni művelet végrehajtásakor. Ha ki van kapcsolva, minden műveletnél rejtve marad.</string>
+    <string name="custom_action_feedback_disabled">Minden műveletnél kikapcsolva az egyéni műveletek speciális beállításaiban</string>
     <string name="custom_action_feedback_summary">A kurzor megjelenítése egy művelet végrehajtásakor</string>
     <string name="custom_action_feedback_title">Feedback cursor</string>
     <string name="custom_actions">Egyéni műveletek</string>
@@ -523,8 +536,6 @@ Köszönöm a megértést."</string>
     <string name="disabled_male">Letiltva</string>
     <string name="disabled_press_and_hold_to_enable">Letiltva. Nyomd hosszan az engedélyezéshez.</string>
     <string name="do_not_show_again">Ne mutassa újra</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Szeretne rögzíteni egy érintési műveletet az alkalmazáshoz?
--%1$s"</string>
     <string name="double_click">Dupla kattintás</string>
     <string name="download_adb">ADB letöltése</string>
     <string name="download_and_install_adb_explanation">&lt;b>ADB letöltése és telepítése a számítógépen&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - Hogyan telepítsünk ADB-t Windows, macOS és Linux környezetben&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux</string>
@@ -533,11 +544,8 @@ Köszönöm a megértést."</string>
     <string name="drag">Húz</string>
     <string name="drag_friction_summary">Alapértelmezett: 10</string>
     <string name="drag_friction_title">Húzási súrlódás</string>
-    <string name="drag_on_screen_to_edit_coord">Húzza a képernyőn a koordináták szerkesztéséhez</string>
     <string name="drag_tension_Summary">Alapértelmezett: 20</string>
     <string name="drag_tension_title">Húzási intenzitás</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">A kilépéshez húzza a pipa ikont a megfelelő ikon fölé</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">A mentéshez vagy törléshez húzza az érvényesítési ikont a megfelelő ikon fölé</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">Rögzített: a képernyő alján</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">Dinamikus: a nyomjelző aktiválásakor definiált</string>
     <string name="dynamic_vertical_reference_point_title">Függőleges referenciapont</string>
@@ -552,6 +560,11 @@ Köszönöm a megértést."</string>
     <string name="edges_advanced_settings_title">Speciális beállítások</string>
     <string name="edit_coord">Koordináták szerkesztése</string>
     <string name="edit_icon">Ikon szerkesztés</string>
+    <string name="edit_touch_curved_message">Az íves csúsztatás koordinátái nem szerkeszthetők</string>
+    <string name="edit_touch_point_coordinates">Pozíció: %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Húzza a pontot az áthelyezéshez</string>
+    <string name="edit_touch_swipe_coordinates">Kezdet: %1$d, %2$d · Vége: %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Húzza a két végpontot az áthelyezéshez</string>
     <string name="enable">Engedélyez</string>
     <string name="enable_accessibility_dialog_text">A funkció használatához engedélyeznie kell az UbikiTouch kisegítő lehetőségek szolgáltatást</string>
     <string name="enable_accessibility_dialog_title">Engedélyezze az UbikiTouch kisegítő lehetőségek szolgáltatást</string>
@@ -768,10 +781,16 @@ Kattintson ide az engedély megadásához."</string>
     <string name="menu_actions">Menü műveletek</string>
     <string name="menu_actions_summary">Határozza meg a menü műveleteket</string>
     <string name="menu_actions_title">Menü műveletek</string>
+    <string name="menu_angles_handle_description">Határ</string>
+    <string name="menu_angles_hint">Húzza a fogantyúkat a szögek módosításához. Szaggatott területek: nincs művelet</string>
     <string name="menu_edge_menus_preference_summary">Csúsztatás-, csúsztatás és tartás művelet</string>
     <string name="menu_edge_menus_reference_title">Válasszon menü műveleteket</string>
     <string name="menu_edges_preference_summary">Bal, jobb, alul</string>
     <string name="menu_edges_preference_title">Oldal</string>
+    <string name="menu_fan_change_icon_hint">Nyomjon hosszan egy műveletre az ikonja módosításához, ha testreszabható</string>
+    <string name="menu_fan_inner_ring">Belső gyűrű: %1$s</string>
+    <string name="menu_fan_item_description">%1$d. pozíció, %2$s: %3$s</string>
+    <string name="menu_fan_outer_ring">Külső gyűrű: %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">A főmenü izzó halo effektjének színválasztása</string>
     <string name="menu_glowing_halo_effect_color_title">A fénylő halo effekt színe</string>
     <string name="menu_glowing_halo_effect_strength_summary">A főmenü izzó halo effektjének erősségének beállítása</string>
@@ -882,7 +901,6 @@ Más eszközök Android 12-től: root vagy roottal indított Shizuku."</string>
     <string name="no_data_available">Nincs elérhető adat</string>
     <string name="no_destination_selected">Nincs kiválasztva cél</string>
     <string name="no_events_could_be_recorded">Nem lehetett eseményeket rögzíteni</string>
-    <string name="no_events_could_be_recorded_please_try_again">Nem sikerült eseményeket rögzíteni, próbálkozzon újra.</string>
     <string name="no_events_could_be_recorded_select_current_application">Nem lehetett eseményeket rögzíteni. Válassza ki az aktuális alkalmazást, hogy az fókuszba kerüljön, majd próbálja újra.</string>
     <string name="no_favorite_apps_data">Nincs beállítva kedvenc alkalmazás</string>
     <string name="no_files_currently_available">Jelenleg nincs elérhető fájl</string>
@@ -988,6 +1006,10 @@ Jobb fogópont körívvel"</string>
     <string name="previous_app_native">Előző alkalmazás natív</string>
     <string name="previous_app_root">Előző alkalmazás (Root)</string>
     <string name="previous_app_shizuku">Előző alkalmazás (Shizuku)</string>
+    <string name="priority_order_app_actions">Az alkalmazás egyéni műveletei</string>
+    <string name="priority_order_app_default">Az alkalmazás alapértelmezett művelete</string>
+    <string name="priority_order_summary">Melyik művelet fut az egyes alkalmazásokban</string>
+    <string name="priority_order_title">Prioritási sorrend</string>
     <string name="privacy_description">"Az Ön személyes adatai nagyon fontosak számunkra és nem foglalkozunk a személyes adatok továbbértékesítésével.
 
 Az \""<b>UbikiTouch</b>"\" nem jelenít meg hirdetéseket és nem gyűjt használati statisztikákat vagy személyes adatokat.
@@ -1036,6 +1058,7 @@ Az \""<b>UbikiTouch</b>\" nem kéri az <i>android.permission.INTERNET</i> enged�
     <string name="pro_trial_remaining">%2$d kurzorgesztusból %1$d maradt</string>
     <string name="pro_trial_title">Próbáld ki a Pro verziót</string>
     <string name="pro_version">Pro verzió</string>
+    <string name="pro_version_not_available_for_purchase">A Pro verzió jelenleg nem vásárolható meg. Próbáld újra később.</string>
     <string name="progress_bar_color_and_transparency_summary">Az előrehaladási sáv színének és átláthatóságának beállítása</string>
     <string name="progress_bar_color_and_transparency_title">Haladás sáv színe és átláthatósága</string>
     <string name="purchase_pro_advantage">Minden funkciót feloldasz és támogatod a további fejlesztést</string>
@@ -1047,7 +1070,6 @@ Az \""<b>UbikiTouch</b>\" nem kéri az <i>android.permission.INTERNET</i> enged�
     <string name="question_accessibility_disabled">A kisegítő lehetőségek szolgáltatás időről időre letiltja önmagát</string>
     <string name="question_accessibility_lag">A kisegítő lehetőségek szolgáltatás lassulást okoz a készüléken</string>
     <string name="question_action_app_launch_is_not_working">Amikor megpróbálok elindítani egy másik alkalmazást, az nem mindig működik</string>
-    <string name="question_app_limited_android_version_prior_nougat">Az alkalmazás nagyon korlátozottan működik ezen az Android verzión</string>
     <string name="question_could_not_find_answers_to_my_questions">Nem találtam választ a kérdéseimre</string>
     <string name="question_cursor_not_working">A kurzorra kattintás nem működik, vagy egy bizonyos idő után leáll</string>
     <string name="question_custom_actions_stopped_working_app_update">Egyéni műveleteim működése hirtelen leáll</string>
@@ -1074,9 +1096,29 @@ Az \""<b>UbikiTouch</b>\" nem kéri az <i>android.permission.INTERNET</i> enged�
     <string name="record_action_1">1-es művelet rögzítése</string>
     <string name="record_action_2">2-es művelet rögzítése</string>
     <string name="record_action_3">3-as művelet rögzítése</string>
-    <string name="record_an_action_click_on_item">"Készen áll a felvételre.
-Kattintson a megfelelő elemre."</string>
-    <string name="record_touch_action">Rögzítsen érintési műveletet</string>
+    <string name="record_detected_gesture">Mozdulat</string>
+    <string name="record_detected_list">Lista</string>
+    <string name="record_detected_message">Koppintson a rögzítendőre</string>
+    <string name="record_detected_selected">Kiválasztva</string>
+    <string name="record_detected_type_button">Gomb</string>
+    <string name="record_detected_type_checkbox">Jelölőnégyzet</string>
+    <string name="record_detected_type_dropdown">Legördülő lista</string>
+    <string name="record_detected_type_field">Szövegmező</string>
+    <string name="record_detected_type_image">Kép</string>
+    <string name="record_detected_type_item">Elem</string>
+    <string name="record_detected_type_radio">Opció</string>
+    <string name="record_detected_type_slider">Csúszka</string>
+    <string name="record_detected_type_switch">Kapcsoló</string>
+    <string name="record_last_click">Utolsó kattintás</string>
+    <string name="record_last_click_message">Az utolsó kattintás helye az alkalmazásban. A cseréhez végezzen egy mozdulatot.</string>
+    <string name="record_nothing_found_message">Végezzen helyette egy mozdulatot: kattintson vagy csúsztasson bárhol. Helyezze át ezt a sávot, ha útban van.</string>
+    <string name="record_nothing_found_title">Nem található művelet</string>
+    <string name="record_touch_redo_message">Ismételje meg a mozdulatot a cseréhez</string>
+    <string name="record_touch_start_message">Kattintson vagy csúsztasson bárhol. Helyezze át ezt a sávot, ha útban van.</string>
+    <string name="record_touch_start_title">Végezze el a rögzítendő mozdulatot</string>
+    <string name="record_use_app">App használata</string>
+    <string name="record_use_app_message">Lépjen a rögzítendő elemhez. A műveletek néhány másodperccel az utolsó érintés után jelennek meg.</string>
+    <string name="record_use_app_show">Műveletek</string>
     <string name="rectangle">Téglalap</string>
     <string name="rectangle_with_round_corners">Téglalap kerek sarkokkal</string>
     <string name="recurring_bronze_price">x,xx € havonta</string>
@@ -1108,7 +1150,6 @@ Kattintson a megfelelő elemre."</string>
     <string name="reset_button">Alapra állít</string>
     <string name="reset_calibration">Kalibráció visszaállítása</string>
     <string name="resource_name">Erőforrásnév</string>
-    <string name="resource_name_x">Erőforrásnév: %1$s</string>
     <string name="response_accessibility_disabled">"Ezt a viselkedést néhány eszközön észlelhető, és nem tőlünk függ. Megpróbálhatja letiltani az akkumulátor optimalizálását a(z) UbikiTouch számára.
 
 Beállítások > Akkumulátor > Menü > Akkumulátor optimalizálás (vagy az alábbi link).
@@ -1119,7 +1160,6 @@ Végül aktiválhatja a „Keep accessibility running” lehetőséget, amely a 
     <string name="response_accessibility_lag">Ez az Android rendszer ismert problémája, amely korlátozott számú eszközt érint. Ha az Öné érintett, akkor jelenleg nincs megoldás a problémára. Sajnálom.</string>
     <string name="response_action_app_launch_is_not_working">"Xiaomi eszközökön további engedélyt kell megadni ahhoz, hogy egy alkalmazást megnyílhasson a menüből.
 Ennek elérése érdekében: Menjen a Beállításokhoz > Alkalmazások kezelése > Válassza az UbikiTouch-ot > Egyéb engedélyek > Felugró ablak megjelenítése, miközben a háttérben fut."</string>
-    <string name="response_app_limited_android_version_prior_nougat">Az UbikiTouch számos funkciójához Android 7, vagy annál nagyobb verzió szükséges. A korábbi verziókban nem lehet ablakneveket beolvasni, ami megnehezíti a képernyő azonosítását, így nem lehet szimulálni egy gesztust, ami lehetetlenné tesz egyes testreszabott műveleteket. Az alkalmazás továbbra is működőképes a \"normál\" műveleteknél, például a vissza gomb, a legutóbbi alkalmazások, a Bluetooth kapcsolása stb.</string>
     <string name="response_could_not_find_answers_to_my_questions">Az alábbi címen találja a GYIK-et</string>
     <string name="response_cursor_not_working">"Kipróbálhatja a következő megoldásokat:
 - indítsa újra a kisegítő lehetőségeket
@@ -1177,7 +1217,6 @@ Ebben az esetben a legjobb megoldás a műveletek újraregisztrálása."</string
     <string name="screen_text_edit">Óvatosan használja! Megváltoztathatja az erőforrás azonosításához használt értéket. Lehetőség van reguláris kifejezések használatára.</string>
     <string name="screen_title">Képernyő címe</string>
     <string name="screen_title_edit">Óvatosan használja! Megváltoztathatja a képernyő helyzetéhez használt értéket. Lehetőség van reguláris kifejezések használatára.</string>
-    <string name="screen_title_x">Képernyő címe: %1$s</string>
     <string name="scroll_backward">Hátrafelé görgetés</string>
     <string name="scroll_forward">Előre görgetés</string>
     <string name="search">Keresés</string>
@@ -1213,10 +1252,8 @@ Ebben az esetben a legjobb megoldás a műveletek újraregisztrálása."</string
     <string name="section_toggles">Kapcsolók</string>
     <string name="section_volume">Hangerő</string>
     <string name="secure_settings_title">Biztonsági beállítások írása</string>
-    <string name="select_action_below">Válasszon az alábbi műveletlistából</string>
     <string name="select_an_icon">Válasszon ikont</string>
     <string name="select_input_method">Válasszon beviteli módot</string>
-    <string name="select_one_of_x_actions_below">Válasszon egyet az alábbi műveletlistából {0}</string>
     <string name="selected">Kijelölve</string>
     <string name="selected_menu">Kiválasztott menü</string>
     <string name="send_log_body">Köszönöm a részvételt. Vállaljuk, hogy semmilyen módon nem használjuk fel az Ön e-mail címét.</string>
@@ -1365,14 +1402,6 @@ Az ikon helye: %1$s"</string>
     <string name="text_action_x">Szöveg művelet: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">A cím a vágólapra lett másolva</string>
     <string name="the_command_has_been_copied_to_the_clipboard">A parancsot a vágólapra másolták</string>
-    <string name="the_following_action_has_been_found">"A következő műveletet találva:
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"A következő művelet találva:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">A másodlagos művelet le van tiltva, mert az automatikus fogóponti művelet távolsága kisebb, mint a másodlagos fogóponti műveleti távolság</string>
     <string name="the_service_is_not_yet_available_please_try_again">A szolgáltatás nem elérhető. Próbálja újra.</string>
     <string name="the_tile_has_been_successfully_added">A csempe sikeresen hozzáadva</string>
@@ -1385,8 +1414,6 @@ Az ikon helye: %1$s"</string>
     <string name="this_option_is_unavailable_because_keep_accessibility_running">Ez a lehetőség nem érhető el, mivel a \"Hozzáférhetőség fenntartása\" opció engedélyezve van a szükséges engedélyek lapon.</string>
     <string name="this_procedure_will_adjust_the_brightness">Ez a folyamat több egymást követő alkalommal módosítja a képernyő fényerejét, hogy összehasonlítsa a csúszkádat a rendszerével. A „Start” megnyomásakor 10%-os céllal indul.</string>
     <string name="this_rotation_is_not_available_on_your_system">Ez az elforgatás nem érhető el a rendszereden</string>
-    <string name="thumb_color_and_transparency_summary">A csúszka hüvelykujj színének és átlátszóságának beállítása</string>
-    <string name="thumb_color_and_transparency_title">Csúszka hüvelykujj színe és átláthatósága</string>
     <string name="tip_billing_unavailable">A Google Play számlázás nem érhető el ezen az eszközön.</string>
     <string name="tip_bronze_title">Bronz</string>
     <string name="tip_desc">Támogasd a(z) UbikiTouch alkalmazást, ahányszor csak szeretnéd!</string>
@@ -1409,10 +1436,11 @@ Az ikon helye: %1$s"</string>
     <string name="toggle_brightness_mode">Fényerő mód kapcsoló</string>
     <string name="toggle_flashlight">Flashlight bekapcsolása</string>
     <string name="toggle_gps">GPS kapcsoló</string>
+    <string name="toggle_media_sound">Médiahang be/ki</string>
     <string name="toggle_navigation_bar">Navigációs sáv kapcsoló</string>
     <string name="toggle_screen_autorotate">Képernyő auto forgatás kapcsoló</string>
-    <string name="toggle_sound">Hang be/ki</string>
-    <string name="toggle_sound_vibrate">Hang / Rezgés</string>
+    <string name="toggle_sound">Csengés be/néma</string>
+    <string name="toggle_sound_vibrate">Csengés be/rezgés</string>
     <string name="toggle_split_screen">Osztott képernyő kapcsoló</string>
     <string name="toggle_wifi">Wifi kapcsoló</string>
     <string name="top">Fent</string>
@@ -1453,6 +1481,8 @@ Az ikon helye: %1$s"</string>
     <string name="tracker_fling_effect_none">Nincs</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Lendítési effektus</string>
+    <string name="tracker_fling_sensitivity_summary">Nagyobb érték esetén lassabb vagy rövidebb dobás is eldobja a nyomjelzőt</string>
+    <string name="tracker_fling_sensitivity_title">Dobás érzékenysége</string>
     <string name="tracker_glowing_halo_effect_category_title">Nyomkövető izzó glowing halo hatás</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">Az automatikus kattintás engedélyezésével a nyomkövetőn megjelenő fénylő halo effekt színének kiválasztása</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">Tracker glowing halo effect color with auto click enabled</string>
@@ -1470,6 +1500,17 @@ Az ikon helye: %1$s"</string>
     <string name="tracker_glowing_halo_effect_strength_long_click_title">Nyomkövető izzó glowing halo hatás erőssége, ha hosszan kattintva van</string>
     <string name="tracker_glowing_halo_effect_strength_summary">A nyomkövetőn lévő glowing halo effekt erősségének beállítása</string>
     <string name="tracker_glowing_halo_effect_strength_title">Tracker izzó glowing halo hatás erőssége</string>
+    <string name="tracker_limit_screen_left_lower">Bal oldal, alsó fél</string>
+    <string name="tracker_limit_screen_left_upper">Bal oldal, felső fél</string>
+    <string name="tracker_limit_screen_mode_title">Művelet indítása, amikor a kurzor</string>
+    <string name="tracker_limit_screen_mode_touch">Eléri a képernyő szélét</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">Eléri a képernyő szélét, majd kattintásra</string>
+    <string name="tracker_limit_screen_right_lower">Jobb oldal, alsó fél</string>
+    <string name="tracker_limit_screen_right_upper">Jobb oldal, felső fél</string>
+    <string name="tracker_limit_screen_summary">Műveletek, amikor a kurzor eléri a képernyő szélét vagy sarkát</string>
+    <string name="tracker_limit_screen_title">Képernyőszéli műveletek</string>
+    <string name="tracker_limit_screen_zones_summary">Koppints a képernyő egyik szélére vagy sarkára a művelet kiválasztásához</string>
+    <string name="tracker_limit_screen_zones_title">Az egyes zónák művelete</string>
     <string name="tracker_long_click_and_drag_drag">Húzás</string>
     <string name="tracker_long_click_and_drag_none">Nincs</string>
     <string name="tracker_long_click_and_drag_title">Művelet hosszú kattintással és húzással</string>
@@ -1528,6 +1569,7 @@ Akik segítettek lefordítani a(z) UbikiTouch alkalmazást.
     <string name="trigger_click_title">Hang és rezgés kattintáskor</string>
     <string name="trigger_delete_title">Fogópont törlése</string>
     <string name="trigger_double_click_title">Hang és rezgés dupla kattintásra</string>
+    <string name="trigger_gestures_hint">Koppintson egy gesztusra a művelete módosításához</string>
     <string name="trigger_left_status_summary_disable">Bal oldali fogópont le van tiltva</string>
     <string name="trigger_left_status_summary_enable">Bal oldali fogópont engedélyezve van</string>
     <string name="trigger_left_status_title">Bal oldali fogópont állapota</string>
@@ -1594,26 +1636,30 @@ Egy párbeszédpanel javasolja majd ennek a műveletnek a rögzítését."</stri
     <string name="tuto5_description">Remek! Most indítsa el a <b>Művelet 1</b>-et egyszerű kattintással</string>
     <string name="tuto5_description_2">A rögzített művelet így fog kinézni a beállításokban. Törölhet, rendezhet vagy átnevezhet egy adott műveletet.</string>
     <string name="tuto5_title">Rögzítsen egy műveletet</string>
-    <string name="tuto6_description">Ezt a műveletet <b>Szöveges műveletnek</b>"\" nevezzük.
+    <string name="tuto6_switch_description">Ennek a műveletnek a neve <b>Szöveges művelet</b>".
 
-Több műveletet rögzíthet egy adott képernyőn, az első megtalált művelet végrehajtásra kerül, a többi pedig figyelmen kívül marad.
-Ez hasznos lehet olyan be-/kikapcsolási műveleteknél, mint az \""<b>Olvasottnak jelöl</b> / <b>Olvasatlannak jelöl</b>"\"…
+Egy adott képernyőhöz több műveletet is rögzíthet: az első megtalált művelet végrehajtódik, a többi figyelmen kívül marad. Ez hasznos lehet be-/kikapcsolási műveleteknél, mint az "<b>Olvasottnak jelöl</b> / <b>Olvasatlannak jelöl</b>"…
 
-Ezt a funkciót úgy tesztelheti, hogy rögzít és végrehajt két alternatív műveletet az alábbi kapcsolóhoz\""</string>
+Tesztelje ezt a funkciót az alábbi kapcsolóval:
+1. Rögzítse a jelenlegi állapotát
+2. Érintse meg a kapcsolót az állapota módosításához
+3. Rögzítse az új állapotát
+
+Ezután hajtsa végre többször a műveletet: a kapcsoló minden alkalommal állapotot vált."</string>
     <string name="tuto6_title">Rögzítsen egy műveletet</string>
     <string name="tuto7_description">"\"Kész!
 
 Ezt a koordinátája által meghatározott műveletet mostantól egyszerű kattintásra is kiválthatja."</string>
-    <string name="tuto7_description_alt">Egyes elemeket nem lehet szöveggel azonosítani. Ebben az esetben néhány másodperc múlva az <b>UbikiTouch</b>" javaslatot tesz egy pozícionális művelet rögzítésére, a koordinátája által meghatározott műveletre.
+    <string name="tuto7_gesture_description">"Egyes elemeket nem lehet szöveggel azonosítani. Ebben az esetben nem található művelet, és helyette egy mozdulatot végezhet: a műveletet a koordinátái azonosítják.
 
-Tesztelje ezt a funkciót egy az alábbi képen lévő művelet rögzítésével."</string>
+Tesztelje ezt a funkciót: indítsa el a rögzítést, kattintson az alábbi képre, majd mentse."</string>
     <string name="tuto7_title">Rögzítsen egy műveletet</string>
-    <string name="tuto8_description">"Bizonyos helyzetekben jobb lehet, ha az elérhető elemek listája az ablakban található, nem pedig rájuk kattint.
+    <string name="tuto8_title">Rögzítsen egy műveletet</string>
+    <string name="tuto8_use_app_description">Ha több művelet található, koppintson a rögzítendőre, vagy válassza ki itt: <b>Lista</b>. A <b>Mozdulat</b>" egy kattintást vagy csúsztatást rögzít a képernyőn bárhol.
 
-Ehhez indítsa el a felvételt és várjon néhány másodpercet anélkül, hogy hozzáérne a képernyőhöz: egy ablak megmutatja az összes kattintható elemet, és lehetőséget kínál a \""<b>Művelet koordinálás</b>"\" rögzítésére is.
+Ha a rögzítendő elem még nem látható (menüben, másik képernyőn…), válassza ezt: "<b>App használata</b>, és lépjen az elemhez: a műveletek néhány másodperccel az utolsó érintés után jelennek meg, vagy azonnal ezzel: <b>Műveletek</b>. Ha az utoljára kattintott elemnek nincs szövege, az <b>Utolsó kattintás</b>" rögzíti a helyét.
 
 Tesztelje nyugodtan ezt a funkciót az oktatóprogram vége után."</string>
-    <string name="tuto8_title">Rögzítsen egy műveletet</string>
     <string name="tuto9_description">"Majdnem jók vagyunk. Még egy dolog: az egyes képernyőkhöz és műveletsorozatokhoz meghatározhatja a műveletek közötti függőséget. Más szavakkal, végrehajthat egy műveletet a másik után.
 
 Például ezek a műveletek lehetővé teszik, hogy egyetlen mozdulattal váltson fiókot a Gmailben:"</string>
@@ -1662,6 +1708,7 @@ Például ezek a műveletek lehetővé teszik, hogy egyetlen mozdulattal váltso
     <string name="use_web_adb">&lt;b>Majdnem kész: A böngészőjének segítségével, telepítés nélkül használhatja az ADB-t. &lt;/b>&lt;br/>&lt;br/>Ehhez a számítógépén lépjen a következő címre: &lt;br/>https://ubikitouch.toneiv.eu/adb</string>
     <string name="used_by_action">Művelet által használt:</string>
     <string name="used_by_actions">Műveletek által használt:</string>
+    <string name="user_denied_shizuku_authorisation">A felhasználó megtagadta a Shizuku engedélyét</string>
     <string name="v7_preference_off">KI</string>
     <string name="v7_preference_on">BE</string>
     <string name="variant_group_collapsed">Összecsukva</string>

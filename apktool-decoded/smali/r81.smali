@@ -1,99 +1,124 @@
-.class public abstract Lr81;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lr81;
+.super Lbj2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final xwzp:Ljava/lang/Integer;
+# instance fields
+.field public final synthetic a:Lt40;
+
+.field public cjea:I
+
+.field public final synthetic mpow:Lqy0;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Lt40;Lt40;Lqy0;)V
+    .locals 0
+
+    .line 1
+    iput-object p3, p0, Lr81;->mpow:Lqy0;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lr81;->a:Lt40;
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Lbj2;-><init>(Lt40;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
     .line 1
-    const/4 v0, 0x0
+    iget v0, p0, Lr81;->cjea:I
 
     .line 2
-    :try_start_0
-    const-string v1, "android.os.Build$VERSION"
-
     .line 3
+    const/4 v1, 0x2
+
     .line 4
-    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    const/4 v2, 0x1
 
     .line 5
+    if-eqz v0, :cond_1
+
     .line 6
     .line 7
-    move-result-object v1
+    if-ne v0, v2, :cond_0
 
     .line 8
-    const-string v2, "SDK_INT"
-
     .line 9
-    .line 10
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    iput v1, p0, Lr81;->cjea:I
 
+    .line 10
     .line 11
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
+
     .line 12
     .line 13
-    move-result-object v1
-
     .line 14
-    invoke-virtual {v1, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    return-object p1
 
     .line 15
+    :cond_0
+    const-string p0, "This coroutine had already completed"
+
     .line 16
     .line 17
-    move-result-object v1
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 18
-    instance-of v2, v1, Ljava/lang/Integer;
-
     .line 19
     .line 20
-    if-eqz v2, :cond_0
+    const/4 p0, 0x0
 
     .line 21
+    return-object p0
+
     .line 22
-    check-cast v1, Ljava/lang/Integer;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :cond_1
+    iput v2, p0, Lr81;->cjea:I
 
     .line 23
     .line 24
-    goto :goto_0
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
 
     .line 25
-    :catchall_0
-    :cond_0
-    move-object v1, v0
-
     .line 26
-    :goto_0
-    if-eqz v1, :cond_1
-
     .line 27
-    .line 28
-    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+    iget-object p1, p0, Lr81;->mpow:Lqy0;
 
+    .line 28
     .line 29
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 30
     .line 31
-    move-result v2
-
     .line 32
-    if-lez v2, :cond_1
+    invoke-static {v1, p1}, Lub3;->b(ILjava/lang/Object;)V
 
     .line 33
     .line 34
-    move-object v0, v1
-
     .line 35
-    :cond_1
-    sput-object v0, Lr81;->xwzp:Ljava/lang/Integer;
+    iget-object v0, p0, Lr81;->a:Lt40;
 
     .line 36
     .line 37
-    return-void
+    invoke-interface {p1, v0, p0}, Lqy0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    return-object p0
 .end method

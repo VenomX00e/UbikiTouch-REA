@@ -1,57 +1,52 @@
-.class public final Lfb;
+.class public abstract Lfb;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/text/method/TransformationMethod;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public cjea:Ljava/util/Locale;
+# static fields
+.field public static final rqym:Lr31;
+
+.field public static final xwzp:Lr31;
 
 
-# virtual methods
-.method public final getTransformation(Ljava/lang/CharSequence;Landroid/view/View;)Ljava/lang/CharSequence;
-    .locals 0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    if-eqz p1, :cond_0
+    new-instance v0, Lr31;
 
     .line 2
     .line 3
-    invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+    sget-object v1, Ldb;->f:Ldb;
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Lr31;-><init>(Lqy0;)V
+
     .line 6
-    move-result-object p1
-
     .line 7
-    iget-object p0, p0, Lfb;->cjea:Ljava/util/Locale;
-
     .line 8
-    .line 9
-    invoke-virtual {p1, p0}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
+    sput-object v0, Lfb;->xwzp:Lr31;
 
+    .line 9
     .line 10
+    new-instance v0, Lr31;
+
     .line 11
     .line 12
-    move-result-object p0
+    sget-object v1, Leb;->f:Leb;
 
     .line 13
-    return-object p0
-
     .line 14
-    :cond_0
-    const/4 p0, 0x0
+    invoke-direct {v0, v1}, Lr31;-><init>(Lqy0;)V
 
     .line 15
-    return-object p0
-.end method
+    .line 16
+    .line 17
+    sput-object v0, Lfb;->rqym:Lr31;
 
-.method public final onFocusChanged(Landroid/view/View;Ljava/lang/CharSequence;ZILandroid/graphics/Rect;)V
-    .locals 0
-
-    .line 1
+    .line 18
+    .line 19
     return-void
 .end method

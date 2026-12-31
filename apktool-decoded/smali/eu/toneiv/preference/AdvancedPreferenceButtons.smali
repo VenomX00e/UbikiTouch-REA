@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/AdvancedPreferenceButtons;
 .super Leu/toneiv/preference/AdvancedPreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -321,11 +321,11 @@
     return-object p0
 .end method
 
-.method private getSpec(Lcom/google/android/material/button/MaterialButton;)Lkx;
+.method private getSpec(Lcom/google/android/material/button/MaterialButton;)Lnx;
     .locals 2
 
     .line 1
-    new-instance p0, Lkx;
+    new-instance p0, Lnx;
 
     .line 2
     .line 3
@@ -340,7 +340,7 @@
     const/4 v1, 0x0
 
     .line 8
-    invoke-direct {p0, v0, v1}, Lkx;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {p0, v0, v1}, Lnx;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 9
     .line 10
@@ -375,7 +375,7 @@
     float-to-int v0, v0
 
     .line 25
-    iput v0, p0, Lkx;->k:I
+    iput v0, p0, Lnx;->k:I
 
     .line 26
     .line 27
@@ -389,14 +389,14 @@
     float-to-int p1, p1
 
     .line 31
-    iput p1, p0, Lrp;->xwzp:I
+    iput p1, p0, Lvp;->xwzp:I
 
     .line 32
     .line 33
     const/4 p1, 0x0
 
     .line 34
-    iput p1, p0, Lkx;->l:I
+    iput p1, p0, Lnx;->l:I
 
     .line 35
     .line 36
@@ -549,11 +549,11 @@
     return-void
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 9
 
     .line 1
-    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
@@ -622,7 +622,7 @@
 
     .line 35
     .line 36
-    invoke-direct {p0, v0}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lkx;
+    invoke-direct {p0, v0}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lnx;
 
     .line 37
     .line 38
@@ -638,20 +638,20 @@
     move-result-object v5
 
     .line 44
-    sget v6, Lw41;->o:I
+    sget v6, Lv51;->o:I
 
     .line 45
     .line 46
-    new-instance v6, Lfx;
+    new-instance v6, Lix;
 
     .line 47
     .line 48
-    invoke-direct {v6, v4}, Lfx;-><init>(Lkx;)V
+    invoke-direct {v6, v4}, Lix;-><init>(Lnx;)V
 
     .line 49
     .line 50
     .line 51
-    invoke-static {v5, v4, v6}, Lw41;->mpow(Landroid/content/Context;Lkx;Lfx;)Lw41;
+    invoke-static {v5, v4, v6}, Lv51;->mpow(Landroid/content/Context;Lnx;Lix;)Lv51;
 
     .line 52
     .line 53
@@ -757,7 +757,7 @@
 
     .line 104
     .line 105
-    invoke-direct {p0, v4}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lkx;
+    invoke-direct {p0, v4}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lnx;
 
     .line 106
     .line 107
@@ -773,20 +773,20 @@
     move-result-object v6
 
     .line 113
-    sget v7, Lw41;->o:I
+    sget v7, Lv51;->o:I
 
     .line 114
     .line 115
-    new-instance v7, Lfx;
+    new-instance v7, Lix;
 
     .line 116
     .line 117
-    invoke-direct {v7, v5}, Lfx;-><init>(Lkx;)V
+    invoke-direct {v7, v5}, Lix;-><init>(Lnx;)V
 
     .line 118
     .line 119
     .line 120
-    invoke-static {v6, v5, v7}, Lw41;->mpow(Landroid/content/Context;Lkx;Lfx;)Lw41;
+    invoke-static {v6, v5, v7}, Lv51;->mpow(Landroid/content/Context;Lnx;Lix;)Lv51;
 
     .line 121
     .line 122
@@ -892,7 +892,7 @@
 
     .line 173
     .line 174
-    invoke-direct {p0, v5}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lkx;
+    invoke-direct {p0, v5}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lnx;
 
     .line 175
     .line 176
@@ -908,20 +908,20 @@
     move-result-object v7
 
     .line 182
-    sget v8, Lw41;->o:I
+    sget v8, Lv51;->o:I
 
     .line 183
     .line 184
-    new-instance v8, Lfx;
+    new-instance v8, Lix;
 
     .line 185
     .line 186
-    invoke-direct {v8, v6}, Lfx;-><init>(Lkx;)V
+    invoke-direct {v8, v6}, Lix;-><init>(Lnx;)V
 
     .line 187
     .line 188
     .line 189
-    invoke-static {v7, v6, v8}, Lw41;->mpow(Landroid/content/Context;Lkx;Lfx;)Lw41;
+    invoke-static {v7, v6, v8}, Lv51;->mpow(Landroid/content/Context;Lnx;Lix;)Lv51;
 
     .line 190
     .line 191
@@ -1027,7 +1027,7 @@
 
     .line 242
     .line 243
-    invoke-direct {p0, v6}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lkx;
+    invoke-direct {p0, v6}, Leu/toneiv/preference/AdvancedPreferenceButtons;->getSpec(Lcom/google/android/material/button/MaterialButton;)Lnx;
 
     .line 244
     .line 245
@@ -1043,20 +1043,20 @@
     move-result-object v2
 
     .line 251
-    sget v7, Lw41;->o:I
+    sget v7, Lv51;->o:I
 
     .line 252
     .line 253
-    new-instance v7, Lfx;
+    new-instance v7, Lix;
 
     .line 254
     .line 255
-    invoke-direct {v7, v1}, Lfx;-><init>(Lkx;)V
+    invoke-direct {v7, v1}, Lix;-><init>(Lnx;)V
 
     .line 256
     .line 257
     .line 258
-    invoke-static {v2, v1, v7}, Lw41;->mpow(Landroid/content/Context;Lkx;Lfx;)Lw41;
+    invoke-static {v2, v1, v7}, Lv51;->mpow(Landroid/content/Context;Lnx;Lix;)Lv51;
 
     .line 259
     .line 260

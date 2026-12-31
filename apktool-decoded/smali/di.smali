@@ -1,24 +1,27 @@
 .class public final Ldi;
-.super Lhk2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
+.field public final synthetic cjea:I
 
-.field public final synthetic xwzp:I
+.field public final synthetic mpow:Loi;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public synthetic constructor <init>(Loi;I)V
     .locals 0
 
     .line 1
-    iput p1, p0, Ldi;->xwzp:I
+    iput p2, p0, Ldi;->cjea:I
 
     .line 2
     .line 3
-    iput-object p2, p0, Ldi;->rqym:Ljava/lang/Object;
+    iput-object p1, p0, Ldi;->mpow:Loi;
 
     .line 4
     .line 5
@@ -32,338 +35,216 @@
 
 
 # virtual methods
-.method public nvkl()V
-    .locals 2
+.method public final run()V
+    .locals 5
 
     .line 1
-    iget v0, p0, Ldi;->xwzp:I
+    iget v0, p0, Ldi;->cjea:I
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    iget-object p0, p0, Ldi;->rqym:Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    packed-switch v0, :pswitch_data_0
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    check-cast p0, Lmi;
-
-    .line 11
-    .line 12
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
-
-    .line 18
-    .line 19
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    instance-of v0, v0, Landroid/view/View;
-
-    .line 24
-    .line 25
-    if-eqz v0, :cond_0
-
-    .line 26
-    .line 27
-    iget-object p0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
-
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p0
-
-    .line 33
-    check-cast p0, Landroid/view/View;
-
-    .line 34
-    .line 35
-    sget-object v0, Lxe3;->xwzp:Ljava/util/WeakHashMap;
-
-    .line 36
-    .line 37
-    invoke-virtual {p0}, Landroid/view/View;->requestApplyInsets()V
-
-    .line 38
-    .line 39
-    .line 40
-    :cond_0
-    return-void
-
-    .line 41
-    :pswitch_1
-    check-cast p0, Lbi;
-
-    .line 42
-    .line 43
-    iget-object p0, p0, Lbi;->mpow:Lmi;
-
-    .line 44
-    .line 45
-    iget-object p0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
-
-    .line 46
-    .line 47
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
-
-    .line 48
-    .line 49
-    .line 50
-    return-void
-
-    .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final xwzp()V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Ldi;->xwzp:I
-
-    .line 2
-    .line 3
-    const/high16 v1, 0x3f800000    # 1.0f
+    iget-object v1, p0, Ldi;->mpow:Loi;
 
     .line 4
     .line 5
-    iget-object p0, p0, Ldi;->rqym:Ljava/lang/Object;
-
-    .line 6
-    .line 7
     const/4 v2, 0x0
 
-    .line 8
+    .line 6
     packed-switch v0, :pswitch_data_0
 
+    .line 7
+    .line 8
     .line 9
+    iget-object v0, v1, Loi;->u:Landroid/widget/PopupWindow;
+
     .line 10
     .line 11
-    check-cast p0, Lyi;
+    iget-object v3, v1, Loi;->t:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 12
     .line 13
-    iget-object p0, p0, Lyi;->a:Ljava/lang/Object;
+    const/16 v4, 0x37
 
     .line 14
     .line 15
-    check-cast p0, Lmi;
+    invoke-virtual {v0, v3, v4, v2, v2}, Landroid/widget/PopupWindow;->showAtLocation(Landroid/view/View;III)V
 
     .line 16
     .line 17
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
-
     .line 18
+    iget-object v0, v1, Loi;->w:Lzh3;
+
     .line 19
-    const/16 v1, 0x8
-
     .line 20
-    .line 21
-    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
-
-    .line 22
-    .line 23
-    .line 24
-    iget-object v0, p0, Lmi;->u:Landroid/widget/PopupWindow;
-
-    .line 25
-    .line 26
     if-eqz v0, :cond_0
 
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Landroid/widget/PopupWindow;->dismiss()V
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Lzh3;->rqym()V
 
-    .line 29
-    .line 30
-    .line 31
-    goto :goto_0
-
-    .line 32
+    .line 23
+    .line 24
+    .line 25
     :cond_0
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
+    iget-boolean v0, v1, Loi;->x:Z
 
-    .line 33
-    .line 34
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    .line 26
+    .line 27
+    const/high16 v3, 0x3f800000    # 1.0f
 
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    instance-of v0, v0, Landroid/view/View;
-
-    .line 39
-    .line 40
+    .line 28
+    .line 29
     if-eqz v0, :cond_1
 
-    .line 41
-    .line 42
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
+    .line 30
+    .line 31
+    iget-object v0, v1, Loi;->y:Landroid/view/ViewGroup;
 
+    .line 32
+    .line 33
+    if-eqz v0, :cond_1
+
+    .line 34
+    .line 35
+    invoke-virtual {v0}, Landroid/view/View;->isLaidOut()Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v0
+
+    .line 39
+    if-eqz v0, :cond_1
+
+    .line 40
+    .line 41
+    iget-object v0, v1, Loi;->t:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 42
     .line 43
+    const/4 v4, 0x0
+
     .line 44
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v0, v4}, Landroid/view/View;->setAlpha(F)V
 
     .line 45
     .line 46
     .line 47
-    move-result-object v0
+    iget-object v0, v1, Loi;->t:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 48
-    check-cast v0, Landroid/view/View;
-
     .line 49
-    .line 50
-    sget-object v1, Lxe3;->xwzp:Ljava/util/WeakHashMap;
+    invoke-static {v0}, Lag3;->xwzp(Landroid/view/View;)Lzh3;
 
+    .line 50
     .line 51
     .line 52
-    invoke-virtual {v0}, Landroid/view/View;->requestApplyInsets()V
+    move-result-object v0
 
     .line 53
+    invoke-virtual {v0, v3}, Lzh3;->xwzp(F)V
+
     .line 54
     .line 55
-    :cond_1
-    :goto_0
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
-
     .line 56
-    .line 57
-    invoke-virtual {v0}, Landroidx/appcompat/widget/ActionBarContextView;->bgdu()V
+    iput-object v0, v1, Loi;->w:Lzh3;
 
+    .line 57
     .line 58
+    new-instance v1, Lfi;
+
     .line 59
     .line 60
-    iget-object v0, p0, Lmi;->w:Lwg3;
+    invoke-direct {v1, v2, p0}, Lfi;-><init>(ILjava/lang/Object;)V
 
     .line 61
     .line 62
-    invoke-virtual {v0, v2}, Lwg3;->tfhs(Lyg3;)V
-
     .line 63
+    invoke-virtual {v0, v1}, Lzh3;->tfhs(Lbi3;)V
+
     .line 64
     .line 65
-    iput-object v2, p0, Lmi;->w:Lwg3;
-
     .line 66
+    goto :goto_0
+
     .line 67
-    iget-object p0, p0, Lmi;->y:Landroid/view/ViewGroup;
+    :cond_1
+    iget-object p0, v1, Loi;->t:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 68
     .line 69
-    sget-object v0, Lxe3;->xwzp:Ljava/util/WeakHashMap;
+    invoke-virtual {p0, v3}, Landroid/view/View;->setAlpha(F)V
 
     .line 70
     .line 71
-    invoke-virtual {p0}, Landroid/view/View;->requestApplyInsets()V
-
     .line 72
+    iget-object p0, v1, Loi;->t:Landroidx/appcompat/widget/ActionBarContextView;
+
     .line 73
     .line 74
-    return-void
+    invoke-virtual {p0, v2}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
 
     .line 75
-    :pswitch_0
-    check-cast p0, Lmi;
-
     .line 76
     .line 77
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
+    :goto_0
+    return-void
 
     .line 78
-    .line 79
-    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+    :pswitch_0
+    iget p0, v1, Loi;->X:I
 
+    .line 79
     .line 80
+    and-int/lit8 p0, p0, 0x1
+
     .line 81
     .line 82
-    iget-object v0, p0, Lmi;->w:Lwg3;
+    if-eqz p0, :cond_2
 
     .line 83
     .line 84
-    invoke-virtual {v0, v2}, Lwg3;->tfhs(Lyg3;)V
+    invoke-virtual {v1, v2}, Loi;->t(I)V
 
     .line 85
     .line 86
     .line 87
-    iput-object v2, p0, Lmi;->w:Lwg3;
+    :cond_2
+    iget p0, v1, Loi;->X:I
 
     .line 88
     .line 89
-    return-void
+    and-int/lit16 p0, p0, 0x1000
 
     .line 90
-    :pswitch_1
-    check-cast p0, Lbi;
-
     .line 91
+    if-eqz p0, :cond_3
+
     .line 92
-    iget-object p0, p0, Lbi;->mpow:Lmi;
-
     .line 93
+    const/16 p0, 0x6c
+
     .line 94
-    iget-object v0, p0, Lmi;->t:Landroidx/appcompat/widget/ActionBarContextView;
-
     .line 95
-    .line 96
-    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v1, p0}, Loi;->t(I)V
 
+    .line 96
     .line 97
     .line 98
+    :cond_3
+    iput-boolean v2, v1, Loi;->W:Z
+
     .line 99
-    iget-object v0, p0, Lmi;->w:Lwg3;
-
     .line 100
+    iput v2, v1, Loi;->X:I
+
     .line 101
-    invoke-virtual {v0, v2}, Lwg3;->tfhs(Lyg3;)V
-
     .line 102
-    .line 103
-    .line 104
-    iput-object v2, p0, Lmi;->w:Lwg3;
-
-    .line 105
-    .line 106
     return-void
 
-    .line 107
+    .line 103
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/internal/TypefaceContainer;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -20,7 +20,7 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {p0, v2, v0, v1, v2}, Lcom/github/appintro/internal/TypefaceContainer;-><init>(Ljava/lang/String;IILe80;)V
+    invoke-direct {p0, v2, v0, v1, v2}, Lcom/github/appintro/internal/TypefaceContainer;-><init>(Ljava/lang/String;IILl80;)V
 
     return-void
 .end method
@@ -40,7 +40,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/String;IILe80;)V
+.method public synthetic constructor <init>(Ljava/lang/String;IILl80;)V
     .locals 0
 
     .line 1
@@ -192,7 +192,7 @@
 
     .line 33
     .line 34
-    sget-object p0, Lwh2;->xwzp:Ljava/lang/ThreadLocal;
+    sget-object p0, Lzi2;->xwzp:Ljava/lang/ThreadLocal;
 
     .line 35
     .line 36
@@ -214,7 +214,7 @@
     const/4 p1, 0x0
 
     .line 44
-    invoke-virtual {v5, p0, p1}, Lvh2;->callbackFailAsync(ILandroid/os/Handler;)V
+    invoke-virtual {v5, p0, p1}, Lyi2;->callbackFailAsync(ILandroid/os/Handler;)V
 
     .line 45
     .line 46
@@ -241,7 +241,7 @@
     const/4 v4, 0x0
 
     .line 56
-    invoke-static/range {v1 .. v7}, Lwh2;->xwzp(Landroid/content/Context;ILandroid/util/TypedValue;ILvh2;ZZ)Landroid/graphics/Typeface;
+    invoke-static/range {v1 .. v7}, Lzi2;->rqym(Landroid/content/Context;ILandroid/util/TypedValue;ILyi2;ZZ)Landroid/graphics/Typeface;
 
     .line 57
     .line 58
@@ -271,7 +271,7 @@
 
     .line 70
     .line 71
-    invoke-virtual {v0, p1, p0, v5}, Lcom/github/appintro/internal/CustomFontCache;->getFont(Landroid/content/Context;Ljava/lang/String;Lvh2;)V
+    invoke-virtual {v0, p1, p0, v5}, Lcom/github/appintro/internal/CustomFontCache;->getFont(Landroid/content/Context;Ljava/lang/String;Lyi2;)V
 
     .line 72
     .line 73
@@ -361,7 +361,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19

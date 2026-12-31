@@ -1,6 +1,6 @@
 .class Lcom/esotericsoftware/kryo/serializers/TimeSerializers$LocalDateSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -83,7 +83,7 @@
     move-result p0
 
     .line 14
-    invoke-static {v0, v1, p0}, Lk53;->b(III)Ljava/time/LocalDate;
+    invoke-static {v0, v1, p0}, Lp63;->c(III)Ljava/time/LocalDate;
 
     .line 15
     .line 16
@@ -98,7 +98,7 @@
     .locals 2
 
     .line 1
-    invoke-static {p1}, Lk53;->rqym(Ljava/time/LocalDate;)I
+    invoke-static {p1}, Lp63;->rqym(Ljava/time/LocalDate;)I
 
     .line 2
     .line 3
@@ -114,7 +114,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {p1}, Lk53;->q(Ljava/time/LocalDate;)I
+    invoke-static {p1}, Lp63;->q(Ljava/time/LocalDate;)I
 
     .line 10
     .line 11
@@ -127,7 +127,7 @@
     .line 14
     .line 15
     .line 16
-    invoke-static {p1}, Lk53;->t(Ljava/time/LocalDate;)I
+    invoke-static {p1}, Lp63;->t(Ljava/time/LocalDate;)I
 
     .line 17
     .line 18
@@ -182,7 +182,7 @@
     .locals 0
 
     .line 25
-    invoke-static {p3}, Lk53;->c(Ljava/lang/Object;)Ljava/time/LocalDate;
+    invoke-static {p3}, Lp63;->d(Ljava/lang/Object;)Ljava/time/LocalDate;
 
     move-result-object p3
 

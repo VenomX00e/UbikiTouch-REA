@@ -1,73 +1,164 @@
 .class public final Lgp3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lfp3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final tfhs:Lgp3;
+.field public static final c:Lgp3;
 
 
 # instance fields
-.field public nvkl:Lgp3;
+.field public final transient a:[Ljava/lang/Object;
 
-.field public final rqym:Ljava/util/concurrent/Executor;
-
-.field public final xwzp:Ljava/lang/Runnable;
+.field public final transient b:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 3
 
     .line 1
     new-instance v0, Lgp3;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lgp3;-><init>()V
+    const/4 v1, 0x0
 
     .line 4
+    new-array v2, v1, [Ljava/lang/Object;
+
     .line 5
     .line 6
-    sput-object v0, Lgp3;->tfhs:Lgp3;
+    invoke-direct {v0, v2, v1}, Lgp3;-><init>([Ljava/lang/Object;I)V
 
     .line 7
     .line 8
+    .line 9
+    sput-object v0, Lgp3;->c:Lgp3;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>([Ljava/lang/Object;I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    iput-object p1, p0, Lgp3;->a:[Ljava/lang/Object;
 
     .line 5
-    iput-object v0, p0, Lgp3;->xwzp:Ljava/lang/Runnable;
-
     .line 6
-    .line 7
-    iput-object v0, p0, Lgp3;->rqym:Ljava/util/concurrent/Executor;
+    iput p2, p0, Lgp3;->b:I
 
+    .line 7
     .line 8
-    .line 9
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
+
+# virtual methods
+.method public final bgdu()Z
     .locals 0
 
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final cjea([Ljava/lang/Object;)I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lgp3;->a:[Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget p0, p0, Lgp3;->b:I
+
+    .line 5
+    .line 6
+    invoke-static {v0, v1, p1, v1, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 7
+    .line 8
+    .line 9
+    return p0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lgp3;->b:I
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lhm2;->j(II)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lgp3;->a:[Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    aget-object p0, p0, p1
+
+    .line 9
     .line 10
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    return-object p0
+.end method
 
-    iput-object p1, p0, Lgp3;->xwzp:Ljava/lang/Runnable;
+.method public final rqym()I
+    .locals 0
 
-    iput-object p2, p0, Lgp3;->rqym:Ljava/util/concurrent/Executor;
+    .line 1
+    const/4 p0, 0x0
 
-    return-void
+    .line 2
+    return p0
+.end method
+
+.method public final size()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lgp3;->b:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final tfhs()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lgp3;->b:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final xwzp()[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lgp3;->a:[Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

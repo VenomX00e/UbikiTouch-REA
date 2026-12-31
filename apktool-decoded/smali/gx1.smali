@@ -1,140 +1,37 @@
-.class public final Lgx1;
+.class public abstract Lgx1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/window/OnBackAnimationCallback;
-
-
-# instance fields
-.field public final synthetic nvkl:Lex0;
-
-.field public final synthetic rqym:Lgx0;
-
-.field public final synthetic tfhs:Lex0;
-
-.field public final synthetic xwzp:Lgx0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Lgx0;Lgx0;Lex0;Lex0;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lgx1;->xwzp:Lgx0;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lgx1;->rqym:Lgx0;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lgx1;->nvkl:Lex0;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lgx1;->tfhs:Lex0;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onBackCancelled()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lgx1;->tfhs:Lex0;
-
-    .line 2
-    .line 3
-    invoke-interface {p0}, Lex0;->invoke()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final onBackInvoked()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lgx1;->nvkl:Lex0;
-
-    .line 2
-    .line 3
-    invoke-interface {p0}, Lex0;->invoke()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final onBackProgressed(Landroid/window/BackEvent;)V
+.method public static xwzp(Ljava/lang/Object;Landroid/util/Property;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            "V:",
+            "Ljava/lang/Object;",
+            ">(TT;",
+            "Landroid/util/Property<",
+            "TT;TV;>;",
+            "Landroid/graphics/Path;",
+            ")",
+            "Landroid/animation/ObjectAnimator;"
+        }
+    .end annotation
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v0, 0x0
 
     .line 2
+    invoke-static {p0, p1, v0, p2}, Landroid/animation/ObjectAnimator;->ofObject(Ljava/lang/Object;Landroid/util/Property;Landroid/animation/TypeConverter;Landroid/graphics/Path;)Landroid/animation/ObjectAnimator;
+
     .line 3
     .line 4
-    new-instance v0, Lco;
-
     .line 5
+    move-result-object p0
+
     .line 6
-    invoke-direct {v0, p1}, Lco;-><init>(Landroid/window/BackEvent;)V
-
-    .line 7
-    .line 8
-    .line 9
-    iget-object p0, p0, Lgx1;->rqym:Lgx0;
-
-    .line 10
-    .line 11
-    invoke-interface {p0, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public final onBackStarted(Landroid/window/BackEvent;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Lco;
-
-    .line 5
-    .line 6
-    invoke-direct {v0, p1}, Lco;-><init>(Landroid/window/BackEvent;)V
-
-    .line 7
-    .line 8
-    .line 9
-    iget-object p0, p0, Lgx1;->xwzp:Lgx0;
-
-    .line 10
-    .line 11
-    invoke-interface {p0, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
+    return-object p0
 .end method

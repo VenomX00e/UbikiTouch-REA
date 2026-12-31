@@ -1,11 +1,112 @@
-.class public interface abstract Lxw1;
+.class public abstract synthetic Lxw1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lw90;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract w()V
+# static fields
+.field public static final synthetic xwzp:[I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    invoke-static {}, Leu/toneiv/preference/AppSettings;->values()[Leu/toneiv/preference/AppSettings;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    array-length v0, v0
+
+    .line 6
+    new-array v0, v0, [I
+
+    .line 7
+    .line 8
+    sput-object v0, Lxw1;->xwzp:[I
+
+    .line 9
+    .line 10
+    :try_start_0
+    sget-object v1, Leu/toneiv/preference/AppSettings;->PERSISTENT_NOTIFICATION:Leu/toneiv/preference/AppSettings;
+
+    .line 11
+    .line 12
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v1
+
+    .line 16
+    const/4 v2, 0x1
+
+    .line 17
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 18
+    .line 19
+    :catch_0
+    :try_start_1
+    sget-object v0, Lxw1;->xwzp:[I
+
+    .line 20
+    .line 21
+    sget-object v1, Leu/toneiv/preference/AppSettings;->ICON_WITH_PERSISTENT_NOTIFICATION:Leu/toneiv/preference/AppSettings;
+
+    .line 22
+    .line 23
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v1
+
+    .line 27
+    const/4 v2, 0x2
+
+    .line 28
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 29
+    .line 30
+    :catch_1
+    :try_start_2
+    sget-object v0, Lxw1;->xwzp:[I
+
+    .line 31
+    .line 32
+    sget-object v1, Leu/toneiv/preference/AppSettings;->NAVBAR_MODE:Leu/toneiv/preference/AppSettings;
+
+    .line 33
+    .line 34
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v1
+
+    .line 38
+    const/4 v2, 0x3
+
+    .line 39
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 40
+    .line 41
+    :catch_2
+    return-void
 .end method

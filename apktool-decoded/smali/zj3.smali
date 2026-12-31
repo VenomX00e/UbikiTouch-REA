@@ -1,85 +1,532 @@
 .class public final Lzj3;
-.super Lyj3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ldk3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final g(Z)V
-    .locals 0
+# static fields
+.field public static final a:Landroid/view/animation/AccelerateInterpolator;
+
+.field public static final bgdu:Landroid/view/animation/PathInterpolator;
+
+.field public static final cjea:Lyk0;
+
+.field public static final mpow:Landroid/view/animation/DecelerateInterpolator;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Lyj3;->xwzp:Landroid/view/WindowInsetsController;
+    new-instance v0, Landroid/view/animation/PathInterpolator;
 
     .line 2
     .line 3
-    if-eqz p1, :cond_0
+    const v1, 0x3f8ccccd    # 1.1f
 
     .line 4
     .line 5
-    const/16 p1, 0x10
-
     .line 6
-    .line 7
-    goto :goto_0
+    const/high16 v2, 0x3f800000    # 1.0f
 
+    .line 7
     .line 8
-    :cond_0
-    const/4 p1, 0x0
+    const/4 v3, 0x0
 
     .line 9
-    :goto_0
-    invoke-static {p0, p1}, Lxi3;->n(Landroid/view/WindowInsetsController;I)V
+    invoke-direct {v0, v3, v1, v3, v2}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
 
     .line 10
     .line 11
     .line 12
+    sput-object v0, Lzj3;->bgdu:Landroid/view/animation/PathInterpolator;
+
+    .line 13
+    .line 14
+    new-instance v0, Lyk0;
+
+    .line 15
+    .line 16
+    const/4 v1, 0x0
+
+    .line 17
+    invoke-direct {v0, v1}, Lyk0;-><init>(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    sput-object v0, Lzj3;->cjea:Lyk0;
+
+    .line 21
+    .line 22
+    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
+
+    .line 23
+    .line 24
+    const/high16 v1, 0x3fc00000    # 1.5f
+
+    .line 25
+    .line 26
+    invoke-direct {v0, v1}, Landroid/view/animation/DecelerateInterpolator;-><init>(F)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v0, Lzj3;->mpow:Landroid/view/animation/DecelerateInterpolator;
+
+    .line 30
+    .line 31
+    new-instance v0, Landroid/view/animation/AccelerateInterpolator;
+
+    .line 32
+    .line 33
+    invoke-direct {v0, v1}, Landroid/view/animation/AccelerateInterpolator;-><init>(F)V
+
+    .line 34
+    .line 35
+    .line 36
+    sput-object v0, Lzj3;->a:Landroid/view/animation/AccelerateInterpolator;
+
+    .line 37
+    .line 38
     return-void
 .end method
 
-.method public final h(Z)V
-    .locals 0
+.method public static a(Landroid/view/View;Lyk3;Ljava/util/List;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lyj3;->xwzp:Landroid/view/WindowInsetsController;
+    invoke-static {p0}, Lzj3;->d(Landroid/view/View;)Lwj3;
 
     .line 2
     .line 3
-    if-eqz p1, :cond_0
-
     .line 4
+    move-result-object v0
+
     .line 5
-    const/16 p1, 0x8
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    goto :goto_0
+    invoke-virtual {v0, p1, p2}, Lwj3;->nvkl(Lyk3;Ljava/util/List;)Lyk3;
 
     .line 8
-    :cond_0
-    const/4 p1, 0x0
-
     .line 9
-    :goto_0
-    invoke-static {p0, p1}, Lxi3;->p(Landroid/view/WindowInsetsController;I)V
-
     .line 10
+    move-result-object p1
+
     .line 11
+    iget v0, v0, Lwj3;->mpow:I
+
     .line 12
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    goto :goto_1
+
+    .line 16
+    :cond_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 17
+    .line 18
+    if-eqz v0, :cond_1
+
+    .line 19
+    .line 20
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 21
+    .line 22
+    const/4 v0, 0x0
+
+    .line 23
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v1
+
+    .line 27
+    if-ge v0, v1, :cond_1
+
+    .line 28
+    .line 29
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v1
+
+    .line 33
+    invoke-static {v1, p1, p2}, Lzj3;->a(Landroid/view/View;Lyk3;Ljava/util/List;)V
+
+    .line 34
+    .line 35
+    .line 36
+    add-int/lit8 v0, v0, 0x1
+
+    .line 37
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :cond_1
+    :goto_1
     return-void
 .end method
 
-.method public final l(I)V
-    .locals 0
+.method public static b(Landroid/view/View;Lek3;Lr13;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lyj3;->xwzp:Landroid/view/WindowInsetsController;
+    invoke-static {p0}, Lzj3;->d(Landroid/view/View;)Lwj3;
 
     .line 2
     .line 3
-    invoke-static {p0, p1}, Lxi3;->c(Landroid/view/WindowInsetsController;I)V
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1, p2}, Lwj3;->tfhs(Lek3;Lr13;)Lr13;
+
+    .line 8
+    .line 9
+    .line 10
+    iget v0, v0, Lwj3;->mpow:I
+
+    .line 11
+    .line 12
+    if-nez v0, :cond_0
+
+    .line 13
+    .line 14
+    goto :goto_1
+
+    .line 15
+    :cond_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_1
+
+    .line 18
+    .line 19
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 20
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-ge v0, v1, :cond_1
+
+    .line 27
+    .line 28
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v1
+
+    .line 32
+    invoke-static {v1, p1, p2}, Lzj3;->b(Landroid/view/View;Lek3;Lr13;)V
+
+    .line 33
+    .line 34
+    .line 35
+    add-int/lit8 v0, v0, 0x1
+
+    .line 36
+    .line 37
+    goto :goto_0
+
+    .line 38
+    :cond_1
+    :goto_1
+    return-void
+.end method
+
+.method public static c(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+    .locals 1
+
+    .line 1
+    sget v0, Lub2;->tag_on_apply_window_listener:I
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
+    move-result-object v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    return-object p1
+
+    .line 10
+    :cond_0
+    invoke-virtual {p0, p1}, Landroid/view/View;->onApplyWindowInsets(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method public static cjea(Landroid/view/View;Lek3;)V
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, Lzj3;->d(Landroid/view/View;)Lwj3;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1}, Lwj3;->xwzp(Lek3;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iget v0, v0, Lwj3;->mpow:I
+
+    .line 11
+    .line 12
+    if-nez v0, :cond_0
+
+    .line 13
+    .line 14
+    goto :goto_1
+
+    .line 15
+    :cond_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_1
+
+    .line 18
+    .line 19
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 20
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-ge v0, v1, :cond_1
+
+    .line 27
+    .line 28
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v1
+
+    .line 32
+    invoke-static {v1, p1}, Lzj3;->cjea(Landroid/view/View;Lek3;)V
+
+    .line 33
+    .line 34
+    .line 35
+    add-int/lit8 v0, v0, 0x1
+
+    .line 36
+    .line 37
+    goto :goto_0
+
+    .line 38
+    :cond_1
+    :goto_1
+    return-void
+.end method
+
+.method public static d(Landroid/view/View;)Lwj3;
+    .locals 1
+
+    .line 1
+    sget v0, Lub2;->tag_window_insets_animation_callback:I
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    instance-of v0, p0, Lyj3;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    check-cast p0, Lyj3;
+
+    .line 12
+    .line 13
+    iget-object p0, p0, Lyj3;->xwzp:Lwj3;
+
+    .line 14
+    .line 15
+    return-object p0
+
+    .line 16
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public static mpow(Landroid/view/View;Lek3;Lyk3;Z)V
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, Lzj3;->d(Landroid/view/View;)Lwj3;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    if-eqz v0, :cond_1
+
+    .line 7
+    .line 8
+    iput-object p2, v0, Lwj3;->cjea:Lyk3;
+
+    .line 9
+    .line 10
+    if-nez p3, :cond_1
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, p1}, Lwj3;->rqym(Lek3;)V
+
+    .line 13
+    .line 14
+    .line 15
+    iget p3, v0, Lwj3;->mpow:I
+
+    .line 16
+    .line 17
+    if-nez p3, :cond_0
+
+    .line 18
+    .line 19
+    const/4 p3, 0x1
+
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    move p3, v1
+
+    .line 22
+    :cond_1
+    :goto_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 23
+    .line 24
+    if-eqz v0, :cond_2
+
+    .line 25
+    .line 26
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 27
+    .line 28
+    :goto_1
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    if-ge v1, v0, :cond_2
+
+    .line 33
+    .line 34
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    invoke-static {v0, p1, p2, p3}, Lzj3;->mpow(Landroid/view/View;Lek3;Lyk3;Z)V
+
+    .line 39
+    .line 40
+    .line 41
+    add-int/lit8 v1, v1, 0x1
+
+    .line 42
+    .line 43
+    goto :goto_1
+
+    .line 44
+    :cond_2
     return-void
 .end method

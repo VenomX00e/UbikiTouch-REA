@@ -1,23 +1,36 @@
-.class public final synthetic Lli1;
+.class public abstract Lli1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/function/ToLongFunction;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final applyAsLong(Ljava/lang/Object;)J
-    .locals 0
+# direct methods
+.method public static xwzp(Lzf1;)Lni1;
+    .locals 2
 
     .line 1
-    check-cast p1, Lmi1;
+    new-instance v0, Lni1;
 
     .line 2
     .line 3
-    iget-wide p0, p1, Lmi1;->xwzp:J
+    move-object v1, p0
 
     .line 4
+    check-cast v1, Lch3;
+
     .line 5
-    return-wide p0
+    .line 6
+    invoke-interface {v1}, Lch3;->getViewModelStore()Lbh3;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    invoke-direct {v0, p0, v1}, Lni1;-><init>(Lzf1;Lbh3;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-object v0
 .end method

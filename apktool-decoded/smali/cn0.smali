@@ -1,59 +1,119 @@
 .class public final Lcn0;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Comparable;
 
 
 # instance fields
-.field public a:Lbn0;
+.field public cjea:I
 
-.field public b:Law;
-
-.field public c:Lnt;
-
-.field public d:Z
-
-.field public synthetic e:Ljava/lang/Object;
-
-.field public f:I
+.field public mpow:I
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final compareTo(Ljava/lang/Object;)I
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lcn0;->e:Ljava/lang/Object;
+    check-cast p1, Lcn0;
 
     .line 2
     .line 3
-    iget p1, p0, Lcn0;->f:I
+    iget v0, p0, Lcn0;->mpow:I
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    iget v1, p1, Lcn0;->mpow:I
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    if-eq v0, v1, :cond_0
 
     .line 8
-    iput p1, p0, Lcn0;->f:I
+    .line 9
+    sub-int/2addr v0, v1
+
+    .line 10
+    return v0
+
+    .line 11
+    :cond_0
+    iget p0, p0, Lcn0;->cjea:I
+
+    .line 12
+    .line 13
+    iget p1, p1, Lcn0;->cjea:I
+
+    .line 14
+    .line 15
+    sub-int/2addr p0, p1
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Order{order="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lcn0;->mpow:I
 
     .line 9
     .line 10
-    const/4 p1, 0x0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 11
-    const/4 v0, 0x0
-
     .line 12
-    invoke-static {p1, p1, v0, p0}, Lr71;->j(Lbn0;Lm72;ZLr40;)Ljava/lang/Object;
-
     .line 13
+    const-string v1, ", index="
+
     .line 14
     .line 15
-    move-result-object p0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
+    .line 17
+    .line 18
+    iget p0, p0, Lcn0;->cjea:I
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const/16 p0, 0x7d
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
     return-object p0
 .end method

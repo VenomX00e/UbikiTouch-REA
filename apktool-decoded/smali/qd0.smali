@@ -1,91 +1,152 @@
 .class public final Lqd0;
-.super Lr40;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lg50;
 
 
 # instance fields
-.field public a:Ljava/lang/Object;
-
-.field public b:Ljava/lang/Object;
-
-.field public c:Lqx0;
-
-.field public d:Ljava/lang/Object;
-
-.field public e:Ljava/lang/Object;
-
-.field public f:Ljava/lang/Object;
-
-.field public g:Ljava/lang/Object;
-
-.field public h:Ljava/lang/Object;
-
-.field public i:Ljava/lang/Object;
-
-.field public j:Lbg2;
-
-.field public k:Lww;
-
-.field public l:Lx42;
-
-.field public m:Z
-
-.field public n:F
-
-.field public synthetic o:Ljava/lang/Object;
-
-.field public p:I
+.field public final xwzp:F
 
 
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+# direct methods
+.method public constructor <init>(F)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lqd0;->o:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget p1, p0, Lqd0;->p:I
+    .line 4
+    iput p1, p0, Lqd0;->xwzp:F
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-ne p0, p1, :cond_0
+
+    .line 2
+    .line 3
+    goto :goto_1
+
+    .line 4
+    :cond_0
+    instance-of v0, p1, Lqd0;
+
+    .line 5
+    .line 6
+    if-nez v0, :cond_1
+
+    .line 7
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_1
+    check-cast p1, Lqd0;
+
+    .line 10
+    .line 11
+    iget p0, p0, Lqd0;->xwzp:F
+
+    .line 12
+    .line 13
+    iget p1, p1, Lqd0;->xwzp:F
+
+    .line 14
+    .line 15
+    invoke-static {p0, p1}, Lpd0;->rqym(FF)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p0
+
+    .line 19
+    if-nez p0, :cond_2
+
+    .line 20
+    .line 21
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 22
+    return p0
+
+    .line 23
+    :cond_2
+    :goto_1
+    const/4 p0, 0x1
+
+    .line 24
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lqd0;->xwzp:F
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "CornerSize(size = "
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lqd0;->p:I
+    iget p0, p0, Lqd0;->xwzp:F
 
     .line 9
     .line 10
-    const/4 v5, 0x0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
     .line 11
-    const/4 v6, 0x0
-
     .line 12
-    const/4 v0, 0x0
-
     .line 13
-    const/4 v1, 0x0
+    const-string p0, ".dp)"
 
     .line 14
-    const/4 v2, 0x0
-
     .line 15
-    const/4 v3, 0x0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
-    const/4 v4, 0x0
-
     .line 17
-    move-object v7, p0
-
     .line 18
-    invoke-static/range {v0 .. v7}, Lrd0;->tfhs(La13;Lx42;Lj20;Lp5;Lux0;Lex0;Li;Llp;)Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 19
     .line 20
@@ -94,4 +155,23 @@
 
     .line 22
     return-object p0
+.end method
+
+.method public final xwzp(JLha0;)F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lqd0;->xwzp:F
+
+    .line 2
+    .line 3
+    invoke-interface {p3, p0}, Lha0;->k(F)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
 .end method

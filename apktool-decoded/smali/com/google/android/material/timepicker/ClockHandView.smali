@@ -1,6 +1,6 @@
 .class Lcom/google/android/material/timepicker/ClockHandView;
 .super Landroid/view/View;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -40,7 +40,7 @@
     .locals 6
 
     .line 1
-    sget v0, Lf92;->materialClockStyle:I
+    sget v0, Lca2;->materialClockStyle:I
 
     .line 2
     .line 3
@@ -108,11 +108,11 @@
 
     .line 36
     .line 37
-    sget-object v4, Lqc2;->ClockHandView:[I
+    sget-object v4, Lmd2;->ClockHandView:[I
 
     .line 38
     .line 39
-    sget v5, Lic2;->Widget_MaterialComponents_TimePicker_Clock:I
+    sget v5, Led2;->Widget_MaterialComponents_TimePicker_Clock:I
 
     .line 40
     .line 41
@@ -124,7 +124,7 @@
     move-result-object p2
 
     .line 45
-    sget v0, Lf92;->motionDurationLong2:I
+    sget v0, Lca2;->motionDurationLong2:I
 
     .line 46
     .line 47
@@ -132,25 +132,25 @@
 
     .line 48
     .line 49
-    invoke-static {p1, v0, v4}, Lz70;->Q(Landroid/content/Context;II)I
+    invoke-static {p1, v0, v4}, Lg80;->Q(Landroid/content/Context;II)I
 
     .line 50
     .line 51
     .line 52
-    sget v0, Lf92;->motionEasingEmphasizedInterpolator:I
+    sget v0, Lca2;->motionEasingEmphasizedInterpolator:I
 
     .line 53
     .line 54
-    sget-object v4, Lmg;->rqym:Ldk0;
+    sget-object v4, Log;->rqym:Lyk0;
 
     .line 55
     .line 56
-    invoke-static {p1, v0, v4}, Lz70;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, v4}, Lg80;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 57
     .line 58
     .line 59
-    sget v0, Lqc2;->ClockHandView_materialCircleRadius:I
+    sget v0, Lmd2;->ClockHandView_materialCircleRadius:I
 
     .line 60
     .line 61
@@ -169,7 +169,7 @@
 
     .line 67
     .line 68
-    sget v0, Lqc2;->ClockHandView_selectorSize:I
+    sget v0, Lmd2;->ClockHandView_selectorSize:I
 
     .line 69
     .line 70
@@ -193,7 +193,7 @@
     move-result-object v0
 
     .line 80
-    sget v5, Lp92;->material_clock_hand_stroke_width:I
+    sget v5, Lma2;->material_clock_hand_stroke_width:I
 
     .line 81
     .line 82
@@ -209,7 +209,7 @@
 
     .line 87
     .line 88
-    sget v5, Lp92;->material_clock_hand_center_dot_radius:I
+    sget v5, Lma2;->material_clock_hand_center_dot_radius:I
 
     .line 89
     .line 90
@@ -228,7 +228,7 @@
 
     .line 96
     .line 97
-    sget v0, Lqc2;->ClockHandView_clockHandColor:I
+    sget v0, Lmd2;->ClockHandView_clockHandColor:I
 
     .line 98
     .line 99
@@ -298,7 +298,7 @@
     .line 133
     .line 134
     .line 135
-    new-instance p0, Lly;
+    new-instance p0, Loy;
 
     .line 136
     .line 137
@@ -747,7 +747,7 @@
 
     .line 70
     .line 71
-    invoke-static {v7, v8}, Lnm2;->mpow(Landroid/content/Context;I)F
+    invoke-static {v7, v8}, Lqn2;->mpow(Landroid/content/Context;I)F
 
     .line 72
     .line 73
@@ -1160,7 +1160,7 @@
 
     .line 92
     .line 93
-    check-cast v3, Lmy;
+    check-cast v3, Lpy;
 
     .line 94
     .line 95

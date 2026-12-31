@@ -1,108 +1,129 @@
-.class public abstract Lob3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final rqym:Ls72;
-
-.field public static final xwzp:Landroid/os/Handler;
+.class public Lob3;
+.super Lma3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/os/Handler;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    .line 8
-    .line 9
-    .line 10
-    sput-object v0, Lob3;->xwzp:Landroid/os/Handler;
-
-    .line 11
-    .line 12
-    new-instance v0, Ls72;
-
-    .line 13
-    .line 14
-    const/4 v1, 0x1
-
-    .line 15
-    invoke-direct {v0, v1}, Ls72;-><init>(I)V
-
-    .line 16
-    .line 17
-    .line 18
-    sput-object v0, Lob3;->rqym:Ls72;
-
-    .line 19
-    .line 20
     return-void
 .end method
 
-.method public static xwzp(Ljava/lang/Runnable;)V
+
+# virtual methods
+.method public final nvkl(Lxa1;Ljava/lang/Object;)V
     .locals 2
 
     .line 1
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+    check-cast p2, Ljava/lang/Number;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    if-nez p2, :cond_0
 
+    .line 4
     .line 5
-    invoke-virtual {v0}, Landroid/os/Looper;->getThread()Ljava/lang/Thread;
+    invoke-virtual {p1}, Lxa1;->b()Lxa1;
 
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    return-void
 
     .line 9
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+    :cond_0
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
     .line 10
     .line 11
     .line 12
-    move-result-object v1
+    move-result p0
 
     .line 13
-    if-ne v0, v1, :cond_0
+    int-to-long v0, p0
 
     .line 14
-    .line 15
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+    invoke-virtual {p1, v0, v1}, Lxa1;->g(J)V
 
+    .line 15
     .line 16
     .line 17
-    .line 18
     return-void
+.end method
+
+.method public final rqym(Lva1;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Lva1;->o()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    const/16 v0, 0x9
+
+    .line 6
+    .line 7
+    if-ne p0, v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Lva1;->k()V
+
+    .line 10
+    .line 11
+    .line 12
+    const/4 p0, 0x0
+
+    .line 13
+    return-object p0
+
+    .line 14
+    :cond_0
+    :try_start_0
+    invoke-virtual {p1}, Lva1;->g()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 19
-    :cond_0
-    sget-object v0, Lob3;->xwzp:Landroid/os/Handler;
-
     .line 20
     .line 21
-    invoke-virtual {v0, p0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 22
+    return-object p0
+
     .line 23
+    :catch_0
+    move-exception p0
+
     .line 24
-    return-void
+    new-instance p1, Lra1;
+
+    .line 25
+    .line 26
+    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    .line 27
+    .line 28
+    .line 29
+    throw p1
 .end method

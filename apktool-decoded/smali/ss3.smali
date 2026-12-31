@@ -1,79 +1,60 @@
 .class public final Lss3;
-.super Lhr3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final nvkl(Lws3;)V
-    .locals 0
+# static fields
+.field public static final tfhs:Lss3;
+
+
+# instance fields
+.field public nvkl:Lss3;
+
+.field public final rqym:Ljava/util/concurrent/Executor;
+
+.field public final xwzp:Ljava/lang/Runnable;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
+    new-instance v0, Lss3;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
+    invoke-direct {v0, v1, v1}, Lss3;-><init>(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
 
     .line 5
     .line 6
-    check-cast p0, Lts3;
-
     .line 7
+    sput-object v0, Lss3;->tfhs:Lss3;
+
     .line 8
-    invoke-virtual {p1}, Lhr3;->xwzp()Lir3;
-
     .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    check-cast p1, Lys3;
-
-    .line 13
-    .line 14
-    invoke-static {p0, p1}, Lts3;->r(Lts3;Lys3;)V
-
-    .line 15
-    .line 16
-    .line 17
     return-void
 .end method
 
-.method public final tfhs(Lwt3;)V
+.method public constructor <init>(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
+    iput-object p1, p0, Lss3;->xwzp:Ljava/lang/Runnable;
 
     .line 5
     .line 6
-    check-cast p0, Lts3;
+    iput-object p2, p0, Lss3;->rqym:Ljava/util/concurrent/Executor;
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Lhr3;->xwzp()Lir3;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    check-cast p1, Lxt3;
-
-    .line 13
-    .line 14
-    invoke-static {p0, p1}, Lts3;->l(Lts3;Lxt3;)V
-
-    .line 15
-    .line 16
-    .line 17
     return-void
 .end method

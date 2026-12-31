@@ -1,47 +1,19 @@
 .class public final Lm61;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final bgdu:Lm61;
+# interfaces
+.implements Lkg;
 
 
 # instance fields
-.field public final nvkl:I
+.field public final rqym:Lfi2;
 
-.field public final rqym:I
-
-.field public final tfhs:I
-
-.field public final xwzp:I
+.field public final xwzp:Lha3;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lm61;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1, v1, v1, v1}, Lm61;-><init>(IIII)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lm61;->bgdu:Lm61;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(IIII)V
+.method public constructor <init>(Lha3;Lfi2;)V
     .locals 0
 
     .line 1
@@ -50,561 +22,198 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lm61;->xwzp:I
+    iput-object p1, p0, Lm61;->xwzp:Lha3;
 
     .line 5
     .line 6
-    iput p2, p0, Lm61;->rqym:I
+    iput-object p2, p0, Lm61;->rqym:Lfi2;
 
     .line 7
     .line 8
-    iput p3, p0, Lm61;->nvkl:I
+    iget p0, p1, Lha3;->xwzp:I
 
     .line 9
     .line 10
-    iput p4, p0, Lm61;->tfhs:I
+    if-eqz p0, :cond_0
 
     .line 11
     .line 12
     return-void
-.end method
 
-.method public static nvkl(IIII)Lm61;
-    .locals 1
-
-    .line 1
-    if-nez p0, :cond_0
-
-    .line 2
-    .line 3
-    if-nez p1, :cond_0
-
-    .line 4
-    .line 5
-    if-nez p2, :cond_0
-
-    .line 6
-    .line 7
-    if-nez p3, :cond_0
-
-    .line 8
-    .line 9
-    sget-object p0, Lm61;->bgdu:Lm61;
-
-    .line 10
-    .line 11
-    return-object p0
-
-    .line 12
+    .line 13
     :cond_0
-    new-instance v0, Lm61;
-
-    .line 13
-    .line 14
-    invoke-direct {v0, p0, p1, p2, p3}, Lm61;-><init>(IIII)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-object v0
-.end method
-
-.method public static rqym(Lm61;Lm61;)Lm61;
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lm61;->xwzp:I
-
-    .line 2
-    .line 3
-    iget v1, p1, Lm61;->xwzp:I
-
-    .line 4
-    .line 5
-    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    iget v1, p0, Lm61;->rqym:I
-
-    .line 10
-    .line 11
-    iget v2, p1, Lm61;->rqym:I
-
-    .line 12
-    .line 13
-    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
+    const-string p0, "Animation to be infinitely repeated cannot have a 0-duration"
 
     .line 14
     .line 15
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
     .line 16
-    move-result v1
-
     .line 17
-    iget v2, p0, Lm61;->nvkl:I
-
     .line 18
+    const/4 p0, 0x0
+
     .line 19
-    iget v3, p1, Lm61;->nvkl:I
-
-    .line 20
-    .line 21
-    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v2
-
-    .line 25
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 26
-    .line 27
-    iget p1, p1, Lm61;->tfhs:I
-
-    .line 28
-    .line 29
-    invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result p0
-
-    .line 33
-    invoke-static {v0, v1, v2, p0}, Lm61;->nvkl(IIII)Lm61;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object p0
-
-    .line 37
-    return-object p0
-.end method
-
-.method public static tfhs(Landroid/graphics/Insets;)Lm61;
-    .locals 3
-
-    .line 1
-    invoke-static {p0}, Ls40;->xwzp(Landroid/graphics/Insets;)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    invoke-static {p0}, Ll01;->tfhs(Landroid/graphics/Insets;)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v1
-
-    .line 9
-    invoke-static {p0}, Ll01;->n(Landroid/graphics/Insets;)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v2
-
-    .line 13
-    invoke-static {p0}, Ll01;->t(Landroid/graphics/Insets;)I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p0
-
-    .line 17
-    invoke-static {v0, v1, v2, p0}, Lm61;->nvkl(IIII)Lm61;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p0
-
-    .line 21
-    return-object p0
-.end method
-
-.method public static xwzp(Lm61;Lm61;)Lm61;
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lm61;->xwzp:I
-
-    .line 2
-    .line 3
-    iget v1, p1, Lm61;->xwzp:I
-
-    .line 4
-    .line 5
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    iget v1, p0, Lm61;->rqym:I
-
-    .line 10
-    .line 11
-    iget v2, p1, Lm61;->rqym:I
-
-    .line 12
-    .line 13
-    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v1
-
-    .line 17
-    iget v2, p0, Lm61;->nvkl:I
-
-    .line 18
-    .line 19
-    iget v3, p1, Lm61;->nvkl:I
-
-    .line 20
-    .line 21
-    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v2
-
-    .line 25
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 26
-    .line 27
-    iget p1, p1, Lm61;->tfhs:I
-
-    .line 28
-    .line 29
-    invoke-static {p0, p1}, Ljava/lang/Math;->max(II)I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result p0
-
-    .line 33
-    invoke-static {v0, v1, v2, p0}, Lm61;->nvkl(IIII)Lm61;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object p0
-
-    .line 37
-    return-object p0
+    throw p0
 .end method
 
 
 # virtual methods
-.method public final bgdu()Landroid/graphics/Insets;
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lm61;->nvkl:I
-
-    .line 2
-    .line 3
-    iget v1, p0, Lm61;->tfhs:I
-
-    .line 4
-    .line 5
-    iget v2, p0, Lm61;->xwzp:I
-
-    .line 6
-    .line 7
-    iget p0, p0, Lm61;->rqym:I
-
-    .line 8
-    .line 9
-    invoke-static {v2, p0, v0, v1}, Llk;->e(IIII)Landroid/graphics/Insets;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    return-object p0
-.end method
-
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    instance-of v0, p1, Lm61;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
-    .line 4
-    return v0
+    if-eqz v0, :cond_0
 
+    .line 4
     .line 5
-    :cond_0
-    const/4 v1, 0x0
+    check-cast p1, Lm61;
 
     .line 6
-    if-eqz p1, :cond_6
-
     .line 7
+    iget-object v0, p1, Lm61;->xwzp:Lha3;
+
     .line 8
-    const-class v2, Lm61;
-
     .line 9
-    .line 10
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v1, p0, Lm61;->xwzp:Lha3;
 
+    .line 10
     .line 11
+    invoke-virtual {v0, v1}, Lha3;->equals(Ljava/lang/Object;)Z
+
     .line 12
     .line 13
-    move-result-object v3
-
     .line 14
-    if-eq v2, v3, :cond_1
+    move-result v0
 
     .line 15
-    .line 16
-    goto :goto_0
+    if-eqz v0, :cond_0
 
+    .line 16
     .line 17
-    :cond_1
-    check-cast p1, Lm61;
+    iget-object p1, p1, Lm61;->rqym:Lfi2;
 
     .line 18
     .line 19
-    iget v2, p0, Lm61;->tfhs:I
+    iget-object p0, p0, Lm61;->rqym:Lfi2;
 
     .line 20
     .line 21
-    iget v3, p1, Lm61;->tfhs:I
+    if-ne p1, p0, :cond_0
 
     .line 22
     .line 23
-    if-eq v2, v3, :cond_2
+    const/4 p0, 0x1
 
     .line 24
+    return p0
+
     .line 25
-    return v1
+    :cond_0
+    const/4 p0, 0x0
 
     .line 26
-    :cond_2
-    iget v2, p0, Lm61;->xwzp:I
-
-    .line 27
-    .line 28
-    iget v3, p1, Lm61;->xwzp:I
-
-    .line 29
-    .line 30
-    if-eq v2, v3, :cond_3
-
-    .line 31
-    .line 32
-    return v1
-
-    .line 33
-    :cond_3
-    iget v2, p0, Lm61;->nvkl:I
-
-    .line 34
-    .line 35
-    iget v3, p1, Lm61;->nvkl:I
-
-    .line 36
-    .line 37
-    if-eq v2, v3, :cond_4
-
-    .line 38
-    .line 39
-    return v1
-
-    .line 40
-    :cond_4
-    iget p0, p0, Lm61;->rqym:I
-
-    .line 41
-    .line 42
-    iget p1, p1, Lm61;->rqym:I
-
-    .line 43
-    .line 44
-    if-eq p0, p1, :cond_5
-
-    .line 45
-    .line 46
-    return v1
-
-    .line 47
-    :cond_5
-    return v0
-
-    .line 48
-    :cond_6
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public final hashCode()I
     .locals 2
 
     .line 1
-    iget v0, p0, Lm61;->xwzp:I
+    iget-object v0, p0, Lm61;->xwzp:Lha3;
 
     .line 2
     .line 3
-    mul-int/lit8 v0, v0, 0x1f
+    invoke-virtual {v0}, Lha3;->hashCode()I
 
     .line 4
     .line 5
-    iget v1, p0, Lm61;->rqym:I
-
     .line 6
-    .line 7
-    add-int/2addr v0, v1
+    move-result v0
 
-    .line 8
+    .line 7
     mul-int/lit8 v0, v0, 0x1f
 
-    .line 9
-    .line 10
-    iget v1, p0, Lm61;->nvkl:I
-
-    .line 11
-    .line 12
-    add-int/2addr v0, v1
-
-    .line 13
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 14
-    .line 15
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 16
-    .line 17
-    add-int/2addr v0, p0
-
-    .line 18
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Insets{left="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
     .line 8
-    iget v1, p0, Lm61;->xwzp:I
-
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lm61;->rqym:Lfi2;
 
+    .line 10
     .line 11
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
     .line 12
     .line 13
-    const-string v1, ", top="
-
     .line 14
+    move-result p0
+
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    add-int/2addr p0, v0
 
     .line 16
+    mul-int/lit8 p0, p0, 0x1f
+
     .line 17
     .line 18
-    iget v1, p0, Lm61;->rqym:I
+    const-wide/16 v0, 0x0
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
 
     .line 21
     .line 22
     .line 23
-    const-string v1, ", right="
+    move-result v0
 
     .line 24
+    add-int/2addr v0, p0
+
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return v0
+.end method
 
-    .line 26
-    .line 27
-    .line 28
-    iget v1, p0, Lm61;->nvkl:I
+.method public final xwzp(Lja3;)Lue3;
+    .locals 3
 
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 1
+    new-instance p1, Lxe3;
 
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", bottom="
+    .line 2
+    .line 3
+    new-instance v0, Lbb;
 
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 4
+    .line 5
+    iget-object v1, p0, Lm61;->xwzp:Lha3;
 
-    .line 36
-    .line 37
-    .line 38
-    iget p0, p0, Lm61;->tfhs:I
+    .line 6
+    .line 7
+    iget v2, v1, Lha3;->xwzp:I
 
-    .line 39
-    .line 40
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 8
+    .line 9
+    iget-object v1, v1, Lha3;->rqym:Lug0;
 
-    .line 41
-    .line 42
-    .line 43
-    const/16 p0, 0x7d
+    .line 10
+    .line 11
+    invoke-direct {v0, v2, v1}, Lbb;-><init>(ILug0;)V
 
-    .line 44
-    .line 45
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    .line 12
+    .line 13
+    .line 14
+    iget-object p0, p0, Lm61;->rqym:Lfi2;
 
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 15
+    .line 16
+    invoke-direct {p1, v0, p0}, Lxe3;-><init>(Lbb;Lfi2;)V
 
-    .line 49
-    .line 50
-    .line 51
-    move-result-object p0
-
-    .line 52
-    return-object p0
+    .line 17
+    .line 18
+    .line 19
+    return-object p1
 .end method

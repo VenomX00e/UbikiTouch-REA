@@ -1,2531 +1,813 @@
-.class public final Lho3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lho3;
+.super Lbo3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/content/ServiceConnection;
+.implements Ljava/util/List;
+.implements Ljava/util/RandomAccess;
 
 
-# instance fields
-.field public final nvkl:Lun3;
-
-.field public final rqym:Lun3;
-
-.field public final synthetic tfhs:Lqq;
-
-.field public final xwzp:Ln9;
+# static fields
+.field public static final mpow:Lco3;
 
 
 # direct methods
-.method public constructor <init>(Lqq;Ln9;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lco3;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lho3;->tfhs:Lqq;
+    sget-object v1, Lko3;->c:Lko3;
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    iget-object p1, p1, Lqq;->v:Lvm2;
+    invoke-direct {v0, v1, v2}, Lco3;-><init>(Lho3;I)V
 
     .line 7
     .line 8
-    new-instance v0, Lun3;
-
     .line 9
+    sput-object v0, Lho3;->mpow:Lco3;
+
     .line 10
-    invoke-direct {v0, p1}, Lun3;-><init>(Lvm2;)V
-
     .line 11
-    .line 12
-    .line 13
-    iput-object v0, p0, Lho3;->rqym:Lun3;
-
-    .line 14
-    .line 15
-    new-instance v0, Lun3;
-
-    .line 16
-    .line 17
-    invoke-direct {v0, p1}, Lun3;-><init>(Lvm2;)V
-
-    .line 18
-    .line 19
-    .line 20
-    iput-object v0, p0, Lho3;->nvkl:Lun3;
-
-    .line 21
-    .line 22
-    iput-object p2, p0, Lho3;->xwzp:Ln9;
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(Ljava/lang/Exception;ZI)V
-    .locals 8
+.method public final a(I)Lco3;
+    .locals 1
 
     .line 1
-    const-string v0, "BillingClient"
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
 
     .line 2
     .line 3
-    invoke-static {v0}, Lko3;->a(Ljava/lang/String;)V
-
     .line 4
-    .line 5
-    .line 6
-    instance-of v0, p1, Landroid/os/DeadObjectException;
+    move-result v0
 
+    .line 5
+    if-ltz p1, :cond_1
+
+    .line 6
     .line 7
+    if-gt p1, v0, :cond_1
+
     .line 8
+    .line 9
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
     if-eqz v0, :cond_0
 
-    .line 9
-    .line 10
-    sget-object v1, Lxs3;->A1:Lxs3;
-
-    .line 11
-    .line 12
-    :goto_0
-    move-object v4, v1
-
-    .line 13
-    goto :goto_1
-
     .line 14
-    :cond_0
-    instance-of v1, p1, Landroid/os/RemoteException;
-
     .line 15
-    .line 16
-    if-eqz v1, :cond_1
+    sget-object p0, Lho3;->mpow:Lco3;
 
+    .line 16
     .line 17
+    return-object p0
+
     .line 18
-    sget-object v1, Lxs3;->C1:Lxs3;
+    :cond_0
+    new-instance v0, Lco3;
 
     .line 19
     .line 20
-    goto :goto_0
+    invoke-direct {v0, p0, p1}, Lco3;-><init>(Lho3;I)V
 
     .line 21
-    :cond_1
-    instance-of v1, p1, Ljava/lang/SecurityException;
-
     .line 22
     .line 23
-    if-eqz v1, :cond_2
+    return-object v0
 
     .line 24
+    :cond_1
+    const-string p0, "index"
+
     .line 25
-    sget-object v1, Lxs3;->B1:Lxs3;
-
     .line 26
+    invoke-static {p0, p1, v0}, Ldl2;->r(Ljava/lang/String;II)Ljava/lang/String;
+
     .line 27
-    goto :goto_0
-
     .line 28
-    :cond_2
-    sget-object v1, Lxs3;->z1:Lxs3;
-
     .line 29
+    move-result-object p0
+
     .line 30
-    goto :goto_0
+    invoke-static {p0}, Lv30;->mpow(Ljava/lang/String;)V
 
     .line 31
-    :goto_1
-    invoke-static {p1}, Lsp3;->xwzp(Ljava/lang/Exception;)Ljava/lang/String;
-
     .line 32
     .line 33
+    const/4 p0, 0x0
+
     .line 34
-    move-result-object v5
-
-    .line 35
-    iget-object p1, p0, Lho3;->tfhs:Lqq;
-
-    .line 36
-    .line 37
-    const/4 v1, 0x0
-
-    .line 38
-    invoke-virtual {p1, v1}, Lqq;->w(I)V
-
-    .line 39
-    .line 40
-    .line 41
-    if-eqz v0, :cond_3
-
-    .line 42
-    .line 43
-    sget-object p1, Lvp3;->c:Lar;
-
-    .line 44
-    .line 45
-    :goto_2
-    move-object v2, p0
-
-    .line 46
-    move-object v3, p1
-
-    .line 47
-    move v6, p2
-
-    .line 48
-    move v7, p3
-
-    .line 49
-    goto :goto_3
-
-    .line 50
-    :cond_3
-    sget-object p1, Lvp3;->a:Lar;
-
-    .line 51
-    .line 52
-    goto :goto_2
-
-    .line 53
-    :goto_3
-    invoke-virtual/range {v2 .. v7}, Lho3;->rqym(Lar;Lxs3;Ljava/lang/String;ZI)V
-
-    .line 54
-    .line 55
-    .line 56
-    if-eqz v0, :cond_4
-
-    .line 57
-    .line 58
-    sget-object p0, Lvp3;->c:Lar;
-
-    .line 59
-    .line 60
-    goto :goto_4
-
-    .line 61
-    :cond_4
-    sget-object p0, Lvp3;->a:Lar;
-
-    .line 62
-    .line 63
-    :goto_4
-    invoke-virtual {v2, p0}, Lho3;->tfhs(Lar;)V
-
-    .line 64
-    .line 65
-    .line 66
-    return-void
+    return-object p0
 .end method
 
-.method public final cjea(Ljava/lang/Exception;Z)V
-    .locals 9
+.method public final add(ILjava/lang/Object;)V
+    .locals 0
 
     .line 1
-    const-string v0, "BillingClient"
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lko3;->a(Ljava/lang/String;)V
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    instance-of v0, p1, Landroid/os/DeadObjectException;
-
-    .line 7
-    .line 8
-    sget-object v1, Lxs3;->O:Lxs3;
-
-    .line 9
-    .line 10
-    if-eqz v0, :cond_0
-
-    .line 11
-    .line 12
-    sget-object v2, Lxs3;->L0:Lxs3;
-
-    .line 13
-    .line 14
-    :goto_0
-    move-object v5, v2
-
-    .line 15
-    goto :goto_1
-
-    .line 16
-    :cond_0
-    instance-of v2, p1, Landroid/os/RemoteException;
-
-    .line 17
-    .line 18
-    if-eqz v2, :cond_1
-
-    .line 19
-    .line 20
-    sget-object v2, Lxs3;->K0:Lxs3;
-
-    .line 21
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_1
-    instance-of v2, p1, Ljava/lang/SecurityException;
-
-    .line 24
-    .line 25
-    if-eqz v2, :cond_2
-
-    .line 26
-    .line 27
-    sget-object v2, Lxs3;->M0:Lxs3;
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_2
-    move-object v5, v1
-
-    .line 31
-    :goto_1
-    invoke-virtual {v5, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v1
-
-    .line 35
-    if-eqz v1, :cond_3
-
-    .line 36
-    .line 37
-    invoke-static {p1}, Lsp3;->xwzp(Ljava/lang/Exception;)Ljava/lang/String;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object p1
-
-    .line 41
-    :goto_2
-    move-object v6, p1
-
-    .line 42
-    goto :goto_3
-
-    .line 43
-    :cond_3
-    const/4 p1, 0x0
-
-    .line 44
-    goto :goto_2
-
-    .line 45
-    :goto_3
-    iget-object p1, p0, Lho3;->tfhs:Lqq;
-
-    .line 46
-    .line 47
-    const/4 v1, 0x0
-
-    .line 48
-    invoke-virtual {p1, v1}, Lqq;->w(I)V
-
-    .line 49
-    .line 50
-    .line 51
-    if-eqz v0, :cond_4
-
-    .line 52
-    .line 53
-    sget-object p1, Lvp3;->c:Lar;
-
-    .line 54
-    .line 55
-    :goto_4
-    move-object v4, p1
-
-    .line 56
-    goto :goto_5
-
-    .line 57
-    :cond_4
-    sget-object p1, Lvp3;->a:Lar;
-
-    .line 58
-    .line 59
-    goto :goto_4
-
-    .line 60
-    :goto_5
-    const/4 v8, 0x0
-
-    .line 61
-    move-object v3, p0
-
-    .line 62
-    move v7, p2
-
-    .line 63
-    invoke-virtual/range {v3 .. v8}, Lho3;->rqym(Lar;Lxs3;Ljava/lang/String;ZI)V
-
-    .line 64
-    .line 65
-    .line 66
-    if-eqz v0, :cond_5
-
-    .line 67
-    .line 68
-    sget-object p0, Lvp3;->c:Lar;
-
-    .line 69
-    .line 70
-    goto :goto_6
-
-    .line 71
-    :cond_5
-    sget-object p0, Lvp3;->a:Lar;
-
-    .line 72
-    .line 73
-    :goto_6
-    invoke-virtual {v3, p0}, Lho3;->tfhs(Lar;)V
-
-    .line 74
-    .line 75
-    .line 76
-    return-void
+    throw p0
 .end method
 
-.method public final nvkl(IZ)V
-    .locals 4
+.method public final addAll(ILjava/util/Collection;)Z
+    .locals 0
 
     .line 1
-    :try_start_0
-    invoke-virtual {p0, p2}, Lho3;->xwzp(Z)Ljava/lang/Long;
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public bgdu([Ljava/lang/Object;)I
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    move-result v0
 
     .line 5
-    iget-object p0, p0, Lho3;->tfhs:Lqq;
-
-    .line 6
-    .line 7
     const/4 v1, 0x0
 
+    .line 6
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 7
     .line 8
-    if-eqz p2, :cond_1
+    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 9
     .line 10
-    :try_start_1
-    invoke-static {}, Lvs3;->l()Lus3;
-
     .line 11
-    .line 12
-    .line 13
-    move-result-object p2
-
-    .line 14
-    invoke-virtual {p2}, Lhr3;->rqym()V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object v2, p2, Lhr3;->mpow:Lir3;
-
-    .line 18
-    .line 19
-    check-cast v2, Lvs3;
-
-    .line 20
-    .line 21
-    const/4 v3, 0x6
-
-    .line 22
-    invoke-static {v2, v3}, Lvs3;->k(Lvs3;I)V
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-static {}, Lxt3;->k()Lwt3;
-
-    .line 26
-    .line 27
-    .line 28
     move-result-object v2
 
-    .line 29
-    invoke-virtual {v2, v1}, Lwt3;->nvkl(Z)V
+    .line 12
+    aput-object v2, p1, v1
 
-    .line 30
-    .line 31
-    .line 32
-    invoke-virtual {v2}, Lwt3;->tfhs()V
+    .line 13
+    .line 14
+    add-int/lit8 v1, v1, 0x1
 
-    .line 33
-    .line 34
-    .line 35
-    invoke-virtual {v2}, Lhr3;->rqym()V
+    .line 15
+    .line 16
+    goto :goto_0
 
-    .line 36
-    .line 37
-    .line 38
-    iget-object v1, v2, Lhr3;->mpow:Lir3;
-
-    .line 39
-    .line 40
-    check-cast v1, Lxt3;
-
-    .line 41
-    .line 42
-    invoke-static {v1, p1}, Lxt3;->o(Lxt3;I)V
-
-    .line 43
-    .line 44
-    .line 45
-    if-eqz v0, :cond_0
-
-    .line 46
-    .line 47
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-wide v0
-
-    .line 51
-    invoke-virtual {v2}, Lhr3;->rqym()V
-
-    .line 52
-    .line 53
-    .line 54
-    iget-object p1, v2, Lhr3;->mpow:Lir3;
-
-    .line 55
-    .line 56
-    check-cast p1, Lxt3;
-
-    .line 57
-    .line 58
-    invoke-static {p1, v0, v1}, Lxt3;->n(Lxt3;J)V
-
-    .line 59
-    .line 60
-    .line 61
+    .line 17
     :cond_0
-    invoke-virtual {p2}, Lhr3;->rqym()V
-
-    .line 62
-    .line 63
-    .line 64
-    iget-object p1, p2, Lhr3;->mpow:Lir3;
-
-    .line 65
-    .line 66
-    check-cast p1, Lvs3;
-
-    .line 67
-    .line 68
-    invoke-virtual {v2}, Lhr3;->xwzp()Lir3;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v0
-
-    .line 72
-    check-cast v0, Lxt3;
-
-    .line 73
-    .line 74
-    invoke-static {p1, v0}, Lvs3;->p(Lvs3;Lxt3;)V
-
-    .line 75
-    .line 76
-    .line 77
-    invoke-virtual {p2}, Lhr3;->xwzp()Lir3;
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-object p1
-
-    .line 81
-    check-cast p1, Lvs3;
-
-    .line 82
-    .line 83
-    invoke-virtual {p0, p1}, Lqq;->u(Lvs3;)V
-
-    .line 84
-    .line 85
-    .line 86
-    return-void
-
-    .line 87
-    :cond_1
-    invoke-static {}, Lut3;->k()Ltt3;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object p2
-
-    .line 91
-    invoke-static {}, Lys3;->l()Lws3;
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object v2
-
-    .line 95
-    invoke-virtual {v2}, Lhr3;->rqym()V
-
-    .line 96
-    .line 97
-    .line 98
-    iget-object v3, v2, Lhr3;->mpow:Lir3;
-
-    .line 99
-    .line 100
-    check-cast v3, Lys3;
-
-    .line 101
-    .line 102
-    invoke-static {v3, v1}, Lys3;->k(Lys3;I)V
-
-    .line 103
-    .line 104
-    .line 105
-    invoke-virtual {v2}, Lhr3;->rqym()V
-
-    .line 106
-    .line 107
-    .line 108
-    iget-object v1, v2, Lhr3;->mpow:Lir3;
-
-    .line 109
-    .line 110
-    check-cast v1, Lys3;
-
-    .line 111
-    .line 112
-    invoke-static {v1, p1}, Lys3;->o(Lys3;I)V
-
-    .line 113
-    .line 114
-    .line 115
-    invoke-virtual {p2}, Lhr3;->rqym()V
-
-    .line 116
-    .line 117
-    .line 118
-    iget-object p1, p2, Lhr3;->mpow:Lir3;
-
-    .line 119
-    .line 120
-    check-cast p1, Lut3;
-
-    .line 121
-    .line 122
-    invoke-virtual {v2}, Lhr3;->xwzp()Lir3;
-
-    .line 123
-    .line 124
-    .line 125
-    move-result-object v1
-
-    .line 126
-    check-cast v1, Lys3;
-
-    .line 127
-    .line 128
-    invoke-static {p1, v1}, Lut3;->l(Lut3;Lys3;)V
-
-    .line 129
-    .line 130
-    .line 131
-    if-eqz v0, :cond_2
-
-    .line 132
-    .line 133
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
-
-    .line 134
-    .line 135
-    .line 136
-    move-result-wide v0
-
-    .line 137
-    invoke-virtual {p2}, Lhr3;->rqym()V
-
-    .line 138
-    .line 139
-    .line 140
-    iget-object p1, p2, Lhr3;->mpow:Lir3;
-
-    .line 141
-    .line 142
-    check-cast p1, Lut3;
-
-    .line 143
-    .line 144
-    invoke-static {p1, v0, v1}, Lut3;->m(Lut3;J)V
-
-    .line 145
-    .line 146
-    .line 147
-    :cond_2
-    iget-object p0, p0, Lqq;->a:Lh53;
-
-    .line 148
-    .line 149
-    invoke-virtual {p2}, Lhr3;->xwzp()Lir3;
-
-    .line 150
-    .line 151
-    .line 152
-    move-result-object p1
-
-    .line 153
-    check-cast p1, Lut3;
-
-    .line 154
-    .line 155
-    invoke-virtual {p0, p1}, Lh53;->o(Lut3;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 156
-    .line 157
-    .line 158
-    return-void
-
-    .line 159
-    :catchall_0
-    const-string p0, "BillingClient"
-
-    .line 160
-    .line 161
-    invoke-static {p0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 162
-    .line 163
-    .line 164
-    return-void
+    return v0
 .end method
 
-.method public final onBindingDied(Landroid/content/ComponentName;)V
+.method public cjea()Lho3;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    if-gt v0, v1, :cond_0
+
+    .line 7
+    .line 8
+    return-object p0
+
+    .line 9
+    :cond_0
+    new-instance v0, Leo3;
+
+    .line 10
+    .line 11
+    invoke-direct {v0, p0}, Leo3;-><init>(Lho3;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object v0
+.end method
+
+.method public contains(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lho3;->indexOf(Ljava/lang/Object;)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    if-ltz p0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
     .locals 5
 
     .line 1
-    const-string p1, "BillingClient"
+    if-ne p1, p0, :cond_0
 
     .line 2
     .line 3
-    sget v0, Lko3;->xwzp:I
+    goto :goto_1
 
     .line 4
-    .line 5
-    const/4 v0, 0x5
+    :cond_0
+    instance-of v0, p1, Ljava/util/List;
 
+    .line 5
     .line 6
-    invoke-static {p1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    const/4 v1, 0x0
 
     .line 7
+    if-nez v0, :cond_1
+
     .line 8
     .line 9
-    const/4 p1, 0x0
-
-    .line 10
-    :try_start_0
-    iget-object v0, p0, Lho3;->tfhs:Lqq;
-
-    .line 11
-    .line 12
-    iget-object v1, v0, Lqq;->xwzp:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    monitor-enter v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
-
-    .line 15
-    :try_start_1
-    iget v2, v0, Lqq;->rqym:I
-
-    .line 16
-    .line 17
-    const/4 v3, 0x1
-
-    .line 18
-    if-ne v2, v3, :cond_0
-
-    .line 19
-    .line 20
-    goto :goto_0
-
-    .line 21
-    :cond_0
-    move v3, p1
-
-    .line 22
-    :goto_0
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    .line 23
-    iget-object v0, v0, Lqq;->a:Lh53;
-
-    .line 24
-    .line 25
-    if-eqz v3, :cond_1
-
-    .line 26
-    .line 27
-    :try_start_2
-    invoke-static {}, Lts3;->n()Lss3;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v1
-
-    .line 31
-    invoke-virtual {v1}, Lhr3;->rqym()V
-
-    .line 32
-    .line 33
-    .line 34
-    iget-object v2, v1, Lhr3;->mpow:Lir3;
-
-    .line 35
-    .line 36
-    check-cast v2, Lts3;
-
-    .line 37
-    .line 38
-    const/4 v3, 0x6
-
-    .line 39
-    invoke-static {v2, v3}, Lts3;->m(Lts3;I)V
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-static {}, Lys3;->l()Lws3;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v2
-
-    .line 46
-    sget-object v3, Lxs3;->e1:Lxs3;
-
-    .line 47
-    .line 48
-    invoke-virtual {v2}, Lhr3;->rqym()V
-
-    .line 49
-    .line 50
-    .line 51
-    iget-object v4, v2, Lhr3;->mpow:Lir3;
-
-    .line 52
-    .line 53
-    check-cast v4, Lys3;
-
-    .line 54
-    .line 55
-    invoke-static {v4, v3}, Lys3;->q(Lys3;Lxs3;)V
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v1, v2}, Lss3;->nvkl(Lws3;)V
-
-    .line 59
-    .line 60
-    .line 61
-    invoke-static {}, Lxt3;->k()Lwt3;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v2
-
-    .line 65
-    invoke-virtual {v2, p1}, Lwt3;->nvkl(Z)V
-
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {v2}, Lwt3;->tfhs()V
-
-    .line 69
-    .line 70
-    .line 71
-    invoke-virtual {v1, v2}, Lss3;->tfhs(Lwt3;)V
-
-    .line 72
-    .line 73
-    .line 74
-    invoke-virtual {v1}, Lhr3;->xwzp()Lir3;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object v1
-
-    .line 78
-    check-cast v1, Lts3;
-
-    .line 79
-    .line 80
-    invoke-virtual {v0, v1}, Lh53;->h(Lts3;)V
-
-    .line 81
-    .line 82
-    .line 83
-    goto :goto_1
-
-    .line 84
-    :cond_1
-    invoke-static {}, Lzs3;->k()Lzs3;
-
-    .line 85
-    .line 86
-    .line 87
-    move-result-object v1
-
-    .line 88
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    .line 89
-    .line 90
-    .line 91
-    :try_start_3
-    invoke-static {}, Lmt3;->m()Llt3;
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object v2
-
-    .line 95
-    iget-object v3, v0, Lh53;->mpow:Ljava/lang/Object;
-
-    .line 96
-    .line 97
-    check-cast v3, Lft3;
-
-    .line 98
-    .line 99
-    invoke-virtual {v2, v3}, Llt3;->nvkl(Lft3;)V
-
-    .line 100
-    .line 101
-    .line 102
-    invoke-virtual {v2}, Lhr3;->rqym()V
-
-    .line 103
-    .line 104
-    .line 105
-    iget-object v3, v2, Lhr3;->mpow:Lir3;
-
-    .line 106
-    .line 107
-    check-cast v3, Lmt3;
-
-    .line 108
-    .line 109
-    invoke-static {v3, v1}, Lmt3;->p(Lmt3;Lzs3;)V
-
-    .line 110
-    .line 111
-    .line 112
-    invoke-virtual {v2}, Lhr3;->xwzp()Lir3;
-
-    .line 113
-    .line 114
-    .line 115
-    move-result-object v1
-
-    .line 116
-    check-cast v1, Lmt3;
-
-    .line 117
-    .line 118
-    iget-object v0, v0, Lh53;->a:Ljava/lang/Object;
-
-    .line 119
-    .line 120
-    check-cast v0, Lur;
-
-    .line 121
-    .line 122
-    invoke-virtual {v0, v1}, Lur;->tfhs(Lmt3;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 123
-    .line 124
-    .line 125
-    goto :goto_1
-
-    .line 126
-    :catchall_0
-    :try_start_4
-    const-string v0, "BillingLogger"
-
-    .line 127
-    .line 128
-    invoke-static {v0}, Lko3;->a(Ljava/lang/String;)V
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_2
-
-    .line 129
-    .line 130
-    .line 131
-    goto :goto_1
-
-    .line 132
-    :catchall_1
-    move-exception v0
-
-    .line 133
-    :try_start_5
-    monitor-exit v1
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_1
-
-    .line 134
-    :try_start_6
-    throw v0
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_2
-
-    .line 135
-    :catchall_2
-    const-string v0, "BillingClient"
-
-    .line 136
-    .line 137
-    invoke-static {v0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 138
-    .line 139
-    .line 140
-    :goto_1
-    iget-object v0, p0, Lho3;->tfhs:Lqq;
-
-    .line 141
-    .line 142
-    iget-object v1, v0, Lqq;->xwzp:Ljava/lang/Object;
-
-    .line 143
-    .line 144
-    monitor-enter v1
-
-    .line 145
-    :try_start_7
-    iget v2, v0, Lqq;->rqym:I
-
-    .line 146
-    .line 147
-    const/4 v3, 0x3
-
-    .line 148
-    if-eq v2, v3, :cond_3
-
-    .line 149
-    .line 150
-    iget v2, v0, Lqq;->rqym:I
-
-    .line 151
-    .line 152
-    if-nez v2, :cond_2
-
-    .line 153
-    .line 154
     goto :goto_2
 
-    .line 155
-    :cond_2
-    invoke-virtual {v0, p1}, Lqq;->w(I)V
-
-    .line 156
-    .line 157
-    .line 158
-    invoke-virtual {v0}, Lqq;->y()V
-
-    .line 159
-    .line 160
-    .line 161
-    monitor-exit v1
-    :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_4
-
-    .line 162
-    :try_start_8
-    iget-object p0, p0, Lho3;->xwzp:Ln9;
-
-    .line 163
-    .line 164
-    invoke-virtual {p0}, Ln9;->rqym()V
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_3
-
-    .line 165
-    .line 166
-    .line 167
-    goto :goto_3
-
-    .line 168
-    :catchall_3
-    const-string p0, "BillingClient"
-
-    .line 169
-    .line 170
-    invoke-static {p0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 171
-    .line 172
-    .line 173
-    return-void
-
-    .line 174
-    :catchall_4
-    move-exception p0
-
-    .line 175
-    goto :goto_4
-
-    .line 176
-    :cond_3
-    :goto_2
-    :try_start_9
-    monitor-exit v1
-
-    .line 177
-    :goto_3
-    return-void
-
-    .line 178
-    :goto_4
-    monitor-exit v1
-    :try_end_9
-    .catchall {:try_start_9 .. :try_end_9} :catchall_4
-
-    .line 179
-    throw p0
-.end method
-
-.method public final onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V
-    .locals 8
-
-    .line 1
-    const-string p1, "BillingClient"
-
-    .line 2
-    .line 3
-    const-string v0, "Billing service connected."
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, Lko3;->mpow(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p1, p0, Lho3;->tfhs:Lqq;
-
-    .line 9
     .line 10
-    iget-object v1, p1, Lqq;->xwzp:Ljava/lang/Object;
+    :cond_1
+    check-cast p1, Ljava/util/List;
 
     .line 11
     .line 12
-    monitor-enter v1
-
-    .line 13
-    :try_start_0
-    iget v0, p1, Lqq;->rqym:I
-
-    .line 14
-    .line 15
-    const/4 v2, 0x3
-
-    .line 16
-    if-ne v0, v2, :cond_0
-
-    .line 17
-    .line 18
-    monitor-exit v1
-
-    .line 19
-    return-void
-
-    .line 20
-    :catchall_0
-    move-exception v0
-
-    .line 21
-    move-object p0, v0
-
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    invoke-static {p2}, Lcom/google/android/gms/internal/play_billing/zzaq;->zzu(Landroid/os/IBinder;)Lcom/google/android/gms/internal/play_billing/zzar;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object p2
-
-    .line 27
-    iput-object p2, p1, Lqq;->b:Lcom/google/android/gms/internal/play_billing/zzar;
-
-    .line 28
-    .line 29
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 30
-    new-instance v2, Lcom/android/billingclient/api/xwzp;
-
-    .line 31
-    .line 32
-    invoke-direct {v2, p0}, Lcom/android/billingclient/api/xwzp;-><init>(Lho3;)V
-
-    .line 33
-    .line 34
-    .line 35
-    new-instance v5, Ld62;
-
-    .line 36
-    .line 37
-    const/16 p2, 0x10
-
-    .line 38
-    .line 39
-    invoke-direct {v5, p2, p0}, Ld62;-><init>(ILjava/lang/Object;)V
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-virtual {p1}, Lqq;->c()Landroid/os/Handler;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v6
-
-    .line 46
-    invoke-virtual {p1}, Lqq;->a()Ljava/util/concurrent/ExecutorService;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v7
-
-    .line 50
-    const-wide/16 v3, 0x7530
-
-    .line 51
-    .line 52
-    invoke-static/range {v2 .. v7}, Lqq;->b(Ljava/util/concurrent/Callable;JLjava/lang/Runnable;Landroid/os/Handler;Ljava/util/concurrent/ExecutorService;)Ljava/util/concurrent/Future;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object p2
-
-    .line 56
-    if-nez p2, :cond_1
-
-    .line 57
-    .line 58
-    invoke-virtual {p1}, Lqq;->f()Lar;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object p2
-
-    .line 62
-    sget-object v0, Lxs3;->x:Lxs3;
-
-    .line 63
-    .line 64
-    invoke-virtual {p1, p2, v0}, Lqq;->v(Lar;Lxs3;)V
-
-    .line 65
-    .line 66
-    .line 67
-    invoke-virtual {p0, p2}, Lho3;->tfhs(Lar;)V
-
-    .line 68
-    .line 69
-    .line 70
-    :cond_1
-    return-void
-
-    .line 71
-    :goto_0
-    :try_start_1
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 72
-    throw p0
-.end method
-
-.method public final onServiceDisconnected(Landroid/content/ComponentName;)V
-    .locals 6
-
-    .line 1
-    const-string p1, "BillingClient"
-
-    .line 2
-    .line 3
-    sget v0, Lko3;->xwzp:I
-
-    .line 4
-    .line 5
-    const/4 v0, 0x5
-
-    .line 6
-    invoke-static {p1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 7
-    .line 8
-    .line 9
-    const/4 p1, 0x0
-
-    .line 10
-    :try_start_0
-    iget-object v0, p0, Lho3;->tfhs:Lqq;
-
-    .line 11
-    .line 12
-    iget-object v1, v0, Lqq;->xwzp:Ljava/lang/Object;
+    invoke-interface {p0}, Ljava/util/List;->size()I
 
     .line 13
     .line 14
-    monitor-enter v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
-
     .line 15
-    :try_start_1
-    iget v2, v0, Lqq;->rqym:I
+    move-result v0
 
     .line 16
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
     .line 17
-    const/4 v3, 0x1
-
     .line 18
-    if-ne v2, v3, :cond_0
-
     .line 19
+    move-result v2
+
     .line 20
-    goto :goto_0
+    if-eq v0, v2, :cond_2
 
     .line 21
-    :cond_0
-    move v3, p1
-
     .line 22
-    :goto_0
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    .line 23
-    iget-object v0, v0, Lqq;->a:Lh53;
-
-    .line 24
-    .line 25
-    if-eqz v3, :cond_1
-
-    .line 26
-    .line 27
-    :try_start_2
-    invoke-static {}, Lts3;->n()Lss3;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v1
-
-    .line 31
-    invoke-virtual {v1}, Lhr3;->rqym()V
-
-    .line 32
-    .line 33
-    .line 34
-    iget-object v2, v1, Lhr3;->mpow:Lir3;
-
-    .line 35
-    .line 36
-    check-cast v2, Lts3;
-
-    .line 37
-    .line 38
-    const/4 v3, 0x6
-
-    .line 39
-    invoke-static {v2, v3}, Lts3;->m(Lts3;I)V
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-static {}, Lys3;->l()Lws3;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v2
-
-    .line 46
-    sget-object v3, Lxs3;->d1:Lxs3;
-
-    .line 47
-    .line 48
-    invoke-virtual {v2}, Lhr3;->rqym()V
-
-    .line 49
-    .line 50
-    .line 51
-    iget-object v4, v2, Lhr3;->mpow:Lir3;
-
-    .line 52
-    .line 53
-    check-cast v4, Lys3;
-
-    .line 54
-    .line 55
-    invoke-static {v4, v3}, Lys3;->q(Lys3;Lxs3;)V
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v1, v2}, Lss3;->nvkl(Lws3;)V
-
-    .line 59
-    .line 60
-    .line 61
-    invoke-static {}, Lxt3;->k()Lwt3;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v2
-
-    .line 65
-    invoke-virtual {v2, p1}, Lwt3;->nvkl(Z)V
-
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {v2}, Lwt3;->tfhs()V
-
-    .line 69
-    .line 70
-    .line 71
-    invoke-virtual {v1, v2}, Lss3;->tfhs(Lwt3;)V
-
-    .line 72
-    .line 73
-    .line 74
-    invoke-virtual {v1}, Lhr3;->xwzp()Lir3;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object v1
-
-    .line 78
-    check-cast v1, Lts3;
-
-    .line 79
-    .line 80
-    invoke-virtual {v0, v1}, Lh53;->h(Lts3;)V
-
-    .line 81
-    .line 82
-    .line 83
-    goto :goto_1
-
-    .line 84
-    :cond_1
-    invoke-static {}, Lvt3;->k()Lvt3;
-
-    .line 85
-    .line 86
-    .line 87
-    move-result-object v1
-
-    .line 88
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    .line 89
-    .line 90
-    .line 91
-    if-nez v1, :cond_2
-
-    .line 92
-    .line 93
-    goto :goto_1
-
-    .line 94
-    :cond_2
-    :try_start_3
-    invoke-static {}, Lmt3;->m()Llt3;
-
-    .line 95
-    .line 96
-    .line 97
-    move-result-object v2
-
-    .line 98
-    iget-object v3, v0, Lh53;->mpow:Ljava/lang/Object;
-
-    .line 99
-    .line 100
-    check-cast v3, Lft3;
-
-    .line 101
-    .line 102
-    invoke-virtual {v2, v3}, Llt3;->nvkl(Lft3;)V
-
-    .line 103
-    .line 104
-    .line 105
-    invoke-virtual {v2}, Lhr3;->rqym()V
-
-    .line 106
-    .line 107
-    .line 108
-    iget-object v3, v2, Lhr3;->mpow:Lir3;
-
-    .line 109
-    .line 110
-    check-cast v3, Lmt3;
-
-    .line 111
-    .line 112
-    invoke-static {v3, v1}, Lmt3;->l(Lmt3;Lvt3;)V
-
-    .line 113
-    .line 114
-    .line 115
-    iget-object v0, v0, Lh53;->a:Ljava/lang/Object;
-
-    .line 116
-    .line 117
-    check-cast v0, Lur;
-
-    .line 118
-    .line 119
-    invoke-virtual {v2}, Lhr3;->xwzp()Lir3;
-
-    .line 120
-    .line 121
-    .line 122
-    move-result-object v1
-
-    .line 123
-    check-cast v1, Lmt3;
-
-    .line 124
-    .line 125
-    invoke-virtual {v0, v1}, Lur;->tfhs(Lmt3;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 126
-    .line 127
-    .line 128
-    goto :goto_1
-
-    .line 129
-    :catchall_0
-    :try_start_4
-    const-string v0, "BillingLogger"
-
-    .line 130
-    .line 131
-    invoke-static {v0}, Lko3;->a(Ljava/lang/String;)V
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_2
-
-    .line 132
-    .line 133
-    .line 134
-    goto :goto_1
-
-    .line 135
-    :catchall_1
-    move-exception v0
-
-    .line 136
-    :try_start_5
-    monitor-exit v1
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_1
-
-    .line 137
-    :try_start_6
-    throw v0
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_2
-
-    .line 138
-    :catchall_2
-    const-string v0, "BillingClient"
-
-    .line 139
-    .line 140
-    invoke-static {v0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 141
-    .line 142
-    .line 143
-    :goto_1
-    iget-object v0, p0, Lho3;->tfhs:Lqq;
-
-    .line 144
-    .line 145
-    iget-object v1, v0, Lqq;->xwzp:Ljava/lang/Object;
-
-    .line 146
-    .line 147
-    monitor-enter v1
-
-    .line 148
-    :try_start_7
-    sget-boolean v2, Ldl2;->nvkl:Z
-
-    .line 149
-    .line 150
-    const-wide/16 v3, 0x0
-
-    .line 151
-    .line 152
-    const/4 v5, 0x3
-
-    .line 153
-    if-eqz v2, :cond_5
-
-    .line 154
-    .line 155
-    iget v2, v0, Lqq;->rqym:I
-
-    .line 156
-    .line 157
-    if-eq v2, v5, :cond_4
-
-    .line 158
-    .line 159
-    iget v2, v0, Lqq;->rqym:I
-
-    .line 160
-    .line 161
-    if-nez v2, :cond_3
-
-    .line 162
-    .line 163
     goto :goto_2
 
-    .line 164
+    .line 23
+    :cond_2
+    instance-of v2, p1, Ljava/util/RandomAccess;
+
+    .line 24
+    .line 25
+    if-eqz v2, :cond_4
+
+    .line 26
+    .line 27
+    move v2, v1
+
+    .line 28
+    :goto_0
+    if-ge v2, v0, :cond_8
+
+    .line 29
+    .line 30
+    invoke-interface {p0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v3
+
+    .line 34
+    invoke-interface {p1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v4
+
+    .line 38
+    invoke-static {v3, v4}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v3
+
+    .line 42
+    if-nez v3, :cond_3
+
+    .line 43
+    .line 44
+    goto :goto_2
+
+    .line 45
     :cond_3
-    iget-object v2, p0, Lho3;->nvkl:Lun3;
+    add-int/lit8 v2, v2, 0x1
 
-    .line 165
-    .line 166
-    iput-wide v3, v2, Lun3;->nvkl:J
+    .line 46
+    .line 47
+    goto :goto_0
 
-    .line 167
-    .line 168
-    iput-boolean p1, v2, Lun3;->rqym:Z
-
-    .line 169
-    .line 170
-    invoke-virtual {v2}, Lun3;->xwzp()V
-
-    .line 171
-    .line 172
-    .line 173
-    goto :goto_3
-
-    .line 174
-    :catchall_3
-    move-exception p0
-
-    .line 175
-    goto :goto_5
-
-    .line 176
+    .line 48
     :cond_4
-    :goto_2
-    monitor-exit v1
+    invoke-virtual {p0, v1}, Lho3;->a(I)Lco3;
 
-    .line 177
-    goto :goto_4
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p0
 
-    .line 178
+    .line 52
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object p1
+
+    .line 56
     :cond_5
-    iget-object v2, p0, Lho3;->nvkl:Lun3;
+    invoke-virtual {p0}, Lco3;->hasNext()Z
 
-    .line 179
-    .line 180
-    iput-wide v3, v2, Lun3;->nvkl:J
+    .line 57
+    .line 58
+    .line 59
+    move-result v0
 
-    .line 181
-    .line 182
-    iput-boolean p1, v2, Lun3;->rqym:Z
+    .line 60
+    if-eqz v0, :cond_7
 
-    .line 183
-    .line 184
-    invoke-virtual {v2}, Lun3;->xwzp()V
+    .line 61
+    .line 62
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 185
-    .line 186
-    .line 187
-    iget v2, v0, Lqq;->rqym:I
+    .line 63
+    .line 64
+    .line 65
+    move-result v0
 
-    .line 188
-    .line 189
-    if-ne v2, v5, :cond_6
+    .line 66
+    if-nez v0, :cond_6
 
-    .line 190
-    .line 191
-    monitor-exit v1
+    .line 67
+    .line 68
+    goto :goto_2
 
-    .line 192
-    goto :goto_4
-
-    .line 193
+    .line 69
     :cond_6
-    :goto_3
-    invoke-virtual {v0, p1}, Lqq;->w(I)V
+    invoke-virtual {p0}, Lco3;->next()Ljava/lang/Object;
 
-    .line 194
-    .line 195
-    .line 196
-    monitor-exit v1
-    :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_3
-
-    .line 197
-    :try_start_8
-    iget-object p0, p0, Lho3;->xwzp:Ln9;
-
-    .line 198
-    .line 199
-    invoke-virtual {p0}, Ln9;->rqym()V
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_4
-
-    .line 200
-    .line 201
-    .line 202
-    :goto_4
-    return-void
-
-    .line 203
-    :catchall_4
-    const-string p0, "BillingClient"
-
-    .line 204
-    .line 205
-    invoke-static {p0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 206
-    .line 207
-    .line 208
-    return-void
-
-    .line 209
-    :goto_5
-    :try_start_9
-    monitor-exit v1
-    :try_end_9
-    .catchall {:try_start_9 .. :try_end_9} :catchall_3
-
-    .line 210
-    throw p0
-.end method
-
-.method public final rqym(Lar;Lxs3;Ljava/lang/String;ZI)V
-    .locals 3
-
-    .line 1
-    :try_start_0
-    invoke-static {}, Lys3;->l()Lws3;
-
-    .line 2
-    .line 3
-    .line 4
+    .line 70
+    .line 71
+    .line 72
     move-result-object v0
 
-    .line 5
-    iget v1, p1, Lar;->xwzp:I
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Lhr3;->rqym()V
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object v2, v0, Lhr3;->mpow:Lir3;
-
-    .line 11
-    .line 12
-    check-cast v2, Lys3;
-
-    .line 13
-    .line 14
-    invoke-static {v2, v1}, Lys3;->k(Lys3;I)V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object p1, p1, Lar;->nvkl:Ljava/lang/String;
-
-    .line 18
-    .line 19
-    invoke-virtual {v0}, Lhr3;->rqym()V
-
-    .line 20
-    .line 21
-    .line 22
-    iget-object v1, v0, Lhr3;->mpow:Lir3;
-
-    .line 23
-    .line 24
-    check-cast v1, Lys3;
-
-    .line 25
-    .line 26
-    invoke-static {v1, p1}, Lys3;->n(Lys3;Ljava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {v0}, Lhr3;->rqym()V
-
-    .line 30
-    .line 31
-    .line 32
-    iget-object p1, v0, Lhr3;->mpow:Lir3;
-
-    .line 33
-    .line 34
-    check-cast p1, Lys3;
-
-    .line 35
-    .line 36
-    invoke-static {p1, p2}, Lys3;->q(Lys3;Lxs3;)V
-
-    .line 37
-    .line 38
-    .line 39
-    invoke-virtual {v0}, Lhr3;->rqym()V
-
-    .line 40
-    .line 41
-    .line 42
-    iget-object p1, v0, Lhr3;->mpow:Lir3;
-
-    .line 43
-    .line 44
-    check-cast p1, Lys3;
-
-    .line 45
-    .line 46
-    invoke-static {p1, p5}, Lys3;->o(Lys3;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    if-eqz p3, :cond_0
-
-    .line 50
-    .line 51
-    invoke-virtual {v0}, Lhr3;->rqym()V
-
-    .line 52
-    .line 53
-    .line 54
-    iget-object p1, v0, Lhr3;->mpow:Lir3;
-
-    .line 55
-    .line 56
-    check-cast p1, Lys3;
-
-    .line 57
-    .line 58
-    invoke-static {p1, p3}, Lys3;->m(Lys3;Ljava/lang/String;)V
-
-    .line 59
-    .line 60
-    .line 61
-    :cond_0
-    invoke-virtual {p0, p4}, Lho3;->xwzp(Z)Ljava/lang/Long;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 65
-    iget-object p0, p0, Lho3;->tfhs:Lqq;
-
-    .line 66
-    .line 67
-    if-eqz p4, :cond_2
-
-    .line 68
-    .line 69
-    :try_start_1
-    invoke-static {}, Lxt3;->k()Lwt3;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object p2
-
     .line 73
-    const/4 p3, 0x0
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 74
-    invoke-virtual {p2, p3}, Lwt3;->nvkl(Z)V
-
     .line 75
     .line 76
+    move-result-object v2
+
     .line 77
-    invoke-virtual {p2}, Lwt3;->tfhs()V
+    invoke-static {v0, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 78
     .line 79
     .line 80
-    invoke-virtual {p2}, Lhr3;->rqym()V
+    move-result v0
 
     .line 81
+    if-nez v0, :cond_5
+
     .line 82
     .line 83
-    iget-object p3, p2, Lhr3;->mpow:Lir3;
+    goto :goto_2
 
     .line 84
-    .line 85
-    check-cast p3, Lxt3;
+    :cond_7
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 85
     .line 86
     .line 87
-    invoke-static {p3, p5}, Lxt3;->o(Lxt3;I)V
+    move-result p0
 
     .line 88
+    if-nez p0, :cond_9
+
     .line 89
     .line 90
-    if-eqz p1, :cond_1
+    :cond_8
+    :goto_1
+    const/4 p0, 0x1
 
     .line 91
+    return p0
+
     .line 92
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
-
-    .line 93
-    .line 94
-    .line 95
-    move-result-wide p3
-
-    .line 96
-    invoke-virtual {p2}, Lhr3;->rqym()V
-
-    .line 97
-    .line 98
-    .line 99
-    iget-object p1, p2, Lhr3;->mpow:Lir3;
-
-    .line 100
-    .line 101
-    check-cast p1, Lxt3;
-
-    .line 102
-    .line 103
-    invoke-static {p1, p3, p4}, Lxt3;->n(Lxt3;J)V
-
-    .line 104
-    .line 105
-    .line 106
-    :cond_1
-    invoke-static {}, Lts3;->n()Lss3;
-
-    .line 107
-    .line 108
-    .line 109
-    move-result-object p1
-
-    .line 110
-    invoke-virtual {p1, v0}, Lss3;->nvkl(Lws3;)V
-
-    .line 111
-    .line 112
-    .line 113
-    invoke-virtual {p1}, Lhr3;->rqym()V
-
-    .line 114
-    .line 115
-    .line 116
-    iget-object p3, p1, Lhr3;->mpow:Lir3;
-
-    .line 117
-    .line 118
-    check-cast p3, Lts3;
-
-    .line 119
-    .line 120
-    const/4 p4, 0x6
-
-    .line 121
-    invoke-static {p3, p4}, Lts3;->m(Lts3;I)V
-
-    .line 122
-    .line 123
-    .line 124
-    invoke-virtual {p1, p2}, Lss3;->tfhs(Lwt3;)V
-
-    .line 125
-    .line 126
-    .line 127
-    invoke-virtual {p1}, Lhr3;->xwzp()Lir3;
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-object p1
-
-    .line 131
-    check-cast p1, Lts3;
-
-    .line 132
-    .line 133
-    invoke-virtual {p0, p1}, Lqq;->t(Lts3;)V
-
-    .line 134
-    .line 135
-    .line 136
-    return-void
-
-    .line 137
-    :cond_2
-    invoke-static {}, Lut3;->k()Ltt3;
-
-    .line 138
-    .line 139
-    .line 140
-    move-result-object p2
-
-    .line 141
-    invoke-virtual {p2}, Lhr3;->rqym()V
-
-    .line 142
-    .line 143
-    .line 144
-    iget-object p3, p2, Lhr3;->mpow:Lir3;
-
-    .line 145
-    .line 146
-    check-cast p3, Lut3;
-
-    .line 147
-    .line 148
-    invoke-virtual {v0}, Lhr3;->xwzp()Lir3;
-
-    .line 149
-    .line 150
-    .line 151
-    move-result-object p4
-
-    .line 152
-    check-cast p4, Lys3;
-
-    .line 153
-    .line 154
-    invoke-static {p3, p4}, Lut3;->l(Lut3;Lys3;)V
-
-    .line 155
-    .line 156
-    .line 157
-    if-eqz p1, :cond_3
-
-    .line 158
-    .line 159
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
-
-    .line 160
-    .line 161
-    .line 162
-    move-result-wide p3
-
-    .line 163
-    invoke-virtual {p2}, Lhr3;->rqym()V
-
-    .line 164
-    .line 165
-    .line 166
-    iget-object p1, p2, Lhr3;->mpow:Lir3;
-
-    .line 167
-    .line 168
-    check-cast p1, Lut3;
-
-    .line 169
-    .line 170
-    invoke-static {p1, p3, p4}, Lut3;->m(Lut3;J)V
-
-    .line 171
-    .line 172
-    .line 173
-    :cond_3
-    iget-object p0, p0, Lqq;->a:Lh53;
-
-    .line 174
-    .line 175
-    invoke-virtual {p2}, Lhr3;->xwzp()Lir3;
-
-    .line 176
-    .line 177
-    .line 178
-    move-result-object p1
-
-    .line 179
-    check-cast p1, Lut3;
-
-    .line 180
-    .line 181
-    invoke-virtual {p0, p1}, Lh53;->o(Lut3;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 182
-    .line 183
-    .line 184
-    return-void
-
-    .line 185
-    :catchall_0
-    const-string p0, "BillingClient"
-
-    .line 186
-    .line 187
-    invoke-static {p0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 188
-    .line 189
-    .line 190
-    return-void
+    :cond_9
+    :goto_2
+    return v1
 .end method
 
-.method public final tfhs(Lar;)V
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    const/4 v2, 0x1
+
+    .line 7
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 8
+    .line 9
+    mul-int/lit8 v2, v2, 0x1f
+
+    .line 10
+    .line 11
+    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v3
+
+    .line 15
+    invoke-virtual {v3}, Ljava/lang/Object;->hashCode()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v3
+
+    .line 19
+    add-int/2addr v2, v3
+
+    .line 20
+    add-int/lit8 v1, v1, 0x1
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    return v2
+.end method
+
+.method public indexOf(Ljava/lang/Object;)I
+    .locals 4
+
+    .line 1
+    const/4 v0, -0x1
+
+    .line 2
+    if-nez p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    const/4 v2, 0x0
+
+    .line 10
+    :goto_0
+    if-ge v2, v1, :cond_2
+
+    .line 11
+    .line 12
+    invoke-interface {p0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v3
+
+    .line 16
+    invoke-virtual {p1, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v3
+
+    .line 20
+    if-eqz v3, :cond_1
+
+    .line 21
+    .line 22
+    return v2
+
+    .line 23
+    :cond_1
+    add-int/lit8 v2, v2, 0x1
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_2
+    return v0
+.end method
+
+.method public final synthetic iterator()Ljava/util/Iterator;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Lho3;->a(I)Lco3;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p0
+
+    .line 6
+    return-object p0
+.end method
+
+.method public lastIndexOf(Ljava/lang/Object;)I
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lho3;->tfhs:Lqq;
+    const/4 v0, -0x1
 
     .line 2
-    .line 3
-    iget-object v1, v0, Lqq;->xwzp:Ljava/lang/Object;
+    if-nez p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    monitor-enter v1
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->size()I
 
     .line 6
-    :try_start_0
-    iget v0, v0, Lqq;->rqym:I
-
     .line 7
     .line 8
-    const/4 v2, 0x3
+    move-result v1
 
     .line 9
-    if-ne v0, v2, :cond_0
+    add-int/2addr v1, v0
 
     .line 10
-    .line 11
-    monitor-exit v1
+    :goto_0
+    if-ltz v1, :cond_2
 
+    .line 11
     .line 12
-    return-void
+    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 13
-    :catchall_0
-    move-exception p0
-
     .line 14
-    goto :goto_0
-
     .line 15
-    :cond_0
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    move-result-object v2
 
     .line 16
-    :try_start_1
-    iget-object p0, p0, Lho3;->xwzp:Ln9;
+    invoke-virtual {p1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 17
     .line 18
-    invoke-virtual {p0, p1}, Ln9;->nvkl(Lar;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    .line 19
+    move-result v2
+
+    .line 20
+    if-eqz v2, :cond_1
+
+    .line 21
+    .line 22
+    return v1
+
+    .line 23
+    :cond_1
+    add-int/lit8 v1, v1, -0x1
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_2
+    return v0
+.end method
+
+.method public final synthetic listIterator()Ljava/util/ListIterator;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Lho3;->a(I)Lco3;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p0
+
+    .line 6
+    return-object p0
+.end method
+
+.method public final bridge synthetic listIterator(I)Ljava/util/ListIterator;
+    .locals 0
+
+    .line 7
+    invoke-virtual {p0, p1}, Lho3;->a(I)Lco3;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public mpow(II)Lho3;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-static {p1, p2, v0}, Ldl2;->q(III)V
+
+    .line 6
+    .line 7
+    .line 8
+    sub-int/2addr p2, p1
+
+    .line 9
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-ne p2, v0, :cond_0
+
+    .line 14
+    .line 15
+    return-object p0
+
+    .line 16
+    :cond_0
+    if-nez p2, :cond_1
+
+    .line 17
+    .line 18
+    sget-object p0, Lko3;->c:Lko3;
 
     .line 19
     .line 20
+    return-object p0
+
     .line 21
-    return-void
+    :cond_1
+    new-instance v0, Lgo3;
 
     .line 22
-    :catchall_1
-    const-string p0, "BillingClient"
-
     .line 23
-    .line 24
-    invoke-static {p0}, Lko3;->a(Ljava/lang/String;)V
+    invoke-direct {v0, p0, p1, p2}, Lgo3;-><init>(Lho3;II)V
 
+    .line 24
     .line 25
     .line 26
-    .line 27
-    return-void
+    return-object v0
+.end method
 
-    .line 28
-    :goto_0
-    :try_start_2
-    monitor-exit v1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+.method public final remove(I)Ljava/lang/Object;
+    .locals 0
 
-    .line 29
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
     throw p0
 .end method
 
-.method public final xwzp(Z)Ljava/lang/Long;
-    .locals 11
+.method public final set(ILjava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lho3;->tfhs:Lqq;
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
-    const-wide/32 v1, 0xf4240
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    const/4 v3, 0x0
+    throw p0
+.end method
 
-    .line 7
-    const/4 v4, 0x0
+.method public bridge synthetic subList(II)Ljava/util/List;
+    .locals 0
 
-    .line 8
-    if-eqz p1, :cond_2
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lho3;->mpow(II)Lho3;
 
-    .line 9
-    .line 10
-    :try_start_0
-    iget-object p1, v0, Lqq;->xwzp:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    monitor-enter p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
-
-    .line 13
-    :try_start_1
-    iget-object p0, p0, Lho3;->rqym:Lun3;
-
-    .line 14
-    .line 15
-    iget-boolean v0, p0, Lun3;->rqym:Z
-
-    .line 16
-    .line 17
-    if-eqz v0, :cond_1
-
-    .line 18
-    .line 19
-    iget-object v0, p0, Lun3;->xwzp:Lvm2;
-
-    .line 20
-    .line 21
-    invoke-virtual {v0}, Lvm2;->A()J
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-wide v5
-
-    .line 25
-    iget-boolean v0, p0, Lun3;->rqym:Z
-
-    .line 26
-    .line 27
-    const-string v7, "This stopwatch is already stopped."
-
-    .line 28
-    .line 29
-    if-eqz v0, :cond_0
-
-    .line 30
-    .line 31
-    iput-boolean v3, p0, Lun3;->rqym:Z
-
-    .line 32
-    .line 33
-    iget-wide v7, p0, Lun3;->nvkl:J
-
-    .line 34
-    .line 35
-    iget-wide v9, p0, Lun3;->tfhs:J
-
-    .line 36
-    .line 37
-    sub-long/2addr v5, v9
-
-    .line 38
-    add-long/2addr v5, v7
-
-    .line 39
-    iput-wide v5, p0, Lun3;->nvkl:J
-
-    .line 40
-    .line 41
-    div-long/2addr v5, v1
-
-    .line 42
-    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 43
-    .line 44
-    .line 45
+    .line 2
+    .line 3
+    .line 4
     move-result-object p0
 
-    .line 46
-    monitor-exit p1
-
-    .line 47
+    .line 5
     return-object p0
-
-    .line 48
-    :catchall_0
-    move-exception p0
-
-    .line 49
-    goto :goto_0
-
-    .line 50
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 51
-    .line 52
-    invoke-direct {p0, v7}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 53
-    .line 54
-    .line 55
-    throw p0
-
-    .line 56
-    :cond_1
-    monitor-exit p1
-
-    .line 57
-    return-object v4
-
-    .line 58
-    :goto_0
-    monitor-exit p1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 59
-    :try_start_2
-    throw p0
-
-    .line 60
-    :cond_2
-    iget-object p1, v0, Lqq;->xwzp:Ljava/lang/Object;
-
-    .line 61
-    .line 62
-    monitor-enter p1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    .line 63
-    :try_start_3
-    iget-object p0, p0, Lho3;->nvkl:Lun3;
-
-    .line 64
-    .line 65
-    iget-boolean v0, p0, Lun3;->rqym:Z
-
-    .line 66
-    .line 67
-    if-eqz v0, :cond_4
-
-    .line 68
-    .line 69
-    iget-object v0, p0, Lun3;->xwzp:Lvm2;
-
-    .line 70
-    .line 71
-    invoke-virtual {v0}, Lvm2;->A()J
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-wide v5
-
-    .line 75
-    iget-boolean v0, p0, Lun3;->rqym:Z
-
-    .line 76
-    .line 77
-    const-string v7, "This stopwatch is already stopped."
-
-    .line 78
-    .line 79
-    if-eqz v0, :cond_3
-
-    .line 80
-    .line 81
-    iput-boolean v3, p0, Lun3;->rqym:Z
-
-    .line 82
-    .line 83
-    iget-wide v7, p0, Lun3;->nvkl:J
-
-    .line 84
-    .line 85
-    iget-wide v9, p0, Lun3;->tfhs:J
-
-    .line 86
-    .line 87
-    sub-long/2addr v5, v9
-
-    .line 88
-    add-long/2addr v5, v7
-
-    .line 89
-    iput-wide v5, p0, Lun3;->nvkl:J
-
-    .line 90
-    .line 91
-    div-long/2addr v5, v1
-
-    .line 92
-    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 93
-    .line 94
-    .line 95
-    move-result-object p0
-
-    .line 96
-    monitor-exit p1
-
-    .line 97
-    return-object p0
-
-    .line 98
-    :catchall_1
-    move-exception p0
-
-    .line 99
-    goto :goto_1
-
-    .line 100
-    :cond_3
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 101
-    .line 102
-    invoke-direct {p0, v7}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 103
-    .line 104
-    .line 105
-    throw p0
-
-    .line 106
-    :cond_4
-    monitor-exit p1
-
-    .line 107
-    return-object v4
-
-    .line 108
-    :goto_1
-    monitor-exit p1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    .line 109
-    :try_start_4
-    throw p0
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_2
-
-    .line 110
-    :catchall_2
-    const-string p0, "BillingClient"
-
-    .line 111
-    .line 112
-    invoke-static {p0}, Lko3;->a(Ljava/lang/String;)V
-
-    .line 113
-    .line 114
-    .line 115
-    return-object v4
 .end method

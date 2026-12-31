@@ -1,64 +1,26 @@
-.class public final Lfl1;
+.class public abstract Lfl1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final s:D
+.field public static final a:Ljava/util/regex/Pattern;
 
-.field public static final t:Landroid/graphics/drawable/ColorDrawable;
+.field public static final b:[F
 
+.field public static final bgdu:Ljava/util/regex/Pattern;
 
-# instance fields
-.field public a:I
+.field public static final cjea:Ljava/util/regex/Pattern;
 
-.field public b:I
+.field public static final mpow:Ljava/util/regex/Pattern;
 
-.field public bgdu:F
+.field public static final nvkl:Ljava/util/regex/Pattern;
 
-.field public c:Landroid/graphics/drawable/Drawable;
+.field public static final rqym:Ljava/util/regex/Pattern;
 
-.field public cjea:I
+.field public static final tfhs:Ljava/util/regex/Pattern;
 
-.field public d:Landroid/graphics/drawable/Drawable;
-
-.field public e:Landroid/content/res/ColorStateList;
-
-.field public f:Landroid/content/res/ColorStateList;
-
-.field public g:Lls2;
-
-.field public h:Landroid/content/res/ColorStateList;
-
-.field public i:Landroid/graphics/drawable/RippleDrawable;
-
-.field public j:Landroid/graphics/drawable/LayerDrawable;
-
-.field public k:Lpl1;
-
-.field public l:Z
-
-.field public m:Z
-
-.field public mpow:I
-
-.field public n:Landroid/animation/ValueAnimator;
-
-.field public final nvkl:Lpl1;
-
-.field public final o:Landroid/animation/TimeInterpolator;
-
-.field public final p:I
-
-.field public final q:I
-
-.field public r:F
-
-.field public final rqym:Landroid/graphics/Rect;
-
-.field public final tfhs:Lpl1;
-
-.field public final xwzp:Lcom/google/android/material/card/MaterialCardView;
+.field public static final xwzp:Ljava/util/regex/Pattern;
 
 
 # direct methods
@@ -66,2344 +28,1870 @@
     .locals 2
 
     .line 1
-    const-wide v0, 0x4046800000000000L    # 45.0
+    const-string v0, "^ {0,3}(#{1,6})\\s+(.*?)(?:\\s+#+)?\\s*$"
 
     .line 2
     .line 3
-    .line 4
-    .line 5
-    .line 6
-    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-wide v0
-
-    .line 10
-    invoke-static {v0, v1}, Ljava/lang/Math;->cos(D)D
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-wide v0
-
-    .line 14
-    sput-wide v0, Lfl1;->s:D
-
-    .line 15
-    .line 16
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 17
-    .line 18
-    const/16 v1, 0x1c
-
-    .line 19
-    .line 20
-    if-gt v0, v1, :cond_0
-
-    .line 21
-    .line 22
-    new-instance v0, Landroid/graphics/drawable/ColorDrawable;
-
-    .line 23
-    .line 24
-    invoke-direct {v0}, Landroid/graphics/drawable/ColorDrawable;-><init>()V
-
-    .line 25
-    .line 26
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 29
-    :goto_0
-    sput-object v0, Lfl1;->t:Landroid/graphics/drawable/ColorDrawable;
-
-    .line 30
-    .line 31
-    return-void
-.end method
-
-.method public constructor <init>(Lcom/google/android/material/card/MaterialCardView;Landroid/util/AttributeSet;I)V
-    .locals 5
-
-    .line 1
-    sget v0, Lcom/google/android/material/card/MaterialCardView;->m:I
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
     .line 4
     .line 5
     .line 6
-    new-instance v1, Landroid/graphics/Rect;
+    move-result-object v0
 
     .line 7
-    .line 8
-    invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
+    sput-object v0, Lfl1;->xwzp:Ljava/util/regex/Pattern;
 
+    .line 8
     .line 9
+    const-string v0, "^(\\s*)[-*+]\\s+(.*)$"
+
     .line 10
     .line 11
-    iput-object v1, p0, Lfl1;->rqym:Landroid/graphics/Rect;
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
     .line 12
     .line 13
-    const/high16 v1, -0x40800000    # -1.0f
-
     .line 14
+    move-result-object v0
+
     .line 15
-    iput v1, p0, Lfl1;->bgdu:F
+    sput-object v0, Lfl1;->rqym:Ljava/util/regex/Pattern;
 
     .line 16
     .line 17
-    const/4 v1, 0x0
+    const-string v0, "^(\\s*)(\\d{1,9})[.)]\\s+(.*)$"
 
     .line 18
-    iput-boolean v1, p0, Lfl1;->l:Z
-
     .line 19
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
     .line 20
-    const/4 v1, 0x0
-
     .line 21
-    iput v1, p0, Lfl1;->r:F
-
     .line 22
+    move-result-object v0
+
     .line 23
-    iput-object p1, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
+    sput-object v0, Lfl1;->nvkl:Ljava/util/regex/Pattern;
 
     .line 24
     .line 25
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    const-string v0, "^ {0,3}([-*_])(?:\\s*\\1){2,}\\s*$"
 
     .line 26
     .line 27
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
     .line 28
-    move-result-object v2
-
     .line 29
-    sget-object v3, Lyc2;->CardView:[I
-
     .line 30
+    move-result-object v0
+
     .line 31
-    sget v4, Lfc2;->CardView:I
+    sput-object v0, Lfl1;->tfhs:Ljava/util/regex/Pattern;
 
     .line 32
     .line 33
-    invoke-virtual {v2, p2, v3, p3, v4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+    const-string v0, "^\\[([^\\]]*)]\\(([^)\\s]+)(?:\\s+\"[^\"]*\")?\\)"
 
     .line 34
     .line 35
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
     .line 36
-    move-result-object v2
-
     .line 37
-    new-instance v3, Lpl1;
-
     .line 38
+    move-result-object v0
+
     .line 39
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    sput-object v0, Lfl1;->bgdu:Ljava/util/regex/Pattern;
 
     .line 40
     .line 41
-    .line 42
-    move-result-object v4
+    const-string v0, "^https?://[^\\s<>\"]+"
 
+    .line 42
     .line 43
-    invoke-direct {v3, v4, p2, p3, v0}, Lpl1;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    const/4 v1, 0x2
 
     .line 44
+    invoke-static {v0, v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;I)Ljava/util/regex/Pattern;
+
     .line 45
     .line 46
-    iput-object v3, p0, Lfl1;->nvkl:Lpl1;
-
     .line 47
+    move-result-object v0
+
     .line 48
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    sput-object v0, Lfl1;->cjea:Ljava/util/regex/Pattern;
 
     .line 49
     .line 50
-    .line 51
-    move-result-object p2
+    const-string v0, "^<(https?://[^\\s<>]+)>"
 
+    .line 51
     .line 52
-    invoke-virtual {v3, p2}, Lpl1;->h(Landroid/content/Context;)V
+    invoke-static {v0, v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;I)Ljava/util/regex/Pattern;
 
     .line 53
     .line 54
     .line 55
-    invoke-virtual {v3}, Lpl1;->n()V
+    move-result-object v0
 
     .line 56
+    sput-object v0, Lfl1;->mpow:Ljava/util/regex/Pattern;
+
     .line 57
     .line 58
-    invoke-virtual {v3}, Lpl1;->c()Lns2;
+    const-string v0, "^<a\\s[^>]*?href\\s*=\\s*[\"\']([^\"\']*)[\"\'][^>]*>(.*?)</a\\s*>"
 
     .line 59
     .line 60
+    invoke-static {v0, v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;I)Ljava/util/regex/Pattern;
+
     .line 61
-    move-result-object p2
-
     .line 62
-    invoke-virtual {p2}, Lns2;->e()Lms2;
-
     .line 63
-    .line 64
-    .line 65
-    move-result-object p2
+    move-result-object v0
 
+    .line 64
+    sput-object v0, Lfl1;->a:Ljava/util/regex/Pattern;
+
+    .line 65
     .line 66
-    sget p3, Lyc2;->CardView_cardCornerRadius:I
+    const/4 v0, 0x6
 
     .line 67
-    .line 68
-    invoke-virtual {v2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    new-array v0, v0, [F
 
+    .line 68
     .line 69
+    fill-array-data v0, :array_0
+
     .line 70
     .line 71
-    move-result p3
-
     .line 72
-    if-eqz p3, :cond_0
+    sput-object v0, Lfl1;->b:[F
 
     .line 73
     .line 74
-    sget p3, Lyc2;->CardView_cardCornerRadius:I
+    return-void
 
     .line 75
-    .line 76
-    invoke-virtual {v2, p3, v1}, Landroid/content/res/TypedArray;->getDimension(IF)F
-
-    .line 77
-    .line 78
-    .line 79
-    move-result p3
-
-    .line 80
-    iput p3, p0, Lfl1;->bgdu:F
-
-    .line 81
-    .line 82
-    invoke-virtual {p2, p3}, Lms2;->rqym(F)V
-
-    .line 83
-    .line 84
-    .line 85
-    :cond_0
-    new-instance p3, Lpl1;
-
-    .line 86
-    .line 87
-    invoke-direct {p3}, Lpl1;-><init>()V
-
-    .line 88
-    .line 89
-    .line 90
-    iput-object p3, p0, Lfl1;->tfhs:Lpl1;
-
-    .line 91
-    .line 92
-    invoke-virtual {p2}, Lms2;->xwzp()Lns2;
-
-    .line 93
-    .line 94
-    .line 95
-    move-result-object p2
-
-    .line 96
-    invoke-virtual {p0, p2}, Lfl1;->a(Lls2;)V
-
-    .line 97
-    .line 98
-    .line 99
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 100
-    .line 101
-    .line 102
-    move-result-object p2
-
-    .line 103
-    sget p3, Lf92;->motionEasingLinearInterpolator:I
-
-    .line 104
-    .line 105
-    sget-object v0, Lmg;->xwzp:Landroid/view/animation/LinearInterpolator;
-
-    .line 106
-    .line 107
-    invoke-static {p2, p3, v0}, Lz70;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
-
-    .line 108
-    .line 109
-    .line 110
-    move-result-object p2
-
-    .line 111
-    iput-object p2, p0, Lfl1;->o:Landroid/animation/TimeInterpolator;
-
-    .line 112
-    .line 113
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 114
-    .line 115
-    .line 116
-    move-result-object p2
-
-    .line 117
-    sget p3, Lf92;->motionDurationShort2:I
-
-    .line 118
-    .line 119
-    const/16 v0, 0x12c
-
-    .line 120
-    .line 121
-    invoke-static {p2, p3, v0}, Lz70;->Q(Landroid/content/Context;II)I
-
-    .line 122
-    .line 123
-    .line 124
-    move-result p2
-
-    .line 125
-    iput p2, p0, Lfl1;->p:I
-
-    .line 126
-    .line 127
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-object p1
-
-    .line 131
-    sget p2, Lf92;->motionDurationShort1:I
-
-    .line 132
-    .line 133
-    invoke-static {p1, p2, v0}, Lz70;->Q(Landroid/content/Context;II)I
-
-    .line 134
-    .line 135
-    .line 136
-    move-result p1
-
-    .line 137
-    iput p1, p0, Lfl1;->q:I
-
-    .line 138
-    .line 139
-    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 140
-    .line 141
-    .line 142
-    return-void
+    :array_0
+    .array-data 4
+        0x3fb33333    # 1.4f
+        0x3fa00000    # 1.25f
+        0x3f8f5c29    # 1.12f
+        0x3f866666    # 1.05f
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+    .end array-data
 .end method
 
-.method public static rqym(Lvj1;F)F
-    .locals 4
+.method public static rqym(Landroid/content/Context;Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    .locals 25
 
     .line 1
-    instance-of v0, p0, Lek2;
+    new-instance v0, Landroid/text/SpannableStringBuilder;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    invoke-direct {v0}, Landroid/text/SpannableStringBuilder;-><init>()V
 
     .line 4
     .line 5
-    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
-
     .line 6
-    .line 7
-    sget-wide v2, Lfl1;->s:D
+    if-eqz p1, :cond_24
 
-    .line 8
-    .line 9
-    sub-double/2addr v0, v2
-
-    .line 10
-    float-to-double p0, p1
-
-    .line 11
-    mul-double/2addr v0, p0
-
-    .line 12
-    double-to-float p0, v0
-
-    .line 13
-    return p0
-
-    .line 14
-    :cond_0
-    instance-of p0, p0, Lm70;
-
-    .line 15
-    .line 16
-    if-eqz p0, :cond_1
-
-    .line 17
-    .line 18
-    const/high16 p0, 0x40000000    # 2.0f
-
-    .line 19
-    .line 20
-    div-float/2addr p1, p0
-
-    .line 21
-    return p1
-
-    .line 22
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 23
-    return p0
-.end method
-
-
-# virtual methods
-.method public final a(Lls2;)V
-    .locals 2
-
-    .line 1
-    iput-object p1, p0, Lfl1;->g:Lls2;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lfl1;->nvkl:Lpl1;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, p1}, Lpl1;->o(Lls2;)V
-
-    .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Lfl1;->tfhs:Lpl1;
+    invoke-interface/range {p1 .. p1}, Ljava/lang/CharSequence;->length()I
 
     .line 9
     .line 10
-    invoke-virtual {v1, p1}, Lpl1;->o(Lls2;)V
-
     .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lfl1;->k:Lpl1;
-
-    .line 14
-    .line 15
-    if-eqz p0, :cond_0
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, p1}, Lpl1;->o(Lls2;)V
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    invoke-virtual {v0}, Lpl1;->i()Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result p0
-
-    .line 24
-    xor-int/lit8 p0, p0, 0x1
-
-    .line 25
-    .line 26
-    iput-boolean p0, v0, Lpl1;->v:Z
-
-    .line 27
-    .line 28
-    return-void
-.end method
-
-.method public final b()Z
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getPreventCornerOverlap()Z
-
-    .line 4
-    .line 5
-    .line 6
     move-result v1
 
-    .line 7
-    if-eqz v1, :cond_0
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lfl1;->nvkl:Lpl1;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Lpl1;->i()Z
-
     .line 12
+    if-nez v1, :cond_0
+
     .line 13
     .line 14
-    move-result p0
+    goto/16 :goto_1d
 
     .line 15
-    if-eqz p0, :cond_0
-
     .line 16
-    .line 17
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getUseCompatPadding()Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p0
-
-    .line 21
-    if-eqz p0, :cond_0
-
-    .line 22
-    .line 23
-    const/4 p0, 0x1
-
-    .line 24
-    return p0
-
-    .line 25
     :cond_0
-    const/4 p0, 0x0
-
-    .line 26
-    return p0
-.end method
-
-.method public final bgdu(II)V
-    .locals 18
-
-    .line 1
-    move-object/from16 v0, p0
-
-    .line 2
-    .line 3
-    iget-object v1, v0, Lfl1;->j:Landroid/graphics/drawable/LayerDrawable;
-
-    .line 4
-    .line 5
-    if-eqz v1, :cond_c
-
-    .line 6
-    .line 7
-    iget-object v1, v0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
-
-    .line 8
-    .line 9
-    invoke-virtual {v1}, Landroidx/cardview/widget/CardView;->getUseCompatPadding()Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v2
-
-    .line 13
-    const/4 v3, 0x0
-
-    .line 14
-    if-eqz v2, :cond_2
-
-    .line 15
-    .line 16
-    invoke-virtual {v1}, Landroidx/cardview/widget/CardView;->getMaxCardElevation()F
+    invoke-virtual/range {p0 .. p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     .line 17
     .line 18
     .line 19
-    move-result v2
+    move-result-object v1
 
     .line 20
-    const/high16 v4, 0x3fc00000    # 1.5f
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
     .line 21
     .line 22
-    mul-float/2addr v2, v4
-
     .line 23
-    invoke-virtual {v0}, Lfl1;->b()Z
+    move-result-object v1
 
     .line 24
+    iget v1, v1, Landroid/util/DisplayMetrics;->density:F
+
     .line 25
     .line 26
-    move-result v4
+    const/high16 v2, 0x41400000    # 12.0f
 
     .line 27
-    const/4 v5, 0x0
-
     .line 28
-    if-eqz v4, :cond_0
+    mul-float/2addr v2, v1
 
     .line 29
-    .line 30
-    invoke-virtual {v0}, Lfl1;->xwzp()F
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
 
+    .line 30
     .line 31
     .line 32
+    move-result v2
+
     .line 33
-    move-result v4
+    const/high16 v3, 0x40200000    # 2.5f
 
     .line 34
-    goto :goto_0
-
     .line 35
-    :cond_0
-    move v4, v5
+    mul-float/2addr v3, v1
 
     .line 36
-    :goto_0
-    add-float/2addr v2, v4
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
     .line 37
-    const/high16 v4, 0x40000000    # 2.0f
-
     .line 38
     .line 39
-    mul-float/2addr v2, v4
+    move-result v3
 
     .line 40
-    float-to-double v6, v2
+    const/4 v4, 0x2
 
     .line 41
-    invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
+    invoke-static {v4, v3}, Ljava/lang/Math;->max(II)I
 
     .line 42
     .line 43
     .line 44
-    move-result-wide v6
+    move-result v3
 
     .line 45
-    double-to-int v2, v6
+    const/high16 v5, 0x41000000    # 8.0f
 
     .line 46
-    invoke-virtual {v1}, Landroidx/cardview/widget/CardView;->getMaxCardElevation()F
-
     .line 47
+    mul-float/2addr v1, v5
+
     .line 48
+    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+
     .line 49
-    move-result v6
-
     .line 50
-    invoke-virtual {v0}, Lfl1;->b()Z
-
     .line 51
+    move-result v1
+
     .line 52
+    invoke-interface/range {p1 .. p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
     .line 53
-    move-result v7
-
     .line 54
-    if-eqz v7, :cond_1
-
     .line 55
+    move-result-object v5
+
     .line 56
-    invoke-virtual {v0}, Lfl1;->xwzp()F
+    const-string v6, "\r\n"
 
     .line 57
     .line 58
-    .line 59
-    move-result v5
+    const-string v7, "\n"
 
+    .line 59
     .line 60
-    :cond_1
-    add-float/2addr v6, v5
+    invoke-virtual {v5, v6, v7}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     .line 61
-    mul-float/2addr v6, v4
-
     .line 62
-    float-to-double v4, v6
-
     .line 63
-    invoke-static {v4, v5}, Ljava/lang/Math;->ceil(D)D
+    move-result-object v5
 
     .line 64
+    const/16 v6, 0xd
+
     .line 65
     .line 66
-    move-result-wide v4
+    const/16 v8, 0xa
 
     .line 67
-    double-to-int v4, v4
-
     .line 68
-    goto :goto_1
+    invoke-virtual {v5, v6, v8}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
 
     .line 69
-    :cond_2
-    move v2, v3
-
     .line 70
-    move v4, v2
-
     .line 71
-    :goto_1
-    iget v5, v0, Lfl1;->a:I
+    move-result-object v5
 
     .line 72
+    const/4 v6, -0x1
+
     .line 73
-    const v6, 0x800005
+    invoke-virtual {v5, v7, v6}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
     .line 74
     .line 75
     .line 76
-    and-int v7, v5, v6
+    move-result-object v5
 
     .line 77
+    const/4 v10, 0x0
+
     .line 78
-    const/4 v8, 0x1
+    const/4 v11, 0x0
 
     .line 79
-    if-ne v7, v6, :cond_3
+    const/4 v12, 0x0
 
     .line 80
+    const/4 v13, 0x0
+
     .line 81
-    move v7, v8
+    const/4 v14, 0x0
 
     .line 82
-    goto :goto_2
+    const/4 v15, 0x1
 
     .line 83
-    :cond_3
-    move v7, v3
+    const/16 v16, 0x0
 
     .line 84
-    :goto_2
-    iget v9, v0, Lfl1;->cjea:I
-
     .line 85
+    :goto_0
+    array-length v6, v5
+
     .line 86
-    if-eqz v7, :cond_4
+    if-gt v10, v6, :cond_22
 
     .line 87
     .line 88
-    sub-int v7, p1, v9
+    array-length v6, v5
 
     .line 89
+    if-ge v10, v6, :cond_1
+
     .line 90
-    iget v10, v0, Lfl1;->mpow:I
-
     .line 91
-    .line 92
-    sub-int/2addr v7, v10
+    aget-object v6, v5, v10
 
+    .line 92
     .line 93
-    sub-int/2addr v7, v4
+    goto :goto_1
 
     .line 94
-    goto :goto_3
+    :cond_1
+    const/4 v6, 0x0
 
     .line 95
-    :cond_4
-    move v7, v9
+    :goto_1
+    if-eqz v6, :cond_3
 
     .line 96
-    :goto_3
-    and-int/lit8 v10, v5, 0x50
-
     .line 97
-    .line 98
-    const/16 v11, 0x50
+    invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
 
+    .line 98
     .line 99
     .line 100
-    if-ne v10, v11, :cond_5
+    move-result-object v17
 
     .line 101
+    invoke-virtual/range {v17 .. v17}, Ljava/lang/String;->isEmpty()Z
+
     .line 102
-    move v10, v8
-
     .line 103
-    goto :goto_4
-
     .line 104
-    :cond_5
-    move v10, v3
+    move-result v17
 
     .line 105
-    :goto_4
-    if-eqz v10, :cond_6
+    if-eqz v17, :cond_2
 
     .line 106
     .line 107
-    move/from16 v17, v9
+    goto :goto_2
 
     .line 108
-    .line 109
-    goto :goto_5
+    :cond_2
+    const/16 v17, 0x0
 
+    .line 109
     .line 110
-    :cond_6
-    sub-int v10, p2, v9
+    goto :goto_3
 
     .line 111
+    :cond_3
+    :goto_2
+    const/16 v17, 0x1
+
     .line 112
-    iget v12, v0, Lfl1;->mpow:I
-
     .line 113
-    .line 114
-    sub-int/2addr v10, v12
+    :goto_3
+    const/16 p1, 0x1
 
+    .line 114
     .line 115
-    sub-int/2addr v10, v2
+    if-eqz v17, :cond_4
 
     .line 116
-    move/from16 v17, v10
-
     .line 117
+    const/4 v9, 0x0
+
     .line 118
-    :goto_5
-    and-int v10, v5, v6
+    goto :goto_4
 
     .line 119
+    :cond_4
+    sget-object v9, Lfl1;->xwzp:Ljava/util/regex/Pattern;
+
     .line 120
-    if-ne v10, v6, :cond_7
-
     .line 121
+    invoke-virtual {v9, v6}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
     .line 122
-    move v6, v8
-
     .line 123
-    goto :goto_6
-
     .line 124
-    :cond_7
-    move v6, v3
+    move-result-object v9
 
     .line 125
-    :goto_6
-    if-eqz v6, :cond_8
+    :goto_4
+    if-eqz v17, :cond_5
 
     .line 126
     .line 127
-    move v6, v9
+    const/4 v4, 0x0
 
     .line 128
-    goto :goto_7
+    goto :goto_5
 
     .line 129
-    :cond_8
-    sub-int v6, p1, v9
+    :cond_5
+    sget-object v4, Lfl1;->rqym:Ljava/util/regex/Pattern;
 
     .line 130
     .line 131
-    iget v10, v0, Lfl1;->mpow:I
+    invoke-virtual {v4, v6}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
     .line 132
     .line 133
-    sub-int/2addr v6, v10
-
     .line 134
-    sub-int/2addr v6, v4
+    move-result-object v4
 
     .line 135
-    :goto_7
-    and-int/lit8 v4, v5, 0x50
+    :goto_5
+    if-eqz v17, :cond_6
 
     .line 136
     .line 137
-    if-ne v4, v11, :cond_9
+    const/4 v8, 0x0
 
     .line 138
+    goto :goto_6
+
     .line 139
-    move v3, v8
+    :cond_6
+    sget-object v8, Lfl1;->nvkl:Ljava/util/regex/Pattern;
 
     .line 140
-    :cond_9
-    if-eqz v3, :cond_a
-
     .line 141
-    .line 142
-    sub-int v3, p2, v9
+    invoke-virtual {v8, v6}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
+    .line 142
     .line 143
     .line 144
-    iget v4, v0, Lfl1;->mpow:I
+    move-result-object v8
 
     .line 145
-    .line 146
-    sub-int/2addr v3, v4
+    :goto_6
+    if-eqz v9, :cond_7
 
+    .line 146
     .line 147
-    sub-int v9, v3, v2
+    invoke-virtual {v9}, Ljava/util/regex/Matcher;->matches()Z
 
     .line 148
     .line 149
-    :cond_a
-    move v15, v9
-
     .line 150
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutDirection()I
+    move-result v18
 
     .line 151
+    if-eqz v18, :cond_7
+
     .line 152
     .line 153
-    move-result v1
+    move/from16 v18, p1
 
     .line 154
-    if-ne v1, v8, :cond_b
-
     .line 155
+    goto :goto_7
+
     .line 156
-    move v14, v6
+    :cond_7
+    const/16 v18, 0x0
 
     .line 157
-    move/from16 v16, v7
-
     .line 158
-    .line 159
-    goto :goto_8
+    :goto_7
+    if-nez v17, :cond_8
 
+    .line 159
     .line 160
-    :cond_b
-    move/from16 v16, v6
+    if-nez v18, :cond_8
 
     .line 161
     .line 162
-    move v14, v7
+    sget-object v7, Lfl1;->tfhs:Ljava/util/regex/Pattern;
 
     .line 163
-    :goto_8
-    iget-object v12, v0, Lfl1;->j:Landroid/graphics/drawable/LayerDrawable;
-
     .line 164
+    invoke-virtual {v7, v6}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
     .line 165
-    const/4 v13, 0x2
-
     .line 166
-    invoke-virtual/range {v12 .. v17}, Landroid/graphics/drawable/LayerDrawable;->setLayerInset(IIIII)V
-
     .line 167
+    move-result-object v7
+
     .line 168
+    invoke-virtual {v7}, Ljava/util/regex/Matcher;->matches()Z
+
     .line 169
-    :cond_c
-    return-void
-.end method
+    .line 170
+    .line 171
+    move-result v7
 
-.method public final c()Z
-    .locals 1
+    .line 172
+    if-eqz v7, :cond_8
 
-    .line 1
-    iget-object p0, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
+    .line 173
+    .line 174
+    move/from16 v7, p1
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/view/View;->isClickable()Z
+    .line 175
+    .line 176
+    goto :goto_8
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
+    .line 177
+    :cond_8
+    const/4 v7, 0x0
 
-    .line 7
-    if-eqz v0, :cond_0
+    .line 178
+    :goto_8
+    if-nez v17, :cond_9
 
-    .line 8
-    .line 9
-    const/4 p0, 0x1
+    .line 179
+    .line 180
+    if-nez v18, :cond_9
 
-    .line 10
-    return p0
+    .line 181
+    .line 182
+    if-nez v7, :cond_9
 
-    .line 11
-    :cond_0
-    :goto_0
-    invoke-virtual {p0}, Landroid/view/View;->isDuplicateParentStateEnabled()Z
+    .line 183
+    .line 184
+    invoke-virtual {v4}, Ljava/util/regex/Matcher;->matches()Z
 
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
+    .line 185
+    .line 186
+    .line 187
+    move-result v20
 
-    .line 15
-    if-eqz v0, :cond_1
+    .line 188
+    if-eqz v20, :cond_9
 
-    .line 16
-    .line 17
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    .line 189
+    .line 190
+    move/from16 v20, p1
 
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v0
+    .line 191
+    .line 192
+    goto :goto_9
 
-    .line 21
-    instance-of v0, v0, Landroid/view/View;
+    .line 193
+    :cond_9
+    const/16 v20, 0x0
 
-    .line 22
-    .line 23
-    if-eqz v0, :cond_1
+    .line 194
+    .line 195
+    :goto_9
+    if-nez v17, :cond_a
 
-    .line 24
-    .line 25
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    .line 196
+    .line 197
+    if-nez v18, :cond_a
 
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p0
+    .line 198
+    .line 199
+    if-nez v7, :cond_a
 
-    .line 29
-    check-cast p0, Landroid/view/View;
+    .line 200
+    .line 201
+    if-nez v20, :cond_a
 
-    .line 30
-    .line 31
-    goto :goto_0
+    .line 202
+    .line 203
+    invoke-virtual {v8}, Ljava/util/regex/Matcher;->matches()Z
 
-    .line 32
-    :cond_1
-    invoke-virtual {p0}, Landroid/view/View;->isClickable()Z
+    .line 204
+    .line 205
+    .line 206
+    move-result v21
 
-    .line 33
-    .line 34
-    .line 35
-    move-result p0
+    .line 207
+    if-eqz v21, :cond_a
 
-    .line 36
-    return p0
-.end method
+    .line 208
+    .line 209
+    move/from16 v21, p1
 
-.method public final cjea(ZZ)V
-    .locals 4
+    .line 210
+    .line 211
+    :goto_a
+    move/from16 v22, v2
 
-    .line 1
-    iget-object v0, p0, Lfl1;->d:Landroid/graphics/drawable/Drawable;
+    .line 212
+    .line 213
+    goto :goto_b
 
-    .line 2
-    .line 3
-    if-eqz v0, :cond_7
+    .line 214
+    :cond_a
+    const/16 v21, 0x0
 
-    .line 4
-    .line 5
-    const/4 v1, 0x0
+    .line 215
+    .line 216
+    goto :goto_a
 
-    .line 6
+    .line 217
+    :goto_b
+    if-eqz v11, :cond_b
+
+    .line 218
+    .line 219
+    if-nez v17, :cond_b
+
+    .line 220
+    .line 221
+    if-nez v18, :cond_b
+
+    .line 222
+    .line 223
+    if-nez v7, :cond_b
+
+    .line 224
+    .line 225
+    if-nez v20, :cond_b
+
+    .line 226
+    .line 227
+    if-nez v21, :cond_b
+
+    .line 228
+    .line 229
     const/4 v2, 0x0
 
-    .line 7
-    const/high16 v3, 0x3f800000    # 1.0f
+    .line 230
+    invoke-virtual {v6, v2}, Ljava/lang/String;->charAt(I)C
 
-    .line 8
-    .line 9
-    if-eqz p2, :cond_4
+    .line 231
+    .line 232
+    .line 233
+    move-result v19
 
-    .line 10
-    .line 11
-    if-eqz p1, :cond_0
+    .line 234
+    invoke-static/range {v19 .. v19}, Ljava/lang/Character;->isWhitespace(C)Z
 
-    .line 12
-    .line 13
-    move v2, v3
+    .line 235
+    .line 236
+    .line 237
+    move-result v19
 
-    .line 14
-    :cond_0
-    iget p2, p0, Lfl1;->r:F
+    .line 238
+    if-eqz v19, :cond_b
 
-    .line 15
-    .line 16
-    if-eqz p1, :cond_1
+    .line 239
+    .line 240
+    const/16 v2, 0x20
 
-    .line 17
-    .line 18
-    sub-float p2, v3, p2
+    .line 241
+    .line 242
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 19
-    .line 20
-    :cond_1
-    iget-object v0, p0, Lfl1;->n:Landroid/animation/ValueAnimator;
+    .line 243
+    .line 244
+    .line 245
+    invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    .line 21
-    .line 22
-    if-eqz v0, :cond_2
-
-    .line 23
-    .line 24
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
-
-    .line 25
-    .line 26
-    .line 27
-    const/4 v0, 0x0
-
-    .line 28
-    iput-object v0, p0, Lfl1;->n:Landroid/animation/ValueAnimator;
-
-    .line 29
-    .line 30
-    :cond_2
-    iget v0, p0, Lfl1;->r:F
-
-    .line 31
-    .line 32
-    const/4 v3, 0x2
-
-    .line 33
-    new-array v3, v3, [F
-
-    .line 34
-    .line 35
-    aput v0, v3, v1
-
-    .line 36
-    .line 37
-    const/4 v0, 0x1
-
-    .line 38
-    aput v2, v3, v0
-
-    .line 39
-    .line 40
-    invoke-static {v3}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v0
-
-    .line 44
-    iput-object v0, p0, Lfl1;->n:Landroid/animation/ValueAnimator;
-
-    .line 45
-    .line 46
-    new-instance v1, Lhs;
-
-    .line 47
-    .line 48
-    const/4 v2, 0x4
-
-    .line 49
-    invoke-direct {v1, v2, p0}, Lhs;-><init>(ILjava/lang/Object;)V
-
-    .line 50
-    .line 51
-    .line 52
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 53
-    .line 54
-    .line 55
-    iget-object v0, p0, Lfl1;->n:Landroid/animation/ValueAnimator;
-
-    .line 56
-    .line 57
-    iget-object v1, p0, Lfl1;->o:Landroid/animation/TimeInterpolator;
-
-    .line 58
-    .line 59
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    .line 60
-    .line 61
-    .line 62
-    iget-object v0, p0, Lfl1;->n:Landroid/animation/ValueAnimator;
-
-    .line 63
-    .line 64
-    if-eqz p1, :cond_3
-
-    .line 65
-    .line 66
-    iget p1, p0, Lfl1;->p:I
-
-    .line 67
-    .line 68
-    :goto_0
-    int-to-float p1, p1
-
-    .line 69
-    mul-float/2addr p1, p2
-
-    .line 70
-    float-to-long p1, p1
-
-    .line 71
-    goto :goto_1
-
-    .line 72
-    :cond_3
-    iget p1, p0, Lfl1;->q:I
-
-    .line 73
-    .line 74
-    goto :goto_0
-
-    .line 75
-    :goto_1
-    invoke-virtual {v0, p1, p2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    .line 76
-    .line 77
-    .line 78
-    iget-object p0, p0, Lfl1;->n:Landroid/animation/ValueAnimator;
-
-    .line 79
-    .line 80
-    invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
-
-    .line 81
-    .line 82
-    .line 83
-    return-void
-
-    .line 84
-    :cond_4
-    if-eqz p1, :cond_5
-
-    .line 85
-    .line 86
-    const/16 v1, 0xff
-
-    .line 87
-    .line 88
-    :cond_5
-    invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
-    .line 89
-    .line 90
-    .line 91
-    if-eqz p1, :cond_6
-
-    .line 92
-    .line 93
-    move v2, v3
-
-    .line 94
-    :cond_6
-    iput v2, p0, Lfl1;->r:F
-
-    .line 95
-    .line 96
-    :cond_7
-    return-void
-.end method
-
-.method public final d()V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lfl1;->c:Landroid/graphics/drawable/Drawable;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lfl1;->c()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    if-eqz v1, :cond_0
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Lfl1;->nvkl()Landroid/graphics/drawable/LayerDrawable;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v1
-
-    .line 13
-    goto :goto_0
-
-    .line 14
-    :cond_0
-    iget-object v1, p0, Lfl1;->tfhs:Lpl1;
-
-    .line 15
-    .line 16
-    :goto_0
-    iput-object v1, p0, Lfl1;->c:Landroid/graphics/drawable/Drawable;
-
-    .line 17
-    .line 18
-    if-eq v0, v1, :cond_2
-
-    .line 19
-    .line 20
-    iget-object v0, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
-
-    .line 21
-    .line 22
-    invoke-virtual {v0}, Landroid/view/View;->getForeground()Landroid/graphics/drawable/Drawable;
-
-    .line 23
-    .line 24
-    .line 25
+    .line 246
+    .line 247
+    .line 248
     move-result-object v2
 
-    .line 26
-    instance-of v2, v2, Landroid/graphics/drawable/InsetDrawable;
+    .line 249
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 27
-    .line 28
-    if-eqz v2, :cond_1
+    .line 250
+    .line 251
+    .line 252
+    goto :goto_c
 
-    .line 29
-    .line 30
-    invoke-virtual {v0}, Landroid/view/View;->getForeground()Landroid/graphics/drawable/Drawable;
+    .line 253
+    :cond_b
+    if-eqz v12, :cond_c
 
-    .line 31
-    .line 32
-    .line 33
-    move-result-object p0
+    .line 254
+    .line 255
+    if-nez v17, :cond_c
 
-    .line 34
-    check-cast p0, Landroid/graphics/drawable/InsetDrawable;
+    .line 256
+    .line 257
+    if-nez v18, :cond_c
 
-    .line 35
-    .line 36
-    invoke-virtual {p0, v1}, Landroid/graphics/drawable/DrawableWrapper;->setDrawable(Landroid/graphics/drawable/Drawable;)V
+    .line 258
+    .line 259
+    if-nez v7, :cond_c
 
-    .line 37
-    .line 38
-    .line 39
-    return-void
+    .line 260
+    .line 261
+    if-nez v20, :cond_c
 
-    .line 40
-    :cond_1
-    invoke-virtual {p0, v1}, Lfl1;->tfhs(Landroid/graphics/drawable/Drawable;)Lel1;
+    .line 262
+    .line 263
+    if-nez v21, :cond_c
 
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p0
+    .line 264
+    .line 265
+    const/16 v2, 0x20
 
-    .line 44
-    invoke-virtual {v0, p0}, Landroid/view/View;->setForeground(Landroid/graphics/drawable/Drawable;)V
+    .line 266
+    .line 267
+    invoke-virtual {v12, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 45
-    .line 46
-    .line 47
-    :cond_2
-    return-void
-.end method
+    .line 268
+    .line 269
+    .line 270
+    invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-.method public final e()V
-    .locals 6
+    .line 271
+    .line 272
+    .line 273
+    move-result-object v2
 
-    .line 1
-    iget-object v0, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
+    .line 274
+    invoke-virtual {v12, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getPreventCornerOverlap()Z
+    .line 275
+    .line 276
+    .line 277
+    :goto_c
+    move/from16 v7, p1
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
+    .line 278
+    .line 279
+    move-object/from16 v23, v5
 
-    .line 7
-    const/4 v2, 0x0
+    .line 280
+    .line 281
+    :goto_d
+    const/4 v2, 0x2
 
-    .line 8
-    if-eqz v1, :cond_0
+    .line 282
+    goto/16 :goto_1a
 
-    .line 9
-    .line 10
-    iget-object v1, p0, Lfl1;->nvkl:Lpl1;
+    .line 283
+    .line 284
+    :cond_c
+    if-eqz v11, :cond_e
 
-    .line 11
-    .line 12
-    invoke-virtual {v1}, Lpl1;->i()Z
+    .line 285
+    .line 286
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 13
-    .line 14
-    .line 15
-    move-result v1
+    .line 287
+    .line 288
+    .line 289
+    move-result-object v11
 
-    .line 16
-    if-nez v1, :cond_0
+    .line 290
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
 
-    .line 17
-    .line 18
-    goto :goto_0
+    .line 291
+    .line 292
+    .line 293
+    move-result v2
 
-    .line 19
-    :cond_0
-    invoke-virtual {p0}, Lfl1;->b()Z
+    .line 294
+    if-eqz v14, :cond_d
 
-    .line 20
-    .line 21
-    .line 22
-    move-result v1
+    .line 295
+    .line 296
+    move-object/from16 v23, v5
 
-    .line 23
-    if-eqz v1, :cond_1
+    .line 297
+    .line 298
+    invoke-virtual {v0, v14}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    .line 24
-    .line 25
-    :goto_0
-    invoke-virtual {p0}, Lfl1;->xwzp()F
+    .line 299
+    .line 300
+    .line 301
+    move-result-object v5
 
-    .line 26
-    .line 27
-    .line 28
-    move-result v1
+    .line 302
+    move-object/from16 v24, v6
 
-    .line 29
-    goto :goto_1
+    .line 303
+    .line 304
+    const-string v6, ". "
 
-    .line 30
-    :cond_1
-    move v1, v2
+    .line 305
+    .line 306
+    invoke-virtual {v5, v6}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    .line 31
-    :goto_1
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getPreventCornerOverlap()Z
+    .line 307
+    .line 308
+    .line 309
+    invoke-static {v0, v11}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
 
-    .line 32
-    .line 33
-    .line 34
-    move-result v3
+    .line 310
+    .line 311
+    .line 312
+    new-instance v5, Landroid/text/style/LeadingMarginSpan$Standard;
 
-    .line 35
-    if-eqz v3, :cond_2
+    .line 313
+    .line 314
+    add-int/lit8 v6, v13, 0x1
 
-    .line 36
-    .line 37
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getUseCompatPadding()Z
+    .line 315
+    .line 316
+    mul-int v6, v6, v22
 
-    .line 38
-    .line 39
-    .line 40
-    move-result v3
+    .line 317
+    .line 318
+    invoke-direct {v5, v6}, Landroid/text/style/LeadingMarginSpan$Standard;-><init>(I)V
 
-    .line 41
-    if-eqz v3, :cond_2
+    .line 319
+    .line 320
+    .line 321
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
 
-    .line 42
-    .line 43
-    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+    .line 322
+    .line 323
+    .line 324
+    move-result v6
 
-    .line 44
-    .line 45
-    sget-wide v4, Lfl1;->s:D
+    .line 325
+    const/16 v11, 0x21
 
-    .line 46
-    .line 47
-    sub-double/2addr v2, v4
+    .line 326
+    .line 327
+    invoke-virtual {v0, v5, v2, v6, v11}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 48
-    invoke-virtual {v0}, Lcom/google/android/material/card/MaterialCardView;->getCardViewRadius()F
+    .line 328
+    .line 329
+    .line 330
+    :goto_e
+    const/16 v2, 0xa
 
-    .line 49
-    .line 50
-    .line 51
+    .line 331
+    .line 332
+    goto :goto_f
+
+    .line 333
+    :cond_d
+    move-object/from16 v23, v5
+
+    .line 334
+    .line 335
+    move-object/from16 v24, v6
+
+    .line 336
+    .line 337
+    const/16 v5, 0x21
+
+    .line 338
+    .line 339
+    invoke-static {v0, v11}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+
+    .line 340
+    .line 341
+    .line 342
+    new-instance v6, Lel1;
+
+    .line 343
+    .line 344
+    mul-int v11, v22, v13
+
+    .line 345
+    .line 346
+    invoke-direct {v6, v11, v3, v1}, Lel1;-><init>(III)V
+
+    .line 347
+    .line 348
+    .line 349
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 350
+    .line 351
+    .line 352
+    move-result v11
+
+    .line 353
+    invoke-virtual {v0, v6, v2, v11, v5}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 354
+    .line 355
+    .line 356
+    goto :goto_e
+
+    .line 357
+    :goto_f
+    invoke-virtual {v0, v2}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
+
+    .line 358
+    .line 359
+    .line 360
+    const/4 v11, 0x0
+
+    .line 361
+    goto :goto_10
+
+    .line 362
+    :cond_e
+    move-object/from16 v23, v5
+
+    .line 363
+    .line 364
+    move-object/from16 v24, v6
+
+    .line 365
+    .line 366
+    :goto_10
+    if-eqz v12, :cond_f
+
+    .line 367
+    .line 368
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 369
+    .line 370
+    .line 371
+    move-result-object v2
+
+    .line 372
+    invoke-static {v0, v2}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+
+    .line 373
+    .line 374
+    .line 375
+    const/4 v12, 0x0
+
+    .line 376
+    :cond_f
+    if-nez v24, :cond_10
+
+    .line 377
+    .line 378
+    goto/16 :goto_1b
+
+    .line 379
+    .line 380
+    :cond_10
+    if-eqz v17, :cond_11
+
+    .line 381
+    .line 382
+    :goto_11
+    move/from16 v7, p1
+
+    .line 383
+    .line 384
+    move/from16 v16, v7
+
+    .line 385
+    .line 386
+    goto :goto_d
+
+    .line 387
+    :cond_11
+    if-eqz v7, :cond_12
+
+    .line 388
+    .line 389
+    goto :goto_11
+
+    .line 390
+    :cond_12
+    const/4 v5, 0x3
+
+    .line 391
+    if-eqz v18, :cond_13
+
+    .line 392
+    .line 393
+    const/4 v6, 0x2
+
+    .line 394
+    goto :goto_13
+
+    .line 395
+    :cond_13
+    if-nez v20, :cond_15
+
+    .line 396
+    .line 397
+    if-eqz v21, :cond_14
+
+    .line 398
+    .line 399
+    goto :goto_12
+
+    .line 400
+    :cond_14
+    const/4 v6, 0x4
+
+    .line 401
+    goto :goto_13
+
+    .line 402
+    :cond_15
+    :goto_12
+    move v6, v5
+
+    .line 403
+    :goto_13
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 404
+    .line 405
+    .line 406
+    move-result v7
+
+    .line 407
+    if-nez v7, :cond_16
+
+    .line 408
+    .line 409
+    goto :goto_14
+
+    .line 410
+    :cond_16
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 411
+    .line 412
+    .line 413
+    move-result v7
+
+    .line 414
+    add-int/lit8 v7, v7, -0x1
+
+    .line 415
+    .line 416
+    invoke-virtual {v0, v7}, Landroid/text/SpannableStringBuilder;->charAt(I)C
+
+    .line 417
+    .line 418
+    .line 419
+    move-result v7
+
+    .line 420
+    const/16 v2, 0xa
+
+    .line 421
+    .line 422
+    if-eq v7, v2, :cond_17
+
+    .line 423
+    .line 424
+    invoke-virtual {v0, v2}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
+
+    .line 425
+    .line 426
+    .line 427
+    :cond_17
+    const/4 v2, 0x2
+
+    .line 428
+    if-eq v6, v2, :cond_18
+
+    .line 429
+    .line 430
+    if-eqz v16, :cond_19
+
+    .line 431
+    .line 432
+    if-eq v15, v2, :cond_19
+
+    .line 433
+    .line 434
+    if-ne v15, v5, :cond_18
+
+    .line 435
+    .line 436
+    if-eq v6, v5, :cond_19
+
+    .line 437
+    .line 438
+    :cond_18
+    const/16 v2, 0xa
+
+    .line 439
+    .line 440
+    invoke-virtual {v0, v2}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
+
+    .line 441
+    .line 442
+    .line 443
+    :cond_19
+    :goto_14
+    if-eqz v18, :cond_1b
+
+    .line 444
+    .line 445
+    move/from16 v2, p1
+
+    .line 446
+    .line 447
+    invoke-virtual {v9, v2}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 448
+    .line 449
+    .line 450
+    move-result-object v4
+
+    .line 451
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    .line 452
+    .line 453
+    .line 454
     move-result v4
 
-    .line 52
-    float-to-double v4, v4
-
-    .line 53
-    mul-double/2addr v2, v4
-
-    .line 54
-    double-to-float v2, v2
-
-    .line 55
-    :cond_2
-    sub-float/2addr v1, v2
-
-    .line 56
-    float-to-int v1, v1
-
-    .line 57
-    iget-object p0, p0, Lfl1;->rqym:Landroid/graphics/Rect;
-
-    .line 58
-    .line 59
-    iget v2, p0, Landroid/graphics/Rect;->left:I
-
-    .line 60
-    .line 61
-    add-int/2addr v2, v1
-
-    .line 62
-    iget v3, p0, Landroid/graphics/Rect;->top:I
-
-    .line 63
-    .line 64
-    add-int/2addr v3, v1
-
-    .line 65
-    iget v4, p0, Landroid/graphics/Rect;->right:I
-
-    .line 66
-    .line 67
-    add-int/2addr v4, v1
-
-    .line 68
-    iget p0, p0, Landroid/graphics/Rect;->bottom:I
-
-    .line 69
-    .line 70
-    add-int/2addr p0, v1
-
-    .line 71
-    iget-object v1, v0, Landroidx/cardview/widget/CardView;->a:Landroid/graphics/Rect;
-
-    .line 72
-    .line 73
-    invoke-virtual {v1, v2, v3, v4, p0}, Landroid/graphics/Rect;->set(IIII)V
-
-    .line 74
-    .line 75
-    .line 76
-    iget-object p0, v0, Landroidx/cardview/widget/CardView;->c:Lyi;
-
-    .line 77
-    .line 78
-    iget-object v0, p0, Lyi;->a:Ljava/lang/Object;
-
-    .line 79
-    .line 80
-    check-cast v0, Landroidx/cardview/widget/CardView;
-
-    .line 81
-    .line 82
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getUseCompatPadding()Z
-
-    .line 83
-    .line 84
-    .line 85
-    move-result v1
-
-    .line 86
-    if-nez v1, :cond_3
-
-    .line 87
-    .line 88
-    const/4 v0, 0x0
-
-    .line 89
-    invoke-virtual {p0, v0, v0, v0, v0}, Lyi;->z(IIII)V
-
-    .line 90
-    .line 91
-    .line 92
-    return-void
-
-    .line 93
-    :cond_3
-    iget-object v1, p0, Lyi;->mpow:Ljava/lang/Object;
-
-    .line 94
-    .line 95
-    check-cast v1, Lyj2;
-
-    .line 96
-    .line 97
-    iget v2, v1, Lyj2;->bgdu:F
-
-    .line 98
-    .line 99
-    iget v1, v1, Lyj2;->xwzp:F
-
-    .line 100
-    .line 101
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getPreventCornerOverlap()Z
-
-    .line 102
-    .line 103
-    .line 104
-    move-result v3
-
-    .line 105
-    invoke-static {v2, v1, v3}, Lzj2;->xwzp(FFZ)F
-
-    .line 106
-    .line 107
-    .line 108
-    move-result v3
-
-    .line 109
-    float-to-double v3, v3
-
-    .line 110
-    invoke-static {v3, v4}, Ljava/lang/Math;->ceil(D)D
-
-    .line 111
-    .line 112
-    .line 113
-    move-result-wide v3
-
-    .line 114
-    double-to-int v3, v3
-
-    .line 115
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getPreventCornerOverlap()Z
-
-    .line 116
-    .line 117
-    .line 118
-    move-result v0
-
-    .line 119
-    invoke-static {v2, v1, v0}, Lzj2;->rqym(FFZ)F
-
-    .line 120
-    .line 121
-    .line 122
-    move-result v0
-
-    .line 123
-    float-to-double v0, v0
-
-    .line 124
-    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
-
-    .line 125
-    .line 126
-    .line 127
-    move-result-wide v0
-
-    .line 128
-    double-to-int v0, v0
-
-    .line 129
-    invoke-virtual {p0, v3, v0, v3, v0}, Lyi;->z(IIII)V
-
-    .line 130
-    .line 131
-    .line 132
-    return-void
-.end method
-
-.method public final f()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lfl1;->l:Z
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
-
-    .line 4
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Lfl1;->nvkl:Lpl1;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0, v0}, Lfl1;->tfhs(Landroid/graphics/drawable/Drawable;)Lel1;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    invoke-virtual {v1, v0}, Lcom/google/android/material/card/MaterialCardView;->setBackgroundInternal(Landroid/graphics/drawable/Drawable;)V
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_0
-    iget-object v0, p0, Lfl1;->c:Landroid/graphics/drawable/Drawable;
-
-    .line 17
-    .line 18
-    invoke-virtual {p0, v0}, Lfl1;->tfhs(Landroid/graphics/drawable/Drawable;)Lel1;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    invoke-virtual {v1, p0}, Landroid/view/View;->setForeground(Landroid/graphics/drawable/Drawable;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-.end method
-
-.method public final mpow(Landroid/graphics/drawable/Drawable;)V
-    .locals 1
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    iput-object p1, p0, Lfl1;->d:Landroid/graphics/drawable/Drawable;
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lfl1;->f:Landroid/content/res/ColorStateList;
-
-    .line 10
-    .line 11
-    invoke-virtual {p1, v0}, Landroid/graphics/drawable/Drawable;->setTintList(Landroid/content/res/ColorStateList;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iget-object p1, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
-
-    .line 15
-    .line 16
-    iget-boolean p1, p1, Lcom/google/android/material/card/MaterialCardView;->g:Z
-
-    .line 17
-    .line 18
-    const/4 v0, 0x0
-
-    .line 19
-    invoke-virtual {p0, p1, v0}, Lfl1;->cjea(ZZ)V
-
-    .line 20
-    .line 21
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    sget-object p1, Lfl1;->t:Landroid/graphics/drawable/ColorDrawable;
-
-    .line 24
-    .line 25
-    iput-object p1, p0, Lfl1;->d:Landroid/graphics/drawable/Drawable;
-
-    .line 26
-    .line 27
-    :goto_0
-    iget-object p1, p0, Lfl1;->j:Landroid/graphics/drawable/LayerDrawable;
-
-    .line 28
-    .line 29
-    if-eqz p1, :cond_1
-
-    .line 30
-    .line 31
-    sget v0, Lna2;->mtrl_card_checked_layer_id:I
-
-    .line 32
-    .line 33
-    iget-object p0, p0, Lfl1;->d:Landroid/graphics/drawable/Drawable;
-
-    .line 34
-    .line 35
-    invoke-virtual {p1, v0, p0}, Landroid/graphics/drawable/LayerDrawable;->setDrawableByLayerId(ILandroid/graphics/drawable/Drawable;)Z
-
-    .line 36
-    .line 37
-    .line 38
-    :cond_1
-    return-void
-.end method
-
-.method public final nvkl()Landroid/graphics/drawable/LayerDrawable;
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lfl1;->i:Landroid/graphics/drawable/RippleDrawable;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lpl1;
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lfl1;->g:Lls2;
-
-    .line 8
-    .line 9
-    invoke-direct {v0, v1}, Lpl1;-><init>(Lls2;)V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object v0, p0, Lfl1;->k:Lpl1;
-
-    .line 13
-    .line 14
-    new-instance v0, Landroid/graphics/drawable/RippleDrawable;
-
-    .line 15
-    .line 16
-    iget-object v1, p0, Lfl1;->e:Landroid/content/res/ColorStateList;
-
-    .line 17
-    .line 18
-    const/4 v2, 0x0
-
-    .line 19
-    iget-object v3, p0, Lfl1;->k:Lpl1;
-
-    .line 20
-    .line 21
-    invoke-direct {v0, v1, v2, v3}, Landroid/graphics/drawable/RippleDrawable;-><init>(Landroid/content/res/ColorStateList;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-
-    .line 22
-    .line 23
-    .line 24
-    iput-object v0, p0, Lfl1;->i:Landroid/graphics/drawable/RippleDrawable;
-
-    .line 25
-    .line 26
-    :cond_0
-    iget-object v0, p0, Lfl1;->j:Landroid/graphics/drawable/LayerDrawable;
-
-    .line 27
-    .line 28
-    if-nez v0, :cond_1
-
-    .line 29
-    .line 30
-    new-instance v0, Landroid/graphics/drawable/LayerDrawable;
-
-    .line 31
-    .line 32
-    iget-object v1, p0, Lfl1;->i:Landroid/graphics/drawable/RippleDrawable;
-
-    .line 33
-    .line 34
-    iget-object v2, p0, Lfl1;->d:Landroid/graphics/drawable/Drawable;
-
-    .line 35
-    .line 36
-    const/4 v3, 0x3
-
-    .line 37
-    new-array v3, v3, [Landroid/graphics/drawable/Drawable;
-
-    .line 38
-    .line 39
-    const/4 v4, 0x0
-
-    .line 40
-    aput-object v1, v3, v4
-
-    .line 41
-    .line 42
-    const/4 v1, 0x1
-
-    .line 43
-    iget-object v4, p0, Lfl1;->tfhs:Lpl1;
-
-    .line 44
-    .line 45
-    aput-object v4, v3, v1
-
-    .line 46
-    .line 47
-    const/4 v1, 0x2
-
-    .line 48
-    aput-object v2, v3, v1
-
-    .line 49
-    .line 50
-    invoke-direct {v0, v3}, Landroid/graphics/drawable/LayerDrawable;-><init>([Landroid/graphics/drawable/Drawable;)V
-
-    .line 51
-    .line 52
-    .line 53
-    iget-object v2, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
-
-    .line 54
-    .line 55
-    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v2
-
-    .line 59
-    iget-object v3, p0, Lfl1;->k:Lpl1;
-
-    .line 60
-    .line 61
-    invoke-static {v2, v0, v3}, Lcom/google/android/material/focus/FocusRingDrawable;->bgdu(Landroid/content/Context;Landroid/graphics/drawable/LayerDrawable;Lpl1;)Lcom/google/android/material/focus/FocusRingDrawable;
-
-    .line 62
-    .line 63
-    .line 64
-    sget v2, Lna2;->mtrl_card_checked_layer_id:I
-
-    .line 65
-    .line 66
-    invoke-virtual {v0, v1, v2}, Landroid/graphics/drawable/LayerDrawable;->setId(II)V
-
-    .line 67
-    .line 68
-    .line 69
-    iput-object v0, p0, Lfl1;->j:Landroid/graphics/drawable/LayerDrawable;
-
-    .line 70
-    .line 71
-    :cond_1
-    iget-object p0, p0, Lfl1;->j:Landroid/graphics/drawable/LayerDrawable;
-
-    .line 72
-    .line 73
-    return-object p0
-.end method
-
-.method public final tfhs(Landroid/graphics/drawable/Drawable;)Lel1;
-    .locals 8
-
-    .line 1
-    iget-object v0, p0, Lfl1;->xwzp:Lcom/google/android/material/card/MaterialCardView;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getUseCompatPadding()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    if-eqz v1, :cond_2
-
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getMaxCardElevation()F
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v1
-
-    .line 13
-    const/high16 v2, 0x3fc00000    # 1.5f
-
-    .line 14
-    .line 15
-    mul-float/2addr v1, v2
-
-    .line 16
-    invoke-virtual {p0}, Lfl1;->b()Z
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v2
-
-    .line 20
-    const/4 v3, 0x0
-
-    .line 21
-    if-eqz v2, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Lfl1;->xwzp()F
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v2
-
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_0
-    move v2, v3
-
-    .line 29
-    :goto_0
-    add-float/2addr v1, v2
-
-    .line 30
-    float-to-double v1, v1
-
-    .line 31
-    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-wide v1
-
-    .line 35
-    double-to-int v1, v1
-
-    .line 36
-    invoke-virtual {v0}, Landroidx/cardview/widget/CardView;->getMaxCardElevation()F
-
-    .line 37
-    .line 38
-    .line 39
-    move-result v0
-
-    .line 40
-    invoke-virtual {p0}, Lfl1;->b()Z
-
-    .line 41
-    .line 42
-    .line 43
-    move-result v2
-
-    .line 44
-    if-eqz v2, :cond_1
-
-    .line 45
-    .line 46
-    invoke-virtual {p0}, Lfl1;->xwzp()F
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v3
-
-    .line 50
-    :cond_1
-    add-float/2addr v0, v3
-
-    .line 51
-    float-to-double v2, v0
-
-    .line 52
-    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-wide v2
-
-    .line 56
-    double-to-int p0, v2
-
-    .line 57
-    move v4, p0
-
-    .line 58
-    move v5, v1
-
-    .line 59
-    goto :goto_1
-
-    .line 60
-    :cond_2
-    const/4 v1, 0x0
-
-    .line 61
-    move v4, v1
-
-    .line 62
-    move v5, v4
-
-    .line 63
-    :goto_1
-    new-instance v2, Lel1;
-
-    .line 64
-    .line 65
-    move v6, v4
-
-    .line 66
-    move v7, v5
-
-    .line 67
-    move-object v3, p1
-
-    .line 68
-    invoke-direct/range {v2 .. v7}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
-
-    .line 69
-    .line 70
-    .line 71
-    return-object v2
-.end method
-
-.method public final xwzp()F
-    .locals 11
-
-    .line 1
-    iget-object v0, p0, Lfl1;->g:Lls2;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, Lls2;->nvkl()[Lns2;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    array-length v1, v0
-
-    .line 8
-    const/4 v2, 0x0
-
-    .line 9
-    const/4 v3, 0x0
-
-    .line 10
-    move v4, v3
-
-    .line 11
-    :goto_0
-    if-ge v4, v1, :cond_4
-
-    .line 12
-    .line 13
-    aget-object v5, v0, v4
-
-    .line 14
-    .line 15
-    if-eqz v5, :cond_3
-
-    .line 16
-    .line 17
-    iget-object v6, v5, Lns2;->xwzp:Lvj1;
-
-    .line 18
-    .line 19
-    iget-object v7, p0, Lfl1;->nvkl:Lpl1;
-
-    .line 20
-    .line 21
-    invoke-virtual {v7}, Lpl1;->e()F
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v8
-
-    .line 25
-    invoke-static {v6, v8}, Lfl1;->rqym(Lvj1;F)F
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v6
-
-    .line 29
-    iget-object v8, v5, Lns2;->rqym:Lvj1;
-
-    .line 30
-    .line 31
-    iget-object v9, v7, Lpl1;->A:[F
-
-    .line 32
-    .line 33
-    if-eqz v9, :cond_0
-
-    .line 34
-    .line 35
-    aget v9, v9, v3
-
-    .line 36
-    .line 37
-    goto :goto_1
-
-    .line 38
-    :cond_0
-    iget-object v9, v7, Lpl1;->mpow:Lnl1;
-
-    .line 39
-    .line 40
-    iget-object v9, v9, Lnl1;->xwzp:Lls2;
-
-    .line 41
-    .line 42
-    invoke-interface {v9}, Lls2;->tfhs()Lns2;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v9
-
-    .line 46
-    iget-object v9, v9, Lns2;->cjea:Lc50;
-
-    .line 47
-    .line 48
-    invoke-virtual {v7}, Lpl1;->a()Landroid/graphics/RectF;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v10
-
-    .line 52
-    invoke-interface {v9, v10}, Lc50;->xwzp(Landroid/graphics/RectF;)F
-
-    .line 53
-    .line 54
-    .line 55
-    move-result v9
-
-    .line 56
-    :goto_1
-    invoke-static {v8, v9}, Lfl1;->rqym(Lvj1;F)F
-
-    .line 57
-    .line 58
-    .line 59
-    move-result v8
-
-    .line 60
-    invoke-static {v6, v8}, Ljava/lang/Math;->max(FF)F
-
-    .line 61
-    .line 62
-    .line 63
-    move-result v6
-
-    .line 64
-    iget-object v8, v5, Lns2;->nvkl:Lvj1;
-
-    .line 65
-    .line 66
-    iget-object v9, v7, Lpl1;->A:[F
-
-    .line 67
-    .line 68
-    if-eqz v9, :cond_1
-
-    .line 69
-    .line 70
-    const/4 v10, 0x1
-
-    .line 71
-    aget v9, v9, v10
-
-    .line 72
-    .line 73
-    goto :goto_2
-
-    .line 74
-    :cond_1
-    iget-object v9, v7, Lpl1;->mpow:Lnl1;
-
-    .line 75
-    .line 76
-    iget-object v9, v9, Lnl1;->xwzp:Lls2;
-
-    .line 77
-    .line 78
-    invoke-interface {v9}, Lls2;->tfhs()Lns2;
-
-    .line 79
-    .line 80
-    .line 81
-    move-result-object v9
-
-    .line 82
-    iget-object v9, v9, Lns2;->mpow:Lc50;
-
-    .line 83
-    .line 84
-    invoke-virtual {v7}, Lpl1;->a()Landroid/graphics/RectF;
-
-    .line 85
-    .line 86
-    .line 87
-    move-result-object v10
-
-    .line 88
-    invoke-interface {v9, v10}, Lc50;->xwzp(Landroid/graphics/RectF;)F
-
-    .line 89
-    .line 90
-    .line 91
-    move-result v9
-
-    .line 92
-    :goto_2
-    invoke-static {v8, v9}, Lfl1;->rqym(Lvj1;F)F
-
-    .line 93
-    .line 94
-    .line 95
-    move-result v8
-
-    .line 96
-    iget-object v5, v5, Lns2;->tfhs:Lvj1;
-
-    .line 97
-    .line 98
-    iget-object v9, v7, Lpl1;->A:[F
-
-    .line 99
-    .line 100
-    if-eqz v9, :cond_2
-
-    .line 101
-    .line 102
+    .line 455
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 456
+    .line 457
+    .line 458
+    move-result v5
+
+    .line 459
     const/4 v7, 0x2
 
+    .line 460
+    invoke-virtual {v9, v7}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 461
+    .line 462
+    .line 463
+    move-result-object v8
+
+    .line 464
+    invoke-static {v0, v8}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+
+    .line 465
+    .line 466
+    .line 467
+    new-instance v7, Landroid/text/style/StyleSpan;
+
+    .line 468
+    .line 469
+    invoke-direct {v7, v2}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    .line 470
+    .line 471
+    .line 472
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 473
+    .line 474
+    .line 475
+    move-result v8
+
+    .line 476
+    const/16 v9, 0x21
+
+    .line 477
+    .line 478
+    invoke-virtual {v0, v7, v5, v8, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 479
+    .line 480
+    .line 481
+    sget-object v7, Lfl1;->b:[F
+
+    .line 482
+    .line 483
+    sub-int/2addr v4, v2
+
+    .line 484
+    aget v2, v7, v4
+
+    .line 485
+    .line 486
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    .line 487
+    .line 488
+    cmpl-float v4, v2, v4
+
+    .line 489
+    .line 490
+    if-eqz v4, :cond_1a
+
+    .line 491
+    .line 492
+    new-instance v4, Landroid/text/style/RelativeSizeSpan;
+
+    .line 493
+    .line 494
+    invoke-direct {v4, v2}, Landroid/text/style/RelativeSizeSpan;-><init>(F)V
+
+    .line 495
+    .line 496
+    .line 497
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 498
+    .line 499
+    .line 500
+    move-result v2
+
+    .line 501
+    invoke-virtual {v0, v4, v5, v2, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 502
+    .line 503
+    .line 504
+    :cond_1a
+    const/4 v2, 0x2
+
+    .line 505
+    const/4 v7, 0x1
+
+    .line 506
+    goto/16 :goto_19
+
+    .line 507
+    .line 508
+    :cond_1b
+    const/16 v2, 0x9
+
+    .line 509
+    .line 510
+    if-eqz v20, :cond_1e
+
+    .line 511
+    .line 512
+    const/4 v7, 0x1
+
+    .line 513
+    invoke-virtual {v4, v7}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 514
+    .line 515
+    .line 516
+    move-result-object v5
+
+    .line 517
+    const/4 v7, 0x0
+
+    .line 518
+    const/4 v8, 0x0
+
+    .line 519
+    :goto_15
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    .line 520
+    .line 521
+    .line 522
+    move-result v9
+
+    .line 523
+    if-ge v7, v9, :cond_1d
+
+    .line 524
+    .line 525
+    invoke-virtual {v5, v7}, Ljava/lang/String;->charAt(I)C
+
+    .line 526
+    .line 527
+    .line 528
+    move-result v9
+
+    .line 529
+    if-ne v9, v2, :cond_1c
+
+    .line 530
+    .line 531
+    const/4 v9, 0x4
+
+    .line 532
+    goto :goto_16
+
+    .line 533
+    :cond_1c
+    const/4 v9, 0x1
+
+    .line 534
+    :goto_16
+    add-int/2addr v8, v9
+
+    .line 535
+    add-int/lit8 v7, v7, 0x1
+
+    .line 536
+    .line 537
+    goto :goto_15
+
+    .line 538
+    :cond_1d
+    div-int/lit8 v13, v8, 0x2
+
+    .line 539
+    .line 540
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 541
+    .line 542
+    const/4 v7, 0x2
+
+    .line 543
+    invoke-virtual {v4, v7}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 544
+    .line 545
+    .line 546
+    move-result-object v4
+
+    .line 547
+    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    .line 548
+    .line 549
+    .line 550
+    move-result-object v4
+
+    .line 551
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 552
+    .line 553
+    .line 554
+    move-object v11, v2
+
+    .line 555
+    const/4 v2, 0x2
+
+    .line 556
+    const/4 v7, 0x1
+
+    .line 557
+    const/4 v14, 0x0
+
+    .line 558
+    goto :goto_19
+
+    .line 559
+    :cond_1e
+    if-eqz v21, :cond_21
+
+    .line 560
+    .line 561
+    const/4 v7, 0x1
+
+    .line 562
+    invoke-virtual {v8, v7}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 563
+    .line 564
+    .line 565
+    move-result-object v4
+
+    .line 566
+    const/4 v9, 0x0
+
+    .line 567
+    const/4 v11, 0x0
+
+    .line 568
+    :goto_17
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    .line 569
+    .line 570
+    .line 571
+    move-result v13
+
+    .line 572
+    if-ge v9, v13, :cond_20
+
+    .line 573
+    .line 574
+    invoke-virtual {v4, v9}, Ljava/lang/String;->charAt(I)C
+
+    .line 575
+    .line 576
+    .line 577
+    move-result v13
+
+    .line 578
+    if-ne v13, v2, :cond_1f
+
+    .line 579
+    .line 580
+    const/4 v13, 0x4
+
+    .line 581
+    goto :goto_18
+
+    .line 582
+    :cond_1f
+    move v13, v7
+
+    .line 583
+    :goto_18
+    add-int/2addr v11, v13
+
+    .line 584
+    add-int/lit8 v9, v9, 0x1
+
+    .line 585
+    .line 586
+    goto :goto_17
+
+    .line 587
+    :cond_20
+    div-int/lit8 v13, v11, 0x2
+
+    .line 588
+    .line 589
+    const/4 v2, 0x2
+
+    .line 590
+    invoke-virtual {v8, v2}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 591
+    .line 592
+    .line 593
+    move-result-object v14
+
+    .line 594
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 595
+    .line 596
+    invoke-virtual {v8, v5}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 597
+    .line 598
+    .line 599
+    move-result-object v5
+
+    .line 600
+    invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    .line 601
+    .line 602
+    .line 603
+    move-result-object v5
+
+    .line 604
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 605
+    .line 606
+    .line 607
+    move-object v11, v4
+
+    .line 608
+    goto :goto_19
+
+    .line 609
+    :cond_21
+    const/4 v2, 0x2
+
+    .line 610
+    const/4 v7, 0x1
+
+    .line 611
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 612
+    .line 613
+    invoke-virtual/range {v24 .. v24}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    .line 614
+    .line 615
+    .line 616
+    move-result-object v5
+
+    .line 617
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 618
+    .line 619
+    .line 620
+    move-object v12, v4
+
+    .line 621
+    :goto_19
+    move v15, v6
+
+    .line 622
+    const/16 v16, 0x0
+
+    .line 623
+    .line 624
+    :goto_1a
+    add-int/lit8 v10, v10, 0x1
+
+    .line 625
+    .line 626
+    move v4, v2
+
+    .line 627
+    move/from16 v2, v22
+
+    .line 628
+    .line 629
+    move-object/from16 v5, v23
+
+    .line 630
+    .line 631
+    const/16 v8, 0xa
+
+    .line 632
+    .line 633
+    goto/16 :goto_0
+
+    .line 634
+    .line 635
+    :cond_22
+    :goto_1b
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 636
+    .line 637
+    .line 638
+    move-result v1
+
+    .line 639
+    :goto_1c
+    if-lez v1, :cond_23
+
+    .line 640
+    .line 641
+    add-int/lit8 v2, v1, -0x1
+
+    .line 642
+    .line 643
+    invoke-virtual {v0, v2}, Landroid/text/SpannableStringBuilder;->charAt(I)C
+
+    .line 644
+    .line 645
+    .line 646
+    move-result v2
+
+    .line 647
+    const/16 v3, 0xa
+
+    .line 648
+    .line 649
+    if-ne v2, v3, :cond_23
+
+    .line 650
+    .line 651
+    add-int/lit8 v1, v1, -0x1
+
+    .line 652
+    .line 653
+    goto :goto_1c
+
+    .line 654
+    :cond_23
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 655
+    .line 656
+    .line 657
+    move-result v2
+
+    .line 658
+    if-ge v1, v2, :cond_24
+
+    .line 659
+    .line 660
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 661
+    .line 662
+    .line 663
+    move-result v2
+
+    .line 664
+    invoke-virtual {v0, v1, v2}, Landroid/text/SpannableStringBuilder;->delete(II)Landroid/text/SpannableStringBuilder;
+
+    .line 665
+    .line 666
+    .line 667
+    :cond_24
+    :goto_1d
+    return-object v0
+.end method
+
+.method public static xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+    .locals 14
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    move v2, v1
+
+    .line 7
+    :goto_0
+    if-ge v2, v0, :cond_21
+
+    .line 8
+    .line 9
+    invoke-virtual {p1, v2}, Ljava/lang/String;->charAt(I)C
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v3
+
+    .line 13
+    const/16 v4, 0x5c
+
+    .line 14
+    .line 15
+    if-ne v3, v4, :cond_0
+
+    .line 16
+    .line 17
+    add-int/lit8 v5, v2, 0x1
+
+    .line 18
+    .line 19
+    if-ge v5, v0, :cond_0
+
+    .line 20
+    .line 21
+    const-string v6, "\\`*_{}[]()#+-.!~>|"
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v5}, Ljava/lang/String;->charAt(I)C
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v7
+
+    .line 27
+    invoke-virtual {v6, v7}, Ljava/lang/String;->indexOf(I)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v6
+
+    .line 31
+    if-ltz v6, :cond_0
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, v5}, Ljava/lang/String;->charAt(I)C
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v3
+
+    .line 37
+    invoke-virtual {p0, v3}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    add-int/lit8 v2, v2, 0x2
+
+    .line 41
+    .line 42
+    goto :goto_0
+
+    .line 43
+    :cond_0
+    const/16 v5, 0x60
+
+    .line 44
+    .line 45
+    const/16 v6, 0x21
+
+    .line 46
+    .line 47
+    if-ne v3, v5, :cond_1
+
+    .line 48
+    .line 49
+    add-int/lit8 v7, v2, 0x1
+
+    .line 50
+    .line 51
+    invoke-virtual {p1, v5, v7}, Ljava/lang/String;->indexOf(II)I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v5
+
+    .line 55
+    if-le v5, v7, :cond_1
+
+    .line 56
+    .line 57
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v2
+
+    .line 61
+    invoke-virtual {p0, p1, v7, v5}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    new-instance v3, Landroid/text/style/TypefaceSpan;
+
+    .line 65
+    .line 66
+    const-string v4, "monospace"
+
+    .line 67
+    .line 68
+    invoke-direct {v3, v4}, Landroid/text/style/TypefaceSpan;-><init>(Ljava/lang/String;)V
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v4
+
+    .line 75
+    invoke-virtual {p0, v3, v2, v4, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 76
+    .line 77
+    .line 78
+    add-int/lit8 v2, v5, 0x1
+
+    .line 79
+    .line 80
+    goto :goto_0
+
+    .line 81
+    :cond_1
+    const/16 v5, 0x5b
+
+    .line 82
+    .line 83
+    const/4 v7, 0x2
+
+    .line 84
+    const/4 v8, 0x1
+
+    .line 85
+    if-ne v3, v5, :cond_2
+
+    .line 86
+    .line 87
+    sget-object v5, Lfl1;->bgdu:Ljava/util/regex/Pattern;
+
+    .line 88
+    .line 89
+    invoke-virtual {p1, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v9
+
+    .line 93
+    invoke-virtual {v5, v9}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object v5
+
+    .line 97
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->find()Z
+
+    .line 98
+    .line 99
+    .line 100
+    move-result v9
+
+    .line 101
+    if-eqz v9, :cond_2
+
+    .line 102
     .line 103
-    aget v7, v9, v7
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     .line 104
     .line 105
-    goto :goto_3
-
     .line 106
-    :cond_2
-    iget-object v9, v7, Lpl1;->mpow:Lnl1;
+    move-result v3
 
     .line 107
-    .line 108
-    iget-object v9, v9, Lnl1;->xwzp:Lls2;
+    invoke-virtual {v5, v8}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
+    .line 108
     .line 109
     .line 110
-    invoke-interface {v9}, Lls2;->tfhs()Lns2;
+    move-result-object v4
 
     .line 111
+    invoke-static {p0, v4}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+
     .line 112
     .line 113
-    move-result-object v9
-
     .line 114
-    iget-object v9, v9, Lns2;->a:Lc50;
+    new-instance v4, Landroid/text/style/URLSpan;
 
     .line 115
     .line 116
-    invoke-virtual {v7}, Lpl1;->a()Landroid/graphics/RectF;
+    invoke-virtual {v5, v7}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     .line 117
     .line 118
@@ -2411,56 +1899,1120 @@
     move-result-object v7
 
     .line 120
-    invoke-interface {v9, v7}, Lc50;->xwzp(Landroid/graphics/RectF;)F
+    invoke-direct {v4, v7}, Landroid/text/style/URLSpan;-><init>(Ljava/lang/String;)V
 
     .line 121
     .line 122
     .line 123
-    move-result v7
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     .line 124
-    :goto_3
-    invoke-static {v5, v7}, Lfl1;->rqym(Lvj1;F)F
-
     .line 125
     .line 126
+    move-result v7
+
     .line 127
-    move-result v5
+    invoke-virtual {p0, v4, v3, v7, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
     .line 128
-    invoke-static {v8, v5}, Ljava/lang/Math;->max(FF)F
-
     .line 129
     .line 130
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->end()I
+
     .line 131
-    move-result v5
-
     .line 132
-    invoke-static {v6, v5}, Ljava/lang/Math;->max(FF)F
-
     .line 133
+    move-result v3
+
     .line 134
+    :goto_1
+    add-int/2addr v2, v3
+
     .line 135
-    move-result v5
-
-    .line 136
-    invoke-static {v2, v5}, Ljava/lang/Math;->max(FF)F
-
-    .line 137
-    .line 138
-    .line 139
-    move-result v2
-
-    .line 140
-    :cond_3
-    add-int/lit8 v4, v4, 0x1
-
-    .line 141
-    .line 142
     goto/16 :goto_0
 
+    .line 136
+    .line 137
+    :cond_2
+    const/16 v5, 0x3c
+
+    .line 138
+    .line 139
+    if-ne v3, v5, :cond_5
+
+    .line 140
+    .line 141
+    add-int/lit8 v9, v2, 0x1
+
+    .line 142
     .line 143
+    if-ge v9, v0, :cond_5
+
     .line 144
+    .line 145
+    invoke-virtual {p1, v9}, Ljava/lang/String;->charAt(I)C
+
+    .line 146
+    .line 147
+    .line 148
+    move-result v10
+
+    .line 149
+    const/16 v11, 0x61
+
+    .line 150
+    .line 151
+    if-eq v10, v11, :cond_3
+
+    .line 152
+    .line 153
+    invoke-virtual {p1, v9}, Ljava/lang/String;->charAt(I)C
+
+    .line 154
+    .line 155
+    .line 156
+    move-result v9
+
+    .line 157
+    const/16 v10, 0x41
+
+    .line 158
+    .line 159
+    if-ne v9, v10, :cond_5
+
+    .line 160
+    .line 161
+    :cond_3
+    sget-object v9, Lfl1;->a:Ljava/util/regex/Pattern;
+
+    .line 162
+    .line 163
+    invoke-virtual {p1, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    .line 164
+    .line 165
+    .line 166
+    move-result-object v10
+
+    .line 167
+    invoke-virtual {v9, v10}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    .line 168
+    .line 169
+    .line 170
+    move-result-object v9
+
+    .line 171
+    invoke-virtual {v9}, Ljava/util/regex/Matcher;->find()Z
+
+    .line 172
+    .line 173
+    .line 174
+    move-result v10
+
+    .line 175
+    if-eqz v10, :cond_5
+
+    .line 176
+    .line 177
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 178
+    .line 179
+    .line 180
+    move-result v3
+
+    .line 181
+    invoke-virtual {v9, v7}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 182
+    .line 183
+    .line 184
+    move-result-object v4
+
+    .line 185
+    invoke-static {p0, v4}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+
+    .line 186
+    .line 187
+    .line 188
+    invoke-virtual {v9, v8}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 189
+    .line 190
+    .line 191
+    move-result-object v4
+
+    .line 192
+    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    .line 193
+    .line 194
+    .line 195
+    move-result-object v4
+
+    .line 196
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    .line 197
+    .line 198
+    .line 199
+    move-result v5
+
+    .line 200
+    if-nez v5, :cond_4
+
+    .line 201
+    .line 202
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 203
+    .line 204
+    .line 205
+    move-result v5
+
+    .line 206
+    if-le v5, v3, :cond_4
+
+    .line 207
+    .line 208
+    new-instance v5, Landroid/text/style/URLSpan;
+
+    .line 209
+    .line 210
+    invoke-direct {v5, v4}, Landroid/text/style/URLSpan;-><init>(Ljava/lang/String;)V
+
+    .line 211
+    .line 212
+    .line 213
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 214
+    .line 215
+    .line 216
+    move-result v4
+
+    .line 217
+    invoke-virtual {p0, v5, v3, v4, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 218
+    .line 219
+    .line 220
     :cond_4
-    return v2
+    invoke-virtual {v9}, Ljava/util/regex/Matcher;->end()I
+
+    .line 221
+    .line 222
+    .line 223
+    move-result v3
+
+    .line 224
+    goto :goto_1
+
+    .line 225
+    :cond_5
+    if-ne v3, v5, :cond_6
+
+    .line 226
+    .line 227
+    sget-object v5, Lfl1;->mpow:Ljava/util/regex/Pattern;
+
+    .line 228
+    .line 229
+    invoke-virtual {p1, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    .line 230
+    .line 231
+    .line 232
+    move-result-object v9
+
+    .line 233
+    invoke-virtual {v5, v9}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    .line 234
+    .line 235
+    .line 236
+    move-result-object v5
+
+    .line 237
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->find()Z
+
+    .line 238
+    .line 239
+    .line 240
+    move-result v9
+
+    .line 241
+    if-eqz v9, :cond_6
+
+    .line 242
+    .line 243
+    invoke-virtual {v5, v8}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 244
+    .line 245
+    .line 246
+    move-result-object v3
+
+    .line 247
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 248
+    .line 249
+    .line 250
+    move-result v4
+
+    .line 251
+    invoke-virtual {p0, v3}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    .line 252
+    .line 253
+    .line 254
+    new-instance v7, Landroid/text/style/URLSpan;
+
+    .line 255
+    .line 256
+    invoke-direct {v7, v3}, Landroid/text/style/URLSpan;-><init>(Ljava/lang/String;)V
+
+    .line 257
+    .line 258
+    .line 259
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 260
+    .line 261
+    .line 262
+    move-result v3
+
+    .line 263
+    invoke-virtual {p0, v7, v4, v3, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 264
+    .line 265
+    .line 266
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->end()I
+
+    .line 267
+    .line 268
+    .line 269
+    move-result v3
+
+    .line 270
+    goto/16 :goto_1
+
+    .line 271
+    .line 272
+    :cond_6
+    const/16 v5, 0x68
+
+    .line 273
+    .line 274
+    const/16 v9, 0x2a
+
+    .line 275
+    .line 276
+    const/16 v10, 0x7e
+
+    .line 277
+    .line 278
+    if-eq v3, v5, :cond_7
+
+    .line 279
+    .line 280
+    const/16 v5, 0x48
+
+    .line 281
+    .line 282
+    if-ne v3, v5, :cond_10
+
+    .line 283
+    .line 284
+    :cond_7
+    if-eqz v2, :cond_8
+
+    .line 285
+    .line 286
+    add-int/lit8 v5, v2, -0x1
+
+    .line 287
+    .line 288
+    invoke-virtual {p1, v5}, Ljava/lang/String;->charAt(I)C
+
+    .line 289
+    .line 290
+    .line 291
+    move-result v5
+
+    .line 292
+    invoke-static {v5}, Ljava/lang/Character;->isLetterOrDigit(C)Z
+
+    .line 293
+    .line 294
+    .line 295
+    move-result v5
+
+    .line 296
+    if-nez v5, :cond_10
+
+    .line 297
+    .line 298
+    :cond_8
+    sget-object v5, Lfl1;->cjea:Ljava/util/regex/Pattern;
+
+    .line 299
+    .line 300
+    invoke-virtual {p1, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    .line 301
+    .line 302
+    .line 303
+    move-result-object v11
+
+    .line 304
+    invoke-virtual {v5, v11}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    .line 305
+    .line 306
+    .line 307
+    move-result-object v5
+
+    .line 308
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->find()Z
+
+    .line 309
+    .line 310
+    .line 311
+    move-result v11
+
+    .line 312
+    if-eqz v11, :cond_10
+
+    .line 313
+    .line 314
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->group()Ljava/lang/String;
+
+    .line 315
+    .line 316
+    .line 317
+    move-result-object v3
+
+    .line 318
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    .line 319
+    .line 320
+    .line 321
+    move-result v4
+
+    .line 322
+    :goto_2
+    if-lez v4, :cond_f
+
+    .line 323
+    .line 324
+    add-int/lit8 v5, v4, -0x1
+
+    .line 325
+    .line 326
+    invoke-virtual {v3, v5}, Ljava/lang/String;->charAt(I)C
+
+    .line 327
+    .line 328
+    .line 329
+    move-result v5
+
+    .line 330
+    const-string v7, ".,;:!?\'\""
+
+    .line 331
+    .line 332
+    invoke-virtual {v7, v5}, Ljava/lang/String;->indexOf(I)I
+
+    .line 333
+    .line 334
+    .line 335
+    move-result v7
+
+    .line 336
+    if-gez v7, :cond_e
+
+    .line 337
+    .line 338
+    if-eq v5, v9, :cond_e
+
+    .line 339
+    .line 340
+    if-ne v5, v10, :cond_9
+
+    .line 341
+    .line 342
+    goto :goto_5
+
+    .line 343
+    :cond_9
+    const/16 v7, 0x29
+
+    .line 344
+    .line 345
+    if-ne v5, v7, :cond_f
+
+    .line 346
+    .line 347
+    move v5, v1
+
+    .line 348
+    move v8, v5
+
+    .line 349
+    :goto_3
+    if-ge v5, v4, :cond_b
+
+    .line 350
+    .line 351
+    invoke-virtual {v3, v5}, Ljava/lang/String;->charAt(I)C
+
+    .line 352
+    .line 353
+    .line 354
+    move-result v11
+
+    .line 355
+    const/16 v12, 0x28
+
+    .line 356
+    .line 357
+    if-ne v11, v12, :cond_a
+
+    .line 358
+    .line 359
+    add-int/lit8 v8, v8, 0x1
+
+    .line 360
+    .line 361
+    :cond_a
+    add-int/lit8 v5, v5, 0x1
+
+    .line 362
+    .line 363
+    goto :goto_3
+
+    .line 364
+    :cond_b
+    move v5, v1
+
+    .line 365
+    move v11, v5
+
+    .line 366
+    :goto_4
+    if-ge v5, v4, :cond_d
+
+    .line 367
+    .line 368
+    invoke-virtual {v3, v5}, Ljava/lang/String;->charAt(I)C
+
+    .line 369
+    .line 370
+    .line 371
+    move-result v12
+
+    .line 372
+    if-ne v12, v7, :cond_c
+
+    .line 373
+    .line 374
+    add-int/lit8 v11, v11, 0x1
+
+    .line 375
+    .line 376
+    :cond_c
+    add-int/lit8 v5, v5, 0x1
+
+    .line 377
+    .line 378
+    goto :goto_4
+
+    .line 379
+    :cond_d
+    if-ge v8, v11, :cond_f
+
+    .line 380
+    .line 381
+    :cond_e
+    :goto_5
+    add-int/lit8 v4, v4, -0x1
+
+    .line 382
+    .line 383
+    goto :goto_2
+
+    .line 384
+    :cond_f
+    invoke-virtual {v3, v1, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    .line 385
+    .line 386
+    .line 387
+    move-result-object v3
+
+    .line 388
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 389
+    .line 390
+    .line 391
+    move-result v4
+
+    .line 392
+    invoke-virtual {p0, v3}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    .line 393
+    .line 394
+    .line 395
+    new-instance v5, Landroid/text/style/URLSpan;
+
+    .line 396
+    .line 397
+    invoke-direct {v5, v3}, Landroid/text/style/URLSpan;-><init>(Ljava/lang/String;)V
+
+    .line 398
+    .line 399
+    .line 400
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 401
+    .line 402
+    .line 403
+    move-result v7
+
+    .line 404
+    invoke-virtual {p0, v5, v4, v7, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 405
+    .line 406
+    .line 407
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    .line 408
+    .line 409
+    .line 410
+    move-result v3
+
+    .line 411
+    goto/16 :goto_1
+
+    .line 412
+    .line 413
+    :cond_10
+    const/16 v5, 0x5f
+
+    .line 414
+    .line 415
+    if-eq v3, v9, :cond_11
+
+    .line 416
+    .line 417
+    if-eq v3, v5, :cond_11
+
+    .line 418
+    .line 419
+    if-ne v3, v10, :cond_15
+
+    .line 420
+    .line 421
+    :cond_11
+    add-int/lit8 v11, v2, 0x1
+
+    .line 422
+    .line 423
+    if-ge v11, v0, :cond_15
+
+    .line 424
+    .line 425
+    invoke-virtual {p1, v11}, Ljava/lang/String;->charAt(I)C
+
+    .line 426
+    .line 427
+    .line 428
+    move-result v11
+
+    .line 429
+    if-ne v11, v3, :cond_15
+
+    .line 430
+    .line 431
+    if-ne v3, v5, :cond_12
+
+    .line 432
+    .line 433
+    if-eqz v2, :cond_12
+
+    .line 434
+    .line 435
+    add-int/lit8 v11, v2, -0x1
+
+    .line 436
+    .line 437
+    invoke-virtual {p1, v11}, Ljava/lang/String;->charAt(I)C
+
+    .line 438
+    .line 439
+    .line 440
+    move-result v11
+
+    .line 441
+    invoke-static {v11}, Ljava/lang/Character;->isLetterOrDigit(C)Z
+
+    .line 442
+    .line 443
+    .line 444
+    move-result v11
+
+    .line 445
+    if-nez v11, :cond_15
+
+    .line 446
+    .line 447
+    :cond_12
+    if-ne v3, v10, :cond_13
+
+    .line 448
+    .line 449
+    const-string v11, "~~"
+
+    .line 450
+    .line 451
+    goto :goto_6
+
+    .line 452
+    :cond_13
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    .line 453
+    .line 454
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 455
+    .line 456
+    .line 457
+    invoke-static {v3}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
+
+    .line 458
+    .line 459
+    .line 460
+    move-result-object v12
+
+    .line 461
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 462
+    .line 463
+    .line 464
+    invoke-virtual {v11, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 465
+    .line 466
+    .line 467
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 468
+    .line 469
+    .line 470
+    move-result-object v11
+
+    .line 471
+    :goto_6
+    add-int/lit8 v12, v2, 0x2
+
+    .line 472
+    .line 473
+    invoke-virtual {p1, v11, v12}, Ljava/lang/String;->indexOf(Ljava/lang/String;I)I
+
+    .line 474
+    .line 475
+    .line 476
+    move-result v11
+
+    .line 477
+    if-le v11, v12, :cond_15
+
+    .line 478
+    .line 479
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 480
+    .line 481
+    .line 482
+    move-result v2
+
+    .line 483
+    invoke-virtual {p1, v12, v11}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    .line 484
+    .line 485
+    .line 486
+    move-result-object v4
+
+    .line 487
+    invoke-static {p0, v4}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+
+    .line 488
+    .line 489
+    .line 490
+    if-ne v3, v10, :cond_14
+
+    .line 491
+    .line 492
+    new-instance v3, Landroid/text/style/StrikethroughSpan;
+
+    .line 493
+    .line 494
+    invoke-direct {v3}, Landroid/text/style/StrikethroughSpan;-><init>()V
+
+    .line 495
+    .line 496
+    .line 497
+    goto :goto_7
+
+    .line 498
+    :cond_14
+    new-instance v3, Landroid/text/style/StyleSpan;
+
+    .line 499
+    .line 500
+    invoke-direct {v3, v8}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    .line 501
+    .line 502
+    .line 503
+    :goto_7
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 504
+    .line 505
+    .line 506
+    move-result v4
+
+    .line 507
+    invoke-virtual {p0, v3, v2, v4, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 508
+    .line 509
+    .line 510
+    add-int/lit8 v2, v11, 0x2
+
+    .line 511
+    .line 512
+    goto/16 :goto_0
+
+    .line 513
+    .line 514
+    :cond_15
+    if-eq v3, v9, :cond_16
+
+    .line 515
+    .line 516
+    if-ne v3, v5, :cond_20
+
+    .line 517
+    .line 518
+    :cond_16
+    add-int/lit8 v9, v2, 0x1
+
+    .line 519
+    .line 520
+    if-ge v9, v0, :cond_20
+
+    .line 521
+    .line 522
+    invoke-virtual {p1, v9}, Ljava/lang/String;->charAt(I)C
+
+    .line 523
+    .line 524
+    .line 525
+    move-result v10
+
+    .line 526
+    invoke-static {v10}, Ljava/lang/Character;->isWhitespace(C)Z
+
+    .line 527
+    .line 528
+    .line 529
+    move-result v10
+
+    .line 530
+    if-nez v10, :cond_20
+
+    .line 531
+    .line 532
+    if-ne v3, v5, :cond_17
+
+    .line 533
+    .line 534
+    if-eqz v2, :cond_17
+
+    .line 535
+    .line 536
+    add-int/lit8 v10, v2, -0x1
+
+    .line 537
+    .line 538
+    invoke-virtual {p1, v10}, Ljava/lang/String;->charAt(I)C
+
+    .line 539
+    .line 540
+    .line 541
+    move-result v10
+
+    .line 542
+    invoke-static {v10}, Ljava/lang/Character;->isLetterOrDigit(C)Z
+
+    .line 543
+    .line 544
+    .line 545
+    move-result v10
+
+    .line 546
+    if-nez v10, :cond_20
+
+    .line 547
+    .line 548
+    :cond_17
+    move v10, v9
+
+    .line 549
+    :goto_8
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    .line 550
+    .line 551
+    .line 552
+    move-result v11
+
+    .line 553
+    if-ge v10, v11, :cond_1e
+
+    .line 554
+    .line 555
+    invoke-virtual {p1, v10}, Ljava/lang/String;->charAt(I)C
+
+    .line 556
+    .line 557
+    .line 558
+    move-result v11
+
+    .line 559
+    if-ne v11, v4, :cond_18
+
+    .line 560
+    .line 561
+    add-int/lit8 v10, v10, 0x1
+
+    .line 562
+    .line 563
+    goto :goto_9
+
+    .line 564
+    :cond_18
+    if-eq v11, v3, :cond_19
+
+    .line 565
+    .line 566
+    goto :goto_9
+
+    .line 567
+    :cond_19
+    add-int/lit8 v11, v10, 0x1
+
+    .line 568
+    .line 569
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    .line 570
+    .line 571
+    .line 572
+    move-result v12
+
+    .line 573
+    if-ge v11, v12, :cond_1a
+
+    .line 574
+    .line 575
+    invoke-virtual {p1, v11}, Ljava/lang/String;->charAt(I)C
+
+    .line 576
+    .line 577
+    .line 578
+    move-result v12
+
+    .line 579
+    if-eq v12, v3, :cond_1d
+
+    .line 580
+    .line 581
+    :cond_1a
+    add-int/lit8 v12, v10, -0x1
+
+    .line 582
+    .line 583
+    invoke-virtual {p1, v12}, Ljava/lang/String;->charAt(I)C
+
+    .line 584
+    .line 585
+    .line 586
+    move-result v13
+
+    .line 587
+    if-ne v13, v3, :cond_1b
+
+    .line 588
+    .line 589
+    goto :goto_9
+
+    .line 590
+    :cond_1b
+    invoke-virtual {p1, v12}, Ljava/lang/String;->charAt(I)C
+
+    .line 591
+    .line 592
+    .line 593
+    move-result v12
+
+    .line 594
+    invoke-static {v12}, Ljava/lang/Character;->isWhitespace(C)Z
+
+    .line 595
+    .line 596
+    .line 597
+    move-result v12
+
+    .line 598
+    if-eqz v12, :cond_1c
+
+    .line 599
+    .line 600
+    goto :goto_9
+
+    .line 601
+    :cond_1c
+    if-ne v3, v5, :cond_1f
+
+    .line 602
+    .line 603
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    .line 604
+    .line 605
+    .line 606
+    move-result v12
+
+    .line 607
+    if-ge v11, v12, :cond_1f
+
+    .line 608
+    .line 609
+    invoke-virtual {p1, v11}, Ljava/lang/String;->charAt(I)C
+
+    .line 610
+    .line 611
+    .line 612
+    move-result v11
+
+    .line 613
+    invoke-static {v11}, Ljava/lang/Character;->isLetterOrDigit(C)Z
+
+    .line 614
+    .line 615
+    .line 616
+    move-result v11
+
+    .line 617
+    if-eqz v11, :cond_1f
+
+    .line 618
+    .line 619
+    :cond_1d
+    :goto_9
+    add-int/2addr v10, v8
+
+    .line 620
+    goto :goto_8
+
+    .line 621
+    :cond_1e
+    const/4 v10, -0x1
+
+    .line 622
+    :cond_1f
+    if-le v10, v9, :cond_20
+
+    .line 623
+    .line 624
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 625
+    .line 626
+    .line 627
+    move-result v2
+
+    .line 628
+    invoke-virtual {p1, v9, v10}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    .line 629
+    .line 630
+    .line 631
+    move-result-object v3
+
+    .line 632
+    invoke-static {p0, v3}, Lfl1;->xwzp(Landroid/text/SpannableStringBuilder;Ljava/lang/String;)V
+
+    .line 633
+    .line 634
+    .line 635
+    new-instance v3, Landroid/text/style/StyleSpan;
+
+    .line 636
+    .line 637
+    invoke-direct {v3, v7}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    .line 638
+    .line 639
+    .line 640
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    .line 641
+    .line 642
+    .line 643
+    move-result v4
+
+    .line 644
+    invoke-virtual {p0, v3, v2, v4, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 645
+    .line 646
+    .line 647
+    add-int/lit8 v2, v10, 0x1
+
+    .line 648
+    .line 649
+    goto/16 :goto_0
+
+    .line 650
+    .line 651
+    :cond_20
+    invoke-virtual {p0, v3}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
+
+    .line 652
+    .line 653
+    .line 654
+    add-int/lit8 v2, v2, 0x1
+
+    .line 655
+    .line 656
+    goto/16 :goto_0
+
+    .line 657
+    .line 658
+    :cond_21
+    return-void
 .end method

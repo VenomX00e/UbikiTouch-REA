@@ -1,18 +1,32 @@
-.class public final Lf62;
-.super Laf2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public Lf62;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final nvkl:Landroidx/preference/Preference;
+.field public rqym:I
 
-.field public final rqym:Landroidx/recyclerview/widget/RecyclerView;
-
-.field public final xwzp:Lj62;
+.field public final xwzp:[Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lj62;Landroidx/recyclerview/widget/RecyclerView;Landroidx/preference/Preference;)V
+.method public constructor <init>()V
+    .locals 1
+
+    .line 18
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x100
+
+    .line 19
+    new-array v0, v0, [Ljava/lang/Object;
+
+    iput-object v0, p0, Lf62;->xwzp:[Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -21,124 +35,214 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lf62;->xwzp:Lj62;
+    if-lez p1, :cond_0
 
     .line 5
     .line 6
-    iput-object p2, p0, Lf62;->rqym:Landroidx/recyclerview/widget/RecyclerView;
+    new-array p1, p1, [Ljava/lang/Object;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lf62;->nvkl:Landroidx/preference/Preference;
+    iput-object p1, p0, Lf62;->xwzp:[Ljava/lang/Object;
 
     .line 9
     .line 10
     return-void
+
+    .line 11
+    :cond_0
+    const-string p0, "The max pool size must be > 0"
+
+    .line 12
+    .line 13
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    const/4 p0, 0x0
+
+    .line 17
+    throw p0
 .end method
 
 
 # virtual methods
-.method public final bgdu(II)V
-    .locals 0
+.method public nvkl(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lf62;->mpow()V
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    return-void
-.end method
+    iget v0, p0, Lf62;->rqym:I
 
-.method public final mpow()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lf62;->xwzp:Lj62;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/nvkl;->unregisterAdapterDataObserver(Laf2;)V
-
-    .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Lf62;->nvkl:Landroidx/preference/Preference;
+    const/4 v1, 0x0
 
     .line 7
+    move v2, v1
+
     .line 8
-    invoke-virtual {v0, v1}, Lj62;->tfhs(Landroidx/preference/Preference;)I
+    :goto_0
+    iget-object v3, p0, Lf62;->xwzp:[Ljava/lang/Object;
 
     .line 9
     .line 10
-    .line 11
-    move-result v0
+    if-ge v2, v0, :cond_1
 
+    .line 11
     .line 12
-    const/4 v1, -0x1
+    aget-object v3, v3, v2
 
     .line 13
-    if-eq v0, v1, :cond_0
-
     .line 14
+    if-eq v3, p1, :cond_0
+
     .line 15
-    iget-object p0, p0, Lf62;->rqym:Landroidx/recyclerview/widget/RecyclerView;
-
     .line 16
-    .line 17
-    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView;->d0(I)V
+    add-int/lit8 v2, v2, 0x1
 
+    .line 17
     .line 18
+    goto :goto_0
+
     .line 19
+    :cond_0
+    const-string p0, "Already in the pool!"
+
     .line 20
+    .line 21
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    return v1
+
+    .line 25
+    :cond_1
+    iget v0, p0, Lf62;->rqym:I
+
+    .line 26
+    .line 27
+    array-length v2, v3
+
+    .line 28
+    if-ge v0, v2, :cond_2
+
+    .line 29
+    .line 30
+    aput-object p1, v3, v0
+
+    .line 31
+    .line 32
+    const/4 p1, 0x1
+
+    .line 33
+    add-int/2addr v0, p1
+
+    .line 34
+    iput v0, p0, Lf62;->rqym:I
+
+    .line 35
+    .line 36
+    return p1
+
+    .line 37
+    :cond_2
+    return v1
+.end method
+
+.method public rqym(Lrl;)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lf62;->rqym:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lf62;->xwzp:[Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    array-length v2, v1
+
+    .line 6
+    if-ge v0, v2, :cond_0
+
+    .line 7
+    .line 8
+    aput-object p1, v1, v0
+
+    .line 9
+    .line 10
+    add-int/lit8 v0, v0, 0x1
+
+    .line 11
+    .line 12
+    iput v0, p0, Lf62;->rqym:I
+
+    .line 13
+    .line 14
     :cond_0
     return-void
 .end method
 
-.method public final nvkl(II)V
-    .locals 0
+.method public xwzp()Ljava/lang/Object;
+    .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lf62;->mpow()V
+    iget v0, p0, Lf62;->rqym:I
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    return-void
-.end method
+    if-lez v0, :cond_0
 
-.method public final rqym(IILjava/lang/Object;)V
-    .locals 0
+    .line 5
+    .line 6
+    add-int/lit8 v0, v0, -0x1
 
-    .line 1
-    invoke-virtual {p0}, Lf62;->mpow()V
+    .line 7
+    .line 8
+    iget-object v2, p0, Lf62;->xwzp:[Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 9
+    .line 10
+    aget-object v3, v2, v0
 
-.method public final tfhs(II)V
-    .locals 0
+    .line 11
+    .line 12
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 1
-    invoke-virtual {p0}, Lf62;->mpow()V
+    .line 13
+    .line 14
+    .line 15
+    aput-object v1, v2, v0
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 16
+    .line 17
+    iget v0, p0, Lf62;->rqym:I
 
-.method public final xwzp()V
-    .locals 0
+    .line 18
+    .line 19
+    add-int/lit8 v0, v0, -0x1
 
-    .line 1
-    invoke-virtual {p0}, Lf62;->mpow()V
+    .line 20
+    .line 21
+    iput v0, p0, Lf62;->rqym:I
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
+    .line 22
+    .line 23
+    return-object v3
+
+    .line 24
+    :cond_0
+    return-object v1
 .end method

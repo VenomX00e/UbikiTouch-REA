@@ -1,47 +1,17 @@
-.class public abstract Lhh3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lhh3;
+.super Landroid/view/ViewGroup$LayoutParams;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final nvkl:Z
+# instance fields
+.field public bgdu:I
 
-.field public static rqym:Ljava/lang/reflect/Method;
+.field public cjea:I
 
-.field public static xwzp:Z
+.field public nvkl:F
 
+.field public rqym:I
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.field public tfhs:Z
 
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 2
-    .line 3
-    const/16 v1, 0x1b
-
-    .line 4
-    .line 5
-    if-lt v0, v1, :cond_0
-
-    .line 6
-    .line 7
-    const/4 v0, 0x1
-
-    .line 8
-    goto :goto_0
-
-    .line 9
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 10
-    :goto_0
-    sput-boolean v0, Lhh3;->nvkl:Z
-
-    .line 11
-    .line 12
-    return-void
-.end method
+.field public xwzp:Z

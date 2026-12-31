@@ -1,96 +1,248 @@
 .class public final Llk2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/content/ServiceConnection;
 
 
 # instance fields
-.field public a:Z
+.field public final synthetic nvkl:Ld2;
 
-.field public bgdu:I
+.field public final synthetic rqym:Landroid/os/Handler;
 
-.field public cjea:I
+.field public final synthetic tfhs:Leu/toneiv/ubktouch/IRootServiceCallback;
 
-.field public mpow:Z
-
-.field public nvkl:I
-
-.field public rqym:I
-
-.field public tfhs:I
-
-.field public xwzp:I
+.field public final synthetic xwzp:[Z
 
 
-# virtual methods
-.method public final xwzp(II)V
-    .locals 2
+# direct methods
+.method public constructor <init>([ZLandroid/os/Handler;Ld2;Leu/toneiv/ubktouch/IRootServiceCallback;)V
+    .locals 0
 
     .line 1
-    iput p1, p0, Llk2;->nvkl:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput p2, p0, Llk2;->tfhs:I
-
     .line 4
-    .line 5
-    const/4 v0, 0x1
+    iput-object p1, p0, Llk2;->xwzp:[Z
 
+    .line 5
     .line 6
-    iput-boolean v0, p0, Llk2;->a:Z
+    iput-object p2, p0, Llk2;->rqym:Landroid/os/Handler;
 
     .line 7
     .line 8
-    iget-boolean v0, p0, Llk2;->mpow:Z
+    iput-object p3, p0, Llk2;->nvkl:Ld2;
 
     .line 9
     .line 10
-    const/high16 v1, -0x80000000
+    iput-object p4, p0, Llk2;->tfhs:Leu/toneiv/ubktouch/IRootServiceCallback;
 
     .line 11
     .line 12
-    if-eqz v0, :cond_1
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V
+    .locals 4
+
+    .line 1
+    const-string p1, "RootServiceManager"
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    new-array v2, v1, [Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    const-string v3, "bind onServiceConnected"
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v3, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 13
     .line 14
-    if-eq p2, v1, :cond_0
-
     .line 15
-    .line 16
-    iput p2, p0, Llk2;->xwzp:I
+    iget-object v0, p0, Llk2;->xwzp:[Z
 
+    .line 16
     .line 17
+    const/4 v2, 0x1
+
     .line 18
-    :cond_0
-    if-eq p1, v1, :cond_3
+    aput-boolean v2, v0, v1
 
     .line 19
     .line 20
-    iput p1, p0, Llk2;->rqym:I
+    sget-object v0, Lrk2;->cjea:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 21
     .line 22
-    return-void
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
     .line 23
-    :cond_1
-    if-eq p1, v1, :cond_2
-
     .line 24
     .line 25
-    iput p1, p0, Llk2;->xwzp:I
+    iget-object v0, p0, Llk2;->rqym:Landroid/os/Handler;
 
     .line 26
     .line 27
-    :cond_2
-    if-eq p2, v1, :cond_3
+    iget-object v3, p0, Llk2;->nvkl:Ld2;
 
     .line 28
     .line 29
-    iput p2, p0, Llk2;->rqym:I
+    invoke-virtual {v0, v3}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
     .line 30
     .line 31
-    :cond_3
+    .line 32
+    :try_start_0
+    sget-object v0, Lrk2;->a:Ljk2;
+
+    .line 33
+    .line 34
+    invoke-interface {p2, v0, v1}, Landroid/os/IBinder;->linkToDeath(Landroid/os/IBinder$DeathRecipient;I)V
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 35
+    .line 36
+    .line 37
+    sput-object p2, Lrk2;->nvkl:Landroid/os/IBinder;
+
+    .line 38
+    .line 39
+    invoke-static {p2}, Leu/toneiv/ubktouch/IRootService$Stub;->asInterface(Landroid/os/IBinder;)Leu/toneiv/ubktouch/IRootService;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p1
+
+    .line 43
+    sput-object p1, Lrk2;->rqym:Leu/toneiv/ubktouch/IRootService;
+
+    .line 44
+    .line 45
+    sput-object p0, Lrk2;->bgdu:Llk2;
+
+    .line 46
+    .line 47
+    iget-object p0, p0, Llk2;->tfhs:Leu/toneiv/ubktouch/IRootServiceCallback;
+
+    .line 48
+    .line 49
+    invoke-static {p0, v2}, Lrk2;->d(Leu/toneiv/ubktouch/IRootServiceCallback;Z)V
+
+    .line 50
+    .line 51
+    .line 52
+    return-void
+
+    .line 53
+    :catch_0
+    move-exception p2
+
+    .line 54
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p1
+
+    .line 58
+    const-string v0, "linkToDeath failed\u2014is Binder already dead?"
+
+    .line 59
+    .line 60
+    new-array v2, v1, [Ljava/lang/Object;
+
+    .line 61
+    .line 62
+    invoke-virtual {p1, p2, v0, v2}, Li63;->tfhs(Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-static {}, Lrk2;->c()V
+
+    .line 66
+    .line 67
+    .line 68
+    iget-object p0, p0, Llk2;->tfhs:Leu/toneiv/ubktouch/IRootServiceCallback;
+
+    .line 69
+    .line 70
+    invoke-static {p0, v1}, Lrk2;->d(Leu/toneiv/ubktouch/IRootServiceCallback;Z)V
+
+    .line 71
+    .line 72
+    .line 73
+    return-void
+.end method
+
+.method public final onServiceDisconnected(Landroid/content/ComponentName;)V
+    .locals 2
+
+    .line 1
+    const-string p0, "RootServiceManager"
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    const/4 p1, 0x0
+
+    .line 8
+    new-array v0, p1, [Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    const-string v1, "bind onServiceDisconnected"
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, v1, v0}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 13
+    .line 14
+    .line 15
+    sget-object p0, Lrk2;->cjea:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-static {}, Lrk2;->c()V
+
+    .line 21
+    .line 22
+    .line 23
     return-void
 .end method

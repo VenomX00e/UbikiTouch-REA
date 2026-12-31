@@ -1,90 +1,129 @@
-.class public final enum Lgq2;
-.super Lcs2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lgq2;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final xwzp(Landroid/content/Context;)Lbx0;
+# instance fields
+.field public final rqym:Lxr1;
+
+.field public final xwzp:Lbq2;
+
+
+# direct methods
+.method public constructor <init>(Lfq2;Ly71;)V
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iget-object v0, p1, Lfq2;->tfhs:Lbq2;
 
     .line 5
-    invoke-virtual {p0, p1}, Lcs2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
-
     .line 6
+    iput-object v0, p0, Lgq2;->xwzp:Lbq2;
+
     .line 7
     .line 8
-    move-result-object p1
+    const/4 v0, 0x4
 
     .line 9
-    new-instance v1, Landroid/os/Bundle;
+    invoke-static {v0, p1}, Lfq2;->c(ILfq2;)Ljava/util/List;
 
     .line 10
     .line 11
-    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
-
     .line 12
+    move-result-object p1
+
     .line 13
+    new-instance v0, Lxr1;
+
     .line 14
-    const-string v2, "PREFERENCES_RES_ID"
-
     .line 15
-    .line 16
-    iget v3, p0, Lcs2;->cjea:I
+    invoke-interface {p1}, Ljava/util/List;->size()I
 
+    .line 16
     .line 17
     .line 18
-    invoke-virtual {v1, v2, v3}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+    move-result v1
 
     .line 19
+    invoke-direct {v0, v1}, Lxr1;-><init>(I)V
+
     .line 20
     .line 21
-    const-string v2, "PREFERENCES_ROOT_KEY"
-
     .line 22
+    iput-object v0, p0, Lgq2;->rqym:Lxr1;
+
     .line 23
-    iget-object p0, p0, Lcs2;->a:Ljava/lang/String;
-
     .line 24
-    .line 25
-    invoke-virtual {v1, v2, p0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-interface {p1}, Ljava/util/Collection;->size()I
 
+    .line 25
     .line 26
     .line 27
+    move-result v0
+
     .line 28
-    const-string p0, "PREFERENCES_NAME"
+    const/4 v1, 0x0
 
     .line 29
-    .line 30
-    invoke-virtual {v1, p0, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    :goto_0
+    if-ge v1, v0, :cond_1
 
+    .line 30
     .line 31
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
     .line 32
     .line 33
-    new-instance p0, Lot0;
-
     .line 34
+    move-result-object v2
+
     .line 35
-    invoke-direct {p0}, Lot0;-><init>()V
+    check-cast v2, Lfq2;
 
     .line 36
     .line 37
+    iget v3, v2, Lfq2;->cjea:I
+
     .line 38
-    iput-object p1, p0, Lbx0;->l:Ljava/lang/String;
-
     .line 39
-    .line 40
-    invoke-virtual {p0, v1}, Landroidx/fragment/app/e;->setArguments(Landroid/os/Bundle;)V
+    invoke-virtual {p2, v3}, Ly71;->xwzp(I)Z
 
+    .line 40
     .line 41
     .line 42
+    move-result v3
+
     .line 43
-    return-object p0
+    if-eqz v3, :cond_0
+
+    .line 44
+    .line 45
+    iget-object v3, p0, Lgq2;->rqym:Lxr1;
+
+    .line 46
+    .line 47
+    iget v2, v2, Lfq2;->cjea:I
+
+    .line 48
+    .line 49
+    invoke-virtual {v3, v2}, Lxr1;->xwzp(I)Z
+
+    .line 50
+    .line 51
+    .line 52
+    :cond_0
+    add-int/lit8 v1, v1, 0x1
+
+    .line 53
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_1
+    return-void
 .end method

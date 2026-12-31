@@ -1,415 +1,294 @@
 .class public final Lnm0;
-.super Lhf2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lzp1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lhm0;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lnm0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.implements Lgc1;
 
 
 # instance fields
-.field public c:F
+.field public m:Lnc0;
 
-.field public d:F
-
-.field public e:I
-
-.field public f:F
-
-.field public g:I
-
-.field public h:I
-
-.field public i:I
-
-.field public j:I
-
-.field public k:Z
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Le4;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x10
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Le4;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lnm0;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public n:F
 
 
 # virtual methods
-.method public final a()F
-    .locals 0
+.method public final W(Lcn1;Lvm1;J)Lbn1;
+    .locals 5
 
     .line 1
-    iget p0, p0, Lnm0;->f:F
+    invoke-static {p3, p4}, Ls30;->tfhs(J)Z
 
     .line 2
     .line 3
-    return p0
-.end method
-
-.method public final b()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnm0;->e:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final bgdu(I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lnm0;->h:I
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final c()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnm0;->d:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final cjea()F
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnm0;->c:F
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final d()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final describeContents()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final e()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnm0;->h:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final f()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnm0;->g:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final g()Z
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Lnm0;->k:Z
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final getOrder()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final i()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnm0;->j:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final j(I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lnm0;->g:I
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final k()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final l()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final m()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lnm0;->i:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final n()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final rqym()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget p2, p0, Lnm0;->c:F
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
-
     .line 4
+    move-result v0
+
     .line 5
+    if-eqz v0, :cond_2
+
     .line 6
-    iget p2, p0, Lnm0;->d:F
-
     .line 7
-    .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
+    iget-object v0, p0, Lnm0;->m:Lnc0;
 
+    .line 8
     .line 9
+    sget-object v1, Lnc0;->cjea:Lnc0;
+
     .line 10
     .line 11
-    iget p2, p0, Lnm0;->e:I
+    if-eq v0, v1, :cond_2
 
     .line 12
     .line 13
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-static {p3, p4}, Ls30;->a(J)I
 
     .line 14
     .line 15
     .line 16
-    iget p2, p0, Lnm0;->f:F
+    move-result v0
 
     .line 17
+    int-to-float v0, v0
+
     .line 18
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
+    iget v1, p0, Lnm0;->n:F
 
     .line 19
     .line 20
+    mul-float/2addr v0, v1
+
     .line 21
-    iget p2, p0, Lnm0;->g:I
+    invoke-static {v0}, Ljava/lang/Math;->round(F)I
 
     .line 22
     .line 23
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 24
-    .line 25
-    .line 26
-    iget p2, p0, Lnm0;->h:I
+    move-result v0
 
+    .line 25
+    invoke-static {p3, p4}, Ls30;->c(J)I
+
+    .line 26
     .line 27
     .line 28
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    move-result v1
 
     .line 29
+    invoke-static {p3, p4}, Ls30;->a(J)I
+
     .line 30
     .line 31
-    iget p2, p0, Lnm0;->i:I
-
     .line 32
+    move-result v2
+
     .line 33
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    if-ge v0, v1, :cond_0
 
     .line 34
     .line 35
+    move v0, v1
+
     .line 36
-    iget p2, p0, Lnm0;->j:I
+    :cond_0
+    if-le v0, v2, :cond_1
 
     .line 37
     .line 38
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    goto :goto_0
 
     .line 39
+    :cond_1
+    move v2, v0
+
     .line 40
+    :goto_0
+    move v0, v2
+
     .line 41
-    iget-boolean p2, p0, Lnm0;->k:Z
+    goto :goto_1
 
     .line 42
-    .line 43
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+    :cond_2
+    invoke-static {p3, p4}, Ls30;->c(J)I
 
+    .line 43
     .line 44
     .line 45
+    move-result v2
+
     .line 46
-    iget p2, p0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    invoke-static {p3, p4}, Ls30;->a(J)I
 
     .line 47
     .line 48
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 49
-    .line 50
-    .line 51
-    iget p2, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    move-result v0
 
+    .line 50
+    :goto_1
+    invoke-static {p3, p4}, Ls30;->nvkl(J)Z
+
+    .line 51
     .line 52
     .line 53
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    move-result v1
 
     .line 54
+    if-eqz v1, :cond_5
+
     .line 55
     .line 56
-    iget p2, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget-object v1, p0, Lnm0;->m:Lnc0;
 
     .line 57
     .line 58
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    sget-object v3, Lnc0;->mpow:Lnc0;
 
     .line 59
     .line 60
+    if-eq v1, v3, :cond_5
+
     .line 61
-    iget p2, p0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
     .line 62
-    .line 63
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-static {p3, p4}, Ls30;->mpow(J)I
 
+    .line 63
     .line 64
     .line 65
+    move-result v1
+
     .line 66
-    iget p2, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    int-to-float v1, v1
 
     .line 67
+    iget p0, p0, Lnm0;->n:F
+
     .line 68
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 69
-    .line 70
-    .line 71
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+    mul-float/2addr v1, p0
 
+    .line 70
+    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+
+    .line 71
     .line 72
     .line 73
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    move-result p0
 
     .line 74
+    invoke-static {p3, p4}, Ls30;->b(J)I
+
     .line 75
     .line 76
-    return-void
-.end method
+    .line 77
+    move-result v1
 
-.method public final xwzp()I
-    .locals 0
+    .line 78
+    invoke-static {p3, p4}, Ls30;->mpow(J)I
 
-    .line 1
-    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    .line 79
+    .line 80
+    .line 81
+    move-result p3
 
-    .line 2
-    .line 3
-    return p0
+    .line 82
+    if-ge p0, v1, :cond_3
+
+    .line 83
+    .line 84
+    move p0, v1
+
+    .line 85
+    :cond_3
+    if-le p0, p3, :cond_4
+
+    .line 86
+    .line 87
+    goto :goto_2
+
+    .line 88
+    :cond_4
+    move p3, p0
+
+    .line 89
+    :goto_2
+    move p0, p3
+
+    .line 90
+    goto :goto_3
+
+    .line 91
+    :cond_5
+    invoke-static {p3, p4}, Ls30;->b(J)I
+
+    .line 92
+    .line 93
+    .line 94
+    move-result p0
+
+    .line 95
+    invoke-static {p3, p4}, Ls30;->mpow(J)I
+
+    .line 96
+    .line 97
+    .line 98
+    move-result p3
+
+    .line 99
+    move v4, p3
+
+    .line 100
+    move p3, p0
+
+    .line 101
+    move p0, v4
+
+    .line 102
+    :goto_3
+    invoke-static {v2, v0, p3, p0}, Lu30;->xwzp(IIII)J
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-wide p3
+
+    .line 106
+    invoke-interface {p2, p3, p4}, Lvm1;->bgdu(J)Lz42;
+
+    .line 107
+    .line 108
+    .line 109
+    move-result-object p0
+
+    .line 110
+    iget p2, p0, Lz42;->cjea:I
+
+    .line 111
+    .line 112
+    iget p3, p0, Lz42;->mpow:I
+
+    .line 113
+    .line 114
+    new-instance p4, Lzb;
+
+    .line 115
+    .line 116
+    const/4 v0, 0x1
+
+    .line 117
+    invoke-direct {p4, p0, v0}, Lzb;-><init>(Lz42;I)V
+
+    .line 118
+    .line 119
+    .line 120
+    invoke-static {p1, p2, p3, p4}, Lcn1;->I(Lcn1;IILcy0;)Lbn1;
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-object p0
+
+    .line 124
+    return-object p0
 .end method

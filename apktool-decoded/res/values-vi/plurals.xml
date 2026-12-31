@@ -32,6 +32,9 @@
 • và hơn thế nữa…
 Bạn cũng sẽ ủng hộ nhà phát triển. Cảm ơn bạn!"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="other">Đã tìm thấy %d hành động</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="other">%1$d phiên bản</item>
     </plurals>

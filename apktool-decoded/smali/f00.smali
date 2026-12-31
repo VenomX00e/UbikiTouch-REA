@@ -1,395 +1,553 @@
-.class public abstract Lf00;
+.class public final synthetic Lf00;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final xwzp:[Lza;
+# instance fields
+.field public final synthetic a:Landroid/content/Context;
+
+.field public final synthetic b:Leu/toneiv/ubktouch/action/model/MenuActionCommand;
+
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Lh00;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 21
+.method public synthetic constructor <init>(Lh00;Landroid/content/Context;Leu/toneiv/ubktouch/action/model/MenuActionCommand;)V
+    .locals 1
 
     .line 1
-    new-instance v1, Lza;
+    const/4 v0, 0x1
 
     .line 2
+    iput v0, p0, Lf00;->cjea:I
+
     .line 3
-    const-string v0, "(?:^|[\\s;&|(`])rm\\s+(?:-\\S+\\s+)*(?:-[a-z]*r[a-z]*|--recursive)\\s+(?:-\\S+\\s+)*(?:/|/\\*|/system\\S*|/vendor\\S*|/product\\S*|/odm\\S*|/apex\\S*|/data|/data/|/data/\\*|/data/adb\\S*|/data/data\\S*|/data/app\\S*|/data/media\\S*|/data/user\\S*|/sdcard|/sdcard/|/sdcard/\\*|/storage\\S*|/mnt\\S*|~|~/|\\$home\\S*)(?=$|[\\s;&|)`])"
-
     .line 4
-    .line 5
-    sget v2, Lub2;->command_error_blocked_device:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
-    invoke-direct {v1, v0, v2}, Lza;-><init>(Ljava/lang/String;I)V
+    iput-object p1, p0, Lf00;->mpow:Lh00;
 
     .line 8
     .line 9
+    iput-object p2, p0, Lf00;->a:Landroid/content/Context;
+
     .line 10
-    new-instance v2, Lza;
-
     .line 11
-    .line 12
-    const-string v0, "(?:^|[\\s;&|(`])rm\\s(?:[^;&|]*\\s)?/data/adb"
+    iput-object p3, p0, Lf00;->b:Leu/toneiv/ubktouch/action/model/MenuActionCommand;
 
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lh00;Leu/toneiv/ubktouch/action/model/MenuActionCommand;Landroid/content/Context;)V
+    .locals 1
+
+    .line 14
+    const/4 v0, 0x0
+
+    iput v0, p0, Lf00;->cjea:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lf00;->mpow:Lh00;
+
+    iput-object p2, p0, Lf00;->b:Leu/toneiv/ubktouch/action/model/MenuActionCommand;
+
+    iput-object p3, p0, Lf00;->a:Landroid/content/Context;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 11
+
+    .line 1
+    iget v0, p0, Lf00;->cjea:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    iget-object v3, p0, Lf00;->b:Leu/toneiv/ubktouch/action/model/MenuActionCommand;
+
+    .line 6
+    .line 7
+    iget-object v4, p0, Lf00;->a:Landroid/content/Context;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lf00;->mpow:Lh00;
+
+    .line 10
+    .line 11
+    packed-switch v0, :pswitch_data_0
+
+    .line 12
     .line 13
     .line 14
-    sget v3, Lub2;->command_error_blocked_device:I
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->isAdded()Z
 
     .line 15
     .line 16
-    invoke-direct {v2, v0, v3}, Lza;-><init>(Ljava/lang/String;I)V
-
     .line 17
-    .line 18
-    .line 19
-    new-instance v3, Lza;
+    move-result v0
 
+    .line 18
+    if-nez v0, :cond_0
+
+    .line 19
     .line 20
+    goto :goto_0
+
     .line 21
-    const-string v0, "(?:^|[\\s;&|(`])find\\s+(?:/|/\\*|/system\\S*|/vendor\\S*|/product\\S*|/odm\\S*|/apex\\S*|/data|/data/|/data/\\*|/data/adb\\S*|/data/data\\S*|/data/app\\S*|/data/media\\S*|/data/user\\S*|/sdcard|/sdcard/|/sdcard/\\*|/storage\\S*|/mnt\\S*|~|~/|\\$home\\S*)\\s.*(?:-delete|-exec\\s+rm)"
+    :cond_0
+    new-instance v0, Lp7;
 
     .line 22
     .line 23
-    sget v4, Lub2;->command_error_blocked_device:I
+    const/4 v5, 0x3
 
     .line 24
-    .line 25
-    invoke-direct {v3, v0, v4}, Lza;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v5, p0}, Lp7;-><init>(ILjava/lang/Object;)V
 
+    .line 25
     .line 26
     .line 27
-    .line 28
-    new-instance v4, Lza;
+    invoke-static {v4, v3, v1, v0}, Le82;->xwzp(Landroid/content/Context;Leu/toneiv/ubktouch/action/model/MenuActionCommand;ZLd82;)Z
 
+    .line 28
     .line 29
     .line 30
-    const-string v0, "/dev/block|/dev/(?:mmcblk|sd[a-z]|nvme|ufs)"
+    move-result v0
 
     .line 31
+    if-nez v0, :cond_1
+
     .line 32
-    sget v5, Lub2;->command_error_blocked_device:I
-
     .line 33
-    .line 34
-    invoke-direct {v4, v0, v5}, Lza;-><init>(Ljava/lang/String;I)V
+    sget p0, Lqc2;->command_already_running:I
 
+    .line 34
     .line 35
+    invoke-static {v4, p0, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;II)Landroid/widget/Toast;
+
     .line 36
     .line 37
-    new-instance v5, Lza;
-
     .line 38
+    move-result-object p0
+
     .line 39
-    const-string v0, "(?:^|[\\s;&|(`])(?:mkfs\\S*|mke2fs|mkswap|make_ext4fs|blkdiscard|sgdisk|parted|fdisk|flash_image|fastboot)(?=$|[\\s;&|)`])"
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
 
     .line 40
     .line 41
-    sget v6, Lub2;->command_error_blocked_device:I
-
     .line 42
+    goto :goto_0
+
     .line 43
-    invoke-direct {v5, v0, v6}, Lza;-><init>(Ljava/lang/String;I)V
+    :cond_1
+    iget-object p0, p0, Lh00;->q:Landroid/widget/Button;
 
     .line 44
     .line 45
+    if-eqz p0, :cond_2
+
     .line 46
-    new-instance v6, Lza;
-
     .line 47
-    .line 48
-    const-string v0, "(?:^|[\\s;&|(`])dd\\s[^;&|]*\\bof="
+    invoke-virtual {p0, v2}, Landroid/view/View;->setEnabled(Z)V
 
+    .line 48
     .line 49
     .line 50
-    sget v7, Lub2;->command_error_blocked_device:I
+    :cond_2
+    :goto_0
+    return-void
 
     .line 51
-    .line 52
-    invoke-direct {v6, v0, v7}, Lza;-><init>(Ljava/lang/String;I)V
+    :pswitch_0
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->isAdded()Z
 
+    .line 52
     .line 53
     .line 54
+    move-result v0
+
     .line 55
-    new-instance v7, Lza;
+    if-nez v0, :cond_3
 
     .line 56
     .line 57
-    const-string v0, "master_clear|factory_reset|wipe_data|--wipe|(?:^|[\\s;&|(`])recovery\\s"
+    goto/16 :goto_2
 
     .line 58
     .line 59
-    sget v8, Lub2;->command_error_blocked_device:I
+    :cond_3
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->validate()Leu/toneiv/ubktouch/action/model/MenuActionCommand$ValidationResult;
 
     .line 60
     .line 61
-    invoke-direct {v7, v0, v8}, Lza;-><init>(Ljava/lang/String;I)V
-
     .line 62
-    .line 63
-    .line 64
-    new-instance v8, Lza;
+    move-result-object v0
 
+    .line 63
+    invoke-virtual {v0}, Leu/toneiv/ubktouch/action/model/MenuActionCommand$ValidationResult;->isValid()Z
+
+    .line 64
     .line 65
     .line 66
-    const-string v0, "(?:^|[\\s;&|(`])magisk\\s+--remove-modules"
+    move-result v0
 
     .line 67
+    if-nez v0, :cond_4
+
     .line 68
-    sget v9, Lub2;->command_error_blocked_device:I
-
     .line 69
-    .line 70
-    invoke-direct {v8, v0, v9}, Lza;-><init>(Ljava/lang/String;I)V
+    goto/16 :goto_1
 
+    .line 70
     .line 71
+    :cond_4
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getKind()Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
+
     .line 72
     .line 73
-    new-instance v9, Lza;
-
     .line 74
+    move-result-object v0
+
     .line 75
-    const-string v0, "(?:^|[\\s;&|(`])(?:pm|cmd\\s+package)\\s+(?:uninstall|disable|disable-user|hide|suspend)\\s+(?:-\\S+\\s+(?:\\d+\\s+)?)*(?:com\\.android\\.systemui|com\\.android\\.settings|com\\.android\\.phone|com\\.android\\.shell|com\\.android\\.packageinstaller|com\\.google\\.android\\.packageinstaller|com\\.android\\.providers\\.settings|android)(?=$|[\\s;&|)`])"
+    :try_start_0
+    invoke-static {v0}, Lln1;->bgdu(Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;)Ljava/util/ArrayList;
 
     .line 76
     .line 77
-    sget v10, Lub2;->command_error_blocked_device:I
-
     .line 78
+    move-result-object v5
+
     .line 79
-    invoke-direct {v9, v0, v10}, Lza;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
 
     .line 80
     .line 81
     .line 82
-    new-instance v10, Lza;
+    move-result v6
 
     .line 83
+    move v7, v2
+
     .line 84
-    const-string v0, ":\\(\\)\\s*\\{"
+    :cond_5
+    if-ge v7, v6, :cond_6
 
     .line 85
     .line 86
-    sget v11, Lub2;->command_error_blocked_device:I
+    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 87
     .line 88
-    invoke-direct {v10, v0, v11}, Lza;-><init>(Ljava/lang/String;I)V
-
     .line 89
+    move-result-object v8
+
     .line 90
+    add-int/lit8 v7, v7, 0x1
+
     .line 91
-    new-instance v11, Lza;
-
     .line 92
+    check-cast v8, Leu/toneiv/ubktouch/action/model/MenuActionCommand;
+
     .line 93
-    const-string v0, "(?:^|[\\s;&|(`])(?:pm|cmd\\s+package)\\s+(?:uninstall|clear|disable|disable-user|hide|suspend|revoke|reset-permissions)\\s[^;&|]*(?:eu\\.toneiv\\.\\S*|moe\\.shizuku\\.privileged\\.api|com\\.topjohnwu\\.magisk)"
-
     .line 94
-    .line 95
-    sget v12, Lub2;->command_error_blocked_self:I
+    invoke-virtual {v8}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getId()Ljava/lang/String;
 
+    .line 95
     .line 96
     .line 97
-    invoke-direct {v11, v0, v12}, Lza;-><init>(Ljava/lang/String;I)V
+    move-result-object v9
 
     .line 98
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getId()Ljava/lang/String;
+
     .line 99
     .line 100
-    new-instance v12, Lza;
-
     .line 101
+    move-result-object v10
+
     .line 102
-    const-string v0, "(?:^|[\\s;&|(`])(?:am|cmd\\s+activity)\\s+(?:force-stop|kill|crash|stop-app)\\s[^;&|]*(?:eu\\.toneiv\\.\\S*|moe\\.shizuku\\.privileged\\.api|com\\.topjohnwu\\.magisk)"
+    invoke-virtual {v9, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 103
     .line 104
-    sget v13, Lub2;->command_error_blocked_self:I
-
     .line 105
+    move-result v9
+
     .line 106
-    invoke-direct {v12, v0, v13}, Lza;-><init>(Ljava/lang/String;I)V
+    if-nez v9, :cond_5
 
     .line 107
     .line 108
-    .line 109
-    new-instance v13, Lza;
+    invoke-virtual {v8}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getName()Ljava/lang/String;
 
+    .line 109
     .line 110
     .line 111
-    const-string v0, "(?:^|[\\s;&|(`])(?:appops|cmd\\s+appops)\\s+(?:set|reset)\\s[^;&|]*(?:eu\\.toneiv\\.\\S*|moe\\.shizuku\\.privileged\\.api|com\\.topjohnwu\\.magisk)"
+    move-result-object v8
 
     .line 112
-    .line 113
-    sget v14, Lub2;->command_error_blocked_self:I
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getName()Ljava/lang/String;
 
+    .line 113
     .line 114
     .line 115
-    invoke-direct {v13, v0, v14}, Lza;-><init>(Ljava/lang/String;I)V
+    move-result-object v9
 
     .line 116
+    invoke-virtual {v8, v9}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
     .line 117
     .line 118
-    new-instance v14, Lza;
-
     .line 119
+    move-result v8
+
     .line 120
-    const-string v0, "(?:^|[\\s;&|(`])(?:kill|killall|pkill)\\s[^;&|]*(?:shizuku|toneiv)"
+    if-eqz v8, :cond_5
 
     .line 121
     .line 122
-    sget v15, Lub2;->command_error_blocked_self:I
+    goto :goto_1
 
     .line 123
-    .line 124
-    invoke-direct {v14, v0, v15}, Lza;-><init>(Ljava/lang/String;I)V
+    :cond_6
+    new-instance v5, Ljava/lang/StringBuilder;
 
+    .line 124
     .line 125
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
     .line 126
     .line 127
-    new-instance v15, Lza;
-
     .line 128
+    iget-object v0, v0, Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;->storeKeyPrefix:Ljava/lang/String;
+
     .line 129
-    const-string v0, "(?:^|[\\s;&|(`])settings\\s+(?:put|delete|reset)\\s+secure\\s+(?:enabled_accessibility_services|accessibility_enabled)(?=$|[\\s;&|)`])"
-
     .line 130
-    .line 131
-    move-object/from16 v16, v1
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 131
     .line 132
     .line 133
-    sget v1, Lub2;->command_error_blocked_self:I
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getId()Ljava/lang/String;
 
     .line 134
     .line 135
-    invoke-direct {v15, v0, v1}, Lza;-><init>(Ljava/lang/String;I)V
-
     .line 136
-    .line 137
-    .line 138
-    new-instance v0, Lza;
+    move-result-object v0
 
+    .line 137
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 138
     .line 139
     .line 140
-    const-string v1, "(?:^|[\\s;&|(`])settings\\s+reset(?=$|[\\s;&|)`])"
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 141
     .line 142
-    move-object/from16 v17, v2
-
     .line 143
+    move-result-object v0
+
     .line 144
-    sget v2, Lub2;->command_error_blocked_self:I
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->toJson()Lorg/json/JSONObject;
 
     .line 145
     .line 146
-    invoke-direct {v0, v1, v2}, Lza;-><init>(Ljava/lang/String;I)V
-
     .line 147
-    .line 148
-    .line 149
-    new-instance v1, Lza;
+    move-result-object v5
 
+    .line 148
+    invoke-virtual {v5}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+
+    .line 149
     .line 150
     .line 151
-    const-string v2, "(?:^|[\\s;&|(`])settings\\s+(?:put\\s+global\\s+(?:adb_enabled|adb_wifi_enabled|development_settings_enabled)\\s+0|delete\\s+global\\s+(?:adb_enabled|adb_wifi_enabled|development_settings_enabled))(?=$|[\\s;&|)`])"
+    move-result-object v5
 
     .line 152
+    const/4 v6, 0x0
+
     .line 153
-    move-object/from16 v18, v0
+    invoke-static {v6, v0, v5, v2}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 154
     .line 155
-    sget v0, Lub2;->command_error_blocked_self:I
-
     .line 156
-    .line 157
-    invoke-direct {v1, v2, v0}, Lza;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {v3}, Leu/toneiv/ubktouch/action/model/MenuActionCommand;->getId()Ljava/lang/String;
 
+    .line 157
     .line 158
     .line 159
+    move-result-object v0
+
     .line 160
-    new-instance v0, Lza;
+    new-instance v1, Landroid/os/Bundle;
 
     .line 161
     .line 162
-    const-string v2, "(?:^|[\\s;&|(`])(?:setprop|resetprop)\\s+(?:persist\\.)?(?:sys\\.usb\\.config|service\\.adb\\.\\S*)\\s"
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
     .line 163
     .line 164
-    move-object/from16 v19, v1
-
     .line 165
+    const-string v3, "command_id"
+
     .line 166
-    sget v1, Lub2;->command_error_blocked_self:I
-
     .line 167
-    .line 168
-    invoke-direct {v0, v2, v1}, Lza;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {v1, v3, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 168
     .line 169
     .line 170
+    const-string v0, "command_deleted"
+
     .line 171
-    new-instance v1, Lza;
-
     .line 172
-    .line 173
-    const-string v2, "(?:^|[\\s;&|(`])stop\\s+adbd(?=$|[\\s;&|)`])"
+    invoke-virtual {v1, v0, v2}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
 
+    .line 173
     .line 174
     .line 175
-    move-object/from16 v20, v0
+    invoke-virtual {p0}, Landroidx/fragment/app/e;->getParentFragmentManager()Landroidx/fragment/app/m;
 
     .line 176
     .line 177
-    sget v0, Lub2;->command_error_blocked_self:I
-
     .line 178
+    move-result-object v0
+
     .line 179
-    invoke-direct {v1, v2, v0}, Lza;-><init>(Ljava/lang/String;I)V
+    iget-object v3, p0, Lh00;->r:Leu/toneiv/ubktouch/action/model/MenuActionCommand$Kind;
 
     .line 180
     .line 181
+    new-instance v5, Ljava/lang/StringBuilder;
+
     .line 182
-    move-object/from16 v2, v17
-
     .line 183
+    const-string v6, "command_action_dialog_"
+
     .line 184
-    move-object/from16 v17, v19
-
     .line 185
-    .line 186
-    move-object/from16 v19, v1
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 186
     .line 187
     .line 188
-    move-object/from16 v1, v16
+    invoke-virtual {v3}, Ljava/lang/Enum;->name()Ljava/lang/String;
 
     .line 189
     .line 190
-    move-object/from16 v16, v18
-
     .line 191
+    move-result-object v3
+
     .line 192
-    move-object/from16 v18, v20
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 193
     .line 194
-    filled-new-array/range {v1 .. v19}, [Lza;
-
     .line 195
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 196
     .line 197
-    move-result-object v0
-
     .line 198
-    sput-object v0, Lf00;->xwzp:[Lza;
+    move-result-object v3
 
     .line 199
+    invoke-virtual {v0, v3, v1}, Landroidx/fragment/app/m;->R(Ljava/lang/String;Landroid/os/Bundle;)V
+
     .line 200
+    .line 201
+    .line 202
+    invoke-virtual {p0, v2, v2}, Landroidx/fragment/app/mpow;->cjea(ZZ)V
+
+    .line 203
+    .line 204
+    .line 205
+    new-instance p0, Landroid/content/Intent;
+
+    .line 206
+    .line 207
+    const-class v0, Leu/toneiv/ubktouch/service/AccessibleService;
+
+    .line 208
+    .line 209
+    invoke-direct {p0, v4, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 210
+    .line 211
+    .line 212
+    const-string v0, "eu.toneiv.accessibilityservice.action.ACTION_UPDATE_ICON_MENUS"
+
+    .line 213
+    .line 214
+    invoke-virtual {p0, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 215
+    .line 216
+    .line 217
+    move-result-object p0
+
+    .line 218
+    invoke-static {v4, p0}, Ltk;->j0(Landroid/content/Context;Landroid/content/Intent;)V
+
+    .line 219
+    .line 220
+    .line 221
+    goto :goto_2
+
+    .line 222
+    :catch_0
+    :goto_1
+    sget p0, Lqc2;->command_error_save:I
+
+    .line 223
+    .line 224
+    invoke-static {v4, p0, v1}, Landroid/widget/Toast;->makeText(Landroid/content/Context;II)Landroid/widget/Toast;
+
+    .line 225
+    .line 226
+    .line 227
+    move-result-object p0
+
+    .line 228
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
+
+    .line 229
+    .line 230
+    .line 231
+    :goto_2
     return-void
+
+    .line 232
+    nop
+
+    .line 233
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

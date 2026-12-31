@@ -1,143 +1,78 @@
 .class public final Lqg3;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Lp1;
+
+# static fields
+.field public static final tfhs:Lf62;
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public nvkl:Ltv1;
 
-.field public final synthetic mpow:Ley;
+.field public rqym:Ltv1;
+
+.field public xwzp:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ley;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lqg3;->cjea:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lqg3;->mpow:Ley;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final tfhs(Landroid/view/View;)Z
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    iget v0, p0, Lqg3;->cjea:I
+    new-instance v0, Lf62;
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    const/16 v1, 0x14
 
     .line 4
-    iget-object p0, p0, Lqg3;->mpow:Ley;
-
     .line 5
-    .line 6
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {v0, v1}, Lf62;-><init>(I)V
 
+    .line 6
     .line 7
     .line 8
+    sput-object v0, Lqg3;->tfhs:Lf62;
+
     .line 9
-    check-cast p1, Landroidx/viewpager2/widget/ViewPager2;
+    .line 10
+    return-void
+.end method
+
+.method public static xwzp()Lqg3;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lqg3;->tfhs:Lf62;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lf62;->xwzp()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lqg3;
+
+    .line 8
+    .line 9
+    if-nez v0, :cond_0
 
     .line 10
     .line 11
-    invoke-virtual {p1}, Landroidx/viewpager2/widget/ViewPager2;->getCurrentItem()I
+    new-instance v0, Lqg3;
 
     .line 12
     .line 13
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 14
-    move-result p1
-
     .line 15
-    sub-int/2addr p1, v1
-
     .line 16
-    iget-object p0, p0, Ley;->c:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    check-cast p0, Landroidx/viewpager2/widget/ViewPager2;
-
-    .line 19
-    .line 20
-    iget-boolean v0, p0, Landroidx/viewpager2/widget/ViewPager2;->p:Z
-
-    .line 21
-    .line 22
-    if-eqz v0, :cond_0
-
-    .line 23
-    .line 24
-    invoke-virtual {p0, p1, v1}, Landroidx/viewpager2/widget/ViewPager2;->nvkl(IZ)V
-
-    .line 25
-    .line 26
-    .line 27
     :cond_0
-    return v1
-
-    .line 28
-    :pswitch_0
-    check-cast p1, Landroidx/viewpager2/widget/ViewPager2;
-
-    .line 29
-    .line 30
-    invoke-virtual {p1}, Landroidx/viewpager2/widget/ViewPager2;->getCurrentItem()I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p1
-
-    .line 34
-    add-int/2addr p1, v1
-
-    .line 35
-    iget-object p0, p0, Ley;->c:Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    check-cast p0, Landroidx/viewpager2/widget/ViewPager2;
-
-    .line 38
-    .line 39
-    iget-boolean v0, p0, Landroidx/viewpager2/widget/ViewPager2;->p:Z
-
-    .line 40
-    .line 41
-    if-eqz v0, :cond_1
-
-    .line 42
-    .line 43
-    invoke-virtual {p0, p1, v1}, Landroidx/viewpager2/widget/ViewPager2;->nvkl(IZ)V
-
-    .line 44
-    .line 45
-    .line 46
-    :cond_1
-    return v1
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

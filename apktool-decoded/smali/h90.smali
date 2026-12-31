@@ -1,196 +1,161 @@
-.class public abstract synthetic Lh90;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lh90;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final synthetic xwzp:[I
+# instance fields
+.field public final synthetic bgdu:Landroid/view/ViewPropertyAnimator;
+
+.field public final synthetic cjea:Ll90;
+
+.field public final synthetic nvkl:Landroid/view/View;
+
+.field public final synthetic rqym:I
+
+.field public final synthetic tfhs:I
+
+.field public final synthetic xwzp:Landroidx/recyclerview/widget/mpow;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Ll90;Landroidx/recyclerview/widget/mpow;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Lte1;->values()[Lte1;
+    iput-object p1, p0, Lh90;->cjea:Ll90;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    iput-object p2, p0, Lh90;->xwzp:Landroidx/recyclerview/widget/mpow;
 
+    .line 4
     .line 5
-    array-length v0, v0
+    iput p3, p0, Lh90;->rqym:I
 
     .line 6
-    new-array v0, v0, [I
+    .line 7
+    iput-object p4, p0, Lh90;->nvkl:Landroid/view/View;
+
+    .line 8
+    .line 9
+    iput p5, p0, Lh90;->tfhs:I
+
+    .line 10
+    .line 11
+    iput-object p6, p0, Lh90;->bgdu:Landroid/view/ViewPropertyAnimator;
+
+    .line 12
+    .line 13
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 2
+
+    .line 1
+    iget p1, p0, Lh90;->rqym:I
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    iget-object v1, p0, Lh90;->nvkl:Landroid/view/View;
+
+    .line 5
+    .line 6
+    if-eqz p1, :cond_0
 
     .line 7
     .line 8
-    :try_start_0
-    sget-object v1, Lte1;->ON_CREATE:Lte1;
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationX(F)V
 
     .line 9
     .line 10
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
     .line 11
+    :cond_0
+    iget p0, p0, Lh90;->tfhs:I
+
     .line 12
     .line 13
-    move-result v1
+    if-eqz p0, :cond_1
 
     .line 14
-    const/4 v2, 0x1
-
     .line 15
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationY(F)V
 
     .line 16
     .line 17
-    :catch_0
-    :try_start_1
-    sget-object v1, Lte1;->ON_START:Lte1;
+    .line 18
+    :cond_1
+    return-void
+.end method
 
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lh90;->bgdu:Landroid/view/ViewPropertyAnimator;
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p1, p0, Lh90;->cjea:Ll90;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lh90;->xwzp:Landroidx/recyclerview/widget/mpow;
+
+    .line 10
+    .line 11
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/tfhs;->nvkl(Landroidx/recyclerview/widget/mpow;)V
+
+    .line 12
+    .line 13
+    .line 14
+    iget-object v0, p1, Ll90;->i:Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 17
     .line 18
     .line 19
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {p1}, Ll90;->b()V
 
     .line 20
     .line 21
     .line 22
-    move-result v1
+    return-void
+.end method
 
-    .line 23
-    const/4 v2, 0x2
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 0
 
-    .line 24
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    .line 1
+    iget-object p0, p0, Lh90;->cjea:Ll90;
 
-    .line 25
-    .line 26
-    :catch_1
-    :try_start_2
-    sget-object v1, Lte1;->ON_RESUME:Lte1;
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 27
-    .line 28
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    const/4 v2, 0x3
-
-    .line 33
-    aput v2, v0, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 34
-    .line 35
-    :catch_2
-    :try_start_3
-    sget-object v1, Lte1;->ON_PAUSE:Lte1;
-
-    .line 36
-    .line 37
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v1
-
-    .line 41
-    const/4 v2, 0x4
-
-    .line 42
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
-    .line 43
-    .line 44
-    :catch_3
-    :try_start_4
-    sget-object v1, Lte1;->ON_STOP:Lte1;
-
-    .line 45
-    .line 46
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v1
-
-    .line 50
-    const/4 v2, 0x5
-
-    .line 51
-    aput v2, v0, v1
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
-    .line 52
-    .line 53
-    :catch_4
-    :try_start_5
-    sget-object v1, Lte1;->ON_DESTROY:Lte1;
-
-    .line 54
-    .line 55
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result v1
-
-    .line 59
-    const/4 v2, 0x6
-
-    .line 60
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
-    .line 61
-    .line 62
-    :catch_5
-    :try_start_6
-    sget-object v1, Lte1;->ON_ANY:Lte1;
-
-    .line 63
-    .line 64
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 65
-    .line 66
-    .line 67
-    move-result v1
-
-    .line 68
-    const/4 v2, 0x7
-
-    .line 69
-    aput v2, v0, v1
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
-
-    .line 70
-    .line 71
-    :catch_6
-    sput-object v0, Lh90;->xwzp:[I
-
-    .line 72
-    .line 73
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

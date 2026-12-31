@@ -1,291 +1,124 @@
-.class public Lfh2;
-.super Landroid/app/Fragment;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lfh2;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lfh2$xwzp;
-    }
-.end annotation
-
-
-# static fields
-.field public static final synthetic mpow:I
+# interfaces
+.implements Ljava/io/Serializable;
 
 
 # instance fields
-.field public cjea:Lef1;
+.field public final synthetic cjea:I
+
+.field public mpow:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
+.method public synthetic constructor <init>()V
+    .locals 1
+
+    .line 17
+    const/4 v0, 0x0
+
+    iput v0, p0, Lfh2;->cjea:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Landroid/app/Fragment;-><init>()V
+    const/4 v0, 0x1
 
     .line 2
+    iput v0, p0, Lfh2;->cjea:I
+
     .line 3
     .line 4
+    invoke-static {p1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
+    iput-object p1, p0, Lfh2;->mpow:Ljava/lang/Object;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onActivityCreated(Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/app/Fragment;->onActivityCreated(Landroid/os/Bundle;)V
-
-    .line 2
-    .line 3
-    .line 4
-    sget-object p1, Lte1;->ON_CREATE:Lte1;
-
-    .line 5
-    .line 6
-    invoke-virtual {p0, p1}, Lfh2;->xwzp(Lte1;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public final onDestroy()V
+.method public final toString()Ljava/lang/String;
     .locals 1
 
     .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onDestroy()V
+    iget v0, p0, Lfh2;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    sget-object v0, Lte1;->ON_DESTROY:Lte1;
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
-    invoke-virtual {p0, v0}, Lfh2;->xwzp(Lte1;)V
+    iget-object p0, p0, Lfh2;->mpow:Ljava/lang/Object;
 
     .line 7
     .line 8
-    .line 9
-    const/4 v0, 0x0
-
-    .line 10
-    iput-object v0, p0, Lfh2;->cjea:Lef1;
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final onPause()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onPause()V
-
-    .line 2
-    .line 3
-    .line 4
-    sget-object v0, Lte1;->ON_PAUSE:Lte1;
-
-    .line 5
-    .line 6
-    invoke-virtual {p0, v0}, Lfh2;->xwzp(Lte1;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public final onResume()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onResume()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lfh2;->cjea:Lef1;
-
-    .line 5
-    .line 6
-    if-eqz v0, :cond_0
-
-    .line 7
-    .line 8
-    iget-object v0, v0, Lef1;->mpow:Ljava/lang/Object;
+    check-cast p0, Ljava/util/regex/Pattern;
 
     .line 9
     .line 10
-    check-cast v0, Lk72;
+    invoke-virtual {p0}, Ljava/util/regex/Pattern;->toString()Ljava/lang/String;
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lk72;->xwzp()V
-
     .line 13
+    move-result-object p0
+
     .line 14
-    .line 15
-    :cond_0
-    sget-object v0, Lte1;->ON_RESUME:Lte1;
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, v0}, Lfh2;->xwzp(Lte1;)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
-.end method
-
-.method public final onStart()V
-    .locals 3
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onStart()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lfh2;->cjea:Lef1;
-
-    .line 5
-    .line 6
-    if-eqz v0, :cond_0
-
-    .line 7
-    .line 8
-    iget-object v0, v0, Lef1;->mpow:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    check-cast v0, Lk72;
-
-    .line 11
-    .line 12
-    iget v1, v0, Lk72;->cjea:I
-
-    .line 13
-    .line 14
-    const/4 v2, 0x1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 15
-    add-int/2addr v1, v2
-
     .line 16
-    iput v1, v0, Lk72;->cjea:I
-
     .line 17
+    return-object p0
+
     .line 18
-    if-ne v1, v2, :cond_0
+    :pswitch_0
+    iget-object p0, p0, Lfh2;->mpow:Ljava/lang/Object;
 
     .line 19
     .line 20
-    iget-boolean v1, v0, Lk72;->b:Z
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
     .line 21
     .line 22
-    if-eqz v1, :cond_0
-
     .line 23
-    .line 24
-    iget-object v1, v0, Lk72;->d:Ldf1;
-
-    .line 25
-    .line 26
-    sget-object v2, Lte1;->ON_START:Lte1;
-
-    .line 27
-    .line 28
-    invoke-virtual {v1, v2}, Ldf1;->bgdu(Lte1;)V
-
-    .line 29
-    .line 30
-    .line 31
-    const/4 v1, 0x0
-
-    .line 32
-    iput-boolean v1, v0, Lk72;->b:Z
-
-    .line 33
-    .line 34
-    :cond_0
-    sget-object v0, Lte1;->ON_START:Lte1;
-
-    .line 35
-    .line 36
-    invoke-virtual {p0, v0}, Lfh2;->xwzp(Lte1;)V
-
-    .line 37
-    .line 38
-    .line 39
-    return-void
-.end method
-
-.method public final onStop()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onStop()V
-
-    .line 2
-    .line 3
-    .line 4
-    sget-object v0, Lte1;->ON_STOP:Lte1;
-
-    .line 5
-    .line 6
-    invoke-virtual {p0, v0}, Lfh2;->xwzp(Lte1;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public final xwzp(Lte1;)V
-    .locals 2
-
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 2
-    .line 3
-    const/16 v1, 0x1d
-
-    .line 4
-    .line 5
-    if-ge v0, v1, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {p0}, Landroid/app/Fragment;->getActivity()Landroid/app/Activity;
-
-    .line 8
-    .line 9
-    .line 10
     move-result-object p0
 
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 24
+    return-object p0
 
-    .line 12
-    .line 13
-    .line 14
-    invoke-static {p0, p1}, Ldh2;->xwzp(Landroid/app/Activity;Lte1;)V
-
-    .line 15
-    .line 16
-    .line 17
-    :cond_0
-    return-void
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

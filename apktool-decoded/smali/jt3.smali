@@ -1,212 +1,97 @@
 .class public final Ljt3;
-.super Lir3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field private static final zzb:Ljt3;
-
-
-# instance fields
-.field private zzd:I
-
-.field private zze:I
-
-.field private zzf:Ljava/lang/String;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljt3;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljt3;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Ljt3;->zzb:Ljt3;
-
-    .line 7
-    .line 8
-    const-class v1, Ljt3;
-
-    .line 9
-    .line 10
-    invoke-static {v1, v0}, Lir3;->cjea(Ljava/lang/Class;Lir3;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Lir3;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const-string v0, ""
-
-    .line 5
-    .line 6
-    iput-object v0, p0, Ljt3;->zzf:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+# interfaces
+.implements Ljava/security/PrivilegedExceptionAction;
 
 
 # virtual methods
-.method public final c(I)Ljava/lang/Object;
-    .locals 2
+.method public final bridge synthetic run()Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    const-class p0, Lsun/misc/Unsafe;
 
     .line 2
     .line 3
-    if-eqz p1, :cond_4
+    invoke-virtual {p0}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
 
     .line 4
     .line 5
-    const/4 p0, 0x2
-
     .line 6
-    if-eq p1, p0, :cond_3
+    move-result-object v0
 
     .line 7
+    array-length v1, v0
+
     .line 8
-    const/4 p0, 0x3
+    const/4 v2, 0x0
 
     .line 9
-    if-eq p1, p0, :cond_2
+    :goto_0
+    const/4 v3, 0x0
 
     .line 10
-    .line 11
-    const/4 p0, 0x4
+    if-ge v2, v1, :cond_1
 
+    .line 11
     .line 12
-    if-eq p1, p0, :cond_1
+    aget-object v4, v0, v2
 
     .line 13
     .line 14
-    const/4 p0, 0x5
+    const/4 v5, 0x1
 
     .line 15
-    if-ne p1, p0, :cond_0
+    invoke-virtual {v4, v5}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 16
     .line 17
-    sget-object p0, Ljt3;->zzb:Ljt3;
-
     .line 18
+    invoke-virtual {v4, v3}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 19
-    return-object p0
-
     .line 20
-    :cond_0
-    const/4 p0, 0x0
-
     .line 21
-    throw p0
+    move-result-object v3
 
     .line 22
-    :cond_1
-    new-instance p0, Lbq3;
+    invoke-virtual {p0, v3}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
 
     .line 23
     .line 24
-    sget-object p1, Ljt3;->zzb:Ljt3;
-
     .line 25
+    move-result v4
+
     .line 26
-    invoke-direct {p0, p1}, Lhr3;-><init>(Lir3;)V
+    if-eqz v4, :cond_0
 
     .line 27
     .line 28
+    invoke-virtual {p0, v3}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 29
-    return-object p0
-
     .line 30
-    :cond_2
-    new-instance p0, Ljt3;
-
     .line 31
+    move-result-object p0
+
     .line 32
-    invoke-direct {p0}, Ljt3;-><init>()V
+    check-cast p0, Lsun/misc/Unsafe;
 
     .line 33
     .line 34
-    .line 35
     return-object p0
+
+    .line 35
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
 
     .line 36
-    :cond_3
-    sget-object p0, Lsq3;->a:Lsq3;
-
     .line 37
+    goto :goto_0
+
     .line 38
-    const-string p1, "zzf"
-
-    .line 39
-    .line 40
-    const-string v0, "zzd"
-
-    .line 41
-    .line 42
-    const-string v1, "zze"
-
-    .line 43
-    .line 44
-    filled-new-array {v0, v1, p0, p1}, [Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p0
-
-    .line 48
-    sget-object p1, Ljt3;->zzb:Ljt3;
-
-    .line 49
-    .line 50
-    new-instance v0, Las3;
-
-    .line 51
-    .line 52
-    const-string v1, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001\u180c\u0000\u0002\u1008\u0001"
-
-    .line 53
-    .line 54
-    invoke-direct {v0, p1, v1, p0}, Las3;-><init>(Lvq3;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 55
-    .line 56
-    .line 57
-    return-object v0
-
-    .line 58
-    :cond_4
-    const/4 p0, 0x1
-
-    .line 59
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object p0
-
-    .line 63
-    return-object p0
+    :cond_1
+    return-object v3
 .end method

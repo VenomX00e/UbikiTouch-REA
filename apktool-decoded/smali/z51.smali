@@ -1,179 +1,176 @@
-.class public abstract Lz51;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lz51;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final synthetic rqym:I
+# instance fields
+.field public final synthetic bgdu:La61;
 
-.field public static final xwzp:J
+.field public final synthetic nvkl:I
+
+.field public final synthetic rqym:Landroid/widget/TextView;
+
+.field public final synthetic tfhs:Landroid/widget/TextView;
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(La61;ILandroid/widget/TextView;ILandroid/widget/TextView;)V
+    .locals 0
 
     .line 1
-    const/high16 v0, 0x7fc00000    # Float.NaN
+    iput-object p1, p0, Lz51;->bgdu:La61;
 
     .line 2
     .line 3
-    invoke-static {v0, v0}, Lz51;->xwzp(FF)J
+    iput p2, p0, Lz51;->xwzp:I
 
     .line 4
     .line 5
-    .line 6
-    move-result-wide v0
+    iput-object p3, p0, Lz51;->rqym:Landroid/widget/TextView;
 
+    .line 6
     .line 7
-    sput-wide v0, Lz51;->xwzp:J
+    iput p4, p0, Lz51;->nvkl:I
 
     .line 8
     .line 9
+    iput-object p5, p0, Lz51;->tfhs:Landroid/widget/TextView;
+
+    .line 10
+    .line 11
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method
 
-.method public static rqym(J)Ljava/lang/String;
+
+# virtual methods
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 3
 
     .line 1
-    const/16 v0, 0x20
+    iget p1, p0, Lz51;->xwzp:I
 
     .line 2
     .line 3
-    shr-long v0, p0, v0
+    iget-object v0, p0, Lz51;->bgdu:La61;
 
     .line 4
     .line 5
-    long-to-int v0, v0
+    iput p1, v0, La61;->g:I
 
     .line 6
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
     .line 7
-    .line 8
-    .line 9
-    move-result v0
+    const/4 p1, 0x0
 
+    .line 8
+    iput-object p1, v0, La61;->e:Landroid/animation/AnimatorSet;
+
+    .line 9
     .line 10
-    const-wide v1, 0xffffffffL
+    iget-object v1, p0, Lz51;->rqym:Landroid/widget/TextView;
 
     .line 11
     .line 12
+    if-eqz v1, :cond_0
+
     .line 13
     .line 14
+    const/4 v2, 0x4
+
     .line 15
-    and-long/2addr p0, v1
+    invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
     .line 16
-    long-to-int p0, p0
-
     .line 17
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
     .line 18
+    iget v1, p0, Lz51;->nvkl:I
+
     .line 19
     .line 20
-    move-result p0
+    const/4 v2, 0x1
 
     .line 21
-    new-instance p1, Ljava/lang/StringBuilder;
+    if-ne v1, v2, :cond_0
 
     .line 22
     .line 23
-    const-string v1, "InlineDensity(density="
+    iget-object v0, v0, La61;->k:Landroidx/appcompat/widget/AppCompatTextView;
 
     .line 24
     .line 25
-    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eqz v0, :cond_0
 
     .line 26
     .line 27
-    .line 28
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
+    .line 28
     .line 29
     .line 30
+    :cond_0
+    iget-object p0, p0, Lz51;->tfhs:Landroid/widget/TextView;
+
     .line 31
-    const-string v0, ", fontScale="
-
     .line 32
+    if-eqz p0, :cond_1
+
     .line 33
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 34
-    .line 35
-    .line 36
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    const/4 p1, 0x0
 
+    .line 35
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 36
     .line 37
     .line 38
+    const/high16 p1, 0x3f800000    # 1.0f
+
     .line 39
-    const-string p0, ")"
-
     .line 40
-    .line 41
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
+    .line 41
     .line 42
     .line 43
-    .line 44
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p0
-
-    .line 48
-    return-object p0
+    :cond_1
+    return-void
 .end method
 
-.method public static xwzp(FF)J
-    .locals 4
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 0
 
     .line 1
-    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
+    iget-object p0, p0, Lz51;->tfhs:Landroid/widget/TextView;
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
+    if-eqz p0, :cond_0
 
+    .line 4
     .line 5
-    int-to-long v0, p0
+    const/4 p1, 0x0
 
     .line 6
-    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     .line 7
     .line 8
     .line 9
-    move-result p0
+    const/4 p1, 0x0
 
     .line 10
-    int-to-long p0, p0
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 11
-    const/16 v2, 0x20
-
     .line 12
     .line 13
-    shl-long/2addr v0, v2
-
-    .line 14
-    const-wide v2, 0xffffffffL
-
-    .line 15
-    .line 16
-    .line 17
-    .line 18
-    .line 19
-    and-long/2addr p0, v2
-
-    .line 20
-    or-long/2addr p0, v0
-
-    .line 21
-    return-wide p0
+    :cond_0
+    return-void
 .end method

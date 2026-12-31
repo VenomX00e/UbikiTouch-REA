@@ -1,193 +1,220 @@
-.class public final Lzx2;
+.class public abstract synthetic Lzx2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/os/Parcelable;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lzx2;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-
-# instance fields
-.field public a:I
-
-.field public b:[I
-
-.field public c:I
-
-.field public cjea:I
-
-.field public d:[I
-
-.field public e:Ljava/util/ArrayList;
-
-.field public f:Z
-
-.field public g:Z
-
-.field public h:Z
-
-.field public mpow:I
+.field public static final synthetic xwzp:[I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 3
 
     .line 1
-    new-instance v0, Lx02;
+    invoke-static {}, Leu/toneiv/preference/AppSettings;->values()[Leu/toneiv/preference/AppSettings;
 
     .line 2
     .line 3
-    const/16 v1, 0xd
-
     .line 4
+    move-result-object v0
+
     .line 5
-    invoke-direct {v0, v1}, Lx02;-><init>(I)V
+    array-length v0, v0
 
     .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lzx2;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final describeContents()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget p2, p0, Lzx2;->cjea:I
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget p2, p0, Lzx2;->mpow:I
+    new-array v0, v0, [I
 
     .line 7
     .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    sput-object v0, Lzx2;->xwzp:[I
 
     .line 9
     .line 10
+    :try_start_0
+    sget-object v1, Leu/toneiv/preference/AppSettings;->MENU_LONG_PRESS_SOUND:Leu/toneiv/preference/AppSettings;
+
     .line 11
-    iget p2, p0, Lzx2;->a:I
-
     .line 12
-    .line 13
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
+    .line 13
     .line 14
     .line 15
+    move-result v1
+
     .line 16
-    iget p2, p0, Lzx2;->a:I
+    const/4 v2, 0x1
 
     .line 17
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 18
-    if-lez p2, :cond_0
-
     .line 19
+    :catch_0
+    :try_start_1
+    sget-object v0, Lzx2;->xwzp:[I
+
     .line 20
-    iget-object p2, p0, Lzx2;->b:[I
-
     .line 21
-    .line 22
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
+    sget-object v1, Leu/toneiv/preference/AppSettings;->MENU_SHORT_PRESS_SOUND:Leu/toneiv/preference/AppSettings;
 
+    .line 22
     .line 23
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
     .line 24
     .line 25
-    :cond_0
-    iget p2, p0, Lzx2;->c:I
-
     .line 26
+    move-result v1
+
     .line 27
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    const/4 v2, 0x2
 
     .line 28
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
     .line 29
     .line 30
-    iget p2, p0, Lzx2;->c:I
+    :catch_1
+    :try_start_2
+    sget-object v0, Lzx2;->xwzp:[I
 
     .line 31
     .line 32
-    if-lez p2, :cond_1
+    sget-object v1, Leu/toneiv/preference/AppSettings;->TRIGGER_LONG_PRESS_SOUND:Leu/toneiv/preference/AppSettings;
 
     .line 33
     .line 34
-    iget-object p2, p0, Lzx2;->d:[I
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 35
     .line 36
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
-
     .line 37
+    move-result v1
+
     .line 38
+    const/4 v2, 0x3
+
     .line 39
-    :cond_1
-    iget-boolean p2, p0, Lzx2;->f:Z
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
 
     .line 40
     .line 41
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    :catch_2
+    :try_start_3
+    sget-object v0, Lzx2;->xwzp:[I
 
     .line 42
     .line 43
+    sget-object v1, Leu/toneiv/preference/AppSettings;->TRIGGER_SHORT_PRESS_SOUND:Leu/toneiv/preference/AppSettings;
+
     .line 44
-    iget-boolean p2, p0, Lzx2;->g:Z
-
     .line 45
-    .line 46
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
+    .line 46
     .line 47
     .line 48
+    move-result v1
+
     .line 49
-    iget-boolean p2, p0, Lzx2;->h:Z
+    const/4 v2, 0x4
 
     .line 50
-    .line 51
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    aput v2, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
 
+    .line 51
     .line 52
+    :catch_3
+    :try_start_4
+    sget-object v0, Lzx2;->xwzp:[I
+
     .line 53
     .line 54
-    iget-object p0, p0, Lzx2;->e:Ljava/util/ArrayList;
+    sget-object v1, Leu/toneiv/preference/AppSettings;->TRIGGER_DOUBLE_CLICK_SOUND:Leu/toneiv/preference/AppSettings;
 
     .line 55
     .line 56
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeList(Ljava/util/List;)V
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 57
     .line 58
     .line 59
+    move-result v1
+
+    .line 60
+    const/4 v2, 0x5
+
+    .line 61
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    .line 62
+    .line 63
+    :catch_4
+    :try_start_5
+    sget-object v0, Lzx2;->xwzp:[I
+
+    .line 64
+    .line 65
+    sget-object v1, Leu/toneiv/preference/AppSettings;->CURSOR_LONG_PRESS_SOUND:Leu/toneiv/preference/AppSettings;
+
+    .line 66
+    .line 67
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
+
+    .line 71
+    const/4 v2, 0x6
+
+    .line 72
+    aput v2, v0, v1
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
+    .line 73
+    .line 74
+    :catch_5
+    :try_start_6
+    sget-object v0, Lzx2;->xwzp:[I
+
+    .line 75
+    .line 76
+    sget-object v1, Leu/toneiv/preference/AppSettings;->CURSOR_SHORT_PRESS_SOUND:Leu/toneiv/preference/AppSettings;
+
+    .line 77
+    .line 78
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v1
+
+    .line 82
+    const/4 v2, 0x7
+
+    .line 83
+    aput v2, v0, v1
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+
+    .line 84
+    .line 85
+    :catch_6
     return-void
 .end method

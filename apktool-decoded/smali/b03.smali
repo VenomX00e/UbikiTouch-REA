@@ -1,133 +1,50 @@
-.class public final Lb03;
+.class public abstract synthetic Lb03;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final bgdu:Landroid/widget/ImageView;
-
-.field public final nvkl:Landroid/widget/ImageView;
-
-.field public final rqym:Landroid/widget/TextView;
-
-.field public final tfhs:Landroid/widget/ImageView;
-
-.field public final xwzp:Landroid/widget/TextView;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 1
+.method public static bridge synthetic nvkl(Landroid/view/WindowInsets;I)Ljava/util/List;
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0, p1}, Landroid/view/WindowInsets;->getBoundingRectsIgnoringVisibility(I)Ljava/util/List;
 
     .line 2
     .line 3
     .line 4
-    const v0, 0x1020014
+    move-result-object p0
 
     .line 5
-    .line 6
-    .line 7
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    return-object p0
+.end method
 
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
+.method public static bridge synthetic rqym(Landroid/text/StaticLayout$Builder;)V
+    .locals 1
 
-    .line 11
-    check-cast v0, Landroid/widget/TextView;
+    .line 1
+    const/4 v0, 0x0
 
-    .line 12
-    .line 13
-    iput-object v0, p0, Lb03;->xwzp:Landroid/widget/TextView;
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/text/StaticLayout$Builder;->setUseBoundsForWidth(Z)Landroid/text/StaticLayout$Builder;
 
-    .line 14
-    .line 15
-    const v0, 0x1020015
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    check-cast v0, Landroid/widget/TextView;
-
-    .line 23
-    .line 24
-    iput-object v0, p0, Lb03;->rqym:Landroid/widget/TextView;
-
-    .line 25
-    .line 26
-    const v0, 0x1020007
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v0
-
-    .line 33
-    check-cast v0, Landroid/widget/ImageView;
-
-    .line 34
-    .line 35
-    iput-object v0, p0, Lb03;->nvkl:Landroid/widget/ImageView;
-
-    .line 36
-    .line 37
-    const v0, 0x1020008
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v0
-
-    .line 44
-    check-cast v0, Landroid/widget/ImageView;
-
-    .line 45
-    .line 46
-    iput-object v0, p0, Lb03;->tfhs:Landroid/widget/ImageView;
-
-    .line 47
-    .line 48
-    sget v0, Lpa2;->edit_query:I
-
-    .line 49
-    .line 50
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object p1
-
-    .line 54
-    check-cast p1, Landroid/widget/ImageView;
-
-    .line 55
-    .line 56
-    iput-object p1, p0, Lb03;->bgdu:Landroid/widget/ImageView;
-
-    .line 57
-    .line 58
+    .line 3
+    .line 4
+    .line 5
     return-void
+.end method
+
+.method public static bridge synthetic xwzp(Landroid/view/WindowInsets;I)Ljava/util/List;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/WindowInsets;->getBoundingRects(I)Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

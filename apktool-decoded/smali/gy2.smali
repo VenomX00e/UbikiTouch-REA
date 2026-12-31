@@ -1,387 +1,312 @@
 .class public final Lgy2;
-.super Lv03;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lvx0;
+.implements Landroid/text/TextWatcher;
+.implements Landroid/text/SpanWatcher;
 
 
 # instance fields
-.field public b:I
+.field public final cjea:Ljava/lang/Object;
 
-.field public synthetic c:Lbn0;
-
-.field public synthetic d:I
-
-.field public final synthetic e:Lhy2;
+.field public final mpow:Ljava/util/concurrent/atomic/AtomicInteger;
 
 
 # direct methods
-.method public constructor <init>(Lhy2;Lq40;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lgy2;->e:Lhy2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 p1, 0x3
-
     .line 4
-    invoke-direct {p0, p1, p2}, Lv03;-><init>(ILq40;)V
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 5
     .line 6
+    const/4 v1, 0x0
+
     .line 7
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Lgy2;->mpow:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 11
+    .line 12
+    iput-object p1, p0, Lgy2;->cjea:Ljava/lang/Object;
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lq50;->cjea:Lq50;
+    iget-object p0, p0, Lgy2;->cjea:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget v1, p0, Lgy2;->b:I
+    check-cast p0, Landroid/text/TextWatcher;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-interface {p0, p1}, Landroid/text/TextWatcher;->afterTextChanged(Landroid/text/Editable;)V
 
     .line 6
-    const/4 v3, 0x5
-
     .line 7
-    const/4 v4, 0x4
-
     .line 8
-    const/4 v5, 0x3
-
-    .line 9
-    const/4 v6, 0x2
-
-    .line 10
-    const/4 v7, 0x1
-
-    .line 11
-    if-eqz v1, :cond_5
-
-    .line 12
-    .line 13
-    if-eq v1, v7, :cond_4
-
-    .line 14
-    .line 15
-    if-eq v1, v6, :cond_3
-
-    .line 16
-    .line 17
-    if-eq v1, v5, :cond_2
-
-    .line 18
-    .line 19
-    if-eq v1, v4, :cond_1
-
-    .line 20
-    .line 21
-    if-ne v1, v3, :cond_0
-
-    .line 22
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
-
-    .line 25
-    .line 26
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-object v2
-
-    .line 30
-    :cond_1
-    iget-object v1, p0, Lgy2;->c:Lbn0;
-
-    .line 31
-    .line 32
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
-
-    .line 33
-    .line 34
-    .line 35
-    goto :goto_3
-
-    .line 36
-    :cond_2
-    iget-object v1, p0, Lgy2;->c:Lbn0;
-
-    .line 37
-    .line 38
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
-
-    .line 39
-    .line 40
-    .line 41
-    goto :goto_2
-
-    .line 42
-    :cond_3
-    iget-object v1, p0, Lgy2;->c:Lbn0;
-
-    .line 43
-    .line 44
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
-
-    .line 45
-    .line 46
-    .line 47
-    goto :goto_1
-
-    .line 48
-    :cond_4
-    :goto_0
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
-
-    .line 49
-    .line 50
-    .line 51
-    goto :goto_5
-
-    .line 52
-    :cond_5
-    invoke-static {p1}, Lpq3;->M(Ljava/lang/Object;)V
-
-    .line 53
-    .line 54
-    .line 55
-    iget-object v1, p0, Lgy2;->c:Lbn0;
-
-    .line 56
-    .line 57
-    iget p1, p0, Lgy2;->d:I
-
-    .line 58
-    .line 59
-    if-lez p1, :cond_6
-
-    .line 60
-    .line 61
-    sget-object p1, Lkt2;->cjea:Lkt2;
-
-    .line 62
-    .line 63
-    iput v7, p0, Lgy2;->b:I
-
-    .line 64
-    .line 65
-    invoke-interface {v1, p1, p0}, Lbn0;->rqym(Ljava/lang/Object;Lq40;)Ljava/lang/Object;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object p0
-
-    .line 69
-    if-ne p0, v0, :cond_a
-
-    .line 70
-    .line 71
-    goto :goto_4
-
-    .line 72
-    :cond_6
-    iput-object v1, p0, Lgy2;->c:Lbn0;
-
-    .line 73
-    .line 74
-    iput v6, p0, Lgy2;->b:I
-
-    .line 75
-    .line 76
-    const-wide/16 v6, 0x0
-
-    .line 77
-    .line 78
-    invoke-static {v6, v7, p0}, Lqc3;->g(JLr40;)Ljava/lang/Object;
-
-    .line 79
-    .line 80
-    .line 81
-    move-result-object p1
-
-    .line 82
-    if-ne p1, v0, :cond_7
-
-    .line 83
-    .line 84
-    goto :goto_4
-
-    .line 85
-    :cond_7
-    :goto_1
-    sget-object p1, Lkt2;->mpow:Lkt2;
-
-    .line 86
-    .line 87
-    iput-object v1, p0, Lgy2;->c:Lbn0;
-
-    .line 88
-    .line 89
-    iput v5, p0, Lgy2;->b:I
-
-    .line 90
-    .line 91
-    invoke-interface {v1, p1, p0}, Lbn0;->rqym(Ljava/lang/Object;Lq40;)Ljava/lang/Object;
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object p1
-
-    .line 95
-    if-ne p1, v0, :cond_8
-
-    .line 96
-    .line 97
-    goto :goto_4
-
-    .line 98
-    :cond_8
-    :goto_2
-    iput-object v1, p0, Lgy2;->c:Lbn0;
-
-    .line 99
-    .line 100
-    iput v4, p0, Lgy2;->b:I
-
-    .line 101
-    .line 102
-    const-wide v4, 0x7fffffffffffffffL
-
-    .line 103
-    .line 104
-    .line 105
-    .line 106
-    .line 107
-    invoke-static {v4, v5, p0}, Lqc3;->g(JLr40;)Ljava/lang/Object;
-
-    .line 108
-    .line 109
-    .line 110
-    move-result-object p1
-
-    .line 111
-    if-ne p1, v0, :cond_9
-
-    .line 112
-    .line 113
-    goto :goto_4
-
-    .line 114
-    :cond_9
-    :goto_3
-    sget-object p1, Lkt2;->a:Lkt2;
-
-    .line 115
-    .line 116
-    iput-object v2, p0, Lgy2;->c:Lbn0;
-
-    .line 117
-    .line 118
-    iput v3, p0, Lgy2;->b:I
-
-    .line 119
-    .line 120
-    invoke-interface {v1, p1, p0}, Lbn0;->rqym(Ljava/lang/Object;Lq40;)Ljava/lang/Object;
-
-    .line 121
-    .line 122
-    .line 123
-    move-result-object p0
-
-    .line 124
-    if-ne p0, v0, :cond_a
-
-    .line 125
-    .line 126
-    :goto_4
-    return-object v0
-
-    .line 127
-    :cond_a
-    :goto_5
-    sget-object p0, Ltb3;->xwzp:Ltb3;
-
-    .line 128
-    .line 129
-    return-object p0
+    return-void
 .end method
 
-.method public final xwzp(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lgy2;->cjea:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroid/text/TextWatcher;
+
+    .line 4
+    .line 5
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/TextWatcher;->beforeTextChanged(Ljava/lang/CharSequence;III)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final onSpanAdded(Landroid/text/Spannable;Ljava/lang/Object;II)V
     .locals 1
 
     .line 1
-    check-cast p1, Lbn0;
+    iget-object v0, p0, Lgy2;->mpow:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 2
     .line 3
-    check-cast p2, Ljava/lang/Number;
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
     .line 4
     .line 5
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    .line 6
+    move-result v0
+
+    .line 7
+    if-lez v0, :cond_0
+
+    .line 8
+    .line 9
+    instance-of v0, p2, Lfc3;
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    iget-object p0, p0, Lgy2;->cjea:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p0, Landroid/text/SpanWatcher;
+
+    .line 17
+    .line 18
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/SpanWatcher;->onSpanAdded(Landroid/text/Spannable;Ljava/lang/Object;II)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public final onSpanChanged(Landroid/text/Spannable;Ljava/lang/Object;IIII)V
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Lgy2;->mpow:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-lez v0, :cond_0
+
+    .line 8
+    .line 9
+    instance-of v0, p2, Lfc3;
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 15
+    .line 16
+    const/16 v1, 0x1c
+
+    .line 17
+    .line 18
+    if-ge v0, v1, :cond_2
+
+    .line 19
+    .line 20
+    const/4 v0, 0x0
+
+    .line 21
+    if-le p3, p4, :cond_1
+
+    .line 22
+    .line 23
+    move p3, v0
+
+    .line 24
+    :cond_1
+    if-le p5, p6, :cond_2
+
+    .line 25
+    .line 26
+    move v4, p3
+
+    .line 27
+    move v6, v0
+
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_2
+    move v4, p3
+
+    .line 30
+    move v6, p5
+
+    .line 31
+    :goto_0
+    iget-object p0, p0, Lgy2;->cjea:Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    move-object v1, p0
+
+    .line 34
+    check-cast v1, Landroid/text/SpanWatcher;
+
+    .line 35
+    .line 36
+    move-object v2, p1
+
+    .line 37
+    move-object v3, p2
+
+    .line 38
+    move v5, p4
+
+    .line 39
+    move v7, p6
+
+    .line 40
+    invoke-interface/range {v1 .. v7}, Landroid/text/SpanWatcher;->onSpanChanged(Landroid/text/Spannable;Ljava/lang/Object;IIII)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-void
+.end method
+
+.method public final onSpanRemoved(Landroid/text/Spannable;Ljava/lang/Object;II)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lgy2;->mpow:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-lez v0, :cond_0
+
+    .line 8
+    .line 9
+    instance-of v0, p2, Lfc3;
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    iget-object p0, p0, Lgy2;->cjea:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p0, Landroid/text/SpanWatcher;
+
+    .line 17
+    .line 18
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/SpanWatcher;->onSpanRemoved(Landroid/text/Spannable;Ljava/lang/Object;II)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lgy2;->cjea:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast p0, Landroid/text/TextWatcher;
+
+    .line 4
+    .line 5
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/TextWatcher;->onTextChanged(Ljava/lang/CharSequence;III)V
 
     .line 6
     .line 7
     .line 8
-    move-result p2
-
-    .line 9
-    check-cast p3, Lq40;
-
-    .line 10
-    .line 11
-    new-instance v0, Lgy2;
-
-    .line 12
-    .line 13
-    iget-object p0, p0, Lgy2;->e:Lhy2;
-
-    .line 14
-    .line 15
-    invoke-direct {v0, p0, p3}, Lgy2;-><init>(Lhy2;Lq40;)V
-
-    .line 16
-    .line 17
-    .line 18
-    iput-object p1, v0, Lgy2;->c:Lbn0;
-
-    .line 19
-    .line 20
-    iput p2, v0, Lgy2;->d:I
-
-    .line 21
-    .line 22
-    sget-object p0, Ltb3;->xwzp:Ltb3;
-
-    .line 23
-    .line 24
-    invoke-virtual {v0, p0}, Lgy2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object p0
-
-    .line 28
-    return-object p0
+    return-void
 .end method

@@ -1,112 +1,212 @@
 .class public final Lj52;
-.super Li52;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final nvkl:Ljava/lang/Object;
+.field public final rqym:I
+
+.field public final xwzp:Z
 
 
 # direct methods
-.method public constructor <init>(I)V
+.method public constructor <init>(IZ)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Li52;-><init>(I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance p1, Ljava/lang/Object;
+    iput-boolean p2, p0, Lj52;->xwzp:Z
 
     .line 5
     .line 6
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lj52;->rqym:I
 
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, Lj52;->nvkl:Ljava/lang/Object;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl(Ljava/lang/Object;)Z
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lj52;->nvkl:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    monitor-enter v0
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
-    :try_start_0
-    invoke-super {p0, p1}, Li52;->nvkl(Ljava/lang/Object;)Z
+    return v0
 
     .line 5
+    :cond_0
+    instance-of v1, p1, Lj52;
+
     .line 6
     .line 7
-    move-result p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    const/4 v2, 0x0
 
     .line 8
-    monitor-exit v0
+    if-nez v1, :cond_1
 
     .line 9
-    return p0
-
     .line 10
-    :catchall_0
-    move-exception p0
+    return v2
 
     .line 11
-    monitor-exit v0
+    :cond_1
+    check-cast p1, Lj52;
 
     .line 12
-    throw p0
+    .line 13
+    iget-boolean v1, p1, Lj52;->xwzp:Z
+
+    .line 14
+    .line 15
+    iget-boolean v3, p0, Lj52;->xwzp:Z
+
+    .line 16
+    .line 17
+    if-eq v3, v1, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
+    iget p0, p0, Lj52;->rqym:I
+
+    .line 21
+    .line 22
+    iget p1, p1, Lj52;->rqym:I
+
+    .line 23
+    .line 24
+    if-ne p0, p1, :cond_3
+
+    .line 25
+    .line 26
+    return v0
+
+    .line 27
+    :cond_3
+    return v2
 .end method
 
-.method public final xwzp()Ljava/lang/Object;
+.method public final hashCode()I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lj52;->nvkl:Ljava/lang/Object;
+    iget-boolean v0, p0, Lj52;->xwzp:Z
 
     .line 2
     .line 3
-    monitor-enter v0
+    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
 
     .line 4
-    :try_start_0
-    invoke-super {p0}, Li52;->xwzp()Ljava/lang/Object;
-
     .line 5
     .line 6
+    move-result v0
+
     .line 7
-    move-result-object p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 8
-    monitor-exit v0
-
     .line 9
-    return-object p0
+    iget p0, p0, Lj52;->rqym:I
 
     .line 10
-    :catchall_0
-    move-exception p0
-
     .line 11
-    monitor-exit v0
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 12
-    throw p0
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lj52;->rqym:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lbi0;->xwzp(I)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 8
+    .line 9
+    const-string v2, "PlatformParagraphStyle(includeFontPadding="
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    iget-boolean p0, p0, Lj52;->xwzp:Z
+
+    .line 15
+    .line 16
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    .line 19
+    const-string p0, ", emojiSupportMatch="
+
+    .line 20
+    .line 21
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 25
+    .line 26
+    .line 27
+    const-string p0, ")"
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    return-object p0
 .end method

@@ -1,197 +1,89 @@
-.class public final synthetic Lat;
+.class public final Lat;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnShowListener;
-
-
-# instance fields
-.field public final synthetic nvkl:Landroidx/fragment/app/mpow;
-
-.field public final synthetic rqym:Lab;
-
-.field public final synthetic xwzp:I
-
-
-# direct methods
-.method public synthetic constructor <init>(Landroidx/fragment/app/mpow;Lab;I)V
-    .locals 0
-
-    .line 1
-    iput p3, p0, Lat;->xwzp:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lat;->nvkl:Landroidx/fragment/app/mpow;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lat;->rqym:Lab;
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.implements Lzs;
 
 
 # virtual methods
-.method public final onShow(Landroid/content/DialogInterface;)V
-    .locals 4
+.method public final xwzp(FFF)F
+    .locals 2
 
     .line 1
-    iget p1, p0, Lat;->xwzp:I
+    add-float/2addr p2, p1
 
     .line 2
+    sub-float/2addr p2, p1
+
     .line 3
-    const/4 v0, -0x3
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
 
     .line 4
-    const/4 v1, -0x1
-
     .line 5
-    iget-object v2, p0, Lat;->rqym:Lab;
-
     .line 6
+    move-result p0
+
     .line 7
-    iget-object p0, p0, Lat;->nvkl:Landroidx/fragment/app/mpow;
+    cmpg-float p2, p0, p3
 
     .line 8
     .line 9
-    packed-switch p1, :pswitch_data_0
+    if-gtz p2, :cond_0
 
     .line 10
     .line 11
+    const/4 p2, 0x1
+
     .line 12
-    check-cast p0, Le00;
+    goto :goto_0
 
     .line 13
+    :cond_0
+    const/4 p2, 0x0
+
     .line 14
-    invoke-virtual {v2, v1}, Lab;->cjea(I)Landroid/widget/Button;
+    :goto_0
+    const v0, 0x3e99999a    # 0.3f
 
     .line 15
     .line 16
     .line 17
-    move-result-object p1
+    mul-float/2addr v0, p3
 
     .line 18
-    new-instance v1, Lb00;
+    const/4 v1, 0x0
 
     .line 19
+    mul-float/2addr v1, p0
+
     .line 20
-    const/4 v3, 0x1
+    sub-float/2addr v0, v1
 
     .line 21
-    invoke-direct {v1, p0, v3}, Lb00;-><init>(Le00;I)V
+    sub-float v1, p3, v0
 
     .line 22
     .line 23
-    .line 24
-    invoke-virtual {p1, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    if-eqz p2, :cond_1
 
+    .line 24
     .line 25
+    cmpg-float p2, v1, p0
+
     .line 26
     .line 27
-    invoke-virtual {v2, v0}, Lab;->cjea(I)Landroid/widget/Button;
+    if-gez p2, :cond_1
 
     .line 28
     .line 29
-    .line 30
-    move-result-object p1
+    sub-float v0, p3, p0
 
+    .line 30
     .line 31
-    iput-object p1, p0, Le00;->q:Landroid/widget/Button;
+    :cond_1
+    sub-float/2addr p1, v0
 
     .line 32
-    .line 33
-    new-instance v0, Lb00;
-
-    .line 34
-    .line 35
-    const/4 v1, 0x2
-
-    .line 36
-    invoke-direct {v0, p0, v1}, Lb00;-><init>(Le00;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 40
-    .line 41
-    .line 42
-    return-void
-
-    .line 43
-    :pswitch_0
-    check-cast p0, Let;
-
-    .line 44
-    .line 45
-    invoke-virtual {v2, v1}, Lab;->cjea(I)Landroid/widget/Button;
-
-    .line 46
-    .line 47
-    .line 48
-    move-result-object p1
-
-    .line 49
-    new-instance v1, Lzs;
-
-    .line 50
-    .line 51
-    const/4 v3, 0x3
-
-    .line 52
-    invoke-direct {v1, p0, v3}, Lzs;-><init>(Let;I)V
-
-    .line 53
-    .line 54
-    .line 55
-    invoke-virtual {p1, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v2, v0}, Lab;->cjea(I)Landroid/widget/Button;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object p1
-
-    .line 62
-    new-instance v0, Lzs;
-
-    .line 63
-    .line 64
-    const/4 v1, 0x4
-
-    .line 65
-    invoke-direct {v0, p0, v1}, Lzs;-><init>(Let;I)V
-
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 69
-    .line 70
-    .line 71
-    return-void
-
-    .line 72
-    nop
-
-    .line 73
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return p1
 .end method

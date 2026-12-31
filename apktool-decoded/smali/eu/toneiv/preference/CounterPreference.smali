@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/CounterPreference;
 .super Leu/toneiv/preference/AdvancedPreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -195,11 +195,11 @@
     return-void
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 8
 
     .line 1
-    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Leu/toneiv/preference/AdvancedPreference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3
@@ -274,7 +274,7 @@
 
     .line 38
     .line 39
-    sget v6, Lic2;->TextAppearance_MaterialComponents_Subtitle1:I
+    sget v6, Led2;->TextAppearance_MaterialComponents_Subtitle1:I
 
     .line 40
     .line 41
@@ -509,7 +509,7 @@
 
     .line 150
     .line 151
-    sget v6, Lic2;->TextAppearance_MaterialComponents_Body2:I
+    sget v6, Led2;->TextAppearance_MaterialComponents_Body2:I
 
     .line 152
     .line 153
@@ -841,7 +841,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroidx/preference/Preference;->getPreferenceManager()Lm62;
+    invoke-virtual {p0}, Landroidx/preference/Preference;->getPreferenceManager()Lj72;
 
     .line 4
     .line 5

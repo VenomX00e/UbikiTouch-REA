@@ -1,193 +1,467 @@
-.class public final Lgh0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/text/method/KeyListener;
+.class public Lgh0;
+.super Lz62;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final xwzp:Landroid/text/method/KeyListener;
+.field public w:Landroid/widget/EditText;
+
+.field public x:Ljava/lang/CharSequence;
+
+.field public final y:Lcc;
+
+.field public z:J
 
 
 # direct methods
-.method public constructor <init>(Landroid/text/method/KeyListener;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lz62;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lgh0;->xwzp:Landroid/text/method/KeyListener;
+    new-instance v0, Lcc;
 
     .line 5
     .line 6
+    const/16 v1, 0xc
+
+    .line 7
+    .line 8
+    invoke-direct {v0, v1, p0}, Lcc;-><init>(ILjava/lang/Object;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object v0, p0, Lgh0;->y:Lcc;
+
+    .line 12
+    .line 13
+    const-wide/16 v0, -0x1
+
+    .line 14
+    .line 15
+    iput-wide v0, p0, Lgh0;->z:J
+
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
-    .locals 0
+.method public final e(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lgh0;->xwzp:Landroid/text/method/KeyListener;
+    invoke-super {p0, p1}, Lz62;->e(Landroid/view/View;)V
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2, p3}, Landroid/text/method/KeyListener;->clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
-
     .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final getInputType()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lgh0;->xwzp:Landroid/text/method/KeyListener;
-
-    .line 2
-    .line 3
-    invoke-interface {p0}, Landroid/text/method/KeyListener;->getInputType()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
-    .locals 3
-
-    .line 1
-    const/16 v0, 0x43
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    const/4 v2, 0x0
+    const v0, 0x1020003
 
     .line 5
-    if-eq p3, v0, :cond_1
-
     .line 6
     .line 7
-    const/16 v0, 0x70
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     .line 8
     .line 9
-    if-eq p3, v0, :cond_0
-
     .line 10
+    move-result-object p1
+
     .line 11
-    move v0, v2
+    check-cast p1, Landroid/widget/EditText;
 
     .line 12
-    goto :goto_0
-
     .line 13
-    :cond_0
-    invoke-static {p2, p4, v1}, Lx3;->k(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
+    iput-object p1, p0, Lgh0;->w:Landroid/widget/EditText;
 
     .line 14
     .line 15
-    .line 16
-    move-result v0
+    if-eqz p1, :cond_0
 
+    .line 16
     .line 17
-    goto :goto_0
+    invoke-virtual {p1}, Landroid/view/View;->requestFocus()Z
 
     .line 18
-    :cond_1
-    invoke-static {p2, p4, v2}, Lx3;->k(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
-
     .line 19
     .line 20
-    .line 21
-    move-result v0
+    iget-object p1, p0, Lgh0;->w:Landroid/widget/EditText;
 
+    .line 21
     .line 22
-    :goto_0
-    if-eqz v0, :cond_2
+    iget-object v0, p0, Lgh0;->x:Ljava/lang/CharSequence;
 
     .line 23
     .line 24
-    invoke-static {p2}, Landroid/text/method/MetaKeyKeyListener;->adjustMetaAfterKeypress(Landroid/text/Spannable;)V
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 25
     .line 26
     .line 27
-    return v1
+    iget-object p1, p0, Lgh0;->w:Landroid/widget/EditText;
 
     .line 28
-    :cond_2
-    iget-object p0, p0, Lgh0;->xwzp:Landroid/text/method/KeyListener;
+    .line 29
+    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    invoke-virtual {p1, v0}, Landroid/widget/EditText;->setSelection(I)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Lz62;->d()Landroidx/preference/DialogPreference;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p0
+
+    .line 44
+    check-cast p0, Landroidx/preference/EditTextPreference;
+
+    .line 45
+    .line 46
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 47
+    .line 48
+    .line 49
+    return-void
+
+    .line 50
+    :cond_0
+    const-string p0, "Dialog view must contain an EditText with id @android:id/edit"
+
+    .line 51
+    .line 52
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-void
+.end method
+
+.method public final f(Z)V
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lgh0;->w:Landroid/widget/EditText;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    invoke-virtual {p0}, Lz62;->d()Landroidx/preference/DialogPreference;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    check-cast p0, Landroidx/preference/EditTextPreference;
+
+    .line 18
+    .line 19
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->callChangeListener(Ljava/lang/Object;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    if-eqz v0, :cond_0
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, p1}, Landroidx/preference/EditTextPreference;->bgdu(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    return-void
+.end method
+
+.method public final h()V
+    .locals 6
+
+    .line 1
+    iget-wide v0, p0, Lgh0;->z:J
+
+    .line 2
+    .line 3
+    const-wide/16 v2, -0x1
+
+    .line 4
+    .line 5
+    cmp-long v4, v0, v2
+
+    .line 6
+    .line 7
+    if-eqz v4, :cond_3
+
+    .line 8
+    .line 9
+    const-wide/16 v4, 0x3e8
+
+    .line 10
+    .line 11
+    add-long/2addr v0, v4
+
+    .line 12
+    invoke-static {}, Landroid/os/SystemClock;->currentThreadTimeMillis()J
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-wide v4
+
+    .line 16
+    cmp-long v0, v0, v4
+
+    .line 17
+    .line 18
+    if-lez v0, :cond_3
+
+    .line 19
+    .line 20
+    iget-object v0, p0, Lgh0;->w:Landroid/widget/EditText;
+
+    .line 21
+    .line 22
+    if-eqz v0, :cond_2
+
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Landroid/view/View;->isFocused()Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    if-nez v0, :cond_0
 
     .line 29
     .line 30
-    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    goto :goto_0
 
     .line 31
+    :cond_0
+    iget-object v0, p0, Lgh0;->w:Landroid/widget/EditText;
+
     .line 32
     .line 33
-    move-result p0
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 34
-    if-eqz p0, :cond_3
-
     .line 35
     .line 36
-    return v1
+    move-result-object v0
 
     .line 37
+    const-string v1, "input_method"
+
+    .line 38
+    .line 39
+    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    check-cast v0, Landroid/view/inputmethod/InputMethodManager;
+
+    .line 44
+    .line 45
+    iget-object v1, p0, Lgh0;->w:Landroid/widget/EditText;
+
+    .line 46
+    .line 47
+    const/4 v4, 0x0
+
+    .line 48
+    invoke-virtual {v0, v1, v4}, Landroid/view/inputmethod/InputMethodManager;->showSoftInput(Landroid/view/View;I)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    if-eqz v0, :cond_1
+
+    .line 53
+    .line 54
+    iput-wide v2, p0, Lgh0;->z:J
+
+    .line 55
+    .line 56
+    return-void
+
+    .line 57
+    :cond_1
+    iget-object v0, p0, Lgh0;->w:Landroid/widget/EditText;
+
+    .line 58
+    .line 59
+    iget-object v1, p0, Lgh0;->y:Lcc;
+
+    .line 60
+    .line 61
+    invoke-virtual {v0, v1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    .line 62
+    .line 63
+    .line 64
+    iget-object p0, p0, Lgh0;->w:Landroid/widget/EditText;
+
+    .line 65
+    .line 66
+    const-wide/16 v2, 0x32
+
+    .line 67
+    .line 68
+    invoke-virtual {p0, v1, v2, v3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+
+    .line 72
+    :cond_2
+    :goto_0
+    iput-wide v2, p0, Lgh0;->z:J
+
+    .line 73
+    .line 74
     :cond_3
-    return v2
+    return-void
 .end method
 
-.method public final onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
-    .locals 0
+.method public final onCreate(Landroid/os/Bundle;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lgh0;->xwzp:Landroid/text/method/KeyListener;
+    invoke-super {p0, p1}, Lz62;->onCreate(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2, p3}, Landroid/text/method/KeyListener;->onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
-
     .line 4
+    if-nez p1, :cond_0
+
     .line 5
     .line 6
-    move-result p0
+    invoke-virtual {p0}, Lz62;->d()Landroidx/preference/DialogPreference;
 
     .line 7
-    return p0
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    check-cast p1, Landroidx/preference/EditTextPreference;
+
+    .line 11
+    .line 12
+    iget-object p1, p1, Landroidx/preference/EditTextPreference;->cjea:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    iput-object p1, p0, Lgh0;->x:Ljava/lang/CharSequence;
+
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :cond_0
+    const-string v0, "EditTextPreferenceDialogFragment.text"
+
+    .line 18
+    .line 19
+    invoke-virtual {p1, v0}, Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    iput-object p1, p0, Lgh0;->x:Ljava/lang/CharSequence;
+
+    .line 24
+    .line 25
+    return-void
 .end method
 
-.method public final onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
-    .locals 0
+.method public final onSaveInstanceState(Landroid/os/Bundle;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lgh0;->xwzp:Landroid/text/method/KeyListener;
+    invoke-super {p0, p1}, Lz62;->onSaveInstanceState(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
-
     .line 4
+    const-string v0, "EditTextPreferenceDialogFragment.text"
+
     .line 5
     .line 6
-    move-result p0
+    iget-object p0, p0, Lgh0;->x:Ljava/lang/CharSequence;
 
     .line 7
-    return p0
+    .line 8
+    invoke-virtual {p1, v0, p0}, Landroid/os/Bundle;->putCharSequence(Ljava/lang/String;Ljava/lang/CharSequence;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public Lde/javakaffee/kryoserializers/UnmodifiableCollectionsSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -113,7 +113,7 @@
 
     .line 39
     .line 40
-    invoke-static {v1, v0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Ld52;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 41
     .line 42
@@ -285,7 +285,7 @@
     move-exception p0
 
     .line 27
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 28
     .line 29
@@ -428,7 +428,7 @@
     move-exception p0
 
     .line 30
-    invoke-static {p0}, Lg42;->j(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Ld52;->j(Ljava/lang/Throwable;)V
 
     .line 31
     .line 32

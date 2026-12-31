@@ -1,5 +1,5 @@
 version: 3.0.3
-apkFileName: app.apk
+apkFileName: UbikiTouch_1.23.0.apk
 usesFramework:
   ids:
   - 1
@@ -7,8 +7,8 @@ sdkInfo:
   minSdkVersion: 24
   targetSdkVersion: 36
 versionInfo:
-  versionCode: 84275
-  versionName: 1.22.0
+  versionCode: 84373
+  versionName: 1.23.0
 resourcesInfo:
   packageId: 127
 doNotCompress:

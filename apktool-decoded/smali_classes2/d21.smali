@@ -1,22 +1,19 @@
-.class public Ld21;
+.class public final synthetic Ld21;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field private static s:I
-
-.field private static t:I
+# interfaces
+.implements Ldd0;
 
 
 # instance fields
-.field private i:I
+.field public final synthetic cjea:Le21;
 
-.field private j:I
+.field public final synthetic mpow:Lu63;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Le21;Lu63;)V
     .locals 0
 
     .line 1
@@ -25,19 +22,39 @@
     .line 2
     .line 3
     .line 4
+    iput-object p1, p0, Ld21;->cjea:Le21;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Ld21;->mpow:Lu63;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
-.method private static a()V
-    .locals 0
+
+# virtual methods
+.method public final xwzp()V
+    .locals 1
 
     .line 1
-    return-void
-.end method
+    iget-object v0, p0, Ld21;->mpow:Lu63;
 
-.method private static b()V
-    .locals 0
+    .line 2
+    .line 3
+    iget-object p0, p0, Ld21;->cjea:Le21;
 
-    .line 1
+    .line 4
+    .line 5
+    iget-object p0, p0, Le21;->a:Landroid/os/Handler;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method

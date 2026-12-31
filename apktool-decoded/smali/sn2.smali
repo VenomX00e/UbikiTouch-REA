@@ -1,34 +1,32 @@
-.class public interface abstract Lsn2;
+.class public abstract Lsn2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract bgdu(F)F
-.end method
+# static fields
+.field public static final xwzp:Lls1;
 
-.method public nvkl()Z
-    .locals 0
 
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public abstract rqym()Z
-.end method
-
-.method public abstract tfhs(Lzr1;Lux0;Lr40;)Ljava/lang/Object;
-.end method
-
-.method public xwzp()Z
-    .locals 0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    const/4 p0, 0x1
+    new-instance v0, Lls1;
 
     .line 2
-    return p0
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lls1;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lsn2;->xwzp:Lls1;
+
+    .line 8
+    .line 9
+    return-void
 .end method

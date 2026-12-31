@@ -1,111 +1,189 @@
-.class public final synthetic Ldi0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lqw;
+.class public final Ldi0;
+.super Lub3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lgi0;
+.field public final k:Lci0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lgi0;I)V
-    .locals 0
+.method public constructor <init>(Landroid/widget/TextView;)V
+    .locals 1
 
     .line 1
-    iput p2, p0, Ldi0;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ldi0;->mpow:Lgi0;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lci0;
 
+    .line 5
     .line 6
+    invoke-direct {v0, p1}, Lci0;-><init>(Landroid/widget/TextView;)V
+
     .line 7
     .line 8
+    .line 9
+    iput-object v0, p0, Ldi0;->k:Lci0;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()V
-    .locals 2
+.method public final A([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+    .locals 1
 
     .line 1
-    iget v0, p0, Ldi0;->cjea:I
+    invoke-static {}, Loh0;->nvkl()Z
 
     .line 2
     .line 3
-    iget-object p0, p0, Ldi0;->mpow:Lgi0;
-
     .line 4
+    move-result v0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    if-nez v0, :cond_0
 
     .line 6
     .line 7
+    return-object p1
+
     .line 8
-    iget-object v0, p0, Lgi0;->e:Lcom/google/android/material/internal/CheckableImageButton;
+    :cond_0
+    iget-object p0, p0, Ldi0;->k:Lci0;
 
     .line 9
     .line 10
-    iget-object p0, p0, Lgi0;->m:Landroid/view/View$OnLongClickListener;
+    invoke-virtual {p0, p1}, Lci0;->A([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Landroid/view/View;->getContentDescription()Ljava/lang/CharSequence;
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method public final I()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ldi0;->k:Lci0;
+
+    .line 2
+    .line 3
+    iget-boolean p0, p0, Lci0;->m:Z
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public final Z(Z)V
+    .locals 1
+
+    .line 1
+    invoke-static {}, Loh0;->nvkl()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    iget-object p0, p0, Ldi0;->k:Lci0;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1}, Lci0;->Z(Z)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final a0(Z)V
+    .locals 1
+
+    .line 1
+    invoke-static {}, Loh0;->nvkl()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iget-object p0, p0, Ldi0;->k:Lci0;
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    iput-boolean p1, p0, Lci0;->m:Z
+
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_0
+    invoke-virtual {p0, p1}, Lci0;->a0(Z)V
 
     .line 13
     .line 14
     .line 15
-    move-result-object v1
-
-    .line 16
-    invoke-static {v0, p0, v1}, Lvj1;->a0(Lcom/google/android/material/internal/CheckableImageButton;Landroid/view/View$OnLongClickListener;Ljava/lang/CharSequence;)V
-
-    .line 17
-    .line 18
-    .line 19
     return-void
+.end method
 
-    .line 20
-    :pswitch_0
-    iget-object v0, p0, Lgi0;->a:Lcom/google/android/material/internal/CheckableImageButton;
+.method public final f0(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+    .locals 1
 
-    .line 21
-    .line 22
-    iget-object p0, p0, Lgi0;->d:Landroid/view/View$OnLongClickListener;
+    .line 1
+    invoke-static {}, Loh0;->nvkl()Z
 
-    .line 23
-    .line 24
-    invoke-virtual {v0}, Landroid/view/View;->getContentDescription()Ljava/lang/CharSequence;
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
 
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v1
+    .line 5
+    if-nez v0, :cond_0
 
-    .line 28
-    invoke-static {v0, p0, v1}, Lvj1;->a0(Lcom/google/android/material/internal/CheckableImageButton;Landroid/view/View$OnLongClickListener;Ljava/lang/CharSequence;)V
+    .line 6
+    .line 7
+    return-object p1
 
-    .line 29
-    .line 30
-    .line 31
-    return-void
+    .line 8
+    :cond_0
+    iget-object p0, p0, Ldi0;->k:Lci0;
 
-    .line 32
-    nop
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1}, Lci0;->f0(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
 
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
 .end method

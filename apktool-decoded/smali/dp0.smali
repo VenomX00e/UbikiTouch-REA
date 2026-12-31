@@ -1,135 +1,48 @@
 .class public final Ldp0;
-.super Landroid/text/style/MetricAffectingSpan;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# instance fields
-.field public final synthetic cjea:I
-
-.field public final mpow:Ljava/lang/Object;
-
-
-# direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Ldp0;->cjea:I
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    iput-object p2, p0, Ldp0;->mpow:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.super Landroid/util/FloatProperty;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 1
+.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget v0, p0, Ldp0;->cjea:I
+    check-cast p1, Lcom/google/android/material/focus/FocusRingDrawable;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ldp0;->mpow:Ljava/lang/Object;
+    iget p0, p1, Lcom/google/android/material/focus/FocusRingDrawable;->i:F
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 6
     .line 7
     .line 8
-    check-cast p0, Landroid/graphics/Typeface;
+    move-result-object p0
 
     .line 9
-    .line 10
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-
-    .line 14
-    :pswitch_0
-    check-cast p0, Ljava/lang/String;
-
-    .line 15
-    .line 16
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setFontFeatureSettings(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    nop
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method
 
-.method public final updateMeasureState(Landroid/text/TextPaint;)V
-    .locals 1
+.method public final setValue(Ljava/lang/Object;F)V
+    .locals 0
 
     .line 1
-    iget v0, p0, Ldp0;->cjea:I
+    check-cast p1, Lcom/google/android/material/focus/FocusRingDrawable;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ldp0;->mpow:Ljava/lang/Object;
+    iput p2, p1, Lcom/google/android/material/focus/FocusRingDrawable;->i:F
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     .line 6
     .line 7
     .line 8
-    check-cast p0, Landroid/graphics/Typeface;
-
-    .line 9
-    .line 10
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
-
-    .line 11
-    .line 12
-    .line 13
     return-void
-
-    .line 14
-    :pswitch_0
-    check-cast p0, Ljava/lang/String;
-
-    .line 15
-    .line 16
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setFontFeatureSettings(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    nop
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

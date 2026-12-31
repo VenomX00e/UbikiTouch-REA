@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;
 .super Lcom/google/android/material/behavior/SwipeDismissBehavior;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -14,7 +14,7 @@
 
 
 # instance fields
-.field public final g:Lh1;
+.field public final g:Ll2;
 
 
 # direct methods
@@ -27,90 +27,87 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lh1;
+    new-instance v0, Ll2;
 
     .line 5
     .line 6
-    const/16 v1, 0xe
+    const/16 v1, 0xd
 
     .line 7
     .line 8
-    const/4 v2, 0x0
+    invoke-direct {v0, v1}, Ll2;-><init>(I)V
 
     .line 9
-    invoke-direct {v0, v1, v2}, Lh1;-><init>(IZ)V
-
     .line 10
     .line 11
-    .line 12
     const/4 v1, 0x0
 
-    .line 13
+    .line 12
     const v2, 0x3dcccccd    # 0.1f
 
+    .line 13
     .line 14
     .line 15
-    .line 16
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
+    .line 16
     .line 17
     .line 18
-    .line 19
     move-result v2
 
-    .line 20
+    .line 19
     const/high16 v3, 0x3f800000    # 1.0f
 
+    .line 20
     .line 21
-    .line 22
     invoke-static {v2, v3}, Ljava/lang/Math;->min(FF)F
 
+    .line 22
     .line 23
     .line 24
-    .line 25
     move-result v2
 
-    .line 26
+    .line 25
     iput v2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->d:F
 
+    .line 26
     .line 27
-    .line 28
     const v2, 0x3f19999a    # 0.6f
 
+    .line 28
     .line 29
     .line 30
-    .line 31
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
+    .line 31
     .line 32
     .line 33
-    .line 34
     move-result v1
 
-    .line 35
+    .line 34
     invoke-static {v1, v3}, Ljava/lang/Math;->min(FF)F
 
+    .line 35
     .line 36
     .line 37
-    .line 38
     move-result v1
 
-    .line 39
+    .line 38
     iput v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->e:F
 
+    .line 39
     .line 40
-    .line 41
     const/4 v1, 0x0
 
-    .line 42
+    .line 41
     iput v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->c:I
 
+    .line 42
     .line 43
-    .line 44
-    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->g:Lh1;
+    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->g:Ll2;
 
+    .line 44
     .line 45
-    .line 46
     return-void
 .end method
 
@@ -120,7 +117,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->g:Lh1;
+    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->g:Ll2;
 
     .line 2
     .line 3
@@ -159,7 +156,7 @@
 
     .line 19
     :cond_0
-    invoke-static {}, Ley;->l()Ley;
+    invoke-static {}, Lhy;->l()Lhy;
 
     .line 20
     .line 21
@@ -167,15 +164,15 @@
     move-result-object v1
 
     .line 23
-    iget-object v0, v0, Lh1;->mpow:Ljava/lang/Object;
+    iget-object v0, v0, Ll2;->mpow:Ljava/lang/Object;
 
     .line 24
     .line 25
-    check-cast v0, Lyp;
+    check-cast v0, Lcq;
 
     .line 26
     .line 27
-    invoke-virtual {v1, v0}, Ley;->u(Lyp;)V
+    invoke-virtual {v1, v0}, Lhy;->u(Lcq;)V
 
     .line 28
     .line 29
@@ -218,7 +215,7 @@
 
     .line 46
     .line 47
-    invoke-static {}, Ley;->l()Ley;
+    invoke-static {}, Lhy;->l()Lhy;
 
     .line 48
     .line 49
@@ -226,15 +223,15 @@
     move-result-object v1
 
     .line 51
-    iget-object v0, v0, Lh1;->mpow:Ljava/lang/Object;
+    iget-object v0, v0, Ll2;->mpow:Ljava/lang/Object;
 
     .line 52
     .line 53
-    check-cast v0, Lyp;
+    check-cast v0, Lcq;
 
     .line 54
     .line 55
-    invoke-virtual {v1, v0}, Ley;->t(Lyp;)V
+    invoke-virtual {v1, v0}, Lhy;->t(Lcq;)V
 
     .line 56
     .line 57
@@ -256,7 +253,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->g:Lh1;
+    iget-object p0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->g:Ll2;
 
     .line 2
     .line 3
@@ -265,7 +262,7 @@
     .line 4
     .line 5
     .line 6
-    instance-of p0, p1, Lzp;
+    instance-of p0, p1, Ldq;
 
     .line 7
     .line 8

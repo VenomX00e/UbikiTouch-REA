@@ -21,5 +21,6 @@
     </com.google.android.material.textfield.TextInputLayout>
     <TextView android:textAppearance="@android:style/TextAppearance.Holo.Widget.TextView" android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/custom_action_feedback_title" />
     <androidx.appcompat.widget.SwitchCompat android:id="@id/action_cursor_feedback" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:hint="@string/custom_action_feedback_summary" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
+    <TextView android:textSize="12.0sp" android:id="@id/action_cursor_feedback_disabled" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/custom_action_feedback_disabled" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
     <com.google.android.material.button.MaterialButton android:id="@id/coordStartEdit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dp" android:text="@string/edit_coord" app:backgroundTint="@color/accent" />
 </LinearLayout>

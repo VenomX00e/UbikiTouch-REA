@@ -1,760 +1,560 @@
 .class public final Lk32;
-.super Lp;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lsv2;
 
 
 # instance fields
-.field public final a:Li32;
+.field public final synthetic nvkl:Ljava/lang/Object;
 
-.field public b:I
+.field public final synthetic rqym:Ljava/lang/Object;
 
-.field public c:Lk83;
-
-.field public d:I
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method public constructor <init>(Li32;I)V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Lkotlin/collections/AbstractMutableList;->size()I
+    iput p2, p0, Lk32;->xwzp:I
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    iput-object p1, p0, Lk32;->nvkl:Ljava/lang/Object;
 
+    .line 4
     .line 5
-    invoke-direct {p0, p2, v0}, Lp;-><init>(II)V
+    iput-object p3, p0, Lk32;->rqym:Ljava/lang/Object;
 
     .line 6
     .line 7
-    .line 8
-    iput-object p1, p0, Lk32;->a:Li32;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {p1}, Li32;->tfhs()I
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Object;Lvj2;I)V
+    .locals 0
 
     .line 11
-    .line 12
-    .line 13
-    move-result p1
+    iput p3, p0, Lk32;->xwzp:I
 
-    .line 14
-    iput p1, p0, Lk32;->b:I
+    iput-object p1, p0, Lk32;->rqym:Ljava/lang/Object;
 
-    .line 15
-    .line 16
-    const/4 p1, -0x1
+    iput-object p2, p0, Lk32;->nvkl:Ljava/lang/Object;
 
-    .line 17
-    iput p1, p0, Lk32;->d:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 18
-    .line 19
-    invoke-virtual {p0}, Lk32;->rqym()V
-
-    .line 20
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final add(Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Lk32;->xwzp()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget v0, p0, Lp;->cjea:I
-
-    .line 5
-    .line 6
-    iget-object v1, p0, Lk32;->a:Li32;
-
-    .line 7
-    .line 8
-    invoke-virtual {v1, v0, p1}, Li32;->add(ILjava/lang/Object;)V
-
-    .line 9
-    .line 10
-    .line 11
-    iget p1, p0, Lp;->cjea:I
-
-    .line 12
-    .line 13
-    add-int/lit8 p1, p1, 0x1
-
-    .line 14
-    .line 15
-    iput p1, p0, Lp;->cjea:I
-
-    .line 16
-    .line 17
-    invoke-virtual {v1}, Lkotlin/collections/AbstractMutableList;->size()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p1
-
-    .line 21
-    iput p1, p0, Lp;->mpow:I
-
-    .line 22
-    .line 23
-    invoke-virtual {v1}, Li32;->tfhs()I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p1
-
-    .line 27
-    iput p1, p0, Lk32;->b:I
-
-    .line 28
-    .line 29
-    const/4 p1, -0x1
-
-    .line 30
-    iput p1, p0, Lk32;->d:I
-
-    .line 31
-    .line 32
-    invoke-virtual {p0}, Lk32;->rqym()V
-
-    .line 33
-    .line 34
-    .line 35
-    return-void
-.end method
-
-.method public final next()Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    invoke-virtual {p0}, Lk32;->xwzp()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Lp;->hasNext()Z
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v0
-
-    .line 8
-    if-eqz v0, :cond_2
-
-    .line 9
-    .line 10
-    iget v0, p0, Lp;->cjea:I
-
-    .line 11
-    .line 12
-    iput v0, p0, Lk32;->d:I
-
-    .line 13
-    .line 14
-    iget-object v1, p0, Lk32;->c:Lk83;
-
-    .line 15
-    .line 16
-    iget-object v2, p0, Lk32;->a:Li32;
-
-    .line 17
-    .line 18
-    if-nez v1, :cond_0
-
-    .line 19
-    .line 20
-    iget-object v1, v2, Li32;->e:[Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    add-int/lit8 v2, v0, 0x1
-
-    .line 23
-    .line 24
-    iput v2, p0, Lp;->cjea:I
-
-    .line 25
-    .line 26
-    aget-object p0, v1, v0
-
-    .line 27
-    .line 28
-    return-object p0
-
-    .line 29
-    :cond_0
-    invoke-virtual {v1}, Lp;->hasNext()Z
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v0
-
-    .line 33
-    if-eqz v0, :cond_1
-
-    .line 34
-    .line 35
-    iget v0, p0, Lp;->cjea:I
-
-    .line 36
-    .line 37
-    add-int/lit8 v0, v0, 0x1
-
-    .line 38
-    .line 39
-    iput v0, p0, Lp;->cjea:I
-
-    .line 40
-    .line 41
-    invoke-virtual {v1}, Lk83;->next()Ljava/lang/Object;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p0
-
-    .line 45
-    return-object p0
-
-    .line 46
-    :cond_1
-    iget-object v0, v2, Li32;->e:[Ljava/lang/Object;
-
-    .line 47
-    .line 48
-    iget v2, p0, Lp;->cjea:I
-
-    .line 49
-    .line 50
-    add-int/lit8 v3, v2, 0x1
-
-    .line 51
-    .line 52
-    iput v3, p0, Lp;->cjea:I
-
-    .line 53
-    .line 54
-    iget p0, v1, Lp;->mpow:I
-
-    .line 55
-    .line 56
-    sub-int/2addr v2, p0
-
-    .line 57
-    aget-object p0, v0, v2
-
-    .line 58
-    .line 59
-    return-object p0
-
-    .line 60
-    :cond_2
-    invoke-static {}, Ls30;->m()V
-
-    .line 61
-    .line 62
-    .line 63
-    const/4 p0, 0x0
-
-    .line 64
-    return-object p0
-.end method
-
-.method public final previous()Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    invoke-virtual {p0}, Lk32;->xwzp()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Lp;->hasPrevious()Z
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v0
-
-    .line 8
-    if-eqz v0, :cond_2
-
-    .line 9
-    .line 10
-    iget v0, p0, Lp;->cjea:I
-
-    .line 11
-    .line 12
-    add-int/lit8 v1, v0, -0x1
-
-    .line 13
-    .line 14
-    iput v1, p0, Lk32;->d:I
-
-    .line 15
-    .line 16
-    iget-object v1, p0, Lk32;->c:Lk83;
-
-    .line 17
-    .line 18
-    iget-object v2, p0, Lk32;->a:Li32;
-
-    .line 19
-    .line 20
-    if-nez v1, :cond_0
-
-    .line 21
-    .line 22
-    iget-object v1, v2, Li32;->e:[Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    add-int/lit8 v0, v0, -0x1
-
-    .line 25
-    .line 26
-    iput v0, p0, Lp;->cjea:I
-
-    .line 27
-    .line 28
-    aget-object p0, v1, v0
-
-    .line 29
-    .line 30
-    return-object p0
-
-    .line 31
-    :cond_0
-    iget v3, v1, Lp;->mpow:I
-
-    .line 32
-    .line 33
-    if-le v0, v3, :cond_1
-
-    .line 34
-    .line 35
-    iget-object v1, v2, Li32;->e:[Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    add-int/lit8 v0, v0, -0x1
-
-    .line 38
-    .line 39
-    iput v0, p0, Lp;->cjea:I
-
-    .line 40
-    .line 41
-    sub-int/2addr v0, v3
-
-    .line 42
-    aget-object p0, v1, v0
-
-    .line 43
-    .line 44
-    return-object p0
-
-    .line 45
-    :cond_1
-    add-int/lit8 v0, v0, -0x1
-
-    .line 46
-    .line 47
-    iput v0, p0, Lp;->cjea:I
-
-    .line 48
-    .line 49
-    invoke-virtual {v1}, Lk83;->previous()Ljava/lang/Object;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object p0
-
-    .line 53
-    return-object p0
-
-    .line 54
-    :cond_2
-    invoke-static {}, Ls30;->m()V
-
-    .line 55
-    .line 56
-    .line 57
-    const/4 p0, 0x0
-
-    .line 58
-    return-object p0
-.end method
-
-.method public final remove()V
-    .locals 4
-
-    .line 1
-    invoke-virtual {p0}, Lk32;->xwzp()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget v0, p0, Lk32;->d:I
-
-    .line 5
-    .line 6
-    const/4 v1, -0x1
-
-    .line 7
-    if-eq v0, v1, :cond_1
-
-    .line 8
-    .line 9
-    iget-object v2, p0, Lk32;->a:Li32;
-
-    .line 10
-    .line 11
-    invoke-virtual {v2, v0}, Lkotlin/collections/AbstractMutableList;->remove(I)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    iget v0, p0, Lk32;->d:I
-
-    .line 15
-    .line 16
-    iget v3, p0, Lp;->cjea:I
-
-    .line 17
-    .line 18
-    if-ge v0, v3, :cond_0
-
-    .line 19
-    .line 20
-    iput v0, p0, Lp;->cjea:I
-
-    .line 21
-    .line 22
-    :cond_0
-    invoke-virtual {v2}, Lkotlin/collections/AbstractMutableList;->size()I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v0
-
-    .line 26
-    iput v0, p0, Lp;->mpow:I
-
-    .line 27
-    .line 28
-    invoke-virtual {v2}, Li32;->tfhs()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v0
-
-    .line 32
-    iput v0, p0, Lk32;->b:I
-
-    .line 33
-    .line 34
-    iput v1, p0, Lk32;->d:I
-
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Lk32;->rqym()V
-
-    .line 37
-    .line 38
-    .line 39
-    return-void
-
-    .line 40
-    :cond_1
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 41
-    .line 42
-    invoke-direct {p0}, Ljava/lang/IllegalStateException;-><init>()V
-
-    .line 43
-    .line 44
-    .line 45
-    throw p0
-.end method
-
 .method public final rqym()V
-    .locals 6
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lk32;->a:Li32;
+    iget v0, p0, Lk32;->xwzp:I
 
     .line 2
     .line 3
-    iget-object v1, v0, Li32;->d:[Ljava/lang/Object;
+    const/4 v1, 0x0
 
     .line 4
+    iget-object v2, p0, Lk32;->nvkl:Ljava/lang/Object;
+
     .line 5
-    if-nez v1, :cond_0
-
     .line 6
+    packed-switch v0, :pswitch_data_0
+
     .line 7
-    const/4 v0, 0x0
-
     .line 8
-    iput-object v0, p0, Lk32;->c:Lk83;
-
     .line 9
-    .line 10
-    return-void
+    check-cast v2, Lqs0;
 
+    .line 10
     .line 11
-    :cond_0
-    invoke-virtual {v0}, Lkotlin/collections/AbstractMutableList;->size()I
+    invoke-virtual {v2, v1}, Lqs0;->cjea(Z)V
 
     .line 12
     .line 13
     .line 14
-    move-result v2
+    return-void
 
     .line 15
-    const/4 v3, 0x1
+    :pswitch_0
+    check-cast v2, Lqs0;
 
     .line 16
-    sub-int/2addr v2, v3
-
     .line 17
-    and-int/lit8 v2, v2, -0x20
+    invoke-virtual {v2, v1}, Lqs0;->cjea(Z)V
 
     .line 18
     .line 19
-    iget v4, p0, Lp;->cjea:I
-
     .line 20
+    return-void
+
     .line 21
-    if-le v4, v2, :cond_1
+    :pswitch_1
+    check-cast v2, Lqs0;
 
     .line 22
     .line 23
-    move v4, v2
+    invoke-virtual {v2, v1}, Lqs0;->cjea(Z)V
 
     .line 24
-    :cond_1
-    iget v0, v0, Li32;->b:I
-
     .line 25
     .line 26
-    div-int/lit8 v0, v0, 0x5
+    return-void
 
     .line 27
-    .line 28
-    add-int/2addr v0, v3
+    :pswitch_2
+    iget-object p0, p0, Lk32;->rqym:Ljava/lang/Object;
 
+    .line 28
     .line 29
-    iget-object v5, p0, Lk32;->c:Lk83;
+    check-cast p0, Lsv2;
 
     .line 30
     .line 31
-    if-nez v5, :cond_2
+    invoke-interface {p0}, Lsv2;->rqym()V
 
     .line 32
     .line 33
-    new-instance v3, Lk83;
-
     .line 34
+    return-void
+
     .line 35
-    invoke-direct {v3, v1, v4, v2, v0}, Lk83;-><init>([Ljava/lang/Object;III)V
+    :pswitch_3
+    check-cast v2, Lwl0;
 
     .line 36
     .line 37
-    .line 38
-    iput-object v3, p0, Lk32;->c:Lk83;
+    new-instance p0, Lk00;
 
+    .line 38
     .line 39
+    const/4 v0, -0x1
+
     .line 40
-    return-void
+    const-string v3, ""
 
     .line 41
-    :cond_2
-    iput v4, v5, Lp;->cjea:I
-
     .line 42
+    sget-object v4, Lj00;->b:Lj00;
+
     .line 43
-    iput v2, v5, Lp;->mpow:I
-
     .line 44
-    .line 45
-    iput v0, v5, Lk83;->a:I
+    invoke-direct {p0, v4, v0, v3, v1}, Lk00;-><init>(Lj00;ILjava/lang/String;Z)V
 
+    .line 45
     .line 46
     .line 47
-    iget-object p0, v5, Lk83;->b:[Ljava/lang/Object;
+    invoke-virtual {v2, p0}, Lwl0;->mpow(Lk00;)V
 
     .line 48
     .line 49
-    array-length p0, p0
-
     .line 50
-    if-ge p0, v0, :cond_3
+    return-void
 
     .line 51
+    :pswitch_4
+    check-cast v2, Lvj2;
+
     .line 52
-    new-array p0, v0, [Ljava/lang/Object;
-
     .line 53
-    .line 54
-    iput-object p0, v5, Lk83;->b:[Ljava/lang/Object;
+    invoke-interface {v2, v1}, Lvj2;->cjea(Z)V
 
+    .line 54
     .line 55
     .line 56
-    :cond_3
-    iget-object p0, v5, Lk83;->b:[Ljava/lang/Object;
+    return-void
 
     .line 57
-    .line 58
-    const/4 v0, 0x0
-
-    .line 59
-    aput-object v1, p0, v0
-
-    .line 60
-    .line 61
-    if-ne v4, v2, :cond_4
-
-    .line 62
-    .line 63
-    move v0, v3
-
-    .line 64
-    :cond_4
-    iput-boolean v0, v5, Lk83;->c:Z
-
-    .line 65
-    .line 66
-    sub-int/2addr v4, v0
-
-    .line 67
-    invoke-virtual {v5, v4, v3}, Lk83;->rqym(II)V
-
-    .line 68
-    .line 69
-    .line 70
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final set(Ljava/lang/Object;)V
-    .locals 2
+.method public final xwzp(Leu/toneiv/ubktouch/IUserService;)V
+    .locals 5
 
     .line 1
-    invoke-virtual {p0}, Lk32;->xwzp()V
+    iget v0, p0, Lk32;->xwzp:I
 
     .line 2
     .line 3
+    const-string v1, "/eu.toneiv.ubktouch.service.NotificationListener"
+
     .line 4
-    iget v0, p0, Lk32;->d:I
-
     .line 5
-    .line 6
-    const/4 v1, -0x1
+    iget-object v2, p0, Lk32;->nvkl:Ljava/lang/Object;
 
+    .line 6
     .line 7
-    if-eq v0, v1, :cond_0
+    iget-object v3, p0, Lk32;->rqym:Ljava/lang/Object;
 
     .line 8
     .line 9
-    iget-object v1, p0, Lk32;->a:Li32;
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    invoke-virtual {v1, v0, p1}, Li32;->set(ILjava/lang/Object;)Ljava/lang/Object;
-
     .line 12
+    new-instance p0, Ljava/lang/StringBuilder;
+
     .line 13
     .line 14
-    invoke-virtual {v1}, Li32;->tfhs()I
+    const-string v0, "settings put secure enabled_notification_listeners "
 
     .line 15
     .line 16
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 17
-    move-result p1
-
     .line 18
-    iput p1, p0, Lk32;->b:I
-
     .line 19
-    .line 20
-    invoke-virtual {p0}, Lk32;->rqym()V
+    check-cast v3, Landroid/content/Context;
 
+    .line 20
     .line 21
+    invoke-virtual {v3}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
     .line 22
     .line 23
-    return-void
-
     .line 24
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
+    move-result-object v0
 
     .line 25
-    .line 26
-    invoke-direct {p0}, Ljava/lang/IllegalStateException;-><init>()V
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 26
     .line 27
     .line 28
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 29
-    throw p0
-.end method
+    .line 30
+    .line 31
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-.method public final xwzp()V
-    .locals 1
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p0
 
-    .line 1
-    iget v0, p0, Lk32;->b:I
+    .line 35
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lk32;->a:Li32;
+    .line 36
+    .line 37
+    const/16 v4, 0x1c
 
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Li32;->tfhs()I
+    .line 38
+    .line 39
+    if-lt v0, v4, :cond_0
 
-    .line 6
-    .line 7
-    .line 8
+    .line 40
+    .line 41
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    const-string v0, "cmd notification allow_listener "
+
+    .line 44
+    .line 45
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v3}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v0
+
+    .line 52
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
+    :cond_0
+    invoke-interface {p1, p0}, Leu/toneiv/ubktouch/IUserService;->execCommand(Ljava/lang/String;)Z
+
+    .line 63
+    .line 64
+    .line 65
     move-result p0
 
-    .line 9
-    if-ne v0, p0, :cond_0
+    .line 66
+    check-cast v2, Lqs0;
 
-    .line 10
-    .line 11
+    .line 67
+    .line 68
+    invoke-virtual {v2, p0}, Lqs0;->cjea(Z)V
+
+    .line 69
+    .line 70
+    .line 71
     return-void
 
-    .line 12
-    :cond_0
-    new-instance p0, Ljava/util/ConcurrentModificationException;
+    .line 72
+    :pswitch_0
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    .line 13
-    .line 14
-    invoke-direct {p0}, Ljava/util/ConcurrentModificationException;-><init>()V
+    .line 73
+    .line 74
+    const-string v0, "cmd notification disallow_listener "
 
-    .line 15
-    .line 16
-    .line 17
-    throw p0
+    .line 75
+    .line 76
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 77
+    .line 78
+    .line 79
+    check-cast v3, Landroid/content/Context;
+
+    .line 80
+    .line 81
+    invoke-virtual {v3}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object v0
+
+    .line 85
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 86
+    .line 87
+    .line 88
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 89
+    .line 90
+    .line 91
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object p0
+
+    .line 95
+    invoke-interface {p1, p0}, Leu/toneiv/ubktouch/IUserService;->execCommand(Ljava/lang/String;)Z
+
+    .line 96
+    .line 97
+    .line 98
+    move-result p0
+
+    .line 99
+    check-cast v2, Lqs0;
+
+    .line 100
+    .line 101
+    invoke-virtual {v2, p0}, Lqs0;->cjea(Z)V
+
+    .line 102
+    .line 103
+    .line 104
+    return-void
+
+    .line 105
+    :pswitch_1
+    check-cast v3, Ljava/lang/String;
+
+    .line 106
+    .line 107
+    const-string p0, "android.permission.BLUETOOTH_CONNECT"
+
+    .line 108
+    .line 109
+    invoke-interface {p1, v3, p0}, Leu/toneiv/ubktouch/IUserService;->revokePermission(Ljava/lang/String;Ljava/lang/String;)Z
+
+    .line 110
+    .line 111
+    .line 112
+    move-result p0
+
+    .line 113
+    check-cast v2, Lqs0;
+
+    .line 114
+    .line 115
+    invoke-virtual {v2, p0}, Lqs0;->cjea(Z)V
+
+    .line 116
+    .line 117
+    .line 118
+    return-void
+
+    .line 119
+    :pswitch_2
+    sget-object v0, Lst1;->nvkl:Ljava/util/concurrent/ExecutorService;
+
+    .line 120
+    .line 121
+    check-cast v3, Lsv2;
+
+    .line 122
+    .line 123
+    new-instance v1, Ld2;
+
+    .line 124
+    .line 125
+    const/16 v2, 0xf
+
+    .line 126
+    .line 127
+    invoke-direct {v1, p0, v3, p1, v2}, Ld2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 128
+    .line 129
+    .line 130
+    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 131
+    .line 132
+    .line 133
+    return-void
+
+    .line 134
+    :pswitch_3
+    sget-object p0, Le82;->tfhs:Ljava/util/concurrent/ExecutorService;
+
+    .line 135
+    .line 136
+    check-cast v2, Lwl0;
+
+    .line 137
+    .line 138
+    check-cast v3, Ljava/lang/String;
+
+    .line 139
+    .line 140
+    new-instance v0, Ld2;
+
+    .line 141
+    .line 142
+    const/16 v1, 0xc
+
+    .line 143
+    .line 144
+    invoke-direct {v0, v2, p1, v3, v1}, Ld2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 145
+    .line 146
+    .line 147
+    invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 148
+    .line 149
+    .line 150
+    return-void
+
+    .line 151
+    :pswitch_4
+    check-cast v2, Lvj2;
+
+    .line 152
+    .line 153
+    const-string p0, "enabled_accessibility_services"
+
+    .line 154
+    .line 155
+    check-cast v3, Ljava/lang/String;
+
+    .line 156
+    .line 157
+    invoke-interface {p1, p0, v3}, Leu/toneiv/ubktouch/IUserService;->putSecureSetting(Ljava/lang/String;Ljava/lang/String;)Z
+
+    .line 158
+    .line 159
+    .line 160
+    move-result p0
+
+    .line 161
+    if-nez p0, :cond_1
+
+    .line 162
+    .line 163
+    const/4 p0, 0x0
+
+    .line 164
+    invoke-interface {v2, p0}, Lvj2;->cjea(Z)V
+
+    .line 165
+    .line 166
+    .line 167
+    goto :goto_0
+
+    .line 168
+    :cond_1
+    const-string p0, "accessibility_enabled"
+
+    .line 169
+    .line 170
+    const-string v0, "1"
+
+    .line 171
+    .line 172
+    invoke-interface {p1, p0, v0}, Leu/toneiv/ubktouch/IUserService;->putSecureSetting(Ljava/lang/String;Ljava/lang/String;)Z
+
+    .line 173
+    .line 174
+    .line 175
+    move-result p0
+
+    .line 176
+    invoke-interface {v2, p0}, Lvj2;->cjea(Z)V
+
+    .line 177
+    .line 178
+    .line 179
+    :goto_0
+    return-void
+
+    .line 180
+    nop
+
+    .line 181
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

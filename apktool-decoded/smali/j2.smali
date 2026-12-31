@@ -1,169 +1,283 @@
 .class public final Lj2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lvj2;
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final synthetic a:Leu/toneiv/ubktouch/service/AccessibleService;
 
-.field public final synthetic mpow:Leu/toneiv/ubktouch/service/AccessibleService;
+.field public final synthetic cjea:Z
+
+.field public final synthetic mpow:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Leu/toneiv/ubktouch/service/AccessibleService;I)V
+.method public constructor <init>(Leu/toneiv/ubktouch/service/AccessibleService;ZZ)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lj2;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lj2;->mpow:Leu/toneiv/ubktouch/service/AccessibleService;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lj2;->a:Leu/toneiv/ubktouch/service/AccessibleService;
 
+    .line 5
     .line 6
+    iput-boolean p2, p0, Lj2;->cjea:Z
+
     .line 7
     .line 8
+    iput-boolean p3, p0, Lj2;->mpow:Z
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final cjea(Z)V
+    .locals 5
 
     .line 1
-    iget v0, p0, Lj2;->cjea:I
+    iget-object v0, p0, Lj2;->a:Leu/toneiv/ubktouch/service/AccessibleService;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lj2;->mpow:Leu/toneiv/ubktouch/service/AccessibleService;
+    if-eqz p1, :cond_0
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-boolean p0, p0, Lj2;->cjea:Z
 
     .line 6
     .line 7
-    .line 8
-    invoke-static {v1}, Lx3;->p(Landroid/content/Context;)Lx3;
+    sget-object p1, Leu/toneiv/ubktouch/service/AccessibleService;->O:Leu/toneiv/ubktouch/service/AccessibleService;
 
+    .line 8
     .line 9
+    invoke-virtual {v0, p0}, Leu/toneiv/ubktouch/service/AccessibleService;->c(Z)V
+
     .line 10
     .line 11
-    move-result-object v0
-
     .line 12
-    invoke-virtual {v0}, Lx3;->o()V
+    return-void
 
     .line 13
+    :cond_0
+    iget-boolean p0, p0, Lj2;->mpow:Z
+
     .line 14
     .line 15
-    iget-object v0, v1, Leu/toneiv/ubktouch/service/AccessibleService;->M:Landroid/os/Handler;
+    const-string p1, "eu.toneiv.ubktouch.setting.ACTION_MISSING_PERMISSIONS"
 
     .line 16
     .line 17
-    const-wide/16 v1, 0x7530
+    iget-object v1, v0, Leu/toneiv/ubktouch/service/AccessibleService;->x:Laf0;
 
     .line 18
     .line 19
-    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    monitor-enter v1
 
     .line 20
-    .line 21
-    .line 22
-    return-void
+    const/4 v2, 0x0
 
+    .line 21
+    :try_start_0
+    iput-boolean v2, v1, Laf0;->xwzp:Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 22
     .line 23
-    :pswitch_0
-    iget-object p0, v1, Leu/toneiv/ubktouch/service/AccessibleService;->n:Ldn1;
+    monitor-exit v1
 
     .line 24
-    .line 25
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string v3, "APP_IS_RUNNING"
 
+    .line 25
     .line 26
+    invoke-virtual {v1}, Laf0;->xwzp()Z
+
     .line 27
     .line 28
-    new-instance v0, Lvm1;
-
     .line 29
+    move-result v1
+
     .line 30
-    const/4 v2, 0x5
+    const/4 v4, 0x0
 
     .line 31
-    invoke-direct {v0, p0, v2}, Lvm1;-><init>(Ldn1;I)V
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 32
     .line 33
     .line 34
-    sget-object p0, Ln2;->cjea:Ln2;
+    move-result-object v1
 
     .line 35
-    .line 36
-    invoke-static {v0, p0}, Lo2;->xwzp(Ljava/lang/Runnable;Ln2;)V
+    invoke-static {v4, v3, v1, v2}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
+    .line 36
     .line 37
     .line 38
-    .line 39
-    iget-object p0, v1, Leu/toneiv/ubktouch/service/AccessibleService;->w:Lbw1;
+    invoke-static {v0}, Lst1;->bgdu(Landroid/content/Context;)Lo32;
 
+    .line 39
     .line 40
     .line 41
-    invoke-virtual {p0}, Lbw1;->nvkl()V
+    move-result-object v1
 
     .line 42
+    invoke-static {v0, v1, v2, v2}, Lst1;->xwzp(Landroid/content/Context;Lo32;ZZ)Z
+
     .line 43
     .line 44
-    iget-object p0, v1, Leu/toneiv/ubktouch/service/AccessibleService;->w:Lbw1;
-
     .line 45
+    if-eqz p0, :cond_1
+
     .line 46
-    iget-object p0, p0, Lbw1;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
-
     .line 47
-    .line 48
-    new-instance v0, Landroid/content/ComponentName;
+    invoke-virtual {v0}, Landroid/content/ContextWrapper;->getBaseContext()Landroid/content/Context;
 
+    .line 48
     .line 49
     .line 50
-    const-class v2, Leu/toneiv/ubktouch/service/UbkTileService;
+    move-result-object v1
 
     .line 51
+    sget v3, Lqc2;->accessibility_request:I
+
     .line 52
-    invoke-direct {v0, p0, v2}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
     .line 53
-    .line 54
-    .line 55
-    invoke-static {p0, v0}, Landroid/service/quicksettings/TileService;->requestListeningState(Landroid/content/Context;Landroid/content/ComponentName;)V
+    const/4 v4, 0x1
 
+    .line 54
+    invoke-static {v1, v3, v4}, Ltk1;->W(Landroid/content/Context;II)V
+
+    .line 55
     .line 56
     .line 57
+    :cond_1
+    iget-object v1, v0, Leu/toneiv/ubktouch/service/AccessibleService;->w:Lyw1;
+
     .line 58
-    iget-object p0, v1, Leu/toneiv/ubktouch/service/AccessibleService;->n:Ldn1;
-
     .line 59
-    .line 60
-    invoke-virtual {p0}, Ldn1;->nvkl()V
+    invoke-virtual {v1}, Lyw1;->nvkl()V
 
+    .line 60
     .line 61
     .line 62
-    .line 63
-    return-void
+    const-string v1, "AccessibleService"
 
+    .line 63
     .line 64
-    nop
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 65
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 66
+    .line 67
+    move-result-object v1
+
+    .line 68
+    const-string v3, "onrunningfailure"
+
+    .line 69
+    .line 70
+    new-array v4, v2, [Ljava/lang/Object;
+
+    .line 71
+    .line 72
+    invoke-virtual {v1, v3, v4}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 73
+    .line 74
+    .line 75
+    invoke-static {v0, p1, v2}, Lsc;->y(Landroid/content/Context;Ljava/lang/String;Z)V
+
+    .line 76
+    .line 77
+    .line 78
+    if-eqz p0, :cond_2
+
+    .line 79
+    .line 80
+    new-instance p0, Landroid/content/Intent;
+
+    .line 81
+    .line 82
+    const-class v1, Leu/toneiv/ubktouch/receiver/PermissionUpdateReceiver;
+
+    .line 83
+    .line 84
+    invoke-direct {p0, v0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 88
+    .line 89
+    .line 90
+    invoke-virtual {v0, p0}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;)V
+
+    .line 91
+    .line 92
+    .line 93
+    :cond_2
+    iget-object p0, v0, Leu/toneiv/ubktouch/service/AccessibleService;->w:Lyw1;
+
+    .line 94
+    .line 95
+    iget-object p0, p0, Lyw1;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
+
+    .line 96
+    .line 97
+    new-instance p1, Landroid/content/ComponentName;
+
+    .line 98
+    .line 99
+    const-class v1, Leu/toneiv/ubktouch/service/UbkTileService;
+
+    .line 100
+    .line 101
+    invoke-direct {p1, p0, v1}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 102
+    .line 103
+    .line 104
+    invoke-static {p0, p1}, Landroid/service/quicksettings/TileService;->requestListeningState(Landroid/content/Context;Landroid/content/ComponentName;)V
+
+    .line 105
+    .line 106
+    .line 107
+    iget-object p0, v0, Leu/toneiv/ubktouch/service/AccessibleService;->n:Leo1;
+
+    .line 108
+    .line 109
+    invoke-virtual {p0}, Leo1;->nvkl()V
+
+    .line 110
+    .line 111
+    .line 112
+    return-void
+
+    .line 113
+    :catchall_0
+    move-exception p0
+
+    .line 114
+    :try_start_1
+    monitor-exit v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 115
+    throw p0
 .end method

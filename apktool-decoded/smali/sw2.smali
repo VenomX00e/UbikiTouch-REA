@@ -1,40 +1,24 @@
 .class public final Lsw2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljava/lang/Comparable;
+.implements Ld20;
+.implements Ljava/lang/Iterable;
+.implements Lab1;
 
 
 # instance fields
-.field public a:I
+.field public final a:I
 
-.field public b:I
+.field public final cjea:Lrw2;
 
-.field public c:F
-
-.field public cjea:Z
-
-.field public d:Z
-
-.field public final e:[F
-
-.field public final f:[F
-
-.field public g:[Lol;
-
-.field public h:I
-
-.field public i:I
-
-.field public j:I
-
-.field public mpow:I
+.field public final mpow:I
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 3
+.method public constructor <init>(Lrw2;II)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -42,520 +26,189 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, -0x1
+    iput-object p1, p0, Lsw2;->cjea:Lrw2;
 
     .line 5
-    iput v0, p0, Lsw2;->mpow:I
-
     .line 6
+    iput p2, p0, Lsw2;->mpow:I
+
     .line 7
-    iput v0, p0, Lsw2;->a:I
-
     .line 8
+    iput p3, p0, Lsw2;->a:I
+
     .line 9
-    const/4 v0, 0x0
-
     .line 10
-    iput v0, p0, Lsw2;->b:I
-
-    .line 11
-    .line 12
-    iput-boolean v0, p0, Lsw2;->d:Z
-
-    .line 13
-    .line 14
-    const/16 v1, 0x9
-
-    .line 15
-    .line 16
-    new-array v2, v1, [F
-
-    .line 17
-    .line 18
-    iput-object v2, p0, Lsw2;->e:[F
-
-    .line 19
-    .line 20
-    new-array v1, v1, [F
-
-    .line 21
-    .line 22
-    iput-object v1, p0, Lsw2;->f:[F
-
-    .line 23
-    .line 24
-    const/16 v1, 0x10
-
-    .line 25
-    .line 26
-    new-array v1, v1, [Lol;
-
-    .line 27
-    .line 28
-    iput-object v1, p0, Lsw2;->g:[Lol;
-
-    .line 29
-    .line 30
-    iput v0, p0, Lsw2;->h:I
-
-    .line 31
-    .line 32
-    iput v0, p0, Lsw2;->i:I
-
-    .line 33
-    .line 34
-    iput p1, p0, Lsw2;->j:I
-
-    .line 35
-    .line 36
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(Lfg1;Lol;)V
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lsw2;->h:I
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    move v2, v1
-
-    .line 5
-    :goto_0
-    if-ge v2, v0, :cond_0
-
-    .line 6
-    .line 7
-    iget-object v3, p0, Lsw2;->g:[Lol;
-
-    .line 8
-    .line 9
-    aget-object v3, v3, v2
-
-    .line 10
-    .line 11
-    invoke-virtual {v3, p1, p2, v1}, Lol;->b(Lfg1;Lol;Z)V
-
-    .line 12
-    .line 13
-    .line 14
-    add-int/lit8 v2, v2, 0x1
-
-    .line 15
-    .line 16
-    goto :goto_0
-
-    .line 17
-    :cond_0
-    iput v1, p0, Lsw2;->h:I
-
-    .line 18
-    .line 19
-    return-void
-.end method
-
-.method public final compareTo(Ljava/lang/Object;)I
-    .locals 0
-
-    .line 1
-    check-cast p1, Lsw2;
-
-    .line 2
-    .line 3
-    iget p0, p0, Lsw2;->mpow:I
-
-    .line 4
-    .line 5
-    iget p1, p1, Lsw2;->mpow:I
-
-    .line 6
-    .line 7
-    sub-int/2addr p0, p1
-
-    .line 8
-    return p0
-.end method
-
-.method public final nvkl()V
-    .locals 6
-
-    .line 1
-    const/4 v0, 0x5
-
-    .line 2
-    iput v0, p0, Lsw2;->j:I
-
-    .line 3
-    .line 4
-    const/4 v0, 0x0
-
-    .line 5
-    iput v0, p0, Lsw2;->b:I
-
-    .line 6
-    .line 7
-    const/4 v1, -0x1
-
-    .line 8
-    iput v1, p0, Lsw2;->mpow:I
-
-    .line 9
-    .line 10
-    iput v1, p0, Lsw2;->a:I
-
-    .line 11
-    .line 12
-    const/4 v1, 0x0
-
-    .line 13
-    iput v1, p0, Lsw2;->c:F
-
-    .line 14
-    .line 15
-    iput-boolean v0, p0, Lsw2;->d:Z
-
-    .line 16
-    .line 17
-    iget v2, p0, Lsw2;->h:I
-
-    .line 18
-    .line 19
-    move v3, v0
-
-    .line 20
-    :goto_0
-    if-ge v3, v2, :cond_0
-
-    .line 21
-    .line 22
-    iget-object v4, p0, Lsw2;->g:[Lol;
-
-    .line 23
-    .line 24
-    const/4 v5, 0x0
-
-    .line 25
-    aput-object v5, v4, v3
-
-    .line 26
-    .line 27
-    add-int/lit8 v3, v3, 0x1
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    iput v0, p0, Lsw2;->h:I
-
-    .line 31
-    .line 32
-    iput v0, p0, Lsw2;->i:I
-
-    .line 33
-    .line 34
-    iput-boolean v0, p0, Lsw2;->cjea:Z
-
-    .line 35
-    .line 36
-    iget-object p0, p0, Lsw2;->f:[F
-
-    .line 37
-    .line 38
-    invoke-static {p0, v1}, Ljava/util/Arrays;->fill([FF)V
-
-    .line 39
-    .line 40
-    .line 41
-    return-void
-.end method
-
-.method public final rqym(Lol;)V
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lsw2;->h:I
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    :goto_0
-    if-ge v1, v0, :cond_2
-
-    .line 5
-    .line 6
-    iget-object v2, p0, Lsw2;->g:[Lol;
-
-    .line 7
-    .line 8
-    aget-object v2, v2, v1
-
-    .line 9
-    .line 10
-    if-ne v2, p1, :cond_1
-
-    .line 11
-    .line 12
-    :goto_1
-    add-int/lit8 p1, v0, -0x1
-
-    .line 13
-    .line 14
-    if-ge v1, p1, :cond_0
-
-    .line 15
-    .line 16
-    iget-object p1, p0, Lsw2;->g:[Lol;
-
-    .line 17
-    .line 18
-    add-int/lit8 v2, v1, 0x1
-
-    .line 19
-    .line 20
-    aget-object v3, p1, v2
-
-    .line 21
-    .line 22
-    aput-object v3, p1, v1
-
-    .line 23
-    .line 24
-    move v1, v2
-
-    .line 25
-    goto :goto_1
-
-    .line 26
-    :cond_0
-    iget p1, p0, Lsw2;->h:I
-
-    .line 27
-    .line 28
-    add-int/lit8 p1, p1, -0x1
-
-    .line 29
-    .line 30
-    iput p1, p0, Lsw2;->h:I
-
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :cond_1
-    add-int/lit8 v1, v1, 0x1
-
-    .line 34
-    .line 35
-    goto :goto_0
-
-    .line 36
-    :cond_2
-    return-void
-.end method
-
-.method public final tfhs(Lfg1;F)V
-    .locals 3
-
-    .line 1
-    iput p2, p0, Lsw2;->c:F
-
-    .line 2
-    .line 3
-    const/4 p2, 0x1
-
-    .line 4
-    iput-boolean p2, p0, Lsw2;->d:Z
-
-    .line 5
-    .line 6
-    iget p2, p0, Lsw2;->h:I
-
-    .line 7
-    .line 8
-    const/4 v0, -0x1
-
-    .line 9
-    iput v0, p0, Lsw2;->a:I
-
-    .line 10
-    .line 11
-    const/4 v0, 0x0
-
-    .line 12
-    move v1, v0
-
-    .line 13
-    :goto_0
-    if-ge v1, p2, :cond_0
-
-    .line 14
-    .line 15
-    iget-object v2, p0, Lsw2;->g:[Lol;
-
-    .line 16
-    .line 17
-    aget-object v2, v2, v1
-
-    .line 18
-    .line 19
-    invoke-virtual {v2, p1, p0, v0}, Lol;->a(Lfg1;Lsw2;Z)V
-
-    .line 20
-    .line 21
-    .line 22
-    add-int/lit8 v1, v1, 0x1
-
-    .line 23
-    .line 24
-    goto :goto_0
-
-    .line 25
-    :cond_0
-    iput v0, p0, Lsw2;->h:I
-
-    .line 26
-    .line 27
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
+.method public final equals(Ljava/lang/Object;)Z
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    instance-of v0, p1, Lsw2;
 
     .line 2
     .line 3
-    const-string v1, ""
+    if-eqz v0, :cond_1
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    check-cast p1, Lsw2;
 
     .line 6
     .line 7
+    iget v0, p1, Lsw2;->mpow:I
+
     .line 8
-    iget p0, p0, Lsw2;->mpow:I
-
     .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget v1, p0, Lsw2;->mpow:I
 
+    .line 10
     .line 11
+    if-ne v0, v1, :cond_1
+
     .line 12
     .line 13
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget v0, p1, Lsw2;->a:I
 
     .line 14
     .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
-.end method
-
-.method public final xwzp(Lol;)V
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :goto_0
-    iget v1, p0, Lsw2;->h:I
-
-    .line 3
-    .line 4
-    iget-object v2, p0, Lsw2;->g:[Lol;
-
-    .line 5
-    .line 6
-    if-ge v0, v1, :cond_1
-
-    .line 7
-    .line 8
-    aget-object v1, v2, v0
-
-    .line 9
-    .line 10
-    if-ne v1, p1, :cond_0
-
-    .line 11
-    .line 12
-    return-void
-
-    .line 13
-    :cond_0
-    add-int/lit8 v0, v0, 0x1
-
-    .line 14
-    .line 15
-    goto :goto_0
+    iget v1, p0, Lsw2;->a:I
 
     .line 16
-    :cond_1
-    array-length v0, v2
-
     .line 17
-    if-lt v1, v0, :cond_2
+    if-ne v0, v1, :cond_1
 
     .line 18
     .line 19
-    array-length v0, v2
+    iget-object p1, p1, Lsw2;->cjea:Lrw2;
 
     .line 20
-    mul-int/lit8 v0, v0, 0x2
-
     .line 21
-    .line 22
-    invoke-static {v2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    iget-object p0, p0, Lsw2;->cjea:Lrw2;
 
+    .line 22
     .line 23
+    if-eq p1, p0, :cond_0
+
     .line 24
     .line 25
-    move-result-object v0
+    goto :goto_0
 
     .line 26
-    check-cast v0, [Lol;
+    :cond_0
+    const/4 p0, 0x1
 
     .line 27
+    return p0
+
     .line 28
-    iput-object v0, p0, Lsw2;->g:[Lol;
+    :cond_1
+    :goto_0
+    const/4 p0, 0x0
 
     .line 29
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lsw2;->cjea:Lrw2;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget p0, p0, Lsw2;->mpow:I
+
+    .line 10
+    .line 11
+    add-int/2addr v0, p0
+
+    .line 12
+    return v0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lsw2;->cjea:Lrw2;
+
+    .line 2
+    .line 3
+    iget v1, v0, Lrw2;->f:I
+
+    .line 4
+    .line 5
+    iget v2, p0, Lsw2;->a:I
+
+    .line 6
+    .line 7
+    if-eq v1, v2, :cond_0
+
+    .line 8
+    .line 9
+    invoke-static {}, Ltw2;->cjea()V
+
+    .line 10
+    .line 11
+    .line 12
+    :cond_0
+    iget p0, p0, Lsw2;->mpow:I
+
+    .line 13
+    .line 14
+    invoke-virtual {v0, p0}, Lrw2;->mpow(I)Lkz0;
+
+    .line 15
+    .line 16
+    .line 17
+    new-instance v1, Ls11;
+
+    .line 18
+    .line 19
+    add-int/lit8 v2, p0, 0x1
+
+    .line 20
+    .line 21
+    iget-object v3, v0, Lrw2;->cjea:[I
+
+    .line 22
+    .line 23
+    mul-int/lit8 v4, p0, 0x5
+
+    .line 24
+    .line 25
+    add-int/lit8 v4, v4, 0x3
+
+    .line 26
+    .line 27
+    aget v3, v3, v4
+
+    .line 28
+    .line 29
+    add-int/2addr v3, p0
+
     .line 30
-    :cond_2
-    iget-object v0, p0, Lsw2;->g:[Lol;
+    invoke-direct {v1, v0, v2, v3}, Ls11;-><init>(Lrw2;II)V
 
     .line 31
     .line 32
-    iget v1, p0, Lsw2;->h:I
-
     .line 33
-    .line 34
-    aput-object p1, v0, v1
-
-    .line 35
-    .line 36
-    add-int/lit8 v1, v1, 0x1
-
-    .line 37
-    .line 38
-    iput v1, p0, Lsw2;->h:I
-
-    .line 39
-    .line 40
-    return-void
+    return-object v1
 .end method

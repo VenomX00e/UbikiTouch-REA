@@ -1,63 +1,353 @@
-.class public abstract synthetic Lhm3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lhm3;
+.super Lao;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final A:I
+
+.field public final B:F
+
+.field public final v:Z
+
+.field public final w:Z
+
+.field public final x:F
+
+.field public final y:F
+
+.field public final z:I
 
 
 # direct methods
-.method public static bridge synthetic nvkl(Landroid/content/Context;Lcv3;Landroid/content/IntentFilter;I)V
-    .locals 0
+.method public constructor <init>(I)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0, p1, p2, p3}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
+    invoke-direct {p0}, Lao;-><init>()V
 
     .line 2
     .line 3
     .line 4
+    const/4 v0, 0x1
+
+    .line 5
+    iput-boolean v0, p0, Lhm3;->v:Z
+
+    .line 6
+    .line 7
+    iput-boolean v0, p0, Lhm3;->w:Z
+
+    .line 8
+    .line 9
+    const/high16 v1, 0x41200000    # 10.0f
+
+    .line 10
+    .line 11
+    iput v1, p0, Lhm3;->x:F
+
+    .line 12
+    .line 13
+    iput v1, p0, Lhm3;->y:F
+
+    .line 14
+    .line 15
+    iput v0, p0, Lhm3;->z:I
+
+    .line 16
+    .line 17
+    const/high16 v0, 0x7f800000    # Float.POSITIVE_INFINITY
+
+    .line 18
+    .line 19
+    iput v0, p0, Lhm3;->B:F
+
+    .line 20
+    .line 21
+    iput p1, p0, Lhm3;->A:I
+
+    .line 22
+    .line 23
+    const/4 p1, 0x0
+
+    .line 24
+    iput p1, p0, Le10;->nvkl:F
+
+    .line 25
+    .line 26
     return-void
 .end method
 
-.method public static bridge synthetic rqym(Landroid/content/Context;Lcv3;Landroid/content/IntentFilter;I)V
-    .locals 6
+
+# virtual methods
+.method public final tfhs(Landroid/graphics/Paint;)F
+    .locals 5
 
     .line 1
-    const-string v3, "com.google.android.finsky.permission.PLAY_BILLING_LIBRARY_BROADCAST"
+    iget v0, p0, Le10;->tfhs:F
 
     .line 2
     .line 3
-    const/4 v4, 0x0
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSize(F)V
 
     .line 4
-    move-object v0, p0
-
     .line 5
-    move-object v1, p1
-
     .line 6
-    move-object v2, p2
+    invoke-virtual {p0}, Lao;->rqym()Ljava/lang/String;
 
     .line 7
-    move v5, p3
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    sget-object v1, Lud3;->xwzp:Landroid/util/DisplayMetrics;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    float-to-int p1, p1
+
+    .line 17
+    int-to-float p1, p1
+
+    .line 18
+    iget v0, p0, Le10;->rqym:F
+
+    .line 19
+    .line 20
+    const/high16 v1, 0x40000000    # 2.0f
+
+    .line 21
+    .line 22
+    mul-float/2addr v0, v1
+
+    .line 23
+    add-float/2addr v0, p1
+
+    .line 24
+    iget p0, p0, Lhm3;->B:F
+
+    .line 25
+    .line 26
+    const/4 p1, 0x0
+
+    .line 27
+    cmpl-float v1, p0, p1
+
+    .line 28
+    .line 29
+    if-lez v1, :cond_0
+
+    .line 30
+    .line 31
+    const/high16 v1, 0x7f800000    # Float.POSITIVE_INFINITY
+
+    .line 32
+    .line 33
+    cmpl-float v1, p0, v1
+
+    .line 34
+    .line 35
+    if-eqz v1, :cond_0
+
+    .line 36
+    .line 37
+    invoke-static {p0}, Lud3;->nvkl(F)F
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p0
+
+    .line 41
+    :cond_0
+    float-to-double v1, p0
+
+    .line 42
+    const-wide/16 v3, 0x0
+
+    .line 43
+    .line 44
+    cmpl-double v1, v1, v3
+
+    .line 45
+    .line 46
+    if-lez v1, :cond_1
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_1
+    move p0, v0
+
+    .line 50
+    :goto_0
+    invoke-static {v0, p0}, Ljava/lang/Math;->min(FF)F
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p0
+
+    .line 54
+    invoke-static {p1, p0}, Ljava/lang/Math;->max(FF)F
+
+    .line 55
+    .line 56
+    .line 57
+    move-result p0
+
+    .line 58
+    return p0
+.end method
+
+.method public final xwzp(FF)V
+    .locals 4
+
+    .line 1
+    sub-float v0, p2, p1
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x0
 
     .line 8
-    invoke-virtual/range {v0 .. v5}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;Landroid/os/Handler;I)Landroid/content/Intent;
+    cmpl-float v0, v0, v1
 
     .line 9
     .line 10
+    if-nez v0, :cond_0
+
     .line 11
+    .line 12
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 13
+    .line 14
+    add-float/2addr p2, v0
+
+    .line 15
+    sub-float/2addr p1, v0
+
+    .line 16
+    :cond_0
+    sub-float v0, p2, p1
+
+    .line 17
+    .line 18
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget-boolean v1, p0, Lao;->q:Z
+
+    .line 23
+    .line 24
+    const/high16 v2, 0x42c80000    # 100.0f
+
+    .line 25
+    .line 26
+    if-eqz v1, :cond_1
+
+    .line 27
+    .line 28
+    iget p1, p0, Lao;->t:F
+
+    .line 29
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_1
+    div-float v1, v0, v2
+
+    .line 32
+    .line 33
+    iget v3, p0, Lhm3;->y:F
+
+    .line 34
+    .line 35
+    mul-float/2addr v1, v3
+
+    .line 36
+    sub-float/2addr p1, v1
+
+    .line 37
+    :goto_0
+    iput p1, p0, Lao;->t:F
+
+    .line 38
+    .line 39
+    iget-boolean v1, p0, Lao;->r:Z
+
+    .line 40
+    .line 41
+    if-eqz v1, :cond_2
+
+    .line 42
+    .line 43
+    iget p2, p0, Lao;->s:F
+
+    .line 44
+    .line 45
+    goto :goto_1
+
+    .line 46
+    :cond_2
+    div-float/2addr v0, v2
+
+    .line 47
+    iget v1, p0, Lhm3;->x:F
+
+    .line 48
+    .line 49
+    mul-float/2addr v0, v1
+
+    .line 50
+    add-float/2addr p2, v0
+
+    .line 51
+    :goto_1
+    iput p2, p0, Lao;->s:F
+
+    .line 52
+    .line 53
+    sub-float/2addr p1, p2
+
+    .line 54
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
+    .line 55
+    .line 56
+    .line 57
+    move-result p1
+
+    .line 58
+    iput p1, p0, Lao;->u:F
+
+    .line 59
+    .line 60
     return-void
-.end method
-
-.method public static bridge synthetic xwzp(Landroid/content/Context;Llb0;Landroid/content/IntentFilter;I)Landroid/content/Intent;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2, p3}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
 .end method

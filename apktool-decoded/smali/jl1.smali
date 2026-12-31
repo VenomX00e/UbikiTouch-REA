@@ -1,191 +1,128 @@
-.class public final Ljl1;
+.class public abstract Ljl1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lbx1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final a:I
+.field public final bgdu:I
 
-.field public final b:I
+.field public cjea:Lho;
 
-.field public final c:Ljava/lang/Object;
+.field public final nvkl:I
 
-.field public final cjea:I
+.field public final rqym:Landroid/view/View;
 
-.field public final mpow:I
+.field public final tfhs:I
+
+.field public final xwzp:Landroid/view/animation/PathInterpolator;
 
 
 # direct methods
-.method public constructor <init>(IIIILjava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p5, p0, Ljl1;->c:Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    iput p1, p0, Ljl1;->cjea:I
-
-    .line 7
-    .line 8
-    iput p2, p0, Ljl1;->mpow:I
-
-    .line 9
-    .line 10
-    iput p3, p0, Ljl1;->a:I
-
-    .line 11
-    .line 12
-    iput p4, p0, Ljl1;->b:I
-
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/view/View;IIII)V
-    .locals 0
-
-    .line 15
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput p2, p0, Ljl1;->cjea:I
-
-    iput-object p1, p0, Ljl1;->c:Ljava/lang/Object;
-
-    iput p3, p0, Ljl1;->mpow:I
-
-    iput p4, p0, Ljl1;->a:I
-
-    iput p5, p0, Ljl1;->b:I
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public c(Landroid/view/View;Lvj3;)Lvj3;
+.method public constructor <init>(Landroid/view/View;)V
     .locals 4
 
     .line 1
-    iget-object p1, p0, Ljl1;->c:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    check-cast p1, Landroid/view/View;
-
     .line 4
-    .line 5
-    const/16 v0, 0x207
+    new-instance v0, Landroid/view/animation/PathInterpolator;
 
+    .line 5
     .line 6
+    const/4 v1, 0x0
+
     .line 7
-    iget-object v1, p2, Lvj3;->xwzp:Lsj3;
+    const/high16 v2, 0x3f800000    # 1.0f
 
     .line 8
     .line 9
-    invoke-virtual {v1, v0}, Lsj3;->b(I)Lm61;
+    const v3, 0x3dcccccd    # 0.1f
 
     .line 10
     .line 11
     .line 12
-    move-result-object v0
+    invoke-direct {v0, v3, v3, v1, v2}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
 
     .line 13
-    iget v1, p0, Ljl1;->cjea:I
-
     .line 14
     .line 15
-    if-ltz v1, :cond_0
+    iput-object v0, p0, Ljl1;->xwzp:Landroid/view/animation/PathInterpolator;
 
     .line 16
     .line 17
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iput-object p1, p0, Ljl1;->rqym:Landroid/view/View;
 
     .line 18
     .line 19
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
     .line 20
-    move-result-object v2
-
     .line 21
-    iget v3, v0, Lm61;->rqym:I
-
     .line 22
+    move-result-object p1
+
     .line 23
-    add-int/2addr v1, v3
+    sget v0, Lca2;->motionDurationMedium2:I
 
     .line 24
-    iput v1, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
-
     .line 25
-    .line 26
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    const/16 v1, 0x12c
 
+    .line 26
     .line 27
+    invoke-static {p1, v0, v1}, Lg80;->Q(Landroid/content/Context;II)I
+
     .line 28
     .line 29
-    move-result-object v1
-
     .line 30
-    invoke-virtual {p1, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    move-result v0
 
     .line 31
+    iput v0, p0, Ljl1;->nvkl:I
+
     .line 32
     .line 33
-    :cond_0
-    iget v1, p0, Ljl1;->mpow:I
+    sget v0, Lca2;->motionDurationShort3:I
 
     .line 34
     .line 35
-    iget v2, v0, Lm61;->xwzp:I
+    const/16 v1, 0x96
 
     .line 36
     .line 37
-    add-int/2addr v1, v2
+    invoke-static {p1, v0, v1}, Lg80;->Q(Landroid/content/Context;II)I
 
     .line 38
-    iget v2, p0, Ljl1;->a:I
-
     .line 39
     .line 40
-    iget v3, v0, Lm61;->rqym:I
+    move-result v0
 
     .line 41
-    .line 42
-    add-int/2addr v2, v3
+    iput v0, p0, Ljl1;->tfhs:I
 
+    .line 42
     .line 43
-    iget p0, p0, Ljl1;->b:I
+    sget v0, Lca2;->motionDurationShort2:I
 
     .line 44
     .line 45
-    iget v0, v0, Lm61;->nvkl:I
+    const/16 v1, 0x64
 
     .line 46
     .line 47
-    add-int/2addr p0, v0
+    invoke-static {p1, v0, v1}, Lg80;->Q(Landroid/content/Context;II)I
 
     .line 48
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
-
     .line 49
     .line 50
+    move-result p1
+
     .line 51
-    move-result v0
+    iput p1, p0, Ljl1;->bgdu:I
 
     .line 52
-    invoke-virtual {p1, v1, v2, p0, v0}, Landroid/view/View;->setPadding(IIII)V
-
     .line 53
-    .line 54
-    .line 55
-    return-object p2
+    return-void
 .end method

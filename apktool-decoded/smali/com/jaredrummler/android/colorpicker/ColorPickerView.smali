@@ -1,6 +1,6 @@
 .class public Lcom/jaredrummler/android/colorpicker/ColorPickerView;
 .super Landroid/view/View;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -8,9 +8,9 @@
 
 .field public B:Landroid/graphics/Point;
 
-.field public C:Lgb;
+.field public C:Lib;
 
-.field public D:Liz;
+.field public D:Llz;
 
 .field public final a:I
 
@@ -38,11 +38,11 @@
 
 .field public l:Landroid/graphics/LinearGradient;
 
-.field public m:Lhz;
+.field public m:Lkz;
 
 .field public final mpow:I
 
-.field public n:Lhz;
+.field public n:Lkz;
 
 .field public o:I
 
@@ -150,7 +150,7 @@
     move-result-object v1
 
     .line 39
-    sget-object v4, Lsc2;->ColorPickerView:[I
+    sget-object v4, Lod2;->ColorPickerView:[I
 
     .line 40
     .line 41
@@ -162,7 +162,7 @@
     move-result-object p2
 
     .line 45
-    sget v1, Lsc2;->ColorPickerView_cpv_alphaChannelVisible:I
+    sget v1, Lod2;->ColorPickerView_cpv_alphaChannelVisible:I
 
     .line 46
     .line 47
@@ -178,7 +178,7 @@
 
     .line 52
     .line 53
-    sget v1, Lsc2;->ColorPickerView_cpv_alphaChannelText:I
+    sget v1, Lod2;->ColorPickerView_cpv_alphaChannelText:I
 
     .line 54
     .line 55
@@ -194,7 +194,7 @@
 
     .line 60
     .line 61
-    sget v1, Lsc2;->ColorPickerView_cpv_sliderColor:I
+    sget v1, Lod2;->ColorPickerView_cpv_sliderColor:I
 
     .line 62
     .line 63
@@ -210,7 +210,7 @@
 
     .line 68
     .line 69
-    sget v1, Lsc2;->ColorPickerView_cpv_borderColor:I
+    sget v1, Lod2;->ColorPickerView_cpv_borderColor:I
 
     .line 70
     .line 71
@@ -324,7 +324,7 @@
 
     .line 126
     .line 127
-    invoke-static {p1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 128
     .line 129
@@ -348,7 +348,7 @@
 
     .line 138
     .line 139
-    invoke-static {p1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 140
     .line 141
@@ -372,7 +372,7 @@
 
     .line 150
     .line 151
-    invoke-static {p1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 152
     .line 153
@@ -396,7 +396,7 @@
 
     .line 162
     .line 163
-    invoke-static {p1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 164
     .line 165
@@ -420,7 +420,7 @@
 
     .line 174
     .line 175
-    invoke-static {p1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 176
     .line 177
@@ -444,7 +444,7 @@
 
     .line 186
     .line 187
-    invoke-static {p1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 188
     .line 189
@@ -464,7 +464,7 @@
     move-result-object p1
 
     .line 197
-    sget v0, Lr92;->cpv_required_padding:I
+    sget v0, Loa2;->cpv_required_padding:I
 
     .line 198
     .line 199
@@ -583,7 +583,7 @@
     move-result-object v1
 
     .line 260
-    invoke-static {v1, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {v1, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 261
     .line 262
@@ -645,7 +645,7 @@
     move-result-object v0
 
     .line 292
-    invoke-static {v0, p2}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {v0, p2}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 293
     .line 294
@@ -700,7 +700,7 @@
 
     .line 320
     .line 321
-    invoke-static {p2, v0}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p2, v0}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 322
     .line 323
@@ -776,7 +776,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {v0, v1}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 8
     .line 9
@@ -829,7 +829,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {v0, v1}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 8
     .line 9
@@ -1229,7 +1229,7 @@
     .line 79
     .line 80
     :cond_1
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 81
     .line 82
@@ -1250,7 +1250,7 @@
 
     .line 88
     .line 89
-    iget v3, v2, Lhz;->xwzp:F
+    iget v3, v2, Lkz;->xwzp:F
 
     .line 90
     .line 91
@@ -1271,7 +1271,7 @@
 
     .line 98
     .line 99
-    new-instance v2, Lhz;
+    new-instance v2, Lkz;
 
     .line 100
     .line 101
@@ -1280,16 +1280,16 @@
     .line 102
     .line 103
     .line 104
-    iput-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iput-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 105
     .line 106
     :cond_3
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 107
     .line 108
-    iget-object v3, v2, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v3, v2, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 109
     .line 110
@@ -1329,16 +1329,16 @@
     move-result-object v3
 
     .line 128
-    iput-object v3, v2, Lhz;->nvkl:Ljava/lang/Object;
+    iput-object v3, v2, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 129
     .line 130
     :cond_4
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 131
     .line 132
-    iget-object v3, v2, Lhz;->rqym:Ljava/lang/Object;
+    iget-object v3, v2, Lkz;->rqym:Ljava/lang/Object;
 
     .line 133
     .line 134
@@ -1354,11 +1354,11 @@
 
     .line 139
     .line 140
-    iget-object v4, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v4, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 141
     .line 142
-    iget-object v4, v4, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v4, v4, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 143
     .line 144
@@ -1371,7 +1371,7 @@
     .line 147
     .line 148
     .line 149
-    iput-object v3, v2, Lhz;->rqym:Ljava/lang/Object;
+    iput-object v3, v2, Lkz;->rqym:Ljava/lang/Object;
 
     .line 150
     .line 151
@@ -1488,11 +1488,11 @@
     .line 205
     .line 206
     .line 207
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 208
     .line 209
-    iget-object v3, v2, Lhz;->rqym:Ljava/lang/Object;
+    iget-object v3, v2, Lkz;->rqym:Ljava/lang/Object;
 
     .line 210
     .line 211
@@ -1503,7 +1503,7 @@
 
     .line 213
     .line 214
-    iget-object v2, v2, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v2, v2, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 215
     .line 216
@@ -1522,11 +1522,11 @@
     int-to-float v2, v2
 
     .line 223
-    iget-object v3, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v3, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 224
     .line 225
-    iget-object v3, v3, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v3, v3, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 226
     .line 227
@@ -1573,7 +1573,7 @@
     .line 246
     .line 247
     .line 248
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 249
     .line 250
@@ -1581,16 +1581,16 @@
 
     .line 251
     .line 252
-    iput v3, v2, Lhz;->xwzp:F
+    iput v3, v2, Lkz;->xwzp:F
 
     .line 253
     .line 254
     :cond_6
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 255
     .line 256
-    iget-object v2, v2, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v2, v2, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 257
     .line 258
@@ -1728,7 +1728,7 @@
     move-result-object v5
 
     .line 320
-    invoke-static {v5, v13}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {v5, v13}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 321
     .line 322
@@ -1846,7 +1846,7 @@
     .line 374
     .line 375
     .line 376
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 377
     .line 378
@@ -1858,7 +1858,7 @@
 
     .line 381
     .line 382
-    new-instance v2, Lhz;
+    new-instance v2, Lkz;
 
     .line 383
     .line 384
@@ -1867,7 +1867,7 @@
     .line 385
     .line 386
     .line 387
-    iput-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iput-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 388
     .line 389
@@ -1899,11 +1899,11 @@
     move-result-object v4
 
     .line 403
-    iput-object v4, v2, Lhz;->nvkl:Ljava/lang/Object;
+    iput-object v4, v2, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 404
     .line 405
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 406
     .line 407
@@ -1911,11 +1911,11 @@
 
     .line 408
     .line 409
-    iget-object v5, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iget-object v5, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 410
     .line 411
-    iget-object v5, v5, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v5, v5, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 412
     .line 413
@@ -1928,7 +1928,7 @@
     .line 416
     .line 417
     .line 418
-    iput-object v4, v2, Lhz;->rqym:Ljava/lang/Object;
+    iput-object v4, v2, Lkz;->rqym:Ljava/lang/Object;
 
     .line 419
     .line 420
@@ -2048,11 +2048,11 @@
     .line 471
     .line 472
     .line 473
-    iget-object v13, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iget-object v13, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 474
     .line 475
-    iget-object v15, v13, Lhz;->rqym:Ljava/lang/Object;
+    iget-object v15, v13, Lkz;->rqym:Ljava/lang/Object;
 
     .line 476
     .line 477
@@ -2067,7 +2067,7 @@
     int-to-float v3, v6
 
     .line 482
-    iget-object v13, v13, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v13, v13, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 483
     .line 484
@@ -2127,11 +2127,11 @@
 
     .line 510
     .line 511
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 512
     .line 513
-    iget-object v2, v2, Lhz;->nvkl:Ljava/lang/Object;
+    iget-object v2, v2, Lkz;->nvkl:Ljava/lang/Object;
 
     .line 514
     .line 515
@@ -2310,7 +2310,7 @@
 
     .line 597
     .line 598
-    iget-object v3, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->C:Lgb;
+    iget-object v3, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->C:Lib;
 
     .line 599
     .line 600
@@ -2396,11 +2396,11 @@
     .line 633
     .line 634
     .line 635
-    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->C:Lgb;
+    iget-object v2, v0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->C:Lib;
 
     .line 636
     .line 637
-    invoke-virtual {v2, v1}, Lgb;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v2, v1}, Lib;->draw(Landroid/graphics/Canvas;)V
 
     .line 638
     .line 639
@@ -2576,7 +2576,7 @@
 
     .line 724
     .line 725
-    invoke-static {v5, v6}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {v5, v6}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 726
     .line 727
@@ -3466,11 +3466,11 @@
 
     .line 47
     .line 48
-    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 49
     .line 50
-    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 51
     .line 52
@@ -3689,7 +3689,7 @@
 
     .line 154
     .line 155
-    new-instance p1, Lgb;
+    new-instance p1, Lib;
 
     .line 156
     .line 157
@@ -3705,7 +3705,7 @@
 
     .line 162
     .line 163
-    invoke-static {p2, p3}, Lqc;->h(Landroid/content/Context;F)I
+    invoke-static {p2, p3}, Lsc;->h(Landroid/content/Context;F)I
 
     .line 164
     .line 165
@@ -3713,12 +3713,12 @@
     move-result p2
 
     .line 167
-    invoke-direct {p1, p2}, Lgb;-><init>(I)V
+    invoke-direct {p1, p2}, Lib;-><init>(I)V
 
     .line 168
     .line 169
     .line 170
-    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->C:Lgb;
+    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->C:Lib;
 
     .line 171
     .line 172
@@ -3925,7 +3925,7 @@
 
     .line 51
     .line 52
-    iget-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->D:Liz;
+    iget-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->D:Llz;
 
     .line 53
     .line 54
@@ -3976,11 +3976,11 @@
     move-result v0
 
     .line 77
-    check-cast p1, Lgz;
+    check-cast p1, Ljz;
 
     .line 78
     .line 79
-    invoke-virtual {p1, v0}, Lgz;->h(I)V
+    invoke-virtual {p1, v0}, Ljz;->h(I)V
 
     .line 80
     .line 81
@@ -4095,7 +4095,7 @@
 
     .line 41
     .line 42
-    iget-object p2, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->D:Liz;
+    iget-object p2, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->D:Llz;
 
     .line 43
     .line 44
@@ -4127,11 +4127,11 @@
     move-result p1
 
     .line 58
-    check-cast p2, Lgz;
+    check-cast p2, Ljz;
 
     .line 59
     .line 60
-    invoke-virtual {p2, p1}, Lgz;->h(I)V
+    invoke-virtual {p2, p1}, Ljz;->h(I)V
 
     .line 61
     .line 62
@@ -4212,11 +4212,11 @@
 
     .line 11
     .line 12
-    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lhz;
+    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->n:Lkz;
 
     .line 13
     .line 14
-    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lhz;
+    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->m:Lkz;
 
     .line 15
     .line 16
@@ -4260,11 +4260,11 @@
     return-void
 .end method
 
-.method public setOnColorChangedListener(Liz;)V
+.method public setOnColorChangedListener(Llz;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->D:Liz;
+    iput-object p1, p0, Lcom/jaredrummler/android/colorpicker/ColorPickerView;->D:Llz;
 
     .line 2
     .line 3

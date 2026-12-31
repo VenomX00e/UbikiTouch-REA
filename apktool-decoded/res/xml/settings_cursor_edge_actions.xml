@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="settings_cursor_edge_actions_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <eu.toneiv.preference.AdvancedListPreference android:icon="@drawable/ic_single_tap_36dp" android:entries="@array/tracker_limit_screen_mode_entries" android:title="@string/tracker_limit_screen_mode_title" android:key="TRACKER_LIMIT_SCREEN_MODE_PREF" android:summary="%s" android:defaultValue="0" android:entryValues="@array/tracker_limit_screen_mode_values" />
+    <eu.toneiv.preference.ScreenEdgesPreference android:title="@string/tracker_limit_screen_zones_title" android:key="TRACKER_LIMIT_SCREEN_ZONES_PREF" android:summary="@string/tracker_limit_screen_zones_summary" />
+</PreferenceScreen>

@@ -1,21 +1,18 @@
 .class public final Lka1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lpa1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Iterable;
 
 
 # instance fields
-.field public final nvkl:I
-
-.field public final rqym:Ljava/lang/Object;
-
-.field public final tfhs:I
-
-.field public final xwzp:I
+.field public final cjea:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;III)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,21 +20,116 @@
     .line 2
     .line 3
     .line 4
-    iput p2, p0, Lka1;->xwzp:I
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    iput-object p1, p0, Lka1;->rqym:Ljava/lang/Object;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 7
     .line 8
-    iput p3, p0, Lka1;->nvkl:I
-
     .line 9
-    .line 10
-    iput p4, p0, Lka1;->tfhs:I
+    iput-object v0, p0, Lka1;->cjea:Ljava/util/ArrayList;
 
+    .line 10
     .line 11
-    .line 12
     return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-eq p1, p0, :cond_1
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lka1;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    check-cast p1, Lka1;
+
+    .line 8
+    .line 9
+    iget-object p1, p1, Lka1;->cjea:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Lka1;->cjea:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p0}, Ljava/util/ArrayList;->equals(Ljava/lang/Object;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    if-eqz p0, :cond_0
+
+    .line 18
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 21
+    return p0
+
+    .line 22
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    .line 23
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lka1;->cjea:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/ArrayList;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lka1;->cjea:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

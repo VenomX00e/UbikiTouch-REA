@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/android/play/core/review/ReviewInfo;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -23,14 +23,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lpm3;
+    new-instance v0, Ltn3;
 
     .line 2
     .line 3
     const/4 v1, 0x6
 
     .line 4
-    invoke-direct {v0, v1}, Lpm3;-><init>(I)V
+    invoke-direct {v0, v1}, Ltn3;-><init>(I)V
 
     .line 5
     .line 6
@@ -70,11 +70,11 @@
     .locals 1
 
     .line 1
-    check-cast p0, Lsm3;
+    check-cast p0, Lwn3;
 
     .line 2
     .line 3
-    iget-object p2, p0, Lsm3;->cjea:Landroid/app/PendingIntent;
+    iget-object p2, p0, Lwn3;->cjea:Landroid/app/PendingIntent;
 
     .line 4
     .line 5
@@ -86,7 +86,7 @@
     .line 7
     .line 8
     .line 9
-    iget-boolean p0, p0, Lsm3;->mpow:Z
+    iget-boolean p0, p0, Lwn3;->mpow:Z
 
     .line 10
     .line 11

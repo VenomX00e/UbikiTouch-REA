@@ -165,8 +165,9 @@ Activer Débogage USB."</string>
     <string name="age_signals_open_play_store">Ouvrir le Play Store</string>
     <string name="age_signals_verification_message">"La loi de votre région impose à Google Play de confirmer votre tranche d'âge avant de la partager avec les applications. Ouvrez le Play Store pour effectuer cette étape."</string>
     <string name="age_signals_verification_title">"Confirmation de l'âge requise"</string>
+    <string name="all_other_apps">Toutes les autres applications</string>
+    <string name="all_other_apps_summary">Applications sans réglage propre</string>
     <string name="all_tips_have_been_restored">Toutes les astuces ont été restaurées</string>
-    <string name="an_action_has_been_found">Une action a été trouvée</string>
     <string name="androidx_compose_foundation_autofill">Saisie automatique</string>
     <string name="androidx_compose_ui_autofill">Saisie automatique</string>
     <string name="angle_menu_item_summary">"Définir l'angle du geste pour chaque élément"</string>
@@ -237,9 +238,19 @@ Nécessite l'autorisation WRITE_SECURE_SETTINGS, Shizuku ou root."</string>
     <string name="badge_next_max">Badge le plus élevé atteint. Merci infiniment !</string>
     <string name="badge_none">"Aucune contribution pour l'instant. L'historique de votre soutien apparaîtra ici."</string>
     <string name="badge_tips_detail">Pourboires : Bronze %1$d · Argent %2$d · Or %3$d</string>
+    <string name="blacklist_hidden_triggers_all">Tous</string>
+    <string name="blacklist_hidden_triggers_count">%1$d sur %2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Déclencheurs masqués : %1$d sur %2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">Y compris ceux ajoutés plus tard</string>
+    <string name="blacklist_hide_all_triggers_title">Masquer tous les déclencheurs</string>
     <string name="blacklist_recent_apps_subtitle">Applications récentes / Liste noire</string>
     <string name="blacklist_recent_apps_summary">Gestion de la liste noire des applications qui ne doivent pas apparaître dans les applications récentes</string>
     <string name="blacklist_recent_apps_title">Liste noire</string>
+    <string name="blacklist_remove_from_list">Retirer de la liste</string>
+    <string name="blacklist_tap_trigger_hint">"Touchez un déclencheur pour le masquer ou l'afficher"</string>
+    <string name="blacklist_trigger_active">Actif</string>
+    <string name="blacklist_trigger_hidden">Masqué</string>
+    <string name="blacklist_triggers_hint">Touchez une application pour choisir les déclencheurs à masquer</string>
     <string name="blacklisted_apps_summary">"UbikiTouch sera désactivé si l'application courante est l'une des applications sélectionnées."</string>
     <string name="blacklisted_apps_title">Liste noire</string>
     <string name="bluetooth_connect_permission">Autorisation de connexion Bluetooth</string>
@@ -492,6 +503,8 @@ Merci de votre compréhension."</string>
     <string name="curve_size_width_ratio_title">Taille selon la largeur</string>
     <string name="custom_action_and_preferences">Actions personnalisées et préférences</string>
     <string name="custom_action_appearance">Apparence</string>
+    <string name="custom_action_feedback_all_summary">"Afficher un curseur lorsqu'une action personnalisée est exécutée. Si désactivé, il est masqué pour toutes les actions."</string>
+    <string name="custom_action_feedback_disabled">Désactivé pour toutes les actions dans les paramètres avancés des actions personnalisées</string>
     <string name="custom_action_feedback_summary">"Afficher un curseur lorsqu'une action est exécutée"</string>
     <string name="custom_action_feedback_title">Feedback cursor</string>
     <string name="custom_actions">Actions personnalisées</string>
@@ -526,8 +539,6 @@ Merci de votre compréhension."</string>
     <string name="disabled_male">Désactivé</string>
     <string name="disabled_press_and_hold_to_enable">Désactivé. Appuyez longuement pour activer.</string>
     <string name="do_not_show_again">Ne plus afficher</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Voulez-vous enregistrer une action tactile pour l'application:
-- %1$s"</string>
     <string name="double_click">Double clic</string>
     <string name="download_adb">Télécharger ADB</string>
     <string name="download_and_install_adb_explanation">&lt;b>Téléchargez et installez ADB sur votre ordinateur&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - How to Install ADB on Windows, macOS, and Linux&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux</string>
@@ -536,11 +547,8 @@ Merci de votre compréhension."</string>
     <string name="drag">Glisser</string>
     <string name="drag_friction_summary">La valeur par défaut est 10</string>
     <string name="drag_friction_title">Friction lors du balayage</string>
-    <string name="drag_on_screen_to_edit_coord">"Glisser sur l'écran pour éditer les coordonnées"</string>
     <string name="drag_tension_Summary">La valeur par défaut est 200</string>
     <string name="drag_tension_title">Tension lors du balayage</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">"Faites glisser l'icône de vaidation sur l'icône correspondante pour quitter"</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">"Faites glisser l'icône de validation sur l'icône correspondante pour enregistrer ou annuler"</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">"Fixe : bas de l'écran"</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">"Dynamique : défini lors de l'activation du tracker"</string>
     <string name="dynamic_vertical_reference_point_title">Point de référence vertical</string>
@@ -555,6 +563,11 @@ Merci de votre compréhension."</string>
     <string name="edges_advanced_settings_title">Paramètres avancés</string>
     <string name="edit_coord">Modifier les coordonnées</string>
     <string name="edit_icon">"Modifier l'icône"</string>
+    <string name="edit_touch_curved_message">"Les coordonnées d'un balayage courbe ne sont pas modifiables"</string>
+    <string name="edit_touch_point_coordinates">Position : %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Glissez le point pour le déplacer</string>
+    <string name="edit_touch_swipe_coordinates">Départ : %1$d, %2$d · Arrivée : %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Glissez les deux extrémités pour les déplacer</string>
     <string name="enable">Activer</string>
     <string name="enable_accessibility_dialog_text">"Vous devez activer le service d'accessibilité UbikiTouch pour utiliser cette fonctionnalité."</string>
     <string name="enable_accessibility_dialog_title">"Activer le service d'accessibilité UbikiTouch"</string>
@@ -794,10 +807,16 @@ Appuyer ici pour accorder l'autorisation."</string>
     <string name="menu_actions">Actions du menu</string>
     <string name="menu_actions_summary">Définir les actions du menu</string>
     <string name="menu_actions_title">Actions du menu</string>
+    <string name="menu_angles_handle_description">Limite</string>
+    <string name="menu_angles_hint">Glissez les poignées pour changer les angles. Zones en pointillés : aucune action</string>
     <string name="menu_edge_menus_preference_summary">Action par glissement, Action par glissement et maintien</string>
     <string name="menu_edge_menus_reference_title">Choix des actions du menu</string>
     <string name="menu_edges_preference_summary">Gauche, Droit, Bas</string>
     <string name="menu_edges_preference_title">Côté</string>
+    <string name="menu_fan_change_icon_hint">Appui long sur une action pour changer son icône, si elle est personnalisable</string>
+    <string name="menu_fan_inner_ring">Anneau intérieur : %1$s</string>
+    <string name="menu_fan_item_description">Position %1$d, %2$s : %3$s</string>
+    <string name="menu_fan_outer_ring">Anneau extérieur : %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">"Choisissez une couleur pour l'effet de halo lumineux pour le menu principal"</string>
     <string name="menu_glowing_halo_effect_color_title">"Couleur de l'effet de halo lumineux"</string>
     <string name="menu_glowing_halo_effect_strength_summary">"Définir l'intensité de l'effet de halo lumineux pour le menu principal"</string>
@@ -908,7 +927,6 @@ Autres appareils à partir d'Android 12 : root ou Shizuku démarré avec root."<
     <string name="no_data_available">Aunne donnée disponible</string>
     <string name="no_destination_selected">Aucune destination sélectionnée</string>
     <string name="no_events_could_be_recorded">"Aucun événement n'a pu être enregistré"</string>
-    <string name="no_events_could_be_recorded_please_try_again">"Aucun événement n'a pu être enregistré, veuillez réessayer."</string>
     <string name="no_events_could_be_recorded_select_current_application">"Aucun événement n'a pu être enregistré. Sélectionnez l'application courante pour lui donner le focus, puis réessayez."</string>
     <string name="no_favorite_apps_data">"Aucune application favorite n'a été définie"</string>
     <string name="no_files_currently_available">Aucun fichier actuellement disponible</string>
@@ -1014,6 +1032,10 @@ Trigger droit avec pie"</string>
     <string name="previous_app_native">Application précédente native</string>
     <string name="previous_app_root">Application précédente (Root)</string>
     <string name="previous_app_shizuku">Application précédente (Shizuku)</string>
+    <string name="priority_order_app_actions">"Actions personnalisées de l'application"</string>
+    <string name="priority_order_app_default">"Action par défaut de l'application"</string>
+    <string name="priority_order_summary">Quelle action est lancée dans chaque application</string>
+    <string name="priority_order_title">Ordre de priorité</string>
     <string name="privacy_description">"Votre vie privée est très importante pour nous et nous ne sommes pas dans le commerce de la revente de renseignements personnels.
 
 "<b>UbikiTouch</b>" n'affiche pas d'annonces et ne collecte pas de statistiques d'utilisation ou de données personnelles.
@@ -1062,6 +1084,7 @@ Trigger droit avec pie"</string>
     <string name="pro_trial_remaining">%1$d gestes du curseur restants sur %2$d</string>
     <string name="pro_trial_title">Essayez la version Pro</string>
     <string name="pro_version">Version Pro</string>
+    <string name="pro_version_not_available_for_purchase">La version Pro ne peut pas être achetée pour le moment. Veuillez réessayer plus tard.</string>
     <string name="progress_bar_color_and_transparency_summary">Ajuster la couleur et la transparence de la barre de progression</string>
     <string name="progress_bar_color_and_transparency_title">Couleur et transparence de la barre de progression</string>
     <string name="purchase_pro_advantage">Vous débloquerez toutes les fonctions et soutiendrez le développement</string>
@@ -1073,7 +1096,6 @@ Trigger droit avec pie"</string>
     <string name="question_accessibility_disabled">"L'accessibilité se désactive de temps en temps"</string>
     <string name="question_accessibility_lag">"Le service d'accessibilité provoque des ralentissements sur mon appareil"</string>
     <string name="question_action_app_launch_is_not_working">"Lorsque j'essaie de lancer une autre application, cela ne fonctionne pas toujours"</string>
-    <string name="question_app_limited_android_version_prior_nougat">"L'application est très limitée pour ma version d'Android"</string>
     <string name="question_could_not_find_answers_to_my_questions">"Je n'ai pas trouvé de réponses à mes questions"</string>
     <string name="question_cursor_not_working">Cliquer sur le curseur ne fonctionne pas ou cesse de fonctionner après un certain temps</string>
     <string name="question_custom_actions_stopped_working_app_update">Mes actions personnalisées ont cessé de fonctionner soudainement</string>
@@ -1100,9 +1122,29 @@ Trigger droit avec pie"</string>
     <string name="record_action_1">"Enregistrer l'action 1"</string>
     <string name="record_action_2">"Enregistrer l'action 2"</string>
     <string name="record_action_3">"Enregistrer l'action 3"</string>
-    <string name="record_an_action_click_on_item">"Prêt à enregistrer.
-Cliquez sur l'élément concerné."</string>
-    <string name="record_touch_action">Enregistrer une action définie par ses coordonnées</string>
+    <string name="record_detected_gesture">Geste</string>
+    <string name="record_detected_list">Liste</string>
+    <string name="record_detected_message">Touchez celle à enregistrer</string>
+    <string name="record_detected_selected">Sélectionné</string>
+    <string name="record_detected_type_button">Bouton</string>
+    <string name="record_detected_type_checkbox">Case à cocher</string>
+    <string name="record_detected_type_dropdown">Liste déroulante</string>
+    <string name="record_detected_type_field">Champ de texte</string>
+    <string name="record_detected_type_image">Image</string>
+    <string name="record_detected_type_item">Élément</string>
+    <string name="record_detected_type_radio">Option</string>
+    <string name="record_detected_type_slider">Slider</string>
+    <string name="record_detected_type_switch">Interrupteur</string>
+    <string name="record_last_click">Dernier clic</string>
+    <string name="record_last_click_message">"Position de votre dernier clic dans l'appli. Faites un geste pour la remplacer."</string>
+    <string name="record_nothing_found_message">"Faites un geste à la place : cliquez ou balayez n'importe où. Déplacez cette barre si elle gêne."</string>
+    <string name="record_nothing_found_title">Aucune action trouvée</string>
+    <string name="record_touch_redo_message">Refaites le geste pour le remplacer</string>
+    <string name="record_touch_start_message">"Cliquez ou balayez n'importe où. Déplacez cette barre si elle gêne."</string>
+    <string name="record_touch_start_title">Faites le geste à enregistrer</string>
+    <string name="record_use_app">"Utiliser l'appli"</string>
+    <string name="record_use_app_message">"Allez jusqu'à l'élément à enregistrer. Les actions s'afficheront quelques secondes après votre dernier toucher."</string>
+    <string name="record_use_app_show">Voir les actions</string>
     <string name="rectangle">Rectangle</string>
     <string name="rectangle_with_round_corners">Rectangle avec coins arrondis</string>
     <string name="recurring_bronze_price">x,xx € par mois</string>
@@ -1134,7 +1176,6 @@ Cliquez sur l'élément concerné."</string>
     <string name="reset_button">RAZ</string>
     <string name="reset_calibration">"Réinitialisation de l'étalonnage"</string>
     <string name="resource_name">Nom ressource</string>
-    <string name="resource_name_x">Nom ressource : %1$s</string>
     <string name="response_accessibility_disabled">"Ce comportement peut être observé sur certains appareils et ne dépend pas de nous. Vous pouvez essayer de désactiver l'optimisation de la batterie pour UbikiTouch.
 
 Paramètres > Batterie > Menu > Optimisation de la batterie (ou lien ci-dessous).
@@ -1145,7 +1186,6 @@ Enfin, vous pouvez activer l'option \"Maintenir l'accessibilité en cours d'exé
     <string name="response_accessibility_lag">"C'est un problème connu avec le système Android qui affecte un nombre limité d'appareils. Si le vôtre est concerné, il n'y a pas de solution pour l'instant. Nous sommes désolés pour ça."</string>
     <string name="response_action_app_launch_is_not_working">"Sur les appareils Xiaomi, une permission supplémentaire doit être accordée afin d'ouvrir une application à partir du menu.
 Pour cela, il faut aller dans les paramètres > Gérer les applications > Sélectionner UbikiTouch > Autres permissions > Afficher la fenêtre popup pendant l'exécution en arrière-plan."</string>
-    <string name="response_app_limited_android_version_prior_nougat">"De nombreuses fonctionnalités d'UbikiTouch nécessitent une version Android supérieure ou égale à Android 7 Nougat. Dans les versions précédentes, il n'est pas possible de récupérer les noms des fenêtres, ce qui rend plus difficile l'identification de l'écran, et il n'est pas possible de simuler un geste, rendant certaines actions personnalisées impossibles. L'application reste fonctionnelle pour les actions \"normales\" telles que le bouton retour, les applications récentes, basculer en bluetooth, …"</string>
     <string name="response_could_not_find_answers_to_my_questions">"Vous pouvez trouver une FAQ à l'adresse ci-dessous"</string>
     <string name="response_cursor_not_working">"Vous pouvez essayer les solutions suivantes :
 - relancer le service d'accessibilité
@@ -1203,7 +1243,6 @@ Dans ce cas, la meilleure solution est de réenregistrer vos actions."</string>
     <string name="screen_text_edit">"A Utiliser avec précaution! Vous pouvez modifier la valeur utilisée pour identifier la ressource. Il est possible d'utiliser des expressions régulières."</string>
     <string name="screen_title">Titre écran</string>
     <string name="screen_title_edit">"A utiliser avec précaution ! Vous pouvez modifier la valeur utilisée pour identifier l'écran. Il est possible d'utiliser des expressions régulières."</string>
-    <string name="screen_title_x">Titre écran : %1$s</string>
     <string name="scroll_backward">"Défiler vers l'arrière"</string>
     <string name="scroll_forward">"Défiler vers l'avant"</string>
     <string name="search">Recherche</string>
@@ -1239,10 +1278,8 @@ Dans ce cas, la meilleure solution est de réenregistrer vos actions."</string>
     <string name="section_toggles">Bascules</string>
     <string name="section_volume">Volume</string>
     <string name="secure_settings_title">Autorisation \"Write Secure Settings\"</string>
-    <string name="select_action_below">"Sélectionnez l'action listée ci-dessous"</string>
     <string name="select_an_icon">Sélectionnez une icône</string>
     <string name="select_input_method">Sélectionnez la méthode de saisie</string>
-    <string name="select_one_of_x_actions_below">"Sélectionnez l'une des {0} actions ci-dessous"</string>
     <string name="selected">Sélectionné</string>
     <string name="selected_menu">Menu sélectionné</string>
     <string name="send_log_body">Merci pour votre participation. Nous nous engageons à ne faire aucun usage de votre adresse e-mail.</string>
@@ -1391,14 +1428,6 @@ Emplacement de l'icône : %1$s"</string>
     <string name="text_action_x">Text action: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">"L'adresse a été copiée dans le presse-papier"</string>
     <string name="the_command_has_been_copied_to_the_clipboard">La commande a été copiée dans le presse-papiers</string>
-    <string name="the_following_action_has_been_found">"L'action suivante a été trouvée:
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"L'action suivante a été trouvée:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">"L'action secondaire est désactivée car la distance de déclenchement automatique est inférieure à la distance de déclenchement de l'action secondaire"</string>
     <string name="the_service_is_not_yet_available_please_try_again">Service indisponible. Veuillez réessayer.</string>
     <string name="the_tile_has_been_successfully_added">La tuile a été ajoutée avec succès</string>
@@ -1411,8 +1440,6 @@ Emplacement de l'icône : %1$s"</string>
     <string name="this_option_is_unavailable_because_keep_accessibility_running">"Cette option n'est pas disponible car l'option Maintenir l'accessibilité en cours d'exécution est activée dans la page des autorisations requises."</string>
     <string name="this_procedure_will_adjust_the_brightness">Cette procédure va ajuster la luminosité de votre écran plusieurs fois de suite afin de comparer votre slider à celui du système. Elle démarre avec une cible de 10 % dès que vous appuyez sur « Démarrer ».</string>
     <string name="this_rotation_is_not_available_on_your_system">"Cette rotation n'est pas disponible sur votre système"</string>
-    <string name="thumb_color_and_transparency_summary">Ajuster la couleur et la transparence du curseur du slider</string>
-    <string name="thumb_color_and_transparency_title">Couleur et transparence du curseur du slider</string>
     <string name="tip_billing_unavailable">"La facturation Google Play n'est pas disponible sur cet appareil."</string>
     <string name="tip_bronze_title">Bronze</string>
     <string name="tip_desc">Soutenez UbikiTouch aussi souvent que vous le souhaitez !</string>
@@ -1435,10 +1462,11 @@ Emplacement de l'icône : %1$s"</string>
     <string name="toggle_brightness_mode">Luminosité Auto on/off</string>
     <string name="toggle_flashlight">Flash on/off</string>
     <string name="toggle_gps">GPS on/off</string>
+    <string name="toggle_media_sound">Son multimédia on/off</string>
     <string name="toggle_navigation_bar">Basculer la barre de navigation</string>
     <string name="toggle_screen_autorotate">Auto-rotation on/off</string>
-    <string name="toggle_sound">Son on/off</string>
-    <string name="toggle_sound_vibrate">Son / Vibreur</string>
+    <string name="toggle_sound">Sonnerie activée/silencieux</string>
+    <string name="toggle_sound_vibrate">Sonnerie activée/vibreur</string>
     <string name="toggle_split_screen">Ecran partagé on/off</string>
     <string name="toggle_wifi">Wifi on/off</string>
     <string name="top">Haut</string>
@@ -1479,6 +1507,8 @@ Emplacement de l'icône : %1$s"</string>
     <string name="tracker_fling_effect_none">Aucun</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Effet de lancer</string>
+    <string name="tracker_fling_sensitivity_summary">Une valeur élevée lance le tracker avec un geste plus lent ou plus court</string>
+    <string name="tracker_fling_sensitivity_title">Sensibilité du lancer</string>
     <string name="tracker_glowing_halo_effect_category_title">Effet de halo lumineux du tracker</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">"Choisissez la couleur de l'effet de halo lumineux sur le tracker avec le clic automatique activé"</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">"Couleur de l'effet de halo lumineux du tracker avec le clic automatique activé"</string>
@@ -1496,6 +1526,17 @@ Emplacement de l'icône : %1$s"</string>
     <string name="tracker_glowing_halo_effect_strength_long_click_title">"Force de l'effet de halo lumineux du tracker lors du clic long"</string>
     <string name="tracker_glowing_halo_effect_strength_summary">"Définir la force de l'effet de halo lumineux sur le tracker"</string>
     <string name="tracker_glowing_halo_effect_strength_title">"Force de l'effet de halo lumineux du tracker"</string>
+    <string name="tracker_limit_screen_left_lower">Gauche, moitié basse</string>
+    <string name="tracker_limit_screen_left_upper">Gauche, moitié haute</string>
+    <string name="tracker_limit_screen_mode_title">"Déclencher l'action quand le curseur"</string>
+    <string name="tracker_limit_screen_mode_touch">"Touche le bord de l'écran"</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">"Touche le bord de l'écran, puis au clic"</string>
+    <string name="tracker_limit_screen_right_lower">Droite, moitié basse</string>
+    <string name="tracker_limit_screen_right_upper">Droite, moitié haute</string>
+    <string name="tracker_limit_screen_summary">Actions lancées quand le curseur touche un bord ou un coin</string>
+    <string name="tracker_limit_screen_title">"Actions aux bords de l'écran"</string>
+    <string name="tracker_limit_screen_zones_summary">"Touchez un bord ou un coin de l'écran pour choisir son action"</string>
+    <string name="tracker_limit_screen_zones_title">Action de chaque zone</string>
     <string name="tracker_long_click_and_drag_drag">Glisser</string>
     <string name="tracker_long_click_and_drag_none">Aucune</string>
     <string name="tracker_long_click_and_drag_title">Action sur clic long &amp; glisser</string>
@@ -1554,6 +1595,7 @@ Les personnes qui ont aidé à traduire UbikiTouch.
     <string name="trigger_click_title">Son et vibration au clic</string>
     <string name="trigger_delete_title">Supprimer le déclencheur</string>
     <string name="trigger_double_click_title">Son et vibration au double clic</string>
+    <string name="trigger_gestures_hint">Touchez un geste pour changer son action</string>
     <string name="trigger_left_status_summary_disable">Le déclencheur gauche est désactivé</string>
     <string name="trigger_left_status_summary_enable">Le déclencheur gauche est activé</string>
     <string name="trigger_left_status_title">Statut du déclencheur gauche</string>
@@ -1620,26 +1662,30 @@ Un dialogue devrait vous proposer d'enregistrer l'action."</string>
     <string name="tuto5_description">Super ! Déclenchez maintenant <b>Action 1</b> $ avec un balayage rapide</string>
     <string name="tuto5_description_2">"L'action enregistrée ressemblera à ceci dans les paramètres. Vous pouvez effacer, organiser ou renommer une action spécifique."</string>
     <string name="tuto5_title">Enregistrer une action</string>
-    <string name="tuto6_description">"Cette action s'appelle une "<b>Text action</b>".
+    <string name="tuto6_switch_description">"Cette action s'appelle une "<b>Text action</b>".
 
-Vous pouvez enregistrer plusieurs actions pour un même écran, la première action trouvée sera exécutée et les autres seront ignorées.
-Cela peut être utile pour des action de type on/off comme "<b>Marquer lu</b> / <b>Marquer non-lu</b>"…
+Vous pouvez enregistrer plusieurs actions pour un même écran : la première action trouvée est exécutée et les autres sont ignorées. Cela peut être utile pour des actions de type on/off comme "<b>Marquer lu</b> / <b>Marquer non lu</b>"…
 
-Vous pouvez tester cette fonctionnalité en enregistrant et exécutant deux actions alternatives pour le bouton ci-dessous"</string>
+Testez cette fonctionnalité avec l'interrupteur ci-dessous :
+1. Enregistrez son état actuel
+2. Touchez l'interrupteur pour changer son état
+3. Enregistrez son nouvel état
+
+Exécutez ensuite l'action plusieurs fois : l'interrupteur change d'état à chaque fois."</string>
     <string name="tuto6_title">Enregistrer une action</string>
     <string name="tuto7_description">"C'est fait !
 
 Vous pouvez maintenant déclencher cette action définie par sa coordonnée sur simple clic."</string>
-    <string name="tuto7_description_alt">Certains éléments ne peuvent pas être identifiés par un texte. Dans ce cas, après quelques secondes <b>UbikiTouch</b>" vous proposera d'enregistrer une action identifiée par ses coordonnées.
+    <string name="tuto7_gesture_description">"Certains éléments ne peuvent pas être identifiés par un texte. Dans ce cas, aucune action n'est trouvée et vous pouvez faire un geste à la place : l'action est identifiée par ses coordonnées.
 
-Vous pouvez tester cette fonctionnalité en enregistrant une action sur l'image ci-dessous."</string>
+Testez cette fonctionnalité : déclenchez l'enregistrement, cliquez sur l'image ci-dessous, puis enregistrez."</string>
     <string name="tuto7_title">Enregistrer une action</string>
-    <string name="tuto8_description">"Dans certaines situations, il peut être préférable d'avoir la liste des éléments disponibles dans la fenêtre plutôt que de cliquer dessus.
-
-Pour cela, déclenchez l'enregistrement et attendez quelques secondes sans interagir avec l'écran : une fenêtre vous présentera l'ensemble des éléments cliquables présents et proposera en plus la possibilité d'enregistrer une "<b>Coordinate action</b>".
-
-N'hésitez pas à tester cette fonctionnalité après la fin de ce tutorial."</string>
     <string name="tuto8_title">Enregistrer une action</string>
+    <string name="tuto8_use_app_description">Quand plusieurs actions sont trouvées, touchez celle à enregistrer ou choisissez-la dans <b>Liste</b>. <b>Geste</b>" enregistre un clic ou un balayage n'importe où sur l'écran.
+
+Si l'élément à enregistrer n'est pas encore affiché (dans un menu, sur un autre écran…), choisissez "<b>"Utiliser l'appli"</b>" et allez jusqu'à cet élément : les actions s'affichent quelques secondes après votre dernier toucher, ou tout de suite avec "<b>Voir les actions</b>". Si le dernier élément cliqué n'a pas de texte, "<b>Dernier clic</b>" enregistre sa position.
+
+N'hésitez pas à tester cette fonctionnalité après la fin de ce tutoriel."</string>
     <string name="tuto9_description">"Nous sommes presque prêts. Encore une chose : pour chaque écran et chaque ensemble d'actions, vous pouvez définir une dépendance entre les actions. En d'autres termes, vous pouvez exécuter une action après une autre. 
 
 Par exemple, ces actions vous permettent de changer de compte dans Gmail en un seul geste :"</string>
@@ -1688,6 +1734,7 @@ Par exemple, ces actions vous permettent de changer de compte dans Gmail en un s
     <string name="use_web_adb">"&lt;b>Cest presque terminé : Vous pouvez utiliser ADB sans rien installer grâce à votre navigateur.&lt;/b>&lt;br/>&lt;br/>Pour cela, rendez-vous à l'adresse suivante avec votre ordinateur :&lt;br/>https://ubikitouch.toneiv.eu/adb"</string>
     <string name="used_by_action">"Utilisé par l'action : "</string>
     <string name="used_by_actions">"Utilisé par les actions : "</string>
+    <string name="user_denied_shizuku_authorisation">"L'utilisateur a refusé l'autorisation à Shizuku"</string>
     <string name="v7_preference_off">DÉSACTIVÉ</string>
     <string name="v7_preference_on">ACTIVÉ</string>
     <string name="variant_group_collapsed">Réduit</string>

@@ -1,432 +1,431 @@
 .class public final Lhf3;
-.super Lwe;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lgf3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final A:Lju1;
+.field public final a:Ljava/lang/String;
 
-.field public B:Lkl2;
+.field public b:I
 
-.field public C:Lgx0;
+.field public final bgdu:Landroid/os/Parcel;
 
-.field public D:Lgx0;
+.field public c:I
 
-.field public E:Lgx0;
+.field public final cjea:I
 
-.field public final z:Landroid/view/View;
+.field public d:I
+
+.field public final mpow:I
+
+.field public final tfhs:Landroid/util/SparseIntArray;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lgx0;Lky0;Lll2;ILc02;)V
-    .locals 7
+.method public constructor <init>(Landroid/os/Parcel;)V
+    .locals 8
 
     .line 1
-    invoke-interface {p2, p1}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1}, Landroid/os/Parcel;->dataPosition()I
 
     .line 2
     .line 3
     .line 4
-    move-result-object p2
+    move-result v2
 
     .line 5
-    move-object v5, p2
+    invoke-virtual {p1}, Landroid/os/Parcel;->dataSize()I
 
     .line 6
-    check-cast v5, Landroid/view/View;
-
     .line 7
     .line 8
-    new-instance v4, Lju1;
+    move-result v3
 
     .line 9
+    new-instance v5, Lql;
+
     .line 10
-    invoke-direct {v4}, Lju1;-><init>()V
-
     .line 11
+    const/4 v0, 0x0
+
     .line 12
+    invoke-direct {v5, v0}, Lew2;-><init>(I)V
+
     .line 13
-    move-object v0, p0
-
     .line 14
-    move-object v1, p1
-
     .line 15
-    move-object v2, p3
+    new-instance v6, Lql;
 
     .line 16
-    move v3, p5
-
     .line 17
-    move-object v6, p6
+    invoke-direct {v6, v0}, Lew2;-><init>(I)V
 
     .line 18
-    invoke-direct/range {v0 .. v6}, Lwe;-><init>(Landroid/content/Context;Lky0;ILju1;Landroid/view/View;Lc02;)V
-
     .line 19
     .line 20
+    new-instance v7, Lql;
+
     .line 21
-    iput-object v5, v0, Lhf3;->z:Landroid/view/View;
-
     .line 22
-    .line 23
-    iput-object v4, v0, Lhf3;->A:Lju1;
+    invoke-direct {v7, v0}, Lew2;-><init>(I)V
 
+    .line 23
     .line 24
     .line 25
-    const/4 p0, 0x0
+    const-string v4, ""
 
     .line 26
-    invoke-virtual {v0, p0}, Landroid/view/ViewGroup;->setClipChildren(Z)V
-
     .line 27
+    move-object v0, p0
+
     .line 28
+    move-object v1, p1
+
     .line 29
-    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-direct/range {v0 .. v7}, Lhf3;-><init>(Landroid/os/Parcel;IILjava/lang/String;Lql;Lql;Lql;)V
 
     .line 30
     .line 31
     .line 32
-    move-result-object p0
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;IILjava/lang/String;Lql;Lql;Lql;)V
+    .locals 0
 
     .line 33
-    const/4 p1, 0x0
+    invoke-direct {p0, p5, p6, p7}, Lgf3;-><init>(Lql;Lql;Lql;)V
 
     .line 34
-    if-eqz p4, :cond_0
+    new-instance p5, Landroid/util/SparseIntArray;
+
+    invoke-direct {p5}, Landroid/util/SparseIntArray;-><init>()V
+
+    iput-object p5, p0, Lhf3;->tfhs:Landroid/util/SparseIntArray;
+
+    const/4 p5, -0x1
 
     .line 35
+    iput p5, p0, Lhf3;->b:I
+
     .line 36
-    invoke-interface {p4, p0}, Lll2;->tfhs(Ljava/lang/String;)Ljava/lang/Object;
+    iput p5, p0, Lhf3;->d:I
 
     .line 37
+    iput-object p1, p0, Lhf3;->bgdu:Landroid/os/Parcel;
+
     .line 38
+    iput p2, p0, Lhf3;->cjea:I
+
     .line 39
-    move-result-object p2
+    iput p3, p0, Lhf3;->mpow:I
 
     .line 40
-    goto :goto_0
+    iput p2, p0, Lhf3;->c:I
 
     .line 41
-    :cond_0
-    move-object p2, p1
+    iput-object p4, p0, Lhf3;->a:Ljava/lang/String;
 
-    .line 42
-    :goto_0
-    instance-of p3, p2, Landroid/util/SparseArray;
-
-    .line 43
-    .line 44
-    if-eqz p3, :cond_1
-
-    .line 45
-    .line 46
-    move-object p1, p2
-
-    .line 47
-    check-cast p1, Landroid/util/SparseArray;
-
-    .line 48
-    .line 49
-    :cond_1
-    if-eqz p1, :cond_2
-
-    .line 50
-    .line 51
-    invoke-virtual {v5, p1}, Landroid/view/View;->restoreHierarchyState(Landroid/util/SparseArray;)V
-
-    .line 52
-    .line 53
-    .line 54
-    :cond_2
-    if-eqz p4, :cond_3
-
-    .line 55
-    .line 56
-    new-instance p1, Lre;
-
-    .line 57
-    .line 58
-    const/4 p2, 0x2
-
-    .line 59
-    invoke-direct {p1, v0, p2}, Lre;-><init>(Lhf3;I)V
-
-    .line 60
-    .line 61
-    .line 62
-    invoke-interface {p4, p0, p1}, Lll2;->xwzp(Ljava/lang/String;Lex0;)Lkl2;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object p0
-
-    .line 66
-    invoke-direct {v0, p0}, Lhf3;->setSavableRegistryEntry(Lkl2;)V
-
-    .line 67
-    .line 68
-    .line 69
-    :cond_3
-    sget-object p0, Lr71;->xwzp:Ld0;
-
-    .line 70
-    .line 71
-    iput-object p0, v0, Lhf3;->C:Lgx0;
-
-    .line 72
-    .line 73
-    iput-object p0, v0, Lhf3;->D:Lgx0;
-
-    .line 74
-    .line 75
-    iput-object p0, v0, Lhf3;->E:Lgx0;
-
-    .line 76
-    .line 77
-    return-void
-.end method
-
-.method public static g(Lhf3;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lhf3;->z:Landroid/view/View;
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lhf3;->E:Lgx0;
-
-    .line 4
-    .line 5
-    invoke-interface {v1, v0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    .line 8
-    const/4 v0, 0x0
-
-    .line 9
-    invoke-direct {p0, v0}, Lhf3;->setSavableRegistryEntry(Lkl2;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method private final setSavableRegistryEntry(Lkl2;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lhf3;->B:Lkl2;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    check-cast v0, Ld82;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Ld82;->j()V
-
-    .line 8
-    .line 9
-    .line 10
-    :cond_0
-    iput-object p1, p0, Lhf3;->B:Lkl2;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final getDispatcher()Lju1;
-    .locals 0
+.method public final a(I)V
+    .locals 5
 
     .line 1
-    iget-object p0, p0, Lhf3;->A:Lju1;
+    iget v0, p0, Lhf3;->b:I
 
     .line 2
     .line 3
-    return-object p0
-.end method
+    iget-object v1, p0, Lhf3;->tfhs:Landroid/util/SparseIntArray;
 
-.method public final getReleaseBlock()Lgx0;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Lgx0;"
-        }
-    .end annotation
+    .line 4
+    .line 5
+    iget-object v2, p0, Lhf3;->bgdu:Landroid/os/Parcel;
 
-    .line 1
-    iget-object p0, p0, Lhf3;->E:Lgx0;
+    .line 6
+    .line 7
+    if-ltz v0, :cond_0
 
-    .line 2
-    .line 3
-    return-object p0
-.end method
+    .line 8
+    .line 9
+    invoke-virtual {v1, v0}, Landroid/util/SparseIntArray;->get(I)I
 
-.method public final getResetBlock()Lgx0;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Lgx0;"
-        }
-    .end annotation
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
 
-    .line 1
-    iget-object p0, p0, Lhf3;->D:Lgx0;
+    .line 13
+    invoke-virtual {v2}, Landroid/os/Parcel;->dataPosition()I
 
-    .line 2
-    .line 3
-    return-object p0
-.end method
+    .line 14
+    .line 15
+    .line 16
+    move-result v3
 
-.method public bridge synthetic getSubCompositionView()Ll;
-    .locals 0
+    .line 17
+    sub-int v4, v3, v0
 
-    .line 1
+    .line 18
+    .line 19
+    invoke-virtual {v2, v0}, Landroid/os/Parcel;->setDataPosition(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v2, v4}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v2, v3}, Landroid/os/Parcel;->setDataPosition(I)V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    iput p1, p0, Lhf3;->b:I
+
+    .line 29
+    .line 30
+    invoke-virtual {v2}, Landroid/os/Parcel;->dataPosition()I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p0
+
+    .line 34
+    invoke-virtual {v1, p1, p0}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 35
+    .line 36
+    .line 37
     const/4 p0, 0x0
 
-    .line 2
-    return-object p0
-.end method
+    .line 38
+    invoke-virtual {v2, p0}, Landroid/os/Parcel;->writeInt(I)V
 
-.method public final getUpdateBlock()Lgx0;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Lgx0;"
-        }
-    .end annotation
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {v2, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1
-    iget-object p0, p0, Lhf3;->C:Lgx0;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public getViewRoot()Landroid/view/View;
-    .locals 0
-
-    .line 1
-    return-object p0
-.end method
-
-.method public final setReleaseBlock(Lgx0;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lgx0;",
-            ")V"
-        }
-    .end annotation
-
-    .line 1
-    iput-object p1, p0, Lhf3;->E:Lgx0;
-
-    .line 2
-    .line 3
-    new-instance p1, Lre;
-
-    .line 4
-    .line 5
-    const/4 v0, 0x3
-
-    .line 6
-    invoke-direct {p1, p0, v0}, Lre;-><init>(Lhf3;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-virtual {p0, p1}, Lwe;->setRelease(Lex0;)V
-
-    .line 10
-    .line 11
-    .line 12
+    .line 42
+    .line 43
+    .line 44
     return-void
 .end method
 
-.method public final setResetBlock(Lgx0;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lgx0;",
-            ")V"
-        }
-    .end annotation
+.method public final bgdu(I)Z
+    .locals 3
 
     .line 1
-    iput-object p1, p0, Lhf3;->D:Lgx0;
+    :goto_0
+    iget v0, p0, Lhf3;->c:I
 
     .line 2
     .line 3
-    new-instance p1, Lre;
+    iget v1, p0, Lhf3;->d:I
 
     .line 4
     .line 5
-    const/4 v0, 0x4
+    iget v2, p0, Lhf3;->mpow:I
 
     .line 6
-    invoke-direct {p1, p0, v0}, Lre;-><init>(Lhf3;I)V
-
     .line 7
+    if-ge v0, v2, :cond_2
+
     .line 8
     .line 9
-    invoke-virtual {p0, p1}, Lwe;->setReset(Lex0;)V
+    if-ne v1, p1, :cond_0
 
     .line 10
     .line 11
+    goto :goto_1
+
     .line 12
-    return-void
+    :cond_0
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    if-lez v0, :cond_1
+
+    .line 25
+    .line 26
+    goto :goto_2
+
+    .line 27
+    :cond_1
+    iget v0, p0, Lhf3;->c:I
+
+    .line 28
+    .line 29
+    iget-object v1, p0, Lhf3;->bgdu:Landroid/os/Parcel;
+
+    .line 30
+    .line 31
+    invoke-virtual {v1, v0}, Landroid/os/Parcel;->setDataPosition(I)V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v0
+
+    .line 38
+    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v1
+
+    .line 42
+    iput v1, p0, Lhf3;->d:I
+
+    .line 43
+    .line 44
+    iget v1, p0, Lhf3;->c:I
+
+    .line 45
+    .line 46
+    add-int/2addr v1, v0
+
+    .line 47
+    iput v1, p0, Lhf3;->c:I
+
+    .line 48
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :cond_2
+    if-ne v1, p1, :cond_3
+
+    .line 51
+    .line 52
+    :goto_1
+    const/4 p0, 0x1
+
+    .line 53
+    return p0
+
+    .line 54
+    :cond_3
+    :goto_2
+    const/4 p0, 0x0
+
+    .line 55
+    return p0
 .end method
 
-.method public final setUpdateBlock(Lgx0;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lgx0;",
-            ")V"
-        }
-    .end annotation
+.method public final xwzp()Lhf3;
+    .locals 8
 
     .line 1
-    iput-object p1, p0, Lhf3;->C:Lgx0;
+    new-instance v0, Lhf3;
 
     .line 2
     .line 3
-    new-instance p1, Lre;
+    iget-object v1, p0, Lhf3;->bgdu:Landroid/os/Parcel;
 
     .line 4
     .line 5
-    const/4 v0, 0x5
+    invoke-virtual {v1}, Landroid/os/Parcel;->dataPosition()I
 
     .line 6
-    invoke-direct {p1, p0, v0}, Lre;-><init>(Lhf3;I)V
-
     .line 7
     .line 8
+    move-result v2
+
     .line 9
-    invoke-virtual {p0, p1}, Lwe;->setUpdate(Lex0;)V
+    iget v3, p0, Lhf3;->c:I
 
     .line 10
     .line 11
+    iget v4, p0, Lhf3;->cjea:I
+
     .line 12
-    return-void
+    .line 13
+    if-ne v3, v4, :cond_0
+
+    .line 14
+    .line 15
+    iget v3, p0, Lhf3;->mpow:I
+
+    .line 16
+    .line 17
+    :cond_0
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object v5, p0, Lhf3;->a:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    const-string v6, "  "
+
+    .line 25
+    .line 26
+    invoke-static {v4, v5, v6}, Lvw1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v4
+
+    .line 30
+    iget-object v6, p0, Lgf3;->rqym:Lql;
+
+    .line 31
+    .line 32
+    iget-object v7, p0, Lgf3;->nvkl:Lql;
+
+    .line 33
+    .line 34
+    iget-object v5, p0, Lgf3;->xwzp:Lql;
+
+    .line 35
+    .line 36
+    invoke-direct/range {v0 .. v7}, Lhf3;-><init>(Landroid/os/Parcel;IILjava/lang/String;Lql;Lql;Lql;)V
+
+    .line 37
+    .line 38
+    .line 39
+    return-object v0
 .end method

@@ -1,59 +1,31 @@
-.class public abstract Lbh2;
+.class public final Lbh2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/io/Serializable;
 
 
-# direct methods
-.method public static nvkl(Landroid/view/RenderNode;I)V
+# instance fields
+.field public cjea:Z
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/view/RenderNode;->setAmbientShadowColor(I)Z
+    iget-boolean p0, p0, Lbh2;->cjea:Z
 
     .line 2
     .line 3
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
+
     .line 4
-    return-void
-.end method
-
-.method public static rqym(Landroid/view/RenderNode;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/RenderNode;->getSpotShadowColor()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
     .line 5
-    return p0
-.end method
+    .line 6
+    move-result-object p0
 
-.method public static tfhs(Landroid/view/RenderNode;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/RenderNode;->setSpotShadowColor(I)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static xwzp(Landroid/view/RenderNode;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/RenderNode;->getAmbientShadowColor()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
+    .line 7
+    return-object p0
 .end method

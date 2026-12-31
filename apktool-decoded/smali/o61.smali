@@ -1,134 +1,152 @@
-.class public final synthetic Lo61;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lo61;
+.super Lb23;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lgx0;
+.implements Lqy0;
 
 
 # instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lp13;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lp13;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lo61;->cjea:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lo61;->mpow:Lp13;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public synthetic b:F
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final create(Ljava/lang/Object;Lt40;)Lt40;
     .locals 1
 
     .line 1
-    iget v0, p0, Lo61;->cjea:I
+    new-instance p0, Lo61;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lo61;->mpow:Lp13;
+    const/4 v0, 0x2
 
     .line 4
-    .line 5
-    check-cast p1, Lf83;
+    invoke-direct {p0, v0, p2}, Lb23;-><init>(ILt40;)V
 
+    .line 5
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    check-cast p1, Ljava/lang/Number;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
 
+    .line 10
     .line 11
     .line 12
+    move-result p1
+
     .line 13
-    check-cast p1, Lp13;
+    iput p1, p0, Lo61;->b:F
 
     .line 14
     .line 15
-    iget-object p1, p1, Lp13;->n:Lsi3;
+    return-object p0
+.end method
 
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    check-cast p2, Lt40;
+
+    .line 8
+    .line 9
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    invoke-virtual {p0, p1, p2}, Lo61;->create(Ljava/lang/Object;Lt40;)Lt40;
+
+    .line 14
+    .line 15
     .line 16
+    move-result-object p0
+
     .line 17
-    iput-object p1, p0, Lp13;->m:Lsi3;
+    check-cast p0, Lo61;
 
     .line 18
     .line 19
-    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object p1, Lwc3;->xwzp:Lwc3;
 
     .line 20
     .line 21
-    return-object p0
+    invoke-virtual {p0, p1}, Lo61;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 22
-    :pswitch_0
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 23
     .line 24
+    move-result-object p0
+
     .line 25
-    check-cast p1, Lp13;
-
-    .line 26
-    .line 27
-    iget-object p0, p0, Lp13;->n:Lsi3;
-
-    .line 28
-    .line 29
-    iget-object v0, p1, Lp13;->m:Lsi3;
-
-    .line 30
-    .line 31
-    invoke-static {v0, p0}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v0
-
-    .line 35
-    if-nez v0, :cond_0
-
-    .line 36
-    .line 37
-    iput-object p0, p1, Lp13;->m:Lsi3;
-
-    .line 38
-    .line 39
-    invoke-virtual {p1}, Lp13;->v0()V
-
-    .line 40
-    .line 41
-    .line 42
-    :cond_0
-    sget-object p0, Le83;->mpow:Le83;
-
-    .line 43
-    .line 44
     return-object p0
+.end method
 
-    .line 45
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lt50;->cjea:Lt50;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Ltr3;->M(Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget p0, p0, Lo61;->b:F
+
+    .line 7
+    .line 8
+    const/4 p1, 0x0
+
+    .line 9
+    cmpl-float p0, p0, p1
+
+    .line 10
+    .line 11
+    if-lez p0, :cond_0
+
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p0
+
+    .line 20
+    return-object p0
 .end method

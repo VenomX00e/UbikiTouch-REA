@@ -1,281 +1,38 @@
-.class public final Lzw0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lzw0;
+.super Lhg3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Leu/toneiv/preference/ClickIconListener;
-.implements Lx52;
+
+# static fields
+.field public static final synthetic g:I
 
 
 # instance fields
-.field public final synthetic cjea:I
+.field public final e:Landroid/widget/Switch;
 
-.field public final synthetic mpow:Lbx0;
+.field public final f:Landroidx/compose/ui/platform/ComposeView;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbx0;I)V
-    .locals 0
-
-    .line 10
-    iput p2, p0, Lzw0;->cjea:I
-
-    iput-object p1, p0, Lzw0;->mpow:Lbx0;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public constructor <init>(Lbx0;Les2;)V
-    .locals 0
+.method public constructor <init>(Ly70;Landroid/view/View;Landroid/widget/Switch;Landroidx/compose/ui/platform/ComposeView;)V
+    .locals 1
 
     .line 1
-    const/4 p2, 0x2
-
-    .line 2
-    iput p2, p0, Lzw0;->cjea:I
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lzw0;->mpow:Lbx0;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-
-# virtual methods
-.method public bgdu(Landroidx/preference/Preference;)Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzw0;->mpow:Lbx0;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lbx0;->c()V
-
-    .line 4
-    .line 5
-    .line 6
-    const/4 p0, 0x0
-
-    .line 7
-    return p0
-.end method
-
-.method public callback()V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lzw0;->cjea:I
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lzw0;->mpow:Lbx0;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lbx0;->e()V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-
-    .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Lbx0;->c()V
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getActivity()Landroidx/fragment/app/j;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p0
-
-    .line 19
-    sget-object v0, Lyv;->xwzp:Ljava/util/regex/Pattern;
-
-    .line 20
-    .line 21
-    if-eqz p0, :cond_2
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-nez v0, :cond_2
-
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v0
-
-    .line 33
-    if-eqz v0, :cond_0
-
-    .line 34
-    .line 35
-    goto :goto_0
-
-    .line 36
-    :cond_0
-    invoke-static {p0}, Lyv;->bgdu(Landroid/content/Context;)Ljava/lang/String;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object v0
-
-    .line 40
-    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
-
-    .line 41
-    .line 42
-    .line 43
-    move-result v1
-
-    .line 44
-    if-eqz v1, :cond_1
-
-    .line 45
-    .line 46
-    goto :goto_0
-
-    .line 47
-    :cond_1
-    :try_start_0
-    new-instance v1, Lza;
-
-    .line 48
-    .line 49
-    invoke-direct {v1, p0}, Lza;-><init>(Landroid/content/Context;)V
-
-    .line 50
-    .line 51
-    .line 52
-    sget v2, Lub2;->changelog_name:I
-
-    .line 53
-    .line 54
-    invoke-virtual {v1, v2}, Lza;->i(I)Lza;
-
-    .line 55
-    .line 56
-    .line 57
-    invoke-static {p0, v0}, Lhk1;->rqym(Landroid/content/Context;Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object p0
-
-    .line 61
-    iget-object v0, v1, Lza;->a:Ljava/lang/Object;
-
-    .line 62
-    .line 63
-    check-cast v0, Lva;
-
-    .line 64
-    .line 65
-    iput-object p0, v0, Lva;->cjea:Ljava/lang/CharSequence;
-
-    .line 66
-    .line 67
-    sget p0, Lub2;->close:I
-
-    .line 68
-    .line 69
     const/4 v0, 0x0
 
-    .line 70
-    invoke-virtual {v1, p0, v0}, Lza;->g(ILandroid/content/DialogInterface$OnClickListener;)Lza;
+    .line 2
+    invoke-direct {p0, p2, v0, p1}, Lhg3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
 
-    .line 71
-    .line 72
-    .line 73
-    invoke-virtual {v1}, Lza;->j()Lab;
+    .line 3
+    .line 4
+    .line 5
+    iput-object p3, p0, Lzw0;->e:Landroid/widget/Switch;
 
-    .line 74
-    .line 75
-    .line 76
-    move-result-object p0
+    .line 6
+    .line 7
+    iput-object p4, p0, Lzw0;->f:Landroidx/compose/ui/platform/ComposeView;
 
-    .line 77
-    const v0, 0x102000b
-
-    .line 78
-    .line 79
-    .line 80
-    invoke-virtual {p0, v0}, Loi;->findViewById(I)Landroid/view/View;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object p0
-
-    .line 84
-    check-cast p0, Landroid/widget/TextView;
-
-    .line 85
-    .line 86
-    if-eqz p0, :cond_2
-
-    .line 87
-    .line 88
-    invoke-static {}, Landroid/text/method/LinkMovementMethod;->getInstance()Landroid/text/method/MovementMethod;
-
-    .line 89
-    .line 90
-    .line 91
-    move-result-object v0
-
-    .line 92
-    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 93
-    .line 94
-    .line 95
-    :catch_0
-    :cond_2
-    :goto_0
+    .line 8
+    .line 9
     return-void
-
-    .line 96
-    nop
-
-    .line 97
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -1,114 +1,143 @@
 .class public final Lo51;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lkotlin/collections/AbstractList;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Liy2;
+.implements Lp51;
 
 
 # instance fields
-.field public final a:Lc12;
+.field public final a:I
 
-.field public b:Ls23;
+.field public final cjea:Lp51;
 
-.field public c:Z
-
-.field public cjea:Ljava/lang/Float;
-
-.field public d:Z
-
-.field public e:J
-
-.field public final synthetic f:Lq51;
-
-.field public mpow:Ljava/lang/Float;
+.field public final mpow:I
 
 
 # direct methods
-.method public constructor <init>(Lq51;Ljava/lang/Float;Ljava/lang/Float;Ln51;)V
-    .locals 6
+.method public constructor <init>(Lp51;II)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lkotlin/collections/AbstractList;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lo51;->f:Lq51;
+    iput-object p1, p0, Lo51;->cjea:Lp51;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lo51;->cjea:Ljava/lang/Float;
+    iput p2, p0, Lo51;->mpow:I
 
     .line 7
     .line 8
-    iput-object p3, p0, Lo51;->mpow:Ljava/lang/Float;
+    invoke-interface {p1}, Ljava/util/List;->size()I
 
     .line 9
     .line 10
-    invoke-static {p2}, Lul2;->c(Ljava/lang/Object;)Lc12;
-
     .line 11
+    move-result p1
+
     .line 12
+    invoke-static {p2, p3, p1}, Lp81;->f(III)V
+
     .line 13
-    move-result-object p1
-
     .line 14
-    iput-object p1, p0, Lo51;->a:Lc12;
-
     .line 15
+    sub-int/2addr p3, p2
+
     .line 16
-    new-instance v0, Ls23;
+    iput p3, p0, Lo51;->a:I
 
     .line 17
     .line 18
-    iget-object v3, p0, Lo51;->cjea:Ljava/lang/Float;
-
-    .line 19
-    .line 20
-    iget-object v4, p0, Lo51;->mpow:Ljava/lang/Float;
-
-    .line 21
-    .line 22
-    const/4 v5, 0x0
-
-    .line 23
-    sget-object v2, Lqc;->i:Lg93;
-
-    .line 24
-    .line 25
-    move-object v1, p4
-
-    .line 26
-    invoke-direct/range {v0 .. v5}, Ls23;-><init>(Lig;Lg93;Ljava/lang/Object;Ljava/lang/Object;Lrg;)V
-
-    .line 27
-    .line 28
-    .line 29
-    iput-object v0, p0, Lo51;->b:Ls23;
-
-    .line 30
-    .line 31
     return-void
 .end method
 
 
 # virtual methods
-.method public final getValue()Ljava/lang/Object;
-    .locals 0
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lo51;->a:Lc12;
+    iget v0, p0, Lo51;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lc12;->getValue()Ljava/lang/Object;
+    invoke-static {p1, v0}, Lp81;->c(II)V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    iget v0, p0, Lo51;->mpow:I
 
     .line 7
+    .line 8
+    add-int/2addr v0, p1
+
+    .line 9
+    iget-object p0, p0, Lo51;->cjea:Lp51;
+
+    .line 10
+    .line 11
+    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
     return-object p0
+.end method
+
+.method public final getSize()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lo51;->a:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final subList(II)Ljava/util/List;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lo51;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2, v0}, Lp81;->f(III)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lo51;
+
+    .line 7
+    .line 8
+    iget v1, p0, Lo51;->mpow:I
+
+    .line 9
+    .line 10
+    add-int/2addr p1, v1
+
+    .line 11
+    add-int/2addr v1, p2
+
+    .line 12
+    iget-object p0, p0, Lo51;->cjea:Lp51;
+
+    .line 13
+    .line 14
+    invoke-direct {v0, p0, p1, v1}, Lo51;-><init>(Lp51;II)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object v0
 .end method

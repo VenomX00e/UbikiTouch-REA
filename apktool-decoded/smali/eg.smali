@@ -1,53 +1,56 @@
-.class public final synthetic Leg;
+.class public interface abstract Leg;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$DurationScaleChangeListener;
-
-
-# instance fields
-.field public final synthetic xwzp:Lyi;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lyi;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Leg;->xwzp:Lyi;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final onChanged(F)V
-    .locals 0
+.method public abstract bgdu()Ljava/lang/Object;
+.end method
+
+.method public abstract cjea(J)Ltg;
+.end method
+
+.method public mpow(J)Z
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Leg;->xwzp:Lyi;
+    invoke-interface {p0}, Leg;->nvkl()J
 
     .line 2
     .line 3
-    iget-object p0, p0, Lyi;->a:Ljava/lang/Object;
-
     .line 4
+    move-result-wide v0
+
     .line 5
-    check-cast p0, Lgg;
+    cmp-long p0, p1, v0
 
     .line 6
     .line 7
-    iput p1, p0, Lgg;->mpow:F
+    if-ltz p0, :cond_0
 
     .line 8
     .line 9
-    return-void
+    const/4 p0, 0x1
+
+    .line 10
+    return p0
+
+    .line 11
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 12
+    return p0
+.end method
+
+.method public abstract nvkl()J
+.end method
+
+.method public abstract rqym(J)Ljava/lang/Object;
+.end method
+
+.method public abstract tfhs()Lja3;
+.end method
+
+.method public abstract xwzp()Z
 .end method

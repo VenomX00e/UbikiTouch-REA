@@ -1,456 +1,130 @@
-.class public final Lce2;
-.super Landroidx/recyclerview/widget/mpow;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
-.implements Landroid/view/View$OnLongClickListener;
+.class public abstract Lce2;
+.super Ljava/lang/Object;
 
 
 # static fields
-.field public static final e:I
+.field public static accessibility_service:I = 0x7f160000
 
+.field public static backup_descriptor:I = 0x7f160001
 
-# instance fields
-.field public final a:Lfn1;
+.field public static com_android_billingclient_phenotype:I = 0x7f160002
 
-.field public b:J
+.field public static iconpack_default_icons:I = 0x7f160003
 
-.field public c:Z
+.field public static iconpack_default_tags:I = 0x7f160004
 
-.field public final cjea:Z
+.field public static m3_button_group_child_size_change:I = 0x7f160005
 
-.field public final d:Landroidx/appcompat/widget/AppCompatImageView;
+.field public static m3_list_item_shape_state_list:I = 0x7f160006
 
-.field public final mpow:Landroid/os/Handler;
+.field public static m3_split_button_inner_corner_size_state_list:I = 0x7f160007
 
+.field public static m3expressive_button_shape_state_list:I = 0x7f160008
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.field public static m3expressive_connected_buttons_inner_corner_size_state_list:I = 0x7f160009
 
-    .line 1
-    invoke-static {}, Landroid/view/ViewConfiguration;->getDoubleTapTimeout()I
+.field public static provider_paths:I = 0x7f16000a
 
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
+.field public static settings_cursor:I = 0x7f16000b
 
-    .line 5
-    sput v0, Lce2;->e:I
+.field public static settings_cursor_behaviour:I = 0x7f16000c
 
-    .line 6
-    .line 7
-    return-void
-.end method
+.field public static settings_cursor_color:I = 0x7f16000d
 
-.method public constructor <init>(Lah3;Z)V
-    .locals 2
+.field public static settings_cursor_edge_actions:I = 0x7f16000e
 
-    .line 1
-    iget-object v0, p1, Lef3;->nvkl:Landroid/view/View;
+.field public static settings_cursor_exponential:I = 0x7f16000f
 
-    .line 2
-    .line 3
-    invoke-direct {p0, v0}, Landroidx/recyclerview/widget/mpow;-><init>(Landroid/view/View;)V
+.field public static settings_cursor_size_appearance:I = 0x7f160010
 
-    .line 4
-    .line 5
-    .line 6
-    new-instance v0, Landroid/os/Handler;
+.field public static settings_cursor_vibration:I = 0x7f160011
 
-    .line 7
-    .line 8
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+.field public static settings_custom_actions:I = 0x7f160012
 
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v1
+.field public static settings_custom_actions_advanced:I = 0x7f160013
 
-    .line 12
-    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+.field public static settings_debug:I = 0x7f160014
 
-    .line 13
-    .line 14
-    .line 15
-    iput-object v0, p0, Lce2;->mpow:Landroid/os/Handler;
+.field public static settings_edge:I = 0x7f160015
 
-    .line 16
-    .line 17
-    new-instance v0, Lfn1;
+.field public static settings_edge_actions:I = 0x7f160016
 
-    .line 18
-    .line 19
-    const/16 v1, 0x8
+.field public static settings_edge_trigger_appearance:I = 0x7f160017
 
-    .line 20
-    .line 21
-    invoke-direct {v0, v1, p0}, Lfn1;-><init>(ILjava/lang/Object;)V
+.field public static settings_favorite_apps:I = 0x7f160018
 
-    .line 22
-    .line 23
-    .line 24
-    iput-object v0, p0, Lce2;->a:Lfn1;
+.field public static settings_favorite_apps_appearance:I = 0x7f160019
 
-    .line 25
-    .line 26
-    const-wide/16 v0, 0x0
+.field public static settings_favorite_apps_list:I = 0x7f16001a
 
-    .line 27
-    .line 28
-    iput-wide v0, p0, Lce2;->b:J
+.field public static settings_favorite_apps_vibration:I = 0x7f16001b
 
-    .line 29
-    .line 30
-    const/4 v0, 0x0
+.field public static settings_log:I = 0x7f16001c
 
-    .line 31
-    iput-boolean v0, p0, Lce2;->c:Z
+.field public static settings_main:I = 0x7f16001d
 
-    .line 32
-    .line 33
-    iget-object p1, p1, Lah3;->e:Landroidx/appcompat/widget/AppCompatImageView;
+.field public static settings_menu_actions:I = 0x7f16001e
 
-    .line 34
-    .line 35
-    iput-object p1, p0, Lce2;->d:Landroidx/appcompat/widget/AppCompatImageView;
+.field public static settings_misc:I = 0x7f16001f
 
-    .line 36
-    .line 37
-    iget-object p1, p0, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
+.field public static settings_misc_backup:I = 0x7f160020
 
-    .line 38
-    .line 39
-    invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+.field public static settings_misc_blacklist:I = 0x7f160021
 
-    .line 40
-    .line 41
-    .line 42
-    iget-object p1, p0, Landroidx/recyclerview/widget/mpow;->itemView:Landroid/view/View;
+.field public static settings_misc_keyboard:I = 0x7f160022
 
-    .line 43
-    .line 44
-    invoke-virtual {p1, p0}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
+.field public static settings_misc_presets:I = 0x7f160023
 
-    .line 45
-    .line 46
-    .line 47
-    iput-boolean p2, p0, Lce2;->cjea:Z
+.field public static settings_misc_triggers:I = 0x7f160024
 
-    .line 48
-    .line 49
-    return-void
-.end method
+.field public static settings_misc_vibration_menu:I = 0x7f160025
 
+.field public static settings_misc_vibration_trigger:I = 0x7f160026
 
-# virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 9
+.field public static settings_navbar:I = 0x7f160027
 
-    .line 1
-    iget-boolean v0, p0, Lce2;->cjea:Z
+.field public static settings_permissions:I = 0x7f160028
 
-    .line 2
-    .line 3
-    const/4 v1, -0x1
+.field public static settings_permissions_optional:I = 0x7f160029
 
-    .line 4
-    if-nez v0, :cond_3
+.field public static settings_recent_apps:I = 0x7f16002a
 
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/mpow;->getBindingAdapterPosition()I
+.field public static settings_recent_apps_actions:I = 0x7f16002b
 
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
+.field public static settings_recent_apps_actions_classic:I = 0x7f16002c
 
-    .line 10
-    if-ne p0, v1, :cond_0
+.field public static settings_recent_apps_actions_root:I = 0x7f16002d
 
-    .line 11
-    .line 12
-    goto :goto_0
+.field public static settings_recent_apps_actions_shizuku:I = 0x7f16002e
 
-    .line 13
-    :cond_0
-    sget-object v0, Lde2;->d:Lae2;
+.field public static settings_recent_apps_appearance:I = 0x7f16002f
 
-    .line 14
-    .line 15
-    iget-object v0, v0, Lae2;->xwzp:Lbe2;
+.field public static settings_recent_apps_blacklist:I = 0x7f160030
 
-    .line 16
-    .line 17
-    if-ne p0, v1, :cond_1
+.field public static settings_recent_apps_vibration:I = 0x7f160031
 
-    .line 18
-    .line 19
-    goto :goto_0
+.field public static settings_sliders:I = 0x7f160032
 
-    .line 20
-    :cond_1
-    iget-boolean v1, v0, Lbe2;->K:Z
+.field public static settings_sliders_appearance:I = 0x7f160033
 
-    .line 21
-    .line 22
-    const/4 v2, 0x0
+.field public static settings_ui_curve:I = 0x7f160034
 
-    .line 23
-    if-eqz v1, :cond_2
-
-    .line 24
-    .line 25
-    iput-boolean v2, v0, Lbe2;->K:Z
-
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :cond_2
-    invoke-virtual {v0, p1, v2}, Lbe2;->tfhs(Landroid/view/View;Z)V
+.field public static settings_ui_curve_animation:I = 0x7f160035
 
-    .line 29
-    .line 30
-    .line 31
-    invoke-static {v0, v2}, Lbe2;->xwzp(Lbe2;I)V
+.field public static settings_ui_curve_behaviour:I = 0x7f160036
 
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {v0, p1, v2, p0}, Lbe2;->rqym(Landroid/view/View;II)V
+.field public static settings_ui_curve_size:I = 0x7f160037
 
-    .line 35
-    .line 36
-    .line 37
-    return-void
+.field public static settings_ui_pie:I = 0x7f160038
 
-    .line 38
-    :cond_3
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+.field public static settings_ui_pie_behaviour:I = 0x7f160039
 
-    .line 39
-    .line 40
-    .line 41
-    move-result-wide v2
-
-    .line 42
-    iget-boolean v0, p0, Lce2;->c:Z
+.field public static settings_ui_pie_size:I = 0x7f16003a
 
-    .line 43
-    .line 44
-    sget v4, Lce2;->e:I
+.field public static settings_ui_wave:I = 0x7f16003b
 
-    .line 45
-    .line 46
-    if-eqz v0, :cond_5
+.field public static settings_ui_wave_animation:I = 0x7f16003c
 
-    .line 47
-    .line 48
-    iget-wide v5, p0, Lce2;->b:J
+.field public static settings_ui_wave_behaviour:I = 0x7f16003d
 
-    .line 49
-    .line 50
-    sub-long v5, v2, v5
-
-    .line 51
-    .line 52
-    int-to-long v7, v4
-
-    .line 53
-    cmp-long v0, v5, v7
-
-    .line 54
-    .line 55
-    if-gtz v0, :cond_5
-
-    .line 56
-    .line 57
-    invoke-virtual {p0}, Lce2;->xwzp()V
-
-    .line 58
-    .line 59
-    .line 60
-    const-wide/16 v2, 0x0
-
-    .line 61
-    .line 62
-    iput-wide v2, p0, Lce2;->b:J
-
-    .line 63
-    .line 64
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/mpow;->getBindingAdapterPosition()I
-
-    .line 65
-    .line 66
-    .line 67
-    move-result p0
-
-    .line 68
-    if-ne p0, v1, :cond_4
-
-    .line 69
-    .line 70
-    :goto_0
-    return-void
-
-    .line 71
-    :cond_4
-    sget-object v0, Lde2;->d:Lae2;
-
-    .line 72
-    .line 73
-    iget-object v0, v0, Lae2;->xwzp:Lbe2;
-
-    .line 74
-    .line 75
-    const/4 v1, 0x2
-
-    .line 76
-    invoke-static {v0, v1}, Lbe2;->xwzp(Lbe2;I)V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v0, p1, v1, p0}, Lbe2;->rqym(Landroid/view/View;II)V
-
-    .line 80
-    .line 81
-    .line 82
-    return-void
-
-    .line 83
-    :cond_5
-    iput-wide v2, p0, Lce2;->b:J
-
-    .line 84
-    .line 85
-    const/4 p1, 0x1
-
-    .line 86
-    iput-boolean p1, p0, Lce2;->c:Z
-
-    .line 87
-    .line 88
-    iget-object p1, p0, Lce2;->a:Lfn1;
-
-    .line 89
-    .line 90
-    int-to-long v0, v4
-
-    .line 91
-    iget-object p0, p0, Lce2;->mpow:Landroid/os/Handler;
-
-    .line 92
-    .line 93
-    invoke-virtual {p0, p1, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 94
-    .line 95
-    .line 96
-    return-void
-.end method
-
-.method public final onLongClick(Landroid/view/View;)Z
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Lce2;->xwzp()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/mpow;->getBindingAdapterPosition()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p0
-
-    .line 8
-    const/4 v0, -0x1
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    if-ne p0, v0, :cond_0
-
-    .line 11
-    .line 12
-    return v1
-
-    .line 13
-    :cond_0
-    sget-object v0, Lde2;->d:Lae2;
-
-    .line 14
-    .line 15
-    iget-object v0, v0, Lae2;->xwzp:Lbe2;
-
-    .line 16
-    .line 17
-    const/4 v2, 0x1
-
-    .line 18
-    iput-boolean v2, v0, Lbe2;->K:Z
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p1, v2}, Lbe2;->tfhs(Landroid/view/View;Z)V
-
-    .line 21
-    .line 22
-    .line 23
-    invoke-static {v0, v2}, Lbe2;->xwzp(Lbe2;I)V
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-virtual {v0, p1, v2, p0}, Lbe2;->rqym(Landroid/view/View;II)V
-
-    .line 27
-    .line 28
-    .line 29
-    return v1
-.end method
-
-.method public final xwzp()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lce2;->c:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lce2;->mpow:Landroid/os/Handler;
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lce2;->a:Lfn1;
-
-    .line 8
-    .line 9
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
-
-    .line 10
-    .line 11
-    .line 12
-    const/4 v0, 0x0
-
-    .line 13
-    iput-boolean v0, p0, Lce2;->c:Z
-
-    .line 14
-    .line 15
-    :cond_0
-    return-void
-.end method
+.field public static settings_ui_wave_size:I = 0x7f16003e

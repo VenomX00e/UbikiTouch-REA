@@ -1,41 +1,143 @@
-.class public final Lul;
-.super Ljava/util/concurrent/atomic/AtomicInteger;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public Lul;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lna3;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
 
 
 # virtual methods
-.method public final byteValue()B
-    .locals 0
+.method public final xwzp(Lv11;Lvb3;)Lma3;
+    .locals 1
 
     .line 1
-    invoke-super {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->intValue()I
+    iget-object p0, p2, Lvb3;->rqym:Ljava/lang/reflect/Type;
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
+    instance-of p2, p0, Ljava/lang/reflect/GenericArrayType;
 
+    .line 4
     .line 5
-    int-to-byte p0, p0
+    if-nez p2, :cond_1
 
     .line 6
-    return p0
-.end method
+    .line 7
+    instance-of v0, p0, Ljava/lang/Class;
 
-.method public final shortValue()S
-    .locals 0
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
 
-    .line 1
-    invoke-super {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->intValue()I
+    .line 10
+    .line 11
+    move-object v0, p0
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 12
+    check-cast v0, Ljava/lang/Class;
 
-    .line 5
-    int-to-short p0, p0
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Ljava/lang/Class;->isArray()Z
 
-    .line 6
-    return p0
+    .line 15
+    .line 16
+    .line 17
+    move-result v0
+
+    .line 18
+    if-nez v0, :cond_1
+
+    .line 19
+    .line 20
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 21
+    return-object p0
+
+    .line 22
+    :cond_1
+    if-eqz p2, :cond_2
+
+    .line 23
+    .line 24
+    check-cast p0, Ljava/lang/reflect/GenericArrayType;
+
+    .line 25
+    .line 26
+    invoke-interface {p0}, Ljava/lang/reflect/GenericArrayType;->getGenericComponentType()Ljava/lang/reflect/Type;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_2
+    check-cast p0, Ljava/lang/Class;
+
+    .line 32
+    .line 33
+    invoke-virtual {p0}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    :goto_0
+    new-instance p2, Lvb3;
+
+    .line 38
+    .line 39
+    invoke-direct {p2, p0}, Lvb3;-><init>(Ljava/lang/reflect/Type;)V
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-virtual {p1, p2}, Lv11;->rqym(Lvb3;)Lma3;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p2
+
+    .line 46
+    new-instance v0, Lvl;
+
+    .line 47
+    .line 48
+    invoke-static {p0}, Ltd3;->r(Ljava/lang/reflect/Type;)Ljava/lang/Class;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p0
+
+    .line 52
+    invoke-direct {v0, p1, p2, p0}, Lvl;-><init>(Lv11;Lma3;Ljava/lang/Class;)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-object v0
 .end method

@@ -1,240 +1,299 @@
 .class public final Lz40;
-.super Lnvkl;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lz40;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Landroid/view/ViewGroup$OnHierarchyChangeListener;
 
 
 # instance fields
-.field public a:Landroid/util/SparseArray;
+.field public final synthetic rqym:Landroid/view/KeyEvent$Callback;
+
+.field public final synthetic xwzp:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lz40;->xwzp:I
+
+    .line 10
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lz40;->rqym:Landroid/view/KeyEvent$Callback;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljy2;Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Liw2;
+    const/4 p1, 0x1
 
     .line 2
-    .line 3
-    const/4 v1, 0x2
+    iput p1, p0, Lz40;->xwzp:I
 
+    .line 3
     .line 4
-    invoke-direct {v0, v1}, Liw2;-><init>(I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lz40;->CREATOR:Landroid/os/Parcelable$Creator;
+    iput-object p2, p0, Lz40;->rqym:Landroid/view/KeyEvent$Callback;
 
     .line 8
     .line 9
     return-void
 .end method
 
-.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-    .locals 5
+.method private final xwzp(Landroid/view/View;Landroid/view/View;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lnvkl;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v0
-
-    .line 8
-    new-array v1, v0, [I
-
-    .line 9
-    .line 10
-    invoke-virtual {p1, v1}, Landroid/os/Parcel;->readIntArray([I)V
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelableArray(Ljava/lang/ClassLoader;)[Landroid/os/Parcelable;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    new-instance p2, Landroid/util/SparseArray;
-
-    .line 18
-    .line 19
-    invoke-direct {p2, v0}, Landroid/util/SparseArray;-><init>(I)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-object p2, p0, Lz40;->a:Landroid/util/SparseArray;
-
-    .line 23
-    .line 24
-    const/4 p2, 0x0
-
-    .line 25
-    :goto_0
-    if-ge p2, v0, :cond_0
-
-    .line 26
-    .line 27
-    iget-object v2, p0, Lz40;->a:Landroid/util/SparseArray;
-
-    .line 28
-    .line 29
-    aget v3, v1, p2
-
-    .line 30
-    .line 31
-    aget-object v4, p1, p2
-
-    .line 32
-    .line 33
-    invoke-virtual {v2, v3, v4}, Landroid/util/SparseArray;->append(ILjava/lang/Object;)V
-
-    .line 34
-    .line 35
-    .line 36
-    add-int/lit8 p2, p2, 0x1
-
-    .line 37
-    .line 38
-    goto :goto_0
-
-    .line 39
-    :cond_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 5
+.method public final onChildViewAdded(Landroid/view/View;Landroid/view/View;)V
+    .locals 3
 
     .line 1
-    invoke-super {p0, p1, p2}, Lnvkl;->writeToParcel(Landroid/os/Parcel;I)V
+    iget v0, p0, Lz40;->xwzp:I
 
     .line 2
     .line 3
+    iget-object p0, p0, Lz40;->rqym:Landroid/view/KeyEvent$Callback;
+
     .line 4
-    iget-object v0, p0, Lz40;->a:Landroid/util/SparseArray;
-
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
-    const/4 v1, 0x0
-
     .line 7
-    if-eqz v0, :cond_0
-
     .line 8
-    .line 9
-    invoke-virtual {v0}, Landroid/util/SparseArray;->size()I
+    invoke-static {p2}, Luc0;->n(Landroid/view/View;)Z
 
+    .line 9
     .line 10
     .line 11
+    move-result p1
+
     .line 12
-    move-result v0
+    if-eqz p1, :cond_1
 
     .line 13
-    goto :goto_0
-
     .line 14
-    :cond_0
-    move v0, v1
+    invoke-static {p2}, Luc0;->i(Landroid/view/View;)Landroid/window/SplashScreenView;
 
     .line 15
-    :goto_0
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 16
     .line 17
+    move-result-object p1
+
     .line 18
-    new-array v2, v0, [I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 19
     .line 20
-    new-array v3, v0, [Landroid/os/Parcelable;
-
     .line 21
-    .line 22
-    :goto_1
-    if-ge v1, v0, :cond_1
+    invoke-static {}, Lgt1;->g()Landroid/view/WindowInsets$Builder;
 
+    .line 22
     .line 23
     .line 24
-    iget-object v4, p0, Lz40;->a:Landroid/util/SparseArray;
+    move-result-object p2
 
     .line 25
-    .line 26
-    invoke-virtual {v4, v1}, Landroid/util/SparseArray;->keyAt(I)I
+    invoke-static {p2}, Lgt1;->h(Landroid/view/WindowInsets$Builder;)Landroid/view/WindowInsets;
 
+    .line 26
     .line 27
     .line 28
+    move-result-object p2
+
     .line 29
-    move-result v4
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 30
-    aput v4, v2, v1
-
     .line 31
     .line 32
-    iget-object v4, p0, Lz40;->a:Landroid/util/SparseArray;
+    new-instance v0, Landroid/graphics/Rect;
 
     .line 33
     .line 34
-    invoke-virtual {v4, v1}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+    const/high16 v1, -0x80000000
 
     .line 35
     .line 36
+    const v2, 0x7fffffff
+
     .line 37
-    move-result-object v4
-
     .line 38
-    check-cast v4, Landroid/os/Parcelable;
-
     .line 39
-    .line 40
-    aput-object v4, v3, v1
+    invoke-direct {v0, v1, v1, v2, v2}, Landroid/graphics/Rect;-><init>(IIII)V
 
+    .line 40
     .line 41
     .line 42
-    add-int/lit8 v1, v1, 0x1
+    invoke-static {p1}, Luc0;->h(Landroid/window/SplashScreenView;)Landroid/view/View;
 
     .line 43
     .line 44
-    goto :goto_1
-
     .line 45
-    :cond_1
-    invoke-virtual {p1, v2}, Landroid/os/Parcel;->writeIntArray([I)V
+    move-result-object p1
 
     .line 46
+    invoke-virtual {p1, p2, v0}, Landroid/view/View;->computeSystemWindowInsets(Landroid/view/WindowInsets;Landroid/graphics/Rect;)Landroid/view/WindowInsets;
+
     .line 47
     .line 48
-    invoke-virtual {p1, v3, p2}, Landroid/os/Parcel;->writeParcelableArray([Landroid/os/Parcelable;I)V
-
     .line 49
+    move-result-object p1
+
     .line 50
+    if-ne p2, p1, :cond_0
+
     .line 51
+    .line 52
+    invoke-virtual {v0}, Landroid/graphics/Rect;->isEmpty()Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result p1
+
+    .line 56
+    :cond_0
+    check-cast p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;
+
+    .line 57
+    .line 58
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
+    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object p0
+
+    .line 66
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 67
+    .line 68
+    .line 69
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 70
+    .line 71
+    const/4 p1, 0x0
+
+    .line 72
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->setOnHierarchyChangeListener(Landroid/view/ViewGroup$OnHierarchyChangeListener;)V
+
+    .line 73
+    .line 74
+    .line 75
+    :cond_1
     return-void
+
+    .line 76
+    :pswitch_0
+    check-cast p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
+    .line 77
+    .line 78
+    iget-object p0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->o:Landroid/view/ViewGroup$OnHierarchyChangeListener;
+
+    .line 79
+    .line 80
+    if-eqz p0, :cond_2
+
+    .line 81
+    .line 82
+    invoke-interface {p0, p1, p2}, Landroid/view/ViewGroup$OnHierarchyChangeListener;->onChildViewAdded(Landroid/view/View;Landroid/view/View;)V
+
+    .line 83
+    .line 84
+    .line 85
+    :cond_2
+    return-void
+
+    .line 86
+    nop
+
+    .line 87
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onChildViewRemoved(Landroid/view/View;Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lz40;->xwzp:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+
+    .line 7
+    :pswitch_0
+    iget-object p0, p0, Lz40;->rqym:Landroid/view/KeyEvent$Callback;
+
+    .line 8
+    .line 9
+    check-cast p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
+    .line 10
+    .line 11
+    const/4 v0, 0x2
+
+    .line 12
+    invoke-virtual {p0, v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->h(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    iget-object p0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->o:Landroid/view/ViewGroup$OnHierarchyChangeListener;
+
+    .line 16
+    .line 17
+    if-eqz p0, :cond_0
+
+    .line 18
+    .line 19
+    invoke-interface {p0, p1, p2}, Landroid/view/ViewGroup$OnHierarchyChangeListener;->onChildViewRemoved(Landroid/view/View;Landroid/view/View;)V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_0
+    return-void
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

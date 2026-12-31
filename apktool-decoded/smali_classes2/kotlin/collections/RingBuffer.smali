@@ -1,6 +1,6 @@
 .class final Lkotlin/collections/RingBuffer;
 .super Lkotlin/collections/AbstractList;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/util/RandomAccess;
@@ -95,7 +95,7 @@
 
     .line 23
     .line 24
-    invoke-static {p2, p0, v0}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p0, v0}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 25
     .line 26
@@ -144,7 +144,7 @@
 
     .line 47
     .line 48
-    invoke-static {p2, p0}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 49
     .line 50
@@ -152,7 +152,7 @@
     move-result-object p0
 
     .line 52
-    invoke-static {p0}, Lg42;->bgdu(Ljava/lang/Object;)V
+    invoke-static {p0}, Ld52;->bgdu(Ljava/lang/Object;)V
 
     .line 53
     .line 54
@@ -298,7 +298,7 @@
 
     .line 33
     .line 34
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 35
     .line 36
@@ -640,7 +640,7 @@
 
     .line 53
     .line 54
-    invoke-static {p1, v0, v1}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 55
     .line 56
@@ -694,7 +694,7 @@
 
     .line 80
     .line 81
-    invoke-static {p1, p0}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 82
     .line 83
@@ -702,7 +702,7 @@
     move-result-object p0
 
     .line 85
-    invoke-static {p0}, Lg42;->bgdu(Ljava/lang/Object;)V
+    invoke-static {p0}, Ld52;->bgdu(Ljava/lang/Object;)V
 
     .line 86
     .line 87

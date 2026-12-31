@@ -1,253 +1,204 @@
-.class public Lmh3;
-.super Lvm2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lmh3;
+.super Lnvkl;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static bgdu:Z = true
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lmh3;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public static cjea:Z = true
 
-.field public static mpow:Z = true
+# instance fields
+.field public a:I
 
-.field public static tfhs:Z = true
+.field public b:Landroid/os/Parcelable;
+
+.field public final c:Ljava/lang/ClassLoader;
 
 
-# virtual methods
-.method public C(Landroid/view/View;IIII)V
-    .locals 0
-
-    .line 1
-    sget-boolean p0, Lmh3;->cjea:Z
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    :try_start_0
-    invoke-static {p1, p2, p3, p4, p5}, Lkh3;->xwzp(Landroid/view/View;IIII)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodError; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-
-    .line 9
-    :catch_0
-    const/4 p0, 0x0
-
-    .line 10
-    sput-boolean p0, Lmh3;->cjea:Z
-
-    .line 11
-    .line 12
-    :cond_0
-    return-void
-.end method
-
-.method public D(Landroid/view/View;I)V
+# direct methods
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
+    new-instance v0, Lnx2;
 
     .line 2
     .line 3
-    const/16 v0, 0x1c
+    const/16 v1, 0x8
 
     .line 4
     .line 5
-    if-ne p0, v0, :cond_1
+    invoke-direct {v0, v1}, Lnx2;-><init>(I)V
 
     .line 6
     .line 7
-    sget-boolean p0, Lvm2;->nvkl:Z
-
     .line 8
-    .line 9
-    if-nez p0, :cond_0
+    sput-object v0, Lmh3;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lnvkl;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+
+    .line 2
+    .line 3
+    .line 4
+    if-nez p2, :cond_0
+
+    .line 5
+    .line 6
+    const-class p2, Lmh3;
+
+    .line 7
+    .line 8
+    invoke-virtual {p2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 9
     .line 10
     .line 11
-    const/4 p0, 0x1
+    move-result-object p2
 
     .line 12
-    :try_start_0
-    const-class v0, Landroid/view/View;
+    :cond_0
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     .line 13
     .line 14
-    const-string v1, "mViewFlags"
-
     .line 15
+    move-result v0
+
     .line 16
-    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    iput v0, p0, Lmh3;->a:I
+
+    .line 17
+    .line 18
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    iput-object p1, p0, Lmh3;->b:Landroid/os/Parcelable;
+
+    .line 23
+    .line 24
+    iput-object p2, p0, Lmh3;->c:Ljava/lang/ClassLoader;
+
+    .line 25
+    .line 26
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "FragmentPager.SavedState{"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-static {p0}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v1
+
+    .line 12
+    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
+
+    .line 16
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 17
     .line 18
     .line 19
-    move-result-object v0
+    const-string v1, " position="
 
     .line 20
-    sput-object v0, Lvm2;->rqym:Ljava/lang/reflect/Field;
-
     .line 21
-    .line 22
-    invoke-virtual {v0, p0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 22
     .line 23
     .line 24
+    iget p0, p0, Lmh3;->a:I
+
     .line 25
-    :catch_0
-    sput-boolean p0, Lvm2;->nvkl:Z
-
     .line 26
+    const-string v1, "}"
+
     .line 27
-    :cond_0
-    sget-object p0, Lvm2;->rqym:Ljava/lang/reflect/Field;
-
     .line 28
-    .line 29
-    if-eqz p0, :cond_2
+    invoke-static {v0, p0, v1}, Lvw1;->i(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
 
+    .line 29
     .line 30
     .line 31
-    :try_start_1
-    invoke-virtual {p0, p1}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
+    move-result-object p0
 
     .line 32
-    .line 33
-    .line 34
-    move-result p0
-
-    .line 35
-    sget-object v0, Lvm2;->rqym:Ljava/lang/reflect/Field;
-
-    .line 36
-    .line 37
-    and-int/lit8 p0, p0, -0xd
-
-    .line 38
-    .line 39
-    or-int/2addr p0, p2
-
-    .line 40
-    invoke-virtual {v0, p1, p0}, Ljava/lang/reflect/Field;->setInt(Ljava/lang/Object;I)V
-    :try_end_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_2
-
-    .line 41
-    .line 42
-    .line 43
-    goto :goto_0
-
-    .line 44
-    :cond_1
-    sget-boolean p0, Lmh3;->mpow:Z
-
-    .line 45
-    .line 46
-    if-eqz p0, :cond_2
-
-    .line 47
-    .line 48
-    :try_start_2
-    invoke-static {p1, p2}, Llh3;->xwzp(Landroid/view/View;I)V
-    :try_end_2
-    .catch Ljava/lang/NoSuchMethodError; {:try_start_2 .. :try_end_2} :catch_1
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    :catch_1
-    const/4 p0, 0x0
-
-    .line 53
-    sput-boolean p0, Lmh3;->mpow:Z
-
-    .line 54
-    .line 55
-    :catch_2
-    :cond_2
-    :goto_0
-    return-void
+    return-object p0
 .end method
 
-.method public E(Landroid/view/View;Landroid/graphics/Matrix;)V
-    .locals 0
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
 
     .line 1
-    sget-boolean p0, Lmh3;->tfhs:Z
+    invoke-super {p0, p1, p2}, Lnvkl;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    if-eqz p0, :cond_0
-
     .line 4
-    .line 5
-    :try_start_0
-    invoke-static {p1, p2}, Ljh3;->rqym(Landroid/view/View;Landroid/graphics/Matrix;)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodError; {:try_start_0 .. :try_end_0} :catch_0
+    iget v0, p0, Lmh3;->a:I
 
+    .line 5
     .line 6
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 7
     .line 8
-    return-void
-
     .line 9
-    :catch_0
-    const/4 p0, 0x0
+    iget-object p0, p0, Lmh3;->b:Landroid/os/Parcelable;
 
     .line 10
-    sput-boolean p0, Lmh3;->tfhs:Z
-
     .line 11
+    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+
     .line 12
-    :cond_0
-    return-void
-.end method
-
-.method public F(Landroid/view/ViewGroup;Landroid/graphics/Matrix;)V
-    .locals 0
-
-    .line 1
-    sget-boolean p0, Lmh3;->bgdu:Z
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    :try_start_0
-    invoke-static {p1, p2}, Ljh3;->nvkl(Landroid/view/View;Landroid/graphics/Matrix;)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodError; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-
-    .line 9
-    :catch_0
-    const/4 p0, 0x0
-
-    .line 10
-    sput-boolean p0, Lmh3;->bgdu:Z
-
-    .line 11
-    .line 12
-    :cond_0
+    .line 13
+    .line 14
     return-void
 .end method

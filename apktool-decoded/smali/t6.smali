@@ -1,148 +1,411 @@
 .class public final Lt6;
-.super Lur0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lhg3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final i:Lr72;
+
+.field public static final j:Landroid/util/SparseIntArray;
 
 
 # instance fields
-.field public final synthetic xwzp:Leu/toneiv/ubktouch/ui/adb/ActivityAdb;
+.field public final e:Lj73;
+
+.field public final f:Landroid/view/View;
+
+.field public final g:Landroidx/recyclerview/widget/RecyclerView;
+
+.field public h:J
 
 
 # direct methods
-.method public constructor <init>(Leu/toneiv/ubktouch/ui/adb/ActivityAdb;Landroidx/fragment/app/m;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    iput-object p1, p0, Lt6;->xwzp:Leu/toneiv/ubktouch/ui/adb/ActivityAdb;
+    new-instance v0, Lr72;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lur0;-><init>(Landroidx/fragment/app/m;)V
+    const/4 v1, 0x4
+
+    .line 4
+    invoke-direct {v0, v1}, Lr72;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lt6;->i:Lr72;
+
+    .line 8
+    .line 9
+    const-string v1, "toolbar_about"
+
+    .line 10
+    .line 11
+    filled-new-array {v1}, [Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    const/4 v2, 0x2
+
+    .line 16
+    filled-new-array {v2}, [I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v2
+
+    .line 20
+    sget v3, Lic2;->toolbar_about:I
+
+    .line 21
+    .line 22
+    filled-new-array {v3}, [I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v3
+
+    .line 26
+    const/4 v4, 0x0
+
+    .line 27
+    invoke-virtual {v0, v4, v1, v2, v3}, Lr72;->i(I[Ljava/lang/String;[I[I)V
+
+    .line 28
+    .line 29
+    .line 30
+    new-instance v0, Landroid/util/SparseIntArray;
+
+    .line 31
+    .line 32
+    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
+
+    .line 33
+    .line 34
+    .line 35
+    sput-object v0, Lt6;->j:Landroid/util/SparseIntArray;
+
+    .line 36
+    .line 37
+    sget v1, Lpb2;->bottom_sheet:I
+
+    .line 38
+    .line 39
+    const/4 v2, 0x1
+
+    .line 40
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 41
+    .line 42
+    .line 43
+    sget v1, Lpb2;->cardListView:I
+
+    .line 44
+    .line 45
+    const/4 v2, 0x3
+
+    .line 46
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 47
+    .line 48
+    .line 49
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 6
+
+    .line 1
+    sget-object v0, Lt6;->i:Lr72;
+
+    .line 2
+    .line 3
+    sget-object v1, Lt6;->j:Landroid/util/SparseIntArray;
 
     .line 4
     .line 5
+    const/4 v2, 0x4
+
     .line 6
+    invoke-static {p1, v2, v0, v1}, Lhg3;->mpow(Landroid/view/View;ILr72;Landroid/util/SparseIntArray;)[Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    const/4 v1, 0x2
+
+    .line 11
+    aget-object v1, v0, v1
+
+    .line 12
+    .line 13
+    check-cast v1, Lj73;
+
+    .line 14
+    .line 15
+    const/4 v2, 0x1
+
+    .line 16
+    aget-object v3, v0, v2
+
+    .line 17
+    .line 18
+    check-cast v3, Landroid/view/View;
+
+    .line 19
+    .line 20
+    const/4 v4, 0x3
+
+    .line 21
+    aget-object v4, v0, v4
+
+    .line 22
+    .line 23
+    check-cast v4, Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 24
+    .line 25
+    const/4 v5, 0x0
+
+    .line 26
+    invoke-direct {p0, p1, v2, v5}, Lhg3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
+
+    .line 27
+    .line 28
+    .line 29
+    iput-object v1, p0, Lt6;->e:Lj73;
+
+    .line 30
+    .line 31
+    iput-object v3, p0, Lt6;->f:Landroid/view/View;
+
+    .line 32
+    .line 33
+    iput-object v4, p0, Lt6;->g:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 34
+    .line 35
+    const-wide/16 v2, -0x1
+
+    .line 36
+    .line 37
+    iput-wide v2, p0, Lt6;->h:J
+
+    .line 38
+    .line 39
+    if-eqz v1, :cond_0
+
+    .line 40
+    .line 41
+    iput-object p0, v1, Lhg3;->a:Lhg3;
+
+    .line 42
+    .line 43
+    :cond_0
+    const/4 v2, 0x0
+
+    .line 44
+    aget-object v0, v0, v2
+
+    .line 45
+    .line 46
+    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
+    .line 47
+    .line 48
+    invoke-virtual {v0, v5}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p0, p1}, Lhg3;->b(Landroid/view/View;)V
+
+    .line 52
+    .line 53
+    .line 54
+    monitor-enter p0
+
+    .line 55
+    const-wide/16 v2, 0x2
+
+    .line 56
+    .line 57
+    :try_start_0
+    iput-wide v2, p0, Lt6;->h:J
+
+    .line 58
+    .line 59
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 60
+    invoke-virtual {v1}, Lj73;->c()V
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-virtual {p0}, Lhg3;->a()V
+
+    .line 64
+    .line 65
+    .line 66
     return-void
+
+    .line 67
+    :catchall_0
+    move-exception p1
+
+    .line 68
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 69
+    throw p1
 .end method
 
 
 # virtual methods
-.method public final getCount()I
-    .locals 0
+.method public final tfhs()Z
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Lt6;->xwzp:Leu/toneiv/ubktouch/ui/adb/ActivityAdb;
+    monitor-enter p0
 
     .line 2
+    :try_start_0
+    iget-wide v0, p0, Lt6;->h:J
+
     .line 3
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/adb/ActivityAdb;->cjea:Ljava/util/TreeMap;
-
     .line 4
-    .line 5
-    invoke-virtual {p0}, Ljava/util/TreeMap;->size()I
+    const-wide/16 v2, 0x0
 
+    .line 5
     .line 6
+    cmp-long v0, v0, v2
+
     .line 7
     .line 8
-    move-result p0
+    const/4 v1, 0x1
 
     .line 9
-    return p0
-.end method
-
-.method public final getItem(I)Landroidx/fragment/app/e;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lt6;->xwzp:Leu/toneiv/ubktouch/ui/adb/ActivityAdb;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Leu/toneiv/ubktouch/ui/adb/ActivityAdb;->cjea:Ljava/util/TreeMap;
-
-    .line 4
-    .line 5
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    invoke-virtual {p0, p1}, Ljava/util/TreeMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    if-eqz v0, :cond_0
 
     .line 10
     .line 11
+    monitor-exit p0
+
     .line 12
-    move-result-object p0
+    return v1
 
     .line 13
-    check-cast p0, Landroidx/fragment/app/e;
+    :catchall_0
+    move-exception v0
 
     .line 14
+    goto :goto_0
+
     .line 15
-    return-object p0
+    :cond_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 16
+    iget-object p0, p0, Lt6;->e:Lj73;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Lj73;->tfhs()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    if-eqz p0, :cond_1
+
+    .line 23
+    .line 24
+    return v1
+
+    .line 25
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 26
+    return p0
+
+    .line 27
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 28
+    throw v0
 .end method
 
-.method public final getPageTitle(I)Ljava/lang/CharSequence;
+.method public final xwzp()V
     .locals 2
 
     .line 1
-    sget v0, Lub2;->adb_step_x_of_y:I
+    monitor-enter p0
 
     .line 2
+    const-wide/16 v0, 0x0
+
     .line 3
-    add-int/lit8 p1, p1, 0x1
-
     .line 4
+    :try_start_0
+    iput-wide v0, p0, Lt6;->h:J
+
     .line 5
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 6
-    .line 7
-    .line 8
-    move-result-object p1
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 7
+    iget-object p0, p0, Lt6;->e:Lj73;
+
+    .line 8
     .line 9
-    iget-object p0, p0, Lt6;->xwzp:Leu/toneiv/ubktouch/ui/adb/ActivityAdb;
+    invoke-virtual {p0}, Lhg3;->rqym()V
 
     .line 10
     .line 11
-    iget-object v1, p0, Leu/toneiv/ubktouch/ui/adb/ActivityAdb;->cjea:Ljava/util/TreeMap;
-
     .line 12
+    return-void
+
     .line 13
-    invoke-virtual {v1}, Ljava/util/TreeMap;->size()I
+    :catchall_0
+    move-exception v0
 
     .line 14
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 15
-    .line 16
-    move-result v1
-
-    .line 17
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v1
-
-    .line 21
-    filled-new-array {p1, v1}, [Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p1
-
-    .line 25
-    invoke-virtual {p0, v0, p1}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p0
-
-    .line 29
-    return-object p0
+    throw v0
 .end method

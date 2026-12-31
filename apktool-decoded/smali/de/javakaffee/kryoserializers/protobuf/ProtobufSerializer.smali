@@ -1,6 +1,6 @@
 .class public Lde/javakaffee/kryoserializers/protobuf/ProtobufSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -230,7 +230,7 @@
     move-result-object p2
 
     .line 45
-    invoke-static {p1, p2, p0}, Lg42;->c(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
+    invoke-static {p1, p2, p0}, Ld52;->c(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
     .line 46
     .line 47
@@ -247,7 +247,7 @@
     move-result-object p2
 
     .line 53
-    invoke-static {p1, p2, p0}, Lg42;->c(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
+    invoke-static {p1, p2, p0}, Ld52;->c(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
     .line 54
     .line 55
@@ -264,7 +264,7 @@
     move-result-object p2
 
     .line 61
-    invoke-static {p1, p2, p0}, Lg42;->c(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
+    invoke-static {p1, p2, p0}, Ld52;->c(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
     .line 62
     .line 63

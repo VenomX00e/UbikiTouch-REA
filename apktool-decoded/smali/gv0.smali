@@ -1,147 +1,89 @@
-.class public final Lgv0;
+.class public final synthetic Lgv0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lk73;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic rqym:Ljava/util/ArrayList;
+.field public final synthetic a:Landroid/view/View$OnClickListener;
 
-.field public final synthetic xwzp:Landroid/view/View;
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:Leu/toneiv/preference/AdvancedListPreference;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;Ljava/util/ArrayList;)V
+.method public synthetic constructor <init>(Leu/toneiv/preference/AdvancedListPreference;Landroid/view/View$OnClickListener;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Lgv0;->cjea:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lgv0;->mpow:Leu/toneiv/preference/AdvancedListPreference;
+
     .line 4
-    iput-object p1, p0, Lgv0;->xwzp:Landroid/view/View;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lgv0;->rqym:Ljava/util/ArrayList;
+    iput-object p2, p0, Lgv0;->a:Landroid/view/View$OnClickListener;
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(Ln73;)V
-    .locals 0
+.method public final run()V
+    .locals 2
 
     .line 1
-    return-void
-.end method
-
-.method public final nvkl()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final rqym()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final tfhs(Ln73;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1, p0}, Ln73;->s(Lk73;)Ln73;
+    iget v0, p0, Lgv0;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p1, p0}, Ln73;->xwzp(Lk73;)V
+    iget-object v1, p0, Lgv0;->a:Landroid/view/View$OnClickListener;
 
+    .line 4
     .line 5
+    iget-object p0, p0, Lgv0;->mpow:Leu/toneiv/preference/AdvancedListPreference;
+
     .line 6
     .line 7
-    return-void
-.end method
+    packed-switch v0, :pswitch_data_0
 
-.method public final xwzp(Ln73;)V
-    .locals 3
-
-    .line 1
-    invoke-virtual {p1, p0}, Ln73;->s(Lk73;)Ln73;
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p1, p0, Lgv0;->xwzp:Landroid/view/View;
-
-    .line 5
-    .line 6
-    const/16 v0, 0x8
-
-    .line 7
     .line 8
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
     .line 9
     .line 10
-    .line 11
-    iget-object p0, p0, Lgv0;->rqym:Ljava/util/ArrayList;
+    invoke-virtual {p0, v1}, Leu/toneiv/preference/AdvancedListPreference;->deactivate(Landroid/view/View$OnClickListener;)V
 
+    .line 11
     .line 12
     .line 13
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+    return-void
 
     .line 14
+    :pswitch_0
+    invoke-virtual {p0, v1}, Leu/toneiv/preference/AdvancedListPreference;->deactivate(Landroid/view/View$OnClickListener;)V
+
     .line 15
     .line 16
-    move-result p1
-
     .line 17
-    const/4 v0, 0x0
+    return-void
 
     .line 18
-    move v1, v0
+    nop
 
     .line 19
-    :goto_0
-    if-ge v1, p1, :cond_0
-
-    .line 20
-    .line 21
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v2
-
-    .line 25
-    check-cast v2, Landroid/view/View;
-
-    .line 26
-    .line 27
-    invoke-virtual {v2, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 28
-    .line 29
-    .line 30
-    add-int/lit8 v1, v1, 0x1
-
-    .line 31
-    .line 32
-    goto :goto_0
-
-    .line 33
-    :cond_0
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

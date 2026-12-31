@@ -1,100 +1,59 @@
 .class public final Ln43;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final nvkl:J
+.field public static final nvkl:Ln43;
 
-.field public static final rqym:[Lo43;
+.field public static final rqym:Ln43;
 
 
 # instance fields
-.field public final xwzp:J
+.field public final xwzp:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 2
 
     .line 1
-    new-instance v0, Lo43;
+    new-instance v0, Ln43;
 
     .line 2
     .line 3
-    const-wide/16 v1, 0x0
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {v0, v1, v2}, Lo43;-><init>(J)V
+    invoke-direct {v0, v1}, Ln43;-><init>(I)V
 
+    .line 5
     .line 6
     .line 7
+    sput-object v0, Ln43;->rqym:Ln43;
+
     .line 8
-    new-instance v3, Lo43;
-
     .line 9
-    .line 10
-    const-wide v4, 0x100000000L
+    new-instance v0, Ln43;
 
+    .line 10
     .line 11
+    const/4 v1, 0x1
+
     .line 12
+    invoke-direct {v0, v1}, Ln43;-><init>(I)V
+
     .line 13
     .line 14
     .line 15
-    invoke-direct {v3, v4, v5}, Lo43;-><init>(J)V
+    sput-object v0, Ln43;->nvkl:Ln43;
 
     .line 16
     .line 17
-    .line 18
-    new-instance v4, Lo43;
-
-    .line 19
-    .line 20
-    const-wide v5, 0x200000000L
-
-    .line 21
-    .line 22
-    .line 23
-    .line 24
-    .line 25
-    invoke-direct {v4, v5, v6}, Lo43;-><init>(J)V
-
-    .line 26
-    .line 27
-    .line 28
-    filled-new-array {v0, v3, v4}, [Lo43;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v0
-
-    .line 32
-    sput-object v0, Ln43;->rqym:[Lo43;
-
-    .line 33
-    .line 34
-    const/high16 v0, 0x7fc00000    # Float.NaN
-
-    .line 35
-    .line 36
-    invoke-static {v1, v2, v0}, Lvm2;->s(JF)J
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-wide v0
-
-    .line 40
-    sput-wide v0, Ln43;->nvkl:J
-
-    .line 41
-    .line 42
     return-void
 .end method
 
-.method public synthetic constructor <init>(J)V
+.method public constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -103,252 +62,84 @@
     .line 2
     .line 3
     .line 4
-    iput-wide p1, p0, Ln43;->xwzp:J
+    iput p1, p0, Ln43;->xwzp:I
 
     .line 5
     .line 6
     return-void
 .end method
 
-.method public static final nvkl(J)F
-    .locals 2
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    const-wide v0, 0xffffffffL
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
     .line 4
-    .line 5
-    .line 6
-    and-long/2addr p0, v0
-
-    .line 7
-    long-to-int p0, p0
-
-    .line 8
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p0
-
-    .line 12
-    return p0
-.end method
-
-.method public static final rqym(J)J
-    .locals 2
-
-    .line 1
-    const-wide v0, 0xff00000000L
-
-    .line 2
-    .line 3
-    .line 4
-    .line 5
-    .line 6
-    and-long/2addr p0, v0
-
-    .line 7
-    const/16 v0, 0x20
-
-    .line 8
-    .line 9
-    ushr-long/2addr p0, v0
-
-    .line 10
-    long-to-int p0, p0
-
-    .line 11
-    sget-object p1, Ln43;->rqym:[Lo43;
-
-    .line 12
-    .line 13
-    aget-object p0, p1, p0
-
-    .line 14
-    .line 15
-    iget-wide p0, p0, Lo43;->xwzp:J
-
-    .line 16
-    .line 17
-    return-wide p0
-.end method
-
-.method public static tfhs(J)Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    invoke-static {p0, p1}, Ln43;->rqym(J)J
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-wide v0
+    return v0
 
     .line 5
-    const-wide/16 v2, 0x0
-
-    .line 6
-    .line 7
-    invoke-static {v0, v1, v2, v3}, Lo43;->xwzp(JJ)Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v2
-
-    .line 11
-    if-eqz v2, :cond_0
-
-    .line 12
-    .line 13
-    const-string p0, "Unspecified"
-
-    .line 14
-    .line 15
-    return-object p0
-
-    .line 16
     :cond_0
-    const-wide v2, 0x100000000L
+    instance-of v1, p1, Ln43;
 
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Ln43;
+
+    .line 12
+    .line 13
+    iget p1, p1, Ln43;->xwzp:I
+
+    .line 14
+    .line 15
+    iget p0, p0, Ln43;->xwzp:I
+
+    .line 16
     .line 17
+    if-eq p0, p1, :cond_2
+
     .line 18
     .line 19
+    return v2
+
     .line 20
-    .line 21
-    invoke-static {v0, v1, v2, v3}, Lo43;->xwzp(JJ)Z
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v2
-
-    .line 25
-    if-eqz v2, :cond_1
-
-    .line 26
-    .line 27
-    invoke-static {p0, p1}, Ln43;->nvkl(J)F
-
-    .line 28
-    .line 29
-    .line 30
-    move-result p0
-
-    .line 31
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 32
-    .line 33
-    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 34
-    .line 35
-    .line 36
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 37
-    .line 38
-    .line 39
-    const-string p0, ".sp"
-
-    .line 40
-    .line 41
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p0
-
-    .line 48
-    return-object p0
-
-    .line 49
-    :cond_1
-    const-wide v2, 0x200000000L
-
-    .line 50
-    .line 51
-    .line 52
-    .line 53
-    .line 54
-    invoke-static {v0, v1, v2, v3}, Lo43;->xwzp(JJ)Z
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v0
-
-    .line 58
-    if-eqz v0, :cond_2
-
-    .line 59
-    .line 60
-    invoke-static {p0, p1}, Ln43;->nvkl(J)F
-
-    .line 61
-    .line 62
-    .line 63
-    move-result p0
-
-    .line 64
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 65
-    .line 66
-    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 67
-    .line 68
-    .line 69
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 70
-    .line 71
-    .line 72
-    const-string p0, ".em"
-
-    .line 73
-    .line 74
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 75
-    .line 76
-    .line 77
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-object p0
-
-    .line 81
-    return-object p0
-
-    .line 82
     :cond_2
-    const-string p0, "Invalid"
-
-    .line 83
-    .line 84
-    return-object p0
+    return v0
 .end method
 
-.method public static final xwzp(JJ)Z
+.method public final hashCode()I
     .locals 0
 
     .line 1
-    cmp-long p0, p0, p2
+    iget p0, p0, Ln43;->xwzp:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget p0, p0, Ln43;->xwzp:I
 
     .line 2
     .line 3
@@ -356,105 +147,135 @@
 
     .line 4
     .line 5
-    const/4 p0, 0x1
+    const-string p0, "TextDecoration.None"
 
     .line 6
-    return p0
-
     .line 7
-    :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     .line 8
-    return p0
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    instance-of v0, p1, Ln43;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
     :cond_0
-    check-cast p1, Ln43;
-
-    .line 7
-    .line 8
-    iget-wide v0, p1, Ln43;->xwzp:J
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 9
     .line 10
-    iget-wide p0, p0, Ln43;->xwzp:J
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 11
     .line 12
-    cmp-long p0, p0, v0
-
     .line 13
+    and-int/lit8 v1, p0, 0x1
+
     .line 14
-    if-eqz p0, :cond_1
-
     .line 15
-    .line 16
-    :goto_0
-    const/4 p0, 0x0
+    if-eqz v1, :cond_1
 
+    .line 16
     .line 17
-    return p0
+    const-string v1, "Underline"
 
     .line 18
-    :cond_1
-    const/4 p0, 0x1
-
     .line 19
-    return p0
-.end method
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-.method public final hashCode()I
-    .locals 2
+    .line 20
+    .line 21
+    .line 22
+    :cond_1
+    and-int/lit8 p0, p0, 0x2
 
-    .line 1
-    iget-wide v0, p0, Ln43;->xwzp:J
+    .line 23
+    .line 24
+    if-eqz p0, :cond_2
 
-    .line 2
-    .line 3
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+    .line 25
+    .line 26
+    const-string p0, "LineThrough"
 
-    .line 4
-    .line 5
-    .line 6
+    .line 27
+    .line 28
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_2
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 32
+    .line 33
+    .line 34
     move-result p0
 
-    .line 7
-    return p0
-.end method
+    .line 35
+    const/4 v1, 0x1
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    .line 36
+    if-ne p0, v1, :cond_3
 
-    .line 1
-    iget-wide v0, p0, Ln43;->xwzp:J
+    .line 37
+    .line 38
+    const/4 p0, 0x0
 
-    .line 2
-    .line 3
-    invoke-static {v0, v1}, Ln43;->tfhs(J)Ljava/lang/String;
+    .line 39
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    .line 4
-    .line 5
-    .line 6
+    .line 40
+    .line 41
+    .line 42
     move-result-object p0
 
-    .line 7
+    .line 43
+    const-string v0, "TextDecoration."
+
+    .line 44
+    .line 45
+    invoke-static {p0, v0}, Lwx2;->b(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p0
+
+    .line 49
+    return-object p0
+
+    .line 50
+    :cond_3
+    const/4 p0, 0x0
+
+    .line 51
+    const/16 v1, 0x3e
+
+    .line 52
+    .line 53
+    const-string v2, ", "
+
+    .line 54
+    .line 55
+    invoke-static {v0, v2, p0, v1}, Ldi1;->xwzp(Ljava/util/List;Ljava/lang/String;Ld0;I)Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p0
+
+    .line 59
+    const-string v0, "TextDecoration["
+
+    .line 60
+    .line 61
+    const-string v1, "]"
+
+    .line 62
+    .line 63
+    invoke-static {v0, p0, v1}, Lwx2;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p0
+
+    .line 67
     return-object p0
 .end method

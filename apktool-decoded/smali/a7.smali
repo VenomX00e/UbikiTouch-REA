@@ -1,275 +1,136 @@
-.class public final La7;
+.class public abstract synthetic La7;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/app/Application$ActivityLifecycleCallbacks;
-
-
-# instance fields
-.field public final a:I
-
-.field public b:Z
-
-.field public c:Z
-
-.field public cjea:Ljava/lang/Object;
-
-.field public d:Z
-
-.field public mpow:Landroid/app/Activity;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Landroid/app/Activity;)V
+.method public static bridge synthetic a()Landroid/graphics/ColorSpace$Named;
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Landroid/graphics/ColorSpace$Named;->BT2020_PQ:Landroid/graphics/ColorSpace$Named;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static bridge synthetic bgdu(Landroid/app/ActivityOptions;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/app/ActivityOptions;->setPendingIntentBackgroundActivityStartMode(I)Landroid/app/ActivityOptions;
 
     .line 2
     .line 3
     .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic cjea(Landroid/content/om/FabricatedOverlay;Ljava/lang/String;)V
+    .locals 3
+
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
+    const/4 v1, 0x0
+
+    .line 3
+    const/16 v2, 0x10
+
+    .line 4
     .line 5
-    iput-boolean v0, p0, La7;->b:Z
+    invoke-virtual {p0, p1, v2, v0, v1}, Landroid/content/om/FabricatedOverlay;->setResourceValue(Ljava/lang/String;IILjava/lang/String;)V
 
     .line 6
     .line 7
-    iput-boolean v0, p0, La7;->c:Z
-
     .line 8
-    .line 9
-    iput-boolean v0, p0, La7;->d:Z
-
-    .line 10
-    .line 11
-    iput-object p1, p0, La7;->mpow:Landroid/app/Activity;
-
-    .line 12
-    .line 13
-    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p1
-
-    .line 17
-    iput p1, p0, La7;->a:I
-
-    .line 18
-    .line 19
     return-void
 .end method
 
-
-# virtual methods
-.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onActivityDestroyed(Landroid/app/Activity;)V
+.method public static bridge synthetic mpow(Landroid/app/ActivityOptions;)Landroid/app/ActivityOptions;
     .locals 1
 
     .line 1
-    iget-object v0, p0, La7;->mpow:Landroid/app/Activity;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    if-ne v0, p1, :cond_0
+    invoke-virtual {p0, v0}, Landroid/app/ActivityOptions;->setPendingIntentBackgroundActivityStartMode(I)Landroid/app/ActivityOptions;
 
+    .line 3
     .line 4
     .line 5
-    const/4 p1, 0x0
+    move-result-object p0
 
     .line 6
-    iput-object p1, p0, La7;->mpow:Landroid/app/Activity;
-
-    .line 7
-    .line 8
-    const/4 p1, 0x1
-
-    .line 9
-    iput-boolean p1, p0, La7;->c:Z
-
-    .line 10
-    .line 11
-    :cond_0
-    return-void
+    return-object p0
 .end method
 
-.method public final onActivityPaused(Landroid/app/Activity;)V
-    .locals 4
+.method public static synthetic nvkl()Landroid/content/om/FabricatedOverlay;
+    .locals 3
 
     .line 1
-    iget-boolean v0, p0, La7;->c:Z
+    new-instance v0, Landroid/content/om/FabricatedOverlay;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_1
+    const-string v1, "UbkHideNavBar"
 
     .line 4
     .line 5
-    iget-boolean v0, p0, La7;->d:Z
+    const-string v2, "android"
 
     .line 6
     .line 7
-    if-nez v0, :cond_1
+    invoke-direct {v0, v1, v2}, Landroid/content/om/FabricatedOverlay;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 8
     .line 9
-    iget-boolean v0, p0, La7;->b:Z
-
     .line 10
-    .line 11
-    if-nez v0, :cond_1
+    return-object v0
+.end method
 
-    .line 12
-    .line 13
-    iget-object v0, p0, La7;->cjea:Ljava/lang/Object;
+.method public static bridge synthetic rqym(Landroid/app/ActivityOptions;)Landroid/app/ActivityOptions;
+    .locals 1
 
-    .line 14
-    .line 15
-    :try_start_0
-    sget-object v1, Lb7;->nvkl:Ljava/lang/reflect/Field;
+    .line 1
+    const/4 v0, 0x3
 
-    .line 16
-    .line 17
-    invoke-virtual {v1, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/app/ActivityOptions;->setPendingIntentBackgroundActivityStartMode(I)Landroid/app/ActivityOptions;
 
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v1
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p0
 
-    .line 21
-    if-ne v1, v0, :cond_1
+    .line 6
+    return-object p0
+.end method
 
-    .line 22
-    .line 23
-    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
+.method public static bridge synthetic tfhs()Landroid/graphics/ColorSpace$Named;
+    .locals 1
 
-    .line 24
-    .line 25
-    .line 26
+    .line 1
+    sget-object v0, Landroid/graphics/ColorSpace$Named;->BT2020_HLG:Landroid/graphics/ColorSpace$Named;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static bridge synthetic xwzp()I
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->systemOverlays()I
+
+    .line 2
+    .line 3
+    .line 4
     move-result v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 27
-    iget v2, p0, La7;->a:I
-
-    .line 28
-    .line 29
-    if-eq v0, v2, :cond_0
-
-    .line 30
-    .line 31
-    goto :goto_0
-
-    .line 32
-    :cond_0
-    :try_start_1
-    sget-object v0, Lb7;->rqym:Ljava/lang/reflect/Field;
-
-    .line 33
-    .line 34
-    invoke-virtual {v0, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p1
-
-    .line 38
-    sget-object v0, Lb7;->mpow:Landroid/os/Handler;
-
-    .line 39
-    .line 40
-    new-instance v2, Lup3;
-
-    .line 41
-    .line 42
-    const/4 v3, 0x4
-
-    .line 43
-    invoke-direct {v2, p1, v3, v1}, Lup3;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-virtual {v0, v2}, Landroid/os/Handler;->postAtFrontOfQueue(Ljava/lang/Runnable;)Z
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 47
-    .line 48
-    .line 49
-    const/4 p1, 0x1
-
-    .line 50
-    iput-boolean p1, p0, La7;->d:Z
-
-    .line 51
-    .line 52
-    const/4 p1, 0x0
-
-    .line 53
-    iput-object p1, p0, La7;->cjea:Ljava/lang/Object;
-
-    .line 54
-    .line 55
-    :catchall_0
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public final onActivityResumed(Landroid/app/Activity;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onActivityStarted(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La7;->mpow:Landroid/app/Activity;
-
-    .line 2
-    .line 3
-    if-ne v0, p1, :cond_0
-
-    .line 4
     .line 5
-    const/4 p1, 0x1
-
-    .line 6
-    iput-boolean p1, p0, La7;->b:Z
-
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public final onActivityStopped(Landroid/app/Activity;)V
-    .locals 0
-
-    .line 1
-    return-void
+    return v0
 .end method

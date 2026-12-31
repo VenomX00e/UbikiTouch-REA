@@ -14,33 +14,33 @@
 
 
 # static fields
-.field public static back:I = 0x7f0a009c
+.field public static back:I = 0x7f0a009d
 
-.field public static background:I = 0x7f0a009d
+.field public static background:I = 0x7f0a009e
 
-.field public static bottom:I = 0x7f0a00a9
+.field public static bottom:I = 0x7f0a00af
 
-.field public static bottom_separator:I = 0x7f0a00ac
+.field public static bottom_separator:I = 0x7f0a00b2
 
-.field public static description:I = 0x7f0a0132
+.field public static description:I = 0x7f0a0135
 
-.field public static done:I = 0x7f0a0149
+.field public static done:I = 0x7f0a014c
 
-.field public static image:I = 0x7f0a01cb
+.field public static image:I = 0x7f0a01cc
 
-.field public static indicator_container:I = 0x7f0a01d4
+.field public static indicator_container:I = 0x7f0a01d5
 
-.field public static main:I = 0x7f0a0210
+.field public static main:I = 0x7f0a020e
 
-.field public static midline:I = 0x7f0a025d
+.field public static midline:I = 0x7f0a0250
 
-.field public static next:I = 0x7f0a02b2
+.field public static next:I = 0x7f0a02a5
 
-.field public static skip:I = 0x7f0a0367
+.field public static skip:I = 0x7f0a036a
 
-.field public static title:I = 0x7f0a03e9
+.field public static title:I = 0x7f0a03d8
 
-.field public static view_pager:I = 0x7f0a0442
+.field public static view_pager:I = 0x7f0a0444
 
 
 # direct methods

@@ -1,101 +1,90 @@
-.class public final Lbt2;
-.super Lzs2;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# direct methods
-.method public constructor <init>(Lcom/google/android/material/navigation/NavigationView;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Lzs2;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-direct {p0, p1}, Lbt2;->tfhs(Landroid/view/View;)V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method private tfhs(Landroid/view/View;)V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lax;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x3
-
-    .line 4
-    invoke-direct {v0, v1, p0}, Lax;-><init>(ILjava/lang/Object;)V
-
-    .line 5
-    .line 6
-    .line 7
-    invoke-virtual {p1, v0}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.class public final enum Lbt2;
+.super Lit2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final rqym()Z
-    .locals 0
+.method public final xwzp(Landroid/content/Context;)Lxx0;
+    .locals 4
 
     .line 1
-    iget-boolean p0, p0, Lzs2;->xwzp:Z
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 2
     .line 3
-    return p0
-.end method
-
-.method public final xwzp(Lcom/google/android/material/navigation/NavigationView;)V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Lzs2;->xwzp:Z
-
-    .line 2
-    .line 3
-    xor-int/lit8 v0, v0, 0x1
-
     .line 4
+    move-result-object v0
+
     .line 5
-    invoke-virtual {p1, v0}, Landroid/view/View;->setClipToOutline(Z)V
+    invoke-virtual {p0, p1}, Lit2;->nvkl(Landroid/content/Context;)Ljava/lang/String;
 
     .line 6
     .line 7
     .line 8
-    iget-boolean p0, p0, Lzs2;->xwzp:Z
+    move-result-object p1
 
     .line 9
+    new-instance v1, Landroid/os/Bundle;
+
     .line 10
-    if-eqz p0, :cond_0
-
     .line 11
-    .line 12
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
+    .line 12
     .line 13
     .line 14
-    .line 15
-    return-void
+    const-string v2, "PREFERENCES_RES_ID"
 
+    .line 15
     .line 16
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->invalidateOutline()V
+    iget v3, p0, Lit2;->cjea:I
 
     .line 17
     .line 18
+    invoke-virtual {v1, v2, v3}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
     .line 19
-    return-void
+    .line 20
+    .line 21
+    const-string v2, "PREFERENCES_ROOT_KEY"
+
+    .line 22
+    .line 23
+    iget-object p0, p0, Lit2;->a:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-virtual {v1, v2, p0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    const-string p0, "PREFERENCES_NAME"
+
+    .line 29
+    .line 30
+    invoke-virtual {v1, p0, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    new-instance p0, Lft0;
+
+    .line 34
+    .line 35
+    invoke-direct {p0}, Lft0;-><init>()V
+
+    .line 36
+    .line 37
+    .line 38
+    iput-object p1, p0, Lxx0;->l:Ljava/lang/String;
+
+    .line 39
+    .line 40
+    invoke-virtual {p0, v1}, Landroidx/fragment/app/e;->setArguments(Landroid/os/Bundle;)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-object p0
 .end method

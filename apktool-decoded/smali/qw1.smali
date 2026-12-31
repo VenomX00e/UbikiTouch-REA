@@ -1,42 +1,72 @@
-.class public abstract Lqw1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lqw1;
+.super Lu40;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# static fields
-.field public static final rqym:Lhr1;
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
 
-.field public static final xwzp:[Ljava/lang/Object;
+.field public final synthetic b:Lrw1;
+
+.field public c:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lrw1;Lu40;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    iput-object p1, p0, Lqw1;->b:Lrw1;
 
     .line 2
-    new-array v1, v0, [Ljava/lang/Object;
-
     .line 3
-    .line 4
-    sput-object v1, Lqw1;->xwzp:[Ljava/lang/Object;
+    invoke-direct {p0, p2}, Lu40;-><init>(Lt40;)V
 
+    .line 4
     .line 5
     .line 6
-    new-instance v1, Lhr1;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lqw1;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Lqw1;->c:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    invoke-direct {v1, v0}, Lhr1;-><init>(I)V
+    iput p1, p0, Lqw1;->c:I
 
     .line 9
     .line 10
-    .line 11
-    sput-object v1, Lqw1;->rqym:Lhr1;
+    iget-object p1, p0, Lqw1;->b:Lrw1;
 
+    .line 11
     .line 12
+    const/4 v0, 0x0
+
     .line 13
-    return-void
+    invoke-virtual {p1, v0, p0}, Lrw1;->rqym(Lqy0;Lu40;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
 .end method

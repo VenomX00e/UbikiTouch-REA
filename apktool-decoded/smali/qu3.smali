@@ -1,30 +1,22 @@
 .class public final Lqu3;
-.super La0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lms3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lqu3;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field private static final zzb:Lqu3;
 
 
 # instance fields
-.field public final a:I
+.field private zzd:I
 
-.field public final b:I
+.field private zze:I
 
-.field public final c:J
+.field private zzf:Ljava/lang/Object;
 
-.field public final cjea:Z
+.field private zzg:Lju3;
 
-.field public final mpow:Ljava/lang/String;
+.field private zzh:Lku3;
 
 
 # direct methods
@@ -32,302 +24,385 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lgu3;
+    new-instance v0, Lqu3;
 
     .line 2
     .line 3
-    const/4 v1, 0x2
+    invoke-direct {v0}, Lqu3;-><init>()V
 
     .line 4
-    invoke-direct {v0, v1}, Lgu3;-><init>(I)V
+    .line 5
+    .line 6
+    sput-object v0, Lqu3;->zzb:Lqu3;
+
+    .line 7
+    .line 8
+    const-class v1, Lqu3;
+
+    .line 9
+    .line 10
+    invoke-static {v1, v0}, Lms3;->cjea(Ljava/lang/Class;Lms3;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lms3;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput v0, p0, Lqu3;->zze:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public static synthetic k(Lqu3;Lyu3;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lqu3;->zzf:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    const/16 p1, 0x8
+
+    .line 4
+    .line 5
+    iput p1, p0, Lqu3;->zze:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public static synthetic l(Lqu3;Lzu3;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lqu3;->zzf:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x4
+
+    .line 4
+    iput p1, p0, Lqu3;->zze:I
 
     .line 5
     .line 6
+    return-void
+.end method
+
+.method public static m()Lpu3;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lqu3;->zzb:Lqu3;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lms3;->d()Lls3;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
     .line 7
-    sput-object v0, Lqu3;->CREATOR:Landroid/os/Parcelable$Creator;
+    check-cast v0, Lpu3;
+
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+.method public static synthetic n(Lqu3;Lxt3;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lqu3;->zzf:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x2
+
+    .line 4
+    iput p1, p0, Lqu3;->zze:I
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static synthetic o(Lqu3;Lzt3;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lqu3;->zzf:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x3
+
+    .line 4
+    iput p1, p0, Lqu3;->zze:I
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static synthetic p(Lqu3;Ldu3;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lqu3;->zzf:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    const/4 p1, 0x7
+
+    .line 7
+    iput p1, p0, Lqu3;->zze:I
 
     .line 8
     .line 9
     return-void
 .end method
 
-.method public constructor <init>(ZLjava/lang/String;IIJ)V
-    .locals 6
+.method public static synthetic q(Lqu3;Lhu3;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lqu3;->zzf:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x5
+
+    .line 4
+    iput p1, p0, Lqu3;->zze:I
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static synthetic r(Lqu3;Lju3;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
     .line 4
-    iput-boolean p1, p0, Lqu3;->cjea:Z
+    iput-object p1, p0, Lqu3;->zzg:Lju3;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lqu3;->mpow:Ljava/lang/String;
+    iget p1, p0, Lqu3;->zzd:I
 
     .line 7
     .line 8
-    const/4 p1, 0x6
+    or-int/lit8 p1, p1, 0x1
 
     .line 9
-    new-array p2, p1, [I
-
     .line 10
+    iput p1, p0, Lqu3;->zzd:I
+
     .line 11
-    fill-array-data p2, :array_0
-
     .line 12
-    .line 13
-    .line 14
-    const/4 v0, 0x0
-
-    .line 15
-    move v1, v0
-
-    .line 16
-    :goto_0
-    const/4 v2, 0x0
-
-    .line 17
-    const/4 v3, 0x1
-
-    .line 18
-    if-ge v1, p1, :cond_2
-
-    .line 19
-    .line 20
-    aget v4, p2, v1
-
-    .line 21
-    .line 22
-    add-int/lit8 v5, v4, -0x1
-
-    .line 23
-    .line 24
-    if-eqz v4, :cond_1
-
-    .line 25
-    .line 26
-    if-ne v5, p3, :cond_0
-
-    .line 27
-    .line 28
-    goto :goto_1
-
-    .line 29
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    .line 30
-    .line 31
-    goto :goto_0
-
-    .line 32
-    :cond_1
-    throw v2
-
-    .line 33
-    :cond_2
-    move v4, v3
-
-    .line 34
-    :goto_1
-    add-int/lit8 v4, v4, -0x1
-
-    .line 35
-    .line 36
-    iput v4, p0, Lqu3;->a:I
-
-    .line 37
-    .line 38
-    const/4 p1, 0x2
-
-    .line 39
-    const/4 p2, 0x3
-
-    .line 40
-    filled-new-array {v3, p1, p2}, [I
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p1
-
-    .line 44
-    :goto_2
-    if-ge v0, p2, :cond_5
-
-    .line 45
-    .line 46
-    aget p3, p1, v0
-
-    .line 47
-    .line 48
-    add-int/lit8 v1, p3, -0x1
-
-    .line 49
-    .line 50
-    if-eqz p3, :cond_4
-
-    .line 51
-    .line 52
-    if-ne v1, p4, :cond_3
-
-    .line 53
-    .line 54
-    move v3, p3
-
-    .line 55
-    goto :goto_3
-
-    .line 56
-    :cond_3
-    add-int/lit8 v0, v0, 0x1
-
-    .line 57
-    .line 58
-    goto :goto_2
-
-    .line 59
-    :cond_4
-    throw v2
-
-    .line 60
-    :cond_5
-    :goto_3
-    add-int/lit8 v3, v3, -0x1
-
-    .line 61
-    .line 62
-    iput v3, p0, Lqu3;->b:I
-
-    .line 63
-    .line 64
-    iput-wide p5, p0, Lqu3;->c:J
-
-    .line 65
-    .line 66
     return-void
-
-    .line 67
-    :array_0
-    .array-data 4
-        0x1
-        0x2
-        0x3
-        0x4
-        0x5
-        0x6
-    .end array-data
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 3
+.method public final c(I)Ljava/lang/Object;
+    .locals 11
 
     .line 1
-    const/16 p2, 0x4f45
+    add-int/lit8 p1, p1, -0x1
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lel2;->l(Landroid/os/Parcel;I)I
+    if-eqz p1, :cond_4
 
     .line 4
     .line 5
+    const/4 p0, 0x2
+
     .line 6
-    move-result p2
+    if-eq p1, p0, :cond_3
 
     .line 7
-    const/4 v0, 0x1
-
     .line 8
-    const/4 v1, 0x4
+    const/4 p0, 0x3
 
     .line 9
-    invoke-static {p1, v0, v1}, Lel2;->k(Landroid/os/Parcel;II)V
+    if-eq p1, p0, :cond_2
 
     .line 10
     .line 11
+    const/4 p0, 0x4
+
     .line 12
-    iget-boolean v0, p0, Lqu3;->cjea:Z
+    if-eq p1, p0, :cond_1
 
     .line 13
     .line 14
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    const/4 p0, 0x5
 
     .line 15
+    if-ne p1, p0, :cond_0
+
     .line 16
     .line 17
-    const/4 v0, 0x2
+    sget-object p0, Lqu3;->zzb:Lqu3;
 
     .line 18
-    iget-object v2, p0, Lqu3;->mpow:Ljava/lang/String;
-
     .line 19
+    return-object p0
+
     .line 20
-    invoke-static {p1, v0, v2}, Lel2;->f(Landroid/os/Parcel;ILjava/lang/String;)V
+    :cond_0
+    const/4 p0, 0x0
 
     .line 21
-    .line 22
-    .line 23
-    const/4 v0, 0x3
+    throw p0
 
+    .line 22
+    :cond_1
+    new-instance p0, Lpu3;
+
+    .line 23
     .line 24
-    invoke-static {p1, v0, v1}, Lel2;->k(Landroid/os/Parcel;II)V
+    sget-object p1, Lqu3;->zzb:Lqu3;
 
     .line 25
     .line 26
-    .line 27
-    iget v0, p0, Lqu3;->a:I
+    invoke-direct {p0, p1}, Lls3;-><init>(Lms3;)V
 
+    .line 27
     .line 28
     .line 29
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    return-object p0
 
     .line 30
+    :cond_2
+    new-instance p0, Lqu3;
+
     .line 31
     .line 32
-    invoke-static {p1, v1, v1}, Lel2;->k(Landroid/os/Parcel;II)V
+    invoke-direct {p0}, Lqu3;-><init>()V
 
     .line 33
     .line 34
     .line 35
-    iget v0, p0, Lqu3;->b:I
+    return-object p0
 
     .line 36
-    .line 37
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    :cond_3
+    const-class v9, Ldu3;
 
+    .line 37
     .line 38
+    const-class v10, Lyu3;
+
     .line 39
     .line 40
-    const/16 v0, 0x8
+    const-string v0, "zzf"
 
     .line 41
     .line 42
-    const/4 v1, 0x5
+    const-string v1, "zze"
 
     .line 43
-    invoke-static {p1, v1, v0}, Lel2;->k(Landroid/os/Parcel;II)V
-
     .line 44
+    const-string v2, "zzd"
+
     .line 45
     .line 46
-    iget-wide v0, p0, Lqu3;->c:J
+    const-string v3, "zzg"
 
     .line 47
     .line 48
-    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
+    const-class v4, Lxt3;
 
     .line 49
     .line 50
-    .line 51
-    invoke-static {p1, p2}, Lel2;->o(Landroid/os/Parcel;I)V
+    const-class v5, Lzt3;
 
+    .line 51
     .line 52
+    const-class v6, Lzu3;
+
     .line 53
     .line 54
-    return-void
+    const-class v7, Lhu3;
+
+    .line 55
+    .line 56
+    const-string v8, "zzh"
+
+    .line 57
+    .line 58
+    filled-new-array/range {v0 .. v10}, [Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
+    sget-object p1, Lqu3;->zzb:Lqu3;
+
+    .line 63
+    .line 64
+    new-instance v0, Let3;
+
+    .line 65
+    .line 66
+    const-string v1, "\u0004\u0008\u0001\u0001\u0001\u0008\u0008\u0000\u0000\u0000\u0001\u1009\u0000\u0002<\u0000\u0003<\u0000\u0004<\u0000\u0005<\u0000\u0006\u1009\u0001\u0007<\u0000\u0008<\u0000"
+
+    .line 67
+    .line 68
+    invoke-direct {v0, p1, v1, p0}, Let3;-><init>(Lzr3;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-object v0
+
+    .line 72
+    :cond_4
+    const/4 p0, 0x1
+
+    .line 73
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p0
+
+    .line 77
+    return-object p0
 .end method

@@ -1,110 +1,250 @@
-.class public final synthetic Lhd1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lex0;
+.class public final Lhd1;
+.super Ljava/lang/Number;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lae1;
+.field public final cjea:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lae1;I)V
+.method public constructor <init>(Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lhd1;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Number;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lhd1;->mpow:Lae1;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lhd1;->cjea:Ljava/lang/String;
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 1
+.method public final doubleValue()D
+    .locals 2
 
     .line 1
-    iget v0, p0, Lhd1;->cjea:I
+    iget-object p0, p0, Lhd1;->cjea:Ljava/lang/String;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lhd1;->mpow:Lae1;
+    invoke-static {p0}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-ne p0, p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p0, 0x1
+
+    .line 4
+    return p0
+
+    .line 5
+    :cond_0
+    instance-of v0, p1, Lhd1;
 
     .line 6
     .line 7
+    if-eqz v0, :cond_1
+
     .line 8
-    iget-object p0, p0, Lae1;->d:Lc12;
+    .line 9
+    check-cast p1, Lhd1;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Lhd1;->cjea:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    iget-object p1, p1, Lhd1;->cjea:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p0
+
+    .line 19
+    return p0
+
+    .line 20
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 21
+    return p0
+.end method
+
+.method public final floatValue()F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhd1;->cjea:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhd1;->cjea:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final intValue()I
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lhd1;->cjea:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    :try_start_0
+    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 7
+    return p0
+
+    .line 8
+    :catch_0
+    :try_start_1
+    invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lc12;->getValue()Ljava/lang/Object;
-
     .line 11
+    move-result-wide v0
+    :try_end_1
+    .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_1
+
     .line 12
+    long-to-int p0, v0
+
     .line 13
-    move-result-object p0
+    return p0
 
     .line 14
-    check-cast p0, Lwd1;
+    :catch_1
+    invoke-static {p0}, Lub3;->N(Ljava/lang/String;)Ljava/math/BigDecimal;
 
     .line 15
     .line 16
-    iget p0, p0, Lwd1;->d:I
-
     .line 17
+    move-result-object p0
+
     .line 18
-    :goto_0
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->intValue()I
 
     .line 19
     .line 20
     .line 21
-    move-result-object p0
+    move-result p0
 
     .line 22
-    return-object p0
+    return p0
+.end method
 
-    .line 23
-    :pswitch_0
-    invoke-virtual {p0}, Lae1;->mpow()Lwd1;
+.method public final longValue()J
+    .locals 2
 
-    .line 24
-    .line 25
-    .line 26
+    .line 1
+    iget-object p0, p0, Lhd1;->cjea:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    :try_start_0
+    invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 7
+    return-wide v0
+
+    .line 8
+    :catch_0
+    invoke-static {p0}, Lub3;->N(Ljava/lang/String;)Ljava/math/BigDecimal;
+
+    .line 9
+    .line 10
+    .line 11
     move-result-object p0
 
-    .line 27
-    iget p0, p0, Lwd1;->h:I
+    .line 12
+    invoke-virtual {p0}, Ljava/math/BigDecimal;->longValue()J
 
-    .line 28
-    .line 29
-    goto :goto_0
+    .line 13
+    .line 14
+    .line 15
+    move-result-wide v0
 
-    .line 30
-    nop
+    .line 16
+    return-wide v0
+.end method
 
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lhd1;->cjea:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
 .end method

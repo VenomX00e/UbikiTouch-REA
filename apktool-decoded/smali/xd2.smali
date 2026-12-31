@@ -1,132 +1,313 @@
-.class public final synthetic Lxd2;
+.class public abstract Lxd2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/function/Function;
 
 
-# instance fields
-.field public final synthetic rqym:I
+# static fields
+.field public static ColorStateListItem:[I = null
 
-.field public final synthetic xwzp:Lbe2;
+.field public static ColorStateListItem_alpha:I = 0x3
+
+.field public static ColorStateListItem_android_alpha:I = 0x1
+
+.field public static ColorStateListItem_android_color:I = 0x0
+
+.field public static ColorStateListItem_android_lStar:I = 0x2
+
+.field public static ColorStateListItem_lStar:I = 0x4
+
+.field public static DrawerLayout:[I = null
+
+.field public static DrawerLayout_elevation:I = 0x0
+
+.field public static FontFamily:[I = null
+
+.field public static FontFamilyFont:[I = null
+
+.field public static FontFamilyFont_android_font:I = 0x0
+
+.field public static FontFamilyFont_android_fontStyle:I = 0x2
+
+.field public static FontFamilyFont_android_fontVariationSettings:I = 0x4
+
+.field public static FontFamilyFont_android_fontWeight:I = 0x1
+
+.field public static FontFamilyFont_android_ttcIndex:I = 0x3
+
+.field public static FontFamilyFont_font:I = 0x5
+
+.field public static FontFamilyFont_fontStyle:I = 0x6
+
+.field public static FontFamilyFont_fontVariationSettings:I = 0x7
+
+.field public static FontFamilyFont_fontWeight:I = 0x8
+
+.field public static FontFamilyFont_ttcIndex:I = 0x9
+
+.field public static FontFamily_fontProviderAuthority:I = 0x0
+
+.field public static FontFamily_fontProviderCerts:I = 0x1
+
+.field public static FontFamily_fontProviderFallbackQuery:I = 0x2
+
+.field public static FontFamily_fontProviderFetchStrategy:I = 0x3
+
+.field public static FontFamily_fontProviderFetchTimeout:I = 0x4
+
+.field public static FontFamily_fontProviderPackage:I = 0x5
+
+.field public static FontFamily_fontProviderQuery:I = 0x6
+
+.field public static FontFamily_fontProviderSystemFontFamily:I = 0x7
+
+.field public static GradientColor:[I = null
+
+.field public static GradientColorItem:[I = null
+
+.field public static GradientColorItem_android_color:I = 0x0
+
+.field public static GradientColorItem_android_offset:I = 0x1
+
+.field public static GradientColor_android_centerColor:I = 0x7
+
+.field public static GradientColor_android_centerX:I = 0x3
+
+.field public static GradientColor_android_centerY:I = 0x4
+
+.field public static GradientColor_android_endColor:I = 0x1
+
+.field public static GradientColor_android_endX:I = 0xa
+
+.field public static GradientColor_android_endY:I = 0xb
+
+.field public static GradientColor_android_gradientRadius:I = 0x5
+
+.field public static GradientColor_android_startColor:I = 0x0
+
+.field public static GradientColor_android_startX:I = 0x8
+
+.field public static GradientColor_android_startY:I = 0x9
+
+.field public static GradientColor_android_tileMode:I = 0x6
+
+.field public static GradientColor_android_type:I = 0x2
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbe2;I)V
-    .locals 0
+.method public static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const v0, 0x7f040038
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lxd2;->xwzp:Lbe2;
+    const v1, 0x7f040351
 
     .line 5
     .line 6
-    iput p2, p0, Lxd2;->rqym:I
-
     .line 7
+    const v2, 0x10101a5
+
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    check-cast p1, Ljava/lang/Boolean;
-
-    .line 2
-    .line 3
-    const/4 v0, -0x1
-
-    .line 4
-    iget-object v1, p0, Lxd2;->xwzp:Lbe2;
-
-    .line 5
-    .line 6
-    iget p0, p0, Lxd2;->rqym:I
-
-    .line 7
-    .line 8
-    if-ne p0, v0, :cond_0
-
     .line 9
     .line 10
-    iget-object p0, v1, Lbe2;->mpow:Landroid/view/View;
+    const v3, 0x101031f
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
     .line 13
+    const v4, 0x1010647
+
     .line 14
     .line 15
-    move-result-object p0
-
     .line 16
-    check-cast p0, Landroid/view/WindowManager$LayoutParams;
+    filled-new-array {v2, v3, v4, v0, v1}, [I
 
     .line 17
     .line 18
-    const/16 v0, 0x11
-
     .line 19
+    move-result-object v0
+
     .line 20
-    iput v0, p0, Landroid/view/WindowManager$LayoutParams;->gravity:I
+    sput-object v0, Lxd2;->ColorStateListItem:[I
 
     .line 21
     .line 22
-    iget-object v0, v1, Lbe2;->mpow:Landroid/view/View;
+    const v0, 0x7f0401f6
 
     .line 23
     .line 24
-    invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 25
+    filled-new-array {v0}, [I
+
     .line 26
     .line 27
-    :cond_0
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
     .line 28
-    .line 29
-    .line 30
-    move-result p0
+    move-result-object v0
 
+    .line 29
+    sput-object v0, Lxd2;->DrawerLayout:[I
+
+    .line 30
     .line 31
-    if-eqz p0, :cond_1
+    const/16 v0, 0x8
 
     .line 32
     .line 33
-    iget-object p0, v1, Lbe2;->nvkl:Landroid/view/WindowManager;
+    new-array v0, v0, [I
 
     .line 34
     .line 35
-    iget-object v0, v1, Lbe2;->mpow:Landroid/view/View;
+    fill-array-data v0, :array_0
 
     .line 36
     .line 37
-    const/4 v2, 0x0
-
     .line 38
-    invoke-static {p0, v0, v2}, Lqk;->rqym(Landroid/view/WindowManager;Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
+    sput-object v0, Lxd2;->FontFamily:[I
 
     .line 39
     .line 40
-    .line 41
-    const/4 p0, 0x1
+    const/16 v0, 0xa
 
+    .line 41
     .line 42
-    iput-boolean p0, v1, Lbe2;->e:Z
+    new-array v0, v0, [I
 
     .line 43
     .line 44
-    :cond_1
-    return-object p1
+    fill-array-data v0, :array_1
+
+    .line 45
+    .line 46
+    .line 47
+    sput-object v0, Lxd2;->FontFamilyFont:[I
+
+    .line 48
+    .line 49
+    const/16 v0, 0xc
+
+    .line 50
+    .line 51
+    new-array v0, v0, [I
+
+    .line 52
+    .line 53
+    fill-array-data v0, :array_2
+
+    .line 54
+    .line 55
+    .line 56
+    sput-object v0, Lxd2;->GradientColor:[I
+
+    .line 57
+    .line 58
+    const v0, 0x1010514
+
+    .line 59
+    .line 60
+    .line 61
+    filled-new-array {v2, v0}, [I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v0
+
+    .line 65
+    sput-object v0, Lxd2;->GradientColorItem:[I
+
+    .line 66
+    .line 67
+    return-void
+
+    .line 68
+    nop
+
+    .line 69
+    :array_0
+    .array-data 4
+        0x7f04028d
+        0x7f04028e
+        0x7f04028f
+        0x7f040290
+        0x7f040291
+        0x7f040292
+        0x7f040293
+        0x7f040294
+    .end array-data
+
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    :array_1
+    .array-data 4
+        0x1010532
+        0x1010533
+        0x101053f
+        0x101056f
+        0x1010570
+        0x7f04028b
+        0x7f040295
+        0x7f040296
+        0x7f040297
+        0x7f0406bb
+    .end array-data
+
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    :array_2
+    .array-data 4
+        0x101019d
+        0x101019e
+        0x10101a1
+        0x10101a2
+        0x10101a3
+        0x10101a4
+        0x1010201
+        0x101020b
+        0x1010510
+        0x1010511
+        0x1010512
+        0x1010513
+    .end array-data
 .end method

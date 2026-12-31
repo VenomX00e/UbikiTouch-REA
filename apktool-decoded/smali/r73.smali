@@ -1,36 +1,263 @@
-.class public abstract Lr73;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lr73;
+.super Lhg3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Lk73;
+
+# static fields
+.field public static final g:Landroid/util/SparseIntArray;
+
+
+# instance fields
+.field public final e:Landroidx/appcompat/widget/Toolbar;
+
+.field public f:J
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Landroid/util/SparseIntArray;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lr73;->g:Landroid/util/SparseIntArray;
+
+    .line 7
+    .line 8
+    sget v1, Lpb2;->toolbar:I
+
+    .line 9
+    .line 10
+    const/4 v2, 0x1
+
+    .line 11
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    sget-object v1, Lr73;->g:Landroid/util/SparseIntArray;
+
+    .line 3
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-static {p1, v0, v2, v1}, Lhg3;->mpow(Landroid/view/View;ILr72;Landroid/util/SparseIntArray;)[Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    const/4 v1, 0x0
+
+    .line 10
+    aget-object v3, v0, v1
+
+    .line 11
+    .line 12
+    check-cast v3, Lcom/google/android/material/appbar/AppBarLayout;
+
+    .line 13
+    .line 14
+    const/4 v4, 0x1
+
+    .line 15
+    aget-object v0, v0, v4
+
+    .line 16
+    .line 17
+    check-cast v0, Landroidx/appcompat/widget/Toolbar;
+
+    .line 18
+    .line 19
+    invoke-direct {p0, p1, v1, v2}, Lhg3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iput-object v0, p0, Lr73;->e:Landroidx/appcompat/widget/Toolbar;
+
+    .line 23
+    .line 24
+    const-wide/16 v0, -0x1
+
+    .line 25
+    .line 26
+    iput-wide v0, p0, Lr73;->f:J
+
+    .line 27
+    .line 28
+    invoke-virtual {v3, v2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {p0, p1}, Lhg3;->b(Landroid/view/View;)V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Lr73;->c()V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+.end method
 
 
 # virtual methods
-.method public bgdu(Ln73;)V
-    .locals 0
+.method public final c()V
+    .locals 2
 
     .line 1
+    monitor-enter p0
+
+    .line 2
+    const-wide/16 v0, 0x1
+
+    .line 3
+    .line 4
+    :try_start_0
+    iput-wide v0, p0, Lr73;->f:J
+
+    .line 5
+    .line 6
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 7
+    invoke-virtual {p0}, Lhg3;->a()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
+
+    .line 11
+    :catchall_0
+    move-exception v0
+
+    .line 12
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 13
+    throw v0
 .end method
 
-.method public nvkl()V
-    .locals 0
+.method public final tfhs()Z
+    .locals 4
 
     .line 1
-    return-void
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    iget-wide v0, p0, Lr73;->f:J
+
+    .line 3
+    .line 4
+    const-wide/16 v2, 0x0
+
+    .line 5
+    .line 6
+    cmp-long v0, v0, v2
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    const/4 v0, 0x1
+
+    .line 11
+    monitor-exit p0
+
+    .line 12
+    return v0
+
+    .line 13
+    :catchall_0
+    move-exception v0
+
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    monitor-exit p0
+
+    .line 16
+    const/4 p0, 0x0
+
+    .line 17
+    return p0
+
+    .line 18
+    :goto_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 19
+    throw v0
 .end method
 
-.method public rqym()V
-    .locals 0
+.method public final xwzp()V
+    .locals 2
 
     .line 1
-    return-void
-.end method
+    monitor-enter p0
 
-.method public tfhs(Ln73;)V
-    .locals 0
+    .line 2
+    const-wide/16 v0, 0x0
 
-    .line 1
+    .line 3
+    .line 4
+    :try_start_0
+    iput-wide v0, p0, Lr73;->f:J
+
+    .line 5
+    .line 6
+    monitor-exit p0
+
+    .line 7
     return-void
+
+    .line 8
+    :catchall_0
+    move-exception v0
+
+    .line 9
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 10
+    throw v0
 .end method

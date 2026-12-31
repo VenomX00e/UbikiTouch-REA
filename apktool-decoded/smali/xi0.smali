@@ -1,275 +1,172 @@
 .class public final Lxi0;
-.super Lra1;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lgx0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lyi0;
+.field public final synthetic xwzp:Lzi0;
 
 
 # direct methods
-.method public constructor <init>(Lyi0;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, Lxi0;->cjea:I
-
-    .line 11
-    iput-object p1, p0, Lxi0;->mpow:Lyi0;
-
-    invoke-direct {p0, v0}, Lra1;-><init>(I)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Lyi0;J)V
+.method public constructor <init>(Lzi0;)V
     .locals 0
 
     .line 1
-    const/4 p2, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput p2, p0, Lxi0;->cjea:I
-
     .line 3
     .line 4
-    iput-object p1, p0, Lxi0;->mpow:Lyi0;
+    iput-object p1, p0, Lxi0;->xwzp:Lzi0;
 
     .line 5
     .line 6
-    const/4 p1, 0x1
-
-    .line 7
-    invoke-direct {p0, p1}, Lra1;-><init>(I)V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final xwzp(Lcom/google/android/material/textfield/TextInputLayout;)V
     .locals 3
 
     .line 1
-    iget v0, p0, Lxi0;->cjea:I
+    iget-object p0, p0, Lxi0;->xwzp:Lzi0;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lxi0;->mpow:Lyi0;
+    iget-object v0, p0, Lzi0;->t:Lwi0;
 
     .line 4
     .line 5
-    const/4 v1, 0x0
+    iget-object v1, p0, Lzi0;->q:Landroid/widget/EditText;
 
     .line 6
-    packed-switch v0, :pswitch_data_0
-
     .line 7
+    invoke-virtual {p1}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
+
     .line 8
     .line 9
-    check-cast p1, Li73;
-
     .line 10
+    move-result-object v2
+
     .line 11
-    sget-object v0, Lii0;->cjea:Lii0;
+    if-ne v1, v2, :cond_0
 
     .line 12
     .line 13
-    sget-object v2, Lii0;->mpow:Lii0;
+    return-void
 
     .line 14
-    .line 15
-    invoke-virtual {p1, v0, v2}, Li73;->xwzp(Lii0;Lii0;)Z
+    :cond_0
+    iget-object v1, p0, Lzi0;->q:Landroid/widget/EditText;
 
+    .line 15
     .line 16
+    if-eqz v1, :cond_1
+
     .line 17
     .line 18
-    move-result v0
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->removeTextChangedListener(Landroid/text/TextWatcher;)V
 
     .line 19
-    if-eqz v0, :cond_0
-
     .line 20
     .line 21
-    iget-object p0, p0, Lyi0;->q:Lzi0;
+    iget-object v1, p0, Lzi0;->q:Landroid/widget/EditText;
 
     .line 22
     .line 23
-    iget-object p0, p0, Lzi0;->xwzp:Lo73;
+    invoke-virtual {v1}, Landroid/view/View;->getOnFocusChangeListener()Landroid/view/View$OnFocusChangeListener;
 
     .line 24
     .line 25
-    iget-object p0, p0, Lo73;->rqym:Lwv;
-
     .line 26
+    move-result-object v1
+
     .line 27
-    if-eqz p0, :cond_2
+    invoke-virtual {p0}, Lzi0;->rqym()Laj0;
 
     .line 28
     .line 29
-    iget-object v1, p0, Lwv;->nvkl:Lbm0;
-
     .line 30
+    move-result-object v2
+
     .line 31
-    goto :goto_0
+    invoke-virtual {v2}, Laj0;->bgdu()Landroid/view/View$OnFocusChangeListener;
 
     .line 32
-    :cond_0
-    sget-object v0, Lii0;->a:Lii0;
-
     .line 33
     .line 34
-    invoke-virtual {p1, v2, v0}, Li73;->xwzp(Lii0;Lii0;)Z
+    move-result-object v2
 
     .line 35
+    if-ne v1, v2, :cond_1
+
     .line 36
     .line 37
-    move-result p1
+    iget-object v1, p0, Lzi0;->q:Landroid/widget/EditText;
 
     .line 38
-    if-eqz p1, :cond_1
-
     .line 39
+    const/4 v2, 0x0
+
     .line 40
-    iget-object p0, p0, Lyi0;->r:Lsj0;
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
 
     .line 41
     .line 42
-    iget-object p0, p0, Lsj0;->xwzp:Lo73;
-
     .line 43
-    .line 44
-    iget-object p0, p0, Lo73;->rqym:Lwv;
+    :cond_1
+    invoke-virtual {p1}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
 
+    .line 44
     .line 45
     .line 46
-    if-eqz p0, :cond_2
+    move-result-object p1
 
     .line 47
+    iput-object p1, p0, Lzi0;->q:Landroid/widget/EditText;
+
     .line 48
-    iget-object v1, p0, Lwv;->nvkl:Lbm0;
-
     .line 49
-    .line 50
-    goto :goto_0
+    if-eqz p1, :cond_2
 
+    .line 50
     .line 51
-    :cond_1
-    sget-object v1, Lui0;->bgdu:Lnx2;
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
     .line 52
     .line 53
-    :cond_2
-    :goto_0
-    if-nez v1, :cond_3
-
     .line 54
-    .line 55
-    sget-object v1, Lui0;->bgdu:Lnx2;
+    :cond_2
+    invoke-virtual {p0}, Lzi0;->rqym()Laj0;
 
+    .line 55
     .line 56
     .line 57
-    :cond_3
-    return-object v1
+    move-result-object p1
 
     .line 58
-    :pswitch_0
-    check-cast p1, Lii0;
+    iget-object v0, p0, Lzi0;->q:Landroid/widget/EditText;
 
     .line 59
     .line 60
-    sget-object v0, Lii0;->a:Lii0;
+    invoke-virtual {p1, v0}, Laj0;->e(Landroid/widget/EditText;)V
 
     .line 61
     .line 62
-    if-ne p1, v0, :cond_4
-
     .line 63
-    .line 64
-    iget-object p0, p0, Lyi0;->s:Lit2;
+    invoke-virtual {p0}, Lzi0;->rqym()Laj0;
 
+    .line 64
     .line 65
     .line 66
-    iget-wide p0, p0, Lit2;->b:J
+    move-result-object p1
 
     .line 67
+    invoke-virtual {p0, p1}, Lzi0;->d(Laj0;)V
+
     .line 68
-    goto :goto_2
-
     .line 69
-    :cond_4
-    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
-
     .line 70
-    .line 71
-    .line 72
-    move-result p0
-
-    .line 73
-    if-eqz p0, :cond_6
-
-    .line 74
-    .line 75
-    const/4 p1, 0x1
-
-    .line 76
-    if-eq p0, p1, :cond_6
-
-    .line 77
-    .line 78
-    const/4 p1, 0x2
-
-    .line 79
-    if-ne p0, p1, :cond_5
-
-    .line 80
-    .line 81
-    goto :goto_1
-
-    .line 82
-    :cond_5
-    invoke-static {}, Ls30;->h()V
-
-    .line 83
-    .line 84
-    .line 85
-    goto :goto_3
-
-    .line 86
-    :cond_6
-    :goto_1
-    const-wide/16 p0, 0x0
-
-    .line 87
-    .line 88
-    :goto_2
-    new-instance v1, Lb71;
-
-    .line 89
-    .line 90
-    invoke-direct {v1, p0, p1}, Lb71;-><init>(J)V
-
-    .line 91
-    .line 92
-    .line 93
-    :goto_3
-    return-object v1
-
-    .line 94
-    nop
-
-    .line 95
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

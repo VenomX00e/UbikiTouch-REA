@@ -145,8 +145,9 @@
     <string name="age_signals_open_play_store">打开 Play 商店</string>
     <string name="age_signals_verification_message">根据你所在地区的法律，Google Play 需要先确认你的年龄段，才能将其分享给应用。请打开 Play 商店完成此步骤。</string>
     <string name="age_signals_verification_title">需要确认年龄</string>
+    <string name="all_other_apps">所有其他应用</string>
+    <string name="all_other_apps_summary">没有单独设置的应用</string>
     <string name="all_tips_have_been_restored">所有的花样都已经恢复了</string>
-    <string name="an_action_has_been_found">发现一个动作</string>
     <string name="angle_menu_item_summary">为每个项目设置手势角度</string>
     <string name="angle_menu_item_title">手势的角度</string>
     <string name="animation_follow_touch_summary_off">曲线形状是静态的</string>
@@ -210,9 +211,19 @@
     <string name="badge_next_max">已达到最高徽章。万分感谢！</string>
     <string name="badge_none">暂无支持记录。你的支持历史将显示在这里。</string>
     <string name="badge_tips_detail">打赏：青铜 %1$d · 白银 %2$d · 黄金 %3$d</string>
+    <string name="blacklist_hidden_triggers_all">全部</string>
+    <string name="blacklist_hidden_triggers_count">%1$d/%2$d</string>
+    <string name="blacklist_hidden_triggers_summary">已隐藏的触发器：%1$d/%2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">包括以后添加的</string>
+    <string name="blacklist_hide_all_triggers_title">隐藏所有触发器</string>
     <string name="blacklist_recent_apps_subtitle">最近的应用程序/黑名单</string>
     <string name="blacklist_recent_apps_summary">管理不应该出现在最近应用程序中的黑名单</string>
     <string name="blacklist_recent_apps_title">黑名单</string>
+    <string name="blacklist_remove_from_list">从列表中移除</string>
+    <string name="blacklist_tap_trigger_hint">点按触发器以隐藏或显示</string>
+    <string name="blacklist_trigger_active">已启用</string>
+    <string name="blacklist_trigger_hidden">已隐藏</string>
+    <string name="blacklist_triggers_hint">点按应用以选择要隐藏的触发器</string>
     <string name="blacklisted_apps_summary">如果下列应用被选用，UbikiTouch 将会被禁用</string>
     <string name="blacklisted_apps_title">黑名单应用列表</string>
     <string name="bluetooth_connect_permission">蓝牙连接许可</string>
@@ -440,6 +451,8 @@ UbikiTouch 只会拦截少数明显危险的命令。只运行你了解的命令
     <string name="curve_size_width_ratio_title">根据宽度决定大小</string>
     <string name="custom_action_and_preferences">自定义动作和偏好</string>
     <string name="custom_action_appearance">Appearance</string>
+    <string name="custom_action_feedback_all_summary">执行自定义动作时显示光标。如果禁用，则对所有动作隐藏。</string>
+    <string name="custom_action_feedback_disabled">已在自定义动作的高级设置中对所有动作禁用</string>
     <string name="custom_action_feedback_summary">当一个动作被执行时显示一个光标</string>
     <string name="custom_action_feedback_title">Feedback cursor</string>
     <string name="custom_actions">自定义动作</string>
@@ -472,8 +485,6 @@ UbikiTouch 只会拦截少数明显危险的命令。只运行你了解的命令
     <string name="disabled_male">禁止的</string>
     <string name="disabled_press_and_hold_to_enable">已停用。长按即可启用。</string>
     <string name="do_not_show_again">不再显示</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"您是否想为该应用录制动作:
-- %1$s"</string>
     <string name="double_click">双击</string>
     <string name="download_adb">下载ADB</string>
     <string name="download_and_install_adb_explanation">&lt;b>在你的电脑上下载并安装ADB&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - How to Install ADB on Windows, macOS, and Linux&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux</string>
@@ -482,11 +493,8 @@ UbikiTouch 只会拦截少数明显危险的命令。只运行你了解的命令
     <string name="drag">拖动</string>
     <string name="drag_friction_summary">默认为 10</string>
     <string name="drag_friction_title">拖拽摩擦力</string>
-    <string name="drag_on_screen_to_edit_coord">在屏幕上拖动以编辑坐标</string>
     <string name="drag_tension_Summary">默认为 200</string>
     <string name="drag_tension_title">拖拽张力</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">将验证图标拖到相关图标上以退出</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">将验证图标拖到相关图标上，以保存或取消。</string>
     <string name="dynamic_vertical_reference_point_bottom_screen">修正：屏幕底部</string>
     <string name="dynamic_vertical_reference_point_origin_point_tracker">动态：在跟踪器启动时定义</string>
     <string name="dynamic_vertical_reference_point_title">垂直参考点</string>
@@ -501,6 +509,11 @@ UbikiTouch 只会拦截少数明显危险的命令。只运行你了解的命令
     <string name="edges_advanced_settings_title">高级设置</string>
     <string name="edit_coord">编辑坐标</string>
     <string name="edit_icon">编辑图标</string>
+    <string name="edit_touch_curved_message">无法编辑曲线滑动的坐标</string>
+    <string name="edit_touch_point_coordinates">位置：%1$d, %2$d</string>
+    <string name="edit_touch_point_message">拖动该点以移动</string>
+    <string name="edit_touch_swipe_coordinates">起点：%1$d, %2$d · 终点：%3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">拖动两端以移动</string>
     <string name="enable">开启</string>
     <string name="enable_accessibility_dialog_text">你必须启用UbikiTouch可访问性服务来利用这个功能。</string>
     <string name="enable_accessibility_dialog_title">启用UbikiTouch可访问性服务</string>
@@ -704,10 +717,16 @@ UbikiTouch 只会拦截少数明显危险的命令。只运行你了解的命令
     <string name="menu_actions">菜单动作</string>
     <string name="menu_actions_summary">定义菜单上的动作</string>
     <string name="menu_actions_title">菜单操作</string>
+    <string name="menu_angles_handle_description">界限</string>
+    <string name="menu_angles_hint">拖动手柄可更改角度。虚线区域：无操作</string>
     <string name="menu_edge_menus_preference_summary">滑动动作，滑动并按住动作</string>
     <string name="menu_edge_menus_reference_title">选择菜单动作</string>
     <string name="menu_edges_preference_summary">左，右，下</string>
     <string name="menu_edges_preference_title">侧</string>
+    <string name="menu_fan_change_icon_hint">长按操作可更改其图标（如可自定义）</string>
+    <string name="menu_fan_inner_ring">内圈：%1$s</string>
+    <string name="menu_fan_item_description">位置 %1$d，%2$s：%3$s</string>
+    <string name="menu_fan_outer_ring">外圈：%1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">为主菜单选择发光的光环效果的颜色</string>
     <string name="menu_glowing_halo_effect_color_title">发光的光环效果颜色</string>
     <string name="menu_glowing_halo_effect_strength_summary">为主菜单设置发光的光环效果强度</string>
@@ -793,7 +812,6 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="no_data_available">无可用数据</string>
     <string name="no_destination_selected">未选择目的地</string>
     <string name="no_events_could_be_recorded">没有可以被录制的事件</string>
-    <string name="no_events_could_be_recorded_please_try_again">没有可以被录制的事件，请重试。</string>
     <string name="no_events_could_be_recorded_select_current_application">没有可以被录制的动作。选择当前应用并且使之成为焦点，然后重试。</string>
     <string name="no_favorite_apps_data">尚未设置收藏应用</string>
     <string name="no_files_currently_available">当前无可用文件</string>
@@ -893,6 +911,10 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="previous_app_native">上一个应用</string>
     <string name="previous_app_root">上一个应用程序 (Root)</string>
     <string name="previous_app_shizuku">上一个应用程序 (Shizuku)</string>
+    <string name="priority_order_app_actions">应用的自定义动作</string>
+    <string name="priority_order_app_default">应用的默认动作</string>
+    <string name="priority_order_summary">每个应用中执行哪个动作</string>
+    <string name="priority_order_title">优先顺序</string>
     <string name="privacy_description">"您的隐私对我们非常重要，我们不会转售个人信息。
 
 "<b> UbikiTouch </b>"不会展示广告或收集使用统计信息或个人数据。
@@ -941,6 +963,7 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="pro_trial_remaining">光标手势剩余 %1$d/%2$d 次</string>
     <string name="pro_trial_title">试用 Pro 版</string>
     <string name="pro_version">专业版</string>
+    <string name="pro_version_not_available_for_purchase">目前无法购买 Pro 版，请稍后再试。</string>
     <string name="progress_bar_color_and_transparency_summary">Adjust color and transparency of the progress bar</string>
     <string name="progress_bar_color_and_transparency_title">Progress bar color and transparency</string>
     <string name="purchase_pro_advantage">您将解锁全部功能并支持后续开发</string>
@@ -952,7 +975,6 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="question_accessibility_disabled">辅助功能不时会自行禁用</string>
     <string name="question_accessibility_lag">辅助服务造成设备缓慢</string>
     <string name="question_action_app_launch_is_not_working">当我试图启动其他应用程序时，它并不总是有效。</string>
-    <string name="question_app_limited_android_version_prior_nougat">对我的 Android 版本应用非常有限</string>
     <string name="question_could_not_find_answers_to_my_questions">我的问题找不到答案</string>
     <string name="question_cursor_not_working">单击光标在一定时间后不能工作或停止工作。</string>
     <string name="question_custom_actions_stopped_working_app_update">我的自定义动作突然无法工作</string>
@@ -979,9 +1001,29 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="record_action_1">录制动作1</string>
     <string name="record_action_2">录制动作2</string>
     <string name="record_action_3">录制动作3</string>
-    <string name="record_an_action_click_on_item">"准备录制。
-点击相关项目。"</string>
-    <string name="record_touch_action">录制触摸动作</string>
+    <string name="record_detected_gesture">手势</string>
+    <string name="record_detected_list">列表</string>
+    <string name="record_detected_message">点按要录制的动作</string>
+    <string name="record_detected_selected">已选择</string>
+    <string name="record_detected_type_button">按钮</string>
+    <string name="record_detected_type_checkbox">复选框</string>
+    <string name="record_detected_type_dropdown">下拉列表</string>
+    <string name="record_detected_type_field">文本框</string>
+    <string name="record_detected_type_image">图片</string>
+    <string name="record_detected_type_item">项目</string>
+    <string name="record_detected_type_radio">选项</string>
+    <string name="record_detected_type_slider">滑块</string>
+    <string name="record_detected_type_switch">开关</string>
+    <string name="record_last_click">上次点击</string>
+    <string name="record_last_click_message">您在应用中上次点击的位置。执行手势即可替换。</string>
+    <string name="record_nothing_found_message">请改为执行手势：在任意位置点击或滑动。如果此栏挡住了，请移动它。</string>
+    <string name="record_nothing_found_title">未找到动作</string>
+    <string name="record_touch_redo_message">再次执行手势即可替换</string>
+    <string name="record_touch_start_message">在任意位置点击或滑动。如果此栏挡住了，请移动它。</string>
+    <string name="record_touch_start_title">请执行要录制的手势</string>
+    <string name="record_use_app">使用应用</string>
+    <string name="record_use_app_message">前往要录制的项目。最后一次触摸几秒后将显示动作。</string>
+    <string name="record_use_app_show">查看动作</string>
     <string name="rectangle">Rectangle</string>
     <string name="rectangle_with_round_corners">有圆角的矩形</string>
     <string name="recurring_bronze_price">每月 €x.xx</string>
@@ -1013,7 +1055,6 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="reset_button">重置</string>
     <string name="reset_calibration">正在重置校准</string>
     <string name="resource_name">资源名</string>
-    <string name="resource_name_x">资源名字：%1$s</string>
     <string name="response_accessibility_disabled">"此行为可能在某些设备上出现，而且不取决于我们。您可以尝试禁用 UbikiTouch 的电池优化。
 
 设置 > 电池 > 菜单 > 电池优化（或下面的链接）。
@@ -1023,7 +1064,6 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
 最后，您可以激活“保持辅助功能运行”选项，该选项位于“必要权限”菜单中。"</string>
     <string name="response_accessibility_lag">这是Android系统的一个已知问题，会影响有限数量的设备。 如果您担心，目前没有解决方案来解决它。 关于这个问题，很抱歉。</string>
     <string name="response_action_app_launch_is_not_working">在小米设备上，必须获得额外授权才能从菜单中打开应用。为了实现这一点。进入设置 > 管理应用程序 > 选择UbikiTouch > 其他权限 > 在后台运行时显示弹出窗口。</string>
-    <string name="response_app_limited_android_version_prior_nougat">许多 UbikiTouch 功能依赖 Android 7 Nougat 及以后的版本。在之前的版本中，无法获取窗口的名字，这使得无法准确识别窗口，更无法模拟手势，做一些自定义的动作。应用将保留一些基本的动作，比如返回键，最近应用，切换蓝牙开关等。</string>
     <string name="response_could_not_find_answers_to_my_questions">您可以在以下地址找到常见问题</string>
     <string name="response_cursor_not_working">"您可以尝试以下解决方案。
 - 重新启动无障碍服务
@@ -1081,7 +1121,6 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="screen_text_edit">小心使用! 您可以更改用于标识资源的值。 可以使用正则表达式。</string>
     <string name="screen_title">屏幕标题</string>
     <string name="screen_title_edit">小心使用! 你可以更改当前值来定位屏幕，可以使用正则表达式</string>
-    <string name="screen_title_x">屏幕标题: %1$s</string>
     <string name="scroll_backward">向后滚动</string>
     <string name="scroll_forward">向前滚动</string>
     <string name="search">搜索</string>
@@ -1114,10 +1153,8 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="section_toggles">开关</string>
     <string name="section_volume">音量</string>
     <string name="secure_settings_title">编写安全设置</string>
-    <string name="select_action_below">请选择下面的行动</string>
     <string name="select_an_icon">选择图标</string>
     <string name="select_input_method">选择输入法</string>
-    <string name="select_one_of_x_actions_below">从以下{0}项行动中选择一项</string>
     <string name="selected_menu">所选菜单</string>
     <string name="send_log_body">感谢您的参与。我们承诺不使用您的电子邮件地址。</string>
     <string name="send_log_notification">日志已经准备好了，可以通过邮件发送分析。</string>
@@ -1217,7 +1254,7 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="sound_and_vibration_trigger_summary">管理触发器的短按和长按反馈</string>
     <string name="sound_and_vibration_trigger_title">触发声音和振动</string>
     <string name="start">开始</string>
-    <string name="start_and_finish_must_have_a_minimum_distance">Start and finish must have a minimum distance</string>
+    <string name="start_and_finish_must_have_a_minimum_distance">起点和终点之间必须有最小距离</string>
     <string name="start_ubkitouch">启动UbikiTouch</string>
     <string name="stop_ubkitouch">停止UbikiTouch</string>
     <string name="sub_glowing_halo_effect_color_summary">为子菜单选择发光的光环效果的颜色</string>
@@ -1256,14 +1293,6 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="text_action_x">文本动作： {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">地址已被复制到剪贴板</string>
     <string name="the_command_has_been_copied_to_the_clipboard">命令已被复制到剪贴板</string>
-    <string name="the_following_action_has_been_found">"发现以下动作：
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"发现以下动作:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">辅助动作被禁用，因为自动触发动作距离不如触发辅助动作距离</string>
     <string name="the_service_is_not_yet_available_please_try_again">服务暂不可用。请重试。</string>
     <string name="the_tile_has_been_successfully_added">磁贴已成功添加</string>
@@ -1276,8 +1305,6 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="this_option_is_unavailable_because_keep_accessibility_running">这个选项不可用，因为 \"保持可访问性运行 \"选项在所需权限页中被启用了</string>
     <string name="this_procedure_will_adjust_the_brightness">此过程会连续多次调整屏幕亮度,以将您的滑块与系统滑块进行比较。按下“开始”后,将从目标值 10% 开始。</string>
     <string name="this_rotation_is_not_available_on_your_system">此旋转在你的系统上不可用</string>
-    <string name="thumb_color_and_transparency_summary">Adjust color and transparency of the slider thumb</string>
-    <string name="thumb_color_and_transparency_title">Slider thumb color and transparency</string>
     <string name="tip_billing_unavailable">此设备不支持 Google Play 结算。</string>
     <string name="tip_bronze_title">青铜</string>
     <string name="tip_desc">随心支持 UbikiTouch，次数不限！</string>
@@ -1300,10 +1327,11 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="toggle_brightness_mode">亮度模式开关</string>
     <string name="toggle_flashlight">切换手电筒</string>
     <string name="toggle_gps">切换 GPS 开关</string>
+    <string name="toggle_media_sound">媒体声音开/关</string>
     <string name="toggle_navigation_bar">切换导航栏</string>
     <string name="toggle_screen_autorotate">切换屏幕自动旋转</string>
-    <string name="toggle_sound">"声音开/关 "</string>
-    <string name="toggle_sound_vibrate">声音 / 震动</string>
+    <string name="toggle_sound">铃声开/静音</string>
+    <string name="toggle_sound_vibrate">铃声开/振动</string>
     <string name="toggle_split_screen">切换分屏</string>
     <string name="toggle_wifi">切换 Wifi 开关</string>
     <string name="top">顶部</string>
@@ -1344,6 +1372,8 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="tracker_fling_effect_none">无</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">快速滑动效果</string>
+    <string name="tracker_fling_sensitivity_summary">数值越高，较慢或较短的扔动即可扔掉追踪器</string>
+    <string name="tracker_fling_sensitivity_title">扔出灵敏度</string>
     <string name="tracker_glowing_halo_effect_category_title">跟踪器发光的光晕效果</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">选择自动点击时跟踪器上发光的光环效果的颜色</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">启用自动点击时跟踪器发光的光环效果颜色</string>
@@ -1361,6 +1391,17 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="tracker_glowing_halo_effect_strength_long_click_title">长时间点击时跟踪器发光的光环效果强度</string>
     <string name="tracker_glowing_halo_effect_strength_summary">设置跟踪器上发光光环效果的强度</string>
     <string name="tracker_glowing_halo_effect_strength_title">追踪器上发光的光环效果强度</string>
+    <string name="tracker_limit_screen_left_lower">左侧下半部</string>
+    <string name="tracker_limit_screen_left_upper">左侧上半部</string>
+    <string name="tracker_limit_screen_mode_title">触发动作的时机：光标</string>
+    <string name="tracker_limit_screen_mode_touch">触碰屏幕边缘时</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">触碰屏幕边缘后点击时</string>
+    <string name="tracker_limit_screen_right_lower">右侧下半部</string>
+    <string name="tracker_limit_screen_right_upper">右侧上半部</string>
+    <string name="tracker_limit_screen_summary">光标触碰边缘或角落时执行的动作</string>
+    <string name="tracker_limit_screen_title">屏幕边缘动作</string>
+    <string name="tracker_limit_screen_zones_summary">点按屏幕的边缘或角落以选择其动作</string>
+    <string name="tracker_limit_screen_zones_title">各区域的动作</string>
     <string name="tracker_long_click_and_drag_drag">拖动</string>
     <string name="tracker_long_click_and_drag_none">无</string>
     <string name="tracker_long_click_and_drag_title">长距离点击&amp; 拖动的动作</string>
@@ -1419,6 +1460,7 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="trigger_click_title">点击时的声音和振动</string>
     <string name="trigger_delete_title">删除触发器</string>
     <string name="trigger_double_click_title">双击时的声音和振动</string>
+    <string name="trigger_gestures_hint">点按手势可更改其操作</string>
     <string name="trigger_left_status_summary_disable">左侧触发器已被禁用</string>
     <string name="trigger_left_status_summary_enable">左侧触发器已启用</string>
     <string name="trigger_left_status_title">左侧触发器状态</string>
@@ -1485,26 +1527,30 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="tuto5_description">太棒了! 现在通过点击来触发 <b>动作 1</b> $</string>
     <string name="tuto5_description_2">设置中录制的操作会显示。你可移除，管理，重命名特定动作。</string>
     <string name="tuto5_title">录制一个动作</string>
-    <string name="tuto6_description">这个动作被称为 <b>Text 动作</b>"
+    <string name="tuto6_switch_description">这个动作被称为<b>文本动作</b>"。
 
-你可以在特定屏幕录制多个动作，第一个被发现的动作会被执行，其他则会被忽略。
-这个开关动作会非常有用，比如 "<b>标记已读</b> / <b>标记未读 </b>" …
+您可以为特定屏幕录制多个动作：第一个找到的动作会被执行，其他则会被忽略。这对开关类动作很有用，比如"<b>标记已读</b> / <b>标记未读</b>"…
 
-你可以通过录制并执行动作来测试该功能。"</string>
+使用下方的开关测试此功能：
+1. 录制其当前状态
+2. 触摸开关以更改其状态
+3. 录制其新状态
+
+然后多次执行该动作：开关每次都会改变状态。"</string>
     <string name="tuto6_title">录制一个动作</string>
     <string name="tuto7_description">"完成
 
 现在你可以在简单的点击中触发这个由其坐标定义的动作。"</string>
-    <string name="tuto7_description_alt">一些元素无法通过文字识别。这种情况下，等待几秒钟时间 <b>UbikiTouch</b>"会提供录制可选动作，这个动作会通过坐标来识别。
+    <string name="tuto7_gesture_description">"一些元素无法通过文字识别。这种情况下，找不到动作，您可以改为执行手势：该动作通过坐标来识别。
 
-可以通过在下方图片中录制动作来测试。"</string>
+测试此功能：触发录制，点击下方图片，然后保存。"</string>
     <string name="tuto7_title">录制一个动作</string>
-    <string name="tuto8_description">"在某些情况下，最好在窗口中显示可用项目列表而不是单击它们。
+    <string name="tuto8_title">录制一个动作</string>
+    <string name="tuto8_use_app_description">找到多个动作时，点按要录制的动作，或在<b>列表</b>中选择。<b>手势</b>"可录制屏幕任意位置的点击或滑动。
 
-要实现这样的目的，触发录制，不操作屏幕然后等待几秒钟：一个窗口会告诉你当前可用的所有可点击元素并且将提供录制 "<b>坐标动作</b>"的方法。
+如果要录制的项目尚未显示（在菜单中、在其他屏幕上…），请选择"<b>使用应用</b>并前往该项目：最后一次触摸几秒后将显示动作，或使用<b>查看动作</b>立即显示。如果您上次点击的项目没有文字，<b>上次点击</b>"可录制其位置。
 
 在本教程结束后，请随意测试此功能。"</string>
-    <string name="tuto8_title">录制一个动作</string>
     <string name="tuto9_description">"还有一件事：对于每个屏幕和一组操作，您可以定义操作之间的依赖关系。 换句话说，您可以在另一个之后执行操作。
 
 例如，这些操作允许您以一个手势切换Gmail中的帐户："</string>
@@ -1553,6 +1599,7 @@ Android 12 起的其他设备：root 或使用 root 启动的 Shizuku。"</strin
     <string name="use_web_adb">&lt;b>几乎完成&lt;/b>: 由于你的浏览器，你可以不安装任何东西而使用ADB.&lt;br/>&lt;br/>要做到这一点，请用你的计算机进入以下地址:&lt;br/>https://ubikitouch.toneiv.eu/adb</string>
     <string name="used_by_action">通过动作使用：</string>
     <string name="used_by_actions">由动作使用：</string>
+    <string name="user_denied_shizuku_authorisation">用户拒绝 Shizuku 授权</string>
     <string name="variant_group_collapsed">已收起</string>
     <string name="variant_group_disable_triggers">暂时停用触发器</string>
     <string name="variant_group_expanded">已展开</string>

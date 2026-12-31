@@ -1,424 +1,180 @@
-.class public abstract synthetic Ll53;
+.class public final Ll53;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final synthetic nvkl:I
+
+.field public static final rqym:J
+
+
+# instance fields
+.field public final xwzp:J
 
 
 # direct methods
-.method public static bridge synthetic a(Ljava/time/OffsetTime;)Ljava/time/LocalTime;
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Ljava/time/OffsetTime;->toLocalTime()Ljava/time/LocalTime;
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic b(Ljava/time/ZonedDateTime;)Ljava/time/LocalTime;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/ZonedDateTime;->toLocalTime()Ljava/time/LocalTime;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic bgdu(J)Landroid/os/VibrationEffect;
-    .locals 1
-
-    .line 1
-    const/4 v0, -0x1
-
-    .line 2
-    invoke-static {p0, p1, v0}, Landroid/os/VibrationEffect;->createOneShot(JI)Landroid/os/VibrationEffect;
+    invoke-static {v0, v0}, Lxm2;->xwzp(II)J
 
     .line 3
     .line 4
     .line 5
-    move-result-object p0
+    move-result-wide v0
 
     .line 6
-    return-object p0
-.end method
+    sput-wide v0, Ll53;->rqym:J
 
-.method public static bridge synthetic c(Ljava/lang/Object;)Ljava/time/OffsetTime;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/OffsetTime;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic cjea(Ljava/time/ZoneId;)Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/ZoneId;->getId()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic d(Ljava/time/LocalTime;Ljava/time/ZoneOffset;)Ljava/time/OffsetTime;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Ljava/time/OffsetTime;->of(Ljava/time/LocalTime;Ljava/time/ZoneOffset;)Ljava/time/OffsetTime;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic e(III)Ljava/time/Period;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p2}, Ljava/time/Period;->of(III)Ljava/time/Period;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic f(Ljava/lang/Object;)Ljava/time/Period;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/Period;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic g(I)Ljava/time/Year;
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Ljava/time/Year;->of(I)Ljava/time/Year;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic h(Ljava/lang/Object;)Ljava/time/Year;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/Year;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic i(II)Ljava/time/YearMonth;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Ljava/time/YearMonth;->of(II)Ljava/time/YearMonth;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic j(Ljava/lang/Object;)Ljava/time/YearMonth;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/YearMonth;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic k(Ljava/lang/Object;)Ljava/time/ZoneId;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/ZoneId;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic l(Ljava/lang/String;)Ljava/time/ZoneId;
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Ljava/time/ZoneId;->of(Ljava/lang/String;)Ljava/time/ZoneId;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic m(Ljava/time/ZonedDateTime;)Ljava/time/ZoneId;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/ZonedDateTime;->getZone()Ljava/time/ZoneId;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic mpow(Ljava/time/ZonedDateTime;)Ljava/time/LocalDate;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/ZonedDateTime;->toLocalDate()Ljava/time/LocalDate;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic n(I)Ljava/time/ZoneOffset;
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Ljava/time/ZoneOffset;->ofTotalSeconds(I)Ljava/time/ZoneOffset;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic nvkl(Ljava/time/YearMonth;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/YearMonth;->getYear()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic o(Ljava/lang/Object;)Ljava/time/ZoneOffset;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/ZoneOffset;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic p(Ljava/time/OffsetTime;)Ljava/time/ZoneOffset;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/OffsetTime;->getOffset()Ljava/time/ZoneOffset;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic q(Ljava/lang/Object;)Ljava/time/ZonedDateTime;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/ZonedDateTime;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic r(Ljava/time/LocalDate;Ljava/time/LocalTime;Ljava/time/ZoneId;)Ljava/time/ZonedDateTime;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p2}, Ljava/time/ZonedDateTime;->of(Ljava/time/LocalDate;Ljava/time/LocalTime;Ljava/time/ZoneId;)Ljava/time/ZonedDateTime;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic rqym(Ljava/time/Year;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/time/Year;->getValue()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic s(Landroid/os/Vibrator;Landroid/os/VibrationEffect;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/os/Vibrator;->vibrate(Landroid/os/VibrationEffect;)V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 7
+    .line 8
     return-void
 .end method
 
-.method public static bridge synthetic t(Landroid/view/ViewParent;Landroid/view/View;Landroid/view/View;)V
+.method public synthetic constructor <init>(J)V
     .locals 0
 
     .line 1
-    invoke-interface {p0, p1, p2}, Landroid/view/ViewParent;->onDescendantInvalidated(Landroid/view/View;Landroid/view/View;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
+    iput-wide p1, p0, Ll53;->xwzp:J
+
+    .line 5
+    .line 6
     return-void
 .end method
 
-.method public static bridge synthetic tfhs(Ljava/time/ZoneOffset;)I
-    .locals 0
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Ljava/time/ZoneOffset;->getTotalSeconds()I
+    instance-of v0, p1, Ll53;
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
+    if-nez v0, :cond_0
 
+    .line 4
     .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    check-cast p1, Ll53;
+
+    .line 7
+    .line 8
+    iget-wide v0, p1, Ll53;->xwzp:J
+
+    .line 9
+    .line 10
+    iget-wide p0, p0, Ll53;->xwzp:J
+
+    .line 11
+    .line 12
+    cmp-long p0, p0, v0
+
+    .line 13
+    .line 14
+    if-eqz p0, :cond_1
+
+    .line 15
+    .line 16
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 17
+    return p0
+
+    .line 18
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 19
     return p0
 .end method
 
-.method public static bridge synthetic u(Ljava/time/Period;)I
-    .locals 0
+.method public final hashCode()I
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Ljava/time/Period;->getMonths()I
+    iget-wide v0, p0, Ll53;->xwzp:J
 
     .line 2
     .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+
     .line 4
+    .line 5
+    .line 6
     move-result p0
 
-    .line 5
+    .line 7
     return p0
 .end method
 
-.method public static bridge synthetic v(Ljava/time/YearMonth;)I
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 5
 
     .line 1
-    invoke-virtual {p0}, Ljava/time/YearMonth;->getMonthValue()I
+    const/16 v0, 0x20
 
     .line 2
     .line 3
+    iget-wide v1, p0, Ll53;->xwzp:J
+
     .line 4
-    move-result p0
-
     .line 5
-    return p0
-.end method
+    shr-long v3, v1, v0
 
-.method public static bridge synthetic w(Ljava/time/Period;)I
-    .locals 0
+    .line 6
+    .line 7
+    long-to-int p0, v3
 
-    .line 1
-    invoke-virtual {p0}, Ljava/time/Period;->getDays()I
+    .line 8
+    const-wide v3, 0xffffffffL
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    and-long v0, v1, v3
 
-    .line 5
-    return p0
-.end method
+    .line 14
+    .line 15
+    long-to-int v0, v0
 
-.method public static bridge synthetic xwzp(Ljava/time/Period;)I
-    .locals 0
+    .line 16
+    const-string v1, ", "
 
-    .line 1
-    invoke-virtual {p0}, Ljava/time/Period;->getYears()I
+    .line 17
+    .line 18
+    const-string v2, ")"
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 19
+    .line 20
+    const-string v3, "TextRange("
 
-    .line 5
-    return p0
+    .line 21
+    .line 22
+    invoke-static {p0, v3, v0, v1, v2}, Lvw1;->f(ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    return-object p0
 .end method

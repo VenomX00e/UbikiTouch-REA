@@ -1,47 +1,25 @@
-.class public final Lte2;
+.class public final synthetic Lte2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static final bgdu:Lte2;
+# interfaces
+.implements Ljava/util/function/Function;
 
 
 # instance fields
-.field public final nvkl:F
+.field public final synthetic bgdu:I
 
-.field public final rqym:F
+.field public final synthetic nvkl:I
 
-.field public final tfhs:F
+.field public final synthetic rqym:I
 
-.field public final xwzp:F
+.field public final synthetic tfhs:I
+
+.field public final synthetic xwzp:Lwe2;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lte2;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1, v1, v1, v1}, Lte2;-><init>(FFFF)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lte2;->bgdu:Lte2;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(FFFF)V
+.method public synthetic constructor <init>(Lwe2;IIII)V
     .locals 0
 
     .line 1
@@ -50,938 +28,168 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lte2;->xwzp:F
+    iput-object p1, p0, Lte2;->xwzp:Lwe2;
 
     .line 5
     .line 6
-    iput p2, p0, Lte2;->rqym:F
+    iput p2, p0, Lte2;->rqym:I
 
     .line 7
     .line 8
-    iput p3, p0, Lte2;->nvkl:F
+    iput p3, p0, Lte2;->nvkl:I
 
     .line 9
     .line 10
-    iput p4, p0, Lte2;->tfhs:F
+    iput p4, p0, Lte2;->tfhs:I
 
     .line 11
     .line 12
+    iput p5, p0, Lte2;->bgdu:I
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(J)Lte2;
-    .locals 5
-
-    .line 1
-    new-instance v0, Lte2;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x20
-
-    .line 4
-    .line 5
-    shr-long v1, p1, v1
-
-    .line 6
-    .line 7
-    long-to-int v1, v1
-
-    .line 8
-    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v2
-
-    .line 12
-    iget v3, p0, Lte2;->xwzp:F
-
-    .line 13
-    .line 14
-    add-float/2addr v2, v3
-
-    .line 15
-    const-wide v3, 0xffffffffL
-
-    .line 16
-    .line 17
-    .line 18
-    .line 19
-    .line 20
-    and-long/2addr p1, v3
-
-    .line 21
-    long-to-int p1, p1
-
-    .line 22
-    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p2
-
-    .line 26
-    iget v3, p0, Lte2;->rqym:F
-
-    .line 27
-    .line 28
-    add-float/2addr p2, v3
-
-    .line 29
-    iget v3, p0, Lte2;->nvkl:F
-
-    .line 30
-    .line 31
-    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v1
-
-    .line 35
-    add-float/2addr v1, v3
-
-    .line 36
-    iget p0, p0, Lte2;->tfhs:F
-
-    .line 37
-    .line 38
-    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p1
-
-    .line 42
-    add-float/2addr p1, p0
-
-    .line 43
-    invoke-direct {v0, v2, p2, v1, p1}, Lte2;-><init>(FFFF)V
-
-    .line 44
-    .line 45
-    .line 46
-    return-object v0
-.end method
-
-.method public final bgdu()Z
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 4
 
     .line 1
-    iget v0, p0, Lte2;->xwzp:F
+    check-cast p1, Ljava/lang/Boolean;
 
     .line 2
     .line 3
-    iget v1, p0, Lte2;->nvkl:F
+    iget-object v0, p0, Lte2;->xwzp:Lwe2;
 
     .line 4
     .line 5
-    cmpl-float v0, v0, v1
+    iget v1, v0, Lwe2;->L:I
 
     .line 6
     .line 7
-    const/4 v1, 0x0
+    iget v2, p0, Lte2;->rqym:I
 
     .line 8
-    const/4 v2, 0x1
-
     .line 9
-    if-ltz v0, :cond_0
+    if-ne v2, v1, :cond_3
 
     .line 10
     .line 11
-    move v0, v2
+    iget-object v1, v0, Lwe2;->mpow:Landroid/view/View;
 
     .line 12
+    .line 13
+    if-nez v1, :cond_0
+
+    .line 14
+    .line 15
     goto :goto_0
 
-    .line 13
-    :cond_0
-    move v0, v1
-
-    .line 14
-    :goto_0
-    iget v3, p0, Lte2;->rqym:F
-
-    .line 15
     .line 16
-    iget p0, p0, Lte2;->tfhs:F
+    :cond_0
+    iget v2, p0, Lte2;->nvkl:I
 
     .line 17
     .line 18
-    cmpl-float p0, v3, p0
+    const/4 v3, -0x1
 
     .line 19
+    if-ne v2, v3, :cond_1
+
     .line 20
-    if-ltz p0, :cond_1
-
     .line 21
-    .line 22
-    move v1, v2
+    iget v2, p0, Lte2;->tfhs:I
 
+    .line 22
     .line 23
-    :cond_1
-    or-int p0, v0, v1
+    if-ne v2, v3, :cond_1
 
     .line 24
     .line 25
-    return p0
-.end method
-
-.method public final cjea(Lte2;)Z
-    .locals 5
-
-    .line 1
-    iget v0, p0, Lte2;->xwzp:F
-
-    .line 2
-    .line 3
-    iget v1, p1, Lte2;->nvkl:F
-
-    .line 4
-    .line 5
-    cmpg-float v0, v0, v1
-
-    .line 6
-    .line 7
-    const/4 v1, 0x0
-
-    .line 8
-    const/4 v2, 0x1
-
-    .line 9
-    if-gez v0, :cond_0
-
-    .line 10
-    .line 11
-    move v0, v2
-
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    move v0, v1
-
-    .line 14
-    :goto_0
-    iget v3, p1, Lte2;->xwzp:F
-
-    .line 15
-    .line 16
-    iget v4, p0, Lte2;->nvkl:F
-
-    .line 17
-    .line 18
-    cmpg-float v3, v3, v4
-
-    .line 19
-    .line 20
-    if-gez v3, :cond_1
-
-    .line 21
-    .line 22
-    move v3, v2
-
-    .line 23
-    goto :goto_1
-
-    .line 24
-    :cond_1
-    move v3, v1
-
-    .line 25
-    :goto_1
-    and-int/2addr v0, v3
+    iget p0, p0, Lte2;->bgdu:I
 
     .line 26
-    iget v3, p0, Lte2;->rqym:F
-
     .line 27
+    if-ne p0, v3, :cond_1
+
     .line 28
-    iget v4, p1, Lte2;->tfhs:F
-
     .line 29
-    .line 30
-    cmpg-float v3, v3, v4
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    .line 31
-    .line 32
-    if-gez v3, :cond_2
-
-    .line 33
-    .line 34
-    move v3, v2
-
-    .line 35
-    goto :goto_2
-
-    .line 36
-    :cond_2
-    move v3, v1
-
-    .line 37
-    :goto_2
-    and-int/2addr v0, v3
-
-    .line 38
-    iget p1, p1, Lte2;->rqym:F
-
-    .line 39
-    .line 40
-    iget p0, p0, Lte2;->tfhs:F
-
-    .line 41
-    .line 42
-    cmpg-float p0, p1, p0
-
-    .line 43
-    .line 44
-    if-gez p0, :cond_3
-
-    .line 45
-    .line 46
-    move v1, v2
-
-    .line 47
-    :cond_3
-    and-int p0, v0, v1
-
-    .line 48
-    .line 49
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lte2;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Lte2;
-
-    .line 12
-    .line 13
-    iget v1, p0, Lte2;->xwzp:F
-
-    .line 14
-    .line 15
-    iget v3, p1, Lte2;->xwzp:F
-
-    .line 16
-    .line 17
-    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    if-eqz v1, :cond_2
-
-    .line 22
-    .line 23
-    return v2
-
-    .line 24
-    :cond_2
-    iget v1, p0, Lte2;->rqym:F
-
-    .line 25
-    .line 26
-    iget v3, p1, Lte2;->rqym:F
-
-    .line 27
-    .line 28
-    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
-
-    .line 29
     .line 30
     .line 31
-    move-result v1
-
     .line 32
-    if-eqz v1, :cond_3
+    move-result-object p0
 
     .line 33
-    .line 34
-    return v2
+    check-cast p0, Landroid/view/WindowManager$LayoutParams;
 
+    .line 34
     .line 35
-    :cond_3
-    iget v1, p0, Lte2;->nvkl:F
+    const/16 v1, 0x11
 
     .line 36
     .line 37
-    iget v3, p1, Lte2;->nvkl:F
+    iput v1, p0, Landroid/view/WindowManager$LayoutParams;->gravity:I
 
     .line 38
     .line 39
-    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
+    iget-object v1, v0, Lwe2;->mpow:Landroid/view/View;
 
     .line 40
     .line 41
+    invoke-virtual {v1, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
     .line 42
-    move-result v1
-
     .line 43
-    if-eqz v1, :cond_4
-
     .line 44
+    :cond_1
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
     .line 45
-    return v2
-
     .line 46
-    :cond_4
-    iget p0, p0, Lte2;->tfhs:F
-
     .line 47
+    move-result p0
+
     .line 48
-    iget p1, p1, Lte2;->tfhs:F
+    if-eqz p0, :cond_2
 
     .line 49
     .line 50
-    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
+    iget-object p0, v0, Lwe2;->nvkl:Landroid/view/WindowManager;
 
     .line 51
     .line 52
-    .line 53
-    move-result p0
+    iget-object v1, v0, Lwe2;->mpow:Landroid/view/View;
 
+    .line 53
     .line 54
-    if-eqz p0, :cond_5
+    const/4 v2, 0x0
 
     .line 55
+    invoke-static {p0, v1, v2}, Ltk;->rqym(Landroid/view/WindowManager;Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
+
     .line 56
-    return v2
-
     .line 57
-    :cond_5
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lte2;->xwzp:F
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x1f
-
-    .line 8
-    .line 9
-    mul-int/2addr v0, v1
-
-    .line 10
-    iget v2, p0, Lte2;->rqym:F
-
-    .line 11
-    .line 12
-    invoke-static {v0, v2, v1}, Lrw2;->tfhs(IFI)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iget v2, p0, Lte2;->nvkl:F
-
-    .line 17
-    .line 18
-    invoke-static {v0, v2, v1}, Lrw2;->tfhs(IFI)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    iget p0, p0, Lte2;->tfhs:F
-
-    .line 23
-    .line 24
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    add-int/2addr p0, v0
-
-    .line 29
-    return p0
-.end method
-
-.method public final mpow(FF)Lte2;
-    .locals 4
-
-    .line 1
-    new-instance v0, Lte2;
-
-    .line 2
-    .line 3
-    iget v1, p0, Lte2;->xwzp:F
-
-    .line 4
-    .line 5
-    add-float/2addr v1, p1
-
-    .line 6
-    iget v2, p0, Lte2;->rqym:F
-
-    .line 7
-    .line 8
-    add-float/2addr v2, p2
-
-    .line 9
-    iget v3, p0, Lte2;->nvkl:F
-
-    .line 10
-    .line 11
-    add-float/2addr v3, p1
-
-    .line 12
-    iget p0, p0, Lte2;->tfhs:F
-
-    .line 13
-    .line 14
-    add-float/2addr p0, p2
-
-    .line 15
-    invoke-direct {v0, v1, v2, v3, p0}, Lte2;-><init>(FFFF)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-object v0
-.end method
-
-.method public final nvkl(F)Lte2;
-    .locals 4
-
-    .line 1
-    new-instance v0, Lte2;
-
-    .line 2
-    .line 3
-    iget v1, p0, Lte2;->xwzp:F
-
-    .line 4
-    .line 5
-    sub-float/2addr v1, p1
-
-    .line 6
-    iget v2, p0, Lte2;->rqym:F
-
-    .line 7
-    .line 8
-    sub-float/2addr v2, p1
-
-    .line 9
-    iget v3, p0, Lte2;->nvkl:F
-
-    .line 10
-    .line 11
-    add-float/2addr v3, p1
-
-    .line 12
-    iget p0, p0, Lte2;->tfhs:F
-
-    .line 13
-    .line 14
-    add-float/2addr p0, p1
-
-    .line 15
-    invoke-direct {v0, v1, v2, v3, p0}, Lte2;-><init>(FFFF)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-object v0
-.end method
-
-.method public final rqym()J
-    .locals 6
-
-    .line 1
-    iget v0, p0, Lte2;->nvkl:F
-
-    .line 2
-    .line 3
-    iget v1, p0, Lte2;->xwzp:F
-
-    .line 4
-    .line 5
-    sub-float/2addr v0, v1
-
-    .line 6
-    iget v1, p0, Lte2;->tfhs:F
-
-    .line 7
-    .line 8
-    iget p0, p0, Lte2;->rqym:F
-
-    .line 9
-    .line 10
-    sub-float/2addr v1, p0
-
-    .line 11
-    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    int-to-long v2, p0
-
-    .line 16
-    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result p0
-
-    .line 20
-    int-to-long v0, p0
-
-    .line 21
-    const/16 p0, 0x20
-
-    .line 22
-    .line 23
-    shl-long/2addr v2, p0
-
-    .line 24
-    const-wide v4, 0xffffffffL
-
-    .line 25
-    .line 26
-    .line 27
-    .line 28
-    .line 29
-    and-long/2addr v0, v4
-
-    .line 30
-    or-long/2addr v0, v2
-
-    .line 31
-    return-wide v0
-.end method
-
-.method public final tfhs(Lte2;)Lte2;
-    .locals 5
-
-    .line 1
-    new-instance v0, Lte2;
-
-    .line 2
-    .line 3
-    iget v1, p0, Lte2;->xwzp:F
-
-    .line 4
-    .line 5
-    iget v2, p1, Lte2;->xwzp:F
-
-    .line 6
-    .line 7
-    invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v1
-
-    .line 11
-    iget v2, p0, Lte2;->rqym:F
-
-    .line 12
-    .line 13
-    iget v3, p1, Lte2;->rqym:F
-
-    .line 14
-    .line 15
-    invoke-static {v2, v3}, Ljava/lang/Math;->max(FF)F
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v2
-
-    .line 19
-    iget v3, p0, Lte2;->nvkl:F
-
-    .line 20
-    .line 21
-    iget v4, p1, Lte2;->nvkl:F
-
-    .line 22
-    .line 23
-    invoke-static {v3, v4}, Ljava/lang/Math;->min(FF)F
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v3
-
-    .line 27
-    iget p0, p0, Lte2;->tfhs:F
-
-    .line 28
-    .line 29
-    iget p1, p1, Lte2;->tfhs:F
-
-    .line 30
-    .line 31
-    invoke-static {p0, p1}, Ljava/lang/Math;->min(FF)F
-
-    .line 32
-    .line 33
-    .line 34
-    move-result p0
-
-    .line 35
-    invoke-direct {v0, v1, v2, v3, p0}, Lte2;-><init>(FFFF)V
-
-    .line 36
-    .line 37
-    .line 38
-    return-object v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 5
-
-    .line 1
-    iget v0, p0, Lte2;->xwzp:F
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Lvl1;->L(F)Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    iget v1, p0, Lte2;->rqym:F
-
-    .line 8
-    .line 9
-    invoke-static {v1}, Lvl1;->L(F)Ljava/lang/String;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v1
-
-    .line 13
-    iget v2, p0, Lte2;->nvkl:F
-
-    .line 14
-    .line 15
-    invoke-static {v2}, Lvl1;->L(F)Ljava/lang/String;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v2
-
-    .line 19
-    iget p0, p0, Lte2;->tfhs:F
-
-    .line 20
-    .line 21
-    invoke-static {p0}, Lvl1;->L(F)Ljava/lang/String;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p0
-
-    .line 25
-    const-string v3, "Rect.fromLTRB("
-
-    .line 26
-    .line 27
-    const-string v4, ", "
-
-    .line 28
-    .line 29
-    invoke-static {v3, v0, v4, v1, v4}, Lrw2;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v0
-
-    .line 33
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 34
-    .line 35
-    .line 36
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 37
-    .line 38
-    .line 39
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 40
-    .line 41
-    .line 42
-    const-string p0, ")"
-
-    .line 43
-    .line 44
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 45
-    .line 46
-    .line 47
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object p0
-
-    .line 51
+    .line 58
+    const/4 p0, 0x1
+
+    .line 59
+    iput-boolean p0, v0, Lwe2;->e:Z
+
+    .line 60
+    .line 61
+    :cond_2
+    return-object p1
+
+    .line 62
+    :cond_3
+    :goto_0
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 63
+    .line 64
     return-object p0
-.end method
-
-.method public final xwzp()J
-    .locals 6
-
-    .line 1
-    iget v0, p0, Lte2;->nvkl:F
-
-    .line 2
-    .line 3
-    iget v1, p0, Lte2;->xwzp:F
-
-    .line 4
-    .line 5
-    sub-float/2addr v0, v1
-
-    .line 6
-    const/high16 v2, 0x40000000    # 2.0f
-
-    .line 7
-    .line 8
-    div-float/2addr v0, v2
-
-    .line 9
-    add-float/2addr v0, v1
-
-    .line 10
-    iget v1, p0, Lte2;->tfhs:F
-
-    .line 11
-    .line 12
-    iget p0, p0, Lte2;->rqym:F
-
-    .line 13
-    .line 14
-    sub-float/2addr v1, p0
-
-    .line 15
-    div-float/2addr v1, v2
-
-    .line 16
-    add-float/2addr v1, p0
-
-    .line 17
-    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p0
-
-    .line 21
-    int-to-long v2, p0
-
-    .line 22
-    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p0
-
-    .line 26
-    int-to-long v0, p0
-
-    .line 27
-    const/16 p0, 0x20
-
-    .line 28
-    .line 29
-    shl-long/2addr v2, p0
-
-    .line 30
-    const-wide v4, 0xffffffffL
-
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
-    and-long/2addr v0, v4
-
-    .line 36
-    or-long/2addr v0, v2
-
-    .line 37
-    return-wide v0
 .end method

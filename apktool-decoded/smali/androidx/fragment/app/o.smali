@@ -1,6 +1,6 @@
 .class public final Landroidx/fragment/app/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -51,7 +51,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Le4;
+    new-instance v0, Lg4;
 
     .line 2
     .line 3
@@ -59,7 +59,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Le4;-><init>(I)V
+    invoke-direct {v0, v1}, Lg4;-><init>(I)V
 
     .line 6
     .line 7
@@ -381,7 +381,7 @@
     iput-boolean v0, p0, Landroidx/fragment/app/o;->i:Z
 
     .line 120
-    iget-object p1, p1, Landroidx/fragment/app/e;->mMaxState:Lue1;
+    iget-object p1, p1, Landroidx/fragment/app/e;->mMaxState:Lsf1;
 
     invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
 

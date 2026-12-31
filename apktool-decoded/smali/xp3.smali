@@ -1,129 +1,169 @@
 .class public final Lxp3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ltp3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final c:Lxp3;
 
 
 # instance fields
-.field public volatile nvkl:Ljava/util/logging/Logger;
+.field public final transient a:[Ljava/lang/Object;
 
-.field public final rqym:Ljava/lang/String;
-
-.field public final xwzp:Leu;
+.field public final transient b:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Class;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lxp3;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    new-instance v0, Leu;
+    new-array v2, v1, [Ljava/lang/Object;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v2, v1}, Lxp3;-><init>([Ljava/lang/Object;I)V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lxp3;->xwzp:Leu;
+    sput-object v0, Lxp3;->c:Lxp3;
 
     .line 10
     .line 11
-    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    return-void
+.end method
 
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
+.method public constructor <init>([Ljava/lang/Object;I)V
+    .locals 0
 
-    .line 15
-    iput-object p1, p0, Lxp3;->rqym:Ljava/lang/String;
+    .line 1
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
 
-    .line 16
-    .line 17
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lxp3;->a:[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    iput p2, p0, Lxp3;->b:I
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp()Ljava/util/logging/Logger;
-    .locals 2
+.method public final cjea()Z
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lxp3;->nvkl:Ljava/util/logging/Logger;
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lxp3;->b:I
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    invoke-static {p1, v0}, Lgm2;->m(II)V
 
     .line 4
     .line 5
-    return-object v0
-
     .line 6
-    :cond_0
-    iget-object v0, p0, Lxp3;->xwzp:Leu;
+    iget-object p0, p0, Lxp3;->a:[Ljava/lang/Object;
 
     .line 7
     .line 8
-    monitor-enter v0
+    aget-object p0, p0, p1
 
     .line 9
-    :try_start_0
-    iget-object v1, p0, Lxp3;->nvkl:Ljava/util/logging/Logger;
-
     .line 10
-    .line 11
-    if-eqz v1, :cond_1
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 11
     .line 12
     .line 13
-    monitor-exit v0
+    return-object p0
+.end method
 
-    .line 14
-    return-object v1
+.method public final mpow()[Ljava/lang/Object;
+    .locals 0
 
-    .line 15
-    :catchall_0
-    move-exception p0
+    .line 1
+    iget-object p0, p0, Lxp3;->a:[Ljava/lang/Object;
 
-    .line 16
-    goto :goto_0
+    .line 2
+    .line 3
+    return-object p0
+.end method
 
-    .line 17
-    :cond_1
-    iget-object v1, p0, Lxp3;->rqym:Ljava/lang/String;
+.method public final rqym()I
+    .locals 0
 
-    .line 18
-    .line 19
-    invoke-static {v1}, Ljava/util/logging/Logger;->getLogger(Ljava/lang/String;)Ljava/util/logging/Logger;
+    .line 1
+    iget p0, p0, Lxp3;->b:I
 
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v1
+    .line 2
+    .line 3
+    return p0
+.end method
 
-    .line 23
-    iput-object v1, p0, Lxp3;->nvkl:Ljava/util/logging/Logger;
+.method public final size()I
+    .locals 0
 
-    .line 24
-    .line 25
-    monitor-exit v0
+    .line 1
+    iget p0, p0, Lxp3;->b:I
 
-    .line 26
-    return-object v1
+    .line 2
+    .line 3
+    return p0
+.end method
 
-    .line 27
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+.method public final tfhs()I
+    .locals 0
 
-    .line 28
-    throw p0
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final xwzp([Ljava/lang/Object;)I
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iget-object v1, p0, Lxp3;->a:[Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    iget p0, p0, Lxp3;->b:I
+
+    .line 5
+    .line 6
+    invoke-static {v1, v0, p1, v0, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 7
+    .line 8
+    .line 9
+    return p0
 .end method

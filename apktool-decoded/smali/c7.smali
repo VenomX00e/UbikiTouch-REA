@@ -1,69 +1,27 @@
 .class public final Lc7;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lc7;",
-            ">;"
-        }
-    .end annotation
-.end field
+.implements Landroid/app/Application$ActivityLifecycleCallbacks;
 
 
 # instance fields
-.field public final cjea:I
+.field public final a:I
 
-.field public final mpow:Landroid/content/Intent;
+.field public b:Z
+
+.field public c:Z
+
+.field public cjea:Ljava/lang/Object;
+
+.field public d:Z
+
+.field public mpow:Landroid/app/Activity;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Le4;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    invoke-direct {v0, v1}, Le4;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lc7;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(ILandroid/content/Intent;)V
-    .locals 0
-
-    .line 29
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 30
-    iput p1, p0, Lc7;->cjea:I
-
-    .line 31
-    iput-object p2, p0, Lc7;->mpow:Landroid/content/Intent;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;)V
+.method public constructor <init>(Landroid/app/Activity;)V
     .locals 1
 
     .line 1
@@ -72,219 +30,246 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+    const/4 v0, 0x0
 
     .line 5
+    iput-boolean v0, p0, Lc7;->b:Z
+
     .line 6
     .line 7
-    move-result v0
+    iput-boolean v0, p0, Lc7;->c:Z
 
     .line 8
-    iput v0, p0, Lc7;->cjea:I
-
     .line 9
-    .line 10
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+    iput-boolean v0, p0, Lc7;->d:Z
 
+    .line 10
     .line 11
+    iput-object p1, p0, Lc7;->mpow:Landroid/app/Activity;
+
     .line 12
     .line 13
-    move-result v0
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
 
     .line 14
-    if-nez v0, :cond_0
-
     .line 15
     .line 16
-    const/4 p1, 0x0
+    move-result p1
 
     .line 17
-    goto :goto_0
+    iput p1, p0, Lc7;->a:I
 
     .line 18
-    :cond_0
-    sget-object v0, Landroid/content/Intent;->CREATOR:Landroid/os/Parcelable$Creator;
-
     .line 19
-    .line 20
-    invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p1
-
-    .line 24
-    check-cast p1, Landroid/content/Intent;
-
-    .line 25
-    .line 26
-    :goto_0
-    iput-object p1, p0, Lc7;->mpow:Landroid/content/Intent;
-
-    .line 27
-    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
+.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
+    return-void
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 3
+.method public final onActivityDestroyed(Landroid/app/Activity;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lc7;->mpow:Landroid/app/Activity;
 
     .line 2
     .line 3
-    const-string v1, "ActivityResult{resultCode="
+    if-ne v0, p1, :cond_0
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const/4 p1, 0x0
 
     .line 6
+    iput-object p1, p0, Lc7;->mpow:Landroid/app/Activity;
+
     .line 7
     .line 8
-    const/4 v1, -0x1
+    const/4 p1, 0x1
 
     .line 9
-    iget v2, p0, Lc7;->cjea:I
+    iput-boolean p1, p0, Lc7;->c:Z
 
     .line 10
     .line 11
-    if-eq v2, v1, :cond_1
+    :cond_0
+    return-void
+.end method
+
+.method public final onActivityPaused(Landroid/app/Activity;)V
+    .locals 4
+
+    .line 1
+    iget-boolean v0, p0, Lc7;->c:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-boolean v0, p0, Lc7;->d:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_1
+
+    .line 8
+    .line 9
+    iget-boolean v0, p0, Lc7;->b:Z
+
+    .line 10
+    .line 11
+    if-nez v0, :cond_1
 
     .line 12
     .line 13
-    if-eqz v2, :cond_0
+    iget-object v0, p0, Lc7;->cjea:Ljava/lang/Object;
 
     .line 14
     .line 15
-    invoke-static {v2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    :try_start_0
+    sget-object v1, Ld7;->nvkl:Ljava/lang/reflect/Field;
 
     .line 16
     .line 17
+    invoke-virtual {v1, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 18
+    .line 19
+    .line 20
     move-result-object v1
 
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    const-string v1, "RESULT_CANCELED"
-
     .line 21
-    .line 22
-    goto :goto_0
+    if-ne v1, v0, :cond_1
 
+    .line 22
     .line 23
-    :cond_1
-    const-string v1, "RESULT_OK"
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
 
     .line 24
     .line 25
-    :goto_0
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 26
+    move-result v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 27
+    iget v2, p0, Lc7;->a:I
+
     .line 28
-    const-string v1, ", data="
-
     .line 29
+    if-eq v0, v2, :cond_0
+
     .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 31
+    goto :goto_0
+
     .line 32
+    :cond_0
+    :try_start_1
+    sget-object v0, Ld7;->rqym:Ljava/lang/reflect/Field;
+
     .line 33
-    iget-object p0, p0, Lc7;->mpow:Landroid/content/Intent;
-
     .line 34
-    .line 35
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 35
     .line 36
     .line 37
+    move-result-object p1
+
     .line 38
-    const/16 p0, 0x7d
+    sget-object v0, Ld7;->mpow:Landroid/os/Handler;
 
     .line 39
     .line 40
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    new-instance v2, Lyq3;
 
     .line 41
     .line 42
+    const/4 v3, 0x4
+
     .line 43
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {v2, p1, v3, v1}, Lyq3;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 44
     .line 45
     .line 46
-    move-result-object p0
+    invoke-virtual {v0, v2}, Landroid/os/Handler;->postAtFrontOfQueue(Ljava/lang/Runnable;)Z
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 47
-    return-object p0
+    .line 48
+    .line 49
+    const/4 p1, 0x1
+
+    .line 50
+    iput-boolean p1, p0, Lc7;->d:Z
+
+    .line 51
+    .line 52
+    const/4 p1, 0x0
+
+    .line 53
+    iput-object p1, p0, Lc7;->cjea:Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    :catchall_0
+    :cond_1
+    :goto_0
+    return-void
 .end method
 
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public final onActivityResumed(Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final onActivityStarted(Landroid/app/Activity;)V
     .locals 1
 
     .line 1
-    iget v0, p0, Lc7;->cjea:I
+    iget-object v0, p0, Lc7;->mpow:Landroid/app/Activity;
 
     .line 2
     .line 3
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    if-ne v0, p1, :cond_0
 
     .line 4
     .line 5
+    const/4 p1, 0x1
+
     .line 6
-    iget-object p0, p0, Lc7;->mpow:Landroid/content/Intent;
+    iput-boolean p1, p0, Lc7;->b:Z
 
     .line 7
     .line 8
-    if-nez p0, :cond_0
-
-    .line 9
-    .line 10
-    const/4 v0, 0x0
-
-    .line 11
-    goto :goto_0
-
-    .line 12
     :cond_0
-    const/4 v0, 0x1
+    return-void
+.end method
 
-    .line 13
-    :goto_0
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+.method public final onActivityStopped(Landroid/app/Activity;)V
+    .locals 0
 
-    .line 14
-    .line 15
-    .line 16
-    if-eqz p0, :cond_1
-
-    .line 17
-    .line 18
-    invoke-virtual {p0, p1, p2}, Landroid/content/Intent;->writeToParcel(Landroid/os/Parcel;I)V
-
-    .line 19
-    .line 20
-    .line 21
-    :cond_1
+    .line 1
     return-void
 .end method

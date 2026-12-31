@@ -1,248 +1,88 @@
-.class public Li52;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Li52;
+.super Ljava/util/concurrent/CancellationException;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public rqym:I
-
-.field public final xwzp:[Ljava/lang/Object;
+.field public final synthetic cjea:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    .line 18
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/16 v0, 0x100
-
-    .line 19
-    new-array v0, v0, [Ljava/lang/Object;
-
-    iput-object v0, p0, Li52;->xwzp:[Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(I)V
+.method public synthetic constructor <init>(Ljava/lang/String;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Li52;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    if-lez p1, :cond_0
+    invoke-direct {p0, p1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
 
+    .line 4
     .line 5
     .line 6
-    new-array p1, p1, [Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    iput-object p1, p0, Li52;->xwzp:[Ljava/lang/Object;
-
-    .line 9
-    .line 10
     return-void
-
-    .line 11
-    :cond_0
-    const-string p0, "The max pool size must be > 0"
-
-    .line 12
-    .line 13
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
-
-    .line 14
-    .line 15
-    .line 16
-    const/4 p0, 0x0
-
-    .line 17
-    throw p0
 .end method
 
 
 # virtual methods
-.method public nvkl(Ljava/lang/Object;)Z
-    .locals 4
+.method public final fillInStackTrace()Ljava/lang/Throwable;
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v0, p0, Li52;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    iget v0, p0, Li52;->rqym:I
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
-    const/4 v1, 0x0
+    sget-object v0, Lub3;->mpow:[Ljava/lang/StackTraceElement;
 
     .line 7
-    move v2, v1
-
     .line 8
-    :goto_0
-    iget-object v3, p0, Li52;->xwzp:[Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
 
     .line 9
     .line 10
-    if-ge v2, v0, :cond_1
-
     .line 11
+    return-object p0
+
     .line 12
-    aget-object v3, v3, v2
+    :pswitch_0
+    sget-object v0, Llm3;->cjea:[Ljava/lang/StackTraceElement;
 
     .line 13
     .line 14
-    if-eq v3, p1, :cond_0
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
 
     .line 15
     .line 16
-    add-int/lit8 v2, v2, 0x1
-
     .line 17
+    return-object p0
+
     .line 18
-    goto :goto_0
+    :pswitch_1
+    sget-object v0, Lxv2;->mpow:[Ljava/lang/StackTraceElement;
 
     .line 19
-    :cond_0
-    const-string p0, "Already in the pool!"
-
     .line 20
-    .line 21
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
 
+    .line 21
     .line 22
     .line 23
+    return-object p0
+
     .line 24
-    return v1
+    nop
 
     .line 25
-    :cond_1
-    iget v0, p0, Li52;->rqym:I
-
-    .line 26
-    .line 27
-    array-length v2, v3
-
-    .line 28
-    if-ge v0, v2, :cond_2
-
-    .line 29
-    .line 30
-    aput-object p1, v3, v0
-
-    .line 31
-    .line 32
-    const/4 p1, 0x1
-
-    .line 33
-    add-int/2addr v0, p1
-
-    .line 34
-    iput v0, p0, Li52;->rqym:I
-
-    .line 35
-    .line 36
-    return p1
-
-    .line 37
-    :cond_2
-    return v1
-.end method
-
-.method public rqym(Lol;)V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Li52;->rqym:I
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Li52;->xwzp:[Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    array-length v2, v1
-
-    .line 6
-    if-ge v0, v2, :cond_0
-
-    .line 7
-    .line 8
-    aput-object p1, v1, v0
-
-    .line 9
-    .line 10
-    add-int/lit8 v0, v0, 0x1
-
-    .line 11
-    .line 12
-    iput v0, p0, Li52;->rqym:I
-
-    .line 13
-    .line 14
-    :cond_0
-    return-void
-.end method
-
-.method public xwzp()Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    iget v0, p0, Li52;->rqym:I
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-lez v0, :cond_0
-
-    .line 5
-    .line 6
-    add-int/lit8 v0, v0, -0x1
-
-    .line 7
-    .line 8
-    iget-object v2, p0, Li52;->xwzp:[Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    aget-object v3, v2, v0
-
-    .line 11
-    .line 12
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 13
-    .line 14
-    .line 15
-    aput-object v1, v2, v0
-
-    .line 16
-    .line 17
-    iget v0, p0, Li52;->rqym:I
-
-    .line 18
-    .line 19
-    add-int/lit8 v0, v0, -0x1
-
-    .line 20
-    .line 21
-    iput v0, p0, Li52;->rqym:I
-
-    .line 22
-    .line 23
-    return-object v3
-
-    .line 24
-    :cond_0
-    return-object v1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

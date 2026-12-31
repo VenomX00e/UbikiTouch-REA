@@ -1,98 +1,175 @@
-.class public final Lwm3;
-.super La0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lwm3;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-
-# instance fields
-.field public final cjea:Lcom/google/android/gms/common/api/Status;
+.class public abstract Lwm3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
     .line 1
-    new-instance v0, Lpm3;
+    const-class v0, Lwm3;
 
     .line 2
     .line 3
-    const/4 v1, 0x2
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
 
     .line 4
-    invoke-direct {v0, v1}, Lpm3;-><init>(I)V
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static nvkl(Landroid/os/Parcel;La0;)V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    if-nez p1, :cond_0
+
+    .line 3
+    .line 4
+    invoke-virtual {p0, v0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lwm3;->CREATOR:Landroid/os/Parcelable$Creator;
+    return-void
 
     .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Lcom/google/android/gms/common/api/Status;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lwm3;->cjea:Lcom/google/android/gms/common/api/Status;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 2
-
-    .line 1
-    const/16 v0, 0x4f45
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lel2;->l(Landroid/os/Parcel;I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
+    :cond_0
     const/4 v1, 0x1
 
+    .line 9
+    invoke-virtual {p0, v1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-interface {p1, p0, v0}, Landroid/os/Parcelable;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public static rqym(Landroid/os/Parcel;)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/os/Parcel;->dataAvail()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    if-gtz p0, :cond_0
+
+    .line 6
+    .line 7
+    return-void
+
     .line 8
-    iget-object p0, p0, Lwm3;->cjea:Lcom/google/android/gms/common/api/Status;
+    :cond_0
+    new-instance v0, Landroid/os/BadParcelableException;
 
     .line 9
     .line 10
-    invoke-static {p1, v1, p0, p2}, Lel2;->e(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    const-string v1, "Parcel data not fully consumed, unread size: "
 
     .line 11
     .line 12
+    invoke-static {p0, v1}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
+
     .line 13
-    invoke-static {p1, v0}, Lel2;->o(Landroid/os/Parcel;I)V
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    invoke-direct {v0, p0}, Landroid/os/BadParcelableException;-><init>(Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    throw v0
+.end method
+
+.method public static tfhs(Landroid/os/Parcel;Landroid/os/IInterface;)V
+    .locals 0
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    invoke-interface {p1}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public static xwzp(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x0
+
+    .line 8
+    return-object p0
+
+    .line 9
+    :cond_0
+    invoke-interface {p1, p0}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    check-cast p0, Landroid/os/Parcelable;
 
     .line 14
     .line 15
-    .line 16
-    return-void
+    return-object p0
 .end method

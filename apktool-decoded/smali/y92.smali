@@ -3,44 +3,30 @@
 
 
 # static fields
-.field public static common_full_open_on_phone:I = 0x7f0800c8
+.field public static alpha:I = 0x7f040038
 
-.field public static common_google_signin_btn_icon_dark:I = 0x7f0800c9
+.field public static drawerLayoutStyle:I = 0x7f0401eb
 
-.field public static common_google_signin_btn_icon_dark_focused:I = 0x7f0800ca
+.field public static elevation:I = 0x7f0401f6
 
-.field public static common_google_signin_btn_icon_dark_normal:I = 0x7f0800cb
+.field public static font:I = 0x7f04028b
 
-.field public static common_google_signin_btn_icon_dark_normal_background:I = 0x7f0800cc
+.field public static fontProviderAuthority:I = 0x7f04028d
 
-.field public static common_google_signin_btn_icon_disabled:I = 0x7f0800cd
+.field public static fontProviderCerts:I = 0x7f04028e
 
-.field public static common_google_signin_btn_icon_light:I = 0x7f0800ce
+.field public static fontProviderFetchStrategy:I = 0x7f040290
 
-.field public static common_google_signin_btn_icon_light_focused:I = 0x7f0800cf
+.field public static fontProviderFetchTimeout:I = 0x7f040291
 
-.field public static common_google_signin_btn_icon_light_normal:I = 0x7f0800d0
+.field public static fontProviderPackage:I = 0x7f040292
 
-.field public static common_google_signin_btn_icon_light_normal_background:I = 0x7f0800d1
+.field public static fontProviderQuery:I = 0x7f040293
 
-.field public static common_google_signin_btn_text_dark:I = 0x7f0800d2
+.field public static fontStyle:I = 0x7f040295
 
-.field public static common_google_signin_btn_text_dark_focused:I = 0x7f0800d3
+.field public static fontVariationSettings:I = 0x7f040296
 
-.field public static common_google_signin_btn_text_dark_normal:I = 0x7f0800d4
+.field public static fontWeight:I = 0x7f040297
 
-.field public static common_google_signin_btn_text_dark_normal_background:I = 0x7f0800d5
-
-.field public static common_google_signin_btn_text_disabled:I = 0x7f0800d6
-
-.field public static common_google_signin_btn_text_light:I = 0x7f0800d7
-
-.field public static common_google_signin_btn_text_light_focused:I = 0x7f0800d8
-
-.field public static common_google_signin_btn_text_light_normal:I = 0x7f0800d9
-
-.field public static common_google_signin_btn_text_light_normal_background:I = 0x7f0800da
-
-.field public static googleg_disabled_color_18:I = 0x7f0800eb
-
-.field public static googleg_standard_color_18:I = 0x7f0800ec
+.field public static ttcIndex:I = 0x7f0406bb

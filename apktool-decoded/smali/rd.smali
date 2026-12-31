@@ -1,12 +1,10 @@
-.class public abstract synthetic Lrd;
+.class public abstract Lrd;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final synthetic rqym:[I
-
-.field public static final synthetic xwzp:[I
+.field public static final synthetic xwzp:I
 
 
 # direct methods
@@ -14,207 +12,119 @@
     .locals 5
 
     .line 1
-    invoke-static {}, Landroid/graphics/Paint$Style;->values()[Landroid/graphics/Paint$Style;
+    const-wide v0, 0xff666666L
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
-
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    invoke-static {v0, v1}, Lum1;->nvkl(J)J
 
     .line 7
     .line 8
-    const/4 v1, 0x1
-
     .line 9
-    :try_start_0
-    sget-object v2, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+    const/4 v0, 0x0
 
     .line 10
-    .line 11
-    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+    cmpl-float v1, v0, v0
 
+    .line 11
     .line 12
+    const/4 v2, 0x0
+
     .line 13
+    const/4 v3, 0x1
+
     .line 14
-    move-result v2
+    if-ltz v1, :cond_0
 
     .line 15
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 16
+    move v1, v3
+
     .line 17
-    :catch_0
-    invoke-static {}, Landroid/graphics/Paint$Cap;->values()[Landroid/graphics/Paint$Cap;
+    goto :goto_0
 
     .line 18
-    .line 19
-    .line 20
-    move-result-object v0
+    :cond_0
+    move v1, v2
 
+    .line 19
+    :goto_0
+    cmpl-float v4, v0, v0
+
+    .line 20
     .line 21
-    array-length v0, v0
+    if-ltz v4, :cond_1
 
     .line 22
-    new-array v0, v0, [I
-
     .line 23
+    move v4, v3
+
     .line 24
-    :try_start_1
-    sget-object v2, Landroid/graphics/Paint$Cap;->BUTT:Landroid/graphics/Paint$Cap;
+    goto :goto_1
 
     .line 25
+    :cond_1
+    move v4, v2
+
     .line 26
-    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+    :goto_1
+    and-int/2addr v1, v4
 
     .line 27
+    cmpl-float v4, v0, v0
+
     .line 28
     .line 29
-    move-result v2
+    if-ltz v4, :cond_2
 
     .line 30
-    aput v1, v0, v2
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
     .line 31
+    move v4, v3
+
     .line 32
-    :catch_1
-    const/4 v2, 0x2
+    goto :goto_2
 
     .line 33
-    :try_start_2
-    sget-object v3, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
+    :cond_2
+    move v4, v2
 
     .line 34
+    :goto_2
+    and-int/2addr v1, v4
+
     .line 35
-    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+    cmpl-float v0, v0, v0
 
     .line 36
     .line 37
-    .line 38
-    move-result v3
+    if-ltz v0, :cond_3
 
+    .line 38
     .line 39
-    aput v2, v0, v3
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    move v2, v3
 
     .line 40
-    .line 41
-    :catch_2
-    const/4 v3, 0x3
+    :cond_3
+    and-int v0, v1, v2
 
+    .line 41
     .line 42
-    :try_start_3
-    sget-object v4, Landroid/graphics/Paint$Cap;->SQUARE:Landroid/graphics/Paint$Cap;
+    if-nez v0, :cond_4
 
     .line 43
     .line 44
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    const-string v0, "Padding must be non-negative"
 
     .line 45
     .line 46
+    invoke-static {v0}, Ls61;->xwzp(Ljava/lang/String;)V
+
     .line 47
-    move-result v4
-
     .line 48
-    aput v3, v0, v4
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
     .line 49
-    .line 50
-    :catch_3
-    sput-object v0, Lrd;->xwzp:[I
-
-    .line 51
-    .line 52
-    invoke-static {}, Landroid/graphics/Paint$Join;->values()[Landroid/graphics/Paint$Join;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v0
-
-    .line 56
-    array-length v0, v0
-
-    .line 57
-    new-array v0, v0, [I
-
-    .line 58
-    .line 59
-    :try_start_4
-    sget-object v4, Landroid/graphics/Paint$Join;->MITER:Landroid/graphics/Paint$Join;
-
-    .line 60
-    .line 61
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
-
-    .line 62
-    .line 63
-    .line 64
-    move-result v4
-
-    .line 65
-    aput v1, v0, v4
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
-    .line 66
-    .line 67
-    :catch_4
-    :try_start_5
-    sget-object v1, Landroid/graphics/Paint$Join;->BEVEL:Landroid/graphics/Paint$Join;
-
-    .line 68
-    .line 69
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 70
-    .line 71
-    .line 72
-    move-result v1
-
-    .line 73
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
-    .line 74
-    .line 75
-    :catch_5
-    :try_start_6
-    sget-object v1, Landroid/graphics/Paint$Join;->ROUND:Landroid/graphics/Paint$Join;
-
-    .line 76
-    .line 77
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 78
-    .line 79
-    .line 80
-    move-result v1
-
-    .line 81
-    aput v3, v0, v1
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
-
-    .line 82
-    .line 83
-    :catch_6
-    sput-object v0, Lrd;->rqym:[I
-
-    .line 84
-    .line 85
+    :cond_4
     return-void
 .end method

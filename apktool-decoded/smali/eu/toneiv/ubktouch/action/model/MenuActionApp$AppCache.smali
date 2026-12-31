@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/action/model/MenuActionApp$AppCache;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -61,7 +61,7 @@
 
     .line 14
     .line 15
-    invoke-static {v0}, Lqk;->d(I)I
+    invoke-static {v0}, Ltk;->c(I)I
 
     .line 16
     .line 17
@@ -523,7 +523,7 @@
     const/4 v4, 0x1
 
     .line 46
-    invoke-static {p0, v2, v3, v4}, Ld01;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
+    invoke-static {p0, v2, v3, v4}, Lc11;->o(Landroid/content/Context;Leu/toneiv/ubktouch/model/CustomApplicationInfo;IZ)Leu/toneiv/ubktouch/action/model/MenuActionApp;
 
     .line 47
     .line 48

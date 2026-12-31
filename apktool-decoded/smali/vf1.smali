@@ -1,178 +1,32 @@
-.class public final Lvf1;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lvf1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic rqym:Lwf1;
-
-.field public final synthetic xwzp:I
+# static fields
+.field public static final xwzp:Ljava/util/concurrent/atomic/AtomicBoolean;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lwf1;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lvf1;->xwzp:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lvf1;->rqym:Lwf1;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lvf1;->xwzp:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lvf1;->rqym:Lwf1;
-
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Lwf1;->nvkl()V
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object p1, p0, Lwf1;->c:Lqp;
-
-    .line 19
-    .line 20
-    if-eqz p1, :cond_0
-
-    .line 21
-    .line 22
-    iget-object p0, p0, Ll0;->xwzp:Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    check-cast p0, Lw41;
-
-    .line 25
-    .line 26
-    invoke-virtual {p1, p0}, Lqp;->xwzp(Landroid/graphics/drawable/Drawable;)V
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_0
-    return-void
-
-    .line 30
-    nop
-
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public onAnimationRepeat(Landroid/animation/Animator;)V
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    iget v0, p0, Lvf1;->xwzp:I
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const/4 v1, 0x0
 
     .line 4
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+
     .line 5
     .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationRepeat(Landroid/animation/Animator;)V
-
     .line 7
+    sput-object v0, Lvf1;->xwzp:Ljava/util/concurrent/atomic/AtomicBoolean;
+
     .line 8
     .line 9
     return-void
-
-    .line 10
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationRepeat(Landroid/animation/Animator;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lvf1;->rqym:Lwf1;
-
-    .line 14
-    .line 15
-    iget p1, p0, Lwf1;->mpow:I
-
-    .line 16
-    .line 17
-    const/4 v0, 0x1
-
-    .line 18
-    add-int/2addr p1, v0
-
-    .line 19
-    iget-object v1, p0, Lwf1;->cjea:Ldg1;
-
-    .line 20
-    .line 21
-    iget-object v1, v1, Lrp;->bgdu:[I
-
-    .line 22
-    .line 23
-    array-length v1, v1
-
-    .line 24
-    rem-int/2addr p1, v1
-
-    .line 25
-    iput p1, p0, Lwf1;->mpow:I
-
-    .line 26
-    .line 27
-    iput-boolean v0, p0, Lwf1;->a:Z
-
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    nop
-
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

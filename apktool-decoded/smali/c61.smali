@@ -1,527 +1,285 @@
 .class public final Lc61;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final bgdu:Lu21;
+.field public final a:Z
 
-.field public final cjea:Ljava/io/Serializable;
+.field public b:Z
 
-.field public final nvkl:Lu21;
+.field public final bgdu:F
 
-.field public final rqym:Lu21;
+.field public final cjea:J
 
-.field public final tfhs:Lu21;
+.field public final mpow:J
 
-.field public final synthetic xwzp:I
+.field public final nvkl:J
+
+.field public final rqym:J
+
+.field public final tfhs:Z
+
+.field public final xwzp:J
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 3
-
-    const/4 v0, 0x1
-
-    iput v0, p0, Lc61;->xwzp:I
-
-    .line 155
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lc61;->cjea:Ljava/io/Serializable;
-
-    .line 156
-    new-instance p1, Lu21;
-
-    const/4 v1, 0x0
-
-    .line 157
-    invoke-direct {p1, v0, v1}, Lu21;-><init>(ILux0;)V
-
-    .line 158
-    iput-object p1, p0, Lc61;->rqym:Lu21;
-
-    .line 159
-    new-instance p1, Lu21;
-
-    const/4 v2, 0x0
-
-    .line 160
-    invoke-direct {p1, v2, v1}, Lu21;-><init>(ILux0;)V
-
-    .line 161
-    iput-object p1, p0, Lc61;->nvkl:Lu21;
-
-    .line 162
-    new-instance p1, Lu21;
-
-    .line 163
-    invoke-direct {p1, v0, v1}, Lu21;-><init>(ILux0;)V
-
-    .line 164
-    iput-object p1, p0, Lc61;->tfhs:Lu21;
-
-    .line 165
-    new-instance p1, Lu21;
-
-    .line 166
-    invoke-direct {p1, v2, v1}, Lu21;-><init>(ILux0;)V
-
-    .line 167
-    iput-object p1, p0, Lc61;->bgdu:Lu21;
-
-    return-void
-.end method
-
-.method public constructor <init>([Lc61;)V
-    .locals 5
+.method public constructor <init>(JJJZFJJZ)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput v0, p0, Lc61;->xwzp:I
-
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-wide p1, p0, Lc61;->xwzp:J
 
     .line 5
     .line 6
+    iput-wide p3, p0, Lc61;->rqym:J
+
     .line 7
-    iput-object p1, p0, Lc61;->cjea:Ljava/io/Serializable;
-
     .line 8
-    .line 9
-    array-length p1, p1
+    iput-wide p5, p0, Lc61;->nvkl:J
 
+    .line 9
     .line 10
-    new-array v1, p1, [Lu21;
+    iput-boolean p7, p0, Lc61;->tfhs:Z
 
     .line 11
     .line 12
-    move v2, v0
+    iput p8, p0, Lc61;->bgdu:F
 
     .line 13
-    :goto_0
-    if-ge v2, p1, :cond_0
-
     .line 14
+    iput-wide p9, p0, Lc61;->cjea:J
+
     .line 15
-    iget-object v3, p0, Lc61;->cjea:Ljava/io/Serializable;
-
     .line 16
+    iput-wide p11, p0, Lc61;->mpow:J
+
     .line 17
-    check-cast v3, [Lc61;
-
     .line 18
+    iput-boolean p13, p0, Lc61;->a:Z
+
     .line 19
-    aget-object v3, v3, v2
-
     .line 20
-    .line 21
-    invoke-virtual {v3}, Lc61;->rqym()Lu21;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v3
-
-    .line 25
-    aput-object v3, v1, v2
-
-    .line 26
-    .line 27
-    add-int/lit8 v2, v2, 0x1
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    new-instance p1, Lge3;
-
-    .line 31
-    .line 32
-    const/4 v2, 0x1
-
-    .line 33
-    invoke-direct {p1, v1, v2}, Lge3;-><init>([Lu21;I)V
-
-    .line 34
-    .line 35
-    .line 36
-    new-instance v1, Lu21;
-
-    .line 37
-    .line 38
-    invoke-direct {v1, v2, p1}, Lu21;-><init>(ILux0;)V
-
-    .line 39
-    .line 40
-    .line 41
-    iput-object v1, p0, Lc61;->rqym:Lu21;
-
-    .line 42
-    .line 43
-    iget-object p1, p0, Lc61;->cjea:Ljava/io/Serializable;
-
-    .line 44
-    .line 45
-    check-cast p1, [Lc61;
-
-    .line 46
-    .line 47
-    array-length p1, p1
-
-    .line 48
-    new-array v1, p1, [Lu21;
-
-    .line 49
-    .line 50
-    move v3, v0
-
-    .line 51
-    :goto_1
-    if-ge v3, p1, :cond_1
-
-    .line 52
-    .line 53
-    iget-object v4, p0, Lc61;->cjea:Ljava/io/Serializable;
-
-    .line 54
-    .line 55
-    check-cast v4, [Lc61;
-
-    .line 56
-    .line 57
-    aget-object v4, v4, v3
-
-    .line 58
-    .line 59
-    invoke-virtual {v4}, Lc61;->tfhs()Lu21;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v4
-
-    .line 63
-    aput-object v4, v1, v3
-
-    .line 64
-    .line 65
-    add-int/lit8 v3, v3, 0x1
-
-    .line 66
-    .line 67
-    goto :goto_1
-
-    .line 68
-    :cond_1
-    new-instance p1, Lu21;
-
-    .line 69
-    .line 70
-    new-instance v3, Lt21;
-
-    .line 71
-    .line 72
-    invoke-direct {v3, v1, v2}, Lt21;-><init>([Lu21;I)V
-
-    .line 73
-    .line 74
-    .line 75
-    invoke-direct {p1, v0, v3}, Lu21;-><init>(ILux0;)V
-
-    .line 76
-    .line 77
-    .line 78
-    iput-object p1, p0, Lc61;->nvkl:Lu21;
-
-    .line 79
-    .line 80
-    iget-object p1, p0, Lc61;->cjea:Ljava/io/Serializable;
-
-    .line 81
-    .line 82
-    check-cast p1, [Lc61;
-
-    .line 83
-    .line 84
-    array-length p1, p1
-
-    .line 85
-    new-array v1, p1, [Lu21;
-
-    .line 86
-    .line 87
-    move v3, v0
-
-    .line 88
-    :goto_2
-    if-ge v3, p1, :cond_2
-
-    .line 89
-    .line 90
-    iget-object v4, p0, Lc61;->cjea:Ljava/io/Serializable;
-
-    .line 91
-    .line 92
-    check-cast v4, [Lc61;
-
-    .line 93
-    .line 94
-    aget-object v4, v4, v3
-
-    .line 95
-    .line 96
-    invoke-virtual {v4}, Lc61;->nvkl()Lu21;
-
-    .line 97
-    .line 98
-    .line 99
-    move-result-object v4
-
-    .line 100
-    aput-object v4, v1, v3
-
-    .line 101
-    .line 102
-    add-int/lit8 v3, v3, 0x1
-
-    .line 103
-    .line 104
-    goto :goto_2
-
-    .line 105
-    :cond_2
-    new-instance p1, Lge3;
-
-    .line 106
-    .line 107
-    invoke-direct {p1, v1, v0}, Lge3;-><init>([Lu21;I)V
-
-    .line 108
-    .line 109
-    .line 110
-    new-instance v1, Lu21;
-
-    .line 111
-    .line 112
-    invoke-direct {v1, v2, p1}, Lu21;-><init>(ILux0;)V
-
-    .line 113
-    .line 114
-    .line 115
-    iput-object v1, p0, Lc61;->tfhs:Lu21;
-
-    .line 116
-    .line 117
-    iget-object p1, p0, Lc61;->cjea:Ljava/io/Serializable;
-
-    .line 118
-    .line 119
-    check-cast p1, [Lc61;
-
-    .line 120
-    .line 121
-    array-length p1, p1
-
-    .line 122
-    new-array v1, p1, [Lu21;
-
-    .line 123
-    .line 124
-    move v2, v0
-
-    .line 125
-    :goto_3
-    if-ge v2, p1, :cond_3
-
-    .line 126
-    .line 127
-    iget-object v3, p0, Lc61;->cjea:Ljava/io/Serializable;
-
-    .line 128
-    .line 129
-    check-cast v3, [Lc61;
-
-    .line 130
-    .line 131
-    aget-object v3, v3, v2
-
-    .line 132
-    .line 133
-    invoke-virtual {v3}, Lc61;->xwzp()Lu21;
-
-    .line 134
-    .line 135
-    .line 136
-    move-result-object v3
-
-    .line 137
-    aput-object v3, v1, v2
-
-    .line 138
-    .line 139
-    add-int/lit8 v2, v2, 0x1
-
-    .line 140
-    .line 141
-    goto :goto_3
-
-    .line 142
-    :cond_3
-    new-instance p1, Lu21;
-
-    .line 143
-    .line 144
-    new-instance v2, Lt21;
-
-    .line 145
-    .line 146
-    invoke-direct {v2, v1, v0}, Lt21;-><init>([Lu21;I)V
-
-    .line 147
-    .line 148
-    .line 149
-    invoke-direct {p1, v0, v2}, Lu21;-><init>(ILux0;)V
-
-    .line 150
-    .line 151
-    .line 152
-    iput-object p1, p0, Lc61;->bgdu:Lu21;
-
-    .line 153
-    .line 154
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl()Lu21;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lc61;->xwzp:I
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lc61;->tfhs:Lu21;
-
-    .line 4
-    .line 5
-    return-object p0
-.end method
-
-.method public final rqym()Lu21;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lc61;->xwzp:I
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lc61;->rqym:Lu21;
-
-    .line 4
-    .line 5
-    return-object p0
-.end method
-
-.method public final tfhs()Lu21;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lc61;->xwzp:I
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lc61;->nvkl:Lu21;
-
-    .line 4
-    .line 5
-    return-object p0
-.end method
-
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 7
 
     .line 1
-    iget v0, p0, Lc61;->xwzp:I
+    iget-wide v0, p0, Lc61;->xwzp:J
 
     .line 2
     .line 3
-    iget-object p0, p0, Lc61;->cjea:Ljava/io/Serializable;
+    invoke-static {v0, v1}, Lq81;->K(J)Ljava/lang/String;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    move-result-object v0
+
     .line 7
+    iget-wide v1, p0, Lc61;->nvkl:J
+
     .line 8
-    check-cast p0, Ljava/lang/String;
-
     .line 9
-    .line 10
-    const-string v0, "RectRulers("
+    invoke-static {v1, v2}, Lwx1;->a(J)Ljava/lang/String;
 
+    .line 10
     .line 11
     .line 12
-    const-string v1, ")"
+    move-result-object v1
 
     .line 13
-    .line 14
-    invoke-static {v0, p0, v1}, Lrw2;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    iget-wide v2, p0, Lc61;->mpow:J
 
+    .line 14
     .line 15
+    invoke-static {v2, v3}, Lwx1;->a(J)Ljava/lang/String;
+
     .line 16
     .line 17
-    move-result-object p0
-
     .line 18
-    return-object p0
+    move-result-object v2
 
     .line 19
-    :pswitch_0
-    check-cast p0, [Lc61;
+    iget-boolean v3, p0, Lc61;->b:Z
 
     .line 20
     .line 21
-    invoke-static {p0}, Lkotlin/collections/ArraysKt;->q([Ljava/lang/Object;)Ljava/lang/String;
+    new-instance v4, Ljava/lang/StringBuilder;
 
     .line 22
     .line 23
-    .line 24
-    move-result-object p0
+    const-string v5, "IndirectPointerInputChange(id="
 
+    .line 24
     .line 25
-    return-object p0
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 26
-    nop
-
     .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 28
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.method public final xwzp()Lu21;
-    .locals 1
+    .line 29
+    .line 30
+    .line 31
+    const-string v0, ", uptimeMillis="
 
-    .line 1
-    iget v0, p0, Lc61;->xwzp:I
+    .line 32
+    .line 33
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lc61;->bgdu:Lu21;
+    .line 34
+    .line 35
+    .line 36
+    iget-wide v5, p0, Lc61;->rqym:J
 
-    .line 4
-    .line 5
+    .line 37
+    .line 38
+    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    const-string v0, ", position="
+
+    .line 42
+    .line 43
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    .line 49
+    const-string v0, ", pressed="
+
+    .line 50
+    .line 51
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 52
+    .line 53
+    .line 54
+    iget-boolean v0, p0, Lc61;->tfhs:Z
+
+    .line 55
+    .line 56
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    .line 59
+    const-string v0, ", pressure="
+
+    .line 60
+    .line 61
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    iget v0, p0, Lc61;->bgdu:F
+
+    .line 65
+    .line 66
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 67
+    .line 68
+    .line 69
+    const-string v0, ", previousUptimeMillis="
+
+    .line 70
+    .line 71
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 72
+    .line 73
+    .line 74
+    iget-wide v0, p0, Lc61;->cjea:J
+
+    .line 75
+    .line 76
+    invoke-virtual {v4, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 77
+    .line 78
+    .line 79
+    const-string v0, ", previousPosition="
+
+    .line 80
+    .line 81
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 85
+    .line 86
+    .line 87
+    const-string v0, ", previousPressed="
+
+    .line 88
+    .line 89
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 90
+    .line 91
+    .line 92
+    iget-boolean p0, p0, Lc61;->a:Z
+
+    .line 93
+    .line 94
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 95
+    .line 96
+    .line 97
+    const-string p0, ", isConsumed="
+
+    .line 98
+    .line 99
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 100
+    .line 101
+    .line 102
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 103
+    .line 104
+    .line 105
+    const-string p0, ")"
+
+    .line 106
+    .line 107
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 111
+    .line 112
+    .line 113
+    move-result-object p0
+
+    .line 114
     return-object p0
 .end method

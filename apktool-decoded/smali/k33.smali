@@ -1,87 +1,69 @@
-.class public abstract Lk33;
+.class public final Lk33;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/View$OnLayoutChangeListener;
 
 
-# static fields
-.field public static final nvkl:Lur;
+# instance fields
+.field public final synthetic rqym:Ll33;
 
-.field public static final rqym:Lur;
-
-.field public static final tfhs:Lur;
-
-.field public static final xwzp:Lur;
+.field public final synthetic xwzp:Landroid/view/View;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ll33;Landroid/view/View;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lur;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    const/4 v2, 0x0
+    iput-object p1, p0, Lk33;->rqym:Ll33;
 
     .line 5
-    invoke-direct {v0, v1, v2}, Lur;-><init>(Lmg0;Z)V
-
     .line 6
+    iput-object p2, p0, Lk33;->xwzp:Landroid/view/View;
+
     .line 7
     .line 8
-    sput-object v0, Lk33;->xwzp:Lur;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lk33;->xwzp:Landroid/view/View;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    if-nez p2, :cond_0
+
+    .line 8
     .line 9
+    iget-object p0, p0, Lk33;->rqym:Ll33;
+
     .line 10
-    new-instance v0, Lur;
-
     .line 11
+    invoke-virtual {p0, p1}, Ll33;->nvkl(Landroid/view/View;)V
+
     .line 12
-    const/4 v3, 0x1
-
     .line 13
-    invoke-direct {v0, v1, v3}, Lur;-><init>(Lmg0;Z)V
-
     .line 14
-    .line 15
-    .line 16
-    sput-object v0, Lk33;->rqym:Lur;
-
-    .line 17
-    .line 18
-    new-instance v0, Lur;
-
-    .line 19
-    .line 20
-    sget-object v1, Lmg0;->H:Lmg0;
-
-    .line 21
-    .line 22
-    invoke-direct {v0, v1, v2}, Lur;-><init>(Lmg0;Z)V
-
-    .line 23
-    .line 24
-    .line 25
-    sput-object v0, Lk33;->nvkl:Lur;
-
-    .line 26
-    .line 27
-    new-instance v0, Lur;
-
-    .line 28
-    .line 29
-    invoke-direct {v0, v1, v3}, Lur;-><init>(Lmg0;Z)V
-
-    .line 30
-    .line 31
-    .line 32
-    sput-object v0, Lk33;->tfhs:Lur;
-
-    .line 33
-    .line 34
+    :cond_0
     return-void
 .end method

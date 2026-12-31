@@ -1,27 +1,32 @@
-.class public final La33;
+.class public final synthetic La33;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/concurrent/Callable;
 
 
-# static fields
-.field public static final xwzp:La33;
+# instance fields
+.field public final synthetic cjea:Ljava/util/concurrent/CompletableFuture;
+
+.field public final synthetic mpow:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/util/concurrent/CompletableFuture;J)V
+    .locals 0
 
     .line 1
-    new-instance v0, La33;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, La33;->cjea:Ljava/util/concurrent/CompletableFuture;
+
     .line 5
     .line 6
-    sput-object v0, La33;->xwzp:La33;
+    iput-wide p2, p0, La33;->mpow:J
 
     .line 7
     .line 8
@@ -30,72 +35,41 @@
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 0
+.method public final call()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    if-ne p1, p0, :cond_0
+    iget-wide v0, p0, La33;->mpow:J
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 4
-    return p0
-
     .line 5
-    :cond_0
-    instance-of p0, p1, La33;
-
     .line 6
+    move-result-object v0
+
     .line 7
-    if-nez p0, :cond_1
+    iget-object p0, p0, La33;->cjea:Ljava/util/concurrent/CompletableFuture;
 
     .line 8
     .line 9
-    const/4 p0, 0x0
+    invoke-virtual {p0, v0}, Ljava/util/concurrent/CompletableFuture;->complete(Ljava/lang/Object;)Z
 
     .line 10
-    return p0
-
     .line 11
-    :cond_1
-    const/4 p0, 0x0
-
     .line 12
-    invoke-static {p0, p0}, Lqc3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result p0
 
     .line 13
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
     .line 14
     .line 15
-    move-result p0
-
     .line 16
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    filled-new-array {p0}, [Ljava/lang/Object;
-
-    .line 3
-    .line 4
-    .line 5
     move-result-object p0
 
-    .line 6
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
+    .line 17
+    return-object p0
 .end method

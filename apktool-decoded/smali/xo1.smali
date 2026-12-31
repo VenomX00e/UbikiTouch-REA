@@ -1,50 +1,49 @@
-.class public interface abstract Lxo1;
+.class public final Lxo1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lzo1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public rqym(Lgx0;)Z
+# instance fields
+.field public final bgdu:Z
+
+.field public final nvkl:F
+
+.field public final rqym:F
+
+.field public final tfhs:F
+
+.field public final xwzp:Landroid/graphics/Bitmap;
+
+
+# direct methods
+.method public constructor <init>(Landroid/graphics/Bitmap;FFFZ)V
     .locals 0
 
     .line 1
-    invoke-interface {p1, p0}, Lgx0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    iput-object p1, p0, Lxo1;->xwzp:Landroid/graphics/Bitmap;
 
     .line 5
-    check-cast p0, Ljava/lang/Boolean;
-
     .line 6
-    .line 7
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    iput p2, p0, Lxo1;->rqym:F
 
+    .line 7
     .line 8
+    iput p3, p0, Lxo1;->nvkl:F
+
     .line 9
     .line 10
-    move-result p0
+    iput p4, p0, Lxo1;->tfhs:F
 
     .line 11
-    return p0
-.end method
+    .line 12
+    iput-boolean p5, p0, Lxo1;->bgdu:Z
 
-.method public xwzp(Lux0;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    invoke-interface {p1, p2, p0}, Lux0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
+    .line 13
+    .line 14
+    return-void
 .end method

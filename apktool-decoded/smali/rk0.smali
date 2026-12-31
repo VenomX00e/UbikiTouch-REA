@@ -1,333 +1,258 @@
 .class public final Lrk0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lpx1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+
+# static fields
+.field public static final tfhs:Lqx1;
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/Object;
+.field public nvkl:F
 
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Landroid/view/WindowManager$LayoutParams;
+.field public rqym:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Landroid/view/WindowManager$LayoutParams;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p3, p0, Lrk0;->cjea:I
+    new-instance v0, Lrk0;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lrk0;->a:Ljava/lang/Object;
+    invoke-direct {v0}, Lrk0;-><init>()V
 
     .line 4
     .line 5
-    iput-object p2, p0, Lrk0;->mpow:Landroid/view/WindowManager$LayoutParams;
+    .line 6
+    const/16 v1, 0x100
+
+    .line 7
+    .line 8
+    invoke-static {v1, v0}, Lqx1;->xwzp(ILpx1;)Lqx1;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    sput-object v0, Lrk0;->tfhs:Lqx1;
+
+    .line 13
+    .line 14
+    const/high16 v1, 0x3f000000    # 0.5f
+
+    .line 15
+    .line 16
+    iput v1, v0, Lqx1;->cjea:F
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lpx1;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput v0, p0, Lrk0;->rqym:F
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput v0, p0, Lrk0;->nvkl:F
 
     .line 8
     .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onGlobalLayout()V
+.method public final equals(Ljava/lang/Object;)Z
     .locals 4
 
     .line 1
-    iget v0, p0, Lrk0;->cjea:I
+    const/4 v0, 0x0
+
+    .line 2
+    if-nez p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    const/4 v1, 0x1
+
+    .line 6
+    if-ne p0, p1, :cond_1
+
+    .line 7
+    .line 8
+    return v1
+
+    .line 9
+    :cond_1
+    instance-of v2, p1, Lrk0;
+
+    .line 10
+    .line 11
+    if-eqz v2, :cond_2
+
+    .line 12
+    .line 13
+    check-cast p1, Lrk0;
+
+    .line 14
+    .line 15
+    iget v2, p0, Lrk0;->rqym:F
+
+    .line 16
+    .line 17
+    iget v3, p1, Lrk0;->rqym:F
+
+    .line 18
+    .line 19
+    cmpl-float v2, v2, v3
+
+    .line 20
+    .line 21
+    if-nez v2, :cond_2
+
+    .line 22
+    .line 23
+    iget p0, p0, Lrk0;->nvkl:F
+
+    .line 24
+    .line 25
+    iget p1, p1, Lrk0;->nvkl:F
+
+    .line 26
+    .line 27
+    cmpl-float p0, p0, p1
+
+    .line 28
+    .line 29
+    if-nez p0, :cond_2
+
+    .line 30
+    .line 31
+    return v1
+
+    .line 32
+    :cond_2
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lrk0;->rqym:F
 
     .line 2
     .line 3
-    iget-object v1, p0, Lrk0;->mpow:Landroid/view/WindowManager$LayoutParams;
+    invoke-static {v0}, Ljava/lang/Float;->floatToIntBits(F)I
 
     .line 4
     .line 5
-    iget-object v2, p0, Lrk0;->a:Ljava/lang/Object;
-
     .line 6
+    move-result v0
+
     .line 7
-    packed-switch v0, :pswitch_data_0
+    iget p0, p0, Lrk0;->nvkl:F
 
     .line 8
     .line 9
-    .line 10
-    check-cast v2, Lzh3;
+    invoke-static {p0}, Ljava/lang/Float;->floatToIntBits(F)I
 
+    .line 10
     .line 11
     .line 12
-    iget-object v0, v2, Lzh3;->mpow:Landroid/view/View;
+    move-result p0
 
     .line 13
-    .line 14
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+    xor-int/2addr p0, v0
 
+    .line 14
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iget v1, p0, Lrk0;->rqym:F
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    .line 11
+    const-string v1, "x"
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 14
     .line 15
     .line 16
-    .line 17
-    move-result v0
+    iget p0, p0, Lrk0;->nvkl:F
 
+    .line 17
     .line 18
-    iput v0, v2, Lzh3;->d:I
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
     .line 19
     .line 20
-    iget-object v0, v2, Lzh3;->mpow:Landroid/view/View;
-
     .line 21
-    .line 22
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 22
     .line 23
     .line 24
+    move-result-object p0
+
     .line 25
-    move-result v0
+    return-object p0
+.end method
 
-    .line 26
-    iput v0, v2, Lzh3;->e:I
+.method public final xwzp()Lpx1;
+    .locals 0
 
-    .line 27
-    .line 28
-    iget v3, v2, Lzh3;->d:I
+    .line 1
+    new-instance p0, Lrk0;
 
-    .line 29
-    .line 30
-    invoke-virtual {v2, v3, v0, v1}, Lzh3;->cjea(IILandroid/view/WindowManager$LayoutParams;)V
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lrk0;-><init>()V
 
-    .line 31
-    .line 32
-    .line 33
-    iget-object v0, v2, Lzh3;->mpow:Landroid/view/View;
-
-    .line 34
-    .line 35
-    invoke-static {v0, v1}, Lqk;->d0(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object v0, v2, Lzh3;->mpow:Landroid/view/View;
-
-    .line 39
-    .line 40
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v0
-
-    .line 44
-    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    .line 45
-    .line 46
-    .line 47
-    iget-object p0, v2, Lzh3;->nvkl:Landroid/view/WindowManager;
-
-    .line 48
-    .line 49
-    iget-object v0, v2, Lzh3;->mpow:Landroid/view/View;
-
-    .line 50
-    .line 51
-    invoke-static {p0, v0, v1}, Lqk;->j0(Landroid/view/WindowManager;Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 52
-    .line 53
-    .line 54
-    return-void
-
-    .line 55
-    :pswitch_0
-    check-cast v2, Lbe2;
-
-    .line 56
-    .line 57
-    iget-object v0, v2, Lbe2;->mpow:Landroid/view/View;
-
-    .line 58
-    .line 59
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
-
-    .line 60
-    .line 61
-    .line 62
-    move-result v0
-
-    .line 63
-    iput v0, v2, Lbe2;->x:I
-
-    .line 64
-    .line 65
-    iget-object v0, v2, Lbe2;->mpow:Landroid/view/View;
-
-    .line 66
-    .line 67
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result v0
-
-    .line 71
-    iput v0, v2, Lbe2;->y:I
-
-    .line 72
-    .line 73
-    iget v3, v2, Lbe2;->x:I
-
-    .line 74
-    .line 75
-    invoke-virtual {v2, v3, v0, v1}, Lbe2;->i(IILandroid/view/WindowManager$LayoutParams;)V
-
-    .line 76
-    .line 77
-    .line 78
-    iget-object v0, v2, Lbe2;->mpow:Landroid/view/View;
-
-    .line 79
-    .line 80
-    invoke-static {v0, v1}, Lqk;->d0(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 81
-    .line 82
-    .line 83
-    iget-object v0, v2, Lbe2;->mpow:Landroid/view/View;
-
-    .line 84
-    .line 85
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    .line 86
-    .line 87
-    .line 88
-    move-result-object v0
-
-    .line 89
-    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    .line 90
-    .line 91
-    .line 92
-    iget-object p0, v2, Lbe2;->nvkl:Landroid/view/WindowManager;
-
-    .line 93
-    .line 94
-    iget-object v0, v2, Lbe2;->mpow:Landroid/view/View;
-
-    .line 95
-    .line 96
-    invoke-static {p0, v0, v1}, Lqk;->j0(Landroid/view/WindowManager;Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 97
-    .line 98
-    .line 99
-    return-void
-
-    .line 100
-    :pswitch_1
-    check-cast v2, Lsk0;
-
-    .line 101
-    .line 102
-    iget-object v0, v2, Lsk0;->mpow:Landroid/view/View;
-
-    .line 103
-    .line 104
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
-
-    .line 105
-    .line 106
-    .line 107
-    move-result v0
-
-    .line 108
-    iput v0, v2, Lsk0;->o:I
-
-    .line 109
-    .line 110
-    iget-object v0, v2, Lsk0;->mpow:Landroid/view/View;
-
-    .line 111
-    .line 112
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    .line 113
-    .line 114
-    .line 115
-    move-result v0
-
-    .line 116
-    iput v0, v2, Lsk0;->p:I
-
-    .line 117
-    .line 118
-    iget v3, v2, Lsk0;->o:I
-
-    .line 119
-    .line 120
-    invoke-virtual {v2, v3, v0, v1}, Lsk0;->e(IILandroid/view/WindowManager$LayoutParams;)V
-
-    .line 121
-    .line 122
-    .line 123
-    iget-object v0, v2, Lsk0;->mpow:Landroid/view/View;
-
-    .line 124
-    .line 125
-    invoke-static {v0, v1}, Lqk;->d0(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 126
-    .line 127
-    .line 128
-    iget-object v0, v2, Lsk0;->mpow:Landroid/view/View;
-
-    .line 129
-    .line 130
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    .line 131
-    .line 132
-    .line 133
-    move-result-object v0
-
-    .line 134
-    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    .line 135
-    .line 136
-    .line 137
-    iget-object p0, v2, Lsk0;->nvkl:Landroid/view/WindowManager;
-
-    .line 138
-    .line 139
-    iget-object v0, v2, Lsk0;->mpow:Landroid/view/View;
-
-    .line 140
-    .line 141
-    invoke-static {p0, v0, v1}, Lqk;->j0(Landroid/view/WindowManager;Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 142
-    .line 143
-    .line 144
-    return-void
-
-    .line 145
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
 .end method

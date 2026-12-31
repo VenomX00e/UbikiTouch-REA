@@ -1,28 +1,24 @@
 .class public final enum Lob1;
 .super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final enum a:Lob1;
-
-.field public static final synthetic b:[Lob1;
-
 .field public static final enum cjea:Lob1;
 
-.field public static final enum mpow:Lob1;
+.field public static final synthetic mpow:[Lob1;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 6
 
     .line 1
     new-instance v0, Lob1;
 
     .line 2
     .line 3
-    const-string v1, "InMeasureBlock"
+    const-string v1, "RIGHT"
 
     .line 4
     .line 5
@@ -42,7 +38,7 @@
 
     .line 12
     .line 13
-    const-string v2, "InLayoutBlock"
+    const-string v2, "LEFT"
 
     .line 14
     .line 15
@@ -54,46 +50,54 @@
     .line 17
     .line 18
     .line 19
-    sput-object v1, Lob1;->mpow:Lob1;
+    new-instance v2, Lob1;
 
     .line 20
     .line 21
-    new-instance v2, Lob1;
+    const-string v3, "ABOVE"
 
     .line 22
     .line 23
-    const-string v3, "NotUsed"
-
-    .line 24
-    .line 25
     const/4 v4, 0x2
 
-    .line 26
+    .line 24
     invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 25
+    .line 26
     .line 27
+    new-instance v3, Lob1;
+
     .line 28
     .line 29
-    sput-object v2, Lob1;->a:Lob1;
+    const-string v4, "BELOW"
 
     .line 30
     .line 31
-    filled-new-array {v0, v1, v2}, [Lob1;
+    const/4 v5, 0x3
 
     .line 32
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 33
     .line 34
-    move-result-object v0
-
     .line 35
-    sput-object v0, Lob1;->b:[Lob1;
+    filled-new-array {v0, v1, v2, v3}, [Lob1;
 
     .line 36
     .line 37
-    new-instance v0, Lej0;
-
     .line 38
+    move-result-object v0
+
     .line 39
+    sput-object v0, Lob1;->mpow:[Lob1;
+
+    .line 40
+    .line 41
+    new-instance v0, Lxj0;
+
+    .line 42
+    .line 43
     return-void
 .end method
 
@@ -124,7 +128,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lob1;->b:[Lob1;
+    sget-object v0, Lob1;->mpow:[Lob1;
 
     .line 2
     .line 3

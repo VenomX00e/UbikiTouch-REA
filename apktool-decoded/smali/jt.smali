@@ -1,19 +1,18 @@
-.class public final Ljt;
-.super Lz70;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Ljt;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lcy0;
 
 
 # instance fields
-.field public e:Lef1;
-
-.field public f:J
-
-.field public final synthetic g:Landroid/graphics/Shader;
+.field public final synthetic cjea:J
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/Shader;)V
-    .locals 2
+.method public synthetic constructor <init>(J)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -21,277 +20,96 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ljt;->g:Landroid/graphics/Shader;
+    iput-wide p1, p0, Ljt;->cjea:J
 
     .line 5
     .line 6
-    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
-
-    .line 7
-    .line 8
-    .line 9
-    .line 10
-    .line 11
-    iput-wide v0, p0, Ljt;->f:J
-
-    .line 12
-    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(FJLqd;)V
-    .locals 5
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-object v0, p4, Lqd;->nvkl:Ljava/lang/Object;
+    iget-wide v0, p0, Ljt;->cjea:J
 
     .line 2
     .line 3
-    check-cast v0, Landroid/graphics/Paint;
+    check-cast p1, Lkt;
 
     .line 4
     .line 5
-    iget-object v1, p0, Ljt;->e:Lef1;
+    iget-object p0, p1, Lkt;->rqym:Lcy0;
 
     .line 6
     .line 7
-    const/4 v2, 0x0
+    if-nez p0, :cond_0
 
     .line 8
-    if-eqz v1, :cond_0
-
     .line 9
+    goto :goto_1
+
     .line 10
-    iget-wide v3, p0, Ljt;->f:J
+    :cond_0
+    iget-object p1, p1, Lkt;->xwzp:Ltu;
 
     .line 11
     .line 12
-    invoke-static {v3, v4, p2, p3}, Ldv2;->xwzp(JJ)Z
+    if-eqz p1, :cond_1
 
     .line 13
     .line 14
+    :try_start_0
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
     .line 15
-    move-result v3
-
     .line 16
-    if-nez v3, :cond_3
-
     .line 17
+    move-result-object v0
+
     .line 18
-    :cond_0
-    invoke-static {p2, p3}, Ldv2;->nvkl(J)Z
+    invoke-interface {p0, v0}, Lcy0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 19
     .line 20
     .line 21
-    move-result v1
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 22
-    if-eqz v1, :cond_1
+    goto :goto_0
 
     .line 23
+    :catchall_0
+    move-exception p0
+
     .line 24
-    iput-object v2, p0, Ljt;->e:Lef1;
+    new-instance v0, Ldj2;
 
     .line 25
     .line 26
-    const-wide p2, 0x7fc000007fc00000L    # 2.247117487993712E307
+    invoke-direct {v0, p0}, Ldj2;-><init>(Ljava/lang/Throwable;)V
 
     .line 27
     .line 28
     .line 29
-    .line 30
-    .line 31
-    iput-wide p2, p0, Ljt;->f:J
+    move-object p0, v0
 
+    .line 30
+    :goto_0
+    invoke-virtual {p1, p0}, Ltu;->resumeWith(Ljava/lang/Object;)V
+
+    .line 31
     .line 32
     .line 33
-    move-object v1, v2
+    :cond_1
+    :goto_1
+    sget-object p0, Lwc3;->xwzp:Lwc3;
 
     .line 34
-    goto :goto_0
-
     .line 35
-    :cond_1
-    iget-object v1, p0, Ljt;->e:Lef1;
-
-    .line 36
-    .line 37
-    if-nez v1, :cond_2
-
-    .line 38
-    .line 39
-    new-instance v1, Lef1;
-
-    .line 40
-    .line 41
-    const/16 v3, 0x1d
-
-    .line 42
-    .line 43
-    const/4 v4, 0x0
-
-    .line 44
-    invoke-direct {v1, v3, v4}, Lef1;-><init>(IZ)V
-
-    .line 45
-    .line 46
-    .line 47
-    iput-object v1, p0, Ljt;->e:Lef1;
-
-    .line 48
-    .line 49
-    :cond_2
-    iget-object v3, p0, Ljt;->g:Landroid/graphics/Shader;
-
-    .line 50
-    .line 51
-    iput-object v3, v1, Lef1;->mpow:Ljava/lang/Object;
-
-    .line 52
-    .line 53
-    iput-object v1, p0, Ljt;->e:Lef1;
-
-    .line 54
-    .line 55
-    iput-wide p2, p0, Ljt;->f:J
-
-    .line 56
-    .line 57
-    :cond_3
-    :goto_0
-    invoke-virtual {p4}, Lqd;->a()J
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-wide p2
-
-    .line 61
-    sget-wide v3, Lxy;->rqym:J
-
-    .line 62
-    .line 63
-    invoke-static {p2, p3, v3, v4}, Lxy;->nvkl(JJ)Z
-
-    .line 64
-    .line 65
-    .line 66
-    move-result p0
-
-    .line 67
-    if-nez p0, :cond_4
-
-    .line 68
-    .line 69
-    invoke-virtual {p4, v3, v4}, Lqd;->k(J)V
-
-    .line 70
-    .line 71
-    .line 72
-    :cond_4
-    iget-object p0, p4, Lqd;->tfhs:Ljava/lang/Object;
-
-    .line 73
-    .line 74
-    check-cast p0, Landroid/graphics/Shader;
-
-    .line 75
-    .line 76
-    if-eqz v1, :cond_5
-
-    .line 77
-    .line 78
-    iget-object p2, v1, Lef1;->mpow:Ljava/lang/Object;
-
-    .line 79
-    .line 80
-    check-cast p2, Landroid/graphics/Shader;
-
-    .line 81
-    .line 82
-    goto :goto_1
-
-    .line 83
-    :cond_5
-    move-object p2, v2
-
-    .line 84
-    :goto_1
-    invoke-static {p0, p2}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 85
-    .line 86
-    .line 87
-    move-result p0
-
-    .line 88
-    if-nez p0, :cond_7
-
-    .line 89
-    .line 90
-    if-eqz v1, :cond_6
-
-    .line 91
-    .line 92
-    iget-object p0, v1, Lef1;->mpow:Ljava/lang/Object;
-
-    .line 93
-    .line 94
-    move-object v2, p0
-
-    .line 95
-    check-cast v2, Landroid/graphics/Shader;
-
-    .line 96
-    .line 97
-    :cond_6
-    iput-object v2, p4, Lqd;->tfhs:Ljava/lang/Object;
-
-    .line 98
-    .line 99
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
-
-    .line 100
-    .line 101
-    .line 102
-    :cond_7
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
-
-    .line 103
-    .line 104
-    .line 105
-    move-result p0
-
-    .line 106
-    int-to-float p0, p0
-
-    .line 107
-    const/high16 p2, 0x437f0000    # 255.0f
-
-    .line 108
-    .line 109
-    div-float/2addr p0, p2
-
-    .line 110
-    cmpg-float p0, p0, p1
-
-    .line 111
-    .line 112
-    if-nez p0, :cond_8
-
-    .line 113
-    .line 114
-    return-void
-
-    .line 115
-    :cond_8
-    invoke-virtual {p4, p1}, Lqd;->i(F)V
-
-    .line 116
-    .line 117
-    .line 118
-    return-void
+    return-object p0
 .end method

@@ -1,195 +1,129 @@
 .class public final Lim;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Ljx2;
+.implements Loy2;
 
 
 # instance fields
-.field public final synthetic a:Lmm;
-
 .field public final synthetic cjea:I
 
-.field public final synthetic mpow:I
+.field public final synthetic mpow:Lpm;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lmm;II)V
+.method public synthetic constructor <init>(Lpm;I)V
     .locals 0
 
     .line 1
-    iput p3, p0, Lim;->cjea:I
+    iput p2, p0, Lim;->cjea:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lim;->a:Lmm;
+    iput-object p1, p0, Lim;->mpow:Lpm;
 
     .line 4
     .line 5
-    iput p2, p0, Lim;->mpow:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final rqym(FLef;)V
-    .locals 2
+.method public final xwzp(Lgf;)V
+    .locals 1
 
     .line 1
     iget p1, p0, Lim;->cjea:I
 
     .line 2
     .line 3
-    iget v0, p0, Lim;->mpow:I
+    iget-object p0, p0, Lim;->mpow:Lpm;
 
     .line 4
     .line 5
-    iget-object v1, p0, Lim;->a:Lmm;
+    const/4 v0, -0x1
 
     .line 6
-    .line 7
     packed-switch p1, :pswitch_data_0
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    iget-object p1, v1, Lz50;->a:Lx3;
+    iget-object p1, p0, Ld60;->a:Lqm;
 
+    .line 10
     .line 11
-    .line 12
     if-eqz p1, :cond_0
 
+    .line 12
     .line 13
-    .line 14
-    iget v1, p2, Lef;->xwzp:F
+    invoke-virtual {p1, v0}, Lqm;->a(I)V
 
+    .line 14
     .line 15
     .line 16
-    float-to-int v1, v1
+    :cond_0
+    iget-object p1, p0, Lpm;->x:Landroid/graphics/Point;
 
     .line 17
-    iget-object p1, p1, Lx3;->a:Ljava/lang/Object;
-
     .line 18
+    iput v0, p1, Landroid/graphics/Point;->x:I
+
     .line 19
-    check-cast p1, Ly63;
-
     .line 20
-    .line 21
-    invoke-virtual {p1, v1}, Ly63;->setTrackerPositionY(I)V
+    iput v0, p1, Landroid/graphics/Point;->y:I
 
+    .line 21
     .line 22
+    invoke-virtual {p0}, Lpm;->cjea()V
+
     .line 23
     .line 24
-    :cond_0
-    int-to-float p1, v0
-
     .line 25
-    iget v0, p2, Lef;->rqym:F
+    return-void
 
     .line 26
+    :pswitch_0
+    iget-object p1, p0, Ld60;->a:Lqm;
+
     .line 27
-    invoke-virtual {p2, p1, v0}, Lef;->rqym(FF)Z
-
     .line 28
-    .line 29
-    .line 30
-    move-result p1
-
-    .line 31
     if-eqz p1, :cond_1
 
+    .line 29
+    .line 30
+    invoke-virtual {p1, v0}, Lqm;->a(I)V
+
+    .line 31
     .line 32
     .line 33
-    invoke-virtual {p2}, Lef;->a()V
+    :cond_1
+    iget-object p1, p0, Lpm;->x:Landroid/graphics/Point;
 
     .line 34
     .line 35
-    .line 36
-    invoke-virtual {p2, p0}, Lef;->mpow(Ljx2;)V
+    iput v0, p1, Landroid/graphics/Point;->x:I
 
+    .line 36
     .line 37
+    iput v0, p1, Landroid/graphics/Point;->y:I
+
     .line 38
     .line 39
-    :cond_1
-    return-void
+    invoke-virtual {p0}, Lpm;->cjea()V
 
     .line 40
-    :pswitch_0
-    iget-object p1, v1, Lz50;->a:Lx3;
-
     .line 41
     .line 42
-    if-eqz p1, :cond_2
-
-    .line 43
-    .line 44
-    iget v1, p2, Lef;->xwzp:F
-
-    .line 45
-    .line 46
-    float-to-int v1, v1
-
-    .line 47
-    iget-object p1, p1, Lx3;->a:Ljava/lang/Object;
-
-    .line 48
-    .line 49
-    check-cast p1, Ly63;
-
-    .line 50
-    .line 51
-    invoke-virtual {p1, v1}, Ly63;->setTrackerPositionX(I)V
-
-    .line 52
-    .line 53
-    .line 54
-    :cond_2
-    int-to-float p1, v0
-
-    .line 55
-    iget v0, p2, Lef;->rqym:F
-
-    .line 56
-    .line 57
-    invoke-virtual {p2, p1, v0}, Lef;->rqym(FF)Z
-
-    .line 58
-    .line 59
-    .line 60
-    move-result p1
-
-    .line 61
-    if-eqz p1, :cond_3
-
-    .line 62
-    .line 63
-    invoke-virtual {p2}, Lef;->a()V
-
-    .line 64
-    .line 65
-    .line 66
-    invoke-virtual {p2, p0}, Lef;->mpow(Ljx2;)V
-
-    .line 67
-    .line 68
-    .line 69
-    :cond_3
     return-void
 
-    .line 70
-    nop
-
-    .line 71
+    .line 43
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

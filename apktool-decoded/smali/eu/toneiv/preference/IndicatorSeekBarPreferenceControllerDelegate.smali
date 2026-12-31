@@ -1,9 +1,9 @@
 .class public Leu/toneiv/preference/IndicatorSeekBarPreferenceControllerDelegate;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lzx1;
+.implements Lwy1;
 .implements Landroid/view/View$OnClickListener;
 
 
@@ -1230,7 +1230,7 @@
 
     .line 206
     .line 207
-    invoke-virtual {p1, p0}, Lcom/warkiz/widget/IndicatorSeekBar;->setOnSeekChangeListener(Lzx1;)V
+    invoke-virtual {p1, p0}, Lcom/warkiz/widget/IndicatorSeekBar;->setOnSeekChangeListener(Lwy1;)V
 
     .line 208
     .line 209
@@ -1304,11 +1304,11 @@
     return-void
 .end method
 
-.method public onSeeking(Lto2;)V
+.method public onSeeking(Lxp2;)V
     .locals 3
 
     .line 1
-    iget p1, p1, Lto2;->xwzp:I
+    iget p1, p1, Lxp2;->xwzp:I
 
     .line 2
     .line 3

@@ -1,24 +1,72 @@
 .class public final Lhh2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 0
+# direct methods
+.method public static xwzp(Lzy0;)Ljava/lang/String;
+    .locals 1
 
     .line 1
-    new-instance p0, Lgh2;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, Lgh2;-><init>(Ljava/lang/Runnable;)V
-
     .line 4
+    move-result-object p0
+
     .line 5
+    invoke-virtual {p0}, Ljava/lang/Class;->getGenericInterfaces()[Ljava/lang/reflect/Type;
+
     .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    const/4 v0, 0x0
+
+    .line 10
+    aget-object p0, p0, v0
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    const-string v0, "kotlin.jvm.functions."
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    if-eqz v0, :cond_0
+
+    .line 23
+    .line 24
+    const/16 v0, 0x15
+
+    .line 25
+    .line 26
+    invoke-virtual {p0, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    :cond_0
     return-object p0
 .end method

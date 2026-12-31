@@ -1,450 +1,503 @@
-.class public abstract Lvv2;
+.class public final Lvv2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public nvkl:Z
+.field public a:Landroid/os/PersistableBundle;
 
-.field public rqym:J
+.field public bgdu:Ljava/lang/String;
 
-.field public tfhs:I
+.field public cjea:Landroidx/core/graphics/drawable/IconCompat;
 
-.field public xwzp:Lzv2;
+.field public mpow:I
+
+.field public nvkl:[Landroid/content/Intent;
+
+.field public rqym:Ljava/lang/String;
+
+.field public tfhs:Ljava/lang/String;
+
+.field public xwzp:Landroid/content/Context;
 
 
-# direct methods
-.method public constructor <init>(JLzv2;)V
-    .locals 7
+# virtual methods
+.method public final rqym()Landroid/content/pm/ShortcutInfo;
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lhh0;->c()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p3, p0, Lvv2;->xwzp:Lzv2;
+    iget-object v0, p0, Lvv2;->xwzp:Landroid/content/Context;
 
     .line 5
     .line 6
-    iput-wide p1, p0, Lvv2;->rqym:J
+    iget-object v1, p0, Lvv2;->rqym:Ljava/lang/String;
 
     .line 7
     .line 8
-    sget-object p3, Lbw2;->xwzp:Lgm2;
+    invoke-static {v0, v1}, Lhh0;->rqym(Landroid/content/Context;Ljava/lang/String;)Landroid/content/pm/ShortcutInfo$Builder;
 
     .line 9
     .line 10
-    const-wide/16 v0, 0x0
-
     .line 11
+    move-result-object v0
+
     .line 12
-    cmp-long p3, p1, v0
+    iget-object v1, p0, Lvv2;->tfhs:Ljava/lang/String;
 
     .line 13
     .line 14
-    if-eqz p3, :cond_3
+    invoke-static {v0, v1}, Lhh0;->nvkl(Landroid/content/pm/ShortcutInfo$Builder;Ljava/lang/String;)Landroid/content/pm/ShortcutInfo$Builder;
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Lvv2;->tfhs()Lzv2;
-
     .line 17
-    .line 18
-    .line 19
-    move-result-object p3
+    move-result-object v0
 
+    .line 18
+    iget-object v1, p0, Lvv2;->nvkl:[Landroid/content/Intent;
+
+    .line 19
     .line 20
-    iget-wide v2, p3, Lzv2;->a:J
+    invoke-static {v0, v1}, Lhh0;->tfhs(Landroid/content/pm/ShortcutInfo$Builder;[Landroid/content/Intent;)Landroid/content/pm/ShortcutInfo$Builder;
 
     .line 21
     .line 22
-    iget-object v4, p3, Lzv2;->b:[J
-
     .line 23
+    move-result-object v0
+
     .line 24
-    if-eqz v4, :cond_0
+    iget-object v1, p0, Lvv2;->cjea:Landroidx/core/graphics/drawable/IconCompat;
 
     .line 25
     .line 26
-    const/4 p1, 0x0
+    if-eqz v1, :cond_0
 
     .line 27
-    aget-wide p1, v4, p1
-
     .line 28
-    .line 29
-    goto :goto_1
+    iget-object v2, p0, Lvv2;->xwzp:Landroid/content/Context;
 
+    .line 29
     .line 30
-    :cond_0
-    iget-wide v4, p3, Lzv2;->mpow:J
+    invoke-virtual {v1, v2}, Landroidx/core/graphics/drawable/IconCompat;->mpow(Landroid/content/Context;)Landroid/graphics/drawable/Icon;
 
     .line 31
     .line 32
-    cmp-long v6, v4, v0
-
     .line 33
+    move-result-object v1
+
     .line 34
-    if-eqz v6, :cond_1
+    invoke-static {v0, v1}, Lhh0;->f(Landroid/content/pm/ShortcutInfo$Builder;Landroid/graphics/drawable/Icon;)V
 
     .line 35
     .line 36
-    invoke-static {v4, v5}, Ljava/lang/Long;->numberOfTrailingZeros(J)I
-
     .line 37
+    :cond_0
+    iget-object v1, p0, Lvv2;->bgdu:Ljava/lang/String;
+
     .line 38
     .line 39
-    move-result p1
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     .line 40
-    :goto_0
-    int-to-long p1, p1
-
     .line 41
-    add-long/2addr p1, v2
-
     .line 42
-    goto :goto_1
+    move-result v1
 
     .line 43
-    :cond_1
-    iget-wide v4, p3, Lzv2;->cjea:J
+    if-nez v1, :cond_1
 
     .line 44
     .line 45
-    cmp-long p3, v4, v0
+    iget-object v1, p0, Lvv2;->bgdu:Ljava/lang/String;
 
     .line 46
     .line 47
-    if-eqz p3, :cond_2
+    invoke-static {v0, v1}, Lhh0;->h(Landroid/content/pm/ShortcutInfo$Builder;Ljava/lang/String;)V
 
     .line 48
     .line 49
-    const-wide/16 p1, 0x40
-
     .line 50
+    :cond_1
+    const/4 v1, 0x0
+
     .line 51
-    add-long/2addr v2, p1
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     .line 52
-    invoke-static {v4, v5}, Ljava/lang/Long;->numberOfTrailingZeros(J)I
-
     .line 53
     .line 54
+    move-result v1
+
     .line 55
-    move-result p1
+    if-nez v1, :cond_2
 
     .line 56
-    goto :goto_0
-
     .line 57
-    :cond_2
-    :goto_1
-    sget-object p3, Lbw2;->nvkl:Ljava/lang/Object;
+    invoke-static {v0}, Lhh0;->d(Landroid/content/pm/ShortcutInfo$Builder;)V
 
     .line 58
     .line 59
-    monitor-enter p3
-
     .line 60
-    :try_start_0
-    sget-object v0, Lbw2;->cjea:Lne;
+    :cond_2
+    iget v1, p0, Lvv2;->mpow:I
 
     .line 61
     .line 62
-    invoke-virtual {v0, p1, p2}, Lne;->b(J)I
+    invoke-static {v0, v1}, Lhh0;->e(Landroid/content/pm/ShortcutInfo$Builder;I)V
 
     .line 63
     .line 64
     .line 65
-    move-result p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iget-object v1, p0, Lvv2;->a:Landroid/os/PersistableBundle;
 
     .line 66
-    monitor-exit p3
-
     .line 67
-    goto :goto_2
+    if-eqz v1, :cond_3
 
     .line 68
-    :catchall_0
-    move-exception p0
-
     .line 69
-    monitor-exit p3
+    invoke-static {v0, v1}, Lhh0;->g(Landroid/content/pm/ShortcutInfo$Builder;Landroid/os/PersistableBundle;)V
 
     .line 70
-    throw p0
-
     .line 71
-    :cond_3
-    const/4 p1, -0x1
-
     .line 72
-    :goto_2
-    iput p1, p0, Lvv2;->tfhs:I
+    :cond_3
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 73
     .line 74
-    return-void
-.end method
+    const/16 v2, 0x1d
 
-.method public static j(Lvv2;)V
-    .locals 1
+    .line 75
+    .line 76
+    if-lt v1, v2, :cond_4
 
-    .line 1
-    sget-object v0, Lbw2;->rqym:Ld82;
+    .line 77
+    .line 78
+    invoke-static {v0}, Lgt1;->k(Landroid/content/pm/ShortcutInfo$Builder;)V
 
-    .line 2
-    .line 3
-    invoke-virtual {v0, p0}, Ld82;->h(Ljava/lang/Object;)V
+    .line 79
+    .line 80
+    .line 81
+    goto :goto_0
 
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+    .line 82
+    :cond_4
+    iget-object v2, p0, Lvv2;->a:Landroid/os/PersistableBundle;
 
+    .line 83
+    .line 84
+    if-nez v2, :cond_5
 
-# virtual methods
-.method public a()I
-    .locals 0
+    .line 85
+    .line 86
+    new-instance v2, Landroid/os/PersistableBundle;
 
-    .line 1
-    const/4 p0, 0x0
+    .line 87
+    .line 88
+    invoke-direct {v2}, Landroid/os/PersistableBundle;-><init>()V
 
-    .line 2
-    return p0
-.end method
+    .line 89
+    .line 90
+    .line 91
+    iput-object v2, p0, Lvv2;->a:Landroid/os/PersistableBundle;
 
-.method public abstract b()Lgx0;
-.end method
+    .line 92
+    .line 93
+    :cond_5
+    iget-object v2, p0, Lvv2;->a:Landroid/os/PersistableBundle;
 
-.method public abstract bgdu()Lgx0;
-.end method
+    .line 94
+    .line 95
+    const-string v3, "extraLongLived"
 
-.method public final c()Lvv2;
-    .locals 2
+    .line 96
+    .line 97
+    const/4 v4, 0x0
 
-    .line 1
-    sget-object v0, Lbw2;->rqym:Ld82;
+    .line 98
+    invoke-virtual {v2, v3, v4}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ld82;->get()Ljava/lang/Object;
+    .line 99
+    .line 100
+    .line 101
+    iget-object p0, p0, Lvv2;->a:Landroid/os/PersistableBundle;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
+    .line 102
+    .line 103
+    invoke-static {v0, p0}, Lhh0;->g(Landroid/content/pm/ShortcutInfo$Builder;Landroid/os/PersistableBundle;)V
 
-    .line 7
-    check-cast v1, Lvv2;
+    .line 104
+    .line 105
+    .line 106
+    :goto_0
+    const/16 p0, 0x21
 
-    .line 8
-    .line 9
-    invoke-virtual {v0, p0}, Ld82;->h(Ljava/lang/Object;)V
+    .line 107
+    .line 108
+    if-lt v1, p0, :cond_6
 
-    .line 10
-    .line 11
-    .line 12
-    return-object v1
-.end method
+    .line 109
+    .line 110
+    invoke-static {v0}, La1;->tfhs(Landroid/content/pm/ShortcutInfo$Builder;)V
 
-.method public abstract cjea()Z
-.end method
+    .line 111
+    .line 112
+    .line 113
+    :cond_6
+    invoke-static {v0}, Lhh0;->bgdu(Landroid/content/pm/ShortcutInfo$Builder;)Landroid/content/pm/ShortcutInfo;
 
-.method public abstract d()V
-.end method
-
-.method public abstract e()V
-.end method
-
-.method public abstract f()V
-.end method
-
-.method public abstract g(Lsy2;)V
-.end method
-
-.method public final h()V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lvv2;->tfhs:I
-
-    .line 2
-    .line 3
-    if-ltz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-static {v0}, Lbw2;->n(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    const/4 v0, -0x1
-
-    .line 9
-    iput v0, p0, Lvv2;->tfhs:I
-
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public i()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lvv2;->h()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public k(Lzv2;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lvv2;->xwzp:Lzv2;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public l(J)V
-    .locals 0
-
-    .line 1
-    iput-wide p1, p0, Lvv2;->rqym:J
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public m(I)V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 2
-    .line 3
-    const-string p1, "Updating write count is not supported for this snapshot"
-
-    .line 4
-    .line 5
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw p0
-.end method
-
-.method public mpow()J
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Lvv2;->rqym:J
-
-    .line 2
-    .line 3
-    return-wide v0
-.end method
-
-.method public abstract n(Lgx0;)Lvv2;
-.end method
-
-.method public abstract nvkl()V
-.end method
-
-.method public rqym()V
-    .locals 3
-
-    .line 1
-    sget-object v0, Lbw2;->tfhs:Lzv2;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lvv2;->mpow()J
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide v1
-
-    .line 7
-    invoke-virtual {v0, v1, v2}, Lzv2;->rqym(J)Lzv2;
-
-    .line 8
-    .line 9
-    .line 10
+    .line 114
+    .line 115
+    .line 116
     move-result-object p0
 
-    .line 11
-    sput-object p0, Lbw2;->tfhs:Lzv2;
-
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public tfhs()Lzv2;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvv2;->xwzp:Lzv2;
-
-    .line 2
-    .line 3
+    .line 117
     return-object p0
 .end method
 
-.method public final xwzp()V
-    .locals 1
+.method public final xwzp(Landroid/content/Intent;)V
+    .locals 4
 
     .line 1
-    sget-object v0, Lbw2;->nvkl:Ljava/lang/Object;
+    iget-object v0, p0, Lvv2;->nvkl:[Landroid/content/Intent;
 
     .line 2
     .line 3
-    monitor-enter v0
+    array-length v1, v0
 
     .line 4
-    :try_start_0
-    invoke-virtual {p0}, Lvv2;->rqym()V
+    const/4 v2, 0x1
 
     .line 5
-    .line 6
-    .line 7
-    invoke-virtual {p0}, Lvv2;->i()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    sub-int/2addr v1, v2
 
+    .line 6
+    aget-object v0, v0, v1
+
+    .line 7
     .line 8
+    const-string v1, "android.intent.extra.shortcut.INTENT"
+
     .line 9
     .line 10
-    monitor-exit v0
+    invoke-virtual {p1, v1, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
 
     .line 11
-    return-void
-
     .line 12
-    :catchall_0
-    move-exception p0
-
     .line 13
-    monitor-exit v0
+    move-result-object v0
 
     .line 14
-    throw p0
+    iget-object v1, p0, Lvv2;->tfhs:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    invoke-virtual {v1}, Ljava/lang/String;->toString()Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    const-string v3, "android.intent.extra.shortcut.NAME"
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, v3, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 23
+    .line 24
+    .line 25
+    iget-object v0, p0, Lvv2;->cjea:Landroidx/core/graphics/drawable/IconCompat;
+
+    .line 26
+    .line 27
+    if-eqz v0, :cond_3
+
+    .line 28
+    .line 29
+    iget-object p0, p0, Lvv2;->xwzp:Landroid/content/Context;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0, p0}, Landroidx/core/graphics/drawable/IconCompat;->xwzp(Landroid/content/Context;)V
+
+    .line 32
+    .line 33
+    .line 34
+    iget v1, v0, Landroidx/core/graphics/drawable/IconCompat;->xwzp:I
+
+    .line 35
+    .line 36
+    if-eq v1, v2, :cond_2
+
+    .line 37
+    .line 38
+    const/4 v3, 0x2
+
+    .line 39
+    if-eq v1, v3, :cond_1
+
+    .line 40
+    .line 41
+    const/4 p0, 0x5
+
+    .line 42
+    if-ne v1, p0, :cond_0
+
+    .line 43
+    .line 44
+    iget-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->rqym:Ljava/lang/Object;
+
+    .line 45
+    .line 46
+    check-cast p0, Landroid/graphics/Bitmap;
+
+    .line 47
+    .line 48
+    invoke-static {p0, v2}, Landroidx/core/graphics/drawable/IconCompat;->rqym(Landroid/graphics/Bitmap;Z)Landroid/graphics/Bitmap;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p0
+
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_0
+    const-string p0, "Icon type not supported for intent shortcuts"
+
+    .line 54
+    .line 55
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-void
+
+    .line 59
+    :cond_1
+    :try_start_0
+    invoke-virtual {v0}, Landroidx/core/graphics/drawable/IconCompat;->bgdu()Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v1
+
+    .line 63
+    const/4 v2, 0x0
+
+    .line 64
+    invoke-virtual {p0, v1, v2}, Landroid/content/Context;->createPackageContext(Ljava/lang/String;I)Landroid/content/Context;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object p0
+
+    .line 68
+    const-string v1, "android.intent.extra.shortcut.ICON_RESOURCE"
+
+    .line 69
+    .line 70
+    iget v2, v0, Landroidx/core/graphics/drawable/IconCompat;->bgdu:I
+
+    .line 71
+    .line 72
+    invoke-static {p0, v2}, Landroid/content/Intent$ShortcutIconResource;->fromContext(Landroid/content/Context;I)Landroid/content/Intent$ShortcutIconResource;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p0
+
+    .line 76
+    invoke-virtual {p1, v1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
+    :try_end_0
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 77
+    .line 78
+    .line 79
+    return-void
+
+    .line 80
+    :catch_0
+    move-exception p0
+
+    .line 81
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 82
+    .line 83
+    iget-object v0, v0, Landroidx/core/graphics/drawable/IconCompat;->rqym:Ljava/lang/Object;
+
+    .line 84
+    .line 85
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 86
+    .line 87
+    const-string v2, "Can\'t find package "
+
+    .line 88
+    .line 89
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 93
+    .line 94
+    .line 95
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object v0
+
+    .line 99
+    invoke-direct {p1, v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 100
+    .line 101
+    .line 102
+    throw p1
+
+    .line 103
+    :cond_2
+    iget-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->rqym:Ljava/lang/Object;
+
+    .line 104
+    .line 105
+    check-cast p0, Landroid/graphics/Bitmap;
+
+    .line 106
+    .line 107
+    :goto_0
+    const-string v0, "android.intent.extra.shortcut.ICON"
+
+    .line 108
+    .line 109
+    invoke-virtual {p1, v0, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
+
+    .line 110
+    .line 111
+    .line 112
+    :cond_3
+    return-void
 .end method

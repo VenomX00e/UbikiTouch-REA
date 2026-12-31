@@ -1,46 +1,35 @@
-.class public final Lsp0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lsp0;
+.super Lzp1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lpp0;
+.implements Lk93;
 
 
-# instance fields
-.field public final nvkl:I
-
-.field public final rqym:I
-
-.field public final tfhs:Ljava/lang/String;
-
-.field public final xwzp:Ljava/util/ArrayList;
+# static fields
+.field public static final m:Lt80;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/ArrayList;IILjava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lt80;
 
     .line 2
     .line 3
+    const/4 v1, 0x6
+
     .line 4
-    iput-object p1, p0, Lsp0;->xwzp:Ljava/util/ArrayList;
+    invoke-direct {v0, v1}, Lt80;-><init>(I)V
 
     .line 5
     .line 6
-    iput p2, p0, Lsp0;->nvkl:I
-
     .line 7
+    sput-object v0, Lsp0;->m:Lt80;
+
     .line 8
-    iput p3, p0, Lsp0;->rqym:I
-
     .line 9
-    .line 10
-    iput-object p4, p0, Lsp0;->tfhs:Ljava/lang/String;
-
-    .line 11
-    .line 12
     return-void
 .end method

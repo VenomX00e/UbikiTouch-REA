@@ -1,6 +1,6 @@
 .class public Lcom/esotericsoftware/kryo/Kryo;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -77,7 +77,7 @@
 
 .field private registrationRequired:Z
 
-.field private strategy:Lv61;
+.field private strategy:Lu71;
 
 .field private streamFactory:Lcom/esotericsoftware/kryo/StreamFactory;
 
@@ -195,7 +195,7 @@
     .line 35
     .line 36
     .line 37
-    iput-object v1, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lv61;
+    iput-object v1, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lu71;
 
     .line 38
     .line 39
@@ -1042,7 +1042,7 @@
 
     .line 489
     .line 490
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 491
     .line 492
@@ -1271,7 +1271,7 @@
 
     .line 29
     .line 30
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 31
     .line 32
@@ -1284,7 +1284,7 @@
 
     .line 35
     .line 36
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 37
     .line 38
@@ -1323,7 +1323,7 @@
     :cond_0
     const-string p0, "serializerFactory cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 
@@ -1331,7 +1331,7 @@
     :cond_1
     const-string p0, "type cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1381,7 +1381,7 @@
     :cond_0
     const-string p0, "serializerClass cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 
@@ -1389,7 +1389,7 @@
     :cond_1
     const-string p0, "type cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -2518,7 +2518,7 @@
 
     .line 51
     .line 52
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 53
     .line 54
@@ -2653,11 +2653,11 @@
     return-object p0
 .end method
 
-.method public getInstantiatorStrategy()Lv61;
+.method public getInstantiatorStrategy()Lu71;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lv61;
+    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lu71;
 
     .line 2
     .line 3
@@ -3001,7 +3001,7 @@
     move-result-object p0
 
     .line 105
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 106
     .line 107
@@ -3018,7 +3018,7 @@
 
     .line 111
     .line 112
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 113
     .line 114
@@ -3118,7 +3118,7 @@
 
     .line 19
     .line 20
-    invoke-static {p1}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p1}, Ld52;->h(Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -3198,7 +3198,7 @@
 
     .line 32
     .line 33
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 34
     .line 35
@@ -3271,7 +3271,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {v0}, Lcom/esotericsoftware/kryo/Registration;->getInstantiator()Low1;
+    invoke-virtual {v0}, Lcom/esotericsoftware/kryo/Registration;->getInstantiator()Llx1;
 
     .line 6
     .line 7
@@ -3283,7 +3283,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p0, p1}, Lcom/esotericsoftware/kryo/Kryo;->newInstantiator(Ljava/lang/Class;)Low1;
+    invoke-virtual {p0, p1}, Lcom/esotericsoftware/kryo/Kryo;->newInstantiator(Ljava/lang/Class;)Llx1;
 
     .line 12
     .line 13
@@ -3291,13 +3291,13 @@
     move-result-object v1
 
     .line 15
-    invoke-virtual {v0, v1}, Lcom/esotericsoftware/kryo/Registration;->setInstantiator(Low1;)V
+    invoke-virtual {v0, v1}, Lcom/esotericsoftware/kryo/Registration;->setInstantiator(Llx1;)V
 
     .line 16
     .line 17
     .line 18
     :cond_0
-    invoke-interface {v1}, Low1;->newInstance()Ljava/lang/Object;
+    invoke-interface {v1}, Llx1;->newInstance()Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -3308,15 +3308,15 @@
     return-object p0
 .end method
 
-.method public newInstantiator(Ljava/lang/Class;)Low1;
+.method public newInstantiator(Ljava/lang/Class;)Llx1;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lv61;
+    iget-object p0, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lu71;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1}, Lv61;->newInstantiatorOf(Ljava/lang/Class;)Low1;
+    invoke-interface {p0, p1}, Lu71;->newInstantiatorOf(Ljava/lang/Class;)Llx1;
 
     .line 4
     .line 5
@@ -3409,7 +3409,7 @@
 
     .line 35
     .line 36
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 37
     .line 38
@@ -3744,7 +3744,7 @@
 
     .line 145
     .line 146
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 147
     .line 148
@@ -4037,7 +4037,7 @@
 
     .line 123
     .line 124
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 125
     .line 126
@@ -4050,7 +4050,7 @@
 
     .line 129
     .line 130
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 131
     .line 132
@@ -4218,7 +4218,7 @@
     :cond_8
     const-string p0, "serializer cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-object v0
 
@@ -4226,7 +4226,7 @@
     :cond_9
     const-string p0, "type cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-object v0
 
@@ -4234,7 +4234,7 @@
     :cond_a
     const-string p0, "input cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-object v0
 .end method
@@ -4615,7 +4615,7 @@
 
     .line 164
     .line 165
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 166
     .line 167
@@ -4628,7 +4628,7 @@
 
     .line 170
     .line 171
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 172
     .line 173
@@ -4849,7 +4849,7 @@
     :cond_c
     const-string p0, "serializer cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-object v0
 
@@ -4857,7 +4857,7 @@
     :cond_d
     const-string p0, "type cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-object v0
 
@@ -4865,7 +4865,7 @@
     :cond_e
     const-string p0, "input cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-object v0
 .end method
@@ -5073,7 +5073,7 @@
 
     .line 94
     .line 95
-    invoke-static {p1, p3, v0}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p3, v0}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 96
     .line 97
@@ -5156,7 +5156,7 @@
 
     .line 135
     .line 136
-    invoke-static {p1, p2, v0}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 137
     .line 138
@@ -5246,7 +5246,7 @@
 
     .line 21
     .line 22
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -5451,7 +5451,7 @@
 
     .line 76
     .line 77
-    invoke-static {v0, p0}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     .line 78
     .line 79
@@ -5459,7 +5459,7 @@
     move-result-object p0
 
     .line 81
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 82
     .line 83
@@ -5581,12 +5581,12 @@
     const-string p0, "id must be >= 0: "
 
     .line 93
-    invoke-static {p3, p0}, Lyv1;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p0}, Lvw1;->e(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     .line 94
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -5748,7 +5748,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -5781,7 +5781,7 @@
     :cond_0
     const-string p0, "serializer cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -5824,7 +5824,7 @@
 
     .line 12
     .line 13
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -5832,11 +5832,11 @@
     return-void
 .end method
 
-.method public setInstantiatorStrategy(Lv61;)V
+.method public setInstantiatorStrategy(Lu71;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lv61;
+    iput-object p1, p0, Lcom/esotericsoftware/kryo/Kryo;->strategy:Lu71;
 
     .line 2
     .line 3
@@ -5863,7 +5863,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -5944,7 +5944,7 @@
 
     .line 33
     .line 34
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 35
     .line 36
@@ -6324,7 +6324,7 @@
 
     .line 35
     .line 36
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 37
     .line 38
@@ -6613,7 +6613,7 @@
 
     .line 126
     .line 127
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 128
     .line 129
@@ -6875,7 +6875,7 @@
 
     .line 116
     .line 117
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 118
     .line 119
@@ -6888,7 +6888,7 @@
 
     .line 122
     .line 123
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 124
     .line 125
@@ -7019,7 +7019,7 @@
     :cond_5
     const-string p0, "serializer cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 
@@ -7027,7 +7027,7 @@
     :cond_6
     const-string p0, "object cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 
@@ -7035,7 +7035,7 @@
     :cond_7
     const-string p0, "output cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -7219,7 +7219,7 @@
     :cond_9
     const-string p0, "serializer cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 
@@ -7227,7 +7227,7 @@
     :cond_a
     const-string p0, "output cannot be null."
 
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -7546,7 +7546,7 @@
 
     .line 142
     .line 143
-    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 144
     .line 145
@@ -7692,7 +7692,7 @@
 
     .line 63
     .line 64
-    invoke-static {p3, p0, v3}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p3, p0, v3}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 65
     .line 66
@@ -7769,7 +7769,7 @@
 
     .line 102
     .line 103
-    invoke-static {p0, p1, v3}, Lrw2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1, v3}, Lwx2;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 104
     .line 105

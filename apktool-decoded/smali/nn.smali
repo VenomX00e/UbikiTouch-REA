@@ -1,456 +1,384 @@
-.class public abstract synthetic Lnn;
+.class public final Lnn;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final rqym:Ljava/util/HashMap;
+
+.field public final xwzp:Lmy;
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/app/NotificationChannel;)Ljava/lang/CharSequence;
+.method public constructor <init>(Lmy;Ljava/util/HashMap;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/app/NotificationChannel;->getName()Ljava/lang/CharSequence;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    iput-object p1, p0, Lnn;->xwzp:Lmy;
 
     .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic b(Landroid/view/autofill/AutofillValue;)Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/autofill/AutofillValue;->getTextValue()Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static synthetic bgdu(Ljava/lang/String;)Landroid/app/NotificationChannel;
-    .locals 3
-
-    .line 1
-    new-instance v0, Landroid/app/NotificationChannel;
-
-    .line 2
-    .line 3
-    const-string v1, "com.google.android.gms.availability"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x4
-
     .line 6
-    invoke-direct {v0, v1, p0, v2}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
+    iput-object p2, p0, Lnn;->rqym:Ljava/util/HashMap;
 
     .line 7
     .line 8
-    .line 9
-    return-object v0
+    return-void
 .end method
 
-.method public static bridge synthetic c()Ljava/lang/Class;
-    .locals 1
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    const-class v0, Ljava/lang/reflect/Executable;
+    if-ne p1, p0, :cond_0
 
     .line 2
     .line 3
-    return-object v0
-.end method
-
-.method public static synthetic cjea(Ljava/lang/String;Ljava/lang/CharSequence;I)Landroid/app/NotificationChannel;
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/app/NotificationChannel;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0, p1, p2}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
+    goto :goto_0
 
     .line 4
+    :cond_0
+    instance-of v0, p1, Lnn;
+
     .line 5
     .line 6
-    return-object v0
-.end method
-
-.method public static bridge synthetic d(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/reflect/Field;)Ljava/lang/invoke/MethodHandle;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Ljava/lang/invoke/MethodHandles$Lookup;->unreflectGetter(Ljava/lang/reflect/Field;)Ljava/lang/invoke/MethodHandle;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic e(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/reflect/Method;)Ljava/lang/invoke/MethodHandle;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Ljava/lang/invoke/MethodHandles$Lookup;->unreflect(Ljava/lang/reflect/Method;)Ljava/lang/invoke/MethodHandle;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic f()Ljava/lang/invoke/MethodHandles$Lookup;
-    .locals 1
-
-    .line 1
-    invoke-static {}, Ljava/lang/invoke/MethodHandles;->lookup()Ljava/lang/invoke/MethodHandles$Lookup;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    return-object v0
-.end method
-
-.method public static bridge synthetic g(Ljava/lang/Object;)Ljava/time/Duration;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/Duration;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic h(Ljava/lang/Object;)Ljava/time/Year;
-    .locals 0
-
-    .line 1
-    check-cast p0, Ljava/time/Year;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static synthetic i()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/app/NotificationChannel;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public static bridge synthetic j(Landroid/app/NotificationChannel;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/app/NotificationChannel;->setDescription(Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic k(Landroid/app/NotificationManager;Landroid/app/NotificationChannel;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic l(Landroid/graphics/Canvas;Landroid/graphics/RectF;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->clipOutRect(Landroid/graphics/RectF;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic m(Lcom/google/android/material/internal/CheckableImageButton;Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/widget/ImageButton;->setTooltipText(Ljava/lang/CharSequence;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic mpow(Ljava/lang/Object;)Landroid/view/autofill/AutofillId;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/view/autofill/AutofillId;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic n(Landroid/content/pm/PackageManager;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/content/pm/PackageManager;->isInstantApp()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static synthetic nvkl(Landroid/graphics/Path;JZ)Landroid/accessibilityservice/GestureDescription$StrokeDescription;
-    .locals 7
-
-    .line 1
-    new-instance v0, Landroid/accessibilityservice/GestureDescription$StrokeDescription;
-
-    .line 2
-    .line 3
-    const-wide/16 v2, 0x0
-
-    .line 4
-    .line 5
-    move-object v1, p0
-
-    .line 6
-    move-wide v4, p1
+    if-eqz v0, :cond_1
 
     .line 7
-    move v6, p3
-
     .line 8
-    invoke-direct/range {v0 .. v6}, Landroid/accessibilityservice/GestureDescription$StrokeDescription;-><init>(Landroid/graphics/Path;JJZ)V
+    check-cast p1, Lnn;
 
     .line 9
     .line 10
+    iget-object v0, p0, Lnn;->xwzp:Lmy;
+
     .line 11
-    return-object v0
-.end method
+    .line 12
+    iget-object v1, p1, Lnn;->xwzp:Lmy;
 
-.method public static bridge synthetic o(Landroid/graphics/Canvas;FFFF)Z
-    .locals 0
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    .line 1
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->clipOutRect(FFFF)Z
+    .line 15
+    .line 16
+    .line 17
+    move-result v0
 
-    .line 2
-    .line 3
-    .line 4
+    .line 18
+    if-eqz v0, :cond_1
+
+    .line 19
+    .line 20
+    iget-object p0, p0, Lnn;->rqym:Ljava/util/HashMap;
+
+    .line 21
+    .line 22
+    iget-object p1, p1, Lnn;->rqym:Ljava/util/HashMap;
+
+    .line 23
+    .line 24
+    invoke-interface {p0, p1}, Ljava/util/Map;->equals(Ljava/lang/Object;)Z
+
+    .line 25
+    .line 26
+    .line 27
     move-result p0
 
-    .line 5
+    .line 28
+    if-eqz p0, :cond_1
+
+    .line 29
+    .line 30
+    :goto_0
+    const/4 p0, 0x1
+
+    .line 31
+    return p0
+
+    .line 32
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 33
     return p0
 .end method
 
-.method public static bridge synthetic p(Landroid/graphics/Canvas;IIII)Z
-    .locals 0
+.method public final hashCode()I
+    .locals 2
 
     .line 1
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->clipOutRect(IIII)Z
+    iget-object v0, p0, Lnn;->xwzp:Lmy;
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic q(Landroid/graphics/Canvas;Landroid/graphics/Path;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->clipOutPath(Landroid/graphics/Path;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic r(Landroid/graphics/Canvas;Landroid/graphics/Rect;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->clipOutRect(Landroid/graphics/Rect;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic rqym(Landroid/accessibilityservice/GestureDescription$StrokeDescription;Landroid/graphics/Path;JZ)Landroid/accessibilityservice/GestureDescription$StrokeDescription;
-    .locals 7
-
-    .line 1
-    const-wide/16 v2, 0x0
-
-    .line 2
-    .line 3
-    move-object v0, p0
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 4
-    move-object v1, p1
-
     .line 5
-    move-wide v4, p2
-
     .line 6
-    move v6, p4
+    move-result v0
 
     .line 7
-    invoke-virtual/range {v0 .. v6}, Landroid/accessibilityservice/GestureDescription$StrokeDescription;->continueStroke(Landroid/graphics/Path;JJZ)Landroid/accessibilityservice/GestureDescription$StrokeDescription;
+    const v1, 0xf4243
 
     .line 8
     .line 9
     .line 10
-    move-result-object p0
+    xor-int/2addr v0, v1
 
     .line 11
+    mul-int/2addr v0, v1
+
+    .line 12
+    iget-object p0, p0, Lnn;->rqym:Ljava/util/HashMap;
+
+    .line 13
+    .line 14
+    invoke-interface {p0}, Ljava/util/Map;->hashCode()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    xor-int/2addr p0, v0
+
+    .line 19
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "SchedulerConfig{clock="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lnn;->xwzp:Lmy;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", values="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object p0, p0, Lnn;->rqym:Ljava/util/HashMap;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string p0, "}"
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
     return-object p0
 .end method
 
-.method public static bridge synthetic s(Landroid/graphics/Canvas;Landroid/graphics/RectF;)Z
-    .locals 0
+.method public final xwzp(Lz72;JI)J
+    .locals 8
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->clipOutRect(Landroid/graphics/RectF;)Z
+    iget-object v0, p0, Lnn;->xwzp:Lmy;
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic t(Landroid/view/autofill/AutofillValue;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/autofill/AutofillValue;->isDate()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic tfhs(Landroid/app/NotificationManager;)Landroid/app/NotificationChannel;
-    .locals 1
-
-    .line 1
-    const-string v0, "com.google.android.gms.availability"
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Landroid/app/NotificationManager;->getNotificationChannel(Ljava/lang/String;)Landroid/app/NotificationChannel;
+    invoke-interface {v0}, Lmy;->nvkl()J
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    move-result-wide v0
 
     .line 7
-    return-object p0
-.end method
+    sub-long/2addr p2, v0
 
-.method public static bridge synthetic u()Ljava/lang/Class;
-    .locals 1
+    .line 8
+    iget-object p0, p0, Lnn;->rqym:Ljava/util/HashMap;
 
-    .line 1
-    const-class v0, Ljava/lang/invoke/MethodHandle;
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    return-object v0
-.end method
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
 
-.method public static bridge synthetic v(Landroid/app/NotificationChannel;Ljava/lang/String;)V
-    .locals 0
+    .line 14
+    check-cast p0, Lon;
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/app/NotificationChannel;->setName(Ljava/lang/CharSequence;)V
+    .line 15
+    .line 16
+    iget-wide v0, p0, Lon;->xwzp:J
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 17
+    .line 18
+    add-int/lit8 p4, p4, -0x1
 
-.method public static bridge synthetic w(Landroid/app/NotificationManager;Landroid/app/NotificationChannel;)V
-    .locals 0
+    .line 19
+    .line 20
+    const-wide/16 v2, 0x1
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
+    .line 21
+    .line 22
+    cmp-long p1, v0, v2
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 23
+    .line 24
+    if-lez p1, :cond_0
 
-.method public static bridge synthetic xwzp(Landroid/app/NotificationChannel;)I
-    .locals 0
+    .line 25
+    .line 26
+    move-wide v2, v0
 
-    .line 1
-    invoke-virtual {p0}, Landroid/app/NotificationChannel;->getImportance()I
+    .line 27
+    goto :goto_0
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 28
+    :cond_0
+    const-wide/16 v2, 0x2
 
-    .line 5
-    return p0
+    .line 29
+    .line 30
+    :goto_0
+    const-wide v4, 0x40c3880000000000L    # 10000.0
+
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    invoke-static {v4, v5}, Ljava/lang/Math;->log(D)D
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-wide v4
+
+    .line 39
+    int-to-long v6, p4
+
+    .line 40
+    mul-long/2addr v2, v6
+
+    .line 41
+    long-to-double v2, v2
+
+    .line 42
+    invoke-static {v2, v3}, Ljava/lang/Math;->log(D)D
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-wide v2
+
+    .line 46
+    div-double/2addr v4, v2
+
+    .line 47
+    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+
+    .line 48
+    .line 49
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->max(DD)D
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-wide v2
+
+    .line 53
+    const-wide/high16 v4, 0x4008000000000000L    # 3.0
+
+    .line 54
+    .line 55
+    int-to-double v6, p4
+
+    .line 56
+    invoke-static {v4, v5, v6, v7}, Ljava/lang/Math;->pow(DD)D
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-wide v4
+
+    .line 60
+    long-to-double v0, v0
+
+    .line 61
+    mul-double/2addr v4, v0
+
+    .line 62
+    mul-double/2addr v4, v2
+
+    .line 63
+    double-to-long v0, v4
+
+    .line 64
+    invoke-static {v0, v1, p2, p3}, Ljava/lang/Math;->max(JJ)J
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-wide p1
+
+    .line 68
+    iget-wide p3, p0, Lon;->rqym:J
+
+    .line 69
+    .line 70
+    invoke-static {p1, p2, p3, p4}, Ljava/lang/Math;->min(JJ)J
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-wide p0
+
+    .line 74
+    return-wide p0
 .end method

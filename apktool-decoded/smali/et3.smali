@@ -1,155 +1,175 @@
 .class public final Let3;
-.super Lhr3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public final nvkl:[Ljava/lang/Object;
+
+.field public final rqym:Ljava/lang/String;
+
+.field public final tfhs:I
+
+.field public final xwzp:Lzr3;
+
+
+# direct methods
+.method public constructor <init>(Lzr3;Ljava/lang/String;[Ljava/lang/Object;)V
+    .locals 3
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Let3;->xwzp:Lzr3;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Let3;->rqym:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Let3;->nvkl:[Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    const/4 p1, 0x0
+
+    .line 11
+    invoke-virtual {p2, p1}, Ljava/lang/String;->charAt(I)C
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p1
+
+    .line 15
+    const p3, 0xd800
+
+    .line 16
+    .line 17
+    .line 18
+    if-ge p1, p3, :cond_0
+
+    .line 19
+    .line 20
+    iput p1, p0, Let3;->tfhs:I
+
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_0
+    and-int/lit16 p1, p1, 0x1fff
+
+    .line 24
+    .line 25
+    const/4 v0, 0x1
+
+    .line 26
+    const/16 v1, 0xd
+
+    .line 27
+    .line 28
+    :goto_0
+    add-int/lit8 v2, v0, 0x1
+
+    .line 29
+    .line 30
+    invoke-virtual {p2, v0}, Ljava/lang/String;->charAt(I)C
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    if-lt v0, p3, :cond_1
+
+    .line 35
+    .line 36
+    and-int/lit16 v0, v0, 0x1fff
+
+    .line 37
+    .line 38
+    shl-int/2addr v0, v1
+
+    .line 39
+    or-int/2addr p1, v0
+
+    .line 40
+    add-int/lit8 v1, v1, 0xd
+
+    .line 41
+    .line 42
+    move v0, v2
+
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :cond_1
+    shl-int p2, v0, v1
+
+    .line 45
+    .line 46
+    or-int/2addr p1, p2
+
+    .line 47
+    iput p1, p0, Let3;->tfhs:I
+
+    .line 48
+    .line 49
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 0
+.method public final xwzp()I
+    .locals 1
 
     .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
+    iget p0, p0, Let3;->tfhs:I
 
     .line 2
     .line 3
+    and-int/lit8 v0, p0, 0x1
+
     .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
-
     .line 5
-    .line 6
-    check-cast p0, Lft3;
+    if-eqz v0, :cond_0
 
+    .line 6
     .line 7
+    const/4 p0, 0x1
+
     .line 8
-    invoke-static {p0}, Lft3;->s(Lft3;)V
+    return p0
 
     .line 9
+    :cond_0
+    const/4 v0, 0x4
+
     .line 10
+    and-int/2addr p0, v0
+
     .line 11
-    return-void
-.end method
+    if-ne p0, v0, :cond_1
 
-.method public final bgdu(J)V
-    .locals 0
+    .line 12
+    .line 13
+    const/4 p0, 0x3
 
-    .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
+    .line 14
+    return p0
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
+    .line 15
+    :cond_1
+    const/4 p0, 0x2
 
-    .line 5
-    .line 6
-    check-cast p0, Lft3;
-
-    .line 7
-    .line 8
-    invoke-static {p0, p1, p2}, Lft3;->z(Lft3;J)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final cjea()V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
-
-    .line 5
-    .line 6
-    check-cast p0, Lft3;
-
-    .line 7
-    .line 8
-    invoke-static {p0}, Lft3;->k(Lft3;)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final mpow(Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
-
-    .line 5
-    .line 6
-    check-cast p0, Lft3;
-
-    .line 7
-    .line 8
-    invoke-static {p0, p1}, Lft3;->l(Lft3;Ljava/lang/String;)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final nvkl(I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
-
-    .line 5
-    .line 6
-    check-cast p0, Lft3;
-
-    .line 7
-    .line 8
-    invoke-static {p0, p1}, Lft3;->v(Lft3;I)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final tfhs(I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lhr3;->rqym()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lhr3;->mpow:Lir3;
-
-    .line 5
-    .line 6
-    check-cast p0, Lft3;
-
-    .line 7
-    .line 8
-    invoke-static {p0, p1}, Lft3;->w(Lft3;I)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
+    .line 16
+    return p0
 .end method

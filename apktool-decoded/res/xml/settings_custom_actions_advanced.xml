@@ -5,7 +5,7 @@
         <eu.toneiv.preference.IndicatorSeekBarPreference android:icon="@drawable/ic_link_36dp" android:enabled="true" android:title="@string/max_time_between_action_and_subaction_title" android:key="MAX_TIME_BETWEEN_ACTION_AND_SUBACTION_PREF" android:summary="@string/max_time_between_action_and_subaction_summary" android:defaultValue="500" app:seekBarInterval="1" app:seekBarMaxValue="1000" app:seekBarMinValue="0" app:seekBarUnit="ms" />
     </PreferenceCategory>
     <PreferenceCategory android:title="@string/custom_action_appearance">
-        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_cursor_36dp" android:title="@string/custom_action_feedback_title" android:key="CUSTOM_ACTION_FEEDBACK_PREF" android:summary="@string/custom_action_feedback_summary" android:defaultValue="true" />
+        <eu.toneiv.preference.AdvancedSwitchPreference android:icon="@drawable/ic_cursor_36dp" android:title="@string/custom_action_feedback_title" android:key="CUSTOM_ACTION_FEEDBACK_PREF" android:summary="@string/custom_action_feedback_all_summary" android:defaultValue="true" />
     </PreferenceCategory>
     <PreferenceCategory android:title="@string/misc_backup_title">
         <eu.toneiv.preference.AdvancedPreference android:icon="@drawable/ic_save_36dp" android:title="@string/export_actions_title" android:key="EXPORT_ACTIONS_PREF" android:summary="@string/export_actions_summary" />

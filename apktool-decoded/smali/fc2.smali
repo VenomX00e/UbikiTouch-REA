@@ -3,10 +3,4 @@
 
 
 # static fields
-.field public static Base_CardView:I = 0x7f140029
-
-.field public static CardView:I = 0x7f14014d
-
-.field public static CardView_Dark:I = 0x7f14014e
-
-.field public static CardView_Light:I = 0x7f14014f
+.field public static menu_item:I = 0x7f0d00b1

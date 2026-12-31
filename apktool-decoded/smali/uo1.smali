@@ -1,30 +1,19 @@
 .class public final Luo1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-
-# static fields
-.field public static a:Luo1;
+# interfaces
+.implements Landroid/view/MenuItem$OnActionExpandListener;
 
 
 # instance fields
-.field public final bgdu:Lk43;
+.field public final synthetic rqym:Lvo1;
 
-.field public cjea:F
-
-.field public mpow:F
-
-.field public final nvkl:Lda0;
-
-.field public final rqym:Lk43;
-
-.field public final tfhs:Lap0;
-
-.field public final xwzp:Ldb1;
+.field public final xwzp:Landroid/view/MenuItem$OnActionExpandListener;
 
 
 # direct methods
-.method public constructor <init>(Ldb1;Lk43;Lda0;Lap0;)V
+.method public constructor <init>(Lvo1;Landroid/view/MenuItem$OnActionExpandListener;)V
     .locals 0
 
     .line 1
@@ -33,45 +22,77 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Luo1;->xwzp:Ldb1;
+    iput-object p1, p0, Luo1;->rqym:Lvo1;
 
     .line 5
     .line 6
-    iput-object p2, p0, Luo1;->rqym:Lk43;
+    iput-object p2, p0, Luo1;->xwzp:Landroid/view/MenuItem$OnActionExpandListener;
 
     .line 7
     .line 8
-    iput-object p3, p0, Luo1;->nvkl:Lda0;
+    return-void
+.end method
 
-    .line 9
-    .line 10
-    iput-object p4, p0, Luo1;->tfhs:Lap0;
 
-    .line 11
-    .line 12
-    invoke-static {p2, p1}, Lnm2;->e(Lk43;Ldb1;)Lk43;
+# virtual methods
+.method public final onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
+    .locals 1
 
-    .line 13
-    .line 14
-    .line 15
+    .line 1
+    iget-object v0, p0, Luo1;->rqym:Lvo1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Ll0;->b(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
     move-result-object p1
 
-    .line 16
-    iput-object p1, p0, Luo1;->bgdu:Lk43;
+    .line 7
+    iget-object p0, p0, Luo1;->xwzp:Landroid/view/MenuItem$OnActionExpandListener;
 
-    .line 17
-    .line 18
-    const/high16 p1, 0x7fc00000    # Float.NaN
+    .line 8
+    .line 9
+    invoke-interface {p0, p1}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
 
-    .line 19
-    .line 20
-    iput p1, p0, Luo1;->cjea:F
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
 
-    .line 21
-    .line 22
-    iput p1, p0, Luo1;->mpow:F
+    .line 13
+    return p0
+.end method
 
-    .line 23
-    .line 24
-    return-void
+.method public final onMenuItemActionExpand(Landroid/view/MenuItem;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Luo1;->rqym:Lvo1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Ll0;->b(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    iget-object p0, p0, Luo1;->xwzp:Landroid/view/MenuItem$OnActionExpandListener;
+
+    .line 8
+    .line 9
+    invoke-interface {p0, p1}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionExpand(Landroid/view/MenuItem;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    return p0
 .end method

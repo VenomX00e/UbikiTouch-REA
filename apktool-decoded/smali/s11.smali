@@ -1,25 +1,24 @@
-.class public final synthetic Ls11;
+.class public final Ls11;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lux0;
+.implements Ljava/util/Iterator;
+.implements Lab1;
 
 
 # instance fields
-.field public final synthetic a:Lm11;
+.field public a:I
 
-.field public final synthetic b:Lex0;
+.field public final b:I
 
-.field public final synthetic c:Lgx0;
+.field public final cjea:Lrw2;
 
-.field public final synthetic cjea:Ln11;
-
-.field public final synthetic mpow:Z
+.field public final mpow:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln11;ZLm11;Lex0;Lgx0;I)V
+.method public constructor <init>(Lrw2;II)V
     .locals 0
 
     .line 1
@@ -28,90 +27,155 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ls11;->cjea:Ln11;
+    iput-object p1, p0, Ls11;->cjea:Lrw2;
 
     .line 5
     .line 6
-    iput-boolean p2, p0, Ls11;->mpow:Z
+    iput p3, p0, Ls11;->mpow:I
 
     .line 7
     .line 8
-    iput-object p3, p0, Ls11;->a:Lm11;
+    iput p2, p0, Ls11;->a:I
 
     .line 9
     .line 10
-    iput-object p4, p0, Ls11;->b:Lex0;
+    iget p2, p1, Lrw2;->f:I
 
     .line 11
     .line 12
-    iput-object p5, p0, Ls11;->c:Lgx0;
+    iput p2, p0, Ls11;->b:I
 
     .line 13
     .line 14
+    iget-boolean p0, p1, Lrw2;->e:Z
+
+    .line 15
+    .line 16
+    if-eqz p0, :cond_0
+
+    .line 17
+    .line 18
+    invoke-static {}, Ltw2;->cjea()V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+.method public final hasNext()Z
+    .locals 1
 
     .line 1
-    move-object v5, p1
+    iget v0, p0, Ls11;->a:I
 
     .line 2
-    check-cast v5, Lmy0;
-
     .line 3
+    iget p0, p0, Ls11;->mpow:I
+
     .line 4
-    check-cast p2, Ljava/lang/Integer;
-
     .line 5
-    .line 6
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-ge v0, p0, :cond_0
 
+    .line 6
     .line 7
+    const/4 p0, 0x1
+
     .line 8
+    return p0
+
     .line 9
-    const/4 p1, 0x1
+    :cond_0
+    const/4 p0, 0x0
 
     .line 10
-    invoke-static {p1}, Lu61;->B(I)I
+    return p0
+.end method
 
+.method public final next()Ljava/lang/Object;
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Ls11;->cjea:Lrw2;
+
+    .line 2
+    .line 3
+    iget v1, v0, Lrw2;->f:I
+
+    .line 4
+    .line 5
+    iget v2, p0, Ls11;->b:I
+
+    .line 6
+    .line 7
+    if-eq v1, v2, :cond_0
+
+    .line 8
+    .line 9
+    invoke-static {}, Ltw2;->cjea()V
+
+    .line 10
     .line 11
     .line 12
-    .line 13
-    move-result v6
+    :cond_0
+    iget v1, p0, Ls11;->a:I
 
+    .line 13
     .line 14
-    iget-object v0, p0, Ls11;->cjea:Ln11;
+    iget-object v3, v0, Lrw2;->cjea:[I
 
     .line 15
     .line 16
-    iget-boolean v1, p0, Ls11;->mpow:Z
+    mul-int/lit8 v4, v1, 0x5
 
     .line 17
     .line 18
-    iget-object v2, p0, Ls11;->a:Lm11;
+    add-int/lit8 v4, v4, 0x3
 
     .line 19
     .line 20
-    iget-object v3, p0, Ls11;->b:Lex0;
+    aget v3, v3, v4
 
     .line 21
     .line 22
-    iget-object v4, p0, Ls11;->c:Lgx0;
+    add-int/2addr v3, v1
 
     .line 23
-    .line 24
-    invoke-static/range {v0 .. v6}, Lgl3;->xwzp(Ln11;ZLm11;Lex0;Lgx0;Lmy0;I)V
+    iput v3, p0, Ls11;->a:I
 
+    .line 24
     .line 25
+    new-instance p0, Lsw2;
+
     .line 26
     .line 27
-    sget-object p0, Ltb3;->xwzp:Ltb3;
+    invoke-direct {p0, v0, v1, v2}, Lsw2;-><init>(Lrw2;II)V
 
     .line 28
     .line 29
+    .line 30
     return-object p0
+.end method
+
+.method public final remove()V
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
 .end method

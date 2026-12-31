@@ -1,334 +1,347 @@
-.class public final Lz83;
+.class public abstract Lz83;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public a:I
+# static fields
+.field public static final nvkl:Ljava/util/ArrayList;
 
-.field public final b:Lej;
+.field public static final rqym:Ljava/lang/ThreadLocal;
 
-.field public final bgdu:[I
-
-.field public cjea:I
-
-.field public mpow:I
-
-.field public final nvkl:Landroid/view/WindowManager;
-
-.field public final rqym:Landroid/widget/LinearLayout;
-
-.field public final tfhs:Landroid/content/Context;
-
-.field public final xwzp:Landroid/widget/LinearLayout;
+.field public static final xwzp:Lzm;
 
 
 # direct methods
-.method public constructor <init>(Leu/toneiv/ubktouch/service/AccessibleService;Landroid/view/WindowManager;)V
-    .locals 9
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lzm;
 
     .line 2
     .line 3
+    invoke-direct {v0}, Lzm;-><init>()V
+
     .line 4
-    const/4 v0, -0x1
-
     .line 5
-    filled-new-array {v0, v0}, [I
-
     .line 6
+    sput-object v0, Lz83;->xwzp:Lzm;
+
     .line 7
     .line 8
-    move-result-object v1
+    new-instance v0, Ljava/lang/ThreadLocal;
 
     .line 9
-    iput-object v1, p0, Lz83;->bgdu:[I
-
     .line 10
-    .line 11
-    iput v0, p0, Lz83;->cjea:I
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
 
+    .line 11
     .line 12
     .line 13
-    iput v0, p0, Lz83;->mpow:I
+    sput-object v0, Lz83;->rqym:Ljava/lang/ThreadLocal;
 
     .line 14
     .line 15
-    iput v0, p0, Lz83;->a:I
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 16
     .line 17
-    new-instance v0, Lej;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 18
     .line 19
-    const/4 v1, 0x5
-
     .line 20
-    invoke-direct {v0, v1, p0}, Lej;-><init>(ILjava/lang/Object;)V
+    sput-object v0, Lz83;->nvkl:Ljava/util/ArrayList;
 
     .line 21
     .line 22
-    .line 23
-    iput-object v0, p0, Lz83;->b:Lej;
-
-    .line 24
-    .line 25
-    iput-object p1, p0, Lz83;->tfhs:Landroid/content/Context;
-
-    .line 26
-    .line 27
-    iput-object p2, p0, Lz83;->nvkl:Landroid/view/WindowManager;
-
-    .line 28
-    .line 29
-    invoke-static {p2}, Lqk;->x(Landroid/view/WindowManager;)Landroid/graphics/Point;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v1
-
-    .line 33
-    iget v2, v1, Landroid/graphics/Point;->x:I
-
-    .line 34
-    .line 35
-    iget v1, v1, Landroid/graphics/Point;->y:I
-
-    .line 36
-    .line 37
-    if-ge v2, v1, :cond_0
-
-    .line 38
-    .line 39
-    iput v2, p0, Lz83;->cjea:I
-
-    .line 40
-    .line 41
-    iput v1, p0, Lz83;->mpow:I
-
-    .line 42
-    .line 43
-    goto :goto_0
-
-    .line 44
-    :cond_0
-    iput v1, p0, Lz83;->cjea:I
-
-    .line 45
-    .line 46
-    iput v2, p0, Lz83;->mpow:I
-
-    .line 47
-    .line 48
-    :goto_0
-    invoke-static {p2}, Lqk;->y(Landroid/view/WindowManager;)I
-
-    .line 49
-    .line 50
-    .line 51
-    move-result v1
-
-    .line 52
-    iput v1, p0, Lz83;->a:I
-
-    .line 53
-    .line 54
-    new-instance v1, Landroid/widget/LinearLayout;
-
-    .line 55
-    .line 56
-    invoke-direct {v1, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
-
-    .line 57
-    .line 58
-    .line 59
-    iput-object v1, p0, Lz83;->xwzp:Landroid/widget/LinearLayout;
-
-    .line 60
-    .line 61
-    new-instance v2, Landroid/widget/LinearLayout;
-
-    .line 62
-    .line 63
-    invoke-direct {v2, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
-
-    .line 64
-    .line 65
-    .line 66
-    iput-object v2, p0, Lz83;->rqym:Landroid/widget/LinearLayout;
-
-    .line 67
-    .line 68
-    const/4 v6, -0x1
-
-    .line 69
-    const/16 v8, 0x338
-
-    .line 70
-    .line 71
-    const/4 v3, 0x1
-
-    .line 72
-    const/4 v4, 0x1
-
-    .line 73
-    const/4 v5, -0x1
-
-    .line 74
-    const/16 v7, 0x33
-
-    .line 75
-    .line 76
-    invoke-static/range {v3 .. v8}, Lqk;->u(IIIIII)Landroid/view/WindowManager$LayoutParams;
-
-    .line 77
-    .line 78
-    .line 79
-    move-result-object p0
-
-    .line 80
-    const/16 v7, 0x55
-
-    .line 81
-    .line 82
-    invoke-static/range {v3 .. v8}, Lqk;->u(IIIIII)Landroid/view/WindowManager$LayoutParams;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object v3
-
-    .line 86
-    const-string v4, "TriggerCardinal"
-
-    .line 87
-    .line 88
-    invoke-static {v4}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
-    .line 89
-    .line 90
-    .line 91
-    move-result-object v4
-
-    .line 92
-    const/4 v5, 0x0
-
-    .line 93
-    new-array v5, v5, [Ljava/lang/Object;
-
-    .line 94
-    .line 95
-    const-string v6, "Add view trigger cardinal"
-
-    .line 96
-    .line 97
-    invoke-virtual {v4, v6, v5}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 98
-    .line 99
-    .line 100
-    invoke-static {p2, v1, p0}, Lqk;->rqym(Landroid/view/WindowManager;Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 101
-    .line 102
-    .line 103
-    const-string p0, "eu.toneiv.ubktouch:ubkTouchProcess"
-
-    .line 104
-    .line 105
-    invoke-virtual {v1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    .line 106
-    .line 107
-    .line 108
-    invoke-static {p2, v2, v3}, Lqk;->rqym(Landroid/view/WindowManager;Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
-
-    .line 109
-    .line 110
-    .line 111
-    invoke-virtual {v2, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    .line 112
-    .line 113
-    .line 114
-    invoke-virtual {v2}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    .line 115
-    .line 116
-    .line 117
-    move-result-object p0
-
-    .line 118
-    invoke-virtual {p0, v0}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    .line 119
-    .line 120
-    .line 121
-    invoke-static {p1}, Lgl3;->d(Landroid/content/Context;)V
-
-    .line 122
-    .line 123
-    .line 124
     return-void
 .end method
 
-
-# virtual methods
-.method public final xwzp()V
+.method public static rqym()Lql;
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lz83;->rqym:Landroid/widget/LinearLayout;
+    sget-object v0, Lz83;->rqym:Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
     .line 6
-    .line 7
-    .line 8
     move-result-object v1
 
+    .line 7
+    check-cast v1, Ljava/lang/ref/WeakReference;
+
+    .line 8
     .line 9
     if-eqz v1, :cond_0
 
     .line 10
     .line 11
-    iget-object v2, p0, Lz83;->b:Lej;
+    invoke-virtual {v1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 12
     .line 13
-    invoke-virtual {v1, v2}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
     .line 14
+    move-result-object v1
+
     .line 15
+    check-cast v1, Lql;
+
     .line 16
-    :cond_0
-    iget-object v1, p0, Lz83;->xwzp:Landroid/widget/LinearLayout;
-
     .line 17
-    .line 18
-    iget-object p0, p0, Lz83;->nvkl:Landroid/view/WindowManager;
+    if-eqz v1, :cond_0
 
+    .line 18
     .line 19
+    return-object v1
+
     .line 20
-    invoke-static {p0, v1}, Lqk;->a0(Landroid/view/WindowManager;Landroid/view/View;)Z
+    :cond_0
+    new-instance v1, Lql;
 
     .line 21
     .line 22
+    const/4 v2, 0x0
+
     .line 23
-    invoke-static {p0, v0}, Lqk;->a0(Landroid/view/WindowManager;Landroid/view/View;)Z
+    invoke-direct {v1, v2}, Lew2;-><init>(I)V
 
     .line 24
     .line 25
     .line 26
+    new-instance v2, Ljava/lang/ref/WeakReference;
+
+    .line 27
+    .line 28
+    invoke-direct {v2, v1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {v0, v2}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    .line 32
+    .line 33
+    .line 34
+    return-object v1
+.end method
+
+.method public static xwzp(Landroid/view/ViewGroup;Ls83;)V
+    .locals 4
+
+    .line 1
+    sget-object v0, Lz83;->nvkl:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    if-nez v1, :cond_3
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Landroid/view/View;->isLaidOut()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
+
+    .line 13
+    if-eqz v1, :cond_3
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    if-nez p1, :cond_0
+
+    .line 19
+    .line 20
+    sget-object p1, Lz83;->xwzp:Lzm;
+
+    .line 21
+    .line 22
+    :cond_0
+    invoke-virtual {p1}, Ls83;->d()Ls83;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    invoke-static {}, Lz83;->rqym()Lql;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    invoke-virtual {v0, p0}, Lew2;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
+    check-cast v0, Ljava/util/ArrayList;
+
+    .line 35
+    .line 36
+    if-eqz v0, :cond_1
+
+    .line 37
+    .line 38
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v1
+
+    .line 42
+    if-lez v1, :cond_1
+
+    .line 43
+    .line 44
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v1
+
+    .line 48
+    const/4 v2, 0x0
+
+    .line 49
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    .line 50
+    .line 51
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v3
+
+    .line 55
+    add-int/lit8 v2, v2, 0x1
+
+    .line 56
+    .line 57
+    check-cast v3, Ls83;
+
+    .line 58
+    .line 59
+    invoke-virtual {v3, p0}, Ls83;->r(Landroid/view/View;)V
+
+    .line 60
+    .line 61
+    .line 62
+    goto :goto_0
+
+    .line 63
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 64
+    invoke-virtual {p1, p0, v0}, Ls83;->b(Landroid/view/ViewGroup;Z)V
+
+    .line 65
+    .line 66
+    .line 67
+    sget v0, Lhb2;->transition_current_scene:I
+
+    .line 68
+    .line 69
+    invoke-virtual {p0, v0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object v0
+
+    .line 73
+    if-nez v0, :cond_2
+
+    .line 74
+    .line 75
+    const/4 v0, 0x0
+
+    .line 76
+    sget v1, Lhb2;->transition_current_scene:I
+
+    .line 77
+    .line 78
+    invoke-virtual {p0, v1, v0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+
+    .line 79
+    .line 80
+    .line 81
+    new-instance v0, Ly83;
+
+    .line 82
+    .line 83
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 84
+    .line 85
+    .line 86
+    iput-object p1, v0, Ly83;->cjea:Ls83;
+
+    .line 87
+    .line 88
+    iput-object p0, v0, Ly83;->mpow:Landroid/view/ViewGroup;
+
+    .line 89
+    .line 90
+    invoke-virtual {p0, v0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {p0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object p0
+
+    .line 97
+    invoke-virtual {p0, v0}, Landroid/view/ViewTreeObserver;->addOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
+    .line 98
+    .line 99
+    .line 100
+    return-void
+
+    .line 101
+    :cond_2
+    invoke-static {}, Lv30;->rqym()V
+
+    .line 102
+    .line 103
+    .line 104
+    :cond_3
     return-void
 .end method

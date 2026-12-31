@@ -1,27 +1,28 @@
 .class public final synthetic Ll60;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lri2;
+.implements Lp1;
 
 
 # instance fields
 .field public final synthetic cjea:I
 
-.field public final synthetic mpow:Lh70;
+.field public final synthetic mpow:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lh70;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
     .locals 0
 
     .line 1
-    iput p2, p0, Ll60;->cjea:I
+    iput-object p2, p0, Ll60;->mpow:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll60;->mpow:Lh70;
+    iput p1, p0, Ll60;->cjea:I
 
     .line 4
     .line 5
@@ -35,79 +36,64 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
+.method public tfhs(Landroid/view/View;)Z
     .locals 1
 
     .line 1
-    iget p1, p0, Ll60;->cjea:I
+    iget-object p1, p0, Ll60;->mpow:Ljava/lang/Object;
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    check-cast p1, Lcom/google/android/material/sidesheet/SideSheetBehavior;
 
     .line 4
-    iget-object p0, p0, Ll60;->mpow:Lh70;
-
     .line 5
-    .line 6
-    packed-switch p1, :pswitch_data_0
+    sget v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->v:I
 
+    .line 6
     .line 7
+    iget p0, p0, Ll60;->cjea:I
+
     .line 8
     .line 9
-    iget-object p0, p0, Lh70;->e:Lwa0;
+    invoke-virtual {p1, p0}, Lcom/google/android/material/sidesheet/SideSheetBehavior;->p(I)V
 
     .line 10
     .line 11
-    invoke-virtual {p0}, Lwa0;->bgdu()Lx3;
-
     .line 12
+    const/4 p0, 0x1
+
     .line 13
-    .line 14
-    move-result-object p1
+    return p0
+.end method
 
-    .line 15
-    invoke-virtual {p1}, Lx3;->l()V
+.method public xwzp()Landroid/graphics/drawable/Drawable;
+    .locals 1
 
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p0, v0}, Lwa0;->a(Lx3;)V
+    .line 1
+    iget-object v0, p0, Ll60;->mpow:Ljava/lang/Object;
 
-    .line 19
-    .line 20
-    .line 21
-    return-void
+    .line 2
+    .line 3
+    check-cast v0, Ln60;
 
-    .line 22
-    :pswitch_0
-    iget-object p0, p0, Lh70;->e:Lwa0;
+    .line 4
+    .line 5
+    iget p0, p0, Ll60;->cjea:I
 
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lwa0;->bgdu()Lx3;
+    .line 6
+    .line 7
+    iget-object v0, v0, Ln60;->p:Landroid/content/Context;
 
-    .line 25
-    .line 26
-    .line 27
-    move-result-object p1
+    .line 8
+    .line 9
+    invoke-static {v0, p0}, Lsc;->q(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
-    .line 28
-    invoke-virtual {p1}, Lx3;->l()V
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
 
-    .line 29
-    .line 30
-    .line 31
-    invoke-virtual {p0, v0}, Lwa0;->a(Lx3;)V
-
-    .line 32
-    .line 33
-    .line 34
-    return-void
-
-    .line 35
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 13
+    return-object p0
 .end method

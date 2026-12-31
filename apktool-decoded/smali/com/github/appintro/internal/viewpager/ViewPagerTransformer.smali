@@ -1,9 +1,9 @@
 .class public final Lcom/github/appintro/internal/viewpager/ViewPagerTransformer;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lhg3;
+.implements Lkh3;
 
 
 # annotations
@@ -42,7 +42,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/github/appintro/internal/viewpager/ViewPagerTransformer$Companion;-><init>(Le80;)V
+    invoke-direct {v0, v1}, Lcom/github/appintro/internal/viewpager/ViewPagerTransformer$Companion;-><init>(Ll80;)V
 
     .line 5
     .line 6
@@ -59,7 +59,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1}, Ldg2;->xwzp(Ljava/lang/Class;)Lnx;
+    invoke-static {v1}, Lgh2;->xwzp(Ljava/lang/Class;)Lqx;
 
     .line 14
     .line 15
@@ -67,7 +67,7 @@
     move-result-object v1
 
     .line 17
-    invoke-virtual {v0, v1}, Lcom/github/appintro/internal/LogHelper;->makeLogTag(Lba1;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/github/appintro/internal/LogHelper;->makeLogTag(Lza1;)Ljava/lang/String;
 
     .line 18
     .line 19
@@ -937,7 +937,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0, v1}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 9
     .line 10
@@ -969,7 +969,7 @@
 
     .line 22
     .line 23
-    invoke-static {v0, v1}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 24
     .line 25
@@ -994,7 +994,7 @@
 
     .line 34
     .line 35
-    invoke-static {v0, v1}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 36
     .line 37
@@ -1019,7 +1019,7 @@
 
     .line 46
     .line 47
-    invoke-static {v0, v1}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 48
     .line 49
@@ -1044,7 +1044,7 @@
 
     .line 58
     .line 59
-    invoke-static {v0, v1}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Lq81;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 60
     .line 61

@@ -1,121 +1,127 @@
-.class public Lhh;
-.super Ljava/lang/Exception;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lhh;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final cjea:Lcom/google/android/gms/common/api/Status;
+# static fields
+.field public static final xwzp:Lhh;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/common/api/Status;)V
-    .locals 5
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iget v0, p1, Lcom/google/android/gms/common/api/Status;->cjea:I
+    new-instance v0, Lhh;
 
     .line 2
     .line 3
-    iget-object v1, p1, Lcom/google/android/gms/common/api/Status;->mpow:Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    if-eqz v1, :cond_0
+    .line 6
+    sput-object v0, Lhh;->xwzp:Lhh;
 
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bgdu(Landroid/window/BackEvent;)F
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Landroid/window/BackEvent;->getTouchY()F
+
+    .line 5
     .line 6
     .line 7
-    goto :goto_0
+    move-result p0
 
     .line 8
-    :cond_0
-    const-string v1, ""
+    return p0
+.end method
 
-    .line 9
-    .line 10
-    :goto_0
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+.method public final nvkl(Landroid/window/BackEvent;)I
+    .locals 0
 
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v2
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 14
-    invoke-virtual {v2}, Ljava/lang/String;->length()I
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Landroid/window/BackEvent;->getSwipeEdge()I
 
-    .line 15
-    .line 16
-    .line 17
-    move-result v2
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
 
-    .line 18
-    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    .line 8
+    return p0
+.end method
 
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v3
+.method public final rqym(Landroid/window/BackEvent;)F
+    .locals 0
 
-    .line 22
-    add-int/lit8 v2, v2, 0x2
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 23
-    .line 24
-    invoke-virtual {v3}, Ljava/lang/String;->length()I
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Landroid/window/BackEvent;->getProgress()F
 
-    .line 25
-    .line 26
-    .line 27
-    move-result v3
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
 
-    .line 28
-    new-instance v4, Ljava/lang/StringBuilder;
+    .line 8
+    return p0
+.end method
 
-    .line 29
-    .line 30
-    add-int/2addr v2, v3
+.method public final tfhs(Landroid/window/BackEvent;)F
+    .locals 0
 
-    .line 31
-    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Landroid/window/BackEvent;->getTouchX()F
 
-    .line 35
-    .line 36
-    .line 37
-    const-string v0, ": "
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
 
-    .line 38
-    .line 39
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 8
+    return p0
+.end method
 
-    .line 40
-    .line 41
-    .line 42
-    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final xwzp(FFFI)Landroid/window/BackEvent;
+    .locals 0
 
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 1
+    new-instance p0, Landroid/window/BackEvent;
 
-    .line 46
-    .line 47
-    .line 48
-    move-result-object v0
+    .line 2
+    .line 3
+    invoke-direct {p0, p1, p2, p3, p4}, Landroid/window/BackEvent;-><init>(FFFI)V
 
-    .line 49
-    invoke-direct {p0, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
-
-    .line 50
-    .line 51
-    .line 52
-    iput-object p1, p0, Lhh;->cjea:Lcom/google/android/gms/common/api/Status;
-
-    .line 53
-    .line 54
-    return-void
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
 .end method

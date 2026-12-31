@@ -1,9 +1,9 @@
-.class public final synthetic Ln91;
+.class public final Ln91;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Llw1;
+.implements Landroid/view/animation/Interpolator;
 
 
 # instance fields
@@ -29,173 +29,145 @@
 
 
 # virtual methods
-.method public final xwzp(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+.method public final getInterpolation(F)F
+    .locals 4
 
     .line 1
     iget p0, p0, Ln91;->xwzp:I
 
     .line 2
     .line 3
-    const-string v0, "Couldn\'t find encoder for type "
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
-    packed-switch p0, :pswitch_data_0
-
     .line 6
+    :pswitch_0
+    const/high16 p0, 0x3f800000    # 1.0f
+
     .line 7
     .line 8
-    new-instance p0, Lci0;
+    sub-float/2addr p1, p0
 
     .line 9
-    .line 10
-    new-instance p2, Ljava/lang/StringBuilder;
+    mul-float v0, p1, p1
 
+    .line 10
     .line 11
+    mul-float/2addr v0, p1
+
     .line 12
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    mul-float/2addr v0, p1
 
     .line 13
+    mul-float/2addr v0, p1
+
     .line 14
+    add-float/2addr v0, p0
+
     .line 15
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return v0
 
     .line 16
+    :pswitch_1
+    neg-float p0, p1
+
     .line 17
+    float-to-double v0, p0
+
     .line 18
-    move-result-object p1
+    const-wide v2, 0x3fb999999999999aL    # 0.1
 
     .line 19
-    invoke-virtual {p1}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
-
     .line 20
     .line 21
     .line 22
-    move-result-object p1
-
     .line 23
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    div-double/2addr v0, v2
 
     .line 24
+    const-wide v2, 0x4005bf0a8b145769L    # Math.E
+
     .line 25
     .line 26
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 27
     .line 28
     .line 29
-    move-result-object p1
+    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->pow(DD)D
 
     .line 30
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
     .line 31
     .line 32
+    move-result-wide v0
+
     .line 33
-    throw p0
+    const-wide/high16 v2, -0x4010000000000000L    # -1.0
 
     .line 34
-    :pswitch_0
-    check-cast p1, Ljava/util/Map$Entry;
-
     .line 35
+    mul-double/2addr v0, v2
+
     .line 36
-    check-cast p2, Lmw1;
+    const-wide/high16 v2, 0x402e000000000000L    # 15.0
 
     .line 37
     .line 38
-    sget-object p0, Lc82;->mpow:Lol0;
+    float-to-double p0, p1
 
     .line 39
+    mul-double/2addr v2, p0
+
     .line 40
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    invoke-static {v2, v3}, Ljava/lang/Math;->cos(D)D
 
     .line 41
     .line 42
     .line 43
-    move-result-object v0
+    move-result-wide p0
 
     .line 44
-    invoke-interface {p2, p0, v0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    mul-double/2addr p0, v0
 
     .line 45
+    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
+
     .line 46
     .line 47
-    sget-object p0, Lc82;->a:Lol0;
+    add-double/2addr p0, v0
 
     .line 48
+    double-to-float p0, p0
+
     .line 49
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    return p0
 
     .line 50
+    :pswitch_2
+    mul-float p0, p1, p1
+
     .line 51
     .line 52
-    move-result-object p1
+    mul-float/2addr p0, p1
 
     .line 53
-    invoke-interface {p2, p0, p1}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    mul-float/2addr p0, p1
 
     .line 54
+    mul-float/2addr p0, p1
+
     .line 55
+    return p0
+
     .line 56
-    return-void
+    nop
 
     .line 57
-    :pswitch_1
-    new-instance p0, Lci0;
-
-    .line 58
-    .line 59
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    .line 60
-    .line 61
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 62
-    .line 63
-    .line 64
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object p1
-
-    .line 68
-    invoke-virtual {p1}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p1
-
-    .line 72
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 73
-    .line 74
-    .line 75
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-object p1
-
-    .line 79
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    .line 80
-    .line 81
-    .line 82
-    throw p0
-
-    .line 83
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
+        :pswitch_0
         :pswitch_1
+        :pswitch_0
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/receiver/PackageReplacedReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -50,7 +50,7 @@
 
     .line 14
     .line 15
-    invoke-static {p1}, Lvs1;->bgdu(Landroid/content/Context;)Lr22;
+    invoke-static {p1}, Lst1;->bgdu(Landroid/content/Context;)Lo32;
 
     .line 16
     .line 17
@@ -61,7 +61,7 @@
     const/4 p2, 0x0
 
     .line 20
-    invoke-static {p1, p0, p2, p2}, Lvs1;->xwzp(Landroid/content/Context;Lr22;ZZ)Z
+    invoke-static {p1, p0, p2, p2}, Lst1;->xwzp(Landroid/content/Context;Lo32;ZZ)Z
 
     .line 21
     .line 22
@@ -74,7 +74,7 @@
 
     .line 26
     .line 27
-    invoke-static {p1, p0, p2, p1}, Lyv1;->l(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;Landroid/content/Context;)V
+    invoke-static {p1, p0, p2, p1}, Lvw1;->m(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;Landroid/content/Context;)V
 
     .line 28
     .line 29

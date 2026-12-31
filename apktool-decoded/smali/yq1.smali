@@ -1,601 +1,464 @@
 .class public final Lyq1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public rqym:I
+.field public bgdu:I
 
-.field public xwzp:[I
+.field public nvkl:Landroid/animation/TimeInterpolator;
 
+.field public rqym:J
 
-# direct methods
-.method public synthetic constructor <init>()V
-    .locals 1
+.field public tfhs:I
 
-    const/16 v0, 0x10
-
-    .line 14
-    invoke-direct {p0, v0}, Lyq1;-><init>(I)V
-
-    return-void
-.end method
-
-.method public constructor <init>(I)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    if-nez p1, :cond_0
-
-    .line 5
-    .line 6
-    sget-object p1, Lh71;->xwzp:[I
-
-    .line 7
-    .line 8
-    goto :goto_0
-
-    .line 9
-    :cond_0
-    new-array p1, p1, [I
-
-    .line 10
-    .line 11
-    :goto_0
-    iput-object p1, p0, Lyq1;->xwzp:[I
-
-    .line 12
-    .line 13
-    return-void
-.end method
+.field public xwzp:J
 
 
 # virtual methods
-.method public final bgdu(II)V
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 6
 
     .line 1
-    if-ltz p1, :cond_0
+    if-ne p0, p1, :cond_0
 
     .line 2
     .line 3
-    iget v0, p0, Lyq1;->rqym:I
+    const/4 p0, 0x1
 
     .line 4
+    return p0
+
     .line 5
-    if-ge p1, v0, :cond_0
-
-    .line 6
-    .line 7
-    iget-object p0, p0, Lyq1;->xwzp:[I
-
-    .line 8
-    .line 9
-    aget v0, p0, p1
-
-    .line 10
-    .line 11
-    aput p2, p0, p1
-
-    .line 12
-    .line 13
-    return-void
-
-    .line 14
     :cond_0
-    const-string p0, "Index must be between 0 and size"
-
-    .line 15
-    .line 16
-    invoke-static {p0}, Ls30;->mpow(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 5
-
-    .line 1
     instance-of v0, p1, Lyq1;
 
-    .line 2
-    .line 3
+    .line 6
+    .line 7
     const/4 v1, 0x0
 
-    .line 4
-    if-eqz v0, :cond_3
-
-    .line 5
-    .line 6
-    check-cast p1, Lyq1;
-
-    .line 7
     .line 8
-    iget v0, p1, Lyq1;->rqym:I
+    if-nez v0, :cond_1
 
     .line 9
     .line 10
-    iget v2, p0, Lyq1;->rqym:I
+    return v1
 
     .line 11
+    :cond_1
+    check-cast p1, Lyq1;
+
     .line 12
-    if-eq v0, v2, :cond_0
-
     .line 13
-    .line 14
-    goto :goto_1
+    iget-wide v2, p0, Lyq1;->xwzp:J
 
+    .line 14
     .line 15
-    :cond_0
-    iget-object p0, p0, Lyq1;->xwzp:[I
+    iget-wide v4, p1, Lyq1;->xwzp:J
 
     .line 16
     .line 17
-    iget-object p1, p1, Lyq1;->xwzp:[I
+    cmp-long v0, v2, v4
 
     .line 18
     .line 19
-    invoke-static {v1, v2}, Lvj1;->Z(II)Le71;
+    if-eqz v0, :cond_2
 
     .line 20
     .line 21
+    return v1
+
     .line 22
-    move-result-object v0
+    :cond_2
+    iget-wide v2, p0, Lyq1;->rqym:J
 
     .line 23
-    iget v2, v0, Lc71;->cjea:I
-
     .line 24
+    iget-wide v4, p1, Lyq1;->rqym:J
+
     .line 25
-    iget v0, v0, Lc71;->mpow:I
-
     .line 26
+    cmp-long v0, v2, v4
+
     .line 27
-    if-gt v2, v0, :cond_2
-
     .line 28
-    .line 29
-    :goto_0
-    aget v3, p0, v2
+    if-eqz v0, :cond_3
 
+    .line 29
     .line 30
+    return v1
+
     .line 31
-    aget v4, p1, v2
+    :cond_3
+    iget v0, p0, Lyq1;->tfhs:I
 
     .line 32
     .line 33
-    if-eq v3, v4, :cond_1
+    iget v2, p1, Lyq1;->tfhs:I
 
     .line 34
     .line 35
-    return v1
+    if-eq v0, v2, :cond_4
 
     .line 36
-    :cond_1
-    if-eq v2, v0, :cond_2
-
     .line 37
+    return v1
+
     .line 38
-    add-int/lit8 v2, v2, 0x1
+    :cond_4
+    iget v0, p0, Lyq1;->bgdu:I
 
     .line 39
     .line 40
-    goto :goto_0
+    iget v2, p1, Lyq1;->bgdu:I
 
     .line 41
-    :cond_2
-    const/4 p0, 0x1
-
     .line 42
-    return p0
+    if-eq v0, v2, :cond_5
 
     .line 43
-    :cond_3
-    :goto_1
+    .line 44
     return v1
+
+    .line 45
+    :cond_5
+    invoke-virtual {p0}, Lyq1;->xwzp()Landroid/animation/TimeInterpolator;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p0
+
+    .line 49
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p0
+
+    .line 53
+    invoke-virtual {p1}, Lyq1;->xwzp()Landroid/animation/TimeInterpolator;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p1
+
+    .line 57
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p1
+
+    .line 61
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 62
+    .line 63
+    .line 64
+    move-result p0
+
+    .line 65
+    return p0
 .end method
 
 .method public final hashCode()I
-    .locals 4
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lyq1;->xwzp:[I
+    iget-wide v0, p0, Lyq1;->xwzp:J
 
     .line 2
     .line 3
-    iget p0, p0, Lyq1;->rqym:I
+    const/16 v2, 0x20
 
     .line 4
     .line 5
-    const/4 v1, 0x0
+    ushr-long v3, v0, v2
 
     .line 6
-    move v2, v1
-
     .line 7
-    :goto_0
-    if-ge v1, p0, :cond_0
+    xor-long/2addr v0, v3
 
     .line 8
+    long-to-int v0, v0
+
     .line 9
-    aget v3, v0, v1
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 10
     .line 11
-    invoke-static {v3}, Ljava/lang/Integer;->hashCode(I)I
+    iget-wide v3, p0, Lyq1;->rqym:J
 
     .line 12
     .line 13
-    .line 14
-    move-result v3
+    ushr-long v1, v3, v2
 
+    .line 14
     .line 15
-    mul-int/lit8 v3, v3, 0x1f
+    xor-long/2addr v1, v3
 
     .line 16
+    long-to-int v1, v1
+
     .line 17
-    add-int/2addr v2, v3
+    add-int/2addr v0, v1
 
     .line 18
-    add-int/lit8 v1, v1, 0x1
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 19
     .line 20
-    goto :goto_0
-
-    .line 21
-    :cond_0
-    return v2
-.end method
-
-.method public final nvkl()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lyq1;->rqym:I
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lyq1;->xwzp:[I
-
-    .line 6
-    .line 7
-    add-int/lit8 v0, v0, -0x1
-
-    .line 8
-    .line 9
-    aget p0, p0, v0
-
-    .line 10
-    .line 11
-    return p0
-
-    .line 12
-    :cond_0
-    const-string p0, "IntList is empty."
-
-    .line 13
-    .line 14
-    invoke-static {p0}, Lf2;->cjea(Ljava/lang/String;)V
-
-    .line 15
-    .line 16
-    .line 17
-    const/4 p0, 0x0
-
-    .line 18
-    return p0
-.end method
-
-.method public final rqym(I)I
-    .locals 1
-
-    .line 1
-    if-ltz p1, :cond_0
-
-    .line 2
-    .line 3
-    iget v0, p0, Lyq1;->rqym:I
-
-    .line 4
-    .line 5
-    if-ge p1, v0, :cond_0
-
-    .line 6
-    .line 7
-    iget-object p0, p0, Lyq1;->xwzp:[I
-
-    .line 8
-    .line 9
-    aget p0, p0, p1
-
-    .line 10
-    .line 11
-    return p0
-
-    .line 12
-    :cond_0
-    const-string p0, "Index must be between 0 and size"
-
-    .line 13
-    .line 14
-    invoke-static {p0}, Ls30;->mpow(Ljava/lang/String;)V
-
-    .line 15
-    .line 16
-    .line 17
-    const/4 p0, 0x0
-
-    .line 18
-    return p0
-.end method
-
-.method public final tfhs(I)V
-    .locals 3
-
-    .line 1
-    if-ltz p1, :cond_1
-
-    .line 2
-    .line 3
-    iget v0, p0, Lyq1;->rqym:I
-
-    .line 4
-    .line 5
-    if-ge p1, v0, :cond_1
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lyq1;->xwzp:[I
-
-    .line 8
-    .line 9
-    aget v2, v1, p1
-
-    .line 10
-    .line 11
-    add-int/lit8 v2, v0, -0x1
-
-    .line 12
-    .line 13
-    if-eq p1, v2, :cond_0
-
-    .line 14
-    .line 15
-    add-int/lit8 v2, p1, 0x1
-
-    .line 16
-    .line 17
-    invoke-static {v1, v1, p1, v2, v0}, Lkotlin/collections/ArraysKt;->f([I[IIII)V
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    iget p1, p0, Lyq1;->rqym:I
+    invoke-virtual {p0}, Lyq1;->xwzp()Landroid/animation/TimeInterpolator;
 
     .line 21
     .line 22
-    add-int/lit8 p1, p1, -0x1
-
     .line 23
+    move-result-object v1
+
     .line 24
-    iput p1, p0, Lyq1;->rqym:I
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 25
     .line 26
-    return-void
-
     .line 27
-    :cond_1
-    const-string p0, "Index must be between 0 and size"
+    move-result-object v1
 
     .line 28
-    .line 29
-    invoke-static {p0}, Ls30;->mpow(Ljava/lang/String;)V
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
 
+    .line 29
     .line 30
     .line 31
+    move-result v1
+
     .line 32
-    return-void
+    add-int/2addr v1, v0
+
+    .line 33
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 34
+    .line 35
+    iget v0, p0, Lyq1;->tfhs:I
+
+    .line 36
+    .line 37
+    add-int/2addr v1, v0
+
+    .line 38
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 39
+    .line 40
+    iget p0, p0, Lyq1;->bgdu:I
+
+    .line 41
+    .line 42
+    add-int/2addr v1, p0
+
+    .line 43
+    return v1
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 5
+    .locals 3
 
     .line 1
     new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v1, "\n"
 
     .line 4
     .line 5
-    .line 6
-    const-string v1, "["
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 6
     .line 7
     .line 8
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
+    const-class v1, Lyq1;
 
     .line 9
     .line 10
-    .line 11
-    iget-object v1, p0, Lyq1;->xwzp:[I
+    invoke-virtual {v1}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
+    .line 11
     .line 12
     .line 13
-    iget p0, p0, Lyq1;->rqym:I
+    move-result-object v1
 
     .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 15
-    const/4 v2, 0x0
-
     .line 16
-    :goto_0
-    if-ge v2, p0, :cond_2
-
     .line 17
+    const/16 v1, 0x7b
+
     .line 18
-    aget v3, v1, v2
-
     .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
     .line 20
-    const/4 v4, -0x1
-
     .line 21
-    if-ne v2, v4, :cond_0
-
     .line 22
-    .line 23
-    const-string p0, "..."
+    invoke-static {p0}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
 
+    .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
+    move-result v1
 
     .line 26
+    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
     .line 27
     .line 28
-    goto :goto_1
-
     .line 29
-    :cond_0
-    if-eqz v2, :cond_1
+    move-result-object v1
 
     .line 30
-    .line 31
-    const-string v4, ", "
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 31
     .line 32
     .line 33
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
+    const-string v1, " delay: "
 
     .line 34
     .line 35
-    .line 36
-    :cond_1
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 36
     .line 37
     .line 38
+    iget-wide v1, p0, Lyq1;->xwzp:J
+
     .line 39
-    add-int/lit8 v2, v2, 0x1
-
     .line 40
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
     .line 41
-    goto :goto_0
-
     .line 42
-    :cond_2
-    const-string p0, "]"
-
     .line 43
-    .line 44
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
+    const-string v1, " duration: "
 
+    .line 44
     .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 46
     .line 47
-    :goto_1
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 48
+    iget-wide v1, p0, Lyq1;->rqym:J
+
     .line 49
     .line 50
-    move-result-object p0
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 51
+    .line 52
+    .line 53
+    const-string v1, " interpolator: "
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {p0}, Lyq1;->xwzp()Landroid/animation/TimeInterpolator;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v1
+
+    .line 62
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object v1
+
+    .line 66
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 67
+    .line 68
+    .line 69
+    const-string v1, " repeatCount: "
+
+    .line 70
+    .line 71
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 72
+    .line 73
+    .line 74
+    iget v1, p0, Lyq1;->tfhs:I
+
+    .line 75
+    .line 76
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 77
+    .line 78
+    .line 79
+    const-string v1, " repeatMode: "
+
+    .line 80
+    .line 81
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 82
+    .line 83
+    .line 84
+    iget p0, p0, Lyq1;->bgdu:I
+
+    .line 85
+    .line 86
+    const-string v1, "}\n"
+
+    .line 87
+    .line 88
+    invoke-static {v0, p0, v1}, Lvw1;->i(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object p0
+
+    .line 92
     return-object p0
 .end method
 
-.method public final xwzp(I)V
-    .locals 3
+.method public final xwzp()Landroid/animation/TimeInterpolator;
+    .locals 0
 
     .line 1
-    iget v0, p0, Lyq1;->rqym:I
+    iget-object p0, p0, Lyq1;->nvkl:Landroid/animation/TimeInterpolator;
 
     .line 2
     .line 3
-    add-int/lit8 v0, v0, 0x1
+    if-eqz p0, :cond_0
 
     .line 4
     .line 5
-    iget-object v1, p0, Lyq1;->xwzp:[I
+    return-object p0
 
     .line 6
-    .line 7
-    array-length v2, v1
-
-    .line 8
-    if-ge v2, v0, :cond_0
-
-    .line 9
-    .line 10
-    array-length v2, v1
-
-    .line 11
-    mul-int/lit8 v2, v2, 0x3
-
-    .line 12
-    .line 13
-    div-int/lit8 v2, v2, 0x2
-
-    .line 14
-    .line 15
-    invoke-static {v0, v2}, Ljava/lang/Math;->max(II)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v0
-
-    .line 19
-    invoke-static {v1, v0}, Ljava/util/Arrays;->copyOf([II)[I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    iput-object v0, p0, Lyq1;->xwzp:[I
-
-    .line 24
-    .line 25
     :cond_0
-    iget-object v0, p0, Lyq1;->xwzp:[I
+    sget-object p0, Log;->rqym:Lyk0;
 
-    .line 26
-    .line 27
-    iget v1, p0, Lyq1;->rqym:I
-
-    .line 28
-    .line 29
-    aput p1, v0, v1
-
-    .line 30
-    .line 31
-    add-int/lit8 v1, v1, 0x1
-
-    .line 32
-    .line 33
-    iput v1, p0, Lyq1;->rqym:I
-
-    .line 34
-    .line 35
-    return-void
+    .line 7
+    .line 8
+    return-object p0
 .end method

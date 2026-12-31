@@ -1,485 +1,240 @@
 .class public final Ly8;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final k:Ld82;
-
-.field public static final l:Landroid/util/SparseIntArray;
+.super Lbh1;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final e:Ll63;
-
-.field public final f:Landroid/view/View;
-
-.field public final g:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
-
-.field public final h:Landroid/widget/FrameLayout;
-
-.field public final i:Lcom/google/android/material/navigation/NavigationView;
-
-.field public j:J
+.field public final synthetic i:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
-
-    .line 1
-    new-instance v0, Ld82;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x7
-
-    .line 4
-    invoke-direct {v0, v1}, Ld82;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Ly8;->k:Ld82;
+.method public synthetic constructor <init>(Landroid/content/Context;I)V
+    .locals 0
 
     .line 8
-    .line 9
-    const-string v1, "toolbar_pie"
+    iput p2, p0, Ly8;->i:I
 
-    .line 10
-    .line 11
-    filled-new-array {v1}, [Ljava/lang/String;
+    invoke-direct {p0, p1}, Lbh1;-><init>(Landroid/content/Context;)V
 
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    const/4 v2, 0x3
-
-    .line 16
-    filled-new-array {v2}, [I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v2
-
-    .line 20
-    sget v3, Lmb2;->toolbar_pie:I
-
-    .line 21
-    .line 22
-    filled-new-array {v3}, [I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v3
-
-    .line 26
-    const/4 v4, 0x1
-
-    .line 27
-    invoke-virtual {v0, v4, v1, v2, v3}, Ld82;->i(I[Ljava/lang/String;[I[I)V
-
-    .line 28
-    .line 29
-    .line 30
-    new-instance v0, Landroid/util/SparseIntArray;
-
-    .line 31
-    .line 32
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
-
-    .line 33
-    .line 34
-    .line 35
-    sput-object v0, Ly8;->l:Landroid/util/SparseIntArray;
-
-    .line 36
-    .line 37
-    sget v1, Lta2;->bottom_sheet:I
-
-    .line 38
-    .line 39
-    const/4 v2, 0x2
-
-    .line 40
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 41
-    .line 42
-    .line 43
-    sget v1, Lta2;->drawer_layout:I
-
-    .line 44
-    .line 45
-    const/4 v2, 0x4
-
-    .line 46
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 47
-    .line 48
-    .line 49
-    sget v1, Lta2;->frameLayout:I
-
-    .line 50
-    .line 51
-    const/4 v2, 0x5
-
-    .line 52
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 53
-    .line 54
-    .line 55
-    sget v1, Lta2;->nav_view:I
-
-    .line 56
-    .line 57
-    const/4 v2, 0x6
-
-    .line 58
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 59
-    .line 60
-    .line 61
     return-void
 .end method
 
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 9
+.method public constructor <init>(Lcom/google/android/material/carousel/CarouselLayoutManager;Landroid/content/Context;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Ly8;->k:Ld82;
+    const/4 p1, 0x1
 
     .line 2
+    iput p1, p0, Ly8;->i:I
+
     .line 3
-    sget-object v1, Ly8;->l:Landroid/util/SparseIntArray;
-
     .line 4
+    invoke-direct {p0, p2}, Lbh1;-><init>(Landroid/content/Context;)V
+
     .line 5
-    const/4 v2, 0x7
-
     .line 6
-    invoke-static {p1, v2, v0, v1}, Lef3;->mpow(Landroid/view/View;ILd82;Landroid/util/SparseIntArray;)[Ljava/lang/Object;
-
     .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    const/4 v1, 0x3
-
-    .line 11
-    aget-object v1, v0, v1
-
-    .line 12
-    .line 13
-    check-cast v1, Ll63;
-
-    .line 14
-    .line 15
-    const/4 v2, 0x2
-
-    .line 16
-    aget-object v2, v0, v2
-
-    .line 17
-    .line 18
-    check-cast v2, Landroid/view/View;
-
-    .line 19
-    .line 20
-    const/4 v3, 0x4
-
-    .line 21
-    aget-object v3, v0, v3
-
-    .line 22
-    .line 23
-    check-cast v3, Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
-
-    .line 24
-    .line 25
-    const/4 v4, 0x5
-
-    .line 26
-    aget-object v4, v0, v4
-
-    .line 27
-    .line 28
-    check-cast v4, Landroid/widget/FrameLayout;
-
-    .line 29
-    .line 30
-    const/4 v5, 0x1
-
-    .line 31
-    aget-object v6, v0, v5
-
-    .line 32
-    .line 33
-    check-cast v6, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
-
-    .line 34
-    .line 35
-    const/4 v7, 0x6
-
-    .line 36
-    aget-object v7, v0, v7
-
-    .line 37
-    .line 38
-    check-cast v7, Lcom/google/android/material/navigation/NavigationView;
-
-    .line 39
-    .line 40
-    const/4 v8, 0x0
-
-    .line 41
-    invoke-direct {p0, p1, v5, v8}, Lef3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
-
-    .line 42
-    .line 43
-    .line 44
-    iput-object v1, p0, Ly8;->e:Ll63;
-
-    .line 45
-    .line 46
-    iput-object v2, p0, Ly8;->f:Landroid/view/View;
-
-    .line 47
-    .line 48
-    iput-object v3, p0, Ly8;->g:Leu/toneiv/ubktouch/ui/helper/CustomDrawerLayout;
-
-    .line 49
-    .line 50
-    iput-object v4, p0, Ly8;->h:Landroid/widget/FrameLayout;
-
-    .line 51
-    .line 52
-    iput-object v7, p0, Ly8;->i:Lcom/google/android/material/navigation/NavigationView;
-
-    .line 53
-    .line 54
-    const-wide/16 v2, -0x1
-
-    .line 55
-    .line 56
-    iput-wide v2, p0, Ly8;->j:J
-
-    .line 57
-    .line 58
-    if-eqz v1, :cond_0
-
-    .line 59
-    .line 60
-    iput-object p0, v1, Lef3;->a:Lef3;
-
-    .line 61
-    .line 62
-    :cond_0
-    invoke-virtual {v6, v8}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    .line 63
-    .line 64
-    .line 65
-    const/4 v2, 0x0
-
-    .line 66
-    aget-object v0, v0, v2
-
-    .line 67
-    .line 68
-    check-cast v0, Landroid/widget/RelativeLayout;
-
-    .line 69
-    .line 70
-    invoke-virtual {v0, v8}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    .line 71
-    .line 72
-    .line 73
-    invoke-virtual {p0, p1}, Lef3;->b(Landroid/view/View;)V
-
-    .line 74
-    .line 75
-    .line 76
-    monitor-enter p0
-
-    .line 77
-    const-wide/16 v2, 0x2
-
-    .line 78
-    .line 79
-    :try_start_0
-    iput-wide v2, p0, Ly8;->j:J
-
-    .line 80
-    .line 81
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 82
-    invoke-virtual {v1}, Ll63;->c()V
-
-    .line 83
-    .line 84
-    .line 85
-    invoke-virtual {p0}, Lef3;->a()V
-
-    .line 86
-    .line 87
-    .line 88
     return-void
-
-    .line 89
-    :catchall_0
-    move-exception p1
-
-    .line 90
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 91
-    throw p1
 .end method
 
 
 # virtual methods
-.method public final tfhs()Z
-    .locals 4
+.method public cjea(I)Landroid/graphics/PointF;
+    .locals 1
 
     .line 1
-    monitor-enter p0
+    iget v0, p0, Ly8;->i:I
 
     .line 2
-    :try_start_0
-    iget-wide v0, p0, Ly8;->j:J
-
     .line 3
-    .line 4
-    const-wide/16 v2, 0x0
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
-    cmp-long v0, v0, v2
+    invoke-super {p0, p1}, Lbh1;->cjea(I)Landroid/graphics/PointF;
 
     .line 7
     .line 8
-    const/4 v1, 0x1
-
     .line 9
-    if-eqz v0, :cond_0
+    move-result-object p0
 
     .line 10
+    return-object p0
+
     .line 11
-    monitor-exit p0
-
-    .line 12
-    return v1
-
-    .line 13
-    :catchall_0
-    move-exception v0
-
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 16
-    iget-object p0, p0, Ly8;->e:Ll63;
-
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Ll63;->tfhs()Z
-
-    .line 19
-    .line 20
-    .line 21
-    move-result p0
-
-    .line 22
-    if-eqz p0, :cond_1
-
-    .line 23
-    .line 24
-    return v1
-
-    .line 25
-    :cond_1
+    :pswitch_0
     const/4 p0, 0x0
 
-    .line 26
-    return p0
-
-    .line 27
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 28
-    throw v0
-.end method
-
-.method public final xwzp()V
-    .locals 2
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    const-wide/16 v0, 0x0
-
-    .line 3
-    .line 4
-    :try_start_0
-    iput-wide v0, p0, Ly8;->j:J
-
-    .line 5
-    .line 6
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 7
-    iget-object p0, p0, Ly8;->e:Ll63;
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Lef3;->rqym()V
-
-    .line 10
-    .line 11
     .line 12
-    return-void
+    return-object p0
 
     .line 13
-    :catchall_0
-    move-exception v0
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public mpow()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ly8;->i:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0}, Lbh1;->mpow()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    const/4 p0, 0x1
+
+    .line 12
+    return p0
+
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public nvkl(Landroid/view/View;I)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ly8;->i:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1, p2}, Lbh1;->nvkl(Landroid/view/View;I)I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    const/4 p0, 0x0
+
+    .line 12
+    return p0
+
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public rqym(Landroid/view/View;I)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ly8;->i:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1, p2}, Lbh1;->rqym(Landroid/view/View;I)I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    const/4 p0, 0x0
+
+    .line 12
+    return p0
+
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public tfhs(Landroid/util/DisplayMetrics;)F
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ly8;->i:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1}, Lbh1;->tfhs(Landroid/util/DisplayMetrics;)F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    return p0
+
+    .line 11
+    :pswitch_0
+    iget p0, p1, Landroid/util/DisplayMetrics;->densityDpi:I
+
+    .line 12
+    .line 13
+    int-to-float p0, p0
 
     .line 14
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    const/high16 p1, 0x42c80000    # 100.0f
 
     .line 15
-    throw v0
+    .line 16
+    div-float/2addr p1, p0
+
+    .line 17
+    return p1
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x2
+        :pswitch_0
+    .end packed-switch
 .end method

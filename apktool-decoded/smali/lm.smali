@@ -1,264 +1,197 @@
 .class public final Llm;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lxl0;
+.implements Loy2;
 
 
 # instance fields
-.field public final synthetic xwzp:Lmm;
+.field public final synthetic a:Lpm;
+
+.field public final synthetic cjea:I
+
+.field public final synthetic mpow:I
 
 
 # direct methods
-.method public constructor <init>(Lmm;)V
+.method public synthetic constructor <init>(Lpm;II)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Llm;->cjea:I
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Llm;->xwzp:Lmm;
+    iput-object p1, p0, Llm;->a:Lpm;
 
+    .line 4
     .line 5
+    iput p2, p0, Llm;->mpow:I
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl()V
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Llm;->xwzp:Lmm;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lz50;->bgdu:Landroid/view/WindowManager;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lmm;->a0:Lcom/linroid/filtermenu/library/FilterMenuLayout;
-
-    .line 6
-    .line 7
-    invoke-static {v0, p0}, Lqk;->c(Landroid/view/WindowManager;Landroid/view/View;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final rqym()V
-    .locals 3
-
-    .line 1
-    iget-object p0, p0, Llm;->xwzp:Lmm;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lmm;->v()V
-
-    .line 4
-    .line 5
-    .line 6
-    const-string v0, "AutoCursor"
-
-    .line 7
-    .line 8
-    invoke-static {v0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    const/4 v1, 0x0
-
-    .line 13
-    new-array v1, v1, [Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    const-string v2, "startTimeoutTimer onMenuCollapse"
-
-    .line 16
-    .line 17
-    invoke-virtual {v0, v2, v1}, Lb53;->c(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Lmm;->A()V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-.end method
-
-.method public final xwzp(I)V
+.method public final rqym(FLgf;)V
     .locals 2
 
     .line 1
-    iget-object p0, p0, Llm;->xwzp:Lmm;
+    iget p1, p0, Llm;->cjea:I
 
     .line 2
     .line 3
-    if-eqz p1, :cond_5
+    iget v0, p0, Llm;->mpow:I
 
     .line 4
     .line 5
-    const/4 v0, 0x1
+    iget-object v1, p0, Llm;->a:Lpm;
 
     .line 6
-    const/4 v1, 0x2
-
     .line 7
-    if-eq p1, v0, :cond_2
+    packed-switch p1, :pswitch_data_0
 
     .line 8
     .line 9
-    if-eq p1, v1, :cond_1
-
     .line 10
-    .line 11
-    const/4 v0, 0x3
+    iget-object p1, v1, Ld60;->a:Lqm;
 
+    .line 11
     .line 12
-    if-eq p1, v0, :cond_0
+    if-eqz p1, :cond_0
 
     .line 13
     .line 14
-    goto :goto_1
+    iget v1, p2, Lgf;->xwzp:F
 
     .line 15
-    :cond_0
-    invoke-virtual {p0}, Lmm;->cjea()V
-
     .line 16
-    .line 17
-    .line 18
-    return-void
+    float-to-int v1, v1
 
+    .line 17
+    iget-object p1, p1, Lqm;->nvkl:Ljava/lang/Object;
+
+    .line 18
     .line 19
-    :cond_1
-    invoke-static {p0}, Lmm;->b(Lmm;)V
+    check-cast p1, Ld83;
 
     .line 20
     .line 21
+    invoke-virtual {p1, v1}, Ld83;->setTrackerPositionY(I)V
+
     .line 22
-    return-void
-
     .line 23
-    :cond_2
-    iget p1, p0, Lz50;->e:I
-
     .line 24
+    :cond_0
+    int-to-float p1, v0
+
     .line 25
-    if-nez p1, :cond_3
+    iget v0, p2, Lgf;->rqym:F
 
     .line 26
     .line 27
-    iput v1, p0, Lz50;->e:I
+    invoke-virtual {p2, p1, v0}, Lgf;->rqym(FF)Z
 
     .line 28
     .line 29
-    goto :goto_0
-
     .line 30
-    :cond_3
-    const/4 p1, 0x0
+    move-result p1
 
     .line 31
-    iput p1, p0, Lz50;->e:I
+    if-eqz p1, :cond_1
 
     .line 32
     .line 33
-    :goto_0
-    iget-object p0, p0, Lz50;->a:Lx3;
+    invoke-virtual {p2}, Lgf;->a()V
 
     .line 34
     .line 35
-    iget-object p1, p0, Lx3;->mpow:Ljava/lang/Object;
-
     .line 36
-    .line 37
-    check-cast p1, Lj60;
+    invoke-virtual {p2, p0}, Lgf;->mpow(Loy2;)V
 
+    .line 37
     .line 38
     .line 39
-    if-eqz p1, :cond_4
+    :cond_1
+    return-void
 
     .line 40
-    .line 41
-    invoke-virtual {p1}, Landroid/view/View;->postInvalidateOnAnimation()V
+    :pswitch_0
+    iget-object p1, v1, Ld60;->a:Lqm;
 
+    .line 41
     .line 42
+    if-eqz p1, :cond_2
+
     .line 43
     .line 44
-    :cond_4
-    iget-object p0, p0, Lx3;->a:Ljava/lang/Object;
+    iget v1, p2, Lgf;->xwzp:F
 
     .line 45
     .line 46
-    check-cast p0, Ly63;
+    float-to-int v1, v1
 
     .line 47
+    iget-object p1, p1, Lqm;->nvkl:Ljava/lang/Object;
+
     .line 48
-    if-eqz p0, :cond_6
-
     .line 49
-    .line 50
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+    check-cast p1, Ld83;
 
+    .line 50
     .line 51
+    invoke-virtual {p1, v1}, Ld83;->setTrackerPositionX(I)V
+
     .line 52
     .line 53
-    return-void
-
     .line 54
-    :cond_5
-    invoke-virtual {p0}, Lmm;->k()Z
+    :cond_2
+    int-to-float p1, v0
 
     .line 55
+    iget v0, p2, Lgf;->rqym:F
+
     .line 56
     .line 57
-    move-result p1
+    invoke-virtual {p2, p1, v0}, Lgf;->rqym(FF)Z
 
     .line 58
-    if-eqz p1, :cond_6
-
     .line 59
     .line 60
-    sget-object p1, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->PERFORM_LONG_CLICK:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    move-result p1
 
     .line 61
+    if-eqz p1, :cond_3
+
     .line 62
-    new-instance v0, Lq3;
-
     .line 63
-    .line 64
-    iget-object p0, p0, Lz50;->g:Landroid/graphics/Point;
+    invoke-virtual {p2}, Lgf;->a()V
 
+    .line 64
     .line 65
     .line 66
-    invoke-direct {v0, p0}, Lq3;-><init>(Landroid/graphics/Point;)V
+    invoke-virtual {p2, p0}, Lgf;->mpow(Loy2;)V
 
     .line 67
     .line 68
     .line 69
-    invoke-static {p1, v0}, Leu/toneiv/ubktouch/service/AccessibleService;->bgdu(Leu/toneiv/ubktouch/action/model/MenuAction;Lm4;)V
+    :cond_3
+    return-void
 
     .line 70
+    nop
+
     .line 71
-    .line 72
-    :cond_6
-    :goto_1
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,240 +1,816 @@
-.class public final Lsi2;
+.class public abstract Lsi2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final xwzp:I
+# static fields
+.field public static final nvkl:Ljava/util/concurrent/ScheduledExecutorService;
+
+.field public static final rqym:Ljava/util/concurrent/ConcurrentHashMap;
+
+.field public static final xwzp:Ljava/util/LinkedHashMap;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 9
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/util/LinkedHashMap;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lsi2;->xwzp:I
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, Lsi2;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
+    const/high16 v1, 0x3f400000    # 0.75f
 
     .line 4
     .line 5
-    goto :goto_0
+    const/4 v2, 0x1
 
     .line 6
-    :cond_0
-    check-cast p1, Lsi2;
+    const/16 v3, 0x32
 
     .line 7
     .line 8
-    iget p1, p1, Lsi2;->xwzp:I
+    invoke-direct {v0, v3, v1, v2}, Ljava/util/LinkedHashMap;-><init>(IFZ)V
 
     .line 9
     .line 10
-    iget p0, p0, Lsi2;->xwzp:I
-
     .line 11
-    .line 12
-    if-eq p0, p1, :cond_1
-
-    .line 13
-    .line 14
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 15
-    return p0
-
-    .line 16
-    :cond_1
-    const/4 p0, 0x1
-
-    .line 17
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lsi2;->xwzp:I
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget p0, p0, Lsi2;->xwzp:I
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const-string p0, "Button"
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    const/4 v0, 0x1
-
-    .line 9
-    if-ne p0, v0, :cond_1
-
-    .line 10
-    .line 11
-    const-string p0, "Checkbox"
+    sput-object v0, Lsi2;->xwzp:Ljava/util/LinkedHashMap;
 
     .line 12
     .line 13
-    return-object p0
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 14
-    :cond_1
-    const/4 v0, 0x2
-
     .line 15
-    if-ne p0, v0, :cond_2
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 16
     .line 17
-    const-string p0, "Switch"
-
     .line 18
-    .line 19
-    return-object p0
+    sput-object v0, Lsi2;->rqym:Ljava/util/concurrent/ConcurrentHashMap;
 
+    .line 19
     .line 20
-    :cond_2
-    const/4 v0, 0x3
+    new-instance v0, Lcf0;
 
     .line 21
-    if-ne p0, v0, :cond_3
-
     .line 22
+    const/4 v1, 0x4
+
     .line 23
-    const-string p0, "RadioButton"
+    invoke-direct {v0, v1}, Lcf0;-><init>(I)V
 
     .line 24
     .line 25
-    return-object p0
-
     .line 26
-    :cond_3
-    const/4 v0, 0x4
+    invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadScheduledExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
 
     .line 27
-    if-ne p0, v0, :cond_4
-
     .line 28
     .line 29
-    const-string p0, "Tab"
+    move-result-object v2
 
     .line 30
-    .line 31
-    return-object p0
+    sput-object v2, Lsi2;->nvkl:Ljava/util/concurrent/ScheduledExecutorService;
 
+    .line 31
     .line 32
-    :cond_4
-    const/4 v0, 0x5
+    new-instance v3, Lta;
 
     .line 33
-    if-ne p0, v0, :cond_5
-
     .line 34
+    const/4 v0, 0x7
+
     .line 35
-    const-string p0, "Image"
+    invoke-direct {v3, v0}, Lta;-><init>(I)V
 
     .line 36
     .line 37
-    return-object p0
-
     .line 38
-    :cond_5
-    const/4 v0, 0x6
+    const-wide/32 v6, 0xea60
 
     .line 39
-    if-ne p0, v0, :cond_6
-
     .line 40
     .line 41
-    const-string p0, "DropdownList"
+    sget-object v8, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
     .line 42
     .line 43
-    return-object p0
+    const-wide/32 v4, 0xea60
 
     .line 44
-    :cond_6
-    const/4 v0, 0x7
-
     .line 45
-    if-ne p0, v0, :cond_7
-
     .line 46
-    .line 47
-    const-string p0, "Picker"
+    invoke-interface/range {v2 .. v8}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleWithFixedDelay(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
 
+    .line 47
     .line 48
     .line 49
-    return-object p0
+    return-void
+.end method
 
+.method public static bgdu(I)V
+    .locals 2
+
+    .line 1
+    const-string v0, "ResourceDrawableCache"
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    const-string v1, "evicted (no recycle) | resId=%d"
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1, p0}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+.end method
+
+.method public static nvkl(ILri2;)Landroid/graphics/drawable/Drawable;
+    .locals 5
+
+    .line 1
+    invoke-static {p0}, Lsi2;->rqym(I)Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    return-object v0
+
+    .line 8
+    :cond_0
+    sget-object v0, Lsi2;->rqym:Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 9
+    .line 10
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v1
+
+    .line 14
+    new-instance v2, Lga;
+
+    .line 15
+    .line 16
+    const/16 v3, 0xf
+
+    .line 17
+    .line 18
+    invoke-direct {v2, v3}, Lga;-><init>(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/ConcurrentHashMap;->computeIfAbsent(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+
+    .line 25
+    :try_start_0
+    monitor-enter v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 26
+    :try_start_1
+    invoke-static {p0}, Lsi2;->rqym(I)Landroid/graphics/drawable/Drawable;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v2
+
+    .line 30
+    if-eqz v2, :cond_1
+
+    .line 31
+    .line 32
+    const-string p1, "ResourceDrawableCache"
+
+    .line 33
+    .line 34
+    invoke-static {p1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    const-string v3, "double-check hit | resId=%d"
+
+    .line 39
+    .line 40
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v4
+
+    .line 44
+    filled-new-array {v4}, [Ljava/lang/Object;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v4
+
+    .line 48
+    invoke-virtual {p1, v3, v4}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 49
     .line 50
-    :cond_7
-    const/16 v0, 0x8
-
     .line 51
+    monitor-exit v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 52
-    if-ne p0, v0, :cond_8
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 53
     .line 54
-    const-string p0, "Carousel"
-
     .line 55
+    move-result-object p0
+
     .line 56
-    return-object p0
+    invoke-virtual {v0, p0}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 57
-    :cond_8
-    const-string p0, "Unknown"
+    .line 58
+    .line 59
+    return-object v2
+
+    .line 60
+    :catchall_0
+    move-exception p1
+
+    .line 61
+    goto :goto_0
+
+    .line 62
+    :cond_1
+    :try_start_2
+    const-string v2, "ResourceDrawableCache"
+
+    .line 63
+    .line 64
+    invoke-static {v2}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v2
+
+    .line 68
+    const-string v3, "loading | resId=%d"
+
+    .line 69
+    .line 70
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v4
+
+    .line 74
+    filled-new-array {v4}, [Ljava/lang/Object;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object v4
+
+    .line 78
+    invoke-virtual {v2, v3, v4}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-interface {p1}, Lri2;->xwzp()Landroid/graphics/drawable/Drawable;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object p1
+
+    .line 85
+    if-eqz p1, :cond_2
+
+    .line 86
+    .line 87
+    invoke-static {p0, p1}, Lsi2;->tfhs(ILandroid/graphics/drawable/Drawable;)V
+
+    .line 88
+    .line 89
+    .line 90
+    :cond_2
+    monitor-exit v1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 91
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object p0
+
+    .line 95
+    invoke-virtual {v0, p0}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 96
+    .line 97
+    .line 98
+    return-object p1
+
+    .line 99
+    :goto_0
+    :try_start_3
+    monitor-exit v1
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    .line 100
+    :try_start_4
+    throw p1
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    .line 101
+    :catchall_1
+    move-exception p1
+
+    .line 102
+    sget-object v0, Lsi2;->rqym:Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 103
+    .line 104
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object p0
+
+    .line 108
+    invoke-virtual {v0, p0}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 109
+    .line 110
+    .line 111
+    throw p1
+.end method
+
+.method public static rqym(I)Landroid/graphics/drawable/Drawable;
+    .locals 3
+
+    .line 1
+    sget-object v0, Lsi2;->xwzp:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    invoke-virtual {v0, p0}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    check-cast p0, Lqi2;
+
+    .line 13
+    .line 14
+    if-nez p0, :cond_0
+
+    .line 15
+    .line 16
+    const/4 p0, 0x0
+
+    .line 17
+    monitor-exit v0
+
+    .line 18
+    return-object p0
+
+    .line 19
+    :catchall_0
+    move-exception p0
+
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-wide v1
+
+    .line 25
+    iput-wide v1, p0, Lqi2;->rqym:J
+
+    .line 26
+    .line 27
+    iget-object p0, p0, Lqi2;->xwzp:Landroid/graphics/drawable/Drawable;
+
+    .line 28
+    .line 29
+    monitor-exit v0
+
+    .line 30
+    return-object p0
+
+    .line 31
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 32
+    throw p0
+.end method
+
+.method public static tfhs(ILandroid/graphics/drawable/Drawable;)V
+    .locals 2
+
+    .line 1
+    sget-object v0, Lsi2;->xwzp:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    new-instance v1, Lqi2;
+
+    .line 9
+    .line 10
+    invoke-direct {v1, p1}, Lqi2;-><init>(Landroid/graphics/drawable/Drawable;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {v0, p0, v1}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Ljava/util/AbstractMap;->size()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p0
+
+    .line 20
+    const/16 p1, 0x32
+
+    .line 21
+    .line 22
+    if-le p0, p1, :cond_0
+
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p0
+
+    .line 28
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p1
+
+    .line 36
+    if-eqz p1, :cond_0
+
+    .line 37
+    .line 38
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    check-cast p1, Ljava/util/Map$Entry;
+
+    .line 43
+    .line 44
+    invoke-interface {p0}, Ljava/util/Iterator;->remove()V
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p0
+
+    .line 51
+    check-cast p0, Ljava/lang/Integer;
+
+    .line 52
+    .line 53
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result p0
+
+    .line 57
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 58
     .line 59
-    return-object p0
+    .line 60
+    move-result-object p1
+
+    .line 61
+    check-cast p1, Lqi2;
+
+    .line 62
+    .line 63
+    invoke-static {p0}, Lsi2;->bgdu(I)V
+
+    .line 64
+    .line 65
+    .line 66
+    goto :goto_0
+
+    .line 67
+    :catchall_0
+    move-exception p0
+
+    .line 68
+    goto :goto_1
+
+    .line 69
+    :cond_0
+    :goto_0
+    monitor-exit v0
+
+    .line 70
+    return-void
+
+    .line 71
+    :goto_1
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 72
+    throw p0
+.end method
+
+.method public static xwzp()V
+    .locals 4
+
+    .line 1
+    sget-object v0, Lsi2;->xwzp:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    invoke-virtual {v0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v1
+
+    .line 8
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    :goto_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    if-eqz v2, :cond_0
+
+    .line 17
+    .line 18
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v2
+
+    .line 22
+    check-cast v2, Ljava/util/Map$Entry;
+
+    .line 23
+    .line 24
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v3
+
+    .line 28
+    check-cast v3, Ljava/lang/Integer;
+
+    .line 29
+    .line 30
+    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v3
+
+    .line 34
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v2
+
+    .line 38
+    check-cast v2, Lqi2;
+
+    .line 39
+    .line 40
+    invoke-static {v3}, Lsi2;->bgdu(I)V
+
+    .line 41
+    .line 42
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :catchall_0
+    move-exception v1
+
+    .line 45
+    goto :goto_1
+
+    .line 46
+    :cond_0
+    sget-object v1, Lsi2;->xwzp:Ljava/util/LinkedHashMap;
+
+    .line 47
+    .line 48
+    invoke-virtual {v1}, Ljava/util/LinkedHashMap;->clear()V
+
+    .line 49
+    .line 50
+    .line 51
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 52
+    sget-object v0, Lsi2;->rqym:Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 53
+    .line 54
+    invoke-virtual {v0}, Ljava/util/concurrent/ConcurrentHashMap;->clear()V
+
+    .line 55
+    .line 56
+    .line 57
+    const-string v0, "ResourceDrawableCache"
+
+    .line 58
+    .line 59
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    const-string v1, "cache cleared"
+
+    .line 64
+    .line 65
+    const/4 v2, 0x0
+
+    .line 66
+    new-array v2, v2, [Ljava/lang/Object;
+
+    .line 67
+    .line 68
+    invoke-virtual {v0, v1, v2}, Li63;->c(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+
+    .line 72
+    :goto_1
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 73
+    throw v1
 .end method

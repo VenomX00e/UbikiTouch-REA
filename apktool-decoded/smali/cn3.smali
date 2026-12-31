@@ -1,216 +1,61 @@
-.class public final Lcn3;
-.super Ldn3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lcn3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final transient a:I
-
-.field public final transient b:I
-
-.field public final synthetic c:Ldn3;
+# static fields
+.field public static final xwzp:Lmm3;
 
 
 # direct methods
-.method public constructor <init>(Ldn3;II)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iput-object p1, p0, Lcn3;->c:Ldn3;
+    new-instance v0, Lmm3;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+    const/4 v1, 0x0
 
     .line 4
+    invoke-direct {v0, v1}, Lmm3;-><init>(I)V
+
     .line 5
     .line 6
-    iput p2, p0, Lcn3;->a:I
-
     .line 7
+    sput-object v0, Lcn3;->xwzp:Lmm3;
+
     .line 8
-    iput p3, p0, Lcn3;->b:I
-
     .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final get(I)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lcn3;->b:I
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lak2;->p(II)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget v0, p0, Lcn3;->a:I
-
-    .line 7
-    .line 8
-    add-int/2addr p1, v0
-
-    .line 9
-    iget-object p0, p0, Lcn3;->c:Ldn3;
+    new-instance v0, Lcom/google/android/gms/common/api/Scope;
 
     .line 10
     .line 11
-    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    const/4 v1, 0x1
 
     .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-.end method
-
-.method public final mpow(II)Ldn3;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lcn3;->b:I
-
-    .line 2
-    .line 3
-    invoke-static {p1, p2, v0}, Lak2;->q(III)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget v0, p0, Lcn3;->a:I
-
-    .line 7
-    .line 8
-    add-int/2addr p1, v0
-
-    .line 9
-    add-int/2addr p2, v0
-
-    .line 10
-    iget-object p0, p0, Lcn3;->c:Ldn3;
-
-    .line 11
-    .line 12
-    invoke-virtual {p0, p1, p2}, Ldn3;->mpow(II)Ldn3;
+    const-string v2, "profile"
 
     .line 13
     .line 14
-    .line 15
-    move-result-object p0
+    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/common/api/Scope;-><init>(ILjava/lang/String;)V
 
+    .line 15
     .line 16
-    return-object p0
-.end method
+    .line 17
+    new-instance v0, Lcom/google/android/gms/common/api/Scope;
 
-.method public final rqym()I
-    .locals 1
+    .line 18
+    .line 19
+    const-string v2, "email"
 
-    .line 1
-    iget-object v0, p0, Lcn3;->c:Ldn3;
+    .line 20
+    .line 21
+    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/common/api/Scope;-><init>(ILjava/lang/String;)V
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lxm3;->rqym()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    iget p0, p0, Lcn3;->a:I
-
-    .line 8
-    .line 9
-    add-int/2addr v0, p0
-
-    .line 10
-    return v0
-.end method
-
-.method public final size()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lcn3;->b:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final bridge synthetic subList(II)Ljava/util/List;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Lcn3;->mpow(II)Ldn3;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final tfhs()I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lcn3;->c:Ldn3;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lxm3;->rqym()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    iget v1, p0, Lcn3;->a:I
-
-    .line 8
-    .line 9
-    add-int/2addr v0, v1
-
-    .line 10
-    iget p0, p0, Lcn3;->b:I
-
-    .line 11
-    .line 12
-    add-int/2addr v0, p0
-
-    .line 13
-    return v0
-.end method
-
-.method public final xwzp()[Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lcn3;->c:Ldn3;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lxm3;->xwzp()[Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
+    .line 22
+    .line 23
+    .line 24
+    return-void
 .end method

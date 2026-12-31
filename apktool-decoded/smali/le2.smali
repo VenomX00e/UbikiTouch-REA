@@ -1,210 +1,187 @@
-.class public final enum Lle2;
-.super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lle2;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final enum a:Lle2;
+# instance fields
+.field public final synthetic a:F
 
-.field public static final enum b:Lle2;
+.field public final synthetic cjea:Lne2;
 
-.field public static final enum c:Lle2;
-
-.field public static final enum cjea:Lle2;
-
-.field public static final enum d:Lle2;
-
-.field public static final synthetic e:[Lle2;
-
-.field public static final enum mpow:Lle2;
+.field public final synthetic mpow:F
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 8
+.method public synthetic constructor <init>(Lne2;FF)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lle2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "ShutDown"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput-object p1, p0, Lle2;->cjea:Lne2;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput p2, p0, Lle2;->mpow:F
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lle2;->cjea:Lle2;
+    iput p3, p0, Lle2;->a:F
 
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 9
+
+    .line 1
+    iget-object v0, p0, Lle2;->cjea:Lne2;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v2, Landroid/graphics/Path;
+
+    .line 7
+    .line 8
+    invoke-direct {v2}, Landroid/graphics/Path;-><init>()V
+
+    .line 9
     .line 10
     .line 11
-    new-instance v1, Lle2;
+    iget v7, p0, Lle2;->mpow:F
 
     .line 12
     .line 13
-    const-string v2, "ShuttingDown"
+    iget p0, p0, Lle2;->a:F
 
     .line 14
     .line 15
-    const/4 v3, 0x1
+    invoke-virtual {v2, v7, p0}, Landroid/graphics/Path;->moveTo(FF)V
 
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
     .line 18
+    new-instance v8, Landroid/accessibilityservice/GestureDescription$Builder;
+
     .line 19
-    sput-object v1, Lle2;->mpow:Lle2;
-
     .line 20
-    .line 21
-    new-instance v2, Lle2;
+    invoke-direct {v8}, Landroid/accessibilityservice/GestureDescription$Builder;-><init>()V
 
+    .line 21
     .line 22
     .line 23
-    const-string v3, "Inactive"
+    new-instance v1, Landroid/accessibilityservice/GestureDescription$StrokeDescription;
 
     .line 24
     .line 25
-    const/4 v4, 0x2
+    const-wide/16 v3, 0x0
 
     .line 26
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 27
+    const-wide/16 v5, 0x32
+
     .line 28
     .line 29
-    sput-object v2, Lle2;->a:Lle2;
+    invoke-direct/range {v1 .. v6}, Landroid/accessibilityservice/GestureDescription$StrokeDescription;-><init>(Landroid/graphics/Path;JJ)V
 
     .line 30
     .line 31
-    new-instance v3, Lle2;
-
     .line 32
-    .line 33
-    const-string v4, "InactivePendingWork"
+    invoke-virtual {v8, v1}, Landroid/accessibilityservice/GestureDescription$Builder;->addStroke(Landroid/accessibilityservice/GestureDescription$StrokeDescription;)Landroid/accessibilityservice/GestureDescription$Builder;
 
+    .line 33
     .line 34
     .line 35
-    const/4 v5, 0x3
+    move-result-object v1
 
     .line 36
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {v1}, Landroid/accessibilityservice/GestureDescription$Builder;->build()Landroid/accessibilityservice/GestureDescription;
 
     .line 37
     .line 38
     .line 39
-    sput-object v3, Lle2;->b:Lle2;
+    move-result-object v1
 
     .line 40
-    .line 41
-    new-instance v4, Lle2;
+    iget-object v0, v0, Lne2;->xwzp:Leu/toneiv/ubktouch/service/AccessibleService;
 
+    .line 41
     .line 42
+    const/4 v2, 0x0
+
     .line 43
-    const-string v5, "Idle"
+    invoke-virtual {v0, v1, v2, v2}, Landroid/accessibilityservice/AccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     .line 44
     .line 45
-    const/4 v6, 0x4
-
     .line 46
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    move-result v0
 
     .line 47
+    if-nez v0, :cond_0
+
     .line 48
     .line 49
-    sput-object v4, Lle2;->c:Lle2;
+    const-string v0, "ReachabilityOverlay"
 
     .line 50
     .line 51
-    new-instance v5, Lle2;
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 52
     .line 53
-    const-string v6, "PendingWork"
-
     .line 54
+    move-result-object v0
+
     .line 55
-    const/4 v7, 0x5
+    invoke-static {v7}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 56
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 57
     .line 58
+    move-result-object v1
+
     .line 59
-    sput-object v5, Lle2;->d:Lle2;
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 60
     .line 61
-    filled-new-array/range {v0 .. v5}, [Lle2;
-
     .line 62
+    move-result-object p0
+
     .line 63
+    filled-new-array {v1, p0}, [Ljava/lang/Object;
+
     .line 64
-    move-result-object v0
-
     .line 65
-    sput-object v0, Lle2;->e:[Lle2;
-
     .line 66
+    move-result-object p0
+
     .line 67
-    new-instance v0, Lej0;
+    const-string v1, "dispatchGesture refused at %.0f,%.0f"
 
     .line 68
     .line 69
+    invoke-virtual {v0, v1, p0}, Li63;->e(Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 70
+    .line 71
+    .line 72
+    :cond_0
     return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lle2;
-    .locals 1
-
-    .line 1
-    const-class v0, Lle2;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lle2;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lle2;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lle2;->e:[Lle2;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lle2;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

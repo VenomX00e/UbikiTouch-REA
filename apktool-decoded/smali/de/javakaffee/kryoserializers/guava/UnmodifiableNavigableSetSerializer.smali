@@ -1,6 +1,6 @@
 .class public Lde/javakaffee/kryoserializers/guava/UnmodifiableNavigableSetSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -150,7 +150,7 @@
 
     .line 56
     :goto_0
-    invoke-static {v0, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Ld52;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 57
     .line 58
@@ -159,7 +159,7 @@
 
     .line 60
     :goto_1
-    invoke-static {v0, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Ld52;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 61
     .line 62
@@ -168,7 +168,7 @@
 
     .line 64
     :goto_2
-    invoke-static {v0, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Ld52;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 65
     .line 66
@@ -177,7 +177,7 @@
 
     .line 68
     :goto_3
-    invoke-static {v0, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Ld52;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 69
     .line 70
@@ -341,7 +341,7 @@
 
     .line 14
     :goto_0
-    invoke-static {v0, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Ld52;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 15
     .line 16
@@ -354,7 +354,7 @@
 
     .line 19
     :goto_2
-    invoke-static {v0, p0}, Lg42;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Ld52;->d(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 20
     .line 21

@@ -1,15 +1,22 @@
 .class public final Lj33;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljh3;
 
 
 # instance fields
-.field public final xwzp:I
+.field public nvkl:I
+
+.field public rqym:I
+
+.field public final xwzp:Ljava/lang/ref/WeakReference;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method public constructor <init>(Lcom/google/android/material/tabs/TabLayout;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -17,193 +24,319 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lj33;->xwzp:I
+    new-instance v0, Ljava/lang/ref/WeakReference;
 
     .line 5
     .line 6
-    return-void
-.end method
-
-.method public static xwzp(I)Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, v0, :cond_0
-
-    .line 3
-    .line 4
-    const-string p0, "Ltr"
-
-    .line 5
-    .line 6
-    return-object p0
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     .line 7
-    :cond_0
-    const/4 v0, 0x2
-
     .line 8
-    if-ne p0, v0, :cond_1
-
     .line 9
+    iput-object v0, p0, Lj33;->xwzp:Ljava/lang/ref/WeakReference;
+
     .line 10
-    const-string p0, "Rtl"
-
     .line 11
-    .line 12
-    return-object p0
-
-    .line 13
-    :cond_1
-    const/4 v0, 0x3
-
-    .line 14
-    if-ne p0, v0, :cond_2
-
-    .line 15
-    .line 16
-    const-string p0, "Content"
-
-    .line 17
-    .line 18
-    return-object p0
-
-    .line 19
-    :cond_2
-    const/4 v0, 0x4
-
-    .line 20
-    if-ne p0, v0, :cond_3
-
-    .line 21
-    .line 22
-    const-string p0, "ContentOrLtr"
-
-    .line 23
-    .line 24
-    return-object p0
-
-    .line 25
-    :cond_3
-    const/4 v0, 0x5
-
-    .line 26
-    if-ne p0, v0, :cond_4
-
-    .line 27
-    .line 28
-    const-string p0, "ContentOrRtl"
-
-    .line 29
-    .line 30
-    return-object p0
-
-    .line 31
-    :cond_4
-    if-nez p0, :cond_5
-
-    .line 32
-    .line 33
-    const-string p0, "Unspecified"
-
-    .line 34
-    .line 35
-    return-object p0
-
-    .line 36
-    :cond_5
-    const-string p0, "Invalid"
-
-    .line 37
-    .line 38
-    return-object p0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final onPageScrollStateChanged(I)V
     .locals 1
 
     .line 1
-    instance-of v0, p1, Lj33;
+    iget v0, p0, Lj33;->nvkl:I
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    iput v0, p0, Lj33;->rqym:I
 
     .line 4
     .line 5
-    goto :goto_0
+    iput p1, p0, Lj33;->nvkl:I
 
     .line 6
+    .line 7
+    iget-object p1, p0, Lj33;->xwzp:Ljava/lang/ref/WeakReference;
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    check-cast p1, Lcom/google/android/material/tabs/TabLayout;
+
+    .line 14
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    iget p0, p0, Lj33;->nvkl:I
+
+    .line 18
+    .line 19
+    iput p0, p1, Lcom/google/android/material/tabs/TabLayout;->S:I
+
+    .line 20
+    .line 21
     :cond_0
-    check-cast p1, Lj33;
+    return-void
+.end method
+
+.method public final onPageScrolled(IFI)V
+    .locals 6
+
+    .line 1
+    iget-object p3, p0, Lj33;->xwzp:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {p3}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p3
 
     .line 7
+    move-object v0, p3
+
     .line 8
-    iget p1, p1, Lj33;->xwzp:I
+    check-cast v0, Lcom/google/android/material/tabs/TabLayout;
 
     .line 9
     .line 10
-    iget p0, p0, Lj33;->xwzp:I
+    if-eqz v0, :cond_4
 
     .line 11
     .line 12
-    if-eq p0, p1, :cond_1
+    iget p3, p0, Lj33;->nvkl:I
 
     .line 13
     .line 14
-    :goto_0
-    const/4 p0, 0x0
+    const/4 v1, 0x0
 
     .line 15
-    return p0
+    const/4 v2, 0x2
 
     .line 16
-    :cond_1
-    const/4 p0, 0x1
+    const/4 v3, 0x1
 
     .line 17
-    return p0
+    if-ne p3, v2, :cond_1
+
+    .line 18
+    .line 19
+    iget v4, p0, Lj33;->rqym:I
+
+    .line 20
+    .line 21
+    if-ne v4, v3, :cond_0
+
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    move v4, v3
+
+    .line 25
+    move v3, v1
+
+    .line 26
+    goto :goto_1
+
+    .line 27
+    :cond_1
+    :goto_0
+    move v4, v3
+
+    .line 28
+    :goto_1
+    if-ne p3, v2, :cond_3
+
+    .line 29
+    .line 30
+    iget p0, p0, Lj33;->rqym:I
+
+    .line 31
+    .line 32
+    if-eqz p0, :cond_2
+
+    .line 33
+    .line 34
+    goto :goto_2
+
+    .line 35
+    :cond_2
+    move v4, v1
+
+    .line 36
+    :cond_3
+    :goto_2
+    const/4 v5, 0x0
+
+    .line 37
+    move v1, p1
+
+    .line 38
+    move v2, p2
+
+    .line 39
+    invoke-virtual/range {v0 .. v5}, Lcom/google/android/material/tabs/TabLayout;->a(IFZZZ)V
+
+    .line 40
+    .line 41
+    .line 42
+    :cond_4
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 0
+.method public final onPageSelected(I)V
+    .locals 3
 
     .line 1
-    iget p0, p0, Lj33;->xwzp:I
+    iget-object v0, p0, Lj33;->xwzp:Ljava/lang/ref/WeakReference;
 
     .line 2
     .line 3
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
-    move-result p0
+    move-result-object v0
 
     .line 7
-    return p0
-.end method
+    check-cast v0, Lcom/google/android/material/tabs/TabLayout;
 
-.method public final toString()Ljava/lang/String;
-    .locals 0
+    .line 8
+    .line 9
+    if-eqz v0, :cond_4
 
-    .line 1
-    iget p0, p0, Lj33;->xwzp:I
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Lcom/google/android/material/tabs/TabLayout;->getSelectedTabPosition()I
 
-    .line 2
-    .line 3
-    invoke-static {p0}, Lj33;->xwzp(I)Ljava/lang/String;
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    .line 15
+    if-eq v1, p1, :cond_4
 
-    .line 7
-    return-object p0
+    .line 16
+    .line 17
+    invoke-virtual {v0}, Lcom/google/android/material/tabs/TabLayout;->getTabCount()I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-ge p1, v1, :cond_4
+
+    .line 22
+    .line 23
+    iget v1, p0, Lj33;->nvkl:I
+
+    .line 24
+    .line 25
+    if-eqz v1, :cond_1
+
+    .line 26
+    .line 27
+    const/4 v2, 0x2
+
+    .line 28
+    if-ne v1, v2, :cond_0
+
+    .line 29
+    .line 30
+    iget p0, p0, Lj33;->rqym:I
+
+    .line 31
+    .line 32
+    if-nez p0, :cond_0
+
+    .line 33
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 36
+    goto :goto_1
+
+    .line 37
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    .line 38
+    :goto_1
+    if-ltz p1, :cond_3
+
+    .line 39
+    .line 40
+    invoke-virtual {v0}, Lcom/google/android/material/tabs/TabLayout;->getTabCount()I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result v1
+
+    .line 44
+    if-lt p1, v1, :cond_2
+
+    .line 45
+    .line 46
+    goto :goto_2
+
+    .line 47
+    :cond_2
+    iget-object v1, v0, Lcom/google/android/material/tabs/TabLayout;->mpow:Ljava/util/ArrayList;
+
+    .line 48
+    .line 49
+    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p1
+
+    .line 53
+    check-cast p1, Li33;
+
+    .line 54
+    .line 55
+    goto :goto_3
+
+    .line 56
+    :cond_3
+    :goto_2
+    const/4 p1, 0x0
+
+    .line 57
+    :goto_3
+    invoke-virtual {v0, p1, p0}, Lcom/google/android/material/tabs/TabLayout;->cjea(Li33;Z)V
+
+    .line 58
+    .line 59
+    .line 60
+    :cond_4
+    return-void
 .end method

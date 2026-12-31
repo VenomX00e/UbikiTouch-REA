@@ -1,6 +1,6 @@
 .class public final Lcom/github/appintro/internal/AppIntroViewPager;
 .super Landroidx/viewpager/widget/ViewPager;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -34,7 +34,7 @@
 
 .field private onNextPageRequestedListener:Lcom/github/appintro/AppIntroViewPagerListener;
 
-.field private pageChangeListener:Lgg3;
+.field private pageChangeListener:Ljh3;
 
 
 # direct methods
@@ -49,7 +49,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/github/appintro/internal/AppIntroViewPager$Companion;-><init>(Le80;)V
+    invoke-direct {v0, v1}, Lcom/github/appintro/internal/AppIntroViewPager$Companion;-><init>(Ll80;)V
 
     .line 5
     .line 6
@@ -66,7 +66,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1}, Ldg2;->xwzp(Ljava/lang/Class;)Lnx;
+    invoke-static {v1}, Lgh2;->xwzp(Ljava/lang/Class;)Lqx;
 
     .line 14
     .line 15
@@ -74,7 +74,7 @@
     move-result-object v1
 
     .line 17
-    invoke-virtual {v0, v1}, Lcom/github/appintro/internal/LogHelper;->makeLogTag(Lba1;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/github/appintro/internal/LogHelper;->makeLogTag(Lza1;)Ljava/lang/String;
 
     .line 18
     .line 19
@@ -559,12 +559,12 @@
     .line 2
     .line 3
     .line 4
-    invoke-super {p0, p1}, Landroidx/viewpager/widget/ViewPager;->addOnPageChangeListener(Lgg3;)V
+    invoke-super {p0, p1}, Landroidx/viewpager/widget/ViewPager;->addOnPageChangeListener(Ljh3;)V
 
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lcom/github/appintro/internal/AppIntroViewPager;->pageChangeListener:Lgg3;
+    iput-object p1, p0, Lcom/github/appintro/internal/AppIntroViewPager;->pageChangeListener:Ljh3;
 
     .line 8
     .line 9
@@ -1071,7 +1071,7 @@
     const/4 p1, 0x1
 
     .line 10
-    invoke-virtual {p0, p1, v0}, Landroidx/viewpager/widget/ViewPager;->setPageTransformer(ZLhg3;)V
+    invoke-virtual {p0, p1, v0}, Landroidx/viewpager/widget/ViewPager;->setPageTransformer(ZLkh3;)V
 
     .line 11
     .line 12
@@ -1104,7 +1104,7 @@
 
     .line 11
     .line 12
-    iget-object p0, p0, Lcom/github/appintro/internal/AppIntroViewPager;->pageChangeListener:Lgg3;
+    iget-object p0, p0, Lcom/github/appintro/internal/AppIntroViewPager;->pageChangeListener:Ljh3;
 
     .line 13
     .line 14
@@ -1115,7 +1115,7 @@
     const/4 p1, 0x0
 
     .line 17
-    invoke-interface {p0, p1}, Lgg3;->onPageSelected(I)V
+    invoke-interface {p0, p1}, Ljh3;->onPageSelected(I)V
 
     .line 18
     .line 19

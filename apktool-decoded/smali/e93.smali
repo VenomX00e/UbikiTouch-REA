@@ -1,20 +1,19 @@
 .class public final Le93;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lbm0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final rqym:Lcg0;
+.field public final nvkl:Ljava/util/ArrayList;
 
-.field public final xwzp:I
+.field public final rqym:Landroid/view/View;
+
+.field public final xwzp:Ljava/util/HashMap;
 
 
 # direct methods
-.method public constructor <init>(ILcg0;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -22,14 +21,36 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Le93;->xwzp:I
+    new-instance v0, Ljava/util/HashMap;
 
     .line 5
     .line 6
-    iput-object p2, p0, Le93;->rqym:Lcg0;
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
     .line 7
     .line 8
+    .line 9
+    iput-object v0, p0, Le93;->xwzp:Ljava/util/HashMap;
+
+    .line 10
+    .line 11
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Le93;->nvkl:Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
+    iput-object p1, p0, Le93;->rqym:Landroid/view/View;
+
+    .line 19
+    .line 20
     return-void
 .end method
 
@@ -51,27 +72,27 @@
 
     .line 6
     .line 7
-    iget v0, p1, Le93;->xwzp:I
+    iget-object v0, p1, Le93;->rqym:Landroid/view/View;
 
     .line 8
     .line 9
-    iget v1, p0, Le93;->xwzp:I
+    iget-object v1, p0, Le93;->rqym:Landroid/view/View;
 
     .line 10
     .line 11
-    if-ne v0, v1, :cond_0
+    if-ne v1, v0, :cond_0
 
     .line 12
     .line 13
-    iget-object p1, p1, Le93;->rqym:Lcg0;
+    iget-object p0, p0, Le93;->xwzp:Ljava/util/HashMap;
 
     .line 14
     .line 15
-    iget-object p0, p0, Le93;->rqym:Lcg0;
+    iget-object p1, p1, Le93;->xwzp:Ljava/util/HashMap;
 
     .line 16
     .line 17
-    invoke-static {p1, p0}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {p0, p1}, Ljava/util/Map;->equals(Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -100,56 +121,267 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Le93;->xwzp:I
+    iget-object v0, p0, Le93;->rqym:Landroid/view/View;
 
     .line 2
     .line 3
-    mul-int/lit8 v0, v0, 0x1f
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 4
     .line 5
-    iget-object p0, p0, Le93;->rqym:Lcg0;
-
     .line 6
+    move-result v0
+
     .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 8
     .line 9
-    .line 10
-    move-result p0
+    iget-object p0, p0, Le93;->xwzp:Ljava/util/HashMap;
 
+    .line 10
     .line 11
-    add-int/2addr p0, v0
+    invoke-interface {p0}, Ljava/util/Map;->hashCode()I
 
     .line 12
-    mul-int/lit8 p0, p0, 0x1f
-
     .line 13
     .line 14
+    move-result p0
+
+    .line 15
+    add-int/2addr p0, v0
+
+    .line 16
     return p0
 .end method
 
-.method public final xwzp(Lg93;)Lrd3;
-    .locals 1
+.method public final toString()Ljava/lang/String;
+    .locals 5
 
     .line 1
-    new-instance p1, Lza;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    iget v0, p0, Le93;->xwzp:I
+    const-string v1, "TransitionValues@"
 
     .line 4
     .line 5
-    iget-object p0, p0, Le93;->rqym:Lcg0;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    invoke-direct {p1, v0, p0}, Lza;-><init>(ILcg0;)V
-
     .line 8
+    invoke-virtual {p0}, Le93;->hashCode()I
+
     .line 9
     .line 10
-    return-object p1
+    .line 11
+    move-result v1
+
+    .line 12
+    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
+
+    .line 16
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    .line 19
+    const-string v1, ":\n"
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    const-string v0, "    view = "
+
+    .line 37
+    .line 38
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v0, p0, Le93;->rqym:Landroid/view/View;
+
+    .line 42
+    .line 43
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 44
+    .line 45
+    .line 46
+    const-string v0, "\n"
+
+    .line 47
+    .line 48
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v1
+
+    .line 55
+    const-string v2, "    values:"
+
+    .line 56
+    .line 57
+    invoke-virtual {v1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v1
+
+    .line 61
+    iget-object p0, p0, Le93;->xwzp:Ljava/util/HashMap;
+
+    .line 62
+    .line 63
+    invoke-virtual {p0}, Ljava/util/HashMap;->keySet()Ljava/util/Set;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v2
+
+    .line 67
+    invoke-interface {v2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v2
+
+    .line 71
+    :goto_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v3
+
+    .line 75
+    if-eqz v3, :cond_0
+
+    .line 76
+    .line 77
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object v3
+
+    .line 81
+    check-cast v3, Ljava/lang/String;
+
+    .line 82
+    .line 83
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 84
+    .line 85
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 86
+    .line 87
+    .line 88
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 89
+    .line 90
+    .line 91
+    const-string v1, "    "
+
+    .line 92
+    .line 93
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 94
+    .line 95
+    .line 96
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 97
+    .line 98
+    .line 99
+    const-string v1, ": "
+
+    .line 100
+    .line 101
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 102
+    .line 103
+    .line 104
+    invoke-virtual {p0, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v1
+
+    .line 108
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 109
+    .line 110
+    .line 111
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 112
+    .line 113
+    .line 114
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 115
+    .line 116
+    .line 117
+    move-result-object v1
+
+    .line 118
+    goto :goto_0
+
+    .line 119
+    :cond_0
+    return-object v1
 .end method

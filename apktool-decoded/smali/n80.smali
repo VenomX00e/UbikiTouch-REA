@@ -1,28 +1,12 @@
 .class public final Ln80;
-.super Lm80;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lo80;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # virtual methods
-.method public final g(Landroid/content/pm/PackageManager;Ljava/lang/String;)[Landroid/content/pm/Signature;
+.method public final xwzp(Ljava/util/Date;)Ljava/util/Date;
     .locals 0
 
     .line 1
-    const/16 p0, 0x40
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, p2, p0}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    iget-object p0, p0, Landroid/content/pm/PackageInfo;->signatures:[Landroid/content/pm/Signature;
-
-    .line 8
-    .line 9
-    return-object p0
+    return-object p1
 .end method

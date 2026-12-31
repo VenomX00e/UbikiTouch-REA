@@ -1,305 +1,189 @@
-.class public final Log;
-.super Lrg;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Log;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public rqym:F
+# static fields
+.field public static final bgdu:Landroid/view/animation/DecelerateInterpolator;
 
-.field public xwzp:F
+.field public static final nvkl:Lyk0;
+
+.field public static final rqym:Lyk0;
+
+.field public static final tfhs:Lyk0;
+
+.field public static final xwzp:Landroid/view/animation/LinearInterpolator;
 
 
 # direct methods
-.method public constructor <init>(FF)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Log;->xwzp:F
-
-    .line 5
-    .line 6
-    iput p2, p0, Log;->rqym:F
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final bgdu(FI)V
-    .locals 1
-
-    .line 1
-    if-eqz p2, :cond_1
-
-    .line 2
-    .line 3
-    const/4 v0, 0x1
-
-    .line 4
-    if-eq p2, v0, :cond_0
-
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :cond_0
-    iput p1, p0, Log;->rqym:F
-
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :cond_1
-    iput p1, p0, Log;->xwzp:F
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    instance-of v0, p1, Log;
+    new-instance v0, Landroid/view/animation/LinearInterpolator;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    invoke-direct {v0}, Landroid/view/animation/LinearInterpolator;-><init>()V
 
     .line 4
     .line 5
-    check-cast p1, Log;
-
     .line 6
+    sput-object v0, Log;->xwzp:Landroid/view/animation/LinearInterpolator;
+
     .line 7
-    iget v0, p1, Log;->xwzp:F
-
     .line 8
-    .line 9
-    iget v1, p0, Log;->xwzp:F
+    new-instance v0, Lyk0;
 
+    .line 9
     .line 10
+    const/4 v1, 0x1
+
     .line 11
-    cmpg-float v0, v0, v1
+    invoke-direct {v0, v1}, Lyk0;-><init>(I)V
 
     .line 12
     .line 13
-    if-nez v0, :cond_0
-
     .line 14
+    sput-object v0, Log;->rqym:Lyk0;
+
     .line 15
-    iget p1, p1, Log;->rqym:F
-
     .line 16
-    .line 17
-    iget p0, p0, Log;->rqym:F
+    new-instance v0, Lyk0;
 
+    .line 17
     .line 18
+    const/4 v1, 0x0
+
     .line 19
-    cmpg-float p0, p1, p0
+    invoke-direct {v0, v1}, Lyk0;-><init>(I)V
 
     .line 20
     .line 21
-    if-nez p0, :cond_0
-
     .line 22
-    .line 23
-    const/4 p0, 0x1
+    sput-object v0, Log;->nvkl:Lyk0;
 
+    .line 23
     .line 24
-    return p0
+    new-instance v0, Lyk0;
 
     .line 25
-    :cond_0
-    const/4 p0, 0x0
-
     .line 26
-    return p0
-.end method
+    sget-object v1, Lyk0;->bgdu:[F
 
-.method public final hashCode()I
-    .locals 1
+    .line 27
+    .line 28
+    invoke-direct {v0, v1}, Lyk0;-><init>([F)V
 
-    .line 1
-    iget v0, p0, Log;->xwzp:F
+    .line 29
+    .line 30
+    .line 31
+    sput-object v0, Log;->tfhs:Lyk0;
 
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+    .line 32
+    .line 33
+    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
+    .line 34
+    .line 35
+    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
 
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
+    .line 36
+    .line 37
+    .line 38
+    sput-object v0, Log;->bgdu:Landroid/view/animation/DecelerateInterpolator;
 
-    .line 8
-    .line 9
-    iget p0, p0, Log;->rqym:F
-
-    .line 10
-    .line 11
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final nvkl()Lrg;
-    .locals 1
-
-    .line 1
-    new-instance p0, Log;
-
-    .line 2
-    .line 3
-    const/4 v0, 0x0
-
-    .line 4
-    invoke-direct {p0, v0, v0}, Log;-><init>(FF)V
-
-    .line 5
-    .line 6
-    .line 7
-    return-object p0
-.end method
-
-.method public final rqym()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x2
-
-    .line 2
-    return p0
-.end method
-
-.method public final tfhs()V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput v0, p0, Log;->xwzp:F
-
-    .line 3
-    .line 4
-    iput v0, p0, Log;->rqym:F
-
-    .line 5
-    .line 6
+    .line 39
+    .line 40
     return-void
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 3
+.method public static nvkl(IFI)I
+    .locals 0
 
     .line 1
-    iget v0, p0, Log;->xwzp:F
+    sub-int/2addr p2, p0
 
     .line 2
+    int-to-float p2, p2
+
     .line 3
-    iget p0, p0, Log;->rqym:F
+    mul-float/2addr p1, p2
 
     .line 4
-    .line 5
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-static {p1}, Ljava/lang/Math;->round(F)I
 
+    .line 5
     .line 6
     .line 7
-    const-string v2, "AnimationVector2D: v1 = "
+    move-result p1
 
     .line 8
+    add-int/2addr p1, p0
+
     .line 9
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 13
-    .line 14
-    .line 15
-    const-string v0, ", v2 = "
-
-    .line 16
-    .line 17
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object p0
-
-    .line 27
-    return-object p0
+    return p1
 .end method
 
-.method public final xwzp(I)F
+.method public static rqym(FFFFF)F
     .locals 1
 
     .line 1
-    if-eqz p1, :cond_1
+    cmpg-float v0, p4, p2
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    if-gtz v0, :cond_0
 
     .line 4
-    if-eq p1, v0, :cond_0
-
     .line 5
-    .line 6
-    const/4 p0, 0x0
-
-    .line 7
     return p0
 
-    .line 8
+    .line 6
     :cond_0
-    iget p0, p0, Log;->rqym:F
+    cmpl-float v0, p4, p3
+
+    .line 7
+    .line 8
+    if-ltz v0, :cond_1
 
     .line 9
     .line 10
-    return p0
+    return p1
 
     .line 11
     :cond_1
-    iget p0, p0, Log;->xwzp:F
+    sub-float/2addr p4, p2
 
     .line 12
+    sub-float/2addr p3, p2
+
     .line 13
+    div-float/2addr p4, p3
+
+    .line 14
+    invoke-static {p0, p1, p4}, Log;->xwzp(FFF)F
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p0
+
+    .line 18
+    return p0
+.end method
+
+.method public static xwzp(FFF)F
+    .locals 0
+
+    .line 1
+    invoke-static {p1, p0, p2, p0}, Lwx2;->nvkl(FFFF)F
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
     return p0
 .end method

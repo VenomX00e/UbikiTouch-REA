@@ -1,300 +1,355 @@
-.class public final Lhl3;
-.super Lah;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lhl3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic xwzp:I
+# static fields
+.field public static final rqym:[Lfl3;
+
+.field public static final xwzp:Lwr1;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 14
 
     .line 1
-    iput p1, p0, Lhl3;->xwzp:I
+    new-instance v0, Lwr1;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0x8
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Lwr1;-><init>(I)V
+
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public synthetic rqym(Landroid/content/Context;Landroid/os/Looper;Lgy;Ljava/lang/Object;Ltz0;Luz0;)Lbh;
-    .locals 7
-
-    .line 1
-    iget v0, p0, Lhl3;->xwzp:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super/range {p0 .. p6}, Lah;->rqym(Landroid/content/Context;Landroid/os/Looper;Lgy;Ljava/lang/Object;Ltz0;Luz0;)Lbh;
-
     .line 7
     .line 8
-    .line 9
-    move-result-object p0
+    sget-object v2, Lfl3;->xwzp:Lel3;
 
+    .line 9
     .line 10
-    return-object p0
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 11
-    :pswitch_0
-    move-object v4, p4
-
-    .line 12
-    check-cast v4, La33;
-
-    .line 13
-    .line 14
-    new-instance v0, Lkm3;
-
-    .line 15
-    .line 16
-    move-object v1, p1
-
-    .line 17
-    move-object v2, p2
-
-    .line 18
-    move-object v3, p3
-
-    .line 19
-    move-object v5, p5
-
-    .line 20
-    move-object v6, p6
-
-    .line 21
-    invoke-direct/range {v0 .. v6}, Lkm3;-><init>(Landroid/content/Context;Landroid/os/Looper;Lgy;La33;Ltz0;Luz0;)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-object v0
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public xwzp(Landroid/content/Context;Landroid/os/Looper;Lgy;Ljava/lang/Object;Ltz0;Luz0;)Lbh;
-    .locals 7
-
-    .line 1
-    iget v0, p0, Lhl3;->xwzp:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super/range {p0 .. p6}, Lah;->xwzp(Landroid/content/Context;Landroid/os/Looper;Lgy;Ljava/lang/Object;Ltz0;Luz0;)Lbh;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-
-    .line 11
-    :pswitch_0
-    invoke-static {p4}, Lyv1;->c(Ljava/lang/Object;)Ljava/lang/ClassCastException;
-
     .line 12
     .line 13
-    .line 14
-    move-result-object p0
+    sget-object v2, Lel3;->mpow:Lgl3;
 
+    .line 14
     .line 15
-    throw p0
+    const/4 v3, 0x1
 
     .line 16
-    :pswitch_1
-    check-cast p4, Lyu2;
+    invoke-virtual {v0, v3, v2}, Lwr1;->a(ILjava/lang/Object;)V
 
     .line 17
     .line 18
-    new-instance v0, Lxu2;
-
     .line 19
+    sget-object v4, Lel3;->cjea:Lgl3;
+
     .line 20
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 21
-    .line 22
-    .line 23
-    iget-object p0, p3, Lgy;->mpow:Ljava/lang/Integer;
+    const/4 v5, 0x2
 
+    .line 22
+    invoke-virtual {v0, v5, v4}, Lwr1;->a(ILjava/lang/Object;)V
+
+    .line 23
     .line 24
     .line 25
-    new-instance v4, Landroid/os/Bundle;
+    sget-object v6, Lel3;->rqym:Lgl3;
 
     .line 26
     .line 27
-    invoke-direct {v4}, Landroid/os/Bundle;-><init>()V
+    const/4 v7, 0x4
 
     .line 28
+    invoke-virtual {v0, v7, v6}, Lwr1;->a(ILjava/lang/Object;)V
+
     .line 29
     .line 30
-    const-string p4, "com.google.android.gms.signin.internal.clientRequestedAccount"
-
     .line 31
-    .line 32
-    const/4 v1, 0x0
+    sget-object v8, Lel3;->tfhs:Lgl3;
 
+    .line 32
     .line 33
-    invoke-virtual {v4, p4, v1}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+    invoke-virtual {v0, v1, v8}, Lwr1;->a(ILjava/lang/Object;)V
 
     .line 34
     .line 35
     .line 36
-    if-eqz p0, :cond_0
+    sget-object v9, Lel3;->a:Lgl3;
 
     .line 37
     .line 38
-    const-string p4, "com.google.android.gms.common.internal.ClientSettings.sessionId"
+    const/16 v10, 0x10
 
     .line 39
     .line 40
-    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v0, v10, v9}, Lwr1;->a(ILjava/lang/Object;)V
 
     .line 41
     .line 42
     .line 43
-    move-result p0
+    sget-object v10, Lel3;->bgdu:Lgl3;
 
     .line 44
-    invoke-virtual {v4, p4, p0}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
-
     .line 45
+    const/16 v11, 0x20
+
     .line 46
     .line 47
-    :cond_0
-    const-string p0, "com.google.android.gms.signin.internal.offlineAccessRequested"
+    invoke-virtual {v0, v11, v10}, Lwr1;->a(ILjava/lang/Object;)V
 
     .line 48
     .line 49
-    const/4 p4, 0x0
-
     .line 50
-    invoke-virtual {v4, p0, p4}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    sget-object v11, Lel3;->b:Lgl3;
 
     .line 51
     .line 52
+    const/16 v12, 0x40
+
     .line 53
-    const-string p0, "com.google.android.gms.signin.internal.idTokenRequested"
-
     .line 54
-    .line 55
-    invoke-virtual {v4, p0, p4}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    invoke-virtual {v0, v12, v11}, Lwr1;->a(ILjava/lang/Object;)V
 
+    .line 55
     .line 56
     .line 57
+    sget-object v12, Lel3;->nvkl:Lgl3;
+
     .line 58
-    const-string p0, "com.google.android.gms.signin.internal.serverClientId"
-
     .line 59
-    .line 60
-    invoke-virtual {v4, p0, v1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    const/16 v13, 0x80
 
+    .line 60
     .line 61
+    invoke-virtual {v0, v13, v12}, Lwr1;->a(ILjava/lang/Object;)V
+
     .line 62
     .line 63
-    const-string p0, "com.google.android.gms.signin.internal.usePromptModeForAuthCode"
-
     .line 64
-    .line 65
-    const/4 v2, 0x1
+    sput-object v0, Lhl3;->xwzp:Lwr1;
 
+    .line 65
     .line 66
-    invoke-virtual {v4, p0, v2}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    const/16 v0, 0x9
 
     .line 67
     .line 68
-    .line 69
-    const-string p0, "com.google.android.gms.signin.internal.forceCodeForRefreshToken"
+    new-array v0, v0, [Lfl3;
 
+    .line 69
     .line 70
+    const/4 v13, 0x0
+
     .line 71
-    invoke-virtual {v4, p0, p4}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    aput-object v2, v0, v13
 
     .line 72
     .line 73
+    aput-object v4, v0, v3
+
     .line 74
-    const-string p0, "com.google.android.gms.signin.internal.hostedDomain"
-
     .line 75
+    aput-object v6, v0, v5
+
     .line 76
-    invoke-virtual {v4, p0, v1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 77
+    const/4 v2, 0x3
+
     .line 78
+    aput-object v11, v0, v2
+
     .line 79
-    const-string p0, "com.google.android.gms.signin.internal.logSessionId"
-
     .line 80
+    aput-object v9, v0, v7
+
     .line 81
-    invoke-virtual {v4, p0, v1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 82
-    .line 83
-    .line 84
-    const-string p0, "com.google.android.gms.signin.internal.waitForAccessTokenRefresh"
+    const/4 v2, 0x5
 
+    .line 83
+    aput-object v10, v0, v2
+
+    .line 84
     .line 85
+    const/4 v2, 0x6
+
     .line 86
-    invoke-virtual {v4, p0, p4}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    aput-object v8, v0, v2
 
     .line 87
     .line 88
-    .line 89
-    move-object v1, p1
+    sget-object v2, Lel3;->c:Lgl3;
 
+    .line 89
     .line 90
-    move-object v2, p2
+    const/4 v3, 0x7
 
     .line 91
-    move-object v3, p3
+    aput-object v2, v0, v3
 
     .line 92
-    move-object v5, p5
-
     .line 93
-    move-object v6, p6
+    aput-object v12, v0, v1
 
     .line 94
-    invoke-direct/range {v0 .. v6}, Lxu2;-><init>(Landroid/content/Context;Landroid/os/Looper;Lgy;Landroid/os/Bundle;Ltz0;Luz0;)V
-
     .line 95
+    sput-object v0, Lhl3;->rqym:[Lfl3;
+
     .line 96
     .line 97
-    return-object v0
+    return-void
+.end method
 
-    .line 98
-    nop
+.method public static final xwzp(Lxj1;Lb71;JII)V
+    .locals 6
 
-    .line 99
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 1
+    const-wide/16 v0, -0x1
+
+    .line 2
+    .line 3
+    invoke-static {p2, p3, v0, v1}, Lxm2;->cjea(JJ)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    const/16 v0, 0x30
+
+    .line 10
+    .line 11
+    ushr-long v0, p2, v0
+
+    .line 12
+    .line 13
+    const-wide/32 v2, 0xffff
+
+    .line 14
+    .line 15
+    .line 16
+    and-long/2addr v0, v2
+
+    .line 17
+    long-to-int v0, v0
+
+    .line 18
+    int-to-float v0, v0
+
+    .line 19
+    const/16 v1, 0x20
+
+    .line 20
+    .line 21
+    ushr-long v4, p2, v1
+
+    .line 22
+    .line 23
+    and-long/2addr v4, v2
+
+    .line 24
+    long-to-int v1, v4
+
+    .line 25
+    int-to-float v1, v1
+
+    .line 26
+    const/16 v4, 0x10
+
+    .line 27
+    .line 28
+    ushr-long v4, p2, v4
+
+    .line 29
+    .line 30
+    and-long/2addr v4, v2
+
+    .line 31
+    long-to-int v4, v4
+
+    .line 32
+    sub-int/2addr p4, v4
+
+    .line 33
+    int-to-float p4, p4
+
+    .line 34
+    and-long/2addr p2, v2
+
+    .line 35
+    long-to-int p2, p2
+
+    .line 36
+    sub-int/2addr p5, p2
+
+    .line 37
+    int-to-float p2, p5
+
+    .line 38
+    invoke-virtual {p1}, Lb71;->rqym()Lt31;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p3
+
+    .line 42
+    invoke-virtual {p0, p3, v0}, Lxj1;->xwzp(Lt31;F)V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-virtual {p1}, Lb71;->tfhs()Lt31;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p3
+
+    .line 49
+    invoke-virtual {p0, p3, v1}, Lxj1;->xwzp(Lt31;F)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {p1}, Lb71;->nvkl()Lt31;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object p3
+
+    .line 56
+    invoke-virtual {p0, p3, p4}, Lxj1;->xwzp(Lt31;F)V
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {p1}, Lb71;->xwzp()Lt31;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p1
+
+    .line 63
+    invoke-virtual {p0, p1, p2}, Lxj1;->xwzp(Lt31;F)V
+
+    .line 64
+    .line 65
+    .line 66
+    :cond_0
+    return-void
 .end method

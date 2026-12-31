@@ -1968,47 +1968,49 @@
 
 .field public static tp_dashed_stroke:I = 0x7f060413
 
-.field public static tp_icon_amber_bg:I = 0x7f060414
+.field public static tp_hidden_fg:I = 0x7f060414
 
-.field public static tp_icon_amber_fg:I = 0x7f060415
+.field public static tp_icon_amber_bg:I = 0x7f060415
 
-.field public static tp_icon_background:I = 0x7f060416
+.field public static tp_icon_amber_fg:I = 0x7f060416
 
-.field public static tp_icon_blue_bg:I = 0x7f060417
+.field public static tp_icon_background:I = 0x7f060417
 
-.field public static tp_icon_blue_fg:I = 0x7f060418
+.field public static tp_icon_blue_bg:I = 0x7f060418
 
-.field public static tp_icon_gray_bg:I = 0x7f060419
+.field public static tp_icon_blue_fg:I = 0x7f060419
 
-.field public static tp_icon_gray_fg:I = 0x7f06041a
+.field public static tp_icon_gray_bg:I = 0x7f06041a
 
-.field public static tp_icon_orange_bg:I = 0x7f06041b
+.field public static tp_icon_gray_fg:I = 0x7f06041b
 
-.field public static tp_icon_orange_fg:I = 0x7f06041c
+.field public static tp_icon_orange_bg:I = 0x7f06041c
 
-.field public static tp_icon_purple_bg:I = 0x7f06041d
+.field public static tp_icon_orange_fg:I = 0x7f06041d
 
-.field public static tp_icon_purple_fg:I = 0x7f06041e
+.field public static tp_icon_purple_bg:I = 0x7f06041e
 
-.field public static tp_icon_teal_bg:I = 0x7f06041f
+.field public static tp_icon_purple_fg:I = 0x7f06041f
 
-.field public static tp_icon_teal_fg:I = 0x7f060420
+.field public static tp_icon_teal_bg:I = 0x7f060420
 
-.field public static tp_link:I = 0x7f060421
+.field public static tp_icon_teal_fg:I = 0x7f060421
 
-.field public static tp_on_pro_button:I = 0x7f060422
+.field public static tp_link:I = 0x7f060422
 
-.field public static tp_pro_badge_bg:I = 0x7f060423
+.field public static tp_on_pro_button:I = 0x7f060423
 
-.field public static tp_pro_badge_fg:I = 0x7f060424
+.field public static tp_pro_badge_bg:I = 0x7f060424
 
-.field public static tp_tip_bg:I = 0x7f060425
+.field public static tp_pro_badge_fg:I = 0x7f060425
 
-.field public static tp_tip_fg:I = 0x7f060426
+.field public static tp_tip_bg:I = 0x7f060426
 
-.field public static transparent:I = 0x7f060427
+.field public static tp_tip_fg:I = 0x7f060427
 
-.field public static white:I = 0x7f06042a
+.field public static transparent:I = 0x7f060428
+
+.field public static white:I = 0x7f06042b
 
 
 # direct methods

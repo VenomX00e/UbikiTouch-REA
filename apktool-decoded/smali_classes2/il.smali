@@ -1,16 +1,16 @@
 .class public final Lil;
-.super Lkotlin/collections/LongIterator;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lkotlin/collections/IntIterator;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final cjea:[J
+.field public final cjea:[I
 
 .field public mpow:I
 
 
 # direct methods
-.method public constructor <init>([J)V
+.method public constructor <init>([I)V
     .locals 0
 
     .line 1
@@ -19,12 +19,12 @@
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Lkotlin/collections/LongIterator;-><init>()V
+    invoke-direct {p0}, Lkotlin/collections/IntIterator;-><init>()V
 
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lil;->cjea:[J
+    iput-object p1, p0, Lil;->cjea:[I
 
     .line 8
     .line 9
@@ -41,7 +41,7 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lil;->cjea:[J
+    iget-object p0, p0, Lil;->cjea:[I
 
     .line 4
     .line 5
@@ -65,12 +65,12 @@
     return p0
 .end method
 
-.method public final nextLong()J
+.method public final nextInt()I
     .locals 3
 
     .line 1
     :try_start_0
-    iget-object v0, p0, Lil;->cjea:[J
+    iget-object v0, p0, Lil;->cjea:[I
 
     .line 2
     .line 3
@@ -86,13 +86,13 @@
 
     .line 8
     .line 9
-    aget-wide v1, v0, v1
+    aget p0, v0, v1
     :try_end_0
     .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 10
     .line 11
-    return-wide v1
+    return p0
 
     .line 12
     :catch_0
@@ -124,9 +124,8 @@
     .line 24
     .line 25
     .line 26
-    const-wide/16 v0, 0x0
+    const/4 p0, 0x0
 
     .line 27
-    .line 28
-    return-wide v0
+    return p0
 .end method

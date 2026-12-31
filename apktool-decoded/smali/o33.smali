@@ -1,239 +1,57 @@
 .class public final Lo33;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final nvkl:Lo33;
+.super Lu40;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final rqym:F
+.field public a:Lg23;
 
-.field public final xwzp:F
+.field public b:Lq52;
 
+.field public c:Z
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.field public synthetic d:Ljava/lang/Object;
 
-    .line 1
-    new-instance v0, Lo33;
-
-    .line 2
-    .line 3
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v0, v1, v2}, Lo33;-><init>(FF)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Lo33;->nvkl:Lo33;
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public constructor <init>(FF)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Lo33;->xwzp:F
-
-    .line 5
-    .line 6
-    iput p2, p0, Lo33;->rqym:F
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public e:I
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lo33;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-nez v1, :cond_1
-
-    .line 9
-    .line 10
-    return v2
-
-    .line 11
-    :cond_1
-    check-cast p1, Lo33;
-
-    .line 12
-    .line 13
-    iget v1, p1, Lo33;->xwzp:F
-
-    .line 14
-    .line 15
-    iget v3, p0, Lo33;->xwzp:F
-
-    .line 16
-    .line 17
-    cmpg-float v1, v3, v1
-
-    .line 18
-    .line 19
-    if-nez v1, :cond_2
-
-    .line 20
-    .line 21
-    iget p0, p0, Lo33;->rqym:F
-
-    .line 22
-    .line 23
-    iget p1, p1, Lo33;->rqym:F
-
-    .line 24
-    .line 25
-    cmpg-float p0, p0, p1
-
-    .line 26
-    .line 27
-    if-nez p0, :cond_2
-
-    .line 28
-    .line 29
-    return v0
-
-    .line 30
-    :cond_2
-    return v2
-.end method
-
-.method public final hashCode()I
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget v0, p0, Lo33;->xwzp:F
+    iput-object p1, p0, Lo33;->d:Ljava/lang/Object;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+    iget p1, p0, Lo33;->e:I
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget p0, p0, Lo33;->rqym:F
-
-    .line 10
-    .line 11
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    add-int/2addr p0, v0
-
-    .line 16
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "TextGeometricTransform(scaleX="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const/high16 v0, -0x80000000
 
     .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    iget v1, p0, Lo33;->xwzp:F
+    iput p1, p0, Lo33;->e:I
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    const/4 p1, 0x0
 
     .line 11
-    .line 12
-    .line 13
-    const-string v1, ", skewX="
+    const/4 v0, 0x0
 
+    .line 12
+    invoke-static {p1, v0, p1, p0}, Lx33;->xwzp(Lg23;ZLq52;Lpp;)Ljava/lang/Object;
+
+    .line 13
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget p0, p0, Lo33;->rqym:F
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string p0, ")"
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
     move-result-object p0
 
-    .line 32
+    .line 16
     return-object p0
 .end method

@@ -1,28 +1,32 @@
 .class public final enum Lq50;
 .super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
 .field public static final enum a:Lq50;
 
-.field public static final synthetic b:[Lq50;
+.field public static final enum b:Lq50;
+
+.field public static final enum c:Lq50;
 
 .field public static final enum cjea:Lq50;
+
+.field public static final synthetic d:[Lq50;
 
 .field public static final enum mpow:Lq50;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 7
 
     .line 1
     new-instance v0, Lq50;
 
     .line 2
     .line 3
-    const-string v1, "COROUTINE_SUSPENDED"
+    const-string v1, "CPU_ACQUIRED"
 
     .line 4
     .line 5
@@ -42,7 +46,7 @@
 
     .line 12
     .line 13
-    const-string v2, "UNDECIDED"
+    const-string v2, "BLOCKING"
 
     .line 14
     .line 15
@@ -62,7 +66,7 @@
 
     .line 22
     .line 23
-    const-string v3, "RESUMED"
+    const-string v3, "PARKING"
 
     .line 24
     .line 25
@@ -78,22 +82,62 @@
 
     .line 30
     .line 31
-    filled-new-array {v0, v1, v2}, [Lq50;
+    new-instance v3, Lq50;
 
     .line 32
     .line 33
-    .line 34
-    move-result-object v0
+    const-string v4, "DORMANT"
 
+    .line 34
     .line 35
-    sput-object v0, Lq50;->b:[Lq50;
+    const/4 v5, 0x3
 
     .line 36
-    .line 37
-    new-instance v0, Lej0;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 37
     .line 38
     .line 39
+    sput-object v3, Lq50;->b:Lq50;
+
+    .line 40
+    .line 41
+    new-instance v4, Lq50;
+
+    .line 42
+    .line 43
+    const-string v5, "TERMINATED"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v4, Lq50;->c:Lq50;
+
+    .line 50
+    .line 51
+    filled-new-array {v0, v1, v2, v3, v4}, [Lq50;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    sput-object v0, Lq50;->d:[Lq50;
+
+    .line 56
+    .line 57
+    new-instance v0, Lxj0;
+
+    .line 58
+    .line 59
     return-void
 .end method
 
@@ -124,7 +168,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lq50;->b:[Lq50;
+    sget-object v0, Lq50;->d:[Lq50;
 
     .line 2
     .line 3

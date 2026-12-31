@@ -1,24 +1,18 @@
 .class public final Ll61;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Landroid/view/View$OnTouchListener;
+.implements Landroid/view/GestureDetector$OnGestureListener;
 
 
 # instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final cjea:Landroid/app/Dialog;
-
-.field public final mpow:I
+.field public final synthetic cjea:Las;
 
 
 # direct methods
-.method public constructor <init>(Landroid/app/Dialog;Landroid/graphics/Rect;)V
-    .locals 1
+.method public constructor <init>(Las;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -26,268 +20,213 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ll61;->cjea:Landroid/app/Dialog;
+    iput-object p1, p0, Ll61;->cjea:Las;
 
     .line 5
     .line 6
-    iget v0, p2, Landroid/graphics/Rect;->left:I
-
-    .line 7
-    .line 8
-    iput v0, p0, Ll61;->mpow:I
-
-    .line 9
-    .line 10
-    iget p2, p2, Landroid/graphics/Rect;->top:I
-
-    .line 11
-    .line 12
-    iput p2, p0, Ll61;->a:I
-
-    .line 13
-    .line 14
-    invoke-virtual {p1}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p1
-
-    .line 18
-    invoke-static {p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    invoke-virtual {p1}, Landroid/view/ViewConfiguration;->getScaledWindowTouchSlop()I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p1
-
-    .line 26
-    iput p1, p0, Ll61;->b:I
-
-    .line 27
-    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 5
+.method public final onDown(Landroid/view/MotionEvent;)Z
+    .locals 0
 
     .line 1
-    const v0, 0x1020002
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final onFling(Landroid/view/MotionEvent;Landroid/view/MotionEvent;FF)Z
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Ll61;->cjea:Las;
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    iget-object p1, p0, Las;->tfhs:Ljava/lang/Object;
 
+    .line 4
     .line 5
+    check-cast p1, Lxb;
+
     .line 6
     .line 7
-    move-result-object v0
+    iget-boolean p2, p0, Las;->nvkl:Z
 
     .line 8
-    iget v1, p0, Ll61;->mpow:I
-
     .line 9
+    const/4 v0, 0x1
+
     .line 10
-    invoke-virtual {v0}, Landroid/view/View;->getLeft()I
+    if-eqz p2, :cond_0
 
     .line 11
     .line 12
+    goto :goto_0
+
     .line 13
-    move-result v2
+    :cond_0
+    iget p0, p0, Las;->rqym:I
 
     .line 14
-    add-int/2addr v2, v1
-
     .line 15
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+    const/4 p2, 0x0
 
     .line 16
-    .line 17
-    .line 18
-    move-result v1
+    const/4 v1, 0x2
 
+    .line 17
+    if-ne p0, v0, :cond_2
+
+    .line 18
     .line 19
-    add-int/2addr v1, v2
+    invoke-static {p3}, Ljava/lang/Math;->abs(F)F
 
     .line 20
-    iget v3, p0, Ll61;->a:I
-
     .line 21
     .line 22
-    invoke-virtual {v0}, Landroid/view/View;->getTop()I
+    move-result p0
 
     .line 23
+    invoke-static {p4}, Ljava/lang/Math;->abs(F)F
+
     .line 24
     .line 25
-    move-result v4
-
     .line 26
-    add-int/2addr v4, v3
+    move-result p4
 
     .line 27
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+    cmpl-float p0, p0, p4
 
     .line 28
     .line 29
-    .line 30
-    move-result v0
+    if-lez p0, :cond_4
 
+    .line 30
     .line 31
-    add-int/2addr v0, v4
+    cmpl-float p0, p3, p2
 
     .line 32
-    new-instance v3, Landroid/graphics/RectF;
-
     .line 33
-    .line 34
-    int-to-float v2, v2
+    if-lez p0, :cond_1
 
+    .line 34
     .line 35
-    int-to-float v4, v4
+    move v1, v0
 
     .line 36
-    int-to-float v1, v1
+    :cond_1
+    new-instance p0, Lmo0;
 
     .line 37
-    int-to-float v0, v0
-
     .line 38
-    invoke-direct {v3, v2, v4, v1, v0}, Landroid/graphics/RectF;-><init>(FFFF)V
+    invoke-direct {p0, v1}, Lmo0;-><init>(I)V
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {p1, p0}, Lxb;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 42
     .line 43
     .line 44
-    move-result v0
+    return v0
 
     .line 45
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
+    :cond_2
+    if-ne p0, v1, :cond_4
 
     .line 46
     .line 47
+    invoke-static {p4}, Ljava/lang/Math;->abs(F)F
+
     .line 48
-    move-result v1
-
     .line 49
-    invoke-virtual {v3, v0, v1}, Landroid/graphics/RectF;->contains(FF)Z
-
     .line 50
+    move-result p0
+
     .line 51
+    invoke-static {p3}, Ljava/lang/Math;->abs(F)F
+
     .line 52
-    move-result v0
-
     .line 53
-    const/4 v1, 0x0
-
     .line 54
-    if-eqz v0, :cond_0
+    move-result p3
 
     .line 55
-    .line 56
-    return v1
+    cmpl-float p0, p0, p3
 
+    .line 56
     .line 57
-    :cond_0
-    invoke-static {p2}, Landroid/view/MotionEvent;->obtain(Landroid/view/MotionEvent;)Landroid/view/MotionEvent;
+    if-lez p0, :cond_4
 
     .line 58
     .line 59
-    .line 60
-    move-result-object v0
+    cmpl-float p0, p4, p2
 
+    .line 60
     .line 61
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
+    if-lez p0, :cond_3
 
     .line 62
     .line 63
+    move v1, v0
+
     .line 64
-    move-result p2
+    :cond_3
+    new-instance p0, Lmo0;
 
     .line 65
-    const/4 v2, 0x1
-
     .line 66
-    if-ne p2, v2, :cond_1
+    invoke-direct {p0, v1}, Lmo0;-><init>(I)V
 
     .line 67
     .line 68
-    const/4 p2, 0x4
-
     .line 69
-    invoke-virtual {v0, p2}, Landroid/view/MotionEvent;->setAction(I)V
+    invoke-virtual {p1, p0}, Lxb;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 70
     .line 71
     .line 72
-    :cond_1
-    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+    :cond_4
+    :goto_0
+    return v0
+.end method
 
-    .line 73
-    .line 74
-    const/16 v3, 0x1c
+.method public final onLongPress(Landroid/view/MotionEvent;)V
+    .locals 0
 
-    .line 75
-    .line 76
-    if-ge p2, v3, :cond_2
+    .line 1
+    return-void
+.end method
 
-    .line 77
-    .line 78
-    invoke-virtual {v0, v1}, Landroid/view/MotionEvent;->setAction(I)V
+.method public final onScroll(Landroid/view/MotionEvent;Landroid/view/MotionEvent;FF)Z
+    .locals 0
 
-    .line 79
-    .line 80
-    .line 81
-    iget p2, p0, Ll61;->b:I
+    .line 1
+    const/4 p0, 0x1
 
-    .line 82
-    .line 83
-    neg-int p2, p2
+    .line 2
+    return p0
+.end method
 
-    .line 84
-    sub-int/2addr p2, v2
+.method public final onShowPress(Landroid/view/MotionEvent;)V
+    .locals 0
 
-    .line 85
-    int-to-float p2, p2
+    .line 1
+    return-void
+.end method
 
-    .line 86
-    invoke-virtual {v0, p2, p2}, Landroid/view/MotionEvent;->setLocation(FF)V
+.method public final onSingleTapUp(Landroid/view/MotionEvent;)Z
+    .locals 0
 
-    .line 87
-    .line 88
-    .line 89
-    :cond_2
-    invoke-virtual {p1}, Landroid/view/View;->performClick()Z
+    .line 1
+    const/4 p0, 0x1
 
-    .line 90
-    .line 91
-    .line 92
-    iget-object p0, p0, Ll61;->cjea:Landroid/app/Dialog;
-
-    .line 93
-    .line 94
-    invoke-virtual {p0, v0}, Landroid/app/Dialog;->onTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 95
-    .line 96
-    .line 97
-    move-result p0
-
-    .line 98
+    .line 2
     return p0
 .end method

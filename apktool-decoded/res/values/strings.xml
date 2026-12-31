@@ -214,8 +214,9 @@ Scroll down a little and enable USB debugging."</string>
     <string name="age_signals_open_play_store">Open Play Store</string>
     <string name="age_signals_verification_message">The law of your region requires Google Play to confirm your age range before sharing it with apps. Open the Play Store to complete this step.</string>
     <string name="age_signals_verification_title">Age confirmation required</string>
+    <string name="all_other_apps">All other apps</string>
+    <string name="all_other_apps_summary">Apps without their own setting</string>
     <string name="all_tips_have_been_restored">All the tips have been restored</string>
-    <string name="an_action_has_been_found">An action has been found</string>
     <string name="androidx_compose_foundation_autofill">Autofill</string>
     <string name="androidx_compose_ui_autofill">Autofill</string>
     <string name="androidx_startup">androidx.startup</string>
@@ -290,9 +291,19 @@ Requires the WRITE_SECURE_SETTINGS permission, Shizuku or root."</string>
     <string name="badge_next_max">Highest badge reached. Thank you so much!</string>
     <string name="badge_none">No contribution yet. Your support history will appear here.</string>
     <string name="badge_tips_detail">Tips: Bronze %1$d · Silver %2$d · Gold %3$d</string>
+    <string name="blacklist_hidden_triggers_all">All</string>
+    <string name="blacklist_hidden_triggers_count">%1$d of %2$d</string>
+    <string name="blacklist_hidden_triggers_summary">Hidden triggers: %1$d of %2$d</string>
+    <string name="blacklist_hide_all_triggers_summary">Including those added later</string>
+    <string name="blacklist_hide_all_triggers_title">Hide all triggers</string>
     <string name="blacklist_recent_apps_subtitle">Recent apps / Blacklist</string>
     <string name="blacklist_recent_apps_summary">Management of the blacklist of applications that should not appear in recent applications</string>
     <string name="blacklist_recent_apps_title">Blacklist</string>
+    <string name="blacklist_remove_from_list">Remove from the list</string>
+    <string name="blacklist_tap_trigger_hint">Tap a trigger to hide or show it</string>
+    <string name="blacklist_trigger_active">Active</string>
+    <string name="blacklist_trigger_hidden">Hidden</string>
+    <string name="blacklist_triggers_hint">Tap an app to choose the triggers to hide</string>
     <string name="blacklisted_apps_summary">UbikiTouch will be disabled if the current app is one of the selected</string>
     <string name="blacklisted_apps_title">Blacklisted Apps</string>
     <string name="bluetooth_connect_permission">Bluetooth connect permission</string>
@@ -565,6 +576,8 @@ Thank you for your understanding."</string>
     <string name="curve_size_width_ratio_title">Size according to width</string>
     <string name="custom_action_and_preferences">Custom actions and preferences</string>
     <string name="custom_action_appearance">Appearance</string>
+    <string name="custom_action_feedback_all_summary">Display a cursor when a custom action is executed. If disabled, it is hidden for all the actions.</string>
+    <string name="custom_action_feedback_disabled">Disabled for all the actions in the advanced settings of the custom actions</string>
     <string name="custom_action_feedback_summary">Display a cursor when an action is executed</string>
     <string name="custom_action_feedback_title">Feedback cursor</string>
     <string name="custom_actions">Custom actions</string>
@@ -608,8 +621,6 @@ Thank you for your understanding."</string>
     <string name="disabled_male">Disabled</string>
     <string name="disabled_press_and_hold_to_enable">Disabled. Press and hold to enable.</string>
     <string name="do_not_show_again">Do not show again</string>
-    <string name="do_you_want_to_record_a_touch_action_for_the_app">"Do you want to record a touch action for the app:
-- %1$s"</string>
     <string name="double_click">Double click</string>
     <string name="download_adb">Download ADB</string>
     <string name="download_and_install_adb_explanation">&lt;b>Download and install ADB on your computer&lt;/b>.&lt;br/>&lt;br/>&lt;b>XDA Developers - How to Install ADB on Windows, macOS, and Linux&lt;/b>&lt;br/>https://www.xda-developers.com/install-adb-windows-macos-linux</string>
@@ -618,11 +629,8 @@ Thank you for your understanding."</string>
     <string name="drag">Drag</string>
     <string name="drag_friction_summary">Default is 10</string>
     <string name="drag_friction_title">Drag friction</string>
-    <string name="drag_on_screen_to_edit_coord">Drag on screen to edit coordinates</string>
     <string name="drag_tension_Summary">Default is 200</string>
     <string name="drag_tension_title">Drag tension</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_exit">Drag the validation icon over the relevant icon to exit</string>
-    <string name="drag_the_check_icon_over_the_relevant_icon_to_save_or_cancel">Drag the validation icon over the relevant icon to save or cancel</string>
     <string name="duration_days">%1$d d</string>
     <string name="duration_hours">%1$d h</string>
     <string name="duration_minutes">%1$d min</string>
@@ -642,6 +650,11 @@ Thank you for your understanding."</string>
     <string name="edges_advanced_settings_title">Advanced settings</string>
     <string name="edit_coord">Edit coordinates</string>
     <string name="edit_icon">Edit icon</string>
+    <string name="edit_touch_curved_message">The coordinates of a curved swipe cannot be edited</string>
+    <string name="edit_touch_point_coordinates">Position: %1$d, %2$d</string>
+    <string name="edit_touch_point_message">Drag the point to move it</string>
+    <string name="edit_touch_swipe_coordinates">Start: %1$d, %2$d · End: %3$d, %4$d</string>
+    <string name="edit_touch_swipe_message">Drag both ends to move them</string>
     <string name="enable">Enable</string>
     <string name="enable_accessibility_dialog_text">You must enable UbikiTouch Accessibility Service to make use of this functionality</string>
     <string name="enable_accessibility_dialog_title">Enable UbikiTouch Accessibility Service</string>
@@ -1147,11 +1160,17 @@ Click here to grant permission."</string>
     <string name="menu_actions">Menu actions</string>
     <string name="menu_actions_summary">Define actions on menu</string>
     <string name="menu_actions_title">Menu actions</string>
+    <string name="menu_angles_handle_description">Limit</string>
+    <string name="menu_angles_hint">Drag the handles to change the angles. Dashed areas: no action</string>
     <string name="menu_debug">Debug</string>
     <string name="menu_edge_menus_preference_summary">Swipe action, Swipe &amp; Hold action</string>
     <string name="menu_edge_menus_reference_title">Choose menu actions</string>
     <string name="menu_edges_preference_summary">Left, Right, Bottom</string>
     <string name="menu_edges_preference_title">Side</string>
+    <string name="menu_fan_change_icon_hint">Long press an action to change its icon, if it can be customized</string>
+    <string name="menu_fan_inner_ring">Inner ring: %1$s</string>
+    <string name="menu_fan_item_description">Position %1$d, %2$s: %3$s</string>
+    <string name="menu_fan_outer_ring">Outer ring: %1$s</string>
     <string name="menu_glowing_halo_effect_color_summary">Choose color for glowing halo effect for the main menu</string>
     <string name="menu_glowing_halo_effect_color_title">Glowing halo effect color</string>
     <string name="menu_glowing_halo_effect_strength_summary">Set strength for glowing halo effect for the main menu</string>
@@ -1278,7 +1297,6 @@ Other devices from Android 12: root or Shizuku started with root."</string>
     <string name="no_data_available">No data available</string>
     <string name="no_destination_selected">No destination selected</string>
     <string name="no_events_could_be_recorded">No events could be recorded</string>
-    <string name="no_events_could_be_recorded_please_try_again">No events could be recorded, please try again.</string>
     <string name="no_events_could_be_recorded_select_current_application">No events could be recorded. Select the current application to give it focus, then try again.</string>
     <string name="no_favorite_apps_data">No favorite app has been set</string>
     <string name="no_files_currently_available">No files currently available</string>
@@ -1298,11 +1316,6 @@ Other devices from Android 12: root or Shizuku started with root."</string>
     <string name="notifications_pane_summary_off">Leave triggers untouched with notifications pane expanded</string>
     <string name="notifications_pane_summary_on">Disable triggers with notifications pane expanded</string>
     <string name="notifications_pane_title">Triggers behaviour with notification pane</string>
-    <string name="number_1">#1</string>
-    <string name="number_2">#2</string>
-    <string name="number_3">#3</string>
-    <string name="number_4">#4</string>
-    <string name="number_5">#5</string>
     <string name="observed">Observed</string>
     <string name="observed_percentage">Observed percentage (0–100)</string>
     <string name="ok_permission_granted">OK: permission is granted !</string>
@@ -1399,6 +1412,10 @@ Right trigger with pie"</string>
     <string name="previous_app_native">Previous App Native</string>
     <string name="previous_app_root">Previous app (Root)</string>
     <string name="previous_app_shizuku">Previous app (Shizuku)</string>
+    <string name="priority_order_app_actions">Custom actions of the app</string>
+    <string name="priority_order_app_default">Default action of the app</string>
+    <string name="priority_order_summary">Which action runs in each app</string>
+    <string name="priority_order_title">Order of priority</string>
     <string name="privacy_description">"Your privacy is very important to us and we are not in the business of reselling personal information.
 
 "<b>UbikiTouch</b>" does not display ads or collect usage statistics or personal data.
@@ -1447,6 +1464,7 @@ Right trigger with pie"</string>
     <string name="pro_trial_remaining">%1$d of %2$d cursor gestures left</string>
     <string name="pro_trial_title">Try the Pro version</string>
     <string name="pro_version">Pro version</string>
+    <string name="pro_version_not_available_for_purchase">The Pro version cannot be purchased right now. Please try again later.</string>
     <string name="progress_bar_color_and_transparency_summary">Adjust color and transparency of the progress bar</string>
     <string name="progress_bar_color_and_transparency_title">Progress bar color and transparency</string>
     <string name="purchase_pro_advantage">"You'll unlock all features and support further development"</string>
@@ -1458,7 +1476,6 @@ Right trigger with pie"</string>
     <string name="question_accessibility_disabled">Accessibility disables itself from time to time</string>
     <string name="question_accessibility_lag">Accessibility service causes slowdowns on my device</string>
     <string name="question_action_app_launch_is_not_working">"When I try to launch another application, it doesn't always work"</string>
-    <string name="question_app_limited_android_version_prior_nougat">"App is very limited for my Android's version"</string>
     <string name="question_could_not_find_answers_to_my_questions">"I couldn't find answers to my questions"</string>
     <string name="question_cursor_not_working">Clicking the cursor does not work or stops working after a certain period of time</string>
     <string name="question_custom_actions_stopped_working_app_update">My custom actions stopped working suddenly</string>
@@ -1485,9 +1502,29 @@ Right trigger with pie"</string>
     <string name="record_action_1">Record action 1</string>
     <string name="record_action_2">Record action 2</string>
     <string name="record_action_3">Record action 3</string>
-    <string name="record_an_action_click_on_item">"Ready to record.
-Click on the relevant item."</string>
-    <string name="record_touch_action">Record a touch action</string>
+    <string name="record_detected_gesture">Gesture</string>
+    <string name="record_detected_list">List</string>
+    <string name="record_detected_message">Tap the one to record</string>
+    <string name="record_detected_selected">Selected</string>
+    <string name="record_detected_type_button">Button</string>
+    <string name="record_detected_type_checkbox">Checkbox</string>
+    <string name="record_detected_type_dropdown">Drop-down list</string>
+    <string name="record_detected_type_field">Text field</string>
+    <string name="record_detected_type_image">Image</string>
+    <string name="record_detected_type_item">Item</string>
+    <string name="record_detected_type_radio">Option</string>
+    <string name="record_detected_type_slider">Slider</string>
+    <string name="record_detected_type_switch">Switch</string>
+    <string name="record_last_click">Last click</string>
+    <string name="record_last_click_message">Position of your last click in the app. Make a gesture to replace it.</string>
+    <string name="record_nothing_found_message">Make a gesture instead: click or swipe anywhere. Move this bar if it is in the way.</string>
+    <string name="record_nothing_found_title">No action found</string>
+    <string name="record_touch_redo_message">Make the gesture again to replace it</string>
+    <string name="record_touch_start_message">Click or swipe anywhere. Move this bar if it is in the way.</string>
+    <string name="record_touch_start_title">Make the gesture to record</string>
+    <string name="record_use_app">Use the app</string>
+    <string name="record_use_app_message">Go to the item to record. The actions will be shown a few seconds after your last touch.</string>
+    <string name="record_use_app_show">See actions</string>
     <string name="recreate_db">Recreate DB</string>
     <string name="rectangle">Rectangle</string>
     <string name="rectangle_with_round_corners">Rectangle with round corners</string>
@@ -1520,7 +1557,6 @@ Click on the relevant item."</string>
     <string name="reset_button">Reset</string>
     <string name="reset_calibration">Resetting the calibration</string>
     <string name="resource_name">Resource Name</string>
-    <string name="resource_name_x">Resource name: %1$s</string>
     <string name="response_accessibility_disabled">"This behaviour could be observed on some devices and does not depend on us. You can try disabling the optimization of the battery for UbikiTouch.
 
 Settings > Battery > Menu > Battery optimization (or link below).
@@ -1531,7 +1567,6 @@ Finally, you can enable the \"Keep accessibility running\" option available in t
     <string name="response_accessibility_lag">This is a known problem with the Android system that affects a limited number of devices. If yours is concerned, there is no solution at the moment to fix it. Sorry about that.</string>
     <string name="response_action_app_launch_is_not_working">"On Xiaomi devices, additional authorisation must be granted in order to open an app from the menu.
 In order to achieve this: Go settings > Manage apps > Select UbikiTouch > Other permissions > Display popup window while running in background."</string>
-    <string name="response_app_limited_android_version_prior_nougat">"Many of UbikiTouch's features require an Android version greater than or equal to Android 7 Nougat. In previous versions, it is not possible to retrieve window names, making it more difficult to identify the screen, and it is not possible to simulate a gesture, making some customized actions impossible. The application remains functional for \"normal\" actions such as back button, recent apps, toggle bluetooth, …"</string>
     <string name="response_could_not_find_answers_to_my_questions">You can find a FAQ at the address below</string>
     <string name="response_cursor_not_working">"You can try the following solutions:
 - restart the accessibility service
@@ -1590,7 +1625,6 @@ In this case, the best solution is to re-register your actions."</string>
     <string name="screen_text_edit">Use with caution! You can change the value used to identify the resource. It is possible to use regular expressions.</string>
     <string name="screen_title">Screen title</string>
     <string name="screen_title_edit">Use with caution! You can change the value used to locate the screen. It is possible to use regular expressions.</string>
-    <string name="screen_title_x">Screen title: %1$s</string>
     <string name="scroll_backward">Scroll backward</string>
     <string name="scroll_forward">Scroll forward</string>
     <string name="search">Search</string>
@@ -1628,10 +1662,8 @@ In this case, the best solution is to re-register your actions."</string>
     <string name="section_volume">Volume</string>
     <string name="secure_settings_title">Write Secure Settings</string>
     <string name="seekbar_value">%1$d %2$s</string>
-    <string name="select_action_below">Select the action listed below</string>
     <string name="select_an_icon">Select an icon</string>
     <string name="select_input_method">Select input method</string>
-    <string name="select_one_of_x_actions_below">Select one of the {0} actions listed below</string>
     <string name="selected">Selected</string>
     <string name="selected_menu">Selected menu</string>
     <string name="send_log_body">Thank you for your participation. We undertake not to make any use of your email address.</string>
@@ -1787,14 +1819,6 @@ Icon location: %1$s"</string>
     <string name="text_action_x">Text action: {0}</string>
     <string name="the_address_has_been_copied_to_the_clipboard">The address has been copied to the clipboard</string>
     <string name="the_command_has_been_copied_to_the_clipboard">The command has been copied to the clipboard</string>
-    <string name="the_following_action_has_been_found">"The following action has been found:
-- %1$s
-- %2$s
-- %3$s"</string>
-    <string name="the_following_action_has_been_found_x_y">"The following action has been found:
-- %1$s
-- [%2$d,%3$d]
-- %4$d ms"</string>
     <string name="the_secondary_action_is_disabled_because_auto_triggering_action_distance_is_inferior_to_trigger_secondary_action_distance">The secondary action is disabled because auto triggering action distance is inferior to trigger secondary action distance</string>
     <string name="the_service_is_not_yet_available_please_try_again">The service is not yet available. Please try again.</string>
     <string name="the_tile_has_been_successfully_added">The tile has been successfully added</string>
@@ -1807,8 +1831,6 @@ Icon location: %1$s"</string>
     <string name="this_option_is_unavailable_because_keep_accessibility_running">This option is not available because the \"Keep accessibility running\" option is enabled in the required permissions page</string>
     <string name="this_procedure_will_adjust_the_brightness">This procedure will adjust the brightness of your screen several times in succession to compare your slider with the system’s. It starts with a target of 10 % the moment you press ‘Start’.</string>
     <string name="this_rotation_is_not_available_on_your_system">This rotation is not available on your system</string>
-    <string name="thumb_color_and_transparency_summary">Adjust color and transparency of the slider thumb</string>
-    <string name="thumb_color_and_transparency_title">Slider thumb color and transparency</string>
     <string name="time_saved_daily_average">%1$s per day on average</string>
     <string name="time_saved_empty">No actions have been recorded yet. Use your gestures and come back here!</string>
     <string name="time_saved_explanation">Estimate based on the average time each action takes without the app.</string>
@@ -1858,10 +1880,11 @@ You can reset your statistics at any time, and they are deleted when you uninsta
     <string name="toggle_brightness_mode">Toggle Brightness Mode</string>
     <string name="toggle_flashlight">Toggle Flashlight</string>
     <string name="toggle_gps">Toggle GPS</string>
+    <string name="toggle_media_sound">Media sound on/off</string>
     <string name="toggle_navigation_bar">Toggle navigation bar</string>
     <string name="toggle_screen_autorotate">Toggle Screen Auto-rotate</string>
-    <string name="toggle_sound">Sound on/off</string>
-    <string name="toggle_sound_vibrate">Sound on/vibrate</string>
+    <string name="toggle_sound">Ringer on/silent</string>
+    <string name="toggle_sound_vibrate">Ringer on/vibrate</string>
     <string name="toggle_split_screen">Toggle Split Screen</string>
     <string name="toggle_wifi">Toggle Wifi</string>
     <string name="top">Top</string>
@@ -1902,6 +1925,8 @@ You can reset your statistics at any time, and they are deleted when you uninsta
     <string name="tracker_fling_effect_none">None</string>
     <string name="tracker_fling_effect_overshoot">Anticipate overshoot</string>
     <string name="tracker_fling_effect_title">Fling effect</string>
+    <string name="tracker_fling_sensitivity_summary">Higher values fling the tracker with a slower or shorter throw</string>
+    <string name="tracker_fling_sensitivity_title">Fling sensitivity</string>
     <string name="tracker_glowing_halo_effect_category_title">Tracker glowing halo effect</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_summary">Choose color for glowing halo effect on tracker with auto click enabled</string>
     <string name="tracker_glowing_halo_effect_color_auto_click_on_title">Tracker glowing halo effect color with auto click enabled</string>
@@ -1919,6 +1944,17 @@ You can reset your statistics at any time, and they are deleted when you uninsta
     <string name="tracker_glowing_halo_effect_strength_long_click_title">Tracker glowing halo effect strength when long clicked</string>
     <string name="tracker_glowing_halo_effect_strength_summary">Set strength for glowing halo effect on tracker</string>
     <string name="tracker_glowing_halo_effect_strength_title">Tracker glowing halo effect strength</string>
+    <string name="tracker_limit_screen_left_lower">Left side, lower half</string>
+    <string name="tracker_limit_screen_left_upper">Left side, upper half</string>
+    <string name="tracker_limit_screen_mode_title">Trigger the action when the pointer</string>
+    <string name="tracker_limit_screen_mode_touch">Touches the edge of the screen</string>
+    <string name="tracker_limit_screen_mode_touch_and_click">Touches the edge of the screen, then on click</string>
+    <string name="tracker_limit_screen_right_lower">Right side, lower half</string>
+    <string name="tracker_limit_screen_right_upper">Right side, upper half</string>
+    <string name="tracker_limit_screen_summary">Actions run when the pointer touches an edge or a corner</string>
+    <string name="tracker_limit_screen_title">Screen edge actions</string>
+    <string name="tracker_limit_screen_zones_summary">Tap an edge or a corner of the screen to choose its action</string>
+    <string name="tracker_limit_screen_zones_title">Action of each zone</string>
     <string name="tracker_long_click_and_drag_drag">Drag</string>
     <string name="tracker_long_click_and_drag_none">None</string>
     <string name="tracker_long_click_and_drag_title">Action on long click &amp; drag</string>
@@ -1977,6 +2013,7 @@ The people who helped translate UbikiTouch.
     <string name="trigger_click_title">Sound and vibration on click</string>
     <string name="trigger_delete_title">Delete trigger</string>
     <string name="trigger_double_click_title">Sound and vibration on double click</string>
+    <string name="trigger_gestures_hint">Tap a gesture to change its action</string>
     <string name="trigger_left_status_summary_disable">Left trigger is disabled</string>
     <string name="trigger_left_status_summary_enable">Left trigger is enabled</string>
     <string name="trigger_left_status_title">Left trigger status</string>
@@ -2042,26 +2079,30 @@ A dialog should suggest you to record this action."</string>
     <string name="tuto5_description">Great ! Now trigger <b>Action 1</b> $ on simple click</string>
     <string name="tuto5_description_2">Recorded action will look like this in the settings. You can erase, organize or rename a specific action.</string>
     <string name="tuto5_title">Record an action</string>
-    <string name="tuto6_description">This action is called a <b>Text action</b>".
+    <string name="tuto6_switch_description">This action is called a <b>Text action</b>".
 
-You can record multiple actions for a specific screen, the first action found will be executed and the others will be ignored.
-This can be useful for on/off actions like "<b>Mark read</b> / <b>Mark unread</b>"…
+You can record multiple actions for a specific screen: the first action found is executed and the others are ignored. This can be useful for on/off actions like "<b>Mark read</b> / <b>Mark unread</b>"…
 
-You can test this functionality by recording and execute two alternate actions for the switch below"</string>
+Test this functionality with the switch below:
+1. Record its current state
+2. Touch the switch to change its state
+3. Record its new state
+
+Then execute the action several times: the switch changes its state each time."</string>
     <string name="tuto6_title">Record an action</string>
     <string name="tuto7_description">"Done !
 
 You can now trigger this action defined by its coordinate on simple click."</string>
-    <string name="tuto7_description_alt">Some elements cannot be identified by a text. In this case, after a few seconds <b>UbikiTouch</b>" will propose to record a positional action, an action identified by its coordinate.
+    <string name="tuto7_gesture_description">"Some elements cannot be identified by a text. In this case, no action is found and you can make a gesture instead: the action is identified by its coordinates.
 
-Test this functionality by recording an action on the image below."</string>
+Test this functionality: trigger the recording, click on the image below, then save."</string>
     <string name="tuto7_title">Record an action</string>
-    <string name="tuto8_description">"In some situations, it may be better to have the list of available items in the window rather than clicking on them.
+    <string name="tuto8_title">Record an action</string>
+    <string name="tuto8_use_app_description">When several actions are found, tap the one to record or choose it in the <b>List</b>. <b>Gesture</b>" records a click or a swipe anywhere on the screen.
 
-To do this, trigger the recording and wait a few seconds without interacting with the screen: a window will show you all the clickable elements present and will also offer the possibility to record a "<b>Coordinate action</b>".
+If the item to record is not displayed yet (in a menu, on another screen…), choose "<b>Use the app</b> and go to this item: the actions are shown a few seconds after your last touch, or at once with <b>See actions</b>. If the last item you clicked has no text, <b>Last click</b>" records its position.
 
 Feel free to test this feature after the end of this tutorial."</string>
-    <string name="tuto8_title">Record an action</string>
     <string name="tuto9_description">"We're almost good to go. Just one more thing : for each screen and sets of actions you can define dependency between actions. In other words, you can execute an action after another one.
 
 For example, these actions allow you to switch accounts in Gmail in one gesture:"</string>
@@ -2112,6 +2153,7 @@ For example, these actions allow you to switch accounts in Gmail in one gesture:
     <string name="use_web_adb">&lt;b>Almost done: You can use ADB without installing anything thanks to your browser.&lt;/b>&lt;br/>&lt;br/>To do this go to the following address with your computer:&lt;br/>https://ubikitouch.toneiv.eu/adb</string>
     <string name="used_by_action">Used by action:</string>
     <string name="used_by_actions">Used by actions:</string>
+    <string name="user_denied_shizuku_authorisation">The user denied Shizuku authorisation</string>
     <string name="v7_preference_off">OFF</string>
     <string name="v7_preference_on">ON</string>
     <string name="variant_group_collapsed">Collapsed</string>

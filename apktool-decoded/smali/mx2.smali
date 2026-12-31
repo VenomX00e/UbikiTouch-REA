@@ -1,171 +1,50 @@
-.class public final Lmx2;
+.class public abstract synthetic Lmx2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public rqym:D
+# static fields
+.field public static final rqym:Lr72;
 
-.field public xwzp:F
+.field public static final xwzp:Lr72;
 
 
-# virtual methods
-.method public final xwzp(FFJ)J
-    .locals 6
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iget v0, p0, Lmx2;->xwzp:F
+    new-instance v0, Lr72;
 
     .line 2
     .line 3
-    sub-float/2addr p1, v0
+    const/4 v1, 0x4
 
     .line 4
-    long-to-double p3, p3
+    const/4 v2, 0x0
 
     .line 5
-    const-wide v0, 0x408f400000000000L    # 1000.0
+    invoke-direct {v0, v1, v2}, Lr72;-><init>(IB)V
 
     .line 6
     .line 7
     .line 8
+    sput-object v0, Lmx2;->xwzp:Lr72;
+
     .line 9
     .line 10
-    div-double/2addr p3, v0
+    new-instance v0, Lr72;
 
     .line 11
-    iget-wide v0, p0, Lmx2;->rqym:D
-
     .line 12
+    invoke-direct {v0, v1, v2}, Lr72;-><init>(IB)V
+
     .line 13
-    float-to-double v2, p2
-
     .line 14
-    float-to-double p1, p1
-
     .line 15
-    mul-double v4, v0, p1
+    sput-object v0, Lmx2;->rqym:Lr72;
 
     .line 16
     .line 17
-    add-double/2addr v4, v2
-
-    .line 18
-    neg-double v0, v0
-
-    .line 19
-    mul-double/2addr v0, p3
-
-    .line 20
-    mul-double/2addr p3, v4
-
-    .line 21
-    add-double/2addr p3, p1
-
-    .line 22
-    invoke-static {v0, v1}, Ljava/lang/Math;->exp(D)D
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-wide p1
-
-    .line 26
-    mul-double/2addr p1, p3
-
-    .line 27
-    invoke-static {v0, v1}, Ljava/lang/Math;->exp(D)D
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-wide v2
-
-    .line 31
-    mul-double/2addr v2, p3
-
-    .line 32
-    iget-wide p3, p0, Lmx2;->rqym:D
-
-    .line 33
-    .line 34
-    neg-double p3, p3
-
-    .line 35
-    mul-double/2addr v2, p3
-
-    .line 36
-    invoke-static {v0, v1}, Ljava/lang/Math;->exp(D)D
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-wide p3
-
-    .line 40
-    mul-double/2addr p3, v4
-
-    .line 41
-    add-double/2addr p3, v2
-
-    .line 42
-    iget p0, p0, Lmx2;->xwzp:F
-
-    .line 43
-    .line 44
-    float-to-double v0, p0
-
-    .line 45
-    add-double/2addr p1, v0
-
-    .line 46
-    double-to-float p0, p1
-
-    .line 47
-    double-to-float p1, p3
-
-    .line 48
-    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    .line 49
-    .line 50
-    .line 51
-    move-result p0
-
-    .line 52
-    int-to-long p2, p0
-
-    .line 53
-    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    .line 54
-    .line 55
-    .line 56
-    move-result p0
-
-    .line 57
-    int-to-long p0, p0
-
-    .line 58
-    const/16 p4, 0x20
-
-    .line 59
-    .line 60
-    shl-long/2addr p2, p4
-
-    .line 61
-    const-wide v0, 0xffffffffL
-
-    .line 62
-    .line 63
-    .line 64
-    .line 65
-    .line 66
-    and-long/2addr p0, v0
-
-    .line 67
-    or-long/2addr p0, p2
-
-    .line 68
-    return-wide p0
+    return-void
 .end method

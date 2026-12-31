@@ -1,123 +1,188 @@
-.class public final synthetic Ltw0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lrx1;
-.implements Lti2;
+.class public final Ltw0;
+.super Landroid/os/CountDownTimer;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:Lsw0;
+.field public final synthetic xwzp:Luw0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsw0;)V
-    .locals 0
+.method public constructor <init>(Luw0;)V
+    .locals 4
 
     .line 1
-    iput-object p1, p0, Ltw0;->cjea:Lsw0;
+    iput-object p1, p0, Ltw0;->xwzp:Luw0;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-wide/16 v0, 0x384
 
     .line 4
     .line 5
+    const-wide/16 v2, 0x64
+
     .line 6
+    .line 7
+    invoke-direct {p0, v0, v1, v2, v3}, Landroid/os/CountDownTimer;-><init>(JJ)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public cjea(Z)V
-    .locals 1
+.method public final onFinish()V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Ltw0;->cjea:Lsw0;
+    iget-object p0, p0, Ltw0;->xwzp:Luw0;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lsw0;->mpow:Luw0;
+    iget-object v0, p0, Luw0;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    const/4 v0, 0x0
+    check-cast v0, Lvw0;
 
     .line 6
-    iput-boolean v0, p0, Luw0;->mpow:Z
-
     .line 7
-    .line 8
-    if-eqz p1, :cond_0
+    invoke-virtual {v0}, Landroidx/fragment/app/e;->isAdded()Z
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {p0}, Luw0;->cjea()Z
+    move-result v0
 
     .line 11
+    if-eqz v0, :cond_0
+
     .line 12
     .line 13
-    return-void
+    iget-object v0, p0, Luw0;->mpow:Ljava/lang/Object;
 
     .line 14
-    :cond_0
-    invoke-virtual {p0}, Luw0;->cjea()Z
-
     .line 15
+    check-cast v0, Landroid/widget/TextView;
+
     .line 16
     .line 17
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
+    const-string v1, ""
 
     .line 18
     .line 19
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
     .line 20
-    move-result-object p0
-
     .line 21
-    sget p1, Lub2;->shizuku_cannot_be_reached:I
-
     .line 22
-    .line 23
-    invoke-static {p0, p1, v0}, Lvj1;->W(Landroid/content/Context;II)V
+    iget-object p0, p0, Luw0;->a:Ljava/lang/Object;
 
+    .line 23
     .line 24
+    check-cast p0, Landroid/widget/Button;
+
     .line 25
     .line 26
+    const/4 v0, 0x1
+
+    .line 27
+    invoke-virtual {p0, v0}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_0
     return-void
 .end method
 
-.method public xwzp(I)V
-    .locals 1
+.method public final onTick(J)V
+    .locals 3
 
     .line 1
-    const/4 v0, 0x1
+    iget-object p0, p0, Ltw0;->xwzp:Luw0;
 
     .line 2
-    if-eq p1, v0, :cond_0
-
     .line 3
+    iget-object v0, p0, Luw0;->b:Ljava/lang/Object;
+
     .line 4
-    iget-object p0, p0, Ltw0;->cjea:Lsw0;
-
     .line 5
+    check-cast v0, Lvw0;
+
     .line 6
-    iget-object p0, p0, Lsw0;->mpow:Luw0;
-
     .line 7
+    invoke-virtual {v0}, Landroidx/fragment/app/e;->isAdded()Z
+
     .line 8
-    const/4 p1, 0x0
-
     .line 9
-    iput-boolean p1, p0, Luw0;->mpow:Z
-
     .line 10
+    move-result v1
+
     .line 11
-    invoke-virtual {p0}, Luw0;->cjea()Z
+    if-eqz v1, :cond_0
 
     .line 12
     .line 13
+    iget-object p0, p0, Luw0;->mpow:Ljava/lang/Object;
+
     .line 14
+    .line 15
+    check-cast p0, Landroid/widget/TextView;
+
+    .line 16
+    .line 17
+    sget v1, Lqc2;->click:I
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1}, Landroidx/fragment/app/e;->getString(I)Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    const-wide/16 v1, 0x64
+
+    .line 24
+    .line 25
+    div-long/2addr p1, v1
+
+    .line 26
+    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    filled-new-array {p1}, [Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-static {v0, p1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 39
+    .line 40
+    .line 41
     :cond_0
     return-void
 .end method

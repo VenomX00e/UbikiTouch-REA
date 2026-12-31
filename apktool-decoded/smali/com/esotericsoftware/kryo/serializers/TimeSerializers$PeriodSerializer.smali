@@ -1,6 +1,6 @@
 .class Lcom/esotericsoftware/kryo/serializers/TimeSerializers$PeriodSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -107,7 +107,7 @@
     move-result p0
 
     .line 14
-    invoke-static {p1, p3, p0}, Ll53;->e(III)Ljava/time/Period;
+    invoke-static {p1, p3, p0}, Lq63;->f(III)Ljava/time/Period;
 
     .line 15
     .line 16
@@ -122,7 +122,7 @@
     .locals 0
 
     .line 24
-    invoke-static {p3}, Ll53;->f(Ljava/lang/Object;)Ljava/time/Period;
+    invoke-static {p3}, Lq63;->g(Ljava/lang/Object;)Ljava/time/Period;
 
     move-result-object p3
 
@@ -135,7 +135,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p3}, Ll53;->xwzp(Ljava/time/Period;)I
+    invoke-static {p3}, Lq63;->xwzp(Ljava/time/Period;)I
 
     .line 2
     .line 3
@@ -151,7 +151,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {p3}, Ll53;->u(Ljava/time/Period;)I
+    invoke-static {p3}, Lq63;->u(Ljava/time/Period;)I
 
     .line 10
     .line 11
@@ -164,7 +164,7 @@
     .line 14
     .line 15
     .line 16
-    invoke-static {p3}, Ll53;->w(Ljava/time/Period;)I
+    invoke-static {p3}, Lq63;->w(Ljava/time/Period;)I
 
     .line 17
     .line 18

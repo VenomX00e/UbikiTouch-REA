@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/model/UsageStatsCustom;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Ljava/lang/Comparable;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public appOpps:Lkk;
+.field public appOpps:Lmk;
 
 .field public time:Ljava/lang/Long;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lkk;)V
+.method public constructor <init>(Lmk;)V
     .locals 2
 
     .line 1
@@ -42,7 +42,7 @@
 
     .line 6
     .line 7
-    iput-object p1, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
+    iput-object p1, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 8
     .line 9
@@ -162,11 +162,11 @@
 
     .line 20
     .line 21
-    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
+    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 22
     .line 23
-    iget-object p1, p1, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
+    iget-object p1, p1, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 24
     .line 25
@@ -234,66 +234,94 @@
 
     .line 50
     .line 51
-    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
+    iget-object v2, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 52
     .line 53
-    iget-object p0, p0, Lkk;->cjea:Ljava/lang/String;
+    invoke-virtual {v2}, Lmk;->getPkg()Ljava/lang/String;
 
     .line 54
     .line 55
-    iget-object p1, p1, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
-
     .line 56
+    move-result-object v2
+
     .line 57
-    if-nez p0, :cond_6
+    if-nez v2, :cond_6
 
     .line 58
     .line 59
-    iget-object p0, p1, Lkk;->cjea:Ljava/lang/String;
+    iget-object p0, p1, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 60
     .line 61
-    if-eqz p0, :cond_7
+    invoke-virtual {p0}, Lmk;->getPkg()Ljava/lang/String;
 
     .line 62
     .line 63
-    return v1
-
     .line 64
-    :cond_6
-    iget-object p1, p1, Lkk;->cjea:Ljava/lang/String;
+    move-result-object p0
 
     .line 65
+    if-eqz p0, :cond_7
+
     .line 66
-    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     .line 67
-    .line 68
-    .line 69
-    move-result p0
+    return v1
 
+    .line 68
+    :cond_6
+    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
+
+    .line 69
     .line 70
-    if-nez p0, :cond_7
+    invoke-virtual {p0}, Lmk;->getPkg()Ljava/lang/String;
 
     .line 71
     .line 72
+    .line 73
+    move-result-object p0
+
+    .line 74
+    iget-object p1, p1, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
+
+    .line 75
+    .line 76
+    invoke-virtual {p1}, Lmk;->getPkg()Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object p1
+
+    .line 80
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 81
+    .line 82
+    .line 83
+    move-result p0
+
+    .line 84
+    if-nez p0, :cond_7
+
+    .line 85
+    .line 86
     return v1
 
-    .line 73
+    .line 87
     :cond_7
     return v0
 .end method
 
 .method public hashCode()I
-    .locals 1
+    .locals 2
 
     .line 1
     iget-boolean v0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->withIntentVersion:Z
 
     .line 2
     .line 3
-    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
+    iget-object v1, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 4
     .line 5
@@ -301,7 +329,7 @@
 
     .line 6
     .line 7
-    invoke-static {p0}, Ljava/util/Objects;->hashCode(Ljava/lang/Object;)I
+    invoke-static {v1}, Ljava/util/Objects;->hashCode(Ljava/lang/Object;)I
 
     .line 8
     .line 9
@@ -313,37 +341,53 @@
 
     .line 12
     :cond_0
-    iget-object p0, p0, Lkk;->cjea:Ljava/lang/String;
+    invoke-virtual {v1}, Lmk;->getPkg()Ljava/lang/String;
 
     .line 13
     .line 14
-    if-nez p0, :cond_1
-
     .line 15
+    move-result-object v0
+
     .line 16
-    const/4 p0, 0x0
+    if-nez v0, :cond_1
 
     .line 17
-    goto :goto_0
-
     .line 18
-    :cond_1
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    const/4 p0, 0x0
 
     .line 19
-    .line 20
-    .line 21
-    move-result p0
+    goto :goto_0
 
+    .line 20
+    :cond_1
+    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
+
+    .line 21
     .line 22
-    :goto_0
-    const/16 v0, 0x1f
+    invoke-virtual {p0}, Lmk;->getPkg()Ljava/lang/String;
 
     .line 23
     .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p0
+
+    .line 30
+    :goto_0
+    const/16 v0, 0x1f
+
+    .line 31
+    .line 32
     add-int/2addr v0, p0
 
-    .line 25
+    .line 33
     return v0
 .end method
 
@@ -364,75 +408,83 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
+    iget-object v1, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 9
     .line 10
-    iget-object v1, v1, Lkk;->cjea:Ljava/lang/String;
+    invoke-virtual {v1}, Lmk;->getPkg()Ljava/lang/String;
 
     .line 11
     .line 12
+    .line 13
+    move-result-object v1
+
+    .line 14
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 13
-    .line 14
     .line 15
-    const-string v1, ", activity="
-
     .line 16
     .line 17
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v1, ", activity="
 
     .line 18
     .line 19
-    .line 20
-    iget-object v1, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lkk;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 20
     .line 21
     .line 22
-    iget-object v1, v1, Lkk;->a:Ljava/lang/String;
+    iget-object v1, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->appOpps:Lmk;
 
     .line 23
     .line 24
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1}, Lmk;->getActivity()Ljava/lang/String;
 
     .line 25
     .line 26
     .line 27
-    const-string v1, ", time="
+    move-result-object v1
 
     .line 28
-    .line 29
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 29
     .line 30
     .line 31
+    const-string v1, ", time="
+
     .line 32
-    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->time:Ljava/lang/Long;
-
     .line 33
-    .line 34
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 34
     .line 35
     .line 36
+    iget-object p0, p0, Leu/toneiv/ubktouch/model/UsageStatsCustom;->time:Ljava/lang/Long;
+
     .line 37
-    const-string p0, "]"
-
     .line 38
-    .line 39
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 39
     .line 40
     .line 41
-    .line 42
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string p0, "]"
 
+    .line 42
     .line 43
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 44
     .line 45
+    .line 46
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 47
+    .line 48
+    .line 49
     move-result-object p0
 
-    .line 46
+    .line 50
     return-object p0
 .end method

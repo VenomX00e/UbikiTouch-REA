@@ -1,6 +1,6 @@
 .class Lcom/esotericsoftware/kryo/serializers/TimeSerializers$InstantSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -102,7 +102,7 @@
     int-to-long p0, p0
 
     .line 11
-    invoke-static {v0, v1, p0, p1}, Lk53;->mpow(JJ)Ljava/time/Instant;
+    invoke-static {v0, v1, p0, p1}, Lp63;->a(JJ)Ljava/time/Instant;
 
     .line 12
     .line 13
@@ -117,7 +117,7 @@
     .locals 0
 
     .line 17
-    invoke-static {p3}, Lk53;->a(Ljava/lang/Object;)Ljava/time/Instant;
+    invoke-static {p3}, Lp63;->b(Ljava/lang/Object;)Ljava/time/Instant;
 
     move-result-object p3
 
@@ -130,7 +130,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p3}, Lk53;->bgdu(Ljava/time/Instant;)J
+    invoke-static {p3}, Lp63;->bgdu(Ljava/time/Instant;)J
 
     .line 2
     .line 3
@@ -146,7 +146,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {p3}, Lk53;->xwzp(Ljava/time/Instant;)I
+    invoke-static {p3}, Lp63;->xwzp(Ljava/time/Instant;)I
 
     .line 10
     .line 11

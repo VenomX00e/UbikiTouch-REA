@@ -1,153 +1,319 @@
-.class public final synthetic Lal0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/util/Comparator;
+.class public final Lal0;
+.super Log2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Ljava/util/ArrayList;
+.field public final synthetic xwzp:Lcl0;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/util/ArrayList;)V
+.method public constructor <init>(Lcl0;)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lal0;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lal0;->mpow:Ljava/util/ArrayList;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lal0;->xwzp:Lcl0;
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 1
+.method public final rqym(Landroidx/recyclerview/widget/RecyclerView;II)V
+    .locals 7
 
     .line 1
-    iget v0, p0, Lal0;->cjea:I
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollOffset()I
 
     .line 2
     .line 3
-    iget-object p0, p0, Lal0;->mpow:Ljava/util/ArrayList;
-
     .line 4
+    move-result p2
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollOffset()I
 
     .line 6
     .line 7
     .line 8
-    check-cast p1, Ljava/lang/Integer;
-
-    .line 9
-    .line 10
-    check-cast p2, Ljava/lang/Integer;
-
-    .line 11
-    .line 12
-    sget v0, Leu/toneiv/ubktouch/ui/stats/TimeSavedActivity;->h:I
-
-    .line 13
-    .line 14
-    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p2
-
-    .line 18
-    invoke-virtual {p0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p2
-
-    .line 22
-    check-cast p2, Lq32;
-
-    .line 23
-    .line 24
-    iget p2, p2, Lcj0;->cjea:F
-
-    .line 25
-    .line 26
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    .line 27
-    .line 28
-    .line 29
     move-result p1
 
+    .line 9
+    iget-object p0, p0, Lal0;->xwzp:Lcl0;
+
+    .line 10
+    .line 11
+    iget p3, p0, Lcl0;->xwzp:I
+
+    .line 12
+    .line 13
+    iget-object v0, p0, Lcl0;->l:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollRange()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    iget v1, p0, Lcl0;->k:I
+
+    .line 20
+    .line 21
+    sub-int v2, v0, v1
+
+    .line 22
+    .line 23
+    const/4 v3, 0x0
+
+    .line 24
+    const/4 v4, 0x1
+
+    .line 25
+    if-lez v2, :cond_0
+
+    .line 26
+    .line 27
+    if-lt v1, p3, :cond_0
+
+    .line 28
+    .line 29
+    move v2, v4
+
     .line 30
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    goto :goto_0
 
     .line 31
-    .line 32
-    .line 33
-    move-result-object p0
+    :cond_0
+    move v2, v3
 
+    .line 32
+    :goto_0
+    iput-boolean v2, p0, Lcl0;->m:Z
+
+    .line 33
     .line 34
-    check-cast p0, Lq32;
+    iget-object v2, p0, Lcl0;->l:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 35
     .line 36
-    iget p0, p0, Lcj0;->cjea:F
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollRange()I
 
     .line 37
     .line 38
-    invoke-static {p2, p0}, Ljava/lang/Float;->compare(FF)I
-
     .line 39
-    .line 40
-    .line 41
-    move-result p0
+    move-result v2
 
+    .line 40
+    iget v5, p0, Lcl0;->j:I
+
+    .line 41
     .line 42
-    return p0
+    sub-int v6, v2, v5
 
     .line 43
-    :pswitch_0
-    check-cast p1, [I
-
     .line 44
+    if-lez v6, :cond_1
+
     .line 45
-    check-cast p2, [I
-
     .line 46
-    .line 47
-    invoke-static {p0, p1, p2}, Leu/toneiv/ubktouch/model/FavoriteAppsSlots;->xwzp(Ljava/util/ArrayList;[I[I)I
+    if-lt v5, p3, :cond_1
 
+    .line 47
     .line 48
+    move p3, v4
+
     .line 49
+    goto :goto_1
+
     .line 50
-    move-result p0
+    :cond_1
+    move p3, v3
 
     .line 51
-    return p0
+    :goto_1
+    iput-boolean p3, p0, Lcl0;->n:Z
 
     .line 52
-    nop
-
     .line 53
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    iget-boolean v6, p0, Lcl0;->m:Z
+
+    .line 54
+    .line 55
+    if-nez v6, :cond_2
+
+    .line 56
+    .line 57
+    if-nez p3, :cond_2
+
+    .line 58
+    .line 59
+    iget p1, p0, Lcl0;->o:I
+
+    .line 60
+    .line 61
+    if-eqz p1, :cond_5
+
+    .line 62
+    .line 63
+    invoke-virtual {p0, v3}, Lcl0;->e(I)V
+
+    .line 64
+    .line 65
+    .line 66
+    return-void
+
+    .line 67
+    :cond_2
+    const/high16 p3, 0x40000000    # 2.0f
+
+    .line 68
+    .line 69
+    if-eqz v6, :cond_3
+
+    .line 70
+    .line 71
+    int-to-float p1, p1
+
+    .line 72
+    int-to-float v3, v1
+
+    .line 73
+    div-float v6, v3, p3
+
+    .line 74
+    .line 75
+    add-float/2addr v6, p1
+
+    .line 76
+    mul-float/2addr v6, v3
+
+    .line 77
+    int-to-float p1, v0
+
+    .line 78
+    div-float/2addr v6, p1
+
+    .line 79
+    float-to-int p1, v6
+
+    .line 80
+    iput p1, p0, Lcl0;->e:I
+
+    .line 81
+    .line 82
+    mul-int p1, v1, v1
+
+    .line 83
+    .line 84
+    div-int/2addr p1, v0
+
+    .line 85
+    invoke-static {v1, p1}, Ljava/lang/Math;->min(II)I
+
+    .line 86
+    .line 87
+    .line 88
+    move-result p1
+
+    .line 89
+    iput p1, p0, Lcl0;->d:I
+
+    .line 90
+    .line 91
+    :cond_3
+    iget-boolean p1, p0, Lcl0;->n:Z
+
+    .line 92
+    .line 93
+    if-eqz p1, :cond_4
+
+    .line 94
+    .line 95
+    int-to-float p1, p2
+
+    .line 96
+    int-to-float p2, v5
+
+    .line 97
+    div-float p3, p2, p3
+
+    .line 98
+    .line 99
+    add-float/2addr p3, p1
+
+    .line 100
+    mul-float/2addr p3, p2
+
+    .line 101
+    int-to-float p1, v2
+
+    .line 102
+    div-float/2addr p3, p1
+
+    .line 103
+    float-to-int p1, p3
+
+    .line 104
+    iput p1, p0, Lcl0;->h:I
+
+    .line 105
+    .line 106
+    mul-int p1, v5, v5
+
+    .line 107
+    .line 108
+    div-int/2addr p1, v2
+
+    .line 109
+    invoke-static {v5, p1}, Ljava/lang/Math;->min(II)I
+
+    .line 110
+    .line 111
+    .line 112
+    move-result p1
+
+    .line 113
+    iput p1, p0, Lcl0;->g:I
+
+    .line 114
+    .line 115
+    :cond_4
+    iget p1, p0, Lcl0;->o:I
+
+    .line 116
+    .line 117
+    if-eqz p1, :cond_6
+
+    .line 118
+    .line 119
+    if-ne p1, v4, :cond_5
+
+    .line 120
+    .line 121
+    goto :goto_2
+
+    .line 122
+    :cond_5
+    return-void
+
+    .line 123
+    :cond_6
+    :goto_2
+    invoke-virtual {p0, v4}, Lcl0;->e(I)V
+
+    .line 124
+    .line 125
+    .line 126
+    return-void
 .end method

@@ -1,167 +1,269 @@
-.class public Lc91;
-.super Lh91;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lc91;
+.super Ljava/lang/Object;
 
 
 # instance fields
-.field public final c:Z
+.field public a:I
+
+.field public b:Lc91;
+
+.field public bgdu:Ljava/lang/String;
+
+.field public cjea:Ljava/lang/String;
+
+.field public mpow:Ljava/lang/String;
+
+.field public nvkl:I
+
+.field public rqym:I
+
+.field public tfhs:J
+
+.field public xwzp:I
 
 
 # direct methods
-.method public constructor <init>(La91;)V
-    .locals 4
+.method public constructor <init>(ILc91;)V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-direct {p0, v0}, Lh91;-><init>(Z)V
-
     .line 3
     .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lh91;->G(La91;)V
+    iput p1, p0, Lc91;->xwzp:I
 
+    .line 5
     .line 6
+    iget p1, p2, Lc91;->rqym:I
+
     .line 7
     .line 8
-    invoke-virtual {p0}, Lh91;->C()Luw;
+    iput p1, p0, Lc91;->rqym:I
 
     .line 9
     .line 10
-    .line 11
-    move-result-object p1
+    iget p1, p2, Lc91;->nvkl:I
 
+    .line 11
     .line 12
-    instance-of v1, p1, Lvw;
+    iput p1, p0, Lc91;->nvkl:I
 
     .line 13
     .line 14
-    const/4 v2, 0x0
+    iget-wide v0, p2, Lc91;->tfhs:J
 
     .line 15
-    if-eqz v1, :cond_0
-
     .line 16
+    iput-wide v0, p0, Lc91;->tfhs:J
+
     .line 17
-    check-cast p1, Lvw;
-
     .line 18
-    .line 19
-    goto :goto_0
+    iget-object p1, p2, Lc91;->bgdu:Ljava/lang/String;
 
+    .line 19
     .line 20
-    :cond_0
-    move-object p1, v2
+    iput-object p1, p0, Lc91;->bgdu:Ljava/lang/String;
 
     .line 21
-    :goto_0
-    const/4 v1, 0x0
-
     .line 22
-    if-eqz p1, :cond_3
+    iget-object p1, p2, Lc91;->cjea:Ljava/lang/String;
 
     .line 23
     .line 24
-    invoke-virtual {p1}, Ld91;->j()Lh91;
+    iput-object p1, p0, Lc91;->cjea:Ljava/lang/String;
 
     .line 25
     .line 26
-    .line 27
-    move-result-object p1
+    iget-object p1, p2, Lc91;->mpow:Ljava/lang/String;
 
+    .line 27
     .line 28
-    :goto_1
-    invoke-virtual {p1}, Lh91;->z()Z
+    iput-object p1, p0, Lc91;->mpow:Ljava/lang/String;
 
     .line 29
     .line 30
-    .line 31
-    move-result v3
+    iget p1, p2, Lc91;->a:I
 
+    .line 31
     .line 32
-    if-eqz v3, :cond_1
+    iput p1, p0, Lc91;->a:I
 
     .line 33
     .line 34
-    goto :goto_3
-
-    .line 35
-    :cond_1
-    invoke-virtual {p1}, Lh91;->C()Luw;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p1
-
-    .line 39
-    instance-of v3, p1, Lvw;
-
-    .line 40
-    .line 41
-    if-eqz v3, :cond_2
-
-    .line 42
-    .line 43
-    check-cast p1, Lvw;
-
-    .line 44
-    .line 45
-    goto :goto_2
-
-    .line 46
-    :cond_2
-    move-object p1, v2
-
-    .line 47
-    :goto_2
-    if-eqz p1, :cond_3
-
-    .line 48
-    .line 49
-    invoke-virtual {p1}, Ld91;->j()Lh91;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object p1
-
-    .line 53
-    goto :goto_1
-
-    .line 54
-    :cond_3
-    move v0, v1
-
-    .line 55
-    :goto_3
-    iput-boolean v0, p0, Lc91;->c:Z
-
-    .line 56
-    .line 57
     return-void
 .end method
 
 
 # virtual methods
-.method public final A()Z
-    .locals 0
+.method public final xwzp(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
 
     .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final z()Z
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Lc91;->c:Z
+    iput p1, p0, Lc91;->rqym:I
 
     .line 2
     .line 3
-    return p0
+    iput-object p2, p0, Lc91;->bgdu:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lc91;->cjea:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lc91;->mpow:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    const/4 v0, 0x1
+
+    .line 10
+    const v1, 0x7fffffff
+
+    .line 11
+    .line 12
+    .line 13
+    if-eq p1, v0, :cond_2
+
+    .line 14
+    .line 15
+    const/16 v0, 0xc
+
+    .line 16
+    .line 17
+    if-eq p1, v0, :cond_1
+
+    .line 18
+    .line 19
+    const/16 v0, 0x10
+
+    .line 20
+    .line 21
+    if-eq p1, v0, :cond_2
+
+    .line 22
+    .line 23
+    const/16 v0, 0x1e
+
+    .line 24
+    .line 25
+    if-eq p1, v0, :cond_2
+
+    .line 26
+    .line 27
+    const/4 v0, 0x7
+
+    .line 28
+    if-eq p1, v0, :cond_0
+
+    .line 29
+    .line 30
+    const/16 v0, 0x8
+
+    .line 31
+    .line 32
+    if-eq p1, v0, :cond_2
+
+    .line 33
+    .line 34
+    invoke-virtual {p2}, Ljava/lang/String;->hashCode()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result p2
+
+    .line 38
+    invoke-virtual {p3}, Ljava/lang/String;->hashCode()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result p3
+
+    .line 42
+    mul-int/2addr p3, p2
+
+    .line 43
+    invoke-virtual {p4}, Ljava/lang/String;->hashCode()I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result p2
+
+    .line 47
+    mul-int/2addr p2, p3
+
+    .line 48
+    :goto_0
+    add-int/2addr p2, p1
+
+    .line 49
+    and-int p1, p2, v1
+
+    .line 50
+    .line 51
+    :goto_1
+    iput p1, p0, Lc91;->a:I
+
+    .line 52
+    .line 53
+    return-void
+
+    .line 54
+    :cond_0
+    const/4 p3, 0x0
+
+    .line 55
+    iput p3, p0, Lc91;->nvkl:I
+
+    .line 56
+    .line 57
+    goto :goto_2
+
+    .line 58
+    :cond_1
+    invoke-virtual {p2}, Ljava/lang/String;->hashCode()I
+
+    .line 59
+    .line 60
+    .line 61
+    move-result p2
+
+    .line 62
+    invoke-virtual {p3}, Ljava/lang/String;->hashCode()I
+
+    .line 63
+    .line 64
+    .line 65
+    move-result p3
+
+    .line 66
+    mul-int/2addr p3, p2
+
+    .line 67
+    add-int/2addr p3, p1
+
+    .line 68
+    and-int p1, p3, v1
+
+    .line 69
+    .line 70
+    goto :goto_1
+
+    .line 71
+    :cond_2
+    :goto_2
+    invoke-virtual {p2}, Ljava/lang/String;->hashCode()I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result p2
+
+    .line 75
+    goto :goto_0
 .end method

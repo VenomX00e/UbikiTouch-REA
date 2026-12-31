@@ -1,16 +1,16 @@
 .class public final synthetic Lf2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lww1;
-.implements Lbx1;
-.implements Ld7;
-.implements Lm9;
-.implements Lcy1;
-.implements Lru;
-.implements Lvc0;
-.implements Lkw1;
+.implements Ltx1;
+.implements Lyx1;
+.implements Lf7;
+.implements Lo9;
+.implements Lzy1;
+.implements Luu;
+.implements Lnd0;
+.implements Lhx1;
 
 
 # instance fields
@@ -29,7 +29,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lqa;)V
+.method public synthetic constructor <init>(Lsa;)V
     .locals 0
 
     .line 1
@@ -46,35 +46,6 @@
     .line 6
     .line 7
     return-void
-.end method
-
-.method public static synthetic b(Ljava/lang/StringBuilder;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p0
-
-    .line 8
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    .line 9
-    .line 10
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 11
-    .line 12
-    .line 13
-    throw p1
 .end method
 
 .method public static synthetic bgdu(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)V
@@ -134,6 +105,35 @@
     .line 5
     .line 6
     throw v0
+.end method
+
+.method public static synthetic d(Ljava/lang/StringBuilder;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 9
+    .line 10
+    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw p1
 .end method
 
 .method public static synthetic mpow(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
@@ -266,479 +266,7 @@
     return-void
 .end method
 
-.method public c(Landroid/view/View;Lvj3;)Lvj3;
-    .locals 4
-
-    .line 1
-    iget p0, p0, Lf2;->cjea:I
-
-    .line 2
-    .line 3
-    const/16 v0, 0x207
-
-    .line 4
-    .line 5
-    packed-switch p0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    :pswitch_0
-    iget-object p0, p2, Lvj3;->xwzp:Lsj3;
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, v0}, Lsj3;->b(I)Lm61;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p0
-
-    .line 14
-    iget v1, p0, Lm61;->xwzp:I
-
-    .line 15
-    .line 16
-    iget v2, p0, Lm61;->rqym:I
-
-    .line 17
-    .line 18
-    iget v3, p0, Lm61;->nvkl:I
-
-    .line 19
-    .line 20
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 21
-    .line 22
-    invoke-virtual {p1, v1, v2, v3, p0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 23
-    .line 24
-    .line 25
-    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 26
-    .line 27
-    const/16 p1, 0x24
-
-    .line 28
-    .line 29
-    if-lt p0, p1, :cond_0
-
-    .line 30
-    .line 31
-    new-instance p0, Lij3;
-
-    .line 32
-    .line 33
-    invoke-direct {p0, p2}, Lij3;-><init>(Lvj3;)V
-
-    .line 34
-    .line 35
-    .line 36
-    goto :goto_0
-
-    .line 37
-    :cond_0
-    const/16 p1, 0x23
-
-    .line 38
-    .line 39
-    if-lt p0, p1, :cond_1
-
-    .line 40
-    .line 41
-    new-instance p0, Lhj3;
-
-    .line 42
-    .line 43
-    invoke-direct {p0, p2}, Lhj3;-><init>(Lvj3;)V
-
-    .line 44
-    .line 45
-    .line 46
-    goto :goto_0
-
-    .line 47
-    :cond_1
-    const/16 p1, 0x22
-
-    .line 48
-    .line 49
-    if-lt p0, p1, :cond_2
-
-    .line 50
-    .line 51
-    new-instance p0, Lgj3;
-
-    .line 52
-    .line 53
-    invoke-direct {p0, p2}, Lgj3;-><init>(Lvj3;)V
-
-    .line 54
-    .line 55
-    .line 56
-    goto :goto_0
-
-    .line 57
-    :cond_2
-    const/16 p1, 0x1f
-
-    .line 58
-    .line 59
-    if-lt p0, p1, :cond_3
-
-    .line 60
-    .line 61
-    new-instance p0, Lfj3;
-
-    .line 62
-    .line 63
-    invoke-direct {p0, p2}, Lfj3;-><init>(Lvj3;)V
-
-    .line 64
-    .line 65
-    .line 66
-    goto :goto_0
-
-    .line 67
-    :cond_3
-    const/16 p1, 0x1e
-
-    .line 68
-    .line 69
-    if-lt p0, p1, :cond_4
-
-    .line 70
-    .line 71
-    new-instance p0, Lej3;
-
-    .line 72
-    .line 73
-    invoke-direct {p0, p2}, Lej3;-><init>(Lvj3;)V
-
-    .line 74
-    .line 75
-    .line 76
-    goto :goto_0
-
-    .line 77
-    :cond_4
-    const/16 p1, 0x1d
-
-    .line 78
-    .line 79
-    if-lt p0, p1, :cond_5
-
-    .line 80
-    .line 81
-    new-instance p0, Ldj3;
-
-    .line 82
-    .line 83
-    invoke-direct {p0, p2}, Ldj3;-><init>(Lvj3;)V
-
-    .line 84
-    .line 85
-    .line 86
-    goto :goto_0
-
-    .line 87
-    :cond_5
-    new-instance p0, Lcj3;
-
-    .line 88
-    .line 89
-    invoke-direct {p0, p2}, Lcj3;-><init>(Lvj3;)V
-
-    .line 90
-    .line 91
-    .line 92
-    :goto_0
-    sget-object p1, Lm61;->bgdu:Lm61;
-
-    .line 93
-    .line 94
-    invoke-virtual {p0, v0, p1}, Ljj3;->tfhs(ILm61;)V
-
-    .line 95
-    .line 96
-    .line 97
-    invoke-virtual {p0}, Ljj3;->rqym()Lvj3;
-
-    .line 98
-    .line 99
-    .line 100
-    move-result-object p0
-
-    .line 101
-    return-object p0
-
-    .line 102
-    :pswitch_1
-    iget-object p0, p2, Lvj3;->xwzp:Lsj3;
-
-    .line 103
-    .line 104
-    invoke-virtual {p0, v0}, Lsj3;->b(I)Lm61;
-
-    .line 105
-    .line 106
-    .line 107
-    move-result-object p0
-
-    .line 108
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
-
-    .line 109
-    .line 110
-    .line 111
-    move-result v0
-
-    .line 112
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
-
-    .line 113
-    .line 114
-    .line 115
-    move-result v1
-
-    .line 116
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
-
-    .line 117
-    .line 118
-    .line 119
-    move-result v2
-
-    .line 120
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 121
-    .line 122
-    invoke-virtual {p1, v0, v1, v2, p0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 123
-    .line 124
-    .line 125
-    return-object p2
-
-    .line 126
-    :pswitch_2
-    iget-object p0, p2, Lvj3;->xwzp:Lsj3;
-
-    .line 127
-    .line 128
-    invoke-virtual {p0, v0}, Lsj3;->b(I)Lm61;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object p0
-
-    .line 132
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
-
-    .line 133
-    .line 134
-    .line 135
-    move-result v0
-
-    .line 136
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
-
-    .line 137
-    .line 138
-    .line 139
-    move-result v1
-
-    .line 140
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
-
-    .line 141
-    .line 142
-    .line 143
-    move-result v2
-
-    .line 144
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 145
-    .line 146
-    invoke-virtual {p1, v0, v1, v2, p0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 147
-    .line 148
-    .line 149
-    return-object p2
-
-    .line 150
-    :pswitch_3
-    iget-object p0, p2, Lvj3;->xwzp:Lsj3;
-
-    .line 151
-    .line 152
-    invoke-virtual {p0, v0}, Lsj3;->b(I)Lm61;
-
-    .line 153
-    .line 154
-    .line 155
-    move-result-object p0
-
-    .line 156
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
-
-    .line 157
-    .line 158
-    .line 159
-    move-result v0
-
-    .line 160
-    iget p0, p0, Lm61;->rqym:I
-
-    .line 161
-    .line 162
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
-
-    .line 163
-    .line 164
-    .line 165
-    move-result v1
-
-    .line 166
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
-
-    .line 167
-    .line 168
-    .line 169
-    move-result v2
-
-    .line 170
-    invoke-virtual {p1, v0, p0, v1, v2}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 171
-    .line 172
-    .line 173
-    return-object p2
-
-    .line 174
-    :pswitch_4
-    sget p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->f:I
-
-    .line 175
-    .line 176
-    iget-object p0, p2, Lvj3;->xwzp:Lsj3;
-
-    .line 177
-    .line 178
-    invoke-virtual {p0, v0}, Lsj3;->b(I)Lm61;
-
-    .line 179
-    .line 180
-    .line 181
-    move-result-object p0
-
-    .line 182
-    iget p2, p0, Lm61;->xwzp:I
-
-    .line 183
-    .line 184
-    iget v0, p0, Lm61;->rqym:I
-
-    .line 185
-    .line 186
-    iget v1, p0, Lm61;->nvkl:I
-
-    .line 187
-    .line 188
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 189
-    .line 190
-    invoke-virtual {p1, p2, v0, v1, p0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 191
-    .line 192
-    .line 193
-    sget-object p0, Lvj3;->rqym:Lvj3;
-
-    .line 194
-    .line 195
-    return-object p0
-
-    .line 196
-    :pswitch_5
-    const/16 p0, 0x20f
-
-    .line 197
-    .line 198
-    iget-object p2, p2, Lvj3;->xwzp:Lsj3;
-
-    .line 199
-    .line 200
-    invoke-virtual {p2, p0}, Lsj3;->b(I)Lm61;
-
-    .line 201
-    .line 202
-    .line 203
-    move-result-object p0
-
-    .line 204
-    iget p2, p0, Lm61;->xwzp:I
-
-    .line 205
-    .line 206
-    iget v0, p0, Lm61;->rqym:I
-
-    .line 207
-    .line 208
-    iget v1, p0, Lm61;->nvkl:I
-
-    .line 209
-    .line 210
-    iget p0, p0, Lm61;->tfhs:I
-
-    .line 211
-    .line 212
-    invoke-virtual {p1, p2, v0, v1, p0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 213
-    .line 214
-    .line 215
-    sget-object p0, Lvj3;->rqym:Lvj3;
-
-    .line 216
-    .line 217
-    return-object p0
-
-    .line 218
-    nop
-
-    .line 219
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_5
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_4
-        :pswitch_0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-    .end packed-switch
-.end method
-
-.method public cancel()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public d()Ljava/lang/Object;
+.method public b()Ljava/lang/Object;
     .locals 0
 
     .line 1
@@ -813,7 +341,479 @@
     .end packed-switch
 .end method
 
-.method public e(Lar;)V
+.method public c(Landroid/view/View;Lyk3;)Lyk3;
+    .locals 4
+
+    .line 1
+    iget p0, p0, Lf2;->cjea:I
+
+    .line 2
+    .line 3
+    const/16 v0, 0x207
+
+    .line 4
+    .line 5
+    packed-switch p0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    :pswitch_0
+    iget-object p0, p2, Lyk3;->xwzp:Lvk3;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, v0}, Lvk3;->b(I)Ll71;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    iget v1, p0, Ll71;->xwzp:I
+
+    .line 15
+    .line 16
+    iget v2, p0, Ll71;->rqym:I
+
+    .line 17
+    .line 18
+    iget v3, p0, Ll71;->nvkl:I
+
+    .line 19
+    .line 20
+    iget p0, p0, Ll71;->tfhs:I
+
+    .line 21
+    .line 22
+    invoke-virtual {p1, v1, v2, v3, p0}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 23
+    .line 24
+    .line 25
+    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 26
+    .line 27
+    const/16 p1, 0x24
+
+    .line 28
+    .line 29
+    if-lt p0, p1, :cond_0
+
+    .line 30
+    .line 31
+    new-instance p0, Llk3;
+
+    .line 32
+    .line 33
+    invoke-direct {p0, p2}, Llk3;-><init>(Lyk3;)V
+
+    .line 34
+    .line 35
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_0
+    const/16 p1, 0x23
+
+    .line 38
+    .line 39
+    if-lt p0, p1, :cond_1
+
+    .line 40
+    .line 41
+    new-instance p0, Lkk3;
+
+    .line 42
+    .line 43
+    invoke-direct {p0, p2}, Lkk3;-><init>(Lyk3;)V
+
+    .line 44
+    .line 45
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_1
+    const/16 p1, 0x22
+
+    .line 48
+    .line 49
+    if-lt p0, p1, :cond_2
+
+    .line 50
+    .line 51
+    new-instance p0, Ljk3;
+
+    .line 52
+    .line 53
+    invoke-direct {p0, p2}, Ljk3;-><init>(Lyk3;)V
+
+    .line 54
+    .line 55
+    .line 56
+    goto :goto_0
+
+    .line 57
+    :cond_2
+    const/16 p1, 0x1f
+
+    .line 58
+    .line 59
+    if-lt p0, p1, :cond_3
+
+    .line 60
+    .line 61
+    new-instance p0, Lik3;
+
+    .line 62
+    .line 63
+    invoke-direct {p0, p2}, Lik3;-><init>(Lyk3;)V
+
+    .line 64
+    .line 65
+    .line 66
+    goto :goto_0
+
+    .line 67
+    :cond_3
+    const/16 p1, 0x1e
+
+    .line 68
+    .line 69
+    if-lt p0, p1, :cond_4
+
+    .line 70
+    .line 71
+    new-instance p0, Lhk3;
+
+    .line 72
+    .line 73
+    invoke-direct {p0, p2}, Lhk3;-><init>(Lyk3;)V
+
+    .line 74
+    .line 75
+    .line 76
+    goto :goto_0
+
+    .line 77
+    :cond_4
+    const/16 p1, 0x1d
+
+    .line 78
+    .line 79
+    if-lt p0, p1, :cond_5
+
+    .line 80
+    .line 81
+    new-instance p0, Lgk3;
+
+    .line 82
+    .line 83
+    invoke-direct {p0, p2}, Lgk3;-><init>(Lyk3;)V
+
+    .line 84
+    .line 85
+    .line 86
+    goto :goto_0
+
+    .line 87
+    :cond_5
+    new-instance p0, Lfk3;
+
+    .line 88
+    .line 89
+    invoke-direct {p0, p2}, Lfk3;-><init>(Lyk3;)V
+
+    .line 90
+    .line 91
+    .line 92
+    :goto_0
+    sget-object p1, Ll71;->bgdu:Ll71;
+
+    .line 93
+    .line 94
+    invoke-virtual {p0, v0, p1}, Lmk3;->tfhs(ILl71;)V
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {p0}, Lmk3;->rqym()Lyk3;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object p0
+
+    .line 101
+    return-object p0
+
+    .line 102
+    :pswitch_1
+    iget-object p0, p2, Lyk3;->xwzp:Lvk3;
+
+    .line 103
+    .line 104
+    invoke-virtual {p0, v0}, Lvk3;->b(I)Ll71;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object p0
+
+    .line 108
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
+
+    .line 109
+    .line 110
+    .line 111
+    move-result v0
+
+    .line 112
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
+
+    .line 113
+    .line 114
+    .line 115
+    move-result v1
+
+    .line 116
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result v2
+
+    .line 120
+    iget p0, p0, Ll71;->tfhs:I
+
+    .line 121
+    .line 122
+    invoke-virtual {p1, v0, v1, v2, p0}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 123
+    .line 124
+    .line 125
+    return-object p2
+
+    .line 126
+    :pswitch_2
+    iget-object p0, p2, Lyk3;->xwzp:Lvk3;
+
+    .line 127
+    .line 128
+    invoke-virtual {p0, v0}, Lvk3;->b(I)Ll71;
+
+    .line 129
+    .line 130
+    .line 131
+    move-result-object p0
+
+    .line 132
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
+
+    .line 133
+    .line 134
+    .line 135
+    move-result v0
+
+    .line 136
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
+
+    .line 137
+    .line 138
+    .line 139
+    move-result v1
+
+    .line 140
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
+
+    .line 141
+    .line 142
+    .line 143
+    move-result v2
+
+    .line 144
+    iget p0, p0, Ll71;->tfhs:I
+
+    .line 145
+    .line 146
+    invoke-virtual {p1, v0, v1, v2, p0}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 147
+    .line 148
+    .line 149
+    return-object p2
+
+    .line 150
+    :pswitch_3
+    iget-object p0, p2, Lyk3;->xwzp:Lvk3;
+
+    .line 151
+    .line 152
+    invoke-virtual {p0, v0}, Lvk3;->b(I)Ll71;
+
+    .line 153
+    .line 154
+    .line 155
+    move-result-object p0
+
+    .line 156
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
+
+    .line 157
+    .line 158
+    .line 159
+    move-result v0
+
+    .line 160
+    iget p0, p0, Ll71;->rqym:I
+
+    .line 161
+    .line 162
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
+
+    .line 163
+    .line 164
+    .line 165
+    move-result v1
+
+    .line 166
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 167
+    .line 168
+    .line 169
+    move-result v2
+
+    .line 170
+    invoke-virtual {p1, v0, p0, v1, v2}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 171
+    .line 172
+    .line 173
+    return-object p2
+
+    .line 174
+    :pswitch_4
+    sget p0, Leu/toneiv/ubktouch/ui/intro/ActivityTuto;->f:I
+
+    .line 175
+    .line 176
+    iget-object p0, p2, Lyk3;->xwzp:Lvk3;
+
+    .line 177
+    .line 178
+    invoke-virtual {p0, v0}, Lvk3;->b(I)Ll71;
+
+    .line 179
+    .line 180
+    .line 181
+    move-result-object p0
+
+    .line 182
+    iget p2, p0, Ll71;->xwzp:I
+
+    .line 183
+    .line 184
+    iget v0, p0, Ll71;->rqym:I
+
+    .line 185
+    .line 186
+    iget v1, p0, Ll71;->nvkl:I
+
+    .line 187
+    .line 188
+    iget p0, p0, Ll71;->tfhs:I
+
+    .line 189
+    .line 190
+    invoke-virtual {p1, p2, v0, v1, p0}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 191
+    .line 192
+    .line 193
+    sget-object p0, Lyk3;->rqym:Lyk3;
+
+    .line 194
+    .line 195
+    return-object p0
+
+    .line 196
+    :pswitch_5
+    const/16 p0, 0x20f
+
+    .line 197
+    .line 198
+    iget-object p2, p2, Lyk3;->xwzp:Lvk3;
+
+    .line 199
+    .line 200
+    invoke-virtual {p2, p0}, Lvk3;->b(I)Ll71;
+
+    .line 201
+    .line 202
+    .line 203
+    move-result-object p0
+
+    .line 204
+    iget p2, p0, Ll71;->xwzp:I
+
+    .line 205
+    .line 206
+    iget v0, p0, Ll71;->rqym:I
+
+    .line 207
+    .line 208
+    iget v1, p0, Ll71;->nvkl:I
+
+    .line 209
+    .line 210
+    iget p0, p0, Ll71;->tfhs:I
+
+    .line 211
+    .line 212
+    invoke-virtual {p1, p2, v0, v1, p0}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 213
+    .line 214
+    .line 215
+    sget-object p0, Lyk3;->rqym:Lyk3;
+
+    .line 216
+    .line 217
+    return-object p0
+
+    .line 218
+    nop
+
+    .line 219
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_5
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_4
+        :pswitch_0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+    .end packed-switch
+.end method
+
+.method public cancel()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public e(Ldr;)V
     .locals 0
 
     .line 1
@@ -826,7 +826,7 @@
     .line 4
     .line 5
     .line 6
-    iget p0, p1, Lar;->xwzp:I
+    iget p0, p1, Ldr;->xwzp:I
 
     .line 7
     .line 8
@@ -838,7 +838,7 @@
 
     .line 10
     .line 11
-    iget p0, p1, Lar;->xwzp:I
+    iget p0, p1, Ldr;->xwzp:I
 
     .line 12
     .line 13
@@ -854,11 +854,11 @@
     .end packed-switch
 .end method
 
-.method public k(Ljava/lang/Object;)V
+.method public m(Ljava/lang/Object;)V
     .locals 0
 
     .line 1
-    check-cast p1, Lr22;
+    check-cast p1, Lo32;
 
     .line 2
     .line 3
@@ -907,15 +907,15 @@
     .line 21
     .line 22
     .line 23
-    sget-object p0, Lnz;->xwzp:[F
+    sget-object p0, Lqz;->xwzp:[F
 
     .line 24
     .line 25
-    sget-object p0, Lnz;->tfhs:Lc73;
+    sget-object p0, Lqz;->tfhs:Lh83;
 
     .line 26
     .line 27
-    invoke-static {p0, p1, p2}, Lnz;->nvkl(Lc73;D)D
+    invoke-static {p0, p1, p2}, Lqz;->nvkl(Lh83;D)D
 
     .line 28
     .line 29
@@ -927,15 +927,15 @@
 
     .line 32
     :pswitch_0
-    sget-object p0, Lnz;->xwzp:[F
+    sget-object p0, Lqz;->xwzp:[F
 
     .line 33
     .line 34
-    sget-object p0, Lnz;->tfhs:Lc73;
+    sget-object p0, Lqz;->tfhs:Lh83;
 
     .line 35
     .line 36
-    invoke-static {p0, p1, p2}, Lnz;->tfhs(Lc73;D)D
+    invoke-static {p0, p1, p2}, Lqz;->tfhs(Lh83;D)D
 
     .line 37
     .line 38
@@ -947,15 +947,15 @@
 
     .line 41
     :pswitch_1
-    sget-object p0, Lnz;->xwzp:[F
+    sget-object p0, Lqz;->xwzp:[F
 
     .line 42
     .line 43
-    sget-object p0, Lnz;->nvkl:Lc73;
+    sget-object p0, Lqz;->nvkl:Lh83;
 
     .line 44
     .line 45
-    invoke-static {p0, p1, p2}, Lnz;->xwzp(Lc73;D)D
+    invoke-static {p0, p1, p2}, Lqz;->xwzp(Lh83;D)D
 
     .line 46
     .line 47
@@ -967,15 +967,15 @@
 
     .line 50
     :pswitch_2
-    sget-object p0, Lnz;->xwzp:[F
+    sget-object p0, Lqz;->xwzp:[F
 
     .line 51
     .line 52
-    sget-object p0, Lnz;->nvkl:Lc73;
+    sget-object p0, Lqz;->nvkl:Lh83;
 
     .line 53
     .line 54
-    invoke-static {p0, p1, p2}, Lnz;->rqym(Lc73;D)D
+    invoke-static {p0, p1, p2}, Lqz;->rqym(Lh83;D)D
 
     .line 55
     .line 56
@@ -1154,7 +1154,7 @@
 
     .line 2
     .line 3
-    sget-object p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->F:Ljava/util/EnumSet;
+    sget-object p0, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsMain;->G:Ljava/util/EnumSet;
 
     .line 4
     .line 5
@@ -1170,7 +1170,7 @@
     .locals 6
 
     .line 1
-    check-cast p1, Lwu3;
+    check-cast p1, Law3;
 
     .line 2
     .line 3
@@ -1181,7 +1181,7 @@
 
     .line 5
     .line 6
-    iget-object v0, p1, Lwu3;->rqym:Ljava/lang/Integer;
+    iget-object v0, p1, Law3;->rqym:Ljava/lang/Integer;
 
     .line 7
     .line 8
@@ -1197,7 +1197,7 @@
 
     .line 11
     .line 12
-    iget-object v1, p1, Lwu3;->nvkl:Ljava/lang/Integer;
+    iget-object v1, p1, Law3;->nvkl:Ljava/lang/Integer;
 
     .line 13
     .line 14
@@ -1213,7 +1213,7 @@
 
     .line 17
     .line 18
-    iget-object v2, p1, Lwu3;->xwzp:Ljava/lang/Integer;
+    iget-object v2, p1, Law3;->xwzp:Ljava/lang/Integer;
 
     .line 19
     .line 20
@@ -1229,7 +1229,7 @@
 
     .line 23
     .line 24
-    iget-object p1, p1, Lwu3;->cjea:Ljava/lang/String;
+    iget-object p1, p1, Law3;->cjea:Ljava/lang/String;
 
     .line 25
     .line 26
@@ -1259,7 +1259,7 @@
     const/4 v5, 0x0
 
     .line 36
-    invoke-static {p0, v4, v3, v5}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {p0, v4, v3, v5}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 37
     .line 38
@@ -1299,7 +1299,7 @@
 
     .line 53
     .line 54
-    invoke-static {p0, v4, v0, v5}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {p0, v4, v0, v5}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 55
     .line 56
@@ -1336,7 +1336,7 @@
 
     .line 70
     .line 71
-    invoke-static {p0, v1, v0, v5}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {p0, v1, v0, v5}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 72
     .line 73
@@ -1366,7 +1366,7 @@
 
     .line 85
     .line 86
-    invoke-static {p0, v1, v0, v5}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {p0, v1, v0, v5}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 87
     .line 88
@@ -1388,12 +1388,12 @@
 
     .line 95
     .line 96
-    invoke-static {p0, v0, p1, v5}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {p0, v0, p1, v5}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 97
     .line 98
     .line 99
-    invoke-static {}, Lqa;->tfhs()V
+    invoke-static {}, Lsa;->tfhs()V
 
     .line 100
     .line 101
@@ -1402,7 +1402,7 @@
 
     .line 103
     .line 104
-    invoke-static {p0}, Ld53;->rqym(Ljava/lang/String;)Lb53;
+    invoke-static {p0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 105
     .line 106
@@ -1418,7 +1418,7 @@
 
     .line 111
     .line 112
-    invoke-virtual {p0, p1, v0}, Lb53;->xwzp(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p0, p1, v0}, Li63;->xwzp(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 113
     .line 114

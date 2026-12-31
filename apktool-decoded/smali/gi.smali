@@ -1,115 +1,35 @@
-.class public final synthetic Lgi;
+.class public abstract Lgi;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/window/OnBackInvokedCallback;
-
-
-# instance fields
-.field public final synthetic rqym:Ljava/lang/Object;
-
-.field public final synthetic xwzp:I
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public static rqym(Ljava/util/Locale;)Ljava/lang/String;
     .locals 0
 
     .line 1
-    iput p1, p0, Lgi;->xwzp:I
+    invoke-virtual {p0}, Ljava/util/Locale;->toLanguageTag()Ljava/lang/String;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lgi;->rqym:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-object p0
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
+    .line 5
+    return-object p0
 .end method
 
-
-# virtual methods
-.method public final onBackInvoked()V
-    .locals 1
+.method public static xwzp(Landroid/os/PowerManager;)Z
+    .locals 0
 
     .line 1
-    iget v0, p0, Lgi;->xwzp:I
+    invoke-virtual {p0}, Landroid/os/PowerManager;->isPowerSaveMode()Z
 
     .line 2
     .line 3
-    iget-object p0, p0, Lgi;->rqym:Ljava/lang/Object;
-
     .line 4
+    move-result p0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    check-cast p0, Ljava/lang/Runnable;
-
-    .line 9
-    .line 10
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-
-    .line 14
-    :pswitch_0
-    check-cast p0, Lex0;
-
-    .line 15
-    .line 16
-    invoke-interface {p0}, Lex0;->invoke()Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    :pswitch_1
-    check-cast p0, Lmk1;
-
-    .line 21
-    .line 22
-    invoke-interface {p0}, Lmk1;->xwzp()V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    :pswitch_2
-    check-cast p0, Lmi;
-
-    .line 27
-    .line 28
-    invoke-virtual {p0}, Lmi;->C()Z
-
-    .line 29
-    .line 30
-    .line 31
-    return-void
-
-    .line 32
-    nop
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method

@@ -1,1104 +1,329 @@
 .class public final Luf0;
-.super Lhi0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ldl2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public a:Landroid/widget/AutoCompleteTextView;
+.field public final nvkl:Lcc;
 
-.field public final b:Li3;
+.field public rqym:Ljg3;
 
-.field public final bgdu:I
+.field public final synthetic tfhs:Lvf0;
 
-.field public final c:Lsx;
-
-.field public final cjea:I
-
-.field public final d:Ltf0;
-
-.field public e:Z
-
-.field public f:Z
-
-.field public g:Z
-
-.field public h:J
-
-.field public i:Landroid/view/accessibility/AccessibilityManager;
-
-.field public j:Landroid/animation/ValueAnimator;
-
-.field public k:Landroid/animation/ValueAnimator;
-
-.field public final mpow:Landroid/animation/TimeInterpolator;
+.field public final xwzp:I
 
 
 # direct methods
-.method public constructor <init>(Lgi0;)V
-    .locals 3
+.method public constructor <init>(Lvf0;I)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Lhi0;-><init>(Lgi0;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Li3;
+    iput-object p1, p0, Luf0;->tfhs:Lvf0;
 
     .line 5
     .line 6
-    const/4 v1, 0x5
+    new-instance p1, Lcc;
 
     .line 7
-    invoke-direct {v0, v1, p0}, Li3;-><init>(ILjava/lang/Object;)V
-
     .line 8
+    const/16 v0, 0xa
+
     .line 9
     .line 10
-    iput-object v0, p0, Luf0;->b:Li3;
+    invoke-direct {p1, v0, p0}, Lcc;-><init>(ILjava/lang/Object;)V
 
     .line 11
     .line 12
-    new-instance v0, Lsx;
-
     .line 13
-    .line 14
-    const/4 v1, 0x1
+    iput-object p1, p0, Luf0;->nvkl:Lcc;
 
+    .line 14
     .line 15
-    invoke-direct {v0, p0, v1}, Lsx;-><init>(Lhi0;I)V
+    iput p2, p0, Luf0;->xwzp:I
 
     .line 16
     .line 17
-    .line 18
-    iput-object v0, p0, Luf0;->c:Lsx;
-
-    .line 19
-    .line 20
-    new-instance v0, Ltf0;
-
-    .line 21
-    .line 22
-    invoke-direct {v0, p0}, Ltf0;-><init>(Luf0;)V
-
-    .line 23
-    .line 24
-    .line 25
-    iput-object v0, p0, Luf0;->d:Ltf0;
-
-    .line 26
-    .line 27
-    const-wide v0, 0x7fffffffffffffffL
-
-    .line 28
-    .line 29
-    .line 30
-    .line 31
-    .line 32
-    iput-wide v0, p0, Luf0;->h:J
-
-    .line 33
-    .line 34
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    sget v1, Lf92;->motionDurationShort3:I
-
-    .line 39
-    .line 40
-    const/16 v2, 0x43
-
-    .line 41
-    .line 42
-    invoke-static {v0, v1, v2}, Lz70;->Q(Landroid/content/Context;II)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v0
-
-    .line 46
-    iput v0, p0, Luf0;->cjea:I
-
-    .line 47
-    .line 48
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    sget v1, Lf92;->motionDurationShort3:I
-
-    .line 53
-    .line 54
-    const/16 v2, 0x32
-
-    .line 55
-    .line 56
-    invoke-static {v0, v1, v2}, Lz70;->Q(Landroid/content/Context;II)I
-
-    .line 57
-    .line 58
-    .line 59
-    move-result v0
-
-    .line 60
-    iput v0, p0, Luf0;->bgdu:I
-
-    .line 61
-    .line 62
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object p1
-
-    .line 66
-    sget v0, Lf92;->motionEasingLinearInterpolator:I
-
-    .line 67
-    .line 68
-    sget-object v1, Lmg;->xwzp:Landroid/view/animation/LinearInterpolator;
-
-    .line 69
-    .line 70
-    invoke-static {p1, v0, v1}, Lz70;->R(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object p1
-
-    .line 74
-    iput-object p1, p0, Luf0;->mpow:Landroid/animation/TimeInterpolator;
-
-    .line 75
-    .line 76
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;
+.method public final a(Landroid/view/View;)I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Luf0;->d:Ltf0;
+    invoke-static {p1}, Lvf0;->g(Landroid/view/View;)Z
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public final b(I)Z
-    .locals 0
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
-    const/4 p0, 0x1
-
     .line 4
-    return p0
+    move-result p0
 
     .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+
+    .line 12
     :cond_0
     const/4 p0, 0x0
 
-    .line 6
+    .line 13
     return p0
 .end method
 
-.method public final bgdu()Landroid/view/View$OnFocusChangeListener;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Luf0;->c:Lsx;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final cjea()Landroid/view/View$OnClickListener;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Luf0;->b:Li3;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final d()Z
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Luf0;->g:Z
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final e(Landroid/widget/EditText;)V
-    .locals 3
-
-    .line 1
-    instance-of v0, p1, Landroid/widget/AutoCompleteTextView;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_2
-
-    .line 4
-    .line 5
-    move-object v0, p1
-
-    .line 6
-    check-cast v0, Landroid/widget/AutoCompleteTextView;
-
-    .line 7
-    .line 8
-    iput-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 9
-    .line 10
-    new-instance v1, Lrf0;
-
-    .line 11
-    .line 12
-    const/4 v2, 0x0
-
-    .line 13
-    invoke-direct {v1, v2, p0}, Lrf0;-><init>(ILjava/lang/Object;)V
-
-    .line 14
-    .line 15
-    .line 16
-    invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
-
-    .line 17
-    .line 18
-    .line 19
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 20
-    .line 21
-    new-instance v1, Lsf0;
-
-    .line 22
-    .line 23
-    invoke-direct {v1, p0}, Lsf0;-><init>(Luf0;)V
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-virtual {v0, v1}, Landroid/widget/AutoCompleteTextView;->setOnDismissListener(Landroid/widget/AutoCompleteTextView$OnDismissListener;)V
-
-    .line 27
-    .line 28
-    .line 29
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 30
-    .line 31
-    invoke-virtual {v0, v2}, Landroid/widget/AutoCompleteTextView;->setThreshold(I)V
-
-    .line 32
-    .line 33
-    .line 34
-    const/4 v0, 0x0
-
-    .line 35
-    iget-object v1, p0, Lhi0;->xwzp:Lcom/google/android/material/textfield/TextInputLayout;
-
-    .line 36
-    .line 37
-    invoke-virtual {v1, v0}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorIconDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {p1}, Landroid/widget/TextView;->getInputType()I
-
-    .line 41
-    .line 42
-    .line 43
-    move-result p1
-
-    .line 44
-    if-eqz p1, :cond_0
-
-    .line 45
-    .line 46
-    goto :goto_0
-
-    .line 47
-    :cond_0
-    iget-object p1, p0, Luf0;->i:Landroid/view/accessibility/AccessibilityManager;
-
-    .line 48
-    .line 49
-    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityManager;->isTouchExplorationEnabled()Z
-
-    .line 50
-    .line 51
-    .line 52
-    move-result p1
-
-    .line 53
-    if-eqz p1, :cond_1
-
-    .line 54
-    .line 55
-    iget-object p0, p0, Lhi0;->tfhs:Lcom/google/android/material/internal/CheckableImageButton;
-
-    .line 56
-    .line 57
-    const/4 p1, 0x2
-
-    .line 58
-    invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAccessibility(I)V
-
-    .line 59
-    .line 60
-    .line 61
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
-
-    .line 62
-    invoke-virtual {v1, p0}, Lcom/google/android/material/textfield/TextInputLayout;->setEndIconVisible(Z)V
-
-    .line 63
-    .line 64
-    .line 65
-    return-void
-
-    .line 66
-    :cond_2
-    const-string p0, "EditText needs to be an AutoCompleteTextView if an Exposed Dropdown Menu is being used."
-
-    .line 67
-    .line 68
-    invoke-static {p0}, Ls30;->q(Ljava/lang/String;)V
-
-    .line 69
-    .line 70
-    .line 71
-    return-void
-.end method
-
-.method public final f(Le1;)V
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Lr71;->s(Landroid/widget/EditText;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    if-nez p0, :cond_0
-
-    .line 8
-    .line 9
-    const-class p0, Landroid/widget/Spinner;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-virtual {p1, p0}, Le1;->c(Ljava/lang/CharSequence;)V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 19
-    .line 20
-    const/16 v0, 0x1a
-
-    .line 21
-    .line 22
-    if-lt p0, v0, :cond_1
-
-    .line 23
-    .line 24
-    iget-object p0, p1, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    .line 25
-    .line 26
-    invoke-static {p0}, Lt0;->s(Landroid/view/accessibility/AccessibilityNodeInfo;)Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result p0
-
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :cond_1
-    const/4 p0, 0x4
-
-    .line 32
-    invoke-virtual {p1, p0}, Le1;->bgdu(I)Z
-
-    .line 33
-    .line 34
-    .line 35
-    move-result p0
-
-    .line 36
-    :goto_0
-    if-eqz p0, :cond_2
-
-    .line 37
-    .line 38
-    const/4 p0, 0x0
-
-    .line 39
-    invoke-virtual {p1, p0}, Le1;->f(Ljava/lang/CharSequence;)V
-
-    .line 40
-    .line 41
-    .line 42
-    :cond_2
-    return-void
-.end method
-
-.method public final g(Landroid/view/accessibility/AccessibilityEvent;)V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Luf0;->i:Landroid/view/accessibility/AccessibilityManager;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityManager;->isEnabled()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    if-eqz v0, :cond_4
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Lr71;->s(Landroid/widget/EditText;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    if-eqz v0, :cond_0
-
-    .line 16
-    .line 17
-    goto :goto_1
-
-    .line 18
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityEvent;->getEventType()I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    const v1, 0x8000
-
-    .line 23
-    .line 24
-    .line 25
-    const/4 v2, 0x1
-
-    .line 26
-    if-eq v0, v1, :cond_1
-
-    .line 27
-    .line 28
-    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityEvent;->getEventType()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v0
-
-    .line 32
-    const/16 v1, 0x8
-
-    .line 33
-    .line 34
-    if-ne v0, v1, :cond_2
-
-    .line 35
-    .line 36
-    :cond_1
-    iget-boolean v0, p0, Luf0;->g:Z
-
-    .line 37
-    .line 38
-    if-eqz v0, :cond_2
-
-    .line 39
-    .line 40
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 41
-    .line 42
-    invoke-virtual {v0}, Landroid/widget/AutoCompleteTextView;->isPopupShowing()Z
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v0
-
-    .line 46
-    if-nez v0, :cond_2
-
-    .line 47
-    .line 48
-    move v0, v2
-
-    .line 49
-    goto :goto_0
-
-    .line 50
-    :cond_2
-    const/4 v0, 0x0
-
-    .line 51
-    :goto_0
-    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityEvent;->getEventType()I
-
-    .line 52
-    .line 53
-    .line 54
-    move-result p1
-
-    .line 55
-    if-eq p1, v2, :cond_3
-
-    .line 56
-    .line 57
-    if-eqz v0, :cond_4
-
-    .line 58
-    .line 59
-    :cond_3
-    invoke-virtual {p0}, Luf0;->m()V
-
-    .line 60
-    .line 61
-    .line 62
-    iput-boolean v2, p0, Luf0;->f:Z
-
-    .line 63
-    .line 64
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-wide v0
-
-    .line 68
-    iput-wide v0, p0, Luf0;->h:J
-
-    .line 69
-    .line 70
-    :cond_4
-    :goto_1
-    return-void
-.end method
-
-.method public final j()V
-    .locals 5
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    new-array v1, v0, [F
-
-    .line 3
-    .line 4
-    fill-array-data v1, :array_0
-
-    .line 5
-    .line 6
-    .line 7
-    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v1
-
-    .line 11
-    iget-object v2, p0, Luf0;->mpow:Landroid/animation/TimeInterpolator;
-
-    .line 12
-    .line 13
-    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    .line 14
-    .line 15
-    .line 16
-    iget v3, p0, Luf0;->cjea:I
-
-    .line 17
-    .line 18
-    int-to-long v3, v3
-
-    .line 19
-    invoke-virtual {v1, v3, v4}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    .line 20
-    .line 21
-    .line 22
-    new-instance v3, Lhs;
-
-    .line 23
-    .line 24
-    const/4 v4, 0x3
-
-    .line 25
-    invoke-direct {v3, v4, p0}, Lhs;-><init>(ILjava/lang/Object;)V
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 29
-    .line 30
-    .line 31
-    iput-object v1, p0, Luf0;->k:Landroid/animation/ValueAnimator;
-
-    .line 32
-    .line 33
-    new-array v0, v0, [F
-
-    .line 34
-    .line 35
-    fill-array-data v0, :array_1
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v0
-
-    .line 42
-    invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    .line 43
-    .line 44
-    .line 45
-    iget v1, p0, Luf0;->bgdu:I
-
-    .line 46
-    .line 47
-    int-to-long v1, v1
-
-    .line 48
-    invoke-virtual {v0, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    .line 49
-    .line 50
-    .line 51
-    new-instance v1, Lhs;
-
-    .line 52
-    .line 53
-    invoke-direct {v1, v4, p0}, Lhs;-><init>(ILjava/lang/Object;)V
-
-    .line 54
-    .line 55
-    .line 56
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 57
-    .line 58
-    .line 59
-    iput-object v0, p0, Luf0;->j:Landroid/animation/ValueAnimator;
-
-    .line 60
-    .line 61
-    new-instance v1, Lb3;
-
-    .line 62
-    .line 63
-    invoke-direct {v1, v4, p0}, Lb3;-><init>(ILjava/lang/Object;)V
-
-    .line 64
-    .line 65
-    .line 66
-    invoke-virtual {v0, v1}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    .line 67
-    .line 68
-    .line 69
-    iget-object v0, p0, Lhi0;->nvkl:Landroid/content/Context;
-
-    .line 70
-    .line 71
-    const-string v1, "accessibility"
-
-    .line 72
-    .line 73
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v0
-
-    .line 77
-    check-cast v0, Landroid/view/accessibility/AccessibilityManager;
-
-    .line 78
-    .line 79
-    iput-object v0, p0, Luf0;->i:Landroid/view/accessibility/AccessibilityManager;
-
-    .line 80
-    .line 81
-    return-void
-
-    .line 82
-    nop
-
-    .line 83
-    :array_0
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
-
-    .line 84
-    .line 85
-    .line 86
-    .line 87
-    .line 88
-    .line 89
-    .line 90
-    .line 91
-    :array_1
-    .array-data 4
-        0x3f800000    # 1.0f
-        0x0
-    .end array-data
-.end method
-
-.method public final k()V
+.method public final f(II)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
+    const/4 v0, 0x1
 
     .line 2
+    and-int/2addr p1, v0
+
     .line 3
-    if-eqz v0, :cond_0
+    iget-object v1, p0, Luf0;->tfhs:Lvf0;
 
     .line 4
     .line 5
-    const/4 v1, 0x0
+    if-ne p1, v0, :cond_0
 
     .line 6
-    invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
-
     .line 7
-    .line 8
-    .line 9
-    iget-object p0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
+    const/4 p1, 0x3
 
+    .line 8
+    invoke-virtual {v1, p1}, Lvf0;->cjea(I)Landroid/view/View;
+
+    .line 9
     .line 10
     .line 11
-    invoke-virtual {p0, v1}, Landroid/widget/AutoCompleteTextView;->setOnDismissListener(Landroid/widget/AutoCompleteTextView$OnDismissListener;)V
+    move-result-object p1
 
     .line 12
+    goto :goto_0
+
     .line 13
-    .line 14
     :cond_0
-    return-void
-.end method
+    const/4 p1, 0x5
 
-.method public final l(Z)V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Luf0;->g:Z
-
-    .line 2
-    .line 3
-    if-eq v0, p1, :cond_0
-
-    .line 4
-    .line 5
-    iput-boolean p1, p0, Luf0;->g:Z
-
-    .line 6
-    .line 7
-    iget-object p1, p0, Luf0;->k:Landroid/animation/ValueAnimator;
-
-    .line 8
-    .line 9
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->cancel()V
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object p0, p0, Luf0;->j:Landroid/animation/ValueAnimator;
-
-    .line 13
     .line 14
-    invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
+    invoke-virtual {v1, p1}, Lvf0;->cjea(I)Landroid/view/View;
 
     .line 15
     .line 16
     .line 17
-    :cond_0
-    return-void
-.end method
-
-.method public final m()V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    return-void
-
-    .line 6
-    :cond_0
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-wide v0
-
-    .line 10
-    iget-wide v2, p0, Luf0;->h:J
-
-    .line 11
-    .line 12
-    sub-long/2addr v0, v2
-
-    .line 13
-    const-wide/16 v2, 0x0
-
-    .line 14
-    .line 15
-    cmp-long v2, v0, v2
-
-    .line 16
-    .line 17
-    const/4 v3, 0x0
+    move-result-object p1
 
     .line 18
-    if-ltz v2, :cond_1
+    :goto_0
+    if-eqz p1, :cond_1
 
     .line 19
     .line 20
-    const-wide/16 v4, 0x12c
+    invoke-virtual {v1, p1}, Lvf0;->b(Landroid/view/View;)I
 
     .line 21
     .line 22
-    cmp-long v0, v0, v4
-
     .line 23
+    move-result v0
+
     .line 24
-    if-lez v0, :cond_2
+    if-nez v0, :cond_1
 
     .line 25
     .line 26
-    :cond_1
-    iput-boolean v3, p0, Luf0;->f:Z
+    iget-object p0, p0, Luf0;->rqym:Ljg3;
 
     .line 27
     .line 28
-    :cond_2
-    iget-boolean v0, p0, Luf0;->f:Z
+    invoke-virtual {p0, p2, p1}, Ljg3;->rqym(ILandroid/view/View;)V
 
     .line 29
     .line 30
-    if-nez v0, :cond_4
-
     .line 31
-    .line 32
-    iget-boolean v0, p0, Luf0;->g:Z
-
-    .line 33
-    .line 34
-    xor-int/lit8 v0, v0, 0x1
-
-    .line 35
-    .line 36
-    invoke-virtual {p0, v0}, Luf0;->l(Z)V
-
-    .line 37
-    .line 38
-    .line 39
-    iget-boolean v0, p0, Luf0;->g:Z
-
-    .line 40
-    .line 41
-    iget-object v1, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 42
-    .line 43
-    if-eqz v0, :cond_3
-
-    .line 44
-    .line 45
-    invoke-virtual {v1}, Landroid/view/View;->requestFocus()Z
-
-    .line 46
-    .line 47
-    .line 48
-    iget-object p0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
-    .line 49
-    .line 50
-    invoke-virtual {p0}, Landroid/widget/AutoCompleteTextView;->showDropDown()V
-
-    .line 51
-    .line 52
-    .line 53
-    return-void
-
-    .line 54
-    :cond_3
-    invoke-virtual {v1}, Landroid/widget/AutoCompleteTextView;->dismissDropDown()V
-
-    .line 55
-    .line 56
-    .line 57
-    return-void
-
-    .line 58
-    :cond_4
-    iput-boolean v3, p0, Luf0;->f:Z
-
-    .line 59
-    .line 60
+    :cond_1
     return-void
 .end method
 
-.method public final nvkl()I
-    .locals 0
-
-    .line 1
-    sget p0, Lbc2;->exposed_dropdown_menu_content_description:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final tfhs()I
-    .locals 0
-
-    .line 1
-    sget p0, Lz92;->mtrl_dropdown_arrow:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final xwzp()V
+.method public final g()V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Luf0;->i:Landroid/view/accessibility/AccessibilityManager;
+    iget-object v0, p0, Luf0;->nvkl:Lcc;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityManager;->isTouchExplorationEnabled()Z
+    const-wide/16 v1, 0xa0
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    iget-object p0, p0, Luf0;->tfhs:Lvf0;
 
+    .line 6
     .line 7
-    if-eqz v0, :cond_0
+    invoke-virtual {p0, v0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     .line 8
     .line 9
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
-
     .line 10
+    return-void
+.end method
+
+.method public final h(ILandroid/view/View;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    check-cast p1, Lrf0;
+
+    .line 6
+    .line 7
+    const/4 p2, 0x0
+
+    .line 8
+    iput-boolean p2, p1, Lrf0;->nvkl:Z
+
+    .line 9
+    .line 10
+    iget p1, p0, Luf0;->xwzp:I
+
     .line 11
-    invoke-static {v0}, Lr71;->s(Landroid/widget/EditText;)Z
-
     .line 12
-    .line 13
-    .line 14
-    move-result v0
+    const/4 p2, 0x3
 
+    .line 13
+    if-ne p1, p2, :cond_0
+
+    .line 14
     .line 15
-    if-eqz v0, :cond_0
+    const/4 p2, 0x5
 
     .line 16
+    :cond_0
+    iget-object p0, p0, Luf0;->tfhs:Lvf0;
+
     .line 17
-    iget-object v0, p0, Lhi0;->tfhs:Lcom/google/android/material/internal/CheckableImageButton;
+    .line 18
+    invoke-virtual {p0, p2}, Lvf0;->cjea(I)Landroid/view/View;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    if-eqz p1, :cond_1
+
+    .line 23
+    .line 24
+    const/4 p2, 0x1
+
+    .line 25
+    invoke-virtual {p0, p1, p2}, Lvf0;->nvkl(Landroid/view/View;Z)V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_1
+    return-void
+.end method
+
+.method public final i(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Luf0;->rqym:Ljg3;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Ljg3;->m:Landroid/view/View;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Luf0;->tfhs:Lvf0;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1, v0}, Lvf0;->p(ILandroid/view/View;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final j(Landroid/view/View;II)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p3
+
+    .line 5
+    const/4 v0, 0x3
+
+    .line 6
+    iget-object p0, p0, Luf0;->tfhs:Lvf0;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0, v0, p1}, Lvf0;->rqym(ILandroid/view/View;)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    if-eqz v0, :cond_0
+
+    .line 13
+    .line 14
+    add-int/2addr p2, p3
+
+    .line 15
+    int-to-float p2, p2
+
+    .line 16
+    :goto_0
+    int-to-float p3, p3
+
+    .line 17
+    div-float/2addr p2, p3
 
     .line 18
+    goto :goto_1
+
     .line 19
-    invoke-virtual {v0}, Landroid/view/View;->hasFocus()Z
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     .line 20
     .line 21
@@ -1106,41 +331,394 @@
     move-result v0
 
     .line 23
-    if-nez v0, :cond_0
+    sub-int/2addr v0, p2
 
     .line 24
+    int-to-float p2, v0
+
     .line 25
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
+    goto :goto_0
 
     .line 26
-    .line 27
-    invoke-virtual {v0}, Landroid/widget/AutoCompleteTextView;->dismissDropDown()V
+    :goto_1
+    invoke-virtual {p0, p1, p2}, Lvf0;->m(Landroid/view/View;F)V
 
+    .line 27
     .line 28
     .line 29
+    const/4 p3, 0x0
+
     .line 30
-    :cond_0
-    iget-object v0, p0, Luf0;->a:Landroid/widget/AutoCompleteTextView;
+    cmpl-float p2, p2, p3
 
     .line 31
     .line 32
-    new-instance v1, Lk;
+    if-nez p2, :cond_1
 
     .line 33
     .line 34
-    const/16 v2, 0x12
+    const/4 p2, 0x4
 
     .line 35
+    goto :goto_2
+
     .line 36
-    invoke-direct {v1, v2, p0}, Lk;-><init>(ILjava/lang/Object;)V
+    :cond_1
+    const/4 p2, 0x0
 
     .line 37
+    :goto_2
+    invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
+
     .line 38
     .line 39
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    .line 40
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 41
+    .line 42
+    .line 43
+    return-void
+.end method
+
+.method public final k(Landroid/view/View;FF)V
+    .locals 6
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p3
+
+    .line 5
+    check-cast p3, Lrf0;
+
+    .line 6
+    .line 7
+    iget p3, p3, Lrf0;->rqym:F
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    const/4 v1, 0x3
+
+    .line 14
+    iget-object v2, p0, Luf0;->tfhs:Lvf0;
+
+    .line 15
+    .line 16
+    invoke-virtual {v2, v1, p1}, Lvf0;->rqym(ILandroid/view/View;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v1
+
+    .line 20
+    const/high16 v3, 0x3f000000    # 0.5f
+
+    .line 21
+    .line 22
+    const/4 v4, 0x0
+
+    .line 23
+    if-eqz v1, :cond_2
+
+    .line 24
+    .line 25
+    cmpl-float p2, p2, v4
+
+    .line 26
+    .line 27
+    if-gtz p2, :cond_1
+
+    .line 28
+    .line 29
+    if-nez p2, :cond_0
+
+    .line 30
+    .line 31
+    cmpl-float p2, p3, v3
+
+    .line 32
+    .line 33
+    if-lez p2, :cond_0
+
+    .line 34
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_0
+    neg-int p2, v0
+
+    .line 37
+    goto :goto_3
+
+    .line 38
+    :cond_1
+    :goto_0
+    const/4 p2, 0x0
+
+    .line 39
+    goto :goto_3
+
+    .line 40
+    :cond_2
+    invoke-virtual {v2}, Landroid/view/View;->getWidth()I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result v1
+
+    .line 44
+    cmpg-float v5, p2, v4
+
+    .line 45
+    .line 46
+    if-ltz v5, :cond_4
+
+    .line 47
+    .line 48
+    cmpl-float p2, p2, v4
+
+    .line 49
+    .line 50
+    if-nez p2, :cond_3
+
+    .line 51
+    .line 52
+    cmpl-float p2, p3, v3
+
+    .line 53
+    .line 54
+    if-lez p2, :cond_3
+
+    .line 55
+    .line 56
+    goto :goto_2
+
+    .line 57
+    :cond_3
+    :goto_1
+    move p2, v1
+
+    .line 58
+    goto :goto_3
+
+    .line 59
+    :cond_4
+    :goto_2
+    sub-int/2addr v1, v0
+
+    .line 60
+    goto :goto_1
+
+    .line 61
+    :goto_3
+    iget-object p0, p0, Luf0;->rqym:Ljg3;
+
+    .line 62
+    .line 63
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result p1
+
+    .line 67
+    invoke-virtual {p0, p2, p1}, Ljg3;->i(II)Z
+
+    .line 68
+    .line 69
+    .line 70
+    invoke-virtual {v2}, Landroid/view/View;->invalidate()V
+
+    .line 71
+    .line 72
+    .line 73
+    return-void
+.end method
+
+.method public final n(ILandroid/view/View;)Z
+    .locals 0
+
+    .line 1
+    invoke-static {p2}, Lvf0;->g(Landroid/view/View;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    iget p1, p0, Luf0;->xwzp:I
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Luf0;->tfhs:Lvf0;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, p1, p2}, Lvf0;->rqym(ILandroid/view/View;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p1
+
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, p2}, Lvf0;->b(Landroid/view/View;)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    if-nez p0, :cond_0
+
+    .line 22
+    .line 23
+    const/4 p0, 0x1
+
+    .line 24
+    return p0
+
+    .line 25
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 26
+    return p0
+.end method
+
+.method public final nvkl(ILandroid/view/View;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p2}, Landroid/view/View;->getTop()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final rqym(ILandroid/view/View;)I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x3
+
+    .line 2
+    iget-object p0, p0, Luf0;->tfhs:Lvf0;
+
+    .line 3
+    .line 4
+    invoke-virtual {p0, v0, p2}, Lvf0;->rqym(ILandroid/view/View;)Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v0
+
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    invoke-virtual {p2}, Landroid/view/View;->getWidth()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p0
+
+    .line 14
+    neg-int p0, p0
+
+    .line 15
+    const/4 p2, 0x0
+
+    .line 16
+    invoke-static {p1, p2}, Ljava/lang/Math;->min(II)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p1
+
+    .line 20
+    invoke-static {p0, p1}, Ljava/lang/Math;->max(II)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p0
+
+    .line 24
+    return p0
+
+    .line 25
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    invoke-virtual {p2}, Landroid/view/View;->getWidth()I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p2
+
+    .line 33
+    sub-int p2, p0, p2
+
+    .line 34
+    .line 35
+    invoke-static {p1, p0}, Ljava/lang/Math;->min(II)I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result p0
+
+    .line 39
+    invoke-static {p2, p0}, Ljava/lang/Math;->max(II)I
 
     .line 40
     .line 41
     .line 42
-    return-void
+    move-result p0
+
+    .line 43
+    return p0
 .end method

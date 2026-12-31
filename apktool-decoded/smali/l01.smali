@@ -1,422 +1,119 @@
-.class public abstract synthetic Ll01;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Ll01;
+.super Landroid/widget/EdgeEffect;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# instance fields
+.field public rqym:F
+
+.field public final xwzp:F
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Landroid/app/ActivityManager$RunningTaskInfo;->baseIntent:Landroid/content/Intent;
+    invoke-direct {p0, p1}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;)V
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public static synthetic b()Landroid/graphics/RenderNode;
-    .locals 2
-
-    .line 1
-    new-instance v0, Landroid/graphics/RenderNode;
-
-    .line 2
-    .line 3
-    const-string v1, "graphicsLayer"
-
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Landroid/graphics/RenderNode;-><init>(Ljava/lang/String;)V
+    invoke-static {p1}, Ltk1;->rqym(Landroid/content/Context;)Lla0;
 
+    .line 5
     .line 6
     .line 7
+    move-result-object p1
+
     .line 8
-    return-object v0
-.end method
+    const/high16 v0, 0x3f800000    # 1.0f
 
-.method public static bridge synthetic bgdu(Landroid/view/MotionEvent;)I
-    .locals 0
+    .line 9
+    .line 10
+    iget p1, p1, Lla0;->cjea:F
 
-    .line 1
-    invoke-virtual {p0}, Landroid/view/MotionEvent;->getClassification()I
+    .line 11
+    .line 12
+    mul-float/2addr p1, v0
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 13
+    iput p1, p0, Ll01;->xwzp:F
 
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic c(Landroid/graphics/Paint;Landroid/graphics/BlendMode;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setBlendMode(Landroid/graphics/BlendMode;)V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 14
+    .line 15
     return-void
 .end method
 
-.method public static bridge synthetic cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
-    .locals 0
 
-    .line 1
-    iget-object p0, p0, Landroid/app/ActivityManager$RunningTaskInfo;->topActivity:Landroid/content/ComponentName;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic d(Landroid/graphics/RenderNode;)V
+# virtual methods
+.method public final onAbsorb(I)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, v0}, Landroid/graphics/RenderNode;->setHasOverlappingRendering(Z)Z
+    iput v0, p0, Ll01;->rqym:F
 
     .line 3
     .line 4
+    invoke-super {p0, p1}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
+
     .line 5
-    return-void
-.end method
-
-.method public static bridge synthetic e(Landroid/graphics/RenderNode;F)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/RenderNode;->setCameraDistance(F)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic f(Landroid/graphics/RenderNode;Landroid/graphics/Matrix;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/RenderNode;->getMatrix(Landroid/graphics/Matrix;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic g(Landroid/graphics/RenderNode;Landroid/graphics/Outline;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/RenderNode;->setOutline(Landroid/graphics/Outline;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic h(Landroid/graphics/RenderNode;Landroid/graphics/Paint;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0, p1}, Landroid/graphics/RenderNode;->setUseCompositingLayer(ZLandroid/graphics/Paint;)Z
-
-    .line 3
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public static bridge synthetic i(Landroid/graphics/RenderNode;Z)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/RenderNode;->setClipToBounds(Z)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic j(Leu/toneiv/ubktouch/service/MonitorService;Landroid/app/Notification;)V
-    .locals 2
-
-    .line 1
-    const/16 v0, 0x65
-
-    .line 2
-    .line 3
-    const/high16 v1, 0x40000000    # 2.0f
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, v0, p1, v1}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;I)V
-
     .line 6
     .line 7
+    return-void
+.end method
+
+.method public final onPull(F)V
+    .locals 1
+
+    const/4 v0, 0x0
+
     .line 8
+    iput v0, p0, Ll01;->rqym:F
+
+    .line 9
+    invoke-super {p0, p1}, Landroid/widget/EdgeEffect;->onPull(F)V
+
     return-void
 .end method
 
-.method public static bridge synthetic k(Landroid/graphics/RenderNode;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/graphics/RenderNode;->hasDisplayList()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic l(Landroid/view/MotionEvent;)F
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/view/MotionEvent;->getRawY(I)F
-
-    .line 3
-    .line 4
-    .line 5
-    move-result p0
-
-    .line 6
-    return p0
-.end method
-
-.method public static bridge synthetic m(Landroid/view/MotionEvent;I)F
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/MotionEvent;->getRawY(I)F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Landroid/app/ActivityManager$RecentTaskInfo;->baseIntent:Landroid/content/Intent;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic n(Landroid/graphics/Insets;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/graphics/Insets;->right:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static bridge synthetic nvkl(Landroid/app/ActivityManager$RunningTaskInfo;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/app/ActivityManager$RunningTaskInfo;->taskId:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static bridge synthetic o(Landroid/graphics/RenderNode;)V
+.method public final onPull(FF)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, v0}, Landroid/graphics/RenderNode;->setRotationX(F)Z
+    iput v0, p0, Ll01;->rqym:F
 
     .line 3
     .line 4
+    invoke-super {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPull(FF)V
+
     .line 5
+    .line 6
+    .line 7
     return-void
 .end method
 
-.method public static bridge synthetic p(Landroid/graphics/RenderNode;F)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/RenderNode;->setPivotX(F)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic q(Landroid/graphics/RenderNode;Z)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/RenderNode;->setClipToOutline(Z)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic r(Landroid/view/MotionEvent;)F
+.method public final onRelease()V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, v0}, Landroid/view/MotionEvent;->getRawX(I)F
+    iput v0, p0, Ll01;->rqym:F
 
     .line 3
     .line 4
-    .line 5
-    move-result p0
+    invoke-super {p0}, Landroid/widget/EdgeEffect;->onRelease()V
 
+    .line 5
     .line 6
-    return p0
-.end method
-
-.method public static bridge synthetic rqym(Landroid/view/MotionEvent;I)F
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/MotionEvent;->getRawX(I)F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic s(Landroid/view/MotionEvent;I)F
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/MotionEvent;->getRawY(I)F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic t(Landroid/graphics/Insets;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/graphics/Insets;->bottom:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static bridge synthetic tfhs(Landroid/graphics/Insets;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Landroid/graphics/Insets;->top:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static bridge synthetic u(Landroid/graphics/RenderNode;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/graphics/RenderNode;->discardDisplayList()V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 7
     return-void
-.end method
-
-.method public static bridge synthetic v(Landroid/graphics/RenderNode;F)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/RenderNode;->setPivotY(F)Z
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic w(Landroid/view/MotionEvent;)F
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/view/MotionEvent;->getRawX(I)F
-
-    .line 3
-    .line 4
-    .line 5
-    move-result p0
-
-    .line 6
-    return p0
-.end method
-
-.method public static bridge synthetic xwzp(Landroid/view/MotionEvent;)F
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/view/MotionEvent;->getRawY(I)F
-
-    .line 3
-    .line 4
-    .line 5
-    move-result p0
-
-    .line 6
-    return p0
 .end method

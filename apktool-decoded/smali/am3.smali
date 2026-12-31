@@ -1,14 +1,17 @@
-.class public final Lam3;
-.super Lbm3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lam3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lcg1;
 
 
 # instance fields
-.field public final synthetic cjea:Landroid/content/Intent;
+.field public final synthetic xwzp:Lb20;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Intent;Lze1;)V
+.method public constructor <init>(Lb20;)V
     .locals 0
 
     .line 1
@@ -17,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lam3;->cjea:Landroid/content/Intent;
+    iput-object p1, p0, Lam3;->xwzp:Lb20;
 
     .line 5
     .line 6
@@ -26,24 +29,124 @@
 
 
 # virtual methods
-.method public final xwzp()V
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lam3;->cjea:Landroid/content/Intent;
+    instance-of v0, p1, Lcg1;
 
     .line 2
     .line 3
-    if-nez p0, :cond_0
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    return-void
+    instance-of v0, p1, Lam3;
 
     .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lam3;->xwzp()Laz0;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    check-cast p1, Lam3;
+
+    .line 14
+    .line 15
+    invoke-virtual {p1}, Lam3;->xwzp()Laz0;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    invoke-virtual {p0, p1}, Laz0;->equals(Ljava/lang/Object;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    return p0
+
+    .line 24
     :cond_0
     const/4 p0, 0x0
 
+    .line 25
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lam3;->xwzp()Laz0;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p0}, Laz0;->hashCode()I
+
+    .line 6
     .line 7
-    throw p0
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public final xwzp()Laz0;
+    .locals 8
+
+    .line 1
+    new-instance v0, Laz0;
+
+    .line 2
+    .line 3
+    const/4 v6, 0x0
+
+    .line 4
+    const/4 v7, 0x0
+
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    iget-object v2, p0, Lam3;->xwzp:Lb20;
+
+    .line 7
+    .line 8
+    const-class v3, Lb20;
+
+    .line 9
+    .line 10
+    const-string v4, "scheduleFrameEndCallback"
+
+    .line 11
+    .line 12
+    const-string v5, "scheduleFrameEndCallback(Lkotlin/jvm/functions/Function0;)Landroidx/compose/runtime/CancellationHandle;"
+
+    .line 13
+    .line 14
+    invoke-direct/range {v0 .. v7}, Laz0;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;II)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object v0
 .end method

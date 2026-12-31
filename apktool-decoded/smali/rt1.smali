@@ -1,34 +1,140 @@
-.class public final Lrt1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lqt1;
+.class public final enum Lrt1;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final rqym:I
+# static fields
+.field public static final enum a:Lrt1;
 
-.field public final xwzp:I
+.field public static final synthetic b:[Lrt1;
+
+.field public static final enum cjea:Lrt1;
+
+.field public static final enum mpow:Lrt1;
 
 
 # direct methods
-.method public constructor <init>(II)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lrt1;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lrt1;->xwzp:I
+    const-string v1, "SECURE_SETTINGS"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    iput p2, p0, Lrt1;->rqym:I
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
+    .line 9
+    sput-object v0, Lrt1;->cjea:Lrt1;
+
+    .line 10
+    .line 11
+    new-instance v1, Lrt1;
+
+    .line 12
+    .line 13
+    const-string v2, "SHIZUKU"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lrt1;->mpow:Lrt1;
+
+    .line 20
+    .line 21
+    new-instance v2, Lrt1;
+
+    .line 22
+    .line 23
+    const-string v3, "ROOT"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lrt1;->a:Lrt1;
+
+    .line 30
+    .line 31
+    filled-new-array {v0, v1, v2}, [Lrt1;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lrt1;->b:[Lrt1;
+
+    .line 36
+    .line 37
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lrt1;
+    .locals 1
+
+    .line 1
+    const-class v0, Lrt1;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lrt1;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lrt1;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lrt1;->b:[Lrt1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lrt1;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lrt1;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

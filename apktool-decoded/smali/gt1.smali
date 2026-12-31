@@ -1,306 +1,418 @@
-.class public final Lgt1;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Lct1;
-
-
-# instance fields
-.field public a:Z
-
-.field public b:Lqn1;
-
-.field public c:Landroid/content/res/ColorStateList;
-
-.field public final cjea:Landroid/widget/TextView;
-
-.field public mpow:Z
+.class public abstract synthetic Lgt1;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p1
-
-    .line 8
-    sget v0, Lhb2;->m3_navigation_menu_subheader:I
-
-    .line 9
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-virtual {p1, v0, p0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
-
-    .line 12
-    .line 13
-    .line 14
-    sget p1, Lna2;->navigation_menu_subheader_label:I
-
-    .line 15
-    .line 16
-    invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p1
-
-    .line 20
-    check-cast p1, Landroid/widget/TextView;
-
-    .line 21
-    .line 22
-    iput-object p1, p0, Lgt1;->cjea:Landroid/widget/TextView;
-
-    .line 23
-    .line 24
-    return-void
-.end method
-
-
-# virtual methods
-.method public getItemData()Lqn1;
+.method public static bridge synthetic a(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/Intent;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lgt1;->b:Lqn1;
+    iget-object p0, p0, Landroid/app/ActivityManager$RunningTaskInfo;->baseIntent:Landroid/content/Intent;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public final nvkl(Lqn1;)V
-    .locals 1
+.method public static bridge synthetic b(Landroid/hardware/HardwareBuffer;Landroid/graphics/ColorSpace;)Landroid/graphics/Bitmap;
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lgt1;->b:Lqn1;
+    invoke-static {p0, p1}, Landroid/graphics/Bitmap;->wrapHardwareBuffer(Landroid/hardware/HardwareBuffer;Landroid/graphics/ColorSpace;)Landroid/graphics/Bitmap;
 
     .line 2
     .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic bgdu(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/ComponentName;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroid/app/ActivityManager$RecentTaskInfo;->origActivity:Landroid/content/ComponentName;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic c(Landroid/graphics/RenderNode;)Landroid/graphics/RecordingCanvas;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/RenderNode;->beginRecording()Landroid/graphics/RecordingCanvas;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic cjea(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroid/app/ActivityManager$RunningTaskInfo;->topActivity:Landroid/content/ComponentName;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic d(Landroid/graphics/RenderNode;II)Landroid/graphics/RecordingCanvas;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/RenderNode;->beginRecording(II)Landroid/graphics/RecordingCanvas;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic e()Landroid/graphics/RenderNode;
+    .locals 2
+
+    .line 1
+    new-instance v0, Landroid/graphics/RenderNode;
+
+    .line 2
+    .line 3
+    const-string v1, "menuGlow"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Landroid/graphics/RenderNode;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-object v0
+.end method
+
+.method public static bridge synthetic f(Landroid/widget/EditText;)Landroid/graphics/drawable/Drawable;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/widget/EditText;->getTextCursorDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic g()Landroid/view/WindowInsets$Builder;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/view/WindowInsets$Builder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Landroid/view/WindowInsets$Builder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static bridge synthetic h(Landroid/view/WindowInsets$Builder;)Landroid/view/WindowInsets;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/WindowInsets$Builder;->build()Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic i(Lub0;Ljava/util/ArrayList;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setSystemGestureExclusionRects(Ljava/util/List;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic j(Landroid/app/Activity;Lii2$xwzp;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic k(Landroid/content/pm/ShortcutInfo$Builder;)V
+    .locals 1
+
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/content/pm/ShortcutInfo$Builder;->setLongLived(Z)Landroid/content/pm/ShortcutInfo$Builder;
+
+    .line 3
     .line 4
-    invoke-virtual {p1, v0}, Lqn1;->setCheckable(Z)Landroid/view/MenuItem;
-
     .line 5
-    .line 6
-    .line 7
-    iget-object v0, p0, Lgt1;->cjea:Landroid/widget/TextView;
-
-    .line 8
-    .line 9
-    iget-object p1, p1, Lqn1;->bgdu:Ljava/lang/CharSequence;
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Lgt1;->xwzp()V
-
-    .line 15
-    .line 16
-    .line 17
     return-void
 .end method
 
-.method public setCheckable(Z)V
+.method public static bridge synthetic l(Landroid/graphics/Canvas;Landroid/graphics/RenderNode;)V
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public setChecked(Z)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public setEnabled(Z)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public setExpanded(Z)V
-    .locals 0
-
-    .line 1
-    iput-boolean p1, p0, Lgt1;->mpow:Z
+    invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->drawRenderNode(Landroid/graphics/RenderNode;)V
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lgt1;->xwzp()V
-
     .line 4
-    .line 5
-    .line 6
     return-void
 .end method
 
-.method public setIcon(Landroid/graphics/drawable/Drawable;)V
+.method public static bridge synthetic m(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Rect;)V
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public setOnlyShowWhenExpanded(Z)V
-    .locals 0
-
-    .line 1
-    iput-boolean p1, p0, Lgt1;->a:Z
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/CharSequence;IILandroid/graphics/Rect;)V
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lgt1;->xwzp()V
-
     .line 4
-    .line 5
-    .line 6
     return-void
 .end method
 
-.method public setTextAppearance(I)V
+.method public static bridge synthetic mpow(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroid/app/ActivityManager$RecentTaskInfo;->baseIntent:Landroid/content/Intent;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic n(Landroid/graphics/RecordingCanvas;FF)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/RecordingCanvas;->scale(FF)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic nvkl(Landroid/view/MotionEvent;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/MotionEvent;->getClassification()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic o(Landroid/graphics/RecordingCanvas;Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/RecordingCanvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic p(Landroid/graphics/RenderNode;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/RenderNode;->endRecording()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic q(Landroid/graphics/RenderNode;II)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/RenderNode;->beginRecording(II)Landroid/graphics/RecordingCanvas;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic r(Landroid/graphics/Typeface$CustomFallbackBuilder;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/graphics/Typeface$CustomFallbackBuilder;->setSystemFallback(Ljava/lang/String;)Landroid/graphics/Typeface$CustomFallbackBuilder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic rqym(Landroid/graphics/RenderNode;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/RenderNode;->getWidth()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic s(Landroid/graphics/RenderNode;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/RenderNode;->getHeight()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic t(Landroid/app/ActivityManager$RunningTaskInfo;)Landroid/content/ComponentName;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroid/app/ActivityManager$RunningTaskInfo;->origActivity:Landroid/content/ComponentName;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic tfhs(Landroid/view/accessibility/AccessibilityManager;I)I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lgt1;->cjea:Landroid/widget/TextView;
+    const/4 v0, 0x3
+
+    .line 2
+    invoke-virtual {p0, p1, v0}, Landroid/view/accessibility/AccessibilityManager;->getRecommendedTimeoutMillis(II)I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result p0
+
+    .line 6
+    return p0
+.end method
+
+.method public static synthetic u()Landroid/graphics/RenderNode;
+    .locals 2
+
+    .line 1
+    new-instance v0, Landroid/graphics/RenderNode;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTextAppearance(I)V
+    const-string v1, "AndroidEdgeEffectOverscrollEffect"
 
     .line 4
     .line 5
-    .line 6
-    iget-object p0, p0, Lgt1;->c:Landroid/content/res/ColorStateList;
-
-    .line 7
-    .line 8
-    if-eqz p0, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
-
-    .line 11
-    .line 12
-    .line 13
-    :cond_0
-    return-void
-.end method
-
-.method public setTextColor(Landroid/content/res/ColorStateList;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lgt1;->c:Landroid/content/res/ColorStateList;
-
-    .line 2
-    .line 3
-    if-eqz p1, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lgt1;->cjea:Landroid/widget/TextView;
+    invoke-direct {v0, v1}, Landroid/graphics/RenderNode;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
-
     .line 8
-    .line 9
-    .line 10
-    :cond_0
-    return-void
+    return-object v0
 .end method
 
-.method public setTitle(Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final xwzp()V
+.method public static bridge synthetic v(Landroid/graphics/RenderNode;II)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lgt1;->b:Lqn1;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_2
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Lqn1;->isVisible()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    if-eqz v0, :cond_1
-
-    .line 10
-    .line 11
-    iget-boolean v0, p0, Lgt1;->mpow:Z
-
-    .line 12
-    .line 13
-    if-nez v0, :cond_0
-
-    .line 14
-    .line 15
-    iget-boolean v0, p0, Lgt1;->a:Z
-
-    .line 16
-    .line 17
-    if-nez v0, :cond_1
-
-    .line 18
-    .line 19
-    :cond_0
     const/4 v0, 0x0
 
-    .line 20
-    goto :goto_0
+    .line 2
+    invoke-virtual {p0, v0, v0, p1, p2}, Landroid/graphics/RenderNode;->setPosition(IIII)Z
 
-    .line 21
-    :cond_1
-    const/16 v0, 0x8
-
-    .line 22
-    .line 23
-    :goto_0
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_2
+    .line 3
+    .line 4
+    .line 5
     return-void
+.end method
+
+.method public static bridge synthetic w(Landroid/graphics/RenderNode;II)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0, v0, p1, p2}, Landroid/graphics/RenderNode;->setPosition(IIII)Z
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static bridge synthetic xwzp(Landroid/app/ActivityManager$RecentTaskInfo;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Landroid/app/ActivityManager$RecentTaskInfo;->taskId:I
+
+    .line 2
+    .line 3
+    return p0
 .end method

@@ -1,194 +1,239 @@
 .class public final Lib0;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/MenuItem$OnMenuItemClickListener;
 
 
 # instance fields
-.field public e:J
+.field public final synthetic cjea:Ljb0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 4
+.method public constructor <init>(Ljb0;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    const/4 v1, 0x0
-
     .line 3
-    invoke-static {p1, v0, v1, v1}, Lef3;->mpow(Landroid/view/View;ILd82;Landroid/util/SparseIntArray;)[Ljava/lang/Object;
-
     .line 4
+    iput-object p1, p0, Lib0;->cjea:Ljb0;
+
     .line 5
     .line 6
-    move-result-object v0
-
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    aget-object v0, v0, v2
-
-    .line 9
-    .line 10
-    check-cast v0, Landroidx/appcompat/widget/AppCompatImageView;
-
-    .line 11
-    .line 12
-    invoke-direct {p0, p1, v2, v1}, Lef3;-><init>(Landroid/view/View;ILjava/lang/Object;)V
-
-    .line 13
-    .line 14
-    .line 15
-    const-wide/16 v2, -0x1
-
-    .line 16
-    .line 17
-    iput-wide v2, p0, Lib0;->e:J
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {p0, p1}, Lef3;->b(Landroid/view/View;)V
-
-    .line 23
-    .line 24
-    .line 25
-    monitor-enter p0
-
-    .line 26
-    const-wide/16 v0, 0x1
-
-    .line 27
-    .line 28
-    :try_start_0
-    iput-wide v0, p0, Lib0;->e:J
-
-    .line 29
-    .line 30
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 31
-    invoke-virtual {p0}, Lef3;->a()V
-
-    .line 32
-    .line 33
-    .line 34
     return-void
-
-    .line 35
-    :catchall_0
-    move-exception p1
-
-    .line 36
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 37
-    throw p1
 .end method
 
 
 # virtual methods
-.method public final tfhs()Z
-    .locals 4
+.method public final onMenuItemClick(Landroid/view/MenuItem;)Z
+    .locals 5
 
     .line 1
-    monitor-enter p0
+    iget-object p0, p0, Lib0;->cjea:Ljb0;
 
     .line 2
-    :try_start_0
-    iget-wide v0, p0, Lib0;->e:J
-
     .line 3
+    iget-object p1, p0, Ljb0;->s:Landroidx/fragment/app/j;
+
     .line 4
-    const-wide/16 v2, 0x0
-
     .line 5
+    const-string v0, "actions_deleted"
+
     .line 6
-    cmp-long v0, v0, v2
-
     .line 7
-    .line 8
-    if-eqz v0, :cond_0
+    invoke-static {p1, v0}, Lg80;->u(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
 
+    .line 8
     .line 9
     .line 10
-    const/4 v0, 0x1
+    move-result-object p1
 
     .line 11
-    monitor-exit p0
+    invoke-virtual {p1}, Ljava/io/File;->listFiles()[Ljava/io/File;
 
     .line 12
-    return v0
-
     .line 13
-    :catchall_0
-    move-exception v0
-
     .line 14
-    goto :goto_0
+    move-result-object p1
 
     .line 15
-    :cond_0
-    monitor-exit p0
+    const/4 v0, 0x0
 
     .line 16
-    const/4 p0, 0x0
+    const/4 v1, 0x0
 
     .line 17
-    return p0
+    if-eqz p1, :cond_0
 
     .line 18
-    :goto_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 19
-    throw v0
-.end method
+    array-length v2, p1
 
-.method public final xwzp()V
-    .locals 2
+    .line 20
+    move v3, v0
 
-    .line 1
-    monitor-enter p0
+    .line 21
+    :goto_0
+    if-ge v3, v2, :cond_0
 
-    .line 2
-    const-wide/16 v0, 0x0
+    .line 22
+    .line 23
+    aget-object v1, p1, v3
 
-    .line 3
-    .line 4
-    :try_start_0
-    iput-wide v0, p0, Lib0;->e:J
+    .line 24
+    .line 25
+    add-int/lit8 v3, v3, 0x1
 
-    .line 5
-    .line 6
-    monitor-exit p0
+    .line 26
+    .line 27
+    goto :goto_0
 
-    .line 7
-    return-void
+    .line 28
+    :cond_0
+    if-eqz v1, :cond_1
 
-    .line 8
-    :catchall_0
-    move-exception v0
+    .line 29
+    .line 30
+    iget-object v2, p0, Ljb0;->s:Landroidx/fragment/app/j;
 
-    .line 9
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 31
+    .line 32
+    const-string v3, "actions"
 
-    .line 10
-    throw v0
+    .line 33
+    .line 34
+    invoke-static {v2, v3}, Lg80;->u(Landroid/content/Context;Ljava/lang/String;)Ljava/io/File;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v2
+
+    .line 38
+    new-instance v3, Ljava/io/File;
+
+    .line 39
+    .line 40
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-virtual {v2}, Ljava/io/File;->getPath()Ljava/lang/String;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v2
+
+    .line 49
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    sget-object v2, Ljava/io/File;->separator:Ljava/lang/String;
+
+    .line 53
+    .line 54
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-virtual {v1}, Ljava/io/File;->getName()Ljava/lang/String;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v2
+
+    .line 61
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v2
+
+    .line 68
+    invoke-direct {v3, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-virtual {v1, v3}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-virtual {p0}, Ljb0;->d()V
+
+    .line 75
+    .line 76
+    .line 77
+    iget-object v1, p0, Ljb0;->q:Lba;
+
+    .line 78
+    .line 79
+    iget-object v2, p0, Ljb0;->o:Ljava/util/ArrayList;
+
+    .line 80
+    .line 81
+    iput-object v2, v1, Lba;->b:Ljava/util/List;
+
+    .line 82
+    .line 83
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/nvkl;->notifyDataSetChanged()V
+
+    .line 84
+    .line 85
+    .line 86
+    array-length v1, p1
+
+    .line 87
+    move v2, v0
+
+    .line 88
+    :goto_1
+    if-ge v2, v1, :cond_1
+
+    .line 89
+    .line 90
+    aget-object v3, p1, v2
+
+    .line 91
+    .line 92
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+
+    .line 93
+    .line 94
+    .line 95
+    add-int/lit8 v2, v2, 0x1
+
+    .line 96
+    .line 97
+    goto :goto_1
+
+    .line 98
+    :cond_1
+    invoke-virtual {p0}, Ljb0;->f()V
+
+    .line 99
+    .line 100
+    .line 101
+    return v0
 .end method

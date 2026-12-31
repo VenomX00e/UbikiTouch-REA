@@ -1,14 +1,24 @@
 .class public final Llq0;
-.super Lg7;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic xwzp:Ljava/util/concurrent/atomic/AtomicReference;
+.field public final bgdu:I
+
+.field public final cjea:I
+
+.field public final nvkl:Z
+
+.field public final rqym:I
+
+.field public final tfhs:Ljava/lang/String;
+
+.field public final xwzp:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/atomic/AtomicReference;)V
+.method public constructor <init>(Ljava/lang/String;IZLjava/lang/String;II)V
     .locals 0
 
     .line 1
@@ -17,56 +27,29 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Llq0;->xwzp:Ljava/util/concurrent/atomic/AtomicReference;
+    iput-object p1, p0, Llq0;->xwzp:Ljava/lang/String;
 
     .line 5
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final xwzp(Ljava/lang/Object;Lh1;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Llq0;->xwzp:Ljava/util/concurrent/atomic/AtomicReference;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    iput p2, p0, Llq0;->rqym:I
 
     .line 7
-    check-cast p0, Lg7;
-
     .line 8
+    iput-boolean p3, p0, Llq0;->nvkl:Z
+
     .line 9
-    if-eqz p0, :cond_0
-
     .line 10
-    .line 11
-    invoke-virtual {p0, p1, p2}, Lg7;->xwzp(Ljava/lang/Object;Lh1;)V
+    iput-object p4, p0, Llq0;->tfhs:Ljava/lang/String;
 
+    .line 11
     .line 12
+    iput p5, p0, Llq0;->bgdu:I
+
     .line 13
     .line 14
-    return-void
+    iput p6, p0, Llq0;->cjea:I
 
     .line 15
-    :cond_0
-    const-string p0, "Operation cannot be started before fragment is in created state"
-
     .line 16
-    .line 17
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
-
-    .line 18
-    .line 19
-    .line 20
     return-void
 .end method

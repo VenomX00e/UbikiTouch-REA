@@ -1,1438 +1,1663 @@
-.class public final Lr01;
-.super Lsc3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lr01;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public a:Lxd;
-
-.field public b:Lgx0;
-
-.field public bgdu:J
-
-.field public final c:Li;
-
-.field public cjea:Ljava/util/List;
-
-.field public d:Ljava/lang/String;
-
-.field public e:F
-
-.field public f:F
-
-.field public g:F
-
-.field public h:F
-
-.field public i:F
-
-.field public j:F
-
-.field public k:F
-
-.field public l:Z
-
-.field public mpow:Z
-
-.field public final nvkl:Ljava/util/ArrayList;
-
-.field public rqym:[F
-
-.field public tfhs:Z
+# static fields
+.field public static final xwzp:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget v0, Lv01;->nvkl:I
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Ljava/util/ArrayList;
+    const v0, 0xbdfcb8
 
+    .line 4
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    sput v0, Lr01;->xwzp:I
 
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lr01;->nvkl:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    const/4 v0, 0x1
-
-    .line 12
-    iput-boolean v0, p0, Lr01;->tfhs:Z
-
-    .line 13
-    .line 14
-    sget-wide v1, Lxy;->mpow:J
-
-    .line 15
-    .line 16
-    iput-wide v1, p0, Lr01;->bgdu:J
-
-    .line 17
-    .line 18
-    sget-object v1, Lnd3;->xwzp:Ljava/util/List;
-
-    .line 19
-    .line 20
-    iput-object v1, p0, Lr01;->cjea:Ljava/util/List;
-
-    .line 21
-    .line 22
-    iput-boolean v0, p0, Lr01;->mpow:Z
-
-    .line 23
-    .line 24
-    new-instance v1, Li;
-
-    .line 25
-    .line 26
-    const/16 v2, 0x14
-
-    .line 27
-    .line 28
-    invoke-direct {v1, v2, p0}, Li;-><init>(ILjava/lang/Object;)V
-
-    .line 29
-    .line 30
-    .line 31
-    iput-object v1, p0, Lr01;->c:Li;
-
-    .line 32
-    .line 33
-    const-string v1, ""
-
-    .line 34
-    .line 35
-    iput-object v1, p0, Lr01;->d:Ljava/lang/String;
-
-    .line 36
-    .line 37
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    .line 38
-    .line 39
-    iput v1, p0, Lr01;->h:F
-
-    .line 40
-    .line 41
-    iput v1, p0, Lr01;->i:F
-
-    .line 42
-    .line 43
-    iput-boolean v0, p0, Lr01;->l:Z
-
-    .line 44
-    .line 45
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(ILsc3;)V
-    .locals 2
+.method public rqym(Landroid/content/Context;I)I
+    .locals 10
 
     .line 1
-    iget-object v0, p0, Lr01;->nvkl:Ljava/util/ArrayList;
+    sget p0, Lv01;->nvkl:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    :try_start_0
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     .line 4
     .line 5
     .line 6
-    move-result v1
-
-    .line 7
-    if-ge p1, v1, :cond_0
-
-    .line 8
-    .line 9
-    invoke-virtual {v0, p1, p2}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    :goto_0
-    invoke-virtual {p0, p2}, Lr01;->mpow(Lsc3;)V
-
-    .line 17
-    .line 18
-    .line 19
-    iget-object p1, p0, Lr01;->c:Li;
-
-    .line 20
-    .line 21
-    invoke-virtual {p2, p1}, Lsc3;->tfhs(Li;)V
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lsc3;->nvkl()V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-.end method
-
-.method public final cjea(J)V
-    .locals 4
-
-    .line 1
-    iget-boolean v0, p0, Lr01;->tfhs:Z
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
-    :cond_0
-    const-wide/16 v0, 0x10
-
-    .line 7
-    .line 8
-    cmp-long v2, p1, v0
-
-    .line 9
-    .line 10
-    if-eqz v2, :cond_3
-
-    .line 11
-    .line 12
-    iget-wide v2, p0, Lr01;->bgdu:J
-
-    .line 13
-    .line 14
-    cmp-long v0, v2, v0
-
-    .line 15
-    .line 16
-    if-nez v0, :cond_1
-
-    .line 17
-    .line 18
-    iput-wide p1, p0, Lr01;->bgdu:J
-
-    .line 19
-    .line 20
-    return-void
-
-    .line 21
-    :cond_1
-    sget-object v0, Lnd3;->xwzp:Ljava/util/List;
-
-    .line 22
-    .line 23
-    invoke-static {v2, v3}, Lxy;->a(J)F
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    invoke-static {p1, p2}, Lxy;->a(J)F
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v1
-
-    .line 31
-    cmpg-float v0, v0, v1
-
-    .line 32
-    .line 33
-    if-nez v0, :cond_2
-
-    .line 34
-    .line 35
-    invoke-static {v2, v3}, Lxy;->mpow(J)F
-
-    .line 36
-    .line 37
-    .line 38
-    move-result v0
-
-    .line 39
-    invoke-static {p1, p2}, Lxy;->mpow(J)F
-
-    .line 40
-    .line 41
-    .line 42
-    move-result v1
-
-    .line 43
-    cmpg-float v0, v0, v1
-
-    .line 44
-    .line 45
-    if-nez v0, :cond_2
-
-    .line 46
-    .line 47
-    invoke-static {v2, v3}, Lxy;->bgdu(J)F
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v0
-
-    .line 51
-    invoke-static {p1, p2}, Lxy;->bgdu(J)F
-
-    .line 52
-    .line 53
-    .line 54
-    move-result p1
-
-    .line 55
-    cmpg-float p1, v0, p1
-
-    .line 56
-    .line 57
-    if-nez p1, :cond_2
-
-    .line 58
-    .line 59
-    goto :goto_0
-
-    .line 60
-    :cond_2
-    const/4 p1, 0x0
-
-    .line 61
-    iput-boolean p1, p0, Lr01;->tfhs:Z
-
-    .line 62
-    .line 63
-    sget-wide p1, Lxy;->mpow:J
-
-    .line 64
-    .line 65
-    iput-wide p1, p0, Lr01;->bgdu:J
-
-    .line 66
-    .line 67
-    :cond_3
-    :goto_0
-    return-void
-.end method
-
-.method public final mpow(Lsc3;)V
-    .locals 4
-
-    .line 1
-    instance-of v0, p1, Lh12;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-eqz v0, :cond_5
-
-    .line 5
-    .line 6
-    check-cast p1, Lh12;
-
-    .line 7
-    .line 8
-    iget-object v0, p1, Lh12;->rqym:Lz70;
-
-    .line 9
-    .line 10
-    iget-boolean v2, p0, Lr01;->tfhs:Z
-
-    .line 11
-    .line 12
-    if-nez v2, :cond_0
-
-    .line 13
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_0
-    if-eqz v0, :cond_2
-
-    .line 16
-    .line 17
-    instance-of v2, v0, Lqw2;
-
-    .line 18
-    .line 19
-    if-eqz v2, :cond_1
-
-    .line 20
-    .line 21
-    check-cast v0, Lqw2;
-
-    .line 22
-    .line 23
-    iget-wide v2, v0, Lqw2;->e:J
-
-    .line 24
-    .line 25
-    invoke-virtual {p0, v2, v3}, Lr01;->cjea(J)V
-
-    .line 26
-    .line 27
-    .line 28
-    goto :goto_0
-
-    .line 29
-    :cond_1
-    iput-boolean v1, p0, Lr01;->tfhs:Z
-
-    .line 30
-    .line 31
-    sget-wide v2, Lxy;->mpow:J
-
-    .line 32
-    .line 33
-    iput-wide v2, p0, Lr01;->bgdu:J
-
-    .line 34
-    .line 35
-    :cond_2
-    :goto_0
-    iget-object p1, p1, Lh12;->mpow:Lz70;
-
-    .line 36
-    .line 37
-    iget-boolean v0, p0, Lr01;->tfhs:Z
-
-    .line 38
-    .line 39
-    if-nez v0, :cond_3
-
-    .line 40
-    .line 41
-    goto :goto_1
-
-    .line 42
-    :cond_3
-    if-eqz p1, :cond_7
-
-    .line 43
-    .line 44
-    instance-of v0, p1, Lqw2;
-
-    .line 45
-    .line 46
-    if-eqz v0, :cond_4
-
-    .line 47
-    .line 48
-    check-cast p1, Lqw2;
-
-    .line 49
-    .line 50
-    iget-wide v0, p1, Lqw2;->e:J
-
-    .line 51
-    .line 52
-    invoke-virtual {p0, v0, v1}, Lr01;->cjea(J)V
-
-    .line 53
-    .line 54
-    .line 55
-    return-void
-
-    .line 56
-    :cond_4
-    iput-boolean v1, p0, Lr01;->tfhs:Z
-
-    .line 57
-    .line 58
-    sget-wide v0, Lxy;->mpow:J
-
-    .line 59
-    .line 60
-    iput-wide v0, p0, Lr01;->bgdu:J
-
-    .line 61
-    .line 62
-    return-void
-
-    .line 63
-    :cond_5
-    instance-of v0, p1, Lr01;
-
-    .line 64
-    .line 65
-    if-eqz v0, :cond_7
-
-    .line 66
-    .line 67
-    check-cast p1, Lr01;
-
-    .line 68
-    .line 69
-    iget-boolean v0, p1, Lr01;->tfhs:Z
-
-    .line 70
-    .line 71
-    if-eqz v0, :cond_6
-
-    .line 72
-    .line 73
-    iget-boolean v0, p0, Lr01;->tfhs:Z
-
-    .line 74
-    .line 75
-    if-eqz v0, :cond_6
-
-    .line 76
-    .line 77
-    iget-wide v0, p1, Lr01;->bgdu:J
-
-    .line 78
-    .line 79
-    invoke-virtual {p0, v0, v1}, Lr01;->cjea(J)V
-
-    .line 80
-    .line 81
-    .line 82
-    return-void
-
-    .line 83
-    :cond_6
-    iput-boolean v1, p0, Lr01;->tfhs:Z
-
-    .line 84
-    .line 85
-    sget-wide v0, Lxy;->mpow:J
-
-    .line 86
-    .line 87
-    iput-wide v0, p0, Lr01;->bgdu:J
-
-    .line 88
-    .line 89
-    :cond_7
-    :goto_1
-    return-void
-.end method
-
-.method public final rqym()Lgx0;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lr01;->b:Lgx0;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final tfhs(Li;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lr01;->b:Lgx0;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 5
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "VGroup: "
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lr01;->d:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lr01;->nvkl:Ljava/util/ArrayList;
-
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    const/4 v2, 0x0
-
-    .line 20
-    :goto_0
-    if-ge v2, v1, :cond_0
-
-    .line 21
-    .line 22
-    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v3
-
-    .line 26
-    check-cast v3, Lsc3;
-
-    .line 27
-    .line 28
-    const-string v4, "\t"
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v3
-
-    .line 37
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 38
-    .line 39
-    .line 40
-    const-string v3, "\n"
-
-    .line 41
-    .line 42
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 43
-    .line 44
-    .line 45
-    add-int/lit8 v2, v2, 0x1
-
-    .line 46
-    .line 47
-    goto :goto_0
-
-    .line 48
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
     move-result-object p0
 
-    .line 52
-    return-object p0
-.end method
-
-.method public final xwzp(Lhe0;)V
-    .locals 23
-
-    .line 1
-    move-object/from16 v0, p0
-
-    .line 2
-    .line 3
-    iget-boolean v1, v0, Lr01;->l:Z
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    if-eqz v1, :cond_3
-
     .line 7
+    sget v0, Lwc2;->common_google_play_services_unknown_issue:I
+
     .line 8
-    iget-object v1, v0, Lr01;->rqym:[F
-
     .line 9
-    .line 10
-    if-nez v1, :cond_0
+    invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 10
     .line 11
     .line 12
-    invoke-static {}, Lr71;->h()[F
+    :catchall_0
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     .line 13
     .line 14
     .line 15
-    move-result-object v1
+    move-result-object p0
 
     .line 16
-    iput-object v1, v0, Lr01;->rqym:[F
+    const-string v0, "com.google.android.gms"
 
     .line 17
     .line 18
-    goto :goto_0
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 19
-    :cond_0
-    invoke-static {v1}, Lr71;->C([F)V
-
     .line 20
     .line 21
+    move-result p0
+
     .line 22
-    :goto_0
-    iget v3, v0, Lr01;->j:F
+    const/4 v0, 0x1
 
     .line 23
+    if-nez p0, :cond_5
+
     .line 24
-    iget v4, v0, Lr01;->f:F
-
     .line 25
-    .line 26
-    add-float/2addr v3, v4
+    sget-object p0, Lv01;->rqym:Ljava/util/concurrent/atomic/AtomicBoolean;
 
+    .line 26
     .line 27
-    iget v4, v0, Lr01;->k:F
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
     .line 28
     .line 29
-    iget v5, v0, Lr01;->g:F
-
     .line 30
+    move-result p0
+
     .line 31
-    add-float/2addr v4, v5
+    if-eqz p0, :cond_0
 
     .line 32
-    invoke-static {v1, v3, v4}, Lr71;->M([FFF)V
-
     .line 33
+    goto/16 :goto_2
+
     .line 34
     .line 35
-    iget v3, v0, Lr01;->e:F
+    :cond_0
+    sget-object p0, Lum1;->j:Ljava/lang/Object;
 
     .line 36
     .line 37
-    array-length v4, v1
+    monitor-enter p0
 
     .line 38
-    const/4 v5, 0x1
+    :try_start_1
+    sget-boolean v1, Lum1;->k:Z
 
     .line 39
-    const/4 v6, 0x7
-
     .line 40
-    const/4 v7, 0x3
+    if-eqz v1, :cond_1
 
     .line 41
-    const/4 v8, 0x6
-
     .line 42
-    const/4 v9, 0x2
+    monitor-exit p0
 
     .line 43
-    const/4 v10, 0x5
+    goto :goto_0
 
     .line 44
-    const/4 v11, 0x4
+    :catchall_1
+    move-exception p1
 
     .line 45
-    const/16 v12, 0x10
-
-    .line 46
-    .line 47
-    if-ge v4, v12, :cond_1
-
-    .line 48
-    .line 49
     goto :goto_1
 
-    .line 50
+    .line 46
     :cond_1
-    float-to-double v3, v3
+    sput-boolean v0, Lum1;->k:Z
 
+    .line 47
+    .line 48
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 49
+    .line 50
     .line 51
-    const-wide v13, 0x3f91df46a2529d39L    # 0.017453292519943295
+    move-result-object v1
 
     .line 52
+    invoke-static {p1}, Lcm3;->xwzp(Landroid/content/Context;)Lz41;
+
     .line 53
     .line 54
     .line 55
+    move-result-object v2
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
     .line 56
-    mul-double/2addr v3, v13
+    :try_start_2
+    iget-object v2, v2, Lz41;->xwzp:Landroid/content/Context;
 
     .line 57
-    invoke-static {v3, v4}, Ljava/lang/Math;->sin(D)D
-
     .line 58
+    invoke-virtual {v2}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
     .line 59
     .line 60
-    move-result-wide v13
-
     .line 61
-    double-to-float v13, v13
+    move-result-object v2
 
     .line 62
-    invoke-static {v3, v4}, Ljava/lang/Math;->cos(D)D
+    const/16 v3, 0x80
 
     .line 63
     .line 64
+    invoke-virtual {v2, v1, v3}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
     .line 65
-    move-result-wide v3
-
     .line 66
-    double-to-float v3, v3
-
     .line 67
-    aget v4, v1, v2
+    move-result-object v1
 
     .line 68
+    iget-object v1, v1, Landroid/content/pm/ApplicationInfo;->metaData:Landroid/os/Bundle;
+    :try_end_2
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
     .line 69
-    aget v14, v1, v11
-
     .line 70
-    .line 71
-    mul-float v15, v3, v4
+    if-nez v1, :cond_2
 
+    .line 71
     .line 72
+    :try_start_3
+    monitor-exit p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
     .line 73
-    mul-float v16, v13, v14
+    goto :goto_0
 
     .line 74
+    :cond_2
+    :try_start_4
+    const-string v2, "com.google.app.id"
+
     .line 75
-    add-float v16, v16, v15
-
     .line 76
+    invoke-virtual {v1, v2}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
     .line 77
-    neg-float v15, v13
-
     .line 78
-    mul-float/2addr v4, v15
-
     .line 79
-    mul-float/2addr v14, v3
+    const-string v2, "com.google.android.gms.version"
 
     .line 80
-    add-float/2addr v14, v4
-
     .line 81
-    aget v4, v1, v5
+    invoke-virtual {v1, v2}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I
 
     .line 82
     .line 83
-    aget v17, v1, v10
-
     .line 84
+    move-result v1
+
     .line 85
-    mul-float v18, v3, v4
+    sput v1, Lum1;->l:I
+    :try_end_4
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_4 .. :try_end_4} :catch_0
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     .line 86
     .line 87
-    mul-float v19, v13, v17
+    :catch_0
+    :try_start_5
+    monitor-exit p0
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     .line 88
+    :goto_0
+    sget p0, Lum1;->l:I
+
     .line 89
-    add-float v19, v19, v18
-
     .line 90
-    .line 91
-    mul-float/2addr v4, v15
+    if-eqz p0, :cond_4
 
+    .line 91
     .line 92
-    mul-float v17, v17, v3
+    const v1, 0xbdfcb8
 
     .line 93
     .line 94
-    add-float v17, v17, v4
-
     .line 95
-    .line 96
-    aget v4, v1, v9
+    if-ne p0, v1, :cond_3
 
+    .line 96
     .line 97
+    goto :goto_2
+
     .line 98
-    aget v18, v1, v8
+    :cond_3
+    new-instance p1, Lcom/google/android/gms/common/GooglePlayServicesIncorrectManifestValueException;
 
     .line 99
     .line 100
-    mul-float v20, v3, v4
+    sget p2, Lr01;->xwzp:I
 
     .line 101
     .line 102
-    mul-float v21, v13, v18
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     .line 103
     .line 104
-    add-float v21, v21, v20
-
     .line 105
+    move-result-object v0
+
     .line 106
-    mul-float/2addr v4, v15
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     .line 107
-    mul-float v18, v18, v3
-
     .line 108
     .line 109
-    add-float v18, v18, v4
+    move-result v0
 
     .line 110
-    .line 111
-    aget v4, v1, v7
+    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
+    .line 111
     .line 112
     .line 113
-    aget v20, v1, v6
+    move-result-object v1
 
     .line 114
-    .line 115
-    mul-float v22, v3, v4
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
 
+    .line 115
     .line 116
     .line 117
-    mul-float v13, v13, v20
+    move-result v1
 
     .line 118
-    .line 119
-    add-float v13, v13, v22
+    add-int/lit8 v0, v0, 0x68
 
+    .line 119
     .line 120
+    add-int/2addr v0, v1
+
     .line 121
-    mul-float/2addr v15, v4
+    add-int/lit16 v0, v0, 0xc2
 
     .line 122
-    mul-float v3, v3, v20
-
     .line 123
-    .line 124
-    add-float/2addr v3, v15
+    new-instance v1, Ljava/lang/StringBuilder;
 
+    .line 124
     .line 125
-    aput v16, v1, v2
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(I)V
 
     .line 126
     .line 127
-    aput v19, v1, v5
-
     .line 128
+    const-string v0, "The meta-data tag in your app\'s AndroidManifest.xml does not have the right value.  Expected "
+
     .line 129
-    aput v21, v1, v9
-
     .line 130
-    .line 131
-    aput v13, v1, v7
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 131
     .line 132
     .line 133
-    aput v14, v1, v11
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 134
     .line 135
-    aput v17, v1, v10
-
     .line 136
+    const-string p2, " but found "
+
     .line 137
-    aput v18, v1, v8
-
     .line 138
-    .line 139
-    aput v3, v1, v6
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 139
     .line 140
     .line 141
-    :goto_1
-    iget v3, v0, Lr01;->h:F
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 142
     .line 143
-    iget v4, v0, Lr01;->i:F
-
     .line 144
-    .line 145
-    array-length v13, v1
+    const-string p0, ".  You must have the following declaration within the <application> element:     <meta-data android:name=\"com.google.android.gms.version\" android:value=\"@integer/google_play_services_version\" />"
 
+    .line 145
     .line 146
-    if-ge v13, v12, :cond_2
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 147
     .line 148
-    goto :goto_2
-
     .line 149
-    :cond_2
-    aget v12, v1, v2
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 150
     .line 151
-    mul-float/2addr v12, v3
-
     .line 152
-    aput v12, v1, v2
+    move-result-object p0
 
     .line 153
-    .line 154
-    aget v12, v1, v5
+    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
+    .line 154
     .line 155
     .line 156
-    mul-float/2addr v12, v3
+    throw p1
 
     .line 157
-    aput v12, v1, v5
+    :cond_4
+    new-instance p0, Lcom/google/android/gms/common/GooglePlayServicesMissingManifestValueException;
 
     .line 158
     .line 159
-    aget v5, v1, v9
+    invoke-direct {p0}, Lcom/google/android/gms/common/GooglePlayServicesMissingManifestValueException;-><init>()V
 
     .line 160
     .line 161
-    mul-float/2addr v5, v3
-
     .line 162
-    aput v5, v1, v9
+    throw p0
 
     .line 163
+    :goto_1
+    :try_start_6
+    monitor-exit p0
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+
     .line 164
-    aget v5, v1, v7
+    throw p1
 
     .line 165
+    :cond_5
+    :goto_2
+    invoke-static {p1}, Ltk1;->z(Landroid/content/Context;)Z
+
     .line 166
-    mul-float/2addr v5, v3
-
     .line 167
-    aput v5, v1, v7
-
     .line 168
+    move-result p0
+
     .line 169
-    aget v3, v1, v11
+    const/4 v1, 0x0
 
     .line 170
-    .line 171
-    mul-float/2addr v3, v4
+    if-nez p0, :cond_8
 
+    .line 171
     .line 172
-    aput v3, v1, v11
+    sget-object p0, Ltk1;->n:Ljava/lang/Boolean;
 
     .line 173
     .line 174
-    aget v3, v1, v10
+    if-nez p0, :cond_7
 
     .line 175
     .line 176
-    mul-float/2addr v3, v4
+    invoke-static {}, Lt71;->j()Z
 
     .line 177
-    aput v3, v1, v10
-
     .line 178
     .line 179
-    aget v3, v1, v8
+    move-result p0
 
     .line 180
-    .line 181
-    mul-float/2addr v3, v4
+    if-eqz p0, :cond_6
 
+    .line 181
     .line 182
-    aput v3, v1, v8
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
     .line 183
     .line 184
-    aget v3, v1, v6
-
     .line 185
+    move-result-object p0
+
     .line 186
-    mul-float/2addr v3, v4
+    const-string v2, "android.hardware.type.embedded"
 
     .line 187
-    aput v3, v1, v6
-
     .line 188
-    .line 189
-    const/16 v3, 0x8
+    invoke-virtual {p0, v2}, Landroid/content/pm/PackageManager;->hasSystemFeature(Ljava/lang/String;)Z
 
+    .line 189
     .line 190
     .line 191
-    aget v4, v1, v3
+    move-result p0
 
     .line 192
+    goto :goto_3
+
     .line 193
-    const/high16 v5, 0x3f800000    # 1.0f
+    :cond_6
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
     .line 194
     .line 195
-    mul-float/2addr v4, v5
-
     .line 196
-    aput v4, v1, v3
+    move-result-object p0
 
     .line 197
+    const-string v2, "android.hardware.type.iot"
+
     .line 198
-    const/16 v3, 0x9
-
     .line 199
-    .line 200
-    aget v4, v1, v3
+    invoke-virtual {p0, v2}, Landroid/content/pm/PackageManager;->hasSystemFeature(Ljava/lang/String;)Z
 
+    .line 200
     .line 201
     .line 202
-    mul-float/2addr v4, v5
+    move-result p0
 
     .line 203
-    aput v4, v1, v3
+    :goto_3
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 204
     .line 205
-    const/16 v3, 0xa
-
     .line 206
+    move-result-object p0
+
     .line 207
-    aget v4, v1, v3
+    sput-object p0, Ltk1;->n:Ljava/lang/Boolean;
 
     .line 208
     .line 209
-    mul-float/2addr v4, v5
+    :cond_7
+    sget-object p0, Ltk1;->n:Ljava/lang/Boolean;
 
     .line 210
-    aput v4, v1, v3
-
     .line 211
-    .line 212
-    const/16 v3, 0xb
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
+    .line 212
     .line 213
     .line 214
-    aget v4, v1, v3
+    move-result p0
 
     .line 215
-    .line 216
-    mul-float/2addr v4, v5
+    if-nez p0, :cond_8
 
+    .line 216
     .line 217
-    aput v4, v1, v3
+    move p0, v0
 
     .line 218
+    goto :goto_4
+
     .line 219
-    :goto_2
-    iget v3, v0, Lr01;->f:F
+    :cond_8
+    move p0, v1
 
     .line 220
-    .line 221
-    neg-float v3, v3
+    :goto_4
+    if-ltz p2, :cond_1b
 
+    .line 221
     .line 222
-    iget v4, v0, Lr01;->g:F
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     .line 223
     .line 224
-    neg-float v4, v4
-
     .line 225
-    invoke-static {v1, v3, v4}, Lr71;->M([FFF)V
+    move-result-object v2
 
     .line 226
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
     .line 227
     .line 228
-    iput-boolean v2, v0, Lr01;->l:Z
-
     .line 229
+    move-result-object v3
+
     .line 230
-    :cond_3
-    iget-boolean v1, v0, Lr01;->mpow:Z
+    const/16 v4, 0x1c
 
     .line 231
     .line 232
-    if-eqz v1, :cond_6
+    const/16 v5, 0x9
 
     .line 233
     .line 234
-    iget-object v1, v0, Lr01;->cjea:Ljava/util/List;
+    if-eqz p0, :cond_a
 
     .line 235
     .line 236
-    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
+    :try_start_7
+    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 237
     .line 238
-    .line 239
-    move-result v1
+    if-lt v6, v4, :cond_9
 
+    .line 239
     .line 240
-    if-nez v1, :cond_5
+    const v6, 0x8002040
 
     .line 241
     .line 242
-    iget-object v1, v0, Lr01;->a:Lxd;
-
     .line 243
+    goto :goto_5
+
     .line 244
-    if-nez v1, :cond_4
+    :cond_9
+    const/16 v6, 0x2040
 
     .line 245
     .line 246
-    invoke-static {}, Lae;->xwzp()Lxd;
+    :goto_5
+    const-string v7, "com.android.vending"
 
     .line 247
     .line 248
+    invoke-virtual {v3, v7, v6}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+
     .line 249
-    move-result-object v1
-
     .line 250
-    iput-object v1, v0, Lr01;->a:Lxd;
-
     .line 251
+    move-result-object v6
+    :try_end_7
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_7 .. :try_end_7} :catch_1
+
     .line 252
-    :cond_4
-    iget-object v3, v0, Lr01;->cjea:Ljava/util/List;
+    goto :goto_6
 
     .line 253
-    .line 254
-    invoke-static {v3, v1}, Lpq3;->N(Ljava/util/List;Lxd;)V
+    :catch_1
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 254
     .line 255
     .line 256
+    move-result-object p0
+
     .line 257
-    :cond_5
-    iput-boolean v2, v0, Lr01;->mpow:Z
+    const-string p2, " requires the Google Play Store, but it is missing."
 
     .line 258
     .line 259
-    :cond_6
-    invoke-interface/range {p1 .. p1}, Lhe0;->o()Lx3;
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 260
     .line 261
     .line 262
-    move-result-object v1
+    goto/16 :goto_10
 
     .line 263
-    invoke-virtual {v1}, Lx3;->u()J
-
     .line 264
-    .line 265
-    .line 266
-    move-result-wide v3
+    :cond_a
+    const/4 v6, 0x0
 
+    .line 265
+    :goto_6
+    :try_start_8
+    sget v7, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 266
     .line 267
-    invoke-virtual {v1}, Lx3;->q()Lwu;
+    if-lt v7, v4, :cond_b
 
     .line 268
     .line 269
+    const v4, 0x8000040
+
     .line 270
-    move-result-object v5
-
     .line 271
-    invoke-interface {v5}, Lwu;->b()V
-
     .line 272
+    goto :goto_7
+
     .line 273
+    :cond_b
+    const/16 v4, 0x40
+
     .line 274
-    :try_start_0
-    iget-object v5, v1, Lx3;->mpow:Ljava/lang/Object;
-
     .line 275
+    :goto_7
+    const-string v7, "com.google.android.gms"
+
     .line 276
-    check-cast v5, Lh1;
-
     .line 277
-    .line 278
-    iget-object v5, v5, Lh1;->mpow:Ljava/lang/Object;
+    invoke-virtual {v3, v7, v4}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
 
+    .line 278
     .line 279
     .line 280
-    check-cast v5, Lx3;
+    move-result-object v4
+    :try_end_8
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_8 .. :try_end_8} :catch_3
 
     .line 281
-    .line 282
-    iget-object v6, v0, Lr01;->rqym:[F
+    const-class v7, Lcom/google/android/gms/common/xwzp;
 
+    .line 282
     .line 283
+    monitor-enter v7
+
     .line 284
-    if-eqz v6, :cond_7
+    :try_start_9
+    sget-object v8, Lcom/google/android/gms/common/xwzp;->xwzp:Lcom/google/android/gms/common/xwzp;
 
     .line 285
     .line 286
-    invoke-virtual {v5}, Lx3;->q()Lwu;
+    if-nez v8, :cond_d
 
     .line 287
     .line 288
-    .line 289
-    move-result-object v7
+    sget-object v8, Lcom/google/android/gms/common/nvkl;->xwzp:Lcom/google/android/gms/common/zzh;
 
+    .line 289
     .line 290
-    invoke-interface {v7, v6}, Lwu;->f([F)V
+    const-class v8, Lcom/google/android/gms/common/nvkl;
 
     .line 291
     .line 292
+    monitor-enter v8
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_3
+
     .line 293
-    :cond_7
-    iget-object v6, v0, Lr01;->a:Lxd;
+    :try_start_a
+    sget-object v9, Lcom/google/android/gms/common/nvkl;->nvkl:Landroid/content/Context;
 
     .line 294
     .line 295
-    iget-object v7, v0, Lr01;->cjea:Ljava/util/List;
+    if-nez v9, :cond_c
 
     .line 296
     .line 297
-    invoke-interface {v7}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     .line 298
     .line 299
     .line 300
-    move-result v7
+    move-result-object v9
 
     .line 301
-    if-nez v7, :cond_8
+    sput-object v9, Lcom/google/android/gms/common/nvkl;->nvkl:Landroid/content/Context;
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_2
 
     .line 302
     .line 303
-    if-eqz v6, :cond_8
+    :try_start_b
+    monitor-exit v8
 
     .line 304
+    goto :goto_8
+
     .line 305
-    invoke-virtual {v5}, Lx3;->q()Lwu;
+    :catchall_2
+    move-exception p0
 
     .line 306
+    goto :goto_9
+
     .line 307
+    :cond_c
+    monitor-exit v8
+
     .line 308
-    move-result-object v5
+    :goto_8
+    new-instance v8, Lcom/google/android/gms/common/xwzp;
 
     .line 309
-    invoke-interface {v5, v6}, Lwu;->h(Lxd;)V
-
     .line 310
+    invoke-direct {v8}, Ljava/lang/Object;-><init>()V
+
     .line 311
     .line 312
-    :cond_8
-    iget-object v0, v0, Lr01;->nvkl:Ljava/util/ArrayList;
-
     .line 313
-    .line 314
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
+    .line 314
     .line 315
     .line 316
-    .line 317
-    move-result v5
+    sput-object v8, Lcom/google/android/gms/common/xwzp;->xwzp:Lcom/google/android/gms/common/xwzp;
+    :try_end_b
+    .catchall {:try_start_b .. :try_end_b} :catchall_3
 
+    .line 317
     .line 318
-    :goto_3
-    if-ge v2, v5, :cond_9
+    goto :goto_a
 
     .line 319
+    :catchall_3
+    move-exception p0
+
     .line 320
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    goto/16 :goto_f
 
     .line 321
     .line 322
+    :goto_9
+    :try_start_c
+    monitor-exit v8
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_2
+
     .line 323
-    move-result-object v6
+    :try_start_d
+    throw p0
 
     .line 324
-    check-cast v6, Lsc3;
+    :cond_d
+    :goto_a
+    monitor-exit v7
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_3
 
     .line 325
-    .line 326
-    move-object/from16 v7, p1
+    invoke-static {v4}, Lcom/google/android/gms/common/xwzp;->xwzp(Landroid/content/pm/PackageInfo;)Z
 
+    .line 326
     .line 327
     .line 328
-    invoke-virtual {v6, v7}, Lsc3;->xwzp(Lhe0;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    move-result v7
 
     .line 329
+    if-nez v7, :cond_e
+
     .line 330
     .line 331
-    add-int/lit8 v2, v2, 0x1
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
     .line 332
     .line 333
-    goto :goto_3
-
     .line 334
-    :catchall_0
-    move-exception v0
+    move-result-object p0
 
     .line 335
-    goto :goto_4
+    const-string p2, " requires Google Play services, but their signature is invalid."
 
     .line 336
-    :cond_9
-    invoke-virtual {v1}, Lx3;->q()Lwu;
-
     .line 337
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
     .line 338
     .line 339
-    move-result-object v0
-
     .line 340
-    invoke-interface {v0}, Lwu;->mpow()V
+    goto/16 :goto_10
 
     .line 341
     .line 342
-    .line 343
-    invoke-virtual {v1, v3, v4}, Lx3;->N(J)V
+    :cond_e
+    if-eqz p0, :cond_f
 
+    .line 343
     .line 344
+    invoke-static {v6}, Lub3;->i(Ljava/lang/Object;)V
+
     .line 345
     .line 346
-    return-void
-
     .line 347
-    :goto_4
-    invoke-virtual {v1}, Lx3;->q()Lwu;
+    invoke-static {v6}, Lcom/google/android/gms/common/xwzp;->xwzp(Landroid/content/pm/PackageInfo;)Z
 
     .line 348
     .line 349
     .line 350
-    move-result-object v2
+    move-result v7
 
     .line 351
-    invoke-interface {v2}, Lwu;->mpow()V
+    if-nez v7, :cond_f
 
     .line 352
     .line 353
-    .line 354
-    invoke-virtual {v1, v3, v4}, Lx3;->N(J)V
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 354
     .line 355
     .line 356
+    move-result-object p0
+
     .line 357
-    throw v0
+    const-string p2, " requires Google Play Store, but its signature is invalid."
+
+    .line 358
+    .line 359
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 360
+    .line 361
+    .line 362
+    goto/16 :goto_10
+
+    .line 363
+    .line 364
+    :cond_f
+    if-eqz p0, :cond_10
+
+    .line 365
+    .line 366
+    if-eqz v6, :cond_10
+
+    .line 367
+    .line 368
+    iget-object p0, v6, Landroid/content/pm/PackageInfo;->signatures:[Landroid/content/pm/Signature;
+
+    .line 369
+    .line 370
+    aget-object p0, p0, v1
+
+    .line 371
+    .line 372
+    iget-object v6, v4, Landroid/content/pm/PackageInfo;->signatures:[Landroid/content/pm/Signature;
+
+    .line 373
+    .line 374
+    aget-object v6, v6, v1
+
+    .line 375
+    .line 376
+    invoke-virtual {p0, v6}, Landroid/content/pm/Signature;->equals(Ljava/lang/Object;)Z
+
+    .line 377
+    .line 378
+    .line 379
+    move-result p0
+
+    .line 380
+    if-nez p0, :cond_10
+
+    .line 381
+    .line 382
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 383
+    .line 384
+    .line 385
+    move-result-object p0
+
+    .line 386
+    const-string p2, " requires Google Play Store, but its signature doesn\'t match that of Google Play services."
+
+    .line 387
+    .line 388
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 389
+    .line 390
+    .line 391
+    goto :goto_10
+
+    .line 392
+    :cond_10
+    iget p0, v4, Landroid/content/pm/PackageInfo;->versionCode:I
+
+    .line 393
+    .line 394
+    const/4 v5, -0x1
+
+    .line 395
+    if-ne p0, v5, :cond_11
+
+    .line 396
+    .line 397
+    move v6, v5
+
+    .line 398
+    goto :goto_b
+
+    .line 399
+    :cond_11
+    div-int/lit16 v6, p0, 0x3e8
+
+    .line 400
+    .line 401
+    :goto_b
+    if-ne p2, v5, :cond_12
+
+    .line 402
+    .line 403
+    goto :goto_c
+
+    .line 404
+    :cond_12
+    div-int/lit16 v5, p2, 0x3e8
+
+    .line 405
+    .line 406
+    :goto_c
+    if-ge v6, v5, :cond_13
+
+    .line 407
+    .line 408
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 409
+    .line 410
+    .line 411
+    move-result-object v2
+
+    .line 412
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    .line 413
+    .line 414
+    .line 415
+    move-result v2
+
+    .line 416
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 417
+    .line 418
+    .line 419
+    move-result-object p2
+
+    .line 420
+    add-int/lit8 v2, v2, 0x31
+
+    .line 421
+    .line 422
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    .line 423
+    .line 424
+    .line 425
+    move-result p2
+
+    .line 426
+    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 427
+    .line 428
+    .line 429
+    move-result-object p0
+
+    .line 430
+    add-int/2addr v2, p2
+
+    .line 431
+    add-int/lit8 v2, v2, 0xb
+
+    .line 432
+    .line 433
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    .line 434
+    .line 435
+    .line 436
+    move-result p0
+
+    .line 437
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    .line 438
+    .line 439
+    add-int/2addr v2, p0
+
+    .line 440
+    invoke-direct {p2, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 441
+    .line 442
+    .line 443
+    const/4 v5, 0x2
+
+    .line 444
+    goto :goto_10
+
+    .line 445
+    :cond_13
+    iget-object p0, v4, Landroid/content/pm/PackageInfo;->applicationInfo:Landroid/content/pm/ApplicationInfo;
+
+    .line 446
+    .line 447
+    if-nez p0, :cond_14
+
+    .line 448
+    .line 449
+    :try_start_e
+    const-string p0, "com.google.android.gms"
+
+    .line 450
+    .line 451
+    invoke-virtual {v3, p0, v1}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
+    .line 452
+    .line 453
+    .line 454
+    move-result-object p0
+    :try_end_e
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_e .. :try_end_e} :catch_2
+
+    .line 455
+    goto :goto_e
+
+    .line 456
+    :catch_2
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 457
+    .line 458
+    .line 459
+    move-result-object p0
+
+    .line 460
+    const-string p2, " requires Google Play services, but they\'re missing when getting application info."
+
+    .line 461
+    .line 462
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 463
+    .line 464
+    .line 465
+    :goto_d
+    move v5, v0
+
+    .line 466
+    goto :goto_10
+
+    .line 467
+    :cond_14
+    :goto_e
+    iget-boolean p0, p0, Landroid/content/pm/ApplicationInfo;->enabled:Z
+
+    .line 468
+    .line 469
+    if-nez p0, :cond_15
+
+    .line 470
+    .line 471
+    const/4 v5, 0x3
+
+    .line 472
+    goto :goto_10
+
+    .line 473
+    :cond_15
+    move v5, v1
+
+    .line 474
+    goto :goto_10
+
+    .line 475
+    :goto_f
+    :try_start_f
+    monitor-exit v7
+    :try_end_f
+    .catchall {:try_start_f .. :try_end_f} :catchall_3
+
+    .line 476
+    throw p0
+
+    .line 477
+    :catch_3
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 478
+    .line 479
+    .line 480
+    move-result-object p0
+
+    .line 481
+    const-string p2, " requires Google Play services, but they are missing."
+
+    .line 482
+    .line 483
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 484
+    .line 485
+    .line 486
+    goto :goto_d
+
+    .line 487
+    :goto_10
+    const/16 p0, 0x12
+
+    .line 488
+    .line 489
+    if-ne v5, p0, :cond_16
+
+    .line 490
+    .line 491
+    goto :goto_11
+
+    .line 492
+    :cond_16
+    if-ne v5, v0, :cond_19
+
+    .line 493
+    .line 494
+    const-string p2, "com.google.android.gms"
+
+    .line 495
+    .line 496
+    :try_start_10
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    .line 497
+    .line 498
+    .line 499
+    move-result-object v2
+
+    .line 500
+    invoke-virtual {v2}, Landroid/content/pm/PackageManager;->getPackageInstaller()Landroid/content/pm/PackageInstaller;
+
+    .line 501
+    .line 502
+    .line 503
+    move-result-object v2
+
+    .line 504
+    invoke-virtual {v2}, Landroid/content/pm/PackageInstaller;->getAllSessions()Ljava/util/List;
+
+    .line 505
+    .line 506
+    .line 507
+    move-result-object v2
+    :try_end_10
+    .catch Ljava/lang/Exception; {:try_start_10 .. :try_end_10} :catch_4
+
+    .line 508
+    invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 509
+    .line 510
+    .line 511
+    move-result-object v2
+
+    .line 512
+    :cond_17
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 513
+    .line 514
+    .line 515
+    move-result v3
+
+    .line 516
+    if-eqz v3, :cond_18
+
+    .line 517
+    .line 518
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 519
+    .line 520
+    .line 521
+    move-result-object v3
+
+    .line 522
+    check-cast v3, Landroid/content/pm/PackageInstaller$SessionInfo;
+
+    .line 523
+    .line 524
+    invoke-virtual {v3}, Landroid/content/pm/PackageInstaller$SessionInfo;->getAppPackageName()Ljava/lang/String;
+
+    .line 525
+    .line 526
+    .line 527
+    move-result-object v3
+
+    .line 528
+    invoke-virtual {p2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 529
+    .line 530
+    .line 531
+    move-result v3
+
+    .line 532
+    if-eqz v3, :cond_17
+
+    .line 533
+    .line 534
+    goto :goto_11
+
+    .line 535
+    :cond_18
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    .line 536
+    .line 537
+    .line 538
+    move-result-object p1
+
+    .line 539
+    const/16 v0, 0x2000
+
+    .line 540
+    .line 541
+    :try_start_11
+    invoke-virtual {p1, p2, v0}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
+    .line 542
+    .line 543
+    .line 544
+    move-result-object p1
+
+    .line 545
+    iget-boolean p1, p1, Landroid/content/pm/ApplicationInfo;->enabled:Z
+    :try_end_11
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_11 .. :try_end_11} :catch_4
+
+    .line 546
+    .line 547
+    move v0, p1
+
+    .line 548
+    goto :goto_11
+
+    .line 549
+    :catch_4
+    :cond_19
+    move v0, v1
+
+    .line 550
+    :goto_11
+    if-eqz v0, :cond_1a
+
+    .line 551
+    .line 552
+    return p0
+
+    .line 553
+    :cond_1a
+    return v5
+
+    .line 554
+    :cond_1b
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    .line 555
+    .line 556
+    invoke-direct {p0}, Ljava/lang/IllegalArgumentException;-><init>()V
+
+    .line 557
+    .line 558
+    .line 559
+    throw p0
+.end method
+
+.method public xwzp(ILandroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+    .locals 2
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    const-string v0, "com.google.android.gms"
+
+    .line 3
+    .line 4
+    if-eq p1, p0, :cond_1
+
+    .line 5
+    .line 6
+    const/4 p0, 0x2
+
+    .line 7
+    if-eq p1, p0, :cond_1
+
+    .line 8
+    .line 9
+    const/4 p0, 0x3
+
+    .line 10
+    const/4 p2, 0x0
+
+    .line 11
+    if-eq p1, p0, :cond_0
+
+    .line 12
+    .line 13
+    return-object p2
+
+    .line 14
+    :cond_0
+    const-string p0, "package"
+
+    .line 15
+    .line 16
+    invoke-static {p0, v0, p2}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p0
+
+    .line 20
+    new-instance p1, Landroid/content/Intent;
+
+    .line 21
+    .line 22
+    const-string p2, "android.settings.APPLICATION_DETAILS_SETTINGS"
+
+    .line 23
+    .line 24
+    invoke-direct {p1, p2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    .line 28
+    .line 29
+    .line 30
+    return-object p1
+
+    .line 31
+    :cond_1
+    if-eqz p2, :cond_3
+
+    .line 32
+    .line 33
+    invoke-static {p2}, Ltk1;->z(Landroid/content/Context;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p0
+
+    .line 37
+    if-nez p0, :cond_2
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :cond_2
+    new-instance p0, Landroid/content/Intent;
+
+    .line 41
+    .line 42
+    const-string p1, "com.google.android.clockwork.home.UPDATE_ANDROID_WEAR_ACTION"
+
+    .line 43
+    .line 44
+    invoke-direct {p0, p1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    const-string p1, "com.google.android.wearable.app"
+
+    .line 48
+    .line 49
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 50
+    .line 51
+    .line 52
+    return-object p0
+
+    .line 53
+    :cond_3
+    :goto_0
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    .line 54
+    .line 55
+    const-string p1, "gcore_"
+
+    .line 56
+    .line 57
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 58
+    .line 59
+    .line 60
+    sget p1, Lr01;->xwzp:I
+
+    .line 61
+    .line 62
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 63
+    .line 64
+    .line 65
+    const-string p1, "-"
+
+    .line 66
+    .line 67
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 68
+    .line 69
+    .line 70
+    invoke-static {p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 71
+    .line 72
+    .line 73
+    move-result v1
+
+    .line 74
+    if-nez v1, :cond_4
+
+    .line 75
+    .line 76
+    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 77
+    .line 78
+    .line 79
+    :cond_4
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 80
+    .line 81
+    .line 82
+    if-eqz p2, :cond_5
+
+    .line 83
+    .line 84
+    invoke-virtual {p2}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object p3
+
+    .line 88
+    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 89
+    .line 90
+    .line 91
+    :cond_5
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 92
+    .line 93
+    .line 94
+    if-eqz p2, :cond_6
+
+    .line 95
+    .line 96
+    :try_start_0
+    invoke-static {p2}, Lcm3;->xwzp(Landroid/content/Context;)Lz41;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object p1
+
+    .line 100
+    invoke-virtual {p2}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object p2
+
+    .line 104
+    iget-object p1, p1, Lz41;->xwzp:Landroid/content/Context;
+
+    .line 105
+    .line 106
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    .line 107
+    .line 108
+    .line 109
+    move-result-object p1
+
+    .line 110
+    const/4 p3, 0x0
+
+    .line 111
+    invoke-virtual {p1, p2, p3}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+
+    .line 112
+    .line 113
+    .line 114
+    move-result-object p1
+
+    .line 115
+    iget p1, p1, Landroid/content/pm/PackageInfo;->versionCode:I
+
+    .line 116
+    .line 117
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    :try_end_0
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 118
+    .line 119
+    .line 120
+    :catch_0
+    :cond_6
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-object p0
+
+    .line 124
+    new-instance p1, Landroid/content/Intent;
+
+    .line 125
+    .line 126
+    const-string p2, "android.intent.action.VIEW"
+
+    .line 127
+    .line 128
+    invoke-direct {p1, p2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    .line 129
+    .line 130
+    .line 131
+    const-string p2, "market://details"
+
+    .line 132
+    .line 133
+    invoke-static {p2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    .line 134
+    .line 135
+    .line 136
+    move-result-object p2
+
+    .line 137
+    invoke-virtual {p2}, Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;
+
+    .line 138
+    .line 139
+    .line 140
+    move-result-object p2
+
+    .line 141
+    const-string p3, "id"
+
+    .line 142
+    .line 143
+    invoke-virtual {p2, p3, v0}, Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object p2
+
+    .line 147
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 148
+    .line 149
+    .line 150
+    move-result p3
+
+    .line 151
+    if-nez p3, :cond_7
+
+    .line 152
+    .line 153
+    const-string p3, "pcampaignid"
+
+    .line 154
+    .line 155
+    invoke-virtual {p2, p3, p0}, Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    .line 156
+    .line 157
+    .line 158
+    :cond_7
+    invoke-virtual {p2}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
+
+    .line 159
+    .line 160
+    .line 161
+    move-result-object p0
+
+    .line 162
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    .line 163
+    .line 164
+    .line 165
+    const-string p0, "com.android.vending"
+
+    .line 166
+    .line 167
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 168
+    .line 169
+    .line 170
+    const/high16 p0, 0x80000
+
+    .line 171
+    .line 172
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 173
+    .line 174
+    .line 175
+    return-object p1
 .end method

@@ -1,15 +1,15 @@
 .class public final Lam;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Llw1;
+.implements Lix1;
 
 
 # static fields
-.field public static final nvkl:Lol0;
+.field public static final nvkl:Lgm0;
 
-.field public static final rqym:Lol0;
+.field public static final rqym:Lgm0;
 
 .field public static final xwzp:Lam;
 
@@ -32,11 +32,11 @@
 
     .line 7
     .line 8
-    const-string v0, "networkType"
+    const-string v0, "clientType"
 
     .line 9
     .line 10
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
+    invoke-static {v0}, Lgm0;->xwzp(Ljava/lang/String;)Lgm0;
 
     .line 11
     .line 12
@@ -44,15 +44,15 @@
     move-result-object v0
 
     .line 14
-    sput-object v0, Lam;->rqym:Lol0;
+    sput-object v0, Lam;->rqym:Lgm0;
 
     .line 15
     .line 16
-    const-string v0, "mobileSubtype"
+    const-string v0, "androidClientInfo"
 
     .line 17
     .line 18
-    invoke-static {v0}, Lol0;->xwzp(Ljava/lang/String;)Lol0;
+    invoke-static {v0}, Lgm0;->xwzp(Ljava/lang/String;)Lgm0;
 
     .line 19
     .line 20
@@ -60,7 +60,7 @@
     move-result-object v0
 
     .line 22
-    sput-object v0, Lam;->nvkl:Lol0;
+    sput-object v0, Lam;->nvkl:Lgm0;
 
     .line 23
     .line 24
@@ -73,50 +73,55 @@
     .locals 1
 
     .line 1
-    check-cast p1, Lzu1;
+    check-cast p1, Lgy;
 
     .line 2
     .line 3
-    check-cast p2, Lmw1;
+    check-cast p2, Ljx1;
 
     .line 4
     .line 5
     move-object p0, p1
 
     .line 6
-    check-cast p0, Lhn;
+    check-cast p0, Ldn;
 
     .line 7
     .line 8
-    iget-object p0, p0, Lhn;->xwzp:Lyu1;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
     .line 10
-    sget-object v0, Lam;->rqym:Lol0;
-
     .line 11
-    .line 12
-    invoke-interface {p2, v0, p0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    sget-object p0, Lfy;->cjea:Lfy;
 
+    .line 12
     .line 13
+    sget-object v0, Lam;->rqym:Lgm0;
+
     .line 14
     .line 15
-    check-cast p1, Lhn;
+    invoke-interface {p2, v0, p0}, Ljx1;->xwzp(Lgm0;Ljava/lang/Object;)Ljx1;
 
     .line 16
     .line 17
-    iget-object p0, p1, Lhn;->rqym:Lxu1;
-
     .line 18
+    check-cast p1, Ldn;
+
     .line 19
-    sget-object p1, Lam;->nvkl:Lol0;
-
     .line 20
-    .line 21
-    invoke-interface {p2, p1, p0}, Lmw1;->xwzp(Lol0;Ljava/lang/Object;)Lmw1;
+    iget-object p0, p1, Ldn;->xwzp:Lan;
 
+    .line 21
     .line 22
+    sget-object p1, Lam;->nvkl:Lgm0;
+
     .line 23
     .line 24
+    invoke-interface {p2, p1, p0}, Ljx1;->xwzp(Lgm0;Ljava/lang/Object;)Ljx1;
+
+    .line 25
+    .line 26
+    .line 27
     return-void
 .end method

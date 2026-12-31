@@ -1,6 +1,6 @@
 .class public final Leu/toneiv/ubktouch/ui/settings/xwzp;
-.super Lqu0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lmv0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -18,7 +18,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lqu0;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;)V
+    invoke-direct {p0, p2}, Lmv0;-><init>(Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;)V
 
     .line 4
     .line 5

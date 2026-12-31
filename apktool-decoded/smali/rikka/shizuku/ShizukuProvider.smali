@@ -1,6 +1,6 @@
 .class public Lrikka/shizuku/ShizukuProvider;
 .super Landroid/content/ContentProvider;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
@@ -42,14 +42,14 @@
 
     .line 8
     :cond_0
-    new-instance v1, Lk2;
+    new-instance v1, Lm2;
 
     .line 9
     .line 10
     const/4 v2, 0x1
 
     .line 11
-    invoke-direct {v1, v2}, Lk2;-><init>(I)V
+    invoke-direct {v1, v2}, Lm2;-><init>(I)V
 
     .line 12
     .line 13
@@ -79,7 +79,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-static {p0, v1, v2}, Ltt2;->b(Landroid/content/Context;Lk2;Landroid/content/IntentFilter;)V
+    invoke-static {p0, v1, v2}, Lbk2;->a(Landroid/content/Context;Lm2;Landroid/content/IntentFilter;)V
 
     .line 28
     .line 29
@@ -295,7 +295,7 @@
 
     .line 17
     .line 18
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -308,7 +308,7 @@
 
     .line 23
     .line 24
-    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -320,7 +320,7 @@
     .locals 3
 
     .line 1
-    sget-boolean p2, Lel2;->xwzp:Z
+    sget-boolean p2, Lhm2;->xwzp:Z
 
     .line 2
     .line 3
@@ -640,7 +640,7 @@
     .locals 7
 
     .line 1
-    sget-boolean v0, Lel2;->xwzp:Z
+    sget-boolean v0, Lhm2;->xwzp:Z
 
     .line 2
     .line 3
@@ -667,7 +667,7 @@
     move-result-object p0
 
     .line 14
-    sget-object v0, Lr13;->xwzp:Ljava/util/HashMap;
+    sget-object v0, Lx23;->xwzp:Ljava/util/HashMap;
 
     .line 15
     .line 16
@@ -695,7 +695,7 @@
     .line 26
     .line 27
     :try_start_0
-    sget-object v5, Lr13;->rqym:Ljava/lang/reflect/Method;
+    sget-object v5, Lx23;->rqym:Ljava/lang/reflect/Method;
 
     .line 28
     .line 29
@@ -882,7 +882,7 @@
     .line 109
     .line 110
     .line 111
-    sput-boolean v1, Lel2;->xwzp:Z
+    sput-boolean v1, Lhm2;->xwzp:Z
 
     .line 112
     .line 113
@@ -890,7 +890,7 @@
 
     .line 114
     :cond_3
-    sput-boolean v0, Lel2;->xwzp:Z
+    sput-boolean v0, Lhm2;->xwzp:Z
 
     .line 115
     .line 116

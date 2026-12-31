@@ -1,33 +1,26 @@
-.class public abstract Llk3;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-
-# static fields
-.field public static final xwzp:Ljava/util/concurrent/atomic/AtomicReference;
+.class public final Llk3;
+.super Lkk3;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+    invoke-direct {p0}, Lkk3;-><init>()V
 
     .line 2
     .line 3
-    sget-object v1, Lvj2;->r:Lkk3;
-
     .line 4
+    return-void
+.end method
+
+.method public constructor <init>(Lyk3;)V
+    .locals 0
+
     .line 5
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p0, p1}, Lkk3;-><init>(Lyk3;)V
 
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Llk3;->xwzp:Ljava/util/concurrent/atomic/AtomicReference;
-
-    .line 9
-    .line 10
     return-void
 .end method

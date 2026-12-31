@@ -1,118 +1,144 @@
-.class public final Ld61;
-.super Landroid/view/inputmethod/InputConnectionWrapper;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final enum Ld61;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final synthetic xwzp:Ln7;
+# static fields
+.field public static final enum a:Ld61;
+
+.field public static final synthetic b:[Ld61;
+
+.field public static final enum cjea:Ld61;
+
+.field public static final enum mpow:Ld61;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/inputmethod/InputConnection;Ln7;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    iput-object p2, p0, Ld61;->xwzp:Ln7;
+    new-instance v0, Ld61;
 
     .line 2
     .line 3
-    const/4 p2, 0x0
+    const-string v1, "Yes"
 
     .line 4
-    invoke-direct {p0, p1, p2}, Landroid/view/inputmethod/InputConnectionWrapper;-><init>(Landroid/view/inputmethod/InputConnection;Z)V
-
     .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
-
-
-# virtual methods
-.method public final commitContent(Landroid/view/inputmethod/InputContentInfo;ILandroid/os/Bundle;)Z
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    if-nez p1, :cond_0
-
-    .line 3
-    .line 4
-    goto :goto_0
-
-    .line 5
-    :cond_0
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    const/16 v2, 0x19
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    if-ge v1, v2, :cond_1
+    sput-object v0, Ld61;->cjea:Ld61;
 
     .line 10
     .line 11
-    goto :goto_0
+    new-instance v1, Ld61;
 
     .line 12
-    :cond_1
-    new-instance v0, Lwa0;
-
     .line 13
-    .line 14
-    new-instance v1, Lf61;
+    const-string v2, "No"
 
+    .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    invoke-direct {v1, p1}, Lf61;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    const/16 v2, 0x1b
+    sput-object v1, Ld61;->mpow:Ld61;
 
     .line 20
     .line 21
-    invoke-direct {v0, v2, v1}, Lwa0;-><init>(ILjava/lang/Object;)V
+    new-instance v2, Ld61;
 
     .line 22
     .line 23
-    .line 24
-    :goto_0
-    iget-object v1, p0, Ld61;->xwzp:Ln7;
+    const-string v3, "NotInitialized"
 
+    .line 24
     .line 25
+    const/4 v4, 0x2
+
     .line 26
-    invoke-virtual {v1, v0, p2, p3}, Ln7;->g(Lwa0;ILandroid/os/Bundle;)Z
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
     .line 29
-    move-result v0
+    sput-object v2, Ld61;->a:Ld61;
 
     .line 30
-    if-eqz v0, :cond_2
-
     .line 31
+    filled-new-array {v0, v1, v2}, [Ld61;
+
     .line 32
-    const/4 p0, 0x1
-
     .line 33
-    return p0
-
     .line 34
-    :cond_2
-    invoke-super {p0, p1, p2, p3}, Landroid/view/inputmethod/InputConnectionWrapper;->commitContent(Landroid/view/inputmethod/InputContentInfo;ILandroid/os/Bundle;)Z
+    move-result-object v0
 
     .line 35
+    sput-object v0, Ld61;->b:[Ld61;
+
     .line 36
     .line 37
-    move-result p0
+    new-instance v0, Lxj0;
 
     .line 38
-    return p0
+    .line 39
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ld61;
+    .locals 1
+
+    .line 1
+    const-class v0, Ld61;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Ld61;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Ld61;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ld61;->b:[Ld61;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Ld61;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,12 +1,14 @@
-.class public abstract Lys;
+.class public final Lys;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # static fields
-.field public static final rqym:Lxs;
+.field public static final nvkl:Lxs;
 
-.field public static final xwzp:Lk20;
+.field public static final rqym:Lsy2;
+
+.field public static final synthetic xwzp:Lys;
 
 
 # direct methods
@@ -14,44 +16,49 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ld0;
+    new-instance v0, Lys;
 
     .line 2
     .line 3
-    const/16 v1, 0xd
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ld0;-><init>(I)V
-
     .line 6
+    sput-object v0, Lys;->xwzp:Lys;
+
     .line 7
     .line 8
-    new-instance v1, Lk20;
+    const/4 v0, 0x0
 
     .line 9
+    const/4 v1, 0x7
+
     .line 10
-    invoke-direct {v1, v0}, Lk20;-><init>(Lgx0;)V
+    invoke-static {v1, v0}, Lxv2;->F(ILjava/lang/Object;)Lsy2;
 
     .line 11
     .line 12
     .line 13
-    sput-object v1, Lys;->xwzp:Lk20;
+    move-result-object v0
 
     .line 14
+    sput-object v0, Lys;->rqym:Lsy2;
+
     .line 15
+    .line 16
     new-instance v0, Lxs;
 
-    .line 16
     .line 17
+    .line 18
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    .line 18
     .line 19
     .line 20
-    sput-object v0, Lys;->rqym:Lxs;
-
     .line 21
+    sput-object v0, Lys;->nvkl:Lxs;
+
     .line 22
+    .line 23
     return-void
 .end method

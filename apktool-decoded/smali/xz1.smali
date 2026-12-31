@@ -1,184 +1,77 @@
 .class public final Lxz1;
-.super Lr71;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lk02;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# instance fields
-.field public final i:Lxj2;
-
-.field public final j:Lxd;
+# static fields
+.field public static final nvkl:Lxz1;
 
 
 # direct methods
-.method public constructor <init>(Lxj2;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lxz1;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    iput-object p1, p0, Lxz1;->i:Lxj2;
+    const/4 v2, 0x1
 
     .line 5
-    .line 6
-    invoke-static {p1}, Lak2;->d(Lxj2;)Z
+    invoke-direct {v0, v1, v2, v2}, Lk02;-><init>(III)V
 
+    .line 6
     .line 7
     .line 8
+    sput-object v0, Lxz1;->nvkl:Lxz1;
+
     .line 9
-    move-result v0
-
     .line 10
-    if-nez v0, :cond_0
-
-    .line 11
-    .line 12
-    invoke-static {}, Lae;->xwzp()Lxd;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    invoke-static {v0, p1}, Lxd;->rqym(Lxd;Lxj2;)V
-
-    .line 17
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 21
-    :goto_0
-    iput-object v0, p0, Lxz1;->j:Lxd;
-
-    .line 22
-    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+.method public final xwzp(Lnz0;Lvk;Luw2;Lwh2;Ll02;)V
+    .locals 0
 
     .line 1
-    if-ne p0, p1, :cond_0
+    const/4 p0, 0x0
 
     .line 2
+    invoke-virtual {p1, p0}, Lnz0;->tfhs(I)Ljava/lang/Object;
+
     .line 3
-    goto :goto_1
-
     .line 4
-    :cond_0
-    instance-of v0, p1, Lxz1;
-
     .line 5
+    move-result-object p0
+
     .line 6
-    if-nez v0, :cond_1
+    check-cast p0, Lmz0;
 
     .line 7
     .line 8
-    goto :goto_0
+    iget-object p1, p4, Lwh2;->bgdu:Lus1;
 
     .line 9
-    :cond_1
-    check-cast p1, Lxz1;
-
     .line 10
-    .line 11
-    iget-object p1, p1, Lxz1;->i:Lxj2;
+    invoke-virtual {p1, p0}, Lus1;->rqym(Ljava/lang/Object;)V
 
+    .line 11
     .line 12
     .line 13
-    iget-object p0, p0, Lxz1;->i:Lxj2;
+    iget-object p1, p4, Lwh2;->tfhs:Lls1;
 
     .line 14
     .line 15
-    invoke-virtual {p0, p1}, Lxj2;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p0}, Lls1;->xwzp(Ljava/lang/Object;)Z
 
     .line 16
     .line 17
     .line 18
-    move-result p0
-
-    .line 19
-    if-nez p0, :cond_2
-
-    .line 20
-    .line 21
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 22
-    return p0
-
-    .line 23
-    :cond_2
-    :goto_1
-    const/4 p0, 0x1
-
-    .line 24
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lxz1;->i:Lxj2;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lxj2;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final l()Lte2;
-    .locals 4
-
-    .line 1
-    new-instance v0, Lte2;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lxz1;->i:Lxj2;
-
-    .line 4
-    .line 5
-    iget v1, p0, Lxj2;->xwzp:F
-
-    .line 6
-    .line 7
-    iget v2, p0, Lxj2;->rqym:F
-
-    .line 8
-    .line 9
-    iget v3, p0, Lxj2;->nvkl:F
-
-    .line 10
-    .line 11
-    iget p0, p0, Lxj2;->tfhs:F
-
-    .line 12
-    .line 13
-    invoke-direct {v0, v1, v2, v3, p0}, Lte2;-><init>(FFFF)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-object v0
+    return-void
 .end method

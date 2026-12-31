@@ -1,93 +1,17 @@
 .class public final Lbo2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lbo2;",
-            ">;"
-        }
-    .end annotation
-.end field
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final rqym:Lje1;
 
-.field public final b:I
-
-.field public final c:I
-
-.field public final cjea:Ljava/lang/String;
-
-.field public final d:I
-
-.field public final mpow:I
+.field public final xwzp:Lje1;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lx02;
-
-    .line 2
-    .line 3
-    const/16 v1, 0xa
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Lx02;-><init>(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lbo2;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(IIIILjava/lang/String;)V
-    .locals 1
-
-    .line 45
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 46
-    const-string v0, ""
-
-    iput-object v0, p0, Lbo2;->cjea:Ljava/lang/String;
-
-    .line 47
-    iput p1, p0, Lbo2;->mpow:I
-
-    .line 48
-    iput-object p5, p0, Lbo2;->a:Ljava/lang/String;
-
-    .line 49
-    iput p2, p0, Lbo2;->b:I
-
-    .line 50
-    iput p3, p0, Lbo2;->c:I
-
-    .line 51
-    iput p4, p0, Lbo2;->d:I
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;)V
-    .locals 1
+.method public constructor <init>(Lje1;Lje1;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -95,158 +19,95 @@
     .line 2
     .line 3
     .line 4
-    const-string v0, ""
+    iput-object p1, p0, Lbo2;->xwzp:Lje1;
 
     .line 5
     .line 6
-    iput-object v0, p0, Lbo2;->cjea:Ljava/lang/String;
+    iput-object p2, p0, Lbo2;->rqym:Lje1;
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    iput-object v0, p0, Lbo2;->cjea:Ljava/lang/String;
-
-    .line 13
-    .line 14
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v0
-
-    .line 18
-    iput v0, p0, Lbo2;->mpow:I
-
-    .line 19
-    .line 20
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    iput-object v0, p0, Lbo2;->a:Ljava/lang/String;
-
-    .line 25
-    .line 26
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    iput v0, p0, Lbo2;->b:I
-
-    .line 31
-    .line 32
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    iput v0, p0, Lbo2;->c:I
-
-    .line 37
-    .line 38
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p1
-
-    .line 42
-    iput p1, p0, Lbo2;->d:I
-
-    .line 43
-    .line 44
     return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 3
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
-
-    .line 1
-    iget-object p2, p0, Lbo2;->cjea:Ljava/lang/String;
+    iget-object v0, p0, Lbo2;->xwzp:Lje1;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {v0}, Lje1;->invoke()Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
-    iget p2, p0, Lbo2;->mpow:I
+    move-result-object v0
 
     .line 7
-    .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    iget-object p0, p0, Lbo2;->rqym:Lje1;
 
+    .line 8
     .line 9
+    invoke-virtual {p0}, Lje1;->invoke()Ljava/lang/Object;
+
     .line 10
     .line 11
-    iget-object p2, p0, Lbo2;->a:Ljava/lang/String;
-
     .line 12
+    move-result-object p0
+
     .line 13
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    new-instance v1, Ljava/lang/StringBuilder;
 
     .line 14
     .line 15
+    const-string v2, "ScrollAxisRange(value="
+
     .line 16
-    iget p2, p0, Lbo2;->b:I
-
     .line 17
-    .line 18
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 18
     .line 19
     .line 20
-    .line 21
-    iget p2, p0, Lbo2;->c:I
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 21
     .line 22
     .line 23
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    const-string v0, ", maxValue="
 
     .line 24
     .line 25
-    .line 26
-    iget p0, p0, Lbo2;->d:I
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 26
     .line 27
     .line 28
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 29
     .line 30
     .line 31
-    return-void
+    const-string p0, ", reverseScrolling=false)"
+
+    .line 32
+    .line 33
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p0
+
+    .line 40
+    return-object p0
 .end method

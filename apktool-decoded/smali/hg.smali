@@ -1,105 +1,203 @@
-.class public final Lhg;
+.class public final synthetic Lhg;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Landroid/view/Choreographer$FrameCallback;
 
 
 # instance fields
-.field public a:J
+.field public final synthetic cjea:I
 
-.field public final b:Lc12;
-
-.field public final bgdu:Lc12;
-
-.field public cjea:Lrg;
-
-.field public mpow:J
-
-.field public final nvkl:J
-
-.field public final rqym:Ljava/lang/Object;
-
-.field public final tfhs:Lex0;
-
-.field public final xwzp:Lg93;
+.field public final synthetic mpow:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;Lg93;Lrg;JLjava/lang/Object;JLex0;)V
+.method public synthetic constructor <init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 p1, 0x1
 
     .line 2
+    iput p1, p0, Lhg;->cjea:I
+
     .line 3
     .line 4
-    iput-object p2, p0, Lhg;->xwzp:Lg93;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-object p6, p0, Lhg;->rqym:Ljava/lang/Object;
+    .line 7
+    iput-object p2, p0, Lhg;->mpow:Ljava/lang/Object;
 
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Runnable;)V
+    .locals 1
+
+    .line 10
+    const/4 v0, 0x0
+
+    iput v0, p0, Lhg;->cjea:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lhg;->mpow:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final doFrame(J)V
+    .locals 3
+
+    .line 1
+    iget p1, p0, Lhg;->cjea:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lhg;->mpow:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    packed-switch p1, :pswitch_data_0
+
+    .line 6
     .line 7
     .line 8
-    iput-wide p7, p0, Lhg;->nvkl:J
+    check-cast p0, Landroid/content/Context;
 
     .line 9
     .line 10
-    iput-object p9, p0, Lhg;->tfhs:Lex0;
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 11
     .line 12
-    invoke-static {p1}, Lul2;->c(Ljava/lang/Object;)Lc12;
+    const/16 p2, 0x1c
 
     .line 13
     .line 14
-    .line 15
-    move-result-object p1
+    if-lt p1, p2, :cond_0
 
+    .line 15
     .line 16
-    iput-object p1, p0, Lhg;->bgdu:Lc12;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     .line 17
     .line 18
-    invoke-static {p3}, Lqc3;->f(Lrg;)Lrg;
-
     .line 19
-    .line 20
-    .line 21
     move-result-object p1
 
-    .line 22
-    iput-object p1, p0, Lhg;->cjea:Lrg;
+    .line 20
+    invoke-static {p1}, Ls0;->cjea(Landroid/os/Looper;)Landroid/os/Handler;
 
+    .line 21
+    .line 22
     .line 23
+    move-result-object p1
+
     .line 24
-    iput-wide p4, p0, Lhg;->mpow:J
+    goto :goto_0
 
     .line 25
+    :cond_0
+    new-instance p1, Landroid/os/Handler;
+
     .line 26
-    const-wide/high16 p1, -0x8000000000000000L
-
     .line 27
-    .line 28
-    iput-wide p1, p0, Lhg;->a:J
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
+    .line 28
     .line 29
     .line 30
-    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    move-result-object p2
 
     .line 31
-    .line 32
-    invoke-static {p1}, Lul2;->c(Ljava/lang/Object;)Lc12;
+    invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
+    .line 32
     .line 33
     .line 34
-    .line 35
-    move-result-object p1
+    :goto_0
+    new-instance p2, Ljava/util/Random;
 
+    .line 35
     .line 36
-    iput-object p1, p0, Lhg;->b:Lc12;
+    invoke-direct {p2}, Ljava/util/Random;-><init>()V
 
     .line 37
     .line 38
+    .line 39
+    const/16 v0, 0x3e8
+
+    .line 40
+    .line 41
+    const/4 v1, 0x1
+
+    .line 42
+    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v0
+
+    .line 46
+    invoke-virtual {p2, v0}, Ljava/util/Random;->nextInt(I)I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p2
+
+    .line 50
+    new-instance v0, Lxh;
+
+    .line 51
+    .line 52
+    const/4 v1, 0x2
+
+    .line 53
+    invoke-direct {v0, p0, v1}, Lxh;-><init>(Landroid/content/Context;I)V
+
+    .line 54
+    .line 55
+    .line 56
+    add-int/lit16 p2, p2, 0x1388
+
+    .line 57
+    .line 58
+    int-to-long v1, p2
+
+    .line 59
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 60
+    .line 61
+    .line 62
     return-void
+
+    .line 63
+    :pswitch_0
+    check-cast p0, Ljava/lang/Runnable;
+
+    .line 64
+    .line 65
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    .line 66
+    .line 67
+    .line 68
+    return-void
+
+    .line 69
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

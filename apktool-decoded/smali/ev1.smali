@@ -1,100 +1,74 @@
 .class public final Lev1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Lu40;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public bgdu:Z
+.field public synthetic a:Ljava/lang/Object;
 
-.field public final synthetic cjea:Lgv1;
+.field public final synthetic b:Lgv1;
 
-.field public nvkl:Lhr1;
-
-.field public rqym:I
-
-.field public tfhs:Lhr1;
-
-.field public xwzp:Lyo1;
+.field public c:I
 
 
 # direct methods
-.method public constructor <init>(Lgv1;Lyo1;ILhr1;Lhr1;Z)V
+.method public constructor <init>(Lgv1;Lu40;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lev1;->b:Lgv1;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lev1;->cjea:Lgv1;
+    invoke-direct {p0, p2}, Lu40;-><init>(Lt40;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lev1;->xwzp:Lyo1;
-
-    .line 7
-    .line 8
-    iput p3, p0, Lev1;->rqym:I
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lev1;->nvkl:Lhr1;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lev1;->tfhs:Lhr1;
-
-    .line 13
-    .line 14
-    iput-boolean p6, p0, Lev1;->bgdu:Z
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final xwzp(II)Z
-    .locals 2
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    iget-object v0, p0, Lev1;->nvkl:Lhr1;
+    iput-object p1, p0, Lev1;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget v1, p0, Lev1;->rqym:I
+    iget p1, p0, Lev1;->c:I
 
     .line 4
     .line 5
-    add-int/2addr v1, p1
+    const/high16 v0, -0x80000000
 
     .line 6
-    invoke-virtual {v0, v1}, Lhr1;->mpow(I)Ljava/lang/Object;
-
     .line 7
-    .line 8
-    .line 9
-    move-result-object p1
+    or-int/2addr p1, v0
 
+    .line 8
+    iput p1, p0, Lev1;->c:I
+
+    .line 9
     .line 10
-    check-cast p1, Lxo1;
+    const-wide/16 v1, 0x0
 
     .line 11
     .line 12
-    iget-object v0, p0, Lev1;->tfhs:Lhr1;
+    const-wide/16 v3, 0x0
 
     .line 13
     .line 14
-    iget p0, p0, Lev1;->rqym:I
+    iget-object v0, p0, Lev1;->b:Lgv1;
 
     .line 15
     .line 16
-    add-int/2addr p0, p2
+    move-object v5, p0
 
     .line 17
-    invoke-virtual {v0, p0}, Lhr1;->mpow(I)Ljava/lang/Object;
+    invoke-virtual/range {v0 .. v5}, Lgv1;->xwzp(JJLu40;)Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -102,56 +76,5 @@
     move-result-object p0
 
     .line 21
-    check-cast p0, Lxo1;
-
-    .line 22
-    .line 23
-    invoke-static {p1, p0}, Lr71;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p2
-
-    .line 27
-    if-eqz p2, :cond_0
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object p1
-
-    .line 34
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p0
-
-    .line 38
-    if-ne p1, p0, :cond_1
-
-    .line 39
-    .line 40
-    :goto_0
-    const/4 p0, 0x1
-
-    .line 41
-    return p0
-
-    .line 42
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 43
-    return p0
+    return-object p0
 .end method

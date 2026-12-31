@@ -1,221 +1,107 @@
 .class public final Lfs0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lx52;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lfs0;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:Lhs0;
+.field public cjea:Ljava/lang/String;
 
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Landroidx/preference/Preference;
+.field public mpow:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lhs0;Landroidx/preference/Preference;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p3, p0, Lfs0;->cjea:I
+    new-instance v0, Lg4;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lfs0;->a:Lhs0;
+    const/16 v1, 0x12
 
     .line 4
     .line 5
-    iput-object p2, p0, Lfs0;->mpow:Landroidx/preference/Preference;
+    invoke-direct {v0, v1}, Lg4;-><init>(I)V
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 8
+    sput-object v0, Lfs0;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 9
     .line 10
     return-void
 .end method
 
-
-# virtual methods
-.method public final bgdu(Landroidx/preference/Preference;)Z
-    .locals 5
+.method public constructor <init>(Ljava/lang/String;I)V
+    .locals 0
 
     .line 1
-    iget p1, p0, Lfs0;->cjea:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v0, 0x0
-
     .line 4
-    iget-object v1, p0, Lfs0;->mpow:Landroidx/preference/Preference;
+    iput-object p1, p0, Lfs0;->cjea:Ljava/lang/String;
 
     .line 5
     .line 6
-    const-string v2, "eu.toneiv.ubktouch.INTENT_EXTRA_PREFERENCE_TITLE"
+    iput p2, p0, Lfs0;->mpow:I
 
     .line 7
     .line 8
-    iget-object p0, p0, Lfs0;->a:Lhs0;
+    return-void
+.end method
+
+
+# virtual methods
+.method public final describeContents()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 1
+    iget-object p2, p0, Lfs0;->cjea:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget p0, p0, Lfs0;->mpow:I
+
+    .line 7
+    .line 8
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 9
     .line 10
-    packed-switch p1, :pswitch_data_0
-
     .line 11
-    .line 12
-    .line 13
-    new-instance p1, Landroid/content/Intent;
-
-    .line 14
-    .line 15
-    iget-object v3, p0, Lbx0;->i:Landroid/content/Context;
-
-    .line 16
-    .line 17
-    const-class v4, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAppsDefaultAction;
-
-    .line 18
-    .line 19
-    invoke-direct {p1, v3, v4}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {v1}, Landroidx/preference/Preference;->getTitle()Ljava/lang/CharSequence;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v1
-
-    .line 26
-    invoke-virtual {p1, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/CharSequence;)Landroid/content/Intent;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    const-string v1, "eu.toneiv.ubktouch.INTENT_EXTRA_NUM_ACTION"
-
-    .line 31
-    .line 32
-    iget v2, p0, Lhs0;->t:I
-
-    .line 33
-    .line 34
-    invoke-virtual {p1, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p1
-
-    .line 38
-    invoke-virtual {p0, p1}, Landroidx/fragment/app/e;->startActivity(Landroid/content/Intent;)V
-
-    .line 39
-    .line 40
-    .line 41
-    return v0
-
-    .line 42
-    :pswitch_0
-    new-instance p1, Landroid/content/Intent;
-
-    .line 43
-    .line 44
-    iget-object v3, p0, Lbx0;->i:Landroid/content/Context;
-
-    .line 45
-    .line 46
-    const-class v4, Leu/toneiv/ubktouch/ui/settings/ActivitySettingsChooseAction;
-
-    .line 47
-    .line 48
-    invoke-direct {p1, v3, v4}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 49
-    .line 50
-    .line 51
-    invoke-virtual {v1}, Landroidx/preference/Preference;->getTitle()Ljava/lang/CharSequence;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v1
-
-    .line 55
-    invoke-virtual {p1, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/CharSequence;)Landroid/content/Intent;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object p1
-
-    .line 59
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 60
-    .line 61
-    const-string v2, "CUSTOM_ACTION_DEFAULT_ACTION_"
-
-    .line 62
-    .line 63
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 64
-    .line 65
-    .line 66
-    iget v2, p0, Lhs0;->t:I
-
-    .line 67
-    .line 68
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 69
-    .line 70
-    .line 71
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object v1
-
-    .line 75
-    const-string v2, "eu.toneiv.ubktouch.INTENT_EXTRA_PREFERENCE_KEY"
-
-    .line 76
-    .line 77
-    invoke-virtual {p1, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-object p1
-
-    .line 81
-    const/16 v1, 0xd
-
-    .line 82
-    .line 83
-    invoke-virtual {p0, p1, v1}, Landroidx/fragment/app/e;->startActivityForResult(Landroid/content/Intent;I)V
-
-    .line 84
-    .line 85
-    .line 86
-    return v0
-
-    .line 87
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

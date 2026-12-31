@@ -44,6 +44,10 @@ Sosterrai anche lo sviluppatore. Grazie!"</item>
 • e altro…
 Sosterrai anche lo sviluppatore. Grazie!"</item>
     </plurals>
+    <plurals name="record_detected_count">
+        <item quantity="one">%d azione trovata</item>
+        <item quantity="other">%d azioni trovate</item>
+    </plurals>
     <plurals name="variant_group_count">
         <item quantity="one">%1$d versione</item>
         <item quantity="other">%1$d versioni</item>

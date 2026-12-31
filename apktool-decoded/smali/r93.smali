@@ -1,11 +1,23 @@
-.class public Lr93;
-.super Lj93;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public abstract Lr93;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/util/Iterator;
+.implements Lab1;
+
+
+# instance fields
+.field public a:I
+
+.field public cjea:[Ljava/lang/Object;
+
+.field public mpow:I
 
 
 # direct methods
 .method public constructor <init>()V
-    .locals 0
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -13,94 +25,87 @@
     .line 2
     .line 3
     .line 4
+    sget-object v0, Lq93;->bgdu:Lq93;
+
+    .line 5
+    .line 6
+    iget-object v0, v0, Lq93;->tfhs:[Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    iput-object v0, p0, Lr93;->cjea:[Ljava/lang/Object;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final nvkl(Lz91;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    check-cast p2, Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, p2}, Lz91;->i(Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final rqym(Lx91;)Ljava/lang/Object;
+.method public final hasNext()Z
     .locals 1
 
     .line 1
-    invoke-virtual {p1}, Lx91;->o()I
+    iget v0, p0, Lr93;->a:I
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
+    iget p0, p0, Lr93;->mpow:I
 
+    .line 4
     .line 5
-    const/16 v0, 0x9
+    if-ge v0, p0, :cond_0
 
     .line 6
     .line 7
-    if-ne p0, v0, :cond_0
+    const/4 p0, 0x1
 
     .line 8
-    .line 9
-    invoke-virtual {p1}, Lx91;->k()V
+    return p0
 
-    .line 10
-    .line 11
-    .line 12
+    .line 9
+    :cond_0
     const/4 p0, 0x0
 
-    .line 13
-    return-object p0
+    .line 10
+    return p0
+.end method
 
-    .line 14
-    :cond_0
-    const/16 v0, 0x8
+.method public final remove()V
+    .locals 1
 
-    .line 15
-    .line 16
-    if-ne p0, v0, :cond_1
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
-    .line 17
-    .line 18
-    invoke-virtual {p1}, Lx91;->e()Z
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
 
-    .line 19
-    .line 20
-    .line 21
-    move-result p0
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
-    .line 22
-    invoke-static {p0}, Ljava/lang/Boolean;->toString(Z)Ljava/lang/String;
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
 
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
+.method public final xwzp([Ljava/lang/Object;II)V
+    .locals 0
 
-    .line 26
-    return-object p0
+    .line 1
+    iput-object p1, p0, Lr93;->cjea:[Ljava/lang/Object;
 
-    .line 27
-    :cond_1
-    invoke-virtual {p1}, Lx91;->m()Ljava/lang/String;
+    .line 2
+    .line 3
+    iput p2, p0, Lr93;->mpow:I
 
-    .line 28
-    .line 29
-    .line 30
-    move-result-object p0
+    .line 4
+    .line 5
+    iput p3, p0, Lr93;->a:I
 
-    .line 31
-    return-object p0
+    .line 6
+    .line 7
+    return-void
 .end method

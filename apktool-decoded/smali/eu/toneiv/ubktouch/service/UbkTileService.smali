@@ -1,6 +1,6 @@
 .class public Leu/toneiv/ubktouch/service/UbkTileService;
 .super Landroid/service/quicksettings/TileService;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -34,7 +34,7 @@
     const/4 v1, 0x0
 
     .line 7
-    invoke-static {v0, v1}, Lqj1;->nvkl(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lpk1;->nvkl(Ljava/lang/String;Z)Z
 
     .line 8
     .line 9
@@ -49,7 +49,7 @@
 
     .line 13
     .line 14
-    invoke-static {p0, v1}, Lgl3;->j(Landroid/content/Context;Z)V
+    invoke-static {p0, v1}, Llm3;->k(Landroid/content/Context;Z)V
 
     .line 15
     .line 16
@@ -58,7 +58,7 @@
 
     .line 18
     :cond_0
-    invoke-static {p0, v2, v1, v1}, Lgl3;->i(Landroid/content/Context;ZZZ)V
+    invoke-static {p0, v2, v1, v1}, Llm3;->j(Landroid/content/Context;ZZZ)V
 
     .line 19
     .line 20
@@ -123,7 +123,7 @@
     const/4 v1, 0x0
 
     .line 7
-    invoke-static {v0, v1}, Lqj1;->nvkl(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lpk1;->nvkl(Ljava/lang/String;Z)Z
 
     .line 8
     .line 9
@@ -200,7 +200,7 @@
     const/4 v3, 0x0
 
     .line 10
-    invoke-static {v1, v2, v0, v3}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v1, v2, v0, v3}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 11
     .line 12
@@ -209,7 +209,7 @@
 
     .line 14
     .line 15
-    invoke-static {v0, v3}, Lqj1;->nvkl(Ljava/lang/String;Z)Z
+    invoke-static {v0, v3}, Lpk1;->nvkl(Ljava/lang/String;Z)Z
 
     .line 16
     .line 17
@@ -286,7 +286,7 @@
 
     .line 9
     .line 10
-    invoke-static {v1, v2, p0, v0}, Lr62;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
+    invoke-static {v1, v2, p0, v0}, Lo72;->O(Landroid/content/SharedPreferences$Editor;Ljava/lang/String;Ljava/lang/Object;Z)V
 
     .line 11
     .line 12

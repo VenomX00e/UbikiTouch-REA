@@ -1,407 +1,997 @@
 .class public final Lyv0;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
-
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public a:Ljava/lang/Object;
-
-.field public b:Ljava/lang/Object;
-
-.field public final synthetic cjea:I
-
-.field public mpow:Ljava/lang/Object;
+.super Law0;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public synthetic constructor <init>()V
+.method public static l(Landroid/transition/Transition;)Z
     .locals 1
 
-    .line 13
-    const/4 v0, 0x2
-
-    iput v0, p0, Lyv0;->cjea:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;Landroid/view/View;Landroid/view/View;I)V
-    .locals 0
-
     .line 1
-    iput p4, p0, Lyv0;->cjea:I
+    invoke-virtual {p0}, Landroid/transition/Transition;->getTargetIds()Ljava/util/List;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lyv0;->b:Ljava/lang/Object;
-
     .line 4
+    move-result-object v0
+
     .line 5
-    iput-object p2, p0, Lyv0;->mpow:Ljava/lang/Object;
+    invoke-static {v0}, Law0;->a(Ljava/util/List;)Z
 
     .line 6
     .line 7
-    iput-object p3, p0, Lyv0;->a:Ljava/lang/Object;
-
     .line 8
+    move-result v0
+
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    if-eqz v0, :cond_1
 
     .line 10
     .line 11
+    invoke-virtual {p0}, Landroid/transition/Transition;->getTargetNames()Ljava/util/List;
+
     .line 12
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lrp3;Ljava/lang/Object;Ljava/lang/Object;I)V
-    .locals 0
-
+    .line 13
     .line 14
-    iput p4, p0, Lyv0;->cjea:I
+    move-result-object v0
 
-    iput-object p1, p0, Lyv0;->mpow:Ljava/lang/Object;
+    .line 15
+    invoke-static {v0}, Law0;->a(Ljava/util/List;)Z
 
-    iput-object p2, p0, Lyv0;->a:Ljava/lang/Object;
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
 
-    iput-object p3, p0, Lyv0;->b:Ljava/lang/Object;
+    .line 19
+    if-eqz v0, :cond_1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Landroid/transition/Transition;->getTargetTypes()Ljava/util/List;
 
-    return-void
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    invoke-static {p0}, Law0;->a(Ljava/util/List;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    if-nez p0, :cond_0
+
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 33
+    return p0
+
+    .line 34
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    .line 35
+    return p0
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final b(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget v0, p0, Lyv0;->cjea:I
+    check-cast p1, Landroid/transition/Transition;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Landroid/transition/Transition;
 
     .line 4
     .line 5
+    check-cast p3, Landroid/transition/Transition;
+
     .line 6
-    iget-object v0, p0, Lyv0;->mpow:Ljava/lang/Object;
-
     .line 7
+    if-eqz p1, :cond_0
+
     .line 8
-    check-cast v0, Lrp3;
-
     .line 9
+    if-eqz p2, :cond_0
+
     .line 10
-    iget-object v1, p0, Lyv0;->a:Ljava/lang/Object;
-
     .line 11
+    new-instance p0, Landroid/transition/TransitionSet;
+
     .line 12
-    check-cast v1, Lv2;
-
     .line 13
-    .line 14
-    iget-object p0, p0, Lyv0;->b:Ljava/lang/Object;
+    invoke-direct {p0}, Landroid/transition/TransitionSet;-><init>()V
 
+    .line 14
     .line 15
     .line 16
-    check-cast p0, Lf2;
+    invoke-virtual {p0, p1}, Landroid/transition/TransitionSet;->addTransition(Landroid/transition/Transition;)Landroid/transition/TransitionSet;
 
     .line 17
     .line 18
-    invoke-static {v0, v1, p0}, Lrp3;->C(Lrp3;Lv2;Lf2;)V
-
     .line 19
+    move-result-object p0
+
     .line 20
+    invoke-virtual {p0, p2}, Landroid/transition/TransitionSet;->addTransition(Landroid/transition/Transition;)Landroid/transition/TransitionSet;
+
     .line 21
-    return-void
-
     .line 22
-    :pswitch_0
-    iget-object v0, p0, Lyv0;->mpow:Ljava/lang/Object;
-
     .line 23
+    move-result-object p0
+
     .line 24
-    check-cast v0, Lrp3;
+    const/4 p1, 0x1
 
     .line 25
-    .line 26
-    iget-object v1, p0, Lyv0;->a:Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroid/transition/TransitionSet;->setOrdering(I)Landroid/transition/TransitionSet;
 
+    .line 26
     .line 27
     .line 28
-    check-cast v1, Lv2;
+    move-result-object p1
 
     .line 29
+    goto :goto_0
+
     .line 30
-    iget-object p0, p0, Lyv0;->b:Ljava/lang/Object;
+    :cond_0
+    if-eqz p1, :cond_1
 
     .line 31
     .line 32
-    check-cast p0, Lk9;
+    goto :goto_0
 
     .line 33
-    .line 34
-    invoke-static {v0, v1, p0}, Lrp3;->D(Lrp3;Lv2;Lk9;)V
+    :cond_1
+    if-eqz p2, :cond_2
 
+    .line 34
     .line 35
+    move-object p1, p2
+
     .line 36
+    goto :goto_0
+
     .line 37
-    return-void
+    :cond_2
+    const/4 p1, 0x0
 
     .line 38
-    :pswitch_1
-    iget-object v0, p0, Lyv0;->mpow:Ljava/lang/Object;
+    :goto_0
+    if-eqz p3, :cond_4
 
     .line 39
     .line 40
-    check-cast v0, Lrp3;
+    new-instance p0, Landroid/transition/TransitionSet;
 
     .line 41
     .line 42
-    iget-object v1, p0, Lyv0;->a:Ljava/lang/Object;
+    invoke-direct {p0}, Landroid/transition/TransitionSet;-><init>()V
 
     .line 43
     .line 44
-    check-cast v1, Ln82;
-
     .line 45
+    if-eqz p1, :cond_3
+
     .line 46
-    iget-object p0, p0, Lyv0;->b:Ljava/lang/Object;
-
     .line 47
-    .line 48
-    check-cast p0, Lr72;
+    invoke-virtual {p0, p1}, Landroid/transition/TransitionSet;->addTransition(Landroid/transition/Transition;)Landroid/transition/TransitionSet;
 
+    .line 48
     .line 49
     .line 50
-    invoke-static {v0, v1, p0}, Lrp3;->E(Lrp3;Ln82;Lr72;)V
+    :cond_3
+    invoke-virtual {p0, p3}, Landroid/transition/TransitionSet;->addTransition(Landroid/transition/Transition;)Landroid/transition/TransitionSet;
 
     .line 51
     .line 52
     .line 53
-    return-void
+    return-object p0
 
     .line 54
-    :pswitch_2
-    :try_start_0
-    iget-object v0, p0, Lyv0;->mpow:Ljava/lang/Object;
+    :cond_4
+    return-object p1
+.end method
+
+.method public final bgdu(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    instance-of p0, p1, Landroid/transition/Transition;
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final c(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-instance p0, Landroid/transition/TransitionSet;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Landroid/transition/TransitionSet;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    if-eqz p1, :cond_0
+
+    .line 7
+    .line 8
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1}, Landroid/transition/TransitionSet;->addTransition(Landroid/transition/Transition;)Landroid/transition/TransitionSet;
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    check-cast p2, Landroid/transition/Transition;
+
+    .line 14
+    .line 15
+    invoke-virtual {p0, p2}, Landroid/transition/TransitionSet;->addTransition(Landroid/transition/Transition;)Landroid/transition/TransitionSet;
+
+    .line 16
+    .line 17
+    .line 18
+    return-object p0
+.end method
+
+.method public final cjea(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Landroid/transition/Transition;->clone()Landroid/transition/Transition;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public final d(Ljava/lang/Object;Landroid/view/View;Ljava/util/ArrayList;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 2
+    .line 3
+    new-instance p0, Lvv0;
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p2, p3}, Lvv0;-><init>(Landroid/view/View;Ljava/util/ArrayList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1, p0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final e(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/ArrayList;Ljava/lang/Object;Ljava/util/ArrayList;)V
+    .locals 6
+
+    .line 1
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 2
+    .line 3
+    new-instance v0, Lwv0;
+
+    .line 4
+    .line 5
+    move-object v1, p0
+
+    .line 6
+    move-object v2, p2
+
+    .line 7
+    move-object v3, p3
+
+    .line 8
+    move-object v4, p4
+
+    .line 9
+    move-object v5, p5
+
+    .line 10
+    invoke-direct/range {v0 .. v5}, Lwv0;-><init>(Lyv0;Ljava/lang/Object;Ljava/util/ArrayList;Ljava/lang/Object;Ljava/util/ArrayList;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p1, v0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public final f(Landroid/view/View;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    check-cast p2, Landroid/transition/Transition;
+
+    .line 4
+    .line 5
+    new-instance p0, Landroid/graphics/Rect;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Landroid/graphics/Rect;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p0, p1}, Law0;->mpow(Landroid/graphics/Rect;Landroid/view/View;)V
+
+    .line 11
+    .line 12
+    .line 13
+    new-instance p1, Luv0;
+
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    invoke-direct {p1, v0, p0}, Luv0;-><init>(ILandroid/graphics/Rect;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p2, p1}, Landroid/transition/Transition;->setEpicenterCallback(Landroid/transition/Transition$EpicenterCallback;)V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_0
+    return-void
+.end method
+
+.method public final g(Ljava/lang/Object;Landroid/graphics/Rect;)V
+    .locals 1
+
+    .line 1
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 2
+    .line 3
+    new-instance p0, Luv0;
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    invoke-direct {p0, v0, p2}, Luv0;-><init>(ILandroid/graphics/Rect;)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p1, p0}, Landroid/transition/Transition;->setEpicenterCallback(Landroid/transition/Transition$EpicenterCallback;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final h(Ljava/lang/Object;Lwu;Lyq3;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 2
+    .line 3
+    new-instance p0, Lxv0;
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p3}, Lxv0;-><init>(Lyq3;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1, p0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final i(Ljava/lang/Object;Landroid/view/View;Ljava/util/ArrayList;)V
+    .locals 4
+
+    .line 1
+    check-cast p1, Landroid/transition/TransitionSet;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/transition/Transition;->getTargets()Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-interface {v0}, Ljava/util/List;->clear()V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p3}, Ljava/util/ArrayList;->size()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    const/4 v2, 0x0
+
+    .line 15
+    :goto_0
+    if-ge v2, v1, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {p3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v3
+
+    .line 21
+    check-cast v3, Landroid/view/View;
+
+    .line 22
+    .line 23
+    invoke-static {v0, v3}, Law0;->tfhs(Ljava/util/List;Landroid/view/View;)V
+
+    .line 24
+    .line 25
+    .line 26
+    add-int/lit8 v2, v2, 0x1
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_0
+    invoke-interface {v0, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {p3, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-virtual {p0, p1, p3}, Lyv0;->rqym(Ljava/lang/Object;Ljava/util/ArrayList;)V
+
+    .line 36
+    .line 37
+    .line 38
+    return-void
+.end method
+
+.method public final j(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+    .locals 1
+
+    .line 1
+    check-cast p1, Landroid/transition/TransitionSet;
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Landroid/transition/Transition;->getTargets()Ljava/util/List;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-interface {v0}, Ljava/util/List;->clear()V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p1}, Landroid/transition/Transition;->getTargets()Ljava/util/List;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    invoke-interface {v0, p3}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p0, p1, p2, p3}, Lyv0;->m(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_0
+    return-void
+.end method
+
+.method public final k(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p0, 0x0
+
+    .line 4
+    return-object p0
+
+    .line 5
+    :cond_0
+    new-instance p0, Landroid/transition/TransitionSet;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Landroid/transition/TransitionSet;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, p1}, Landroid/transition/TransitionSet;->addTransition(Landroid/transition/Transition;)Landroid/transition/TransitionSet;
+
+    .line 13
+    .line 14
+    .line 15
+    return-object p0
+.end method
+
+.method public final m(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+    .locals 3
+
+    .line 1
+    check-cast p1, Landroid/transition/Transition;
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Landroid/transition/TransitionSet;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    check-cast p1, Landroid/transition/TransitionSet;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Landroid/transition/TransitionSet;->getTransitionCount()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    :goto_0
+    if-ge v1, v0, :cond_3
+
+    .line 15
+    .line 16
+    invoke-virtual {p1, v1}, Landroid/transition/TransitionSet;->getTransitionAt(I)Landroid/transition/Transition;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v2
+
+    .line 20
+    invoke-virtual {p0, v2, p2, p3}, Lyv0;->m(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 21
+    .line 22
+    .line 23
+    add-int/lit8 v1, v1, 0x1
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_0
+    invoke-static {p1}, Lyv0;->l(Landroid/transition/Transition;)Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p0
+
+    .line 30
+    if-nez p0, :cond_3
+
+    .line 31
+    .line 32
+    invoke-virtual {p1}, Landroid/transition/Transition;->getTargets()Ljava/util/List;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    if-eqz p0, :cond_3
+
+    .line 37
+    .line 38
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v0
+
+    .line 42
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v2
+
+    .line 46
+    if-ne v0, v2, :cond_3
+
+    .line 47
+    .line 48
+    invoke-interface {p0, p2}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result p0
+
+    .line 52
+    if-eqz p0, :cond_3
+
+    .line 53
+    .line 54
+    if-nez p3, :cond_1
 
     .line 55
     .line 56
-    check-cast v0, Llp0;
+    move p0, v1
 
     .line 57
+    goto :goto_1
+
     .line 58
-    invoke-virtual {v0}, Llp0;->call()Ljava/lang/Object;
+    :cond_1
+    invoke-virtual {p3}, Ljava/util/ArrayList;->size()I
 
     .line 59
     .line 60
     .line 61
-    move-result-object v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    move-result p0
 
     .line 62
-    goto :goto_0
+    :goto_1
+    if-ge v1, p0, :cond_2
 
     .line 63
-    :catch_0
-    const/4 v0, 0x0
-
     .line 64
-    :goto_0
-    iget-object v1, p0, Lyv0;->a:Ljava/lang/Object;
+    invoke-virtual {p3, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 65
     .line 66
-    check-cast v1, Lmp0;
-
     .line 67
+    move-result-object v0
+
     .line 68
-    iget-object p0, p0, Lyv0;->b:Ljava/lang/Object;
+    check-cast v0, Landroid/view/View;
 
     .line 69
     .line 70
-    check-cast p0, Landroid/os/Handler;
+    invoke-virtual {p1, v0}, Landroid/transition/Transition;->addTarget(Landroid/view/View;)Landroid/transition/Transition;
 
     .line 71
     .line 72
-    new-instance v2, Lup3;
-
     .line 73
-    .line 74
-    const/16 v3, 0xc
+    add-int/lit8 v1, v1, 0x1
 
+    .line 74
     .line 75
+    goto :goto_1
+
     .line 76
-    invoke-direct {v2, v1, v3, v0}, Lup3;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    :cond_2
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
 
     .line 77
     .line 78
     .line 79
-    invoke-virtual {p0, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    move-result p0
 
     .line 80
+    add-int/lit8 p0, p0, -0x1
+
     .line 81
     .line 82
-    return-void
+    :goto_2
+    if-ltz p0, :cond_3
 
     .line 83
-    :pswitch_3
-    iget-object v0, p0, Lyv0;->mpow:Ljava/lang/Object;
-
     .line 84
-    .line 85
-    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
+    .line 85
     .line 86
     .line 87
-    iget-object v1, p0, Lyv0;->b:Ljava/lang/Object;
+    move-result-object p3
 
     .line 88
+    check-cast p3, Landroid/view/View;
+
     .line 89
-    check-cast v1, Lj11;
-
     .line 90
-    .line 91
-    iget-object v2, p0, Lyv0;->a:Ljava/lang/Object;
+    invoke-virtual {p1, p3}, Landroid/transition/Transition;->removeTarget(Landroid/view/View;)Landroid/transition/Transition;
 
+    .line 91
     .line 92
     .line 93
-    check-cast v2, Landroid/view/View;
+    add-int/lit8 p0, p0, -0x1
 
     .line 94
     .line 95
-    if-eqz v2, :cond_1
+    goto :goto_2
 
     .line 96
-    .line 97
-    iget-object v3, v1, Lj11;->b:Landroid/widget/OverScroller;
+    :cond_3
+    return-void
+.end method
 
-    .line 98
-    .line 99
-    if-eqz v3, :cond_1
+.method public final nvkl(Landroid/view/ViewGroup;Ljava/lang/Object;)V
+    .locals 0
 
-    .line 100
-    .line 101
-    invoke-virtual {v3}, Landroid/widget/OverScroller;->computeScrollOffset()Z
+    .line 1
+    check-cast p2, Landroid/transition/Transition;
 
-    .line 102
-    .line 103
-    .line 104
-    move-result v3
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Landroid/transition/TransitionManager;->beginDelayedTransition(Landroid/view/ViewGroup;Landroid/transition/Transition;)V
 
-    .line 105
-    if-eqz v3, :cond_0
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 106
-    .line 107
-    iget-object v3, v1, Lj11;->b:Landroid/widget/OverScroller;
+.method public final rqym(Ljava/lang/Object;Ljava/util/ArrayList;)V
+    .locals 3
 
-    .line 108
-    .line 109
-    invoke-virtual {v3}, Landroid/widget/OverScroller;->getCurrY()I
+    .line 1
+    check-cast p1, Landroid/transition/Transition;
 
-    .line 110
-    .line 111
-    .line 112
-    move-result v3
+    .line 2
+    .line 3
+    if-nez p1, :cond_0
 
-    .line 113
-    invoke-virtual {v1, v0, v2, v3}, Lj11;->t(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)V
+    .line 4
+    .line 5
+    goto :goto_2
 
-    .line 114
-    .line 115
-    .line 116
-    invoke-virtual {v2, p0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
-
-    .line 117
-    .line 118
-    .line 119
-    goto :goto_1
-
-    .line 120
+    .line 6
     :cond_0
-    check-cast v1, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;
+    instance-of v0, p1, Landroid/transition/TransitionSet;
 
-    .line 121
-    .line 122
-    check-cast v2, Lcom/google/android/material/appbar/AppBarLayout;
+    .line 7
+    .line 8
+    const/4 v1, 0x0
 
-    .line 123
-    .line 124
-    invoke-virtual {v1, v0, v2}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->z(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Lcom/google/android/material/appbar/AppBarLayout;)V
+    .line 9
+    if-eqz v0, :cond_1
 
-    .line 125
-    .line 126
-    .line 127
-    iget-boolean p0, v2, Lcom/google/android/material/appbar/AppBarLayout;->j:Z
+    .line 10
+    .line 11
+    check-cast p1, Landroid/transition/TransitionSet;
 
-    .line 128
-    .line 129
-    if-eqz p0, :cond_1
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Landroid/transition/TransitionSet;->getTransitionCount()I
 
-    .line 130
-    .line 131
-    invoke-static {v0}, Lcom/google/android/material/appbar/AppBarLayout$BaseBehavior;->w(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)Landroid/view/View;
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
 
-    .line 132
-    .line 133
-    .line 134
-    move-result-object p0
+    .line 17
+    :goto_0
+    if-ge v1, v0, :cond_2
 
-    .line 135
-    invoke-virtual {v2, p0}, Lcom/google/android/material/appbar/AppBarLayout;->mpow(Landroid/view/View;)Z
+    .line 18
+    .line 19
+    invoke-virtual {p1, v1}, Landroid/transition/TransitionSet;->getTransitionAt(I)Landroid/transition/Transition;
 
-    .line 136
-    .line 137
-    .line 138
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v2
+
+    .line 23
+    invoke-virtual {p0, v2, p2}, Lyv0;->rqym(Ljava/lang/Object;Ljava/util/ArrayList;)V
+
+    .line 24
+    .line 25
+    .line 26
+    add-int/lit8 v1, v1, 0x1
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_1
+    invoke-static {p1}, Lyv0;->l(Landroid/transition/Transition;)Z
+
+    .line 30
+    .line 31
+    .line 32
     move-result p0
 
-    .line 139
-    invoke-virtual {v2, p0}, Lcom/google/android/material/appbar/AppBarLayout;->cjea(Z)Z
+    .line 33
+    if-nez p0, :cond_2
 
-    .line 140
-    .line 141
-    .line 142
-    :cond_1
+    .line 34
+    .line 35
+    invoke-virtual {p1}, Landroid/transition/Transition;->getTargets()Ljava/util/List;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object p0
+
+    .line 39
+    invoke-static {p0}, Law0;->a(Ljava/util/List;)Z
+
+    .line 40
+    .line 41
+    .line 42
+    move-result p0
+
+    .line 43
+    if-eqz p0, :cond_2
+
+    .line 44
+    .line 45
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result p0
+
+    .line 49
     :goto_1
+    if-ge v1, p0, :cond_2
+
+    .line 50
+    .line 51
+    invoke-virtual {p2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    check-cast v0, Landroid/view/View;
+
+    .line 56
+    .line 57
+    invoke-virtual {p1, v0}, Landroid/transition/Transition;->addTarget(Landroid/view/View;)Landroid/transition/Transition;
+
+    .line 58
+    .line 59
+    .line 60
+    add-int/lit8 v1, v1, 0x1
+
+    .line 61
+    .line 62
+    goto :goto_1
+
+    .line 63
+    :cond_2
+    :goto_2
     return-void
+.end method
 
-    .line 143
-    :pswitch_4
-    new-instance v0, Lxv0;
+.method public final xwzp(Landroid/view/View;Ljava/lang/Object;)V
+    .locals 0
 
-    .line 144
-    .line 145
-    invoke-direct {v0, p0}, Lxv0;-><init>(Lyv0;)V
+    .line 1
+    check-cast p2, Landroid/transition/Transition;
 
-    .line 146
-    .line 147
-    .line 148
-    invoke-virtual {v0}, Landroid/os/CountDownTimer;->start()Landroid/os/CountDownTimer;
+    .line 2
+    .line 3
+    invoke-virtual {p2, p1}, Landroid/transition/Transition;->addTarget(Landroid/view/View;)Landroid/transition/Transition;
 
-    .line 149
-    .line 150
-    .line 151
+    .line 4
+    .line 5
+    .line 6
     return-void
-
-    .line 152
-    nop
-
-    .line 153
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

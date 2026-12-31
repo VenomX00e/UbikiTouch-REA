@@ -1,6 +1,6 @@
 .class public final Li0;
 .super Landroid/view/View$AccessibilityDelegate;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -34,7 +34,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lj0;->xwzp(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
+    invoke-virtual {p0, p1, p2}, Lj0;->dispatchPopulateAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
 
     .line 4
     .line 5
@@ -53,7 +53,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lj0;->rqym(Landroid/view/View;)Lh1;
+    invoke-virtual {p0, p1}, Lj0;->getAccessibilityNodeProvider(Landroid/view/View;)Lh1;
 
     .line 4
     .line 5
@@ -65,21 +65,17 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lh1;->mpow:Ljava/lang/Object;
+    iget-object p0, p0, Lh1;->xwzp:Landroid/view/accessibility/AccessibilityNodeProvider;
 
     .line 10
     .line 11
-    check-cast p0, Landroid/view/accessibility/AccessibilityNodeProvider;
-
-    .line 12
-    .line 13
     return-object p0
 
-    .line 14
+    .line 12
     :cond_0
     const/4 p0, 0x0
 
-    .line 15
+    .line 13
     return-object p0
 .end method
 
@@ -91,7 +87,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lj0;->nvkl(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
+    invoke-virtual {p0, p1, p2}, Lj0;->onInitializeAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
 
     .line 4
     .line 5
@@ -112,11 +108,11 @@
     .line 4
     .line 5
     .line 6
-    sget-object v1, Lxe3;->xwzp:Ljava/util/WeakHashMap;
+    sget-object v1, Lag3;->xwzp:Ljava/util/WeakHashMap;
 
     .line 7
     .line 8
-    sget v1, Lya2;->tag_screen_reader_focusable:I
+    sget v1, Lub2;->tag_screen_reader_focusable:I
 
     .line 9
     .line 10
@@ -139,7 +135,7 @@
 
     .line 18
     .line 19
-    invoke-static {p1}, Lse3;->nvkl(Landroid/view/View;)Z
+    invoke-static {p1}, Lvf3;->nvkl(Landroid/view/View;)Z
 
     .line 20
     .line 21
@@ -232,7 +228,7 @@
 
     .line 58
     .line 59
-    invoke-static {p2, v1}, Ls0;->l(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
+    invoke-static {p2, v1}, Ls0;->k(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
 
     .line 60
     .line 61
@@ -247,7 +243,7 @@
     .line 65
     .line 66
     :goto_2
-    sget v1, Lya2;->tag_accessibility_heading:I
+    sget v1, Lub2;->tag_accessibility_heading:I
 
     .line 67
     .line 68
@@ -259,7 +255,7 @@
 
     .line 71
     .line 72
-    invoke-static {p1}, Lse3;->rqym(Landroid/view/View;)Z
+    invoke-static {p1}, Lvf3;->rqym(Landroid/view/View;)Z
 
     .line 73
     .line 74
@@ -357,7 +353,7 @@
     .line 114
     .line 115
     :goto_5
-    invoke-static {p1}, Lxe3;->bgdu(Landroid/view/View;)Ljava/lang/CharSequence;
+    invoke-static {p1}, Lag3;->bgdu(Landroid/view/View;)Ljava/lang/CharSequence;
 
     .line 116
     .line 117
@@ -369,7 +365,7 @@
 
     .line 120
     .line 121
-    invoke-static {p2, v1}, Ls0;->k(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/CharSequence;)V
+    invoke-static {p2, v1}, Ls0;->j(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/CharSequence;)V
 
     .line 122
     .line 123
@@ -396,7 +392,7 @@
     .line 133
     .line 134
     :goto_6
-    sget v1, Lya2;->tag_state_description:I
+    sget v1, Lub2;->tag_state_description:I
 
     .line 135
     .line 136
@@ -412,7 +408,7 @@
 
     .line 141
     .line 142
-    invoke-static {p1}, Lue3;->rqym(Landroid/view/View;)Ljava/lang/CharSequence;
+    invoke-static {p1}, Lxf3;->rqym(Landroid/view/View;)Ljava/lang/CharSequence;
 
     .line 143
     .line 144
@@ -495,7 +491,7 @@
 
     .line 179
     .line 180
-    invoke-virtual {p0, p1, v0}, Lj0;->tfhs(Landroid/view/View;Le1;)V
+    invoke-virtual {p0, p1, v0}, Lj0;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Le1;)V
 
     .line 181
     .line 182
@@ -584,7 +580,7 @@
     .line 225
     .line 226
     .line 227
-    sget v1, Lya2;->tag_accessibility_clickable_spans:I
+    sget v1, Lub2;->tag_accessibility_clickable_spans:I
 
     .line 228
     .line 229
@@ -790,7 +786,7 @@
 
     .line 324
     .line 325
-    sget v8, Lya2;->accessibility_action_clickable_span:I
+    sget v8, Lub2;->accessibility_action_clickable_span:I
 
     .line 326
     .line 327
@@ -799,7 +795,7 @@
     .line 328
     .line 329
     .line 330
-    sget p2, Lya2;->tag_accessibility_clickable_spans:I
+    sget p2, Lub2;->tag_accessibility_clickable_spans:I
 
     .line 331
     .line 332
@@ -828,7 +824,7 @@
     .line 343
     .line 344
     .line 345
-    sget v1, Lya2;->tag_accessibility_clickable_spans:I
+    sget v1, Lub2;->tag_accessibility_clickable_spans:I
 
     .line 346
     .line 347
@@ -1083,69 +1079,52 @@
 
     .line 469
     :cond_13
-    sget p0, Lya2;->tag_accessibility_actions:I
+    invoke-static {p1}, Lj0;->getActionList(Landroid/view/View;)Ljava/util/List;
 
     .line 470
     .line 471
-    invoke-virtual {p1, p0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
-
     .line 472
-    .line 473
-    .line 474
     move-result-object p0
 
-    .line 475
-    check-cast p0, Ljava/util/List;
-
-    .line 476
-    .line 477
-    if-nez p0, :cond_14
-
-    .line 478
-    .line 479
-    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
-
-    .line 480
-    .line 481
-    :cond_14
+    .line 473
     :goto_e
     invoke-interface {p0}, Ljava/util/List;->size()I
 
-    .line 482
-    .line 483
-    .line 484
+    .line 474
+    .line 475
+    .line 476
     move-result p1
 
+    .line 477
+    if-ge v2, p1, :cond_14
+
+    .line 478
+    .line 479
+    invoke-interface {p0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 480
+    .line 481
+    .line 482
+    move-result-object p1
+
+    .line 483
+    check-cast p1, Ly0;
+
+    .line 484
     .line 485
-    if-ge v2, p1, :cond_15
+    invoke-virtual {v0, p1}, Le1;->rqym(Ly0;)V
 
     .line 486
     .line 487
-    invoke-interface {p0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
     .line 488
-    .line 489
-    .line 490
-    move-result-object p1
-
-    .line 491
-    check-cast p1, Ly0;
-
-    .line 492
-    .line 493
-    invoke-virtual {v0, p1}, Le1;->rqym(Ly0;)V
-
-    .line 494
-    .line 495
-    .line 496
     add-int/lit8 v2, v2, 0x1
 
-    .line 497
-    .line 498
+    .line 489
+    .line 490
     goto :goto_e
 
-    .line 499
-    :cond_15
+    .line 491
+    :cond_14
     return-void
 .end method
 
@@ -1157,7 +1136,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lj0;->bgdu(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
+    invoke-virtual {p0, p1, p2}, Lj0;->onPopulateAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
 
     .line 4
     .line 5
@@ -1173,7 +1152,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2, p3}, Lj0;->cjea(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
+    invoke-virtual {p0, p1, p2, p3}, Lj0;->onRequestSendAccessibilityEvent(Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
 
     .line 4
     .line 5
@@ -1192,7 +1171,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2, p3}, Lj0;->mpow(Landroid/view/View;ILandroid/os/Bundle;)Z
+    invoke-virtual {p0, p1, p2, p3}, Lj0;->performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
 
     .line 4
     .line 5
@@ -1211,7 +1190,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lj0;->a(Landroid/view/View;I)V
+    invoke-virtual {p0, p1, p2}, Lj0;->sendAccessibilityEvent(Landroid/view/View;I)V
 
     .line 4
     .line 5
@@ -1227,7 +1206,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lj0;->b(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
+    invoke-virtual {p0, p1, p2}, Lj0;->sendAccessibilityEventUnchecked(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
 
     .line 4
     .line 5

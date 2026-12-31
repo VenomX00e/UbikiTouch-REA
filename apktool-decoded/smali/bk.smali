@@ -1,6 +1,6 @@
-.class public abstract Lbk;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public Lbk;
+.super Ldk;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
@@ -8,7 +8,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ldk;-><init>()V
 
     .line 2
     .line 3
@@ -18,20 +18,20 @@
 
 
 # virtual methods
-.method public rqym(Landroid/widget/TextView;)Z
+.method public xwzp(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
     .locals 2
 
     .line 1
-    const-string p0, "getHorizontallyScrolling"
+    const-string p0, "getTextDirectionHeuristic"
 
     .line 2
     .line 3
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object v0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
 
     .line 4
     .line 5
     :try_start_0
-    invoke-static {p0}, Lck;->tfhs(Ljava/lang/String;)Ljava/lang/reflect/Method;
+    invoke-static {p0}, Lek;->tfhs(Ljava/lang/String;)Ljava/lang/reflect/Method;
 
     .line 6
     .line 7
@@ -42,7 +42,7 @@
     const/4 v1, 0x0
 
     .line 10
-    invoke-virtual {p0, p1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -65,20 +65,14 @@
     .line 17
     :catch_0
     :goto_0
-    check-cast v0, Ljava/lang/Boolean;
+    check-cast v0, Landroid/text/TextDirectionHeuristic;
 
     .line 18
     .line 19
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {p1, v0}, Landroid/text/StaticLayout$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/StaticLayout$Builder;
 
     .line 20
     .line 21
     .line 22
-    move-result p0
-
-    .line 23
-    return p0
-.end method
-
-.method public abstract xwzp(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
+    return-void
 .end method

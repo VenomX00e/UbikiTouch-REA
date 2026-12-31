@@ -1,6 +1,6 @@
 .class public Leu/toneiv/preference/AdvancedListPreference;
 .super Landroidx/preference/ListPreference;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
@@ -295,7 +295,7 @@
     .line 32
     .line 33
     .line 34
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceChangeListener(Lw52;)V
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceChangeListener(Lt62;)V
 
     .line 35
     .line 36
@@ -504,7 +504,7 @@
     move-result v7
 
     .line 33
-    new-instance v11, Lik1;
+    new-instance v11, Lgl1;
 
     .line 34
     .line 35
@@ -512,23 +512,23 @@
 
     .line 36
     .line 37
-    invoke-direct {v11, v10, v0}, Lik1;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v11, v10, v0}, Lgl1;-><init>(Landroid/content/Context;I)V
 
     .line 38
     .line 39
     .line 40
-    iget-object v0, v11, Lza;->a:Ljava/lang/Object;
+    iget-object v0, v11, Lbb;->a:Ljava/lang/Object;
 
     .line 41
     .line 42
     move-object v12, v0
 
     .line 43
-    check-cast v12, Lva;
+    check-cast v12, Lxa;
 
     .line 44
     .line 45
-    iget-object v2, v12, Lva;->xwzp:Landroid/view/ContextThemeWrapper;
+    iget-object v2, v12, Lxa;->xwzp:Landroid/view/ContextThemeWrapper;
 
     .line 46
     .line 47
@@ -625,23 +625,23 @@
 
     .line 90
     :goto_1
-    iput-object p0, v12, Lva;->tfhs:Ljava/lang/CharSequence;
+    iput-object p0, v12, Lxa;->tfhs:Ljava/lang/CharSequence;
 
     .line 91
     .line 92
-    new-instance p0, Lma;
+    new-instance p0, Loa;
 
     .line 93
     .line 94
     const/4 v3, 0x0
 
     .line 95
-    invoke-direct {p0, v1, v3, v9}, Lma;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {p0, v1, v3, v9}, Loa;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
 
     .line 96
     .line 97
     .line 98
-    invoke-virtual {v11, v0, p0}, Lik1;->k(Landroid/widget/ArrayAdapter;Landroid/content/DialogInterface$OnClickListener;)V
+    invoke-virtual {v11, v0, p0}, Lgl1;->k(Landroid/widget/ArrayAdapter;Landroid/content/DialogInterface$OnClickListener;)V
 
     .line 99
     .line 100
@@ -649,12 +649,12 @@
     const/4 p0, 0x0
 
     .line 102
-    invoke-virtual {v11, v2, p0}, Lik1;->n(Ljava/lang/CharSequence;Lkl0;)V
+    invoke-virtual {v11, v2, p0}, Lgl1;->n(Ljava/lang/CharSequence;Lcm0;)V
 
     .line 103
     .line 104
     .line 105
-    invoke-virtual {v11}, Lik1;->mpow()Lab;
+    invoke-virtual {v11}, Lgl1;->mpow()Lcb;
 
     .line 106
     .line 107
@@ -667,11 +667,11 @@
     .line 110
     .line 111
     .line 112
-    iget-object p0, p0, Lab;->d:Lya;
+    iget-object p0, p0, Lcb;->d:Lab;
 
     .line 113
     .line 114
-    iget-object p0, p0, Lya;->cjea:Landroidx/appcompat/app/AlertController$RecycleListView;
+    iget-object p0, p0, Lab;->cjea:Landroidx/appcompat/app/AlertController$RecycleListView;
 
     .line 115
     .line 116
@@ -796,7 +796,7 @@
     const/4 p1, 0x0
 
     .line 13
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lx52;)V
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setOnPreferenceClickListener(Lu62;)V
 
     .line 14
     .line 15
@@ -840,11 +840,11 @@
     return p0
 .end method
 
-.method public onBindViewHolder(Lp62;)V
+.method public onBindViewHolder(Lm72;)V
     .locals 4
 
     .line 1
-    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lp62;)V
+    invoke-super {p0, p1}, Landroidx/preference/Preference;->onBindViewHolder(Lm72;)V
 
     .line 2
     .line 3

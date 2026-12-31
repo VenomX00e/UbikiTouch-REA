@@ -1,110 +1,95 @@
 .class public final Lcu;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lha0;
 
 
 # instance fields
-.field public xwzp:Ljava/lang/Long;
+.field public cjea:Lwt;
+
+.field public mpow:Lfb0;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 4
+# virtual methods
+.method public final c()F
+    .locals 0
 
     .line 1
-    const/16 v0, 0x76c
+    iget-object p0, p0, Lcu;->cjea:Lwt;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-interface {p0}, Lwt;->rqym()Lha0;
 
     .line 4
-    invoke-static {v0, v1}, Lmp1;->nvkl(II)Lmp1;
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-interface {p0}, Lha0;->c()F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final rqym()F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcu;->cjea:Lwt;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Lwt;->rqym()Lha0;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-interface {p0}, Lha0;->rqym()F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final xwzp(Lcy0;)Lfb0;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lfb0;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x3
+
+    .line 4
+    invoke-direct {v0, v1}, Lfb0;-><init>(I)V
 
     .line 5
     .line 6
     .line 7
-    move-result-object v0
+    iput-object p1, v0, Lfb0;->mpow:Ljava/lang/Object;
 
     .line 8
-    iget-wide v0, v0, Lmp1;->d:J
-
     .line 9
+    iput-object v0, p0, Lcu;->mpow:Lfb0;
+
     .line 10
-    const/4 v2, 0x0
-
     .line 11
-    invoke-static {v2}, Lpc3;->nvkl(Ljava/util/Calendar;)Ljava/util/Calendar;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v3
-
-    .line 15
-    invoke-virtual {v3, v0, v1}, Ljava/util/Calendar;->setTimeInMillis(J)V
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-static {v3}, Lpc3;->xwzp(Ljava/util/Calendar;)Ljava/util/Calendar;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    invoke-virtual {v0}, Ljava/util/Calendar;->getTimeInMillis()J
-
-    .line 23
-    .line 24
-    .line 25
-    const/16 v0, 0x834
-
-    .line 26
-    .line 27
-    const/16 v1, 0xb
-
-    .line 28
-    .line 29
-    invoke-static {v0, v1}, Lmp1;->nvkl(II)Lmp1;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v0
-
-    .line 33
-    iget-wide v0, v0, Lmp1;->d:J
-
-    .line 34
-    .line 35
-    invoke-static {v2}, Lpc3;->nvkl(Ljava/util/Calendar;)Ljava/util/Calendar;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v2
-
-    .line 39
-    invoke-virtual {v2, v0, v1}, Ljava/util/Calendar;->setTimeInMillis(J)V
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-static {v2}, Lpc3;->xwzp(Ljava/util/Calendar;)Ljava/util/Calendar;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    invoke-virtual {v0}, Ljava/util/Calendar;->getTimeInMillis()J
-
-    .line 47
-    .line 48
-    .line 49
-    return-void
+    return-object v0
 .end method

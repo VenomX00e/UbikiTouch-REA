@@ -1,6 +1,6 @@
 .class public final synthetic Lr1;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Landroid/content/DialogInterface$OnClickListener;
@@ -11,15 +11,15 @@
 
 .field public final synthetic b:Landroid/app/Activity;
 
-.field public final synthetic c:Lti2;
+.field public final synthetic c:Lvj2;
 
 .field public final synthetic cjea:[I
 
-.field public final synthetic mpow:Lr22;
+.field public final synthetic mpow:Lo32;
 
 
 # direct methods
-.method public synthetic constructor <init>([ILr22;ILandroid/app/Activity;Lti2;)V
+.method public synthetic constructor <init>([ILo32;ILandroid/app/Activity;Lvj2;)V
     .locals 0
 
     .line 1
@@ -32,7 +32,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lr1;->mpow:Lr22;
+    iput-object p2, p0, Lr1;->mpow:Lo32;
 
     .line 7
     .line 8
@@ -44,7 +44,7 @@
 
     .line 11
     .line 12
-    iput-object p5, p0, Lr1;->c:Lti2;
+    iput-object p5, p0, Lr1;->c:Lvj2;
 
     .line 13
     .line 14
@@ -71,7 +71,7 @@
 
     .line 6
     .line 7
-    iget-object p1, p0, Lr1;->mpow:Lr22;
+    iget-object p1, p0, Lr1;->mpow:Lo32;
 
     .line 8
     .line 9
@@ -83,11 +83,11 @@
 
     .line 12
     .line 13
-    iget-object p0, p0, Lr1;->c:Lti2;
+    iget-object p0, p0, Lr1;->c:Lvj2;
 
     .line 14
     .line 15
-    invoke-static {p1, p2, v1, p0, v0}, Lqc;->i(Lr22;ILandroid/content/Context;Lti2;Z)V
+    invoke-static {p1, p2, v1, p0, v0}, Lsc;->i(Lo32;ILandroid/content/Context;Lvj2;Z)V
 
     .line 16
     .line 17

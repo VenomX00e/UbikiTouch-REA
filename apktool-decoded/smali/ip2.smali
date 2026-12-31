@@ -1,8 +1,11 @@
-.class public interface abstract Lip2;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lip2;
+.super Ljp2;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public abstract xwzp(Lhp2;Ljava/lang/Object;)V
-.end method
+# instance fields
+.field public a:Landroid/widget/TextView;
+
+.field public b:Landroid/widget/TextView;
+
+.field public mpow:Landroid/widget/TextView;

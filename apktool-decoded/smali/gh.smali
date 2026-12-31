@@ -1,17 +1,125 @@
 .class public abstract Lgh;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # direct methods
-.method public static final xwzp(Landroid/view/View;F)V
+.method public static bgdu(Landroid/app/Notification$Action$Builder;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/app/Notification$Action$Builder;->setAuthenticationRequired(Z)Landroid/app/Notification$Action$Builder;
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static nvkl(Landroid/widget/EdgeEffect;)F
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setRequestedFrameRate(F)V
+    :try_start_0
+    invoke-virtual {p0}, Landroid/widget/EdgeEffect;->getDistance()F
 
     .line 2
     .line 3
     .line 4
-    return-void
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 5
+    return p0
+
+    .line 6
+    :catchall_0
+    const/4 p0, 0x0
+
+    .line 7
+    return p0
+.end method
+
+.method public static rqym(Landroid/view/DisplayCutout;)Landroid/graphics/Path;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/DisplayCutout;->getCutoutPath()Landroid/graphics/Path;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static tfhs(Landroid/widget/EdgeEffect;FF)F
+    .locals 0
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPullDistance(FF)F
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 5
+    return p0
+
+    .line 6
+    :catchall_0
+    invoke-virtual {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPull(FF)V
+
+    .line 7
+    .line 8
+    .line 9
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public static xwzp(Landroid/content/Context;)Landroid/widget/EdgeEffect;
+    .locals 2
+
+    .line 1
+    :try_start_0
+    new-instance v0, Landroid/widget/EdgeEffect;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, p0, v1}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 5
+    .line 6
+    .line 7
+    return-object v0
+
+    .line 8
+    :catchall_0
+    new-instance v0, Landroid/widget/EdgeEffect;
+
+    .line 9
+    .line 10
+    invoke-direct {v0, p0}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-object v0
 .end method

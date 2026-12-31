@@ -1,47 +1,28 @@
 .class public final Llo0;
-.super Landroid/util/FloatProperty;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
-# virtual methods
-.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+# static fields
+.field public static final xwzp:Llo0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    check-cast p1, Lcom/google/android/material/focus/FocusRingDrawable;
+    new-instance v0, Llo0;
 
     .line 2
     .line 3
-    iget p0, p1, Lcom/google/android/material/focus/FocusRingDrawable;->i:F
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 6
-    .line 7
-    .line 8
-    move-result-object p0
+    sput-object v0, Llo0;->xwzp:Llo0;
 
-    .line 9
-    return-object p0
-.end method
-
-.method public final setValue(Ljava/lang/Object;F)V
-    .locals 0
-
-    .line 1
-    check-cast p1, Lcom/google/android/material/focus/FocusRingDrawable;
-
-    .line 2
-    .line 3
-    iput p2, p1, Lcom/google/android/material/focus/FocusRingDrawable;->i:F
-
-    .line 4
-    .line 5
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
-
-    .line 6
     .line 7
     .line 8
     return-void

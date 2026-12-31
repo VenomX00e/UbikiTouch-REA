@@ -1,188 +1,204 @@
-.class public final Lzg3;
-.super Lef3;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public Lzg3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lyg3;
+.implements Lmy;
 
 
 # static fields
-.field public static final f:Landroid/util/SparseIntArray;
-
-
-# instance fields
-.field public e:J
+.field public static cjea:Lzg3;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public static final bgdu(ILjava/lang/String;)Ldf;
+    .locals 1
 
     .line 1
-    new-instance v0, Landroid/util/SparseIntArray;
+    sget-object v0, Ldl3;->o:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
+    new-instance v0, Ldf;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lzg3;->f:Landroid/util/SparseIntArray;
+    invoke-direct {v0, p0, p1}, Ldf;-><init>(ILjava/lang/String;)V
 
+    .line 6
     .line 7
     .line 8
-    sget v1, Lta2;->recentListContainer:I
+    return-object v0
+.end method
+
+.method public static final cjea(ILjava/lang/String;)Lae3;
+    .locals 2
+
+    .line 1
+    sget-object p0, Ldl3;->o:Ljava/util/WeakHashMap;
+
+    .line 2
+    .line 3
+    new-instance p0, Lae3;
+
+    .line 4
+    .line 5
+    new-instance v0, Lq71;
+
+    .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    invoke-direct {v0, v1, v1, v1, v1}, Lq71;-><init>(IIII)V
 
     .line 9
     .line 10
-    const/4 v2, 0x1
-
     .line 11
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+    invoke-direct {p0, v0, p1}, Lae3;-><init>(Lq71;Ljava/lang/String;)V
 
     .line 12
     .line 13
     .line 14
-    sget v1, Lta2;->recentList:I
+    return-object p0
+.end method
 
+.method public static mpow(Landroid/view/View;)Ldl3;
+    .locals 2
+
+    .line 1
+    sget-object v0, Ldl3;->o:Ljava/util/WeakHashMap;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    invoke-virtual {v0, p0}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v1
+
+    .line 8
+    if-nez v1, :cond_0
+
+    .line 9
+    .line 10
+    new-instance v1, Ldl3;
+
+    .line 11
+    .line 12
+    invoke-direct {v1, p0}, Ldl3;-><init>(Landroid/view/View;)V
+
+    .line 13
+    .line 14
     .line 15
+    invoke-virtual {v0, p0, v1}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 16
-    const/4 v2, 0x2
-
     .line 17
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
     .line 18
+    goto :goto_0
+
     .line 19
+    :catchall_0
+    move-exception p0
+
     .line 20
-    sget v1, Lta2;->recentAppsClearAll:I
+    goto :goto_1
 
     .line 21
-    .line 22
-    const/4 v2, 0x3
+    :cond_0
+    :goto_0
+    check-cast v1, Ldl3;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 22
     .line 23
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
+    monitor-exit v0
 
     .line 24
+    return-object v1
+
     .line 25
+    :goto_1
+    monitor-exit v0
+
     .line 26
-    sget v1, Lta2;->recentListEmptyContainer:I
-
-    .line 27
-    .line 28
-    const/4 v2, 0x4
-
-    .line 29
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 30
-    .line 31
-    .line 32
-    sget v1, Lta2;->recentListEmpty:I
-
-    .line 33
-    .line 34
-    const/4 v2, 0x5
-
-    .line 35
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->put(II)V
-
-    .line 36
-    .line 37
-    .line 38
-    return-void
+    throw p0
 .end method
 
 
 # virtual methods
-.method public final tfhs()Z
-    .locals 4
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    :try_start_0
-    iget-wide v0, p0, Lzg3;->e:J
-
-    .line 3
-    .line 4
-    const-wide/16 v2, 0x0
-
-    .line 5
-    .line 6
-    cmp-long v0, v0, v2
-
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
-
-    .line 9
-    .line 10
-    const/4 v0, 0x1
-
-    .line 11
-    monitor-exit p0
-
-    .line 12
-    return v0
-
-    .line 13
-    :catchall_0
-    move-exception v0
-
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_0
-    monitor-exit p0
-
-    .line 16
-    const/4 p0, 0x0
-
-    .line 17
-    return p0
-
-    .line 18
-    :goto_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 19
-    throw v0
-.end method
-
-.method public final xwzp()V
+.method public nvkl()J
     .locals 2
 
     .line 1
-    monitor-enter p0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 2
-    const-wide/16 v0, 0x0
-
     .line 3
     .line 4
-    :try_start_0
-    iput-wide v0, p0, Lzg3;->e:J
+    move-result-wide v0
 
     .line 5
+    return-wide v0
+.end method
+
+.method public rqym(Ljava/lang/Class;Ltr1;)Lvg3;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lzg3;->xwzp(Ljava/lang/Class;)Lvg3;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public tfhs(Lqx;Ltr1;)Lvg3;
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Lum1;->n(Lqx;)Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {p0, p1, p2}, Lzg3;->rqym(Ljava/lang/Class;Ltr1;)Lvg3;
+
     .line 6
-    monitor-exit p0
-
     .line 7
-    return-void
-
     .line 8
-    :catchall_0
-    move-exception v0
+    move-result-object p0
 
     .line 9
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    return-object p0
+.end method
 
-    .line 10
-    throw v0
+.method public xwzp(Ljava/lang/Class;)Lvg3;
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Lxv2;->g(Ljava/lang/Class;)Lvg3;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

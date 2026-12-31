@@ -1,1491 +1,1025 @@
-.class public final Ltz;
+.class public abstract Ltz;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
-# interfaces
-.implements Lbm1;
-.implements Lgk2;
 
+# static fields
+.field public static final xwzp:Ljava/lang/ThreadLocal;
 
-# virtual methods
-.method public final a(Lc42;)I
-    .locals 0
 
-    .line 1
-    iget p0, p1, Lc42;->mpow:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final b(Ln71;Ljava/util/List;I)I
-    .locals 9
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    invoke-interface {p1, p0}, Laa0;->C(F)I
-
-    .line 3
-    .line 4
-    .line 5
-    move-result p1
-
-    .line 6
-    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v0
-
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    return v1
-
-    .line 14
-    :cond_0
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v0
-
-    .line 18
-    add-int/lit8 v0, v0, -0x1
-
-    .line 19
-    .line 20
-    mul-int/2addr v0, p1
-
-    .line 21
-    invoke-static {v0, p3}, Ljava/lang/Math;->min(II)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result p1
-
-    .line 25
-    invoke-interface {p2}, Ljava/util/Collection;->size()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v0
-
-    .line 29
-    move v3, p0
-
-    .line 30
-    move v2, v1
-
-    .line 31
-    move v4, v2
-
-    .line 32
-    :goto_0
-    const v5, 0x7fffffff
-
-    .line 33
-    .line 34
-    .line 35
-    if-ge v2, v0, :cond_4
-
-    .line 36
-    .line 37
-    invoke-interface {p2, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v6
-
-    .line 41
-    check-cast v6, Lwl1;
-
-    .line 42
-    .line 43
-    invoke-static {v6}, Lfk2;->cjea(Lwl1;)Lik2;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v7
-
-    .line 47
-    invoke-static {v7}, Lfk2;->mpow(Lik2;)F
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v7
-
-    .line 51
-    cmpg-float v8, v7, p0
-
-    .line 52
-    .line 53
-    if-nez v8, :cond_2
-
-    .line 54
-    .line 55
-    if-ne p3, v5, :cond_1
-
-    .line 56
-    .line 57
-    move v7, v5
-
-    .line 58
-    goto :goto_1
-
-    .line 59
-    :cond_1
-    sub-int v7, p3, p1
-
-    .line 60
-    .line 61
-    :goto_1
-    invoke-interface {v6, v5}, Lwl1;->cjea(I)I
-
-    .line 62
-    .line 63
-    .line 64
-    move-result v5
-
-    .line 65
-    invoke-static {v5, v7}, Ljava/lang/Math;->min(II)I
-
-    .line 66
-    .line 67
-    .line 68
-    move-result v5
-
-    .line 69
-    add-int/2addr p1, v5
-
-    .line 70
-    invoke-interface {v6, v5}, Lwl1;->D(I)I
-
-    .line 71
-    .line 72
-    .line 73
-    move-result v5
-
-    .line 74
-    invoke-static {v4, v5}, Ljava/lang/Math;->max(II)I
-
-    .line 75
-    .line 76
-    .line 77
-    move-result v4
-
-    .line 78
-    goto :goto_2
-
-    .line 79
-    :cond_2
-    cmpl-float v5, v7, p0
-
-    .line 80
-    .line 81
-    if-lez v5, :cond_3
-
-    .line 82
-    .line 83
-    add-float/2addr v3, v7
-
-    .line 84
-    :cond_3
-    :goto_2
-    add-int/lit8 v2, v2, 0x1
-
-    .line 85
-    .line 86
-    goto :goto_0
-
-    .line 87
-    :cond_4
-    cmpg-float v0, v3, p0
-
-    .line 88
-    .line 89
-    if-nez v0, :cond_5
-
-    .line 90
-    .line 91
-    move p1, v1
-
-    .line 92
-    goto :goto_3
-
-    .line 93
-    :cond_5
-    if-ne p3, v5, :cond_6
-
-    .line 94
-    .line 95
-    move p1, v5
-
-    .line 96
-    goto :goto_3
-
-    .line 97
-    :cond_6
-    sub-int/2addr p3, p1
-
-    .line 98
-    invoke-static {p3, v1}, Ljava/lang/Math;->max(II)I
-
-    .line 99
-    .line 100
-    .line 101
-    move-result p1
-
-    .line 102
-    int-to-float p1, p1
-
-    .line 103
-    div-float/2addr p1, v3
-
-    .line 104
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
-
-    .line 105
-    .line 106
-    .line 107
-    move-result p1
-
-    .line 108
-    :goto_3
-    invoke-interface {p2}, Ljava/util/Collection;->size()I
-
-    .line 109
-    .line 110
-    .line 111
-    move-result p3
-
-    .line 112
-    :goto_4
-    if-ge v1, p3, :cond_9
-
-    .line 113
-    .line 114
-    invoke-interface {p2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 115
-    .line 116
-    .line 117
-    move-result-object v0
-
-    .line 118
-    check-cast v0, Lwl1;
-
-    .line 119
-    .line 120
-    invoke-static {v0}, Lfk2;->cjea(Lwl1;)Lik2;
-
-    .line 121
-    .line 122
-    .line 123
-    move-result-object v2
-
-    .line 124
-    invoke-static {v2}, Lfk2;->mpow(Lik2;)F
-
-    .line 125
-    .line 126
-    .line 127
-    move-result v2
-
-    .line 128
-    cmpl-float v3, v2, p0
-
-    .line 129
-    .line 130
-    if-lez v3, :cond_8
-
-    .line 131
-    .line 132
-    if-eq p1, v5, :cond_7
-
-    .line 133
-    .line 134
-    int-to-float v3, p1
-
-    .line 135
-    mul-float/2addr v3, v2
-
-    .line 136
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    .line 137
-    .line 138
-    .line 139
-    move-result v2
-
-    .line 140
-    goto :goto_5
-
-    .line 141
-    :cond_7
-    move v2, v5
-
-    .line 142
-    :goto_5
-    invoke-interface {v0, v2}, Lwl1;->D(I)I
-
-    .line 143
-    .line 144
-    .line 145
-    move-result v0
-
-    .line 146
-    invoke-static {v4, v0}, Ljava/lang/Math;->max(II)I
-
-    .line 147
-    .line 148
-    .line 149
-    move-result v0
-
-    .line 150
-    move v4, v0
-
-    .line 151
-    :cond_8
-    add-int/lit8 v1, v1, 0x1
-
-    .line 152
-    .line 153
-    goto :goto_4
-
-    .line 154
-    :cond_9
-    return v4
-.end method
-
-.method public final bgdu(Lc42;)I
-    .locals 0
-
-    .line 1
-    iget p0, p1, Lc42;->cjea:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final c([Lc42;Ldm1;[III[IIII)Lcm1;
-    .locals 6
-
-    .line 1
-    new-instance v0, Lsz;
-
-    .line 2
-    .line 3
-    move-object v2, p0
-
-    .line 4
-    move-object v1, p1
-
-    .line 5
-    move-object v4, p2
-
-    .line 6
-    move-object v5, p3
-
-    .line 7
-    move v3, p5
-
-    .line 8
-    invoke-direct/range {v0 .. v5}, Lsz;-><init>([Lc42;Ltz;ILdm1;[I)V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-static {v4, v3, p4, v0}, Ldm1;->I(Ldm1;IILgx0;)Lcm1;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    return-object p0
-.end method
-
-.method public final cjea(Ldm1;Ljava/util/List;J)Lcm1;
-    .locals 13
-
-    .line 1
-    invoke-static/range {p3 .. p4}, Lp30;->b(J)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v1
-
-    .line 5
-    invoke-static/range {p3 .. p4}, Lp30;->c(J)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v2
-
-    .line 9
-    invoke-static/range {p3 .. p4}, Lp30;->mpow(J)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v3
-
-    .line 13
-    invoke-static/range {p3 .. p4}, Lp30;->a(J)I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v4
-
-    .line 17
-    const/4 v0, 0x0
-
-    .line 18
-    invoke-interface {p1, v0}, Laa0;->C(F)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v5
-
-    .line 22
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v0
-
-    .line 26
-    new-array v8, v0, [Lc42;
-
-    .line 27
-    .line 28
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v10
-
-    .line 32
-    const/4 v9, 0x0
-
-    .line 33
-    const/4 v12, 0x0
-
-    .line 34
-    const/4 v11, 0x0
-
-    .line 35
-    move-object v0, p0
-
-    .line 36
-    move-object v6, p1
-
-    .line 37
-    move-object v7, p2
-
-    .line 38
-    invoke-static/range {v0 .. v12}, Lhk2;->c(Lgk2;IIIIILdm1;Ljava/util/List;[Lc42;II[II)Lcm1;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p0
-
-    .line 42
-    return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    if-ne p0, p1, :cond_0
-
-    .line 2
-    .line 3
-    goto :goto_1
-
-    .line 4
-    :cond_0
-    instance-of p0, p1, Ltz;
-
-    .line 5
-    .line 6
-    if-nez p0, :cond_1
-
-    .line 7
-    .line 8
-    goto :goto_0
-
-    .line 9
-    :cond_1
-    sget-object p0, Lmg0;->l:Ljq;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, p0}, Ljq;->equals(Ljava/lang/Object;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    if-nez p0, :cond_2
-
-    .line 16
-    .line 17
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 18
-    return p0
-
-    .line 19
-    :cond_2
-    :goto_1
-    const/4 p0, 0x1
-
-    .line 20
-    return p0
-.end method
-
-.method public final hashCode()I
+# direct methods
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    sget-object p0, Lgl3;->nvkl:Lvk;
+    new-instance v0, Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result p0
+    sput-object v0, Ltz;->xwzp:Ljava/lang/ThreadLocal;
 
     .line 7
-    mul-int/lit8 p0, p0, 0x1f
-
     .line 8
-    .line 9
-    const/high16 v0, -0x40800000    # -1.0f
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    add-int/2addr v0, p0
-
-    .line 16
-    return v0
+    return-void
 .end method
 
-.method public final mpow(Ln71;Ljava/util/List;I)I
-    .locals 8
+.method public static bgdu(II)I
+    .locals 1
 
     .line 1
-    const/4 p0, 0x0
+    if-ltz p1, :cond_0
 
     .line 2
-    invoke-interface {p1, p0}, Laa0;->C(F)I
-
     .line 3
+    const/16 v0, 0xff
+
     .line 4
     .line 5
-    move-result p1
+    if-gt p1, v0, :cond_0
 
     .line 6
-    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
-
     .line 7
+    const v0, 0xffffff
+
     .line 8
     .line 9
-    move-result v0
-
     .line 10
-    const/4 v1, 0x0
+    and-int/2addr p0, v0
 
     .line 11
-    if-eqz v0, :cond_0
+    shl-int/lit8 p1, p1, 0x18
 
     .line 12
     .line 13
-    return v1
+    or-int/2addr p0, p1
 
     .line 14
-    :cond_0
-    invoke-interface {p2}, Ljava/util/Collection;->size()I
+    return p0
 
     .line 15
+    :cond_0
+    const-string p0, "alpha must be between 0 and 255."
+
     .line 16
     .line 17
-    move-result v0
+    invoke-static {p0}, Ld52;->h(Ljava/lang/String;)V
 
     .line 18
-    move v4, p0
-
     .line 19
-    move v2, v1
-
     .line 20
-    move v3, v2
+    const/4 p0, 0x0
 
     .line 21
-    :goto_0
-    if-ge v1, v0, :cond_3
-
-    .line 22
-    .line 23
-    invoke-interface {p2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v5
-
-    .line 27
-    check-cast v5, Lwl1;
-
-    .line 28
-    .line 29
-    invoke-static {v5}, Lfk2;->cjea(Lwl1;)Lik2;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v6
-
-    .line 33
-    invoke-static {v6}, Lfk2;->mpow(Lik2;)F
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v6
-
-    .line 37
-    invoke-interface {v5, p3}, Lwl1;->L(I)I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v5
-
-    .line 41
-    cmpg-float v7, v6, p0
-
-    .line 42
-    .line 43
-    if-nez v7, :cond_1
-
-    .line 44
-    .line 45
-    add-int/2addr v3, v5
-
-    .line 46
-    goto :goto_1
-
-    .line 47
-    :cond_1
-    cmpl-float v7, v6, p0
-
-    .line 48
-    .line 49
-    if-lez v7, :cond_2
-
-    .line 50
-    .line 51
-    add-float/2addr v4, v6
-
-    .line 52
-    int-to-float v5, v5
-
-    .line 53
-    div-float/2addr v5, v6
-
-    .line 54
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v5
-
-    .line 58
-    invoke-static {v2, v5}, Ljava/lang/Math;->max(II)I
-
-    .line 59
-    .line 60
-    .line 61
-    move-result v2
-
-    .line 62
-    :cond_2
-    :goto_1
-    add-int/lit8 v1, v1, 0x1
-
-    .line 63
-    .line 64
-    goto :goto_0
-
-    .line 65
-    :cond_3
-    int-to-float p0, v2
-
-    .line 66
-    mul-float/2addr p0, v4
-
-    .line 67
-    invoke-static {p0}, Ljava/lang/Math;->round(F)I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result p0
-
-    .line 71
-    add-int/2addr p0, v3
-
-    .line 72
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
-    .line 73
-    .line 74
-    .line 75
-    move-result p2
-
-    .line 76
-    add-int/lit8 p2, p2, -0x1
-
-    .line 77
-    .line 78
-    mul-int/2addr p2, p1
-
-    .line 79
-    add-int/2addr p2, p0
-
-    .line 80
-    return p2
+    return p0
 .end method
 
-.method public final nvkl(Ln71;Ljava/util/List;I)I
-    .locals 9
+.method public static nvkl(II)I
+    .locals 6
 
     .line 1
-    const/4 p0, 0x0
+    invoke-static {p1}, Landroid/graphics/Color;->alpha(I)I
 
     .line 2
-    invoke-interface {p1, p0}, Laa0;->C(F)I
-
     .line 3
     .line 4
-    .line 5
-    move-result p1
-
-    .line 6
-    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
-
-    .line 7
-    .line 8
-    .line 9
     move-result v0
 
-    .line 10
-    const/4 v1, 0x0
+    .line 5
+    invoke-static {p0}, Landroid/graphics/Color;->alpha(I)I
 
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    rsub-int v2, v0, 0xff
+
+    .line 10
     .line 11
-    if-eqz v0, :cond_0
+    rsub-int v3, v1, 0xff
 
     .line 12
     .line 13
-    return v1
+    mul-int/2addr v3, v2
 
     .line 14
-    :cond_0
-    invoke-interface {p2}, Ljava/util/List;->size()I
+    div-int/lit16 v3, v3, 0xff
 
     .line 15
     .line 16
-    .line 17
-    move-result v0
+    rsub-int v2, v3, 0xff
 
+    .line 17
     .line 18
-    add-int/lit8 v0, v0, -0x1
+    invoke-static {p0}, Landroid/graphics/Color;->red(I)I
 
     .line 19
     .line 20
-    mul-int/2addr v0, p1
-
     .line 21
-    invoke-static {v0, p3}, Ljava/lang/Math;->min(II)I
+    move-result v3
 
     .line 22
+    invoke-static {p1}, Landroid/graphics/Color;->red(I)I
+
     .line 23
     .line 24
-    move-result p1
-
     .line 25
-    invoke-interface {p2}, Ljava/util/Collection;->size()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v0
-
-    .line 29
-    move v3, p0
-
-    .line 30
-    move v2, v1
-
-    .line 31
-    move v4, v2
-
-    .line 32
-    :goto_0
-    const v5, 0x7fffffff
-
-    .line 33
-    .line 34
-    .line 35
-    if-ge v2, v0, :cond_4
-
-    .line 36
-    .line 37
-    invoke-interface {p2, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v6
-
-    .line 41
-    check-cast v6, Lwl1;
-
-    .line 42
-    .line 43
-    invoke-static {v6}, Lfk2;->cjea(Lwl1;)Lik2;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v7
-
-    .line 47
-    invoke-static {v7}, Lfk2;->mpow(Lik2;)F
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v7
-
-    .line 51
-    cmpg-float v8, v7, p0
-
-    .line 52
-    .line 53
-    if-nez v8, :cond_2
-
-    .line 54
-    .line 55
-    if-ne p3, v5, :cond_1
-
-    .line 56
-    .line 57
-    move v7, v5
-
-    .line 58
-    goto :goto_1
-
-    .line 59
-    :cond_1
-    sub-int v7, p3, p1
-
-    .line 60
-    .line 61
-    :goto_1
-    invoke-interface {v6, v5}, Lwl1;->cjea(I)I
-
-    .line 62
-    .line 63
-    .line 64
-    move-result v5
-
-    .line 65
-    invoke-static {v5, v7}, Ljava/lang/Math;->min(II)I
-
-    .line 66
-    .line 67
-    .line 68
-    move-result v5
-
-    .line 69
-    add-int/2addr p1, v5
-
-    .line 70
-    invoke-interface {v6, v5}, Lwl1;->J(I)I
-
-    .line 71
-    .line 72
-    .line 73
-    move-result v5
-
-    .line 74
-    invoke-static {v4, v5}, Ljava/lang/Math;->max(II)I
-
-    .line 75
-    .line 76
-    .line 77
     move-result v4
 
+    .line 26
+    invoke-static {v3, v1, v4, v0, v2}, Ltz;->tfhs(IIIII)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v3
+
+    .line 30
+    invoke-static {p0}, Landroid/graphics/Color;->green(I)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v4
+
+    .line 34
+    invoke-static {p1}, Landroid/graphics/Color;->green(I)I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v5
+
+    .line 38
+    invoke-static {v4, v1, v5, v0, v2}, Ltz;->tfhs(IIIII)I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v4
+
+    .line 42
+    invoke-static {p0}, Landroid/graphics/Color;->blue(I)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p0
+
+    .line 46
+    invoke-static {p1}, Landroid/graphics/Color;->blue(I)I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p1
+
+    .line 50
+    invoke-static {p0, v1, p1, v0, v2}, Ltz;->tfhs(IIIII)I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p0
+
+    .line 54
+    invoke-static {v2, v3, v4, p0}, Landroid/graphics/Color;->argb(IIII)I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result p0
+
+    .line 58
+    return p0
+.end method
+
+.method public static rqym(I)D
+    .locals 21
+
+    .line 1
+    sget-object v0, Ltz;->xwzp:Ljava/lang/ThreadLocal;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    check-cast v1, [D
+
+    .line 8
+    .line 9
+    const/4 v2, 0x3
+
+    .line 10
+    if-nez v1, :cond_0
+
+    .line 11
+    .line 12
+    new-array v1, v2, [D
+
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    .line 15
+    .line 16
+    .line 17
+    :cond_0
+    invoke-static/range {p0 .. p0}, Landroid/graphics/Color;->red(I)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    invoke-static/range {p0 .. p0}, Landroid/graphics/Color;->green(I)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v3
+
+    .line 25
+    invoke-static/range {p0 .. p0}, Landroid/graphics/Color;->blue(I)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v4
+
+    .line 29
+    array-length v5, v1
+
+    .line 30
+    if-ne v5, v2, :cond_4
+
+    .line 31
+    .line 32
+    int-to-double v5, v0
+
+    .line 33
+    const-wide v7, 0x406fe00000000000L    # 255.0
+
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    div-double/2addr v5, v7
+
+    .line 39
+    const-wide v9, 0x3fa4b5dcc63f1412L    # 0.04045
+
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    cmpg-double v0, v5, v9
+
+    .line 45
+    .line 46
+    const-wide v11, 0x4003333333333333L    # 2.4
+
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    const-wide v13, 0x3ff0e147ae147ae1L    # 1.055
+
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    const-wide v15, 0x3fac28f5c28f5c29L    # 0.055
+
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    const-wide v17, 0x4029d70a3d70a3d7L    # 12.92
+
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    if-gez v0, :cond_1
+
+    .line 67
+    .line 68
+    div-double v5, v5, v17
+
+    .line 69
+    .line 70
+    goto :goto_0
+
+    .line 71
+    :cond_1
+    add-double/2addr v5, v15
+
+    .line 72
+    div-double/2addr v5, v13
+
+    .line 73
+    invoke-static {v5, v6, v11, v12}, Ljava/lang/Math;->pow(DD)D
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-wide v5
+
+    .line 77
+    :goto_0
+    int-to-double v2, v3
+
     .line 78
-    goto :goto_2
+    div-double/2addr v2, v7
 
     .line 79
-    :cond_2
-    cmpl-float v5, v7, p0
+    cmpg-double v0, v2, v9
 
     .line 80
     .line 81
-    if-lez v5, :cond_3
+    if-gez v0, :cond_2
 
     .line 82
     .line 83
-    add-float/2addr v3, v7
+    div-double v2, v2, v17
 
     .line 84
-    :cond_3
-    :goto_2
-    add-int/lit8 v2, v2, 0x1
-
     .line 85
-    .line 86
-    goto :goto_0
+    :goto_1
+    move-wide/from16 v19, v7
 
+    .line 86
     .line 87
-    :cond_4
-    cmpg-float v0, v3, p0
+    goto :goto_2
 
     .line 88
+    :cond_2
+    add-double/2addr v2, v15
+
     .line 89
-    if-nez v0, :cond_5
+    div-double/2addr v2, v13
 
     .line 90
+    invoke-static {v2, v3, v11, v12}, Ljava/lang/Math;->pow(DD)D
+
     .line 91
-    move p1, v1
-
     .line 92
-    goto :goto_3
-
     .line 93
-    :cond_5
-    if-ne p3, v5, :cond_6
+    move-result-wide v2
 
     .line 94
+    goto :goto_1
+
     .line 95
-    move p1, v5
+    :goto_2
+    int-to-double v7, v4
 
     .line 96
-    goto :goto_3
+    div-double v7, v7, v19
 
     .line 97
-    :cond_6
-    sub-int/2addr p3, p1
-
     .line 98
-    invoke-static {p3, v1}, Ljava/lang/Math;->max(II)I
+    cmpg-double v0, v7, v9
 
     .line 99
     .line 100
-    .line 101
-    move-result p1
+    if-gez v0, :cond_3
 
+    .line 101
     .line 102
-    int-to-float p1, p1
+    div-double v7, v7, v17
 
     .line 103
-    div-float/2addr p1, v3
-
     .line 104
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
+    goto :goto_3
 
     .line 105
+    :cond_3
+    add-double/2addr v7, v15
+
     .line 106
+    div-double/2addr v7, v13
+
     .line 107
-    move-result p1
+    invoke-static {v7, v8, v11, v12}, Ljava/lang/Math;->pow(DD)D
 
     .line 108
-    :goto_3
-    invoke-interface {p2}, Ljava/util/Collection;->size()I
-
     .line 109
     .line 110
+    move-result-wide v7
+
     .line 111
-    move-result p3
+    :goto_3
+    const-wide v9, 0x3fda64c2f837b4a2L    # 0.4124
 
     .line 112
-    :goto_4
-    if-ge v1, p3, :cond_9
-
     .line 113
     .line 114
-    invoke-interface {p2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
     .line 115
     .line 116
+    mul-double/2addr v9, v5
+
     .line 117
-    move-result-object v0
+    const-wide v11, 0x3fd6e2eb1c432ca5L    # 0.3576
 
     .line 118
-    check-cast v0, Lwl1;
-
     .line 119
     .line 120
-    invoke-static {v0}, Lfk2;->cjea(Lwl1;)Lik2;
-
     .line 121
     .line 122
+    mul-double/2addr v11, v2
+
     .line 123
-    move-result-object v2
+    add-double/2addr v11, v9
 
     .line 124
-    invoke-static {v2}, Lfk2;->mpow(Lik2;)F
+    const-wide v9, 0x3fc71a9fbe76c8b4L    # 0.1805
 
     .line 125
     .line 126
     .line 127
-    move-result v2
-
     .line 128
-    cmpl-float v3, v2, p0
-
     .line 129
+    mul-double/2addr v9, v7
+
     .line 130
-    if-lez v3, :cond_8
+    add-double/2addr v9, v11
 
     .line 131
-    .line 132
-    if-eq p1, v5, :cond_7
+    const-wide/high16 v11, 0x4059000000000000L    # 100.0
 
+    .line 132
     .line 133
+    mul-double/2addr v9, v11
+
     .line 134
-    int-to-float v3, p1
+    const/4 v0, 0x0
 
     .line 135
-    mul-float/2addr v3, v2
+    aput-wide v9, v1, v0
 
     .line 136
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
     .line 137
+    const-wide v9, 0x3fcb367a0f9096bcL    # 0.2126
+
     .line 138
     .line 139
-    move-result v2
-
     .line 140
-    goto :goto_5
-
     .line 141
-    :cond_7
-    move v2, v5
-
     .line 142
-    :goto_5
-    invoke-interface {v0, v2}, Lwl1;->J(I)I
+    mul-double/2addr v9, v5
 
     .line 143
+    const-wide v13, 0x3fe6e2eb1c432ca5L    # 0.7152
+
     .line 144
     .line 145
-    move-result v0
-
     .line 146
-    invoke-static {v4, v0}, Ljava/lang/Math;->max(II)I
-
     .line 147
     .line 148
+    mul-double/2addr v13, v2
+
     .line 149
-    move-result v0
+    add-double/2addr v13, v9
 
     .line 150
-    move v4, v0
+    const-wide v9, 0x3fb27bb2fec56d5dL    # 0.0722
 
     .line 151
-    :cond_8
-    add-int/lit8 v1, v1, 0x1
-
     .line 152
     .line 153
-    goto :goto_4
-
     .line 154
-    :cond_9
-    return v4
+    .line 155
+    mul-double/2addr v9, v7
+
+    .line 156
+    add-double/2addr v9, v13
+
+    .line 157
+    mul-double/2addr v9, v11
+
+    .line 158
+    const/4 v0, 0x1
+
+    .line 159
+    aput-wide v9, v1, v0
+
+    .line 160
+    .line 161
+    const-wide v13, 0x3f93c36113404ea5L    # 0.0193
+
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    mul-double/2addr v5, v13
+
+    .line 167
+    const-wide v13, 0x3fbe83e425aee632L    # 0.1192
+
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    mul-double/2addr v2, v13
+
+    .line 173
+    add-double/2addr v2, v5
+
+    .line 174
+    const-wide v4, 0x3fee6a7ef9db22d1L    # 0.9505
+
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    mul-double/2addr v7, v4
+
+    .line 180
+    add-double/2addr v7, v2
+
+    .line 181
+    mul-double/2addr v7, v11
+
+    .line 182
+    const/4 v0, 0x2
+
+    .line 183
+    aput-wide v7, v1, v0
+
+    .line 184
+    .line 185
+    div-double/2addr v9, v11
+
+    .line 186
+    return-wide v9
+
+    .line 187
+    :cond_4
+    const-string v0, "outXyz must have a length of 3."
+
+    .line 188
+    .line 189
+    invoke-static {v0}, Ld52;->h(Ljava/lang/String;)V
+
+    .line 190
+    .line 191
+    .line 192
+    const-wide/16 v0, 0x0
+
+    .line 193
+    .line 194
+    return-wide v0
 .end method
 
-.method public final rqym(ILdm1;[I[I)V
-    .locals 3
-
-    .line 1
-    array-length p0, p3
-
-    .line 2
-    const/4 p1, 0x0
-
-    .line 3
-    move p2, p1
-
-    .line 4
-    move v0, p2
-
-    .line 5
-    :goto_0
-    if-ge p1, p0, :cond_0
-
-    .line 6
-    .line 7
-    aget v1, p3, p1
-
-    .line 8
-    .line 9
-    add-int/lit8 v2, p2, 0x1
-
-    .line 10
-    .line 11
-    aput v0, p4, p2
-
-    .line 12
-    .line 13
-    add-int/2addr v0, v1
-
-    .line 14
-    add-int/lit8 p1, p1, 0x1
-
-    .line 15
-    .line 16
-    move p2, v2
-
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_0
-    return-void
-.end method
-
-.method public final tfhs(IIIZ)J
+.method public static tfhs(IIIII)I
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
     if-nez p4, :cond_0
 
-    .line 3
-    .line 4
-    invoke-static {p0, p3, p1, p2}, Lr30;->xwzp(IIII)J
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-wide p0
-
-    .line 8
-    return-wide p0
-
-    .line 9
-    :cond_0
-    invoke-static {p0, p3, p1, p2}, Lqc3;->l(IIII)J
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-wide p0
-
-    .line 13
-    return-wide p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    sget-object p0, Lgl3;->nvkl:Lvk;
-
     .line 2
     .line 3
-    sget-object v0, Lmg0;->l:Ljq;
-
-    .line 4
-    .line 5
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 6
-    .line 7
-    const-string v2, "ColumnMeasurePolicy(verticalArrangement="
-
-    .line 8
-    .line 9
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 13
-    .line 14
-    .line 15
-    const-string p0, ", horizontalAlignment="
-
-    .line 16
-    .line 17
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string p0, ")"
-
-    .line 24
-    .line 25
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    return-object p0
-.end method
-
-.method public final xwzp(Ln71;Ljava/util/List;I)I
-    .locals 8
-
-    .line 1
     const/4 p0, 0x0
 
-    .line 2
-    invoke-interface {p1, p0}, Laa0;->C(F)I
+    .line 4
+    return p0
 
+    .line 5
+    :cond_0
+    mul-int/lit16 p0, p0, 0xff
+
+    .line 6
+    .line 7
+    mul-int/2addr p0, p1
+
+    .line 8
+    mul-int/2addr p2, p3
+
+    .line 9
+    rsub-int p1, p1, 0xff
+
+    .line 10
+    .line 11
+    mul-int/2addr p1, p2
+
+    .line 12
+    add-int/2addr p1, p0
+
+    .line 13
+    mul-int/lit16 p4, p4, 0xff
+
+    .line 14
+    .line 15
+    div-int/2addr p1, p4
+
+    .line 16
+    return p1
+.end method
+
+.method public static xwzp(DDD)I
+    .locals 17
+
+    .line 1
+    const-wide v0, 0x4009ecbfb15b573fL    # 3.2406
+
+    .line 2
     .line 3
     .line 4
     .line 5
-    move-result p1
-
     .line 6
-    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
+    mul-double v0, v0, p0
 
     .line 7
     .line 8
+    const-wide v2, -0x400767a0f9096bbaL    # -1.5372
+
     .line 9
-    move-result v0
-
     .line 10
-    const/4 v1, 0x0
-
     .line 11
-    if-eqz v0, :cond_0
-
     .line 12
     .line 13
-    return v1
+    mul-double v2, v2, p2
 
     .line 14
-    :cond_0
-    invoke-interface {p2}, Ljava/util/Collection;->size()I
-
     .line 15
+    add-double/2addr v2, v0
+
     .line 16
+    const-wide v0, -0x402016f0068db8bbL    # -0.4986
+
     .line 17
-    move-result v0
-
     .line 18
-    move v4, p0
-
     .line 19
-    move v2, v1
-
     .line 20
-    move v3, v2
-
     .line 21
-    :goto_0
-    if-ge v1, v0, :cond_3
+    mul-double v0, v0, p4
 
     .line 22
     .line 23
-    invoke-interface {p2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    add-double/2addr v0, v2
 
     .line 24
+    const-wide/high16 v2, 0x4059000000000000L    # 100.0
+
     .line 25
     .line 26
-    move-result-object v5
+    div-double/2addr v0, v2
 
     .line 27
-    check-cast v5, Lwl1;
+    const-wide v4, -0x4010fec56d5cfaadL    # -0.9689
 
     .line 28
     .line 29
-    invoke-static {v5}, Lfk2;->cjea(Lwl1;)Lik2;
-
     .line 30
     .line 31
     .line 32
-    move-result-object v6
+    mul-double v4, v4, p0
 
     .line 33
-    invoke-static {v6}, Lfk2;->mpow(Lik2;)F
-
     .line 34
+    const-wide v6, 0x3ffe0346dc5d6388L    # 1.8758
+
     .line 35
     .line 36
-    move-result v6
-
     .line 37
-    invoke-interface {v5, p3}, Lwl1;->cjea(I)I
-
     .line 38
     .line 39
-    .line 40
-    move-result v5
+    mul-double v6, v6, p2
 
+    .line 40
     .line 41
-    cmpg-float v7, v6, p0
+    add-double/2addr v6, v4
 
     .line 42
-    .line 43
-    if-nez v7, :cond_1
+    const-wide v4, 0x3fa53f7ced916873L    # 0.0415
 
+    .line 43
     .line 44
     .line 45
-    add-int/2addr v3, v5
-
     .line 46
-    goto :goto_1
-
     .line 47
-    :cond_1
-    cmpl-float v7, v6, p0
+    mul-double v4, v4, p4
 
     .line 48
     .line 49
-    if-lez v7, :cond_2
+    add-double/2addr v4, v6
 
     .line 50
+    div-double/2addr v4, v2
+
     .line 51
-    add-float/2addr v4, v6
+    const-wide v6, 0x3fac84b5dcc63f14L    # 0.0557
 
     .line 52
-    int-to-float v5, v5
-
     .line 53
-    div-float/2addr v5, v6
-
     .line 54
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
     .line 55
     .line 56
-    .line 57
-    move-result v5
+    mul-double v6, v6, p0
 
+    .line 57
     .line 58
-    invoke-static {v2, v5}, Ljava/lang/Math;->max(II)I
+    const-wide v8, -0x4035e353f7ced917L    # -0.204
 
     .line 59
     .line 60
     .line 61
-    move-result v2
-
     .line 62
-    :cond_2
-    :goto_1
-    add-int/lit8 v1, v1, 0x1
-
     .line 63
-    .line 64
-    goto :goto_0
+    mul-double v8, v8, p2
 
+    .line 64
     .line 65
-    :cond_3
-    int-to-float p0, v2
+    add-double/2addr v8, v6
 
     .line 66
-    mul-float/2addr p0, v4
+    const-wide v6, 0x3ff0e978d4fdf3b6L    # 1.057
 
     .line 67
-    invoke-static {p0}, Ljava/lang/Math;->round(F)I
-
     .line 68
     .line 69
     .line 70
-    move-result p0
-
     .line 71
-    add-int/2addr p0, v3
+    mul-double v6, v6, p4
 
     .line 72
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
     .line 73
+    add-double/2addr v6, v8
+
     .line 74
+    div-double/2addr v6, v2
+
     .line 75
-    move-result p2
+    const-wide v2, 0x3f69a5c37387b719L    # 0.0031308
 
     .line 76
-    add-int/lit8 p2, p2, -0x1
-
     .line 77
     .line 78
-    mul-int/2addr p2, p1
-
     .line 79
-    add-int/2addr p2, p0
-
     .line 80
-    return p2
+    cmpl-double v8, v0, v2
+
+    .line 81
+    .line 82
+    const-wide v9, 0x4029d70a3d70a3d7L    # 12.92
+
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    const-wide v11, 0x3fac28f5c28f5c29L    # 0.055
+
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    const-wide v13, 0x3fdaaaaaaaaaaaabL    # 0.4166666666666667
+
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    const-wide v15, 0x3ff0e147ae147ae1L    # 1.055
+
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    if-lez v8, :cond_0
+
+    .line 103
+    .line 104
+    invoke-static {v0, v1, v13, v14}, Ljava/lang/Math;->pow(DD)D
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-wide v0
+
+    .line 108
+    mul-double/2addr v0, v15
+
+    .line 109
+    sub-double/2addr v0, v11
+
+    .line 110
+    goto :goto_0
+
+    .line 111
+    :cond_0
+    mul-double/2addr v0, v9
+
+    .line 112
+    :goto_0
+    cmpl-double v8, v4, v2
+
+    .line 113
+    .line 114
+    if-lez v8, :cond_1
+
+    .line 115
+    .line 116
+    invoke-static {v4, v5, v13, v14}, Ljava/lang/Math;->pow(DD)D
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-wide v4
+
+    .line 120
+    mul-double/2addr v4, v15
+
+    .line 121
+    sub-double/2addr v4, v11
+
+    .line 122
+    goto :goto_1
+
+    .line 123
+    :cond_1
+    mul-double/2addr v4, v9
+
+    .line 124
+    :goto_1
+    cmpl-double v2, v6, v2
+
+    .line 125
+    .line 126
+    if-lez v2, :cond_2
+
+    .line 127
+    .line 128
+    invoke-static {v6, v7, v13, v14}, Ljava/lang/Math;->pow(DD)D
+
+    .line 129
+    .line 130
+    .line 131
+    move-result-wide v2
+
+    .line 132
+    mul-double/2addr v2, v15
+
+    .line 133
+    sub-double/2addr v2, v11
+
+    .line 134
+    goto :goto_2
+
+    .line 135
+    :cond_2
+    mul-double v2, v6, v9
+
+    .line 136
+    .line 137
+    :goto_2
+    const-wide v6, 0x406fe00000000000L    # 255.0
+
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    mul-double/2addr v0, v6
+
+    .line 143
+    invoke-static {v0, v1}, Ljava/lang/Math;->round(D)J
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-wide v0
+
+    .line 147
+    long-to-int v0, v0
+
+    .line 148
+    const/16 v1, 0xff
+
+    .line 149
+    .line 150
+    const/4 v8, 0x0
+
+    .line 151
+    if-gez v0, :cond_3
+
+    .line 152
+    .line 153
+    move v0, v8
+
+    .line 154
+    goto :goto_3
+
+    .line 155
+    :cond_3
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    .line 156
+    .line 157
+    .line 158
+    move-result v0
+
+    .line 159
+    :goto_3
+    mul-double/2addr v4, v6
+
+    .line 160
+    invoke-static {v4, v5}, Ljava/lang/Math;->round(D)J
+
+    .line 161
+    .line 162
+    .line 163
+    move-result-wide v4
+
+    .line 164
+    long-to-int v4, v4
+
+    .line 165
+    if-gez v4, :cond_4
+
+    .line 166
+    .line 167
+    move v4, v8
+
+    .line 168
+    goto :goto_4
+
+    .line 169
+    :cond_4
+    invoke-static {v4, v1}, Ljava/lang/Math;->min(II)I
+
+    .line 170
+    .line 171
+    .line 172
+    move-result v4
+
+    .line 173
+    :goto_4
+    mul-double/2addr v2, v6
+
+    .line 174
+    invoke-static {v2, v3}, Ljava/lang/Math;->round(D)J
+
+    .line 175
+    .line 176
+    .line 177
+    move-result-wide v2
+
+    .line 178
+    long-to-int v2, v2
+
+    .line 179
+    if-gez v2, :cond_5
+
+    .line 180
+    .line 181
+    goto :goto_5
+
+    .line 182
+    :cond_5
+    invoke-static {v2, v1}, Ljava/lang/Math;->min(II)I
+
+    .line 183
+    .line 184
+    .line 185
+    move-result v8
+
+    .line 186
+    :goto_5
+    invoke-static {v0, v4, v8}, Landroid/graphics/Color;->rgb(III)I
+
+    .line 187
+    .line 188
+    .line 189
+    move-result v0
+
+    .line 190
+    return v0
 .end method

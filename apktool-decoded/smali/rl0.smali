@@ -1,269 +1,647 @@
-.class public final Lrl0;
+.class public final synthetic Lrl0;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final rqym:Ljava/util/HashMap;
+.field public final synthetic cjea:I
 
-.field public final xwzp:Ljava/lang/String;
+.field public final synthetic mpow:Ly73;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 1
+.method public synthetic constructor <init>(Ly73;I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lrl0;->cjea:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lrl0;->mpow:Ly73;
+
     .line 4
-    new-instance v0, Ljava/util/HashMap;
-
     .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lrl0;->rqym:Ljava/util/HashMap;
-
-    .line 10
-    .line 11
-    iput-object p1, p0, Lrl0;->xwzp:Ljava/lang/String;
-
-    .line 12
-    .line 13
     return-void
 .end method
 
-
-# virtual methods
-.method public final xwzp(Landroid/net/Uri;)Ljava/io/File;
-    .locals 5
+.method private final xwzp()V
+    .locals 3
 
     .line 1
-    invoke-virtual {p1}, Landroid/net/Uri;->getEncodedPath()Ljava/lang/String;
+    iget-object p0, p0, Lrl0;->mpow:Ly73;
 
     .line 2
     .line 3
+    monitor-enter p0
+
     .line 4
-    move-result-object v0
+    :try_start_0
+    iget-object v0, p0, Ly73;->cjea:Ljava/lang/Object;
 
     .line 5
-    const/16 v1, 0x2f
-
     .line 6
-    .line 7
-    const/4 v2, 0x1
+    check-cast v0, Lkl0;
 
+    .line 7
     .line 8
-    invoke-virtual {v0, v1, v2}, Ljava/lang/String;->indexOf(II)I
+    invoke-virtual {v0}, Lkl0;->xwzp()Lml0;
 
     .line 9
     .line 10
     .line 11
-    move-result v1
+    move-result-object v0
 
     .line 12
-    const/4 v3, -0x1
+    iget-object v1, v0, Lml0;->xwzp:Leu/toneiv/ubktouch/model/preferences/AllPref;
 
     .line 13
-    const/4 v4, 0x0
-
     .line 14
-    if-eq v1, v3, :cond_2
+    invoke-virtual {v1}, Leu/toneiv/ubktouch/model/preferences/AllPref;->getMainPref()Leu/toneiv/ubktouch/model/preferences/MainPref;
 
     .line 15
     .line 16
-    invoke-virtual {v0, v2, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
     .line 17
-    .line 18
-    .line 19
-    move-result-object v3
+    move-result-object v1
 
+    .line 18
+    sget-object v2, Leu/toneiv/preference/AppSettings;->FAVORITE_APPS_POSITION:Leu/toneiv/preference/AppSettings;
+
+    .line 19
     .line 20
-    invoke-static {v3}, Landroid/net/Uri;->decode(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Leu/toneiv/ubktouch/model/preferences/MainPref;->getString(Leu/toneiv/preference/AppSettings;)Ljava/lang/String;
 
     .line 21
     .line 22
     .line 23
-    move-result-object v3
+    move-result-object v1
 
     .line 24
-    add-int/2addr v1, v2
+    iput-object v1, v0, Lml0;->q:Ljava/lang/String;
 
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
     .line 26
+    invoke-virtual {v0}, Lml0;->bgdu()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 27
     .line 28
-    move-result-object v0
-
     .line 29
-    invoke-static {v0}, Landroid/net/Uri;->decode(Ljava/lang/String;)Ljava/lang/String;
+    goto :goto_0
 
     .line 30
+    :catchall_0
+    move-exception v0
+
     .line 31
+    goto :goto_1
+
     .line 32
-    move-result-object v0
+    :catch_0
+    move-exception v0
 
     .line 33
-    iget-object p0, p0, Lrl0;->rqym:Ljava/util/HashMap;
+    :try_start_1
+    const-string v1, "FavoriteAppsController"
 
     .line 34
     .line 35
-    invoke-virtual {p0, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 36
     .line 37
     .line 38
-    move-result-object p0
+    move-result-object v1
 
     .line 39
-    check-cast p0, Ljava/io/File;
+    invoke-virtual {v1, v0}, Li63;->rqym(Ljava/lang/Exception;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 40
     .line 41
-    if-eqz p0, :cond_1
+    .line 42
+    :goto_0
+    monitor-exit p0
+
+    .line 43
+    return-void
+
+    .line 44
+    :goto_1
+    :try_start_2
+    monitor-exit p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 45
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lrl0;->cjea:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lrl0;->mpow:Ly73;
+
+    .line 7
+    .line 8
+    monitor-enter v0
+
+    .line 9
+    :try_start_0
+    iget-object p0, v0, Ly73;->cjea:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    check-cast p0, Lkl0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0}, Lkl0;->xwzp()Lml0;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    invoke-virtual {p0}, Lml0;->d()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 18
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :catchall_0
+    move-exception p0
+
+    .line 22
+    goto :goto_1
+
+    .line 23
+    :catch_0
+    move-exception p0
+
+    .line 24
+    :try_start_1
+    const-string v1, "FavoriteAppsController"
+
+    .line 25
+    .line 26
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v1
+
+    .line 30
+    invoke-virtual {v1, p0}, Li63;->rqym(Ljava/lang/Exception;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 31
+    .line 32
+    .line 33
+    :goto_0
+    monitor-exit v0
+
+    .line 34
+    return-void
+
+    .line 35
+    :goto_1
+    :try_start_2
+    monitor-exit v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 36
+    throw p0
+
+    .line 37
+    :pswitch_0
+    invoke-direct {p0}, Lrl0;->xwzp()V
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+
+    .line 41
+    :pswitch_1
+    iget-object p0, p0, Lrl0;->mpow:Ly73;
 
     .line 42
     .line 43
-    new-instance p1, Ljava/io/File;
+    :try_start_3
+    iget-object p0, p0, Ly73;->cjea:Ljava/lang/Object;
 
     .line 44
     .line 45
-    invoke-direct {p1, p0, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    check-cast p0, Lkl0;
 
     .line 46
     .line 47
-    .line 48
-    :try_start_0
-    invoke-virtual {p1}, Ljava/io/File;->getCanonicalFile()Ljava/io/File;
+    invoke-virtual {p0}, Lkl0;->xwzp()Lml0;
 
+    .line 48
     .line 49
     .line 50
+    move-result-object p0
+
     .line 51
-    move-result-object p1
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-virtual {p0}, Lml0;->c()V
+    :try_end_3
+    .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_1
 
     .line 52
-    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
-
     .line 53
     .line 54
+    goto :goto_2
+
     .line 55
-    move-result-object v0
+    :catch_1
+    move-exception p0
 
     .line 56
-    invoke-virtual {p0}, Ljava/io/File;->getPath()Ljava/lang/String;
+    const-string v0, "FavoriteAppsController"
 
     .line 57
     .line 58
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
     .line 59
-    move-result-object p0
-
     .line 60
-    invoke-static {v0}, Lsl0;->xwzp(Ljava/lang/String;)Ljava/lang/String;
-
     .line 61
-    .line 62
-    .line 63
     move-result-object v0
 
+    .line 62
+    invoke-virtual {v0, p0}, Li63;->rqym(Ljava/lang/Exception;)V
+
+    .line 63
     .line 64
-    invoke-static {p0}, Lsl0;->xwzp(Ljava/lang/String;)Ljava/lang/String;
-
     .line 65
-    .line 66
-    .line 67
-    move-result-object p0
+    :goto_2
+    return-void
 
+    .line 66
+    :pswitch_2
+    iget-object p0, p0, Lrl0;->mpow:Ly73;
+
+    .line 67
     .line 68
-    const-string v1, "/"
+    iget-object p0, p0, Ly73;->cjea:Ljava/lang/Object;
 
     .line 69
     .line 70
-    invoke-virtual {p0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    check-cast p0, Lkl0;
 
     .line 71
     .line 72
+    :try_start_4
+    invoke-virtual {p0}, Lkl0;->xwzp()Lml0;
+
     .line 73
-    move-result-object p0
-
     .line 74
-    invoke-virtual {v0, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
     .line 75
-    .line 76
-    .line 77
-    move-result p0
+    move-result-object v0
 
+    .line 76
+    if-eqz v0, :cond_0
+
+    .line 77
     .line 78
-    if-eqz p0, :cond_0
+    invoke-virtual {p0}, Lkl0;->xwzp()Lml0;
 
     .line 79
     .line 80
-    return-object p1
-
     .line 81
-    :cond_0
-    new-instance p0, Ljava/lang/SecurityException;
+    move-result-object v0
 
     .line 82
-    .line 83
-    const-string p1, "Resolved path jumped beyond configured root"
+    invoke-virtual {v0}, Lml0;->g()V
 
+    .line 83
     .line 84
     .line 85
-    invoke-direct {p0, p1}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;)V
+    monitor-enter p0
+    :try_end_4
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_2
 
     .line 86
-    .line 87
-    .line 88
-    throw p0
+    const/4 v0, 0x0
 
+    .line 87
+    :try_start_5
+    iput-object v0, p0, Lkl0;->xwzp:Lml0;
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+
+    .line 88
     .line 89
-    :catch_0
-    const-string p0, "Failed to resolve canonical path for "
+    :try_start_6
+    monitor-exit p0
+    :try_end_6
+    .catch Ljava/lang/RuntimeException; {:try_start_6 .. :try_end_6} :catch_2
 
     .line 90
+    goto :goto_3
+
     .line 91
-    invoke-static {p1, p0}, Ls30;->p(Ljava/lang/Object;Ljava/lang/String;)V
+    :catchall_1
+    move-exception v0
 
     .line 92
+    :try_start_7
+    monitor-exit p0
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+
     .line 93
+    :try_start_8
+    throw v0
+    :try_end_8
+    .catch Ljava/lang/RuntimeException; {:try_start_8 .. :try_end_8} :catch_2
+
     .line 94
-    return-object v4
+    :catch_2
+    move-exception p0
 
     .line 95
-    :cond_1
-    const-string p0, "Unable to find configured root for "
+    const-string v0, "FavoriteAppsController"
 
     .line 96
     .line 97
-    invoke-static {p1, p0}, Ls30;->p(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0}, Lk63;->rqym(Ljava/lang/String;)Li63;
 
     .line 98
     .line 99
     .line 100
-    return-object v4
+    move-result-object v0
 
     .line 101
-    :cond_2
-    const-string p0, "Unable to find path from root: "
+    invoke-virtual {v0, p0}, Li63;->rqym(Ljava/lang/Exception;)V
 
     .line 102
     .line 103
-    invoke-static {p1, p0}, Ls30;->p(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 104
+    :cond_0
+    :goto_3
+    return-void
+
     .line 105
+    :pswitch_3
+    iget-object v0, p0, Lrl0;->mpow:Ly73;
+
     .line 106
-    return-object v4
+    .line 107
+    monitor-enter v0
+
+    .line 108
+    :try_start_9
+    iget-object p0, v0, Ly73;->cjea:Ljava/lang/Object;
+
+    .line 109
+    .line 110
+    check-cast p0, Lkl0;
+
+    .line 111
+    .line 112
+    invoke-virtual {p0}, Lkl0;->xwzp()Lml0;
+
+    .line 113
+    .line 114
+    .line 115
+    move-result-object p0
+
+    .line 116
+    iget-object v1, p0, Lml0;->xwzp:Leu/toneiv/ubktouch/model/preferences/AllPref;
+
+    .line 117
+    .line 118
+    invoke-virtual {v1}, Leu/toneiv/ubktouch/model/preferences/AllPref;->getMainPref()Leu/toneiv/ubktouch/model/preferences/MainPref;
+
+    .line 119
+    .line 120
+    .line 121
+    move-result-object v1
+
+    .line 122
+    sget-object v2, Leu/toneiv/preference/AppSettings;->FAVORITE_APPS_ROWS_COUNT:Leu/toneiv/preference/AppSettings;
+
+    .line 123
+    .line 124
+    invoke-virtual {v1, v2}, Leu/toneiv/ubktouch/model/preferences/MainPref;->getInt(Leu/toneiv/preference/AppSettings;)Ljava/lang/Integer;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object v1
+
+    .line 128
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    .line 129
+    .line 130
+    .line 131
+    move-result v1
+
+    .line 132
+    iput v1, p0, Lml0;->b:I
+
+    .line 133
+    .line 134
+    iget-object v2, p0, Lml0;->f:Lql0;
+
+    .line 135
+    .line 136
+    if-eqz v2, :cond_1
+
+    .line 137
+    .line 138
+    iget p0, p0, Lml0;->a:I
+
+    .line 139
+    .line 140
+    mul-int/2addr p0, v1
+
+    .line 141
+    iput p0, v2, Lql0;->a:I
+    :try_end_9
+    .catch Ljava/lang/RuntimeException; {:try_start_9 .. :try_end_9} :catch_3
+    .catchall {:try_start_9 .. :try_end_9} :catchall_2
+
+    .line 142
+    .line 143
+    goto :goto_4
+
+    .line 144
+    :catchall_2
+    move-exception p0
+
+    .line 145
+    goto :goto_5
+
+    .line 146
+    :catch_3
+    move-exception p0
+
+    .line 147
+    :try_start_a
+    const-string v1, "FavoriteAppsController"
+
+    .line 148
+    .line 149
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object v1
+
+    .line 153
+    invoke-virtual {v1, p0}, Li63;->rqym(Ljava/lang/Exception;)V
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_2
+
+    .line 154
+    .line 155
+    .line 156
+    :cond_1
+    :goto_4
+    monitor-exit v0
+
+    .line 157
+    return-void
+
+    .line 158
+    :goto_5
+    :try_start_b
+    monitor-exit v0
+    :try_end_b
+    .catchall {:try_start_b .. :try_end_b} :catchall_2
+
+    .line 159
+    throw p0
+
+    .line 160
+    :pswitch_4
+    iget-object p0, p0, Lrl0;->mpow:Ly73;
+
+    .line 161
+    .line 162
+    monitor-enter p0
+
+    .line 163
+    :try_start_c
+    iget-object v0, p0, Ly73;->cjea:Ljava/lang/Object;
+
+    .line 164
+    .line 165
+    check-cast v0, Lkl0;
+
+    .line 166
+    .line 167
+    invoke-virtual {v0}, Lkl0;->xwzp()Lml0;
+
+    .line 168
+    .line 169
+    .line 170
+    move-result-object v0
+
+    .line 171
+    invoke-virtual {v0}, Lml0;->b()V
+    :try_end_c
+    .catch Ljava/lang/RuntimeException; {:try_start_c .. :try_end_c} :catch_4
+    .catchall {:try_start_c .. :try_end_c} :catchall_3
+
+    .line 172
+    .line 173
+    .line 174
+    goto :goto_6
+
+    .line 175
+    :catchall_3
+    move-exception v0
+
+    .line 176
+    goto :goto_7
+
+    .line 177
+    :catch_4
+    move-exception v0
+
+    .line 178
+    :try_start_d
+    const-string v1, "FavoriteAppsController"
+
+    .line 179
+    .line 180
+    invoke-static {v1}, Lk63;->rqym(Ljava/lang/String;)Li63;
+
+    .line 181
+    .line 182
+    .line 183
+    move-result-object v1
+
+    .line 184
+    invoke-virtual {v1, v0}, Li63;->rqym(Ljava/lang/Exception;)V
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_3
+
+    .line 185
+    .line 186
+    .line 187
+    :goto_6
+    monitor-exit p0
+
+    .line 188
+    return-void
+
+    .line 189
+    :goto_7
+    :try_start_e
+    monitor-exit p0
+    :try_end_e
+    .catchall {:try_start_e .. :try_end_e} :catchall_3
+
+    .line 190
+    throw v0
+
+    .line 191
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

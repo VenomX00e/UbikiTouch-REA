@@ -1,6 +1,6 @@
 .class Lcom/esotericsoftware/kryo/serializers/TimeSerializers$OffsetTimeSerializer;
 .super Lcom/esotericsoftware/kryo/Serializer;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # annotations
@@ -96,7 +96,7 @@
     move-result-object p1
 
     .line 9
-    invoke-static {p0, p1}, Ll53;->d(Ljava/time/LocalTime;Ljava/time/ZoneOffset;)Ljava/time/OffsetTime;
+    invoke-static {p0, p1}, Lq63;->e(Ljava/time/LocalTime;Ljava/time/ZoneOffset;)Ljava/time/OffsetTime;
 
     .line 10
     .line 11
@@ -111,7 +111,7 @@
     .locals 0
 
     .line 16
-    invoke-static {p3}, Ll53;->c(Ljava/lang/Object;)Ljava/time/OffsetTime;
+    invoke-static {p3}, Lq63;->d(Ljava/lang/Object;)Ljava/time/OffsetTime;
 
     move-result-object p3
 
@@ -124,7 +124,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p3}, Ll53;->a(Ljava/time/OffsetTime;)Ljava/time/LocalTime;
+    invoke-static {p3}, Lq63;->a(Ljava/time/OffsetTime;)Ljava/time/LocalTime;
 
     .line 2
     .line 3
@@ -137,7 +137,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-static {p3}, Ll53;->p(Ljava/time/OffsetTime;)Ljava/time/ZoneOffset;
+    invoke-static {p3}, Lq63;->q(Ljava/time/OffsetTime;)Ljava/time/ZoneOffset;
 
     .line 9
     .line 10

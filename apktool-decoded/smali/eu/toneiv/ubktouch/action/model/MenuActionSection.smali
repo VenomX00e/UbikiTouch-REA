@@ -1,6 +1,6 @@
 .class public final Leu/toneiv/ubktouch/action/model/MenuActionSection;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Leu/toneiv/ubktouch/action/model/MenuAction;
@@ -89,7 +89,7 @@
             "Leu/toneiv/ubktouch/model/preferences/AllPref;",
             "I)",
             "Ljava/util/concurrent/CompletableFuture<",
-            "Lon1;",
+            "Lpo1;",
             ">;"
         }
     .end annotation
@@ -239,27 +239,17 @@
 
     .line 9
     .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string v1, "}"
 
     .line 11
     .line 12
-    .line 13
-    const-string p0, "}"
+    invoke-static {v0, p0, v1}, Lvw1;->i(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
 
+    .line 13
     .line 14
     .line 15
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
     move-result-object p0
 
-    .line 22
+    .line 16
     return-object p0
 .end method

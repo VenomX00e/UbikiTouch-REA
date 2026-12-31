@@ -1,30 +1,66 @@
-.class public abstract Lqh3;
-.super Ljava/lang/RuntimeException;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final Lqh3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Llg2;
 
 
-# instance fields
-.field public final cjea:Landroidx/fragment/app/e;
-
-
-# direct methods
-.method public constructor <init>(Landroidx/fragment/app/e;Ljava/lang/String;)V
-    .locals 0
+# virtual methods
+.method public final rqym(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    move-result-object p0
 
     .line 5
+    check-cast p0, Lkg2;
+
     .line 6
     .line 7
-    iput-object p1, p0, Lqh3;->cjea:Landroidx/fragment/app/e;
+    iget p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
     .line 8
     .line 9
+    const/4 v0, -0x1
+
+    .line 10
+    if-ne p1, v0, :cond_0
+
+    .line 11
+    .line 12
+    iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+
+    .line 13
+    .line 14
+    if-ne p0, v0, :cond_0
+
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :cond_0
+    const-string p0, "Pages must fill the whole ViewPager2 (use match_parent)"
+
+    .line 18
+    .line 19
+    invoke-static {p0}, Lv30;->o(Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method
+
+.method public final tfhs(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method

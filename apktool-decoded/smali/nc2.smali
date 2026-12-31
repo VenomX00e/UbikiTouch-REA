@@ -3,32 +3,26 @@
 
 
 # static fields
-.field public static ViewPager2:[I
+.field public static action_tree_selected_nodes:I = 0x7f110000
 
-.field public static ViewPager2_android_orientation:I
+.field public static badge_contributions_since:I = 0x7f110001
 
+.field public static badge_last_year:I = 0x7f110002
 
-# direct methods
-.method public static constructor <clinit>()V
-    .locals 1
+.field public static badge_next:I = 0x7f110003
 
-    .line 1
-    const v0, 0x10100c4
+.field public static badge_points:I = 0x7f110004
 
-    .line 2
-    .line 3
-    .line 4
-    filled-new-array {v0}, [I
+.field public static badge_recurring_months:I = 0x7f110005
 
-    .line 5
-    .line 6
-    .line 7
-    move-result-object v0
+.field public static mtrl_badge_content_description:I = 0x7f110006
 
-    .line 8
-    sput-object v0, Lnc2;->ViewPager2:[I
+.field public static pref_badge_summary:I = 0x7f110007
 
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public static pro_trial_body:I = 0x7f110008
+
+.field public static record_detected_count:I = 0x7f110009
+
+.field public static variant_group_count:I = 0x7f11000a
+
+.field public static wait_x_for_more_options:I = 0x7f11000b

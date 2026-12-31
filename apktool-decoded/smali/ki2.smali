@@ -1,143 +1,24 @@
-.class public final synthetic Lki2;
+.class public final Lki2;
 .super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
-.implements Lvc0;
-
-
-# instance fields
-.field public final synthetic cjea:I
-
-.field public final synthetic mpow:Lpi2;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lpi2;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lki2;->cjea:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lki2;->mpow:Lpi2;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # virtual methods
-.method public final nvkl(D)D
-    .locals 8
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 0
 
     .line 1
-    iget v0, p0, Lki2;->cjea:I
+    new-instance p0, Lji2;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lki2;->mpow:Lpi2;
+    invoke-direct {p0, p1}, Lji2;-><init>(Ljava/lang/Runnable;)V
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, Lpi2;->g:Lvc0;
-
-    .line 9
-    .line 10
-    iget v1, p0, Lpi2;->bgdu:F
-
-    .line 11
-    .line 12
-    float-to-double v4, v1
-
-    .line 13
-    iget p0, p0, Lpi2;->cjea:F
-
-    .line 14
-    .line 15
-    float-to-double v6, p0
-
-    .line 16
-    move-wide v2, p1
-
-    .line 17
-    invoke-static/range {v2 .. v7}, Lvj1;->h(DDD)D
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-wide p0
-
-    .line 21
-    invoke-interface {v0, p0, p1}, Lvc0;->nvkl(D)D
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-wide p0
-
-    .line 25
-    return-wide p0
-
-    .line 26
-    :pswitch_0
-    move-wide v2, p1
-
-    .line 27
-    iget-object p1, p0, Lpi2;->d:Lvc0;
-
-    .line 28
-    .line 29
-    invoke-interface {p1, v2, v3}, Lvc0;->nvkl(D)D
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-wide v0
-
-    .line 33
-    iget p1, p0, Lpi2;->bgdu:F
-
-    .line 34
-    .line 35
-    float-to-double v2, p1
-
-    .line 36
-    iget p0, p0, Lpi2;->cjea:F
-
-    .line 37
-    .line 38
-    float-to-double v4, p0
-
-    .line 39
-    invoke-static/range {v0 .. v5}, Lvj1;->h(DDD)D
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-wide p0
-
-    .line 43
-    return-wide p0
-
-    .line 44
-    nop
-
-    .line 45
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

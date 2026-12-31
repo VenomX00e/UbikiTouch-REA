@@ -1,12 +1,12 @@
 .class public final Lcom/google/android/material/timepicker/xwzp;
 .super Lj0;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 
 # instance fields
-.field public final synthetic b:I
+.field public final synthetic cjea:I
 
-.field public final synthetic c:Landroid/view/ViewGroup;
+.field public final synthetic mpow:Landroid/view/ViewGroup;
 
 
 # direct methods
@@ -14,11 +14,11 @@
     .locals 0
 
     .line 1
-    iput p2, p0, Lcom/google/android/material/timepicker/xwzp;->b:I
+    iput p2, p0, Lcom/google/android/material/timepicker/xwzp;->cjea:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcom/google/android/material/timepicker/xwzp;->c:Landroid/view/ViewGroup;
+    iput-object p1, p0, Lcom/google/android/material/timepicker/xwzp;->mpow:Landroid/view/ViewGroup;
 
     .line 4
     .line 5
@@ -32,11 +32,213 @@
 
 
 # virtual methods
-.method public mpow(Landroid/view/View;ILandroid/os/Bundle;)Z
+.method public final onInitializeAccessibilityNodeInfo(Landroid/view/View;Le1;)V
+    .locals 8
+
+    .line 1
+    iget v0, p0, Lcom/google/android/material/timepicker/xwzp;->cjea:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/google/android/material/timepicker/xwzp;->mpow:Landroid/view/ViewGroup;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p2, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 9
+    .line 10
+    invoke-super {p0, p1, p2}, Lj0;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Le1;)V
+
+    .line 11
+    .line 12
+    .line 13
+    sget p0, Ljb2;->material_value_index:I
+
+    .line 14
+    .line 15
+    invoke-virtual {p1, p0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    check-cast p0, Ljava/lang/Integer;
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v4
+
+    .line 25
+    if-lez v4, :cond_0
+
+    .line 26
+    .line 27
+    check-cast v1, Lcom/google/android/material/timepicker/ClockFaceView;
+
+    .line 28
+    .line 29
+    iget-object p0, v1, Lcom/google/android/material/timepicker/ClockFaceView;->v:Landroid/util/SparseArray;
+
+    .line 30
+    .line 31
+    add-int/lit8 v1, v4, -0x1
+
+    .line 32
+    .line 33
+    invoke-virtual {p0, v1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    check-cast p0, Landroid/view/View;
+
+    .line 38
+    .line 39
+    invoke-virtual {v0, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setTraversalAfter(Landroid/view/View;)V
+
+    .line 40
+    .line 41
+    .line 42
+    :cond_0
+    const/4 v6, 0x0
+
+    .line 43
+    invoke-virtual {p1}, Landroid/view/View;->isSelected()Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v7
+
+    .line 47
+    const/4 v2, 0x0
+
+    .line 48
+    const/4 v3, 0x1
+
+    .line 49
+    const/4 v5, 0x1
+
+    .line 50
+    invoke-static/range {v2 .. v7}, Ld1;->rqym(IIIIZZ)Ld1;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p0
+
+    .line 54
+    invoke-virtual {p2, p0}, Le1;->f(Ld1;)V
+
+    .line 55
+    .line 56
+    .line 57
+    const/4 p0, 0x1
+
+    .line 58
+    invoke-virtual {v0, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
+
+    .line 59
+    .line 60
+    .line 61
+    sget-object p0, Ly0;->mpow:Ly0;
+
+    .line 62
+    .line 63
+    invoke-virtual {p2, p0}, Le1;->rqym(Ly0;)V
+
+    .line 64
+    .line 65
+    .line 66
+    return-void
+
+    .line 67
+    :pswitch_0
+    invoke-super {p0, p1, p2}, Lj0;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Le1;)V
+
+    .line 68
+    .line 69
+    .line 70
+    check-cast p1, Landroid/widget/EditText;
+
+    .line 71
+    .line 72
+    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p0
+
+    .line 76
+    invoke-virtual {p2, p0}, Le1;->k(Ljava/lang/CharSequence;)V
+
+    .line 77
+    .line 78
+    .line 79
+    check-cast v1, Lcom/google/android/material/timepicker/ChipTextInputComboView;
+
+    .line 80
+    .line 81
+    iget-object p0, v1, Lcom/google/android/material/timepicker/ChipTextInputComboView;->a:Landroid/widget/TextView;
+
+    .line 82
+    .line 83
+    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object p0
+
+    .line 87
+    invoke-virtual {p2, p0}, Le1;->i(Ljava/lang/CharSequence;)V
+
+    .line 88
+    .line 89
+    .line 90
+    const/4 p0, 0x2
+
+    .line 91
+    iget-object p1, p2, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    .line 92
+    .line 93
+    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setMaxTextLength(I)V
+
+    .line 94
+    .line 95
+    .line 96
+    return-void
+
+    .line 97
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
     .locals 11
 
     .line 1
-    iget v0, p0, Lcom/google/android/material/timepicker/xwzp;->b:I
+    iget v0, p0, Lcom/google/android/material/timepicker/xwzp;->cjea:I
 
     .line 2
     .line 3
@@ -45,7 +247,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1, p2, p3}, Lj0;->mpow(Landroid/view/View;ILandroid/os/Bundle;)Z
+    invoke-super {p0, p1, p2, p3}, Lj0;->performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
 
     .line 7
     .line 8
@@ -57,7 +259,7 @@
 
     .line 11
     :pswitch_0
-    iget-object v0, p0, Lcom/google/android/material/timepicker/xwzp;->c:Landroid/view/ViewGroup;
+    iget-object v0, p0, Lcom/google/android/material/timepicker/xwzp;->mpow:Landroid/view/ViewGroup;
 
     .line 12
     .line 13
@@ -161,7 +363,7 @@
 
     .line 60
     :cond_0
-    invoke-super {p0, p1, p2, p3}, Lj0;->mpow(Landroid/view/View;ILandroid/os/Bundle;)Z
+    invoke-super {p0, p1, p2, p3}, Lj0;->performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
 
     .line 61
     .line 62
@@ -175,212 +377,6 @@
     .line 65
     :pswitch_data_0
     .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final tfhs(Landroid/view/View;Le1;)V
-    .locals 8
-
-    .line 1
-    iget v0, p0, Lcom/google/android/material/timepicker/xwzp;->b:I
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lcom/google/android/material/timepicker/xwzp;->c:Landroid/view/ViewGroup;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lj0;->cjea:Landroid/view/View$AccessibilityDelegate;
-
-    .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object v0, p2, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    .line 11
-    .line 12
-    invoke-virtual {p0, p1, v0}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
-
-    .line 13
-    .line 14
-    .line 15
-    sget p0, Lna2;->material_value_index:I
-
-    .line 16
-    .line 17
-    invoke-virtual {p1, p0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p0
-
-    .line 21
-    check-cast p0, Ljava/lang/Integer;
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v4
-
-    .line 27
-    if-lez v4, :cond_0
-
-    .line 28
-    .line 29
-    check-cast v1, Lcom/google/android/material/timepicker/ClockFaceView;
-
-    .line 30
-    .line 31
-    iget-object p0, v1, Lcom/google/android/material/timepicker/ClockFaceView;->v:Landroid/util/SparseArray;
-
-    .line 32
-    .line 33
-    add-int/lit8 v1, v4, -0x1
-
-    .line 34
-    .line 35
-    invoke-virtual {p0, v1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p0
-
-    .line 39
-    check-cast p0, Landroid/view/View;
-
-    .line 40
-    .line 41
-    invoke-virtual {v0, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setTraversalAfter(Landroid/view/View;)V
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_0
-    const/4 v6, 0x0
-
-    .line 45
-    invoke-virtual {p1}, Landroid/view/View;->isSelected()Z
-
-    .line 46
-    .line 47
-    .line 48
-    move-result v7
-
-    .line 49
-    const/4 v2, 0x0
-
-    .line 50
-    const/4 v3, 0x1
-
-    .line 51
-    const/4 v5, 0x1
-
-    .line 52
-    invoke-static/range {v2 .. v7}, Ld1;->rqym(IIIIZZ)Ld1;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object p0
-
-    .line 56
-    invoke-virtual {p2, p0}, Le1;->e(Ld1;)V
-
-    .line 57
-    .line 58
-    .line 59
-    const/4 p0, 0x1
-
-    .line 60
-    invoke-virtual {v0, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
-
-    .line 61
-    .line 62
-    .line 63
-    sget-object p0, Ly0;->mpow:Ly0;
-
-    .line 64
-    .line 65
-    invoke-virtual {p2, p0}, Le1;->rqym(Ly0;)V
-
-    .line 66
-    .line 67
-    .line 68
-    return-void
-
-    .line 69
-    :pswitch_0
-    iget-object v0, p2, Le1;->xwzp:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    .line 70
-    .line 71
-    invoke-virtual {p0, p1, v0}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
-
-    .line 72
-    .line 73
-    .line 74
-    check-cast p1, Landroid/widget/EditText;
-
-    .line 75
-    .line 76
-    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
-
-    .line 77
-    .line 78
-    .line 79
-    move-result-object p0
-
-    .line 80
-    invoke-virtual {p2, p0}, Le1;->h(Ljava/lang/CharSequence;)V
-
-    .line 81
-    .line 82
-    .line 83
-    check-cast v1, Lcom/google/android/material/timepicker/ChipTextInputComboView;
-
-    .line 84
-    .line 85
-    iget-object p0, v1, Lcom/google/android/material/timepicker/ChipTextInputComboView;->a:Landroid/widget/TextView;
-
-    .line 86
-    .line 87
-    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object p0
-
-    .line 91
-    invoke-virtual {p2, p0}, Le1;->f(Ljava/lang/CharSequence;)V
-
-    .line 92
-    .line 93
-    .line 94
-    const/4 p0, 0x2
-
-    .line 95
-    invoke-virtual {v0, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setMaxTextLength(I)V
-
-    .line 96
-    .line 97
-    .line 98
-    return-void
-
-    .line 99
-    :pswitch_data_0
-    .packed-switch 0x0
         :pswitch_0
     .end packed-switch
 .end method

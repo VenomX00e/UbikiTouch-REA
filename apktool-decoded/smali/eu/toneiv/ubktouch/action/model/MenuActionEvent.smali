@@ -1,6 +1,6 @@
 .class public final enum Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 .super Ljava/lang/Enum;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Leu/toneiv/ubktouch/action/model/MenuAction;
@@ -27,8 +27,6 @@
 .field public static final enum CLEAR_OTHER_CURSORS:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
 .field public static final enum CLICK_THROUGH:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
-
-.field public static final enum CREATE_FULL_SCREEN_EDGE_VIEW:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
 .field public static final enum CUSTOM_TUTO:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
@@ -79,6 +77,8 @@
 .field public static final enum ROOT_STOP_APP:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
 .field public static final enum ROOT_STOP_APP_SHIZUKU:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+
+.field public static final enum SCREEN_EDGE_ACTION:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
 .field public static final enum SOUND_CURSOR_CLICK:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
@@ -266,15 +266,15 @@
 
     .line 78
     .line 79
-    sget-object v40, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->CREATE_FULL_SCREEN_EDGE_VIEW:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    sget-object v40, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->RECORD_TOUCH_ACTION:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
     .line 80
     .line 81
-    sget-object v41, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->RECORD_TOUCH_ACTION:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    sget-object v41, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->ACTION_DRAW:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
     .line 82
     .line 83
-    sget-object v42, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->ACTION_DRAW:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    sget-object v42, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->SCREEN_EDGE_ACTION:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
     .line 84
     .line 85
@@ -1108,7 +1108,7 @@
 
     .line 423
     .line 424
-    const-string v1, "CREATE_FULL_SCREEN_EDGE_VIEW"
+    const-string v1, "RECORD_TOUCH_ACTION"
 
     .line 425
     .line 426
@@ -1121,7 +1121,7 @@
     .line 429
     .line 430
     .line 431
-    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->CREATE_FULL_SCREEN_EDGE_VIEW:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->RECORD_TOUCH_ACTION:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
     .line 432
     .line 433
@@ -1129,7 +1129,7 @@
 
     .line 434
     .line 435
-    const-string v1, "RECORD_TOUCH_ACTION"
+    const-string v1, "ACTION_DRAW"
 
     .line 436
     .line 437
@@ -1142,7 +1142,7 @@
     .line 440
     .line 441
     .line 442
-    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->RECORD_TOUCH_ACTION:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->ACTION_DRAW:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
     .line 443
     .line 444
@@ -1150,7 +1150,7 @@
 
     .line 445
     .line 446
-    const-string v1, "ACTION_DRAW"
+    const-string v1, "SCREEN_EDGE_ACTION"
 
     .line 447
     .line 448
@@ -1163,7 +1163,7 @@
     .line 451
     .line 452
     .line 453
-    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->ACTION_DRAW:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionEvent;->SCREEN_EDGE_ACTION:Leu/toneiv/ubktouch/action/model/MenuActionEvent;
 
     .line 454
     .line 455
@@ -1289,7 +1289,7 @@
             "Leu/toneiv/ubktouch/model/preferences/AllPref;",
             "I)",
             "Ljava/util/concurrent/CompletableFuture<",
-            "Lon1;",
+            "Lpo1;",
             ">;"
         }
     .end annotation

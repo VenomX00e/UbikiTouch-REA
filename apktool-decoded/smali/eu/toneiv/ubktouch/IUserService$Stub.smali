@@ -1,6 +1,6 @@
 .class public abstract Leu/toneiv/ubktouch/IUserService$Stub;
 .super Landroid/os/Binder;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
 
 # interfaces
 .implements Leu/toneiv/ubktouch/IUserService;
@@ -823,7 +823,7 @@
 
     .line 323
     :pswitch_13
-    invoke-interface {p0}, Leu/toneiv/ubktouch/IUserService;->previousApp()Lkk;
+    invoke-interface {p0}, Leu/toneiv/ubktouch/IUserService;->previousApp()Lmk;
 
     .line 324
     .line 325
@@ -845,7 +845,7 @@
     .line 333
     .line 334
     .line 335
-    invoke-virtual {p0, p3, v1}, Lkk;->writeToParcel(Landroid/os/Parcel;I)V
+    invoke-interface {p0, p3, v1}, Landroid/os/Parcelable;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 336
     .line 337

@@ -1,398 +1,318 @@
-.class public final Lpd3;
-.super Ln02;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.class public final synthetic Lpd3;
+.super Ljava/lang/Object;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+# interfaces
+.implements Lm23;
 
 
 # instance fields
-.field public final a:Lc12;
+.field public final synthetic a:Lpn;
 
-.field public b:F
+.field public final synthetic b:J
 
-.field public final bgdu:Lc12;
+.field public final synthetic cjea:Lqd3;
 
-.field public c:Ldr;
-
-.field public final cjea:Lc12;
-
-.field public final mpow:Lzc3;
+.field public final synthetic mpow:Ljava/lang/Iterable;
 
 
 # direct methods
-.method public constructor <init>(Lr01;)V
-    .locals 3
+.method public synthetic constructor <init>(Lqd3;Ljava/lang/Iterable;Lpn;J)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ln02;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ldv2;
+    iput-object p1, p0, Lpd3;->cjea:Lqd3;
 
     .line 5
     .line 6
-    const-wide/16 v1, 0x0
+    iput-object p2, p0, Lpd3;->mpow:Ljava/lang/Iterable;
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, v2}, Ldv2;-><init>(J)V
+    iput-object p3, p0, Lpd3;->a:Lpn;
 
     .line 9
     .line 10
+    iput-wide p4, p0, Lpd3;->b:J
+
     .line 11
-    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
-
     .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    iput-object v0, p0, Lpd3;->bgdu:Lc12;
-
-    .line 16
-    .line 17
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 18
-    .line 19
-    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    iput-object v0, p0, Lpd3;->cjea:Lc12;
-
-    .line 24
-    .line 25
-    new-instance v0, Lzc3;
-
-    .line 26
-    .line 27
-    invoke-direct {v0, p1}, Lzc3;-><init>(Lr01;)V
-
-    .line 28
-    .line 29
-    .line 30
-    new-instance p1, Lee;
-
-    .line 31
-    .line 32
-    const/16 v1, 0x1b
-
-    .line 33
-    .line 34
-    invoke-direct {p1, v1, p0}, Lee;-><init>(ILjava/lang/Object;)V
-
-    .line 35
-    .line 36
-    .line 37
-    iput-object p1, v0, Lzc3;->cjea:Lex0;
-
-    .line 38
-    .line 39
-    iput-object v0, p0, Lpd3;->mpow:Lzc3;
-
-    .line 40
-    .line 41
-    sget-object p1, Lvj2;->m:Lvj2;
-
-    .line 42
-    .line 43
-    new-instance v0, Lc12;
-
-    .line 44
-    .line 45
-    sget-object v1, Ltb3;->xwzp:Ltb3;
-
-    .line 46
-    .line 47
-    invoke-direct {v0, v1, p1}, Lc12;-><init>(Ljava/lang/Object;Lvj2;)V
-
-    .line 48
-    .line 49
-    .line 50
-    iput-object v0, p0, Lpd3;->a:Lc12;
-
-    .line 51
-    .line 52
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    .line 53
-    .line 54
-    iput p1, p0, Lpd3;->b:F
-
-    .line 55
-    .line 56
     return-void
 .end method
 
 
 # virtual methods
-.method public final bgdu(Lsb1;)V
-    .locals 10
+.method public final nvkl()Ljava/lang/Object;
+    .locals 9
 
     .line 1
-    iget-object v0, p1, Lsb1;->cjea:Lyu;
+    iget-object v0, p0, Lpd3;->cjea:Lqd3;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lpd3;->c:Ldr;
+    iget-object v1, v0, Lqd3;->nvkl:Lvl2;
 
     .line 4
     .line 5
-    iget-object v2, p0, Lpd3;->mpow:Lzc3;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 6
     .line 7
-    if-nez v1, :cond_0
-
     .line 8
+    iget-object v2, p0, Lpd3;->mpow:Ljava/lang/Iterable;
+
     .line 9
-    iget-object v1, v2, Lzc3;->mpow:Lc12;
-
     .line 10
-    .line 11
-    invoke-virtual {v1}, Lc12;->getValue()Ljava/lang/Object;
+    invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
+    .line 11
     .line 12
     .line 13
+    move-result-object v3
+
     .line 14
-    move-result-object v1
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
     .line 15
-    check-cast v1, Ldr;
-
     .line 16
     .line 17
-    :cond_0
-    iget-object v3, p0, Lpd3;->cjea:Lc12;
+    move-result v3
 
     .line 18
+    const/4 v4, 0x0
+
     .line 19
-    invoke-virtual {v3}, Lc12;->getValue()Ljava/lang/Object;
+    if-nez v3, :cond_0
 
     .line 20
     .line 21
+    goto :goto_1
+
     .line 22
-    move-result-object v3
+    :cond_0
+    invoke-static {v2}, Lvl2;->mpow(Ljava/lang/Iterable;)Ljava/lang/String;
 
     .line 23
-    check-cast v3, Ljava/lang/Boolean;
-
     .line 24
     .line 25
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+    move-result-object v2
 
     .line 26
+    const-string v3, "UPDATE events SET num_attempts = num_attempts + 1 WHERE _id in "
+
     .line 27
     .line 28
-    move-result v3
+    invoke-virtual {v3, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 29
-    if-eqz v3, :cond_1
-
     .line 30
     .line 31
-    invoke-virtual {p1}, Lsb1;->getLayoutDirection()Ldb1;
+    move-result-object v2
 
     .line 32
+    const-string v3, "SELECT COUNT(*), transport_name FROM events WHERE num_attempts >= 16 GROUP BY transport_name"
+
     .line 33
     .line 34
-    move-result-object v3
+    invoke-virtual {v1}, Lvl2;->xwzp()Landroid/database/sqlite/SQLiteDatabase;
 
     .line 35
-    sget-object v4, Ldb1;->mpow:Ldb1;
-
     .line 36
     .line 37
-    if-ne v3, v4, :cond_1
+    move-result-object v5
 
     .line 38
-    .line 39
-    invoke-interface {v0}, Lhe0;->H()J
+    invoke-virtual {v5}, Landroid/database/sqlite/SQLiteDatabase;->beginTransaction()V
 
+    .line 39
     .line 40
     .line 41
+    :try_start_0
+    invoke-virtual {v5, v2}, Landroid/database/sqlite/SQLiteDatabase;->compileStatement(Ljava/lang/String;)Landroid/database/sqlite/SQLiteStatement;
+
     .line 42
-    move-result-wide v3
-
     .line 43
-    iget-object v0, v0, Lyu;->mpow:Lx3;
-
     .line 44
+    move-result-object v2
+
     .line 45
-    invoke-virtual {v0}, Lx3;->u()J
+    invoke-virtual {v2}, Landroid/database/sqlite/SQLiteStatement;->execute()V
 
     .line 46
     .line 47
     .line 48
-    move-result-wide v5
+    invoke-virtual {v5, v3, v4}, Landroid/database/sqlite/SQLiteDatabase;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
 
     .line 49
-    invoke-virtual {v0}, Lx3;->q()Lwu;
-
     .line 50
     .line 51
+    move-result-object v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 52
-    move-result-object v7
+    :goto_0
+    :try_start_1
+    invoke-interface {v2}, Landroid/database/Cursor;->moveToNext()Z
 
     .line 53
-    invoke-interface {v7}, Lwu;->b()V
-
     .line 54
     .line 55
+    move-result v3
+
     .line 56
-    :try_start_0
-    iget-object v7, v0, Lx3;->mpow:Ljava/lang/Object;
+    if-eqz v3, :cond_1
 
     .line 57
     .line 58
-    check-cast v7, Lh1;
+    const/4 v3, 0x0
 
     .line 59
-    .line 60
-    const/high16 v8, -0x40800000    # -1.0f
+    invoke-interface {v2, v3}, Landroid/database/Cursor;->getInt(I)I
 
+    .line 60
     .line 61
     .line 62
-    const/high16 v9, 0x3f800000    # 1.0f
+    move-result v3
 
     .line 63
+    const/4 v6, 0x1
+
     .line 64
-    invoke-virtual {v7, v8, v9, v3, v4}, Lh1;->A(FFJ)V
+    invoke-interface {v2, v6}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
 
     .line 65
     .line 66
     .line 67
-    iget v3, p0, Lpd3;->b:F
+    move-result-object v6
 
     .line 68
+    int-to-long v7, v3
+
     .line 69
-    invoke-virtual {v2, p1, v3, v1}, Lzc3;->bgdu(Lhe0;FLdr;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    sget-object v3, Lhj1;->d:Lhj1;
 
     .line 70
     .line 71
-    .line 72
-    invoke-virtual {v0}, Lx3;->q()Lwu;
+    invoke-virtual {v1, v7, v8, v3, v6}, Lvl2;->bgdu(JLhj1;Ljava/lang/String;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
+    .line 72
     .line 73
     .line 74
-    .line 75
-    move-result-object p1
-
-    .line 76
-    invoke-interface {p1}, Lwu;->mpow()V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v0, v5, v6}, Lx3;->N(J)V
-
-    .line 80
-    .line 81
-    .line 82
     goto :goto_0
 
+    .line 75
+    :cond_1
+    :try_start_2
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+
+    .line 76
+    .line 77
+    .line 78
+    const-string v2, "DELETE FROM events WHERE num_attempts >= 16"
+
+    .line 79
+    .line 80
+    invoke-virtual {v5, v2}, Landroid/database/sqlite/SQLiteDatabase;->compileStatement(Ljava/lang/String;)Landroid/database/sqlite/SQLiteStatement;
+
+    .line 81
+    .line 82
     .line 83
-    :catchall_0
-    move-exception p0
+    move-result-object v2
 
     .line 84
-    invoke-virtual {v0}, Lx3;->q()Lwu;
+    invoke-virtual {v2}, Landroid/database/sqlite/SQLiteStatement;->execute()V
 
     .line 85
     .line 86
     .line 87
-    move-result-object p1
+    invoke-virtual {v5}, Landroid/database/sqlite/SQLiteDatabase;->setTransactionSuccessful()V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 88
-    invoke-interface {p1}, Lwu;->mpow()V
-
     .line 89
     .line 90
-    .line 91
-    invoke-virtual {v0, v5, v6}, Lx3;->N(J)V
+    invoke-virtual {v5}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
 
+    .line 91
     .line 92
     .line 93
-    .line 94
-    throw p0
+    :goto_1
+    iget-object v0, v0, Lqd3;->mpow:Lmy;
 
+    .line 94
     .line 95
-    :cond_1
-    iget v0, p0, Lpd3;->b:F
+    invoke-interface {v0}, Lmy;->nvkl()J
 
     .line 96
     .line 97
-    invoke-virtual {v2, p1, v0, v1}, Lzc3;->bgdu(Lhe0;FLdr;)V
-
     .line 98
-    .line 99
-    .line 100
-    :goto_0
-    iget-object p0, p0, Lpd3;->a:Lc12;
+    move-result-wide v2
 
+    .line 99
+    iget-wide v5, p0, Lpd3;->b:J
+
+    .line 100
     .line 101
+    add-long/2addr v2, v5
+
     .line 102
-    invoke-virtual {p0}, Lc12;->getValue()Ljava/lang/Object;
+    new-instance v0, Lrl2;
 
     .line 103
     .line 104
+    iget-object p0, p0, Lpd3;->a:Lpn;
+
     .line 105
-    return-void
-.end method
+    .line 106
+    invoke-direct {v0, v2, v3, p0}, Lrl2;-><init>(JLpn;)V
 
-.method public final rqym(Ldr;)V
-    .locals 0
+    .line 107
+    .line 108
+    .line 109
+    invoke-virtual {v1, v0}, Lvl2;->nvkl(Ltl2;)Ljava/lang/Object;
 
-    .line 1
-    iput-object p1, p0, Lpd3;->c:Ldr;
+    .line 110
+    .line 111
+    .line 112
+    return-object v4
 
-    .line 2
-    .line 3
-    return-void
-.end method
+    .line 113
+    :catchall_0
+    move-exception p0
 
-.method public final tfhs()J
-    .locals 2
+    .line 114
+    goto :goto_2
 
-    .line 1
-    iget-object p0, p0, Lpd3;->bgdu:Lc12;
+    .line 115
+    :catchall_1
+    move-exception p0
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lc12;->getValue()Ljava/lang/Object;
+    .line 116
+    :try_start_3
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    .line 117
+    .line 118
+    .line 119
+    throw p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 7
-    check-cast p0, Ldv2;
+    .line 120
+    :goto_2
+    invoke-virtual {v5}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
 
-    .line 8
-    .line 9
-    iget-wide v0, p0, Ldv2;->xwzp:J
-
-    .line 10
-    .line 11
-    return-wide v0
-.end method
-
-.method public final xwzp(F)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lpd3;->b:F
-
-    .line 2
-    .line 3
-    return-void
+    .line 121
+    .line 122
+    .line 123
+    throw p0
 .end method

@@ -1,349 +1,791 @@
 .class public final Loq1;
-.super Ljava/lang/Object;
-.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+.super Landroid/widget/BaseAdapter;
+.source "r8-map-id-9c23489a06a90a81c4bb8943ede39182db639559cde706085845d87a386e5735"
+
+
+# static fields
+.field public static final b:I
+
+.field public static final c:I
 
 
 # instance fields
-.field public a:Z
+.field public final a:Lgu;
 
-.field public final synthetic b:Lio/apptik/widget/MultiSlider;
+.field public final cjea:Lnq1;
 
-.field public bgdu:Landroid/graphics/drawable/Drawable;
-
-.field public cjea:Landroid/graphics/drawable/Drawable;
-
-.field public mpow:I
-
-.field public nvkl:I
-
-.field public rqym:I
-
-.field public tfhs:Ljava/lang/String;
-
-.field public xwzp:I
+.field public mpow:Lz3;
 
 
 # direct methods
-.method public constructor <init>(Lio/apptik/widget/MultiSlider;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-static {v0}, Lsd3;->nvkl(Ljava/util/Calendar;)Ljava/util/Calendar;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v1
+
+    .line 6
+    const/4 v2, 0x4
+
+    .line 7
+    invoke-virtual {v1, v2}, Ljava/util/Calendar;->getMaximum(I)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v1
+
+    .line 11
+    sput v1, Loq1;->b:I
+
+    .line 12
+    .line 13
+    invoke-static {v0}, Lsd3;->nvkl(Ljava/util/Calendar;)Ljava/util/Calendar;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    const/4 v2, 0x5
+
+    .line 18
+    invoke-virtual {v1, v2}, Ljava/util/Calendar;->getMaximum(I)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    invoke-static {v0}, Lsd3;->nvkl(Ljava/util/Calendar;)Ljava/util/Calendar;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    const/4 v2, 0x7
+
+    .line 27
+    invoke-virtual {v0, v2}, Ljava/util/Calendar;->getMaximum(I)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v0
+
+    .line 31
+    add-int/2addr v0, v1
+
+    .line 32
+    add-int/lit8 v0, v0, -0x1
+
+    .line 33
+    .line 34
+    sput v0, Loq1;->c:I
+
+    .line 35
+    .line 36
+    return-void
+.end method
+
+.method public constructor <init>(Lnq1;Lgu;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Landroid/widget/BaseAdapter;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Loq1;->b:Lio/apptik/widget/MultiSlider;
+    iput-object p1, p0, Loq1;->cjea:Lnq1;
 
     .line 5
     .line 6
-    const-string v0, "thumb"
+    iput-object p2, p0, Loq1;->a:Lgu;
 
     .line 7
     .line 8
-    iput-object v0, p0, Loq1;->tfhs:Ljava/lang/String;
+    const/4 p0, 0x0
 
     .line 9
-    .line 10
-    const/4 v0, 0x1
-
-    .line 11
-    iput-boolean v0, p0, Loq1;->a:Z
-
-    .line 12
-    .line 13
-    iget v0, p1, Lio/apptik/widget/MultiSlider;->f:I
-
-    .line 14
-    .line 15
-    iput v0, p0, Loq1;->xwzp:I
-
-    .line 16
-    .line 17
-    iget p1, p1, Lio/apptik/widget/MultiSlider;->g:I
-
-    .line 18
-    .line 19
-    iput p1, p0, Loq1;->rqym:I
-
-    .line 20
-    .line 21
-    iput p1, p0, Loq1;->nvkl:I
-
-    .line 22
-    .line 23
-    return-void
+    throw p0
 .end method
 
 
 # virtual methods
-.method public final bgdu(I)V
+.method public final bgdu(I)Z
     .locals 2
 
     .line 1
-    iget-object v0, p0, Loq1;->b:Lio/apptik/widget/MultiSlider;
+    invoke-virtual {p0, p1}, Loq1;->tfhs(I)Ljava/lang/Long;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lio/apptik/widget/MultiSlider;->m:Ljava/util/LinkedList;
-
     .line 4
+    move-result-object p1
+
     .line 5
-    invoke-virtual {v1, p0}, Ljava/util/LinkedList;->contains(Ljava/lang/Object;)Z
+    if-eqz p1, :cond_0
 
     .line 6
     .line 7
-    .line 8
-    move-result v1
+    iget-object p0, p0, Loq1;->a:Lgu;
 
+    .line 8
     .line 9
-    if-eqz v1, :cond_0
+    iget-object p0, p0, Lgu;->a:Ld80;
 
     .line 10
     .line 11
-    invoke-virtual {v0, p0, p1}, Lio/apptik/widget/MultiSlider;->g(Loq1;I)V
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
 
     .line 12
     .line 13
     .line 14
-    return-void
+    move-result-wide v0
 
     .line 15
-    :cond_0
-    iput p1, p0, Loq1;->nvkl:I
+    iget-wide p0, p0, Ld80;->cjea:J
 
     .line 16
     .line 17
-    return-void
-.end method
-
-.method public final nvkl(I)V
-    .locals 2
-
-    .line 1
-    iget v0, p0, Loq1;->xwzp:I
-
-    .line 2
-    .line 3
-    if-ge p1, v0, :cond_0
-
-    .line 4
-    .line 5
-    move p1, v0
-
-    .line 6
-    :cond_0
-    iget-object v0, p0, Loq1;->b:Lio/apptik/widget/MultiSlider;
-
-    .line 7
-    .line 8
-    iget v1, v0, Lio/apptik/widget/MultiSlider;->g:I
-
-    .line 9
-    .line 10
-    if-le p1, v1, :cond_1
-
-    .line 11
-    .line 12
-    move p1, v1
-
-    .line 13
-    :cond_1
-    iget v1, p0, Loq1;->rqym:I
-
-    .line 14
-    .line 15
-    if-eq v1, p1, :cond_2
-
-    .line 16
-    .line 17
-    iput p1, p0, Loq1;->rqym:I
+    cmp-long p0, v0, p0
 
     .line 18
     .line 19
-    iget v1, p0, Loq1;->nvkl:I
+    if-ltz p0, :cond_0
 
     .line 20
     .line 21
-    if-le v1, p1, :cond_2
+    const/4 p0, 0x1
 
     .line 22
+    return p0
+
     .line 23
-    iput p1, p0, Loq1;->nvkl:I
+    :cond_0
+    const/4 p0, 0x0
 
     .line 24
-    .line 25
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
-
-    .line 26
-    .line 27
-    .line 28
-    :cond_2
-    return-void
+    return p0
 .end method
 
-.method public final rqym(Z)V
+.method public final cjea()I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Loq1;->nvkl()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iget-object p0, p0, Loq1;->cjea:Lnq1;
+
+    .line 6
+    .line 7
+    iget p0, p0, Lnq1;->c:I
+
+    .line 8
+    .line 9
+    add-int/2addr v0, p0
+
+    .line 10
+    add-int/lit8 v0, v0, -0x1
+
+    .line 11
+    .line 12
+    return v0
+.end method
+
+.method public final getCount()I
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Loq1;->a:Z
+    sget p0, Loq1;->c:I
 
     .line 2
     .line 3
-    iget-object p1, p0, Loq1;->bgdu:Landroid/graphics/drawable/Drawable;
+    return p0
+.end method
+
+.method public final bridge synthetic getItem(I)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Loq1;->tfhs(I)Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getItemId(I)J
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Loq1;->cjea:Lnq1;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lnq1;->b:I
 
     .line 4
     .line 5
-    if-eqz p1, :cond_1
+    div-int/2addr p1, p0
+
+    .line 6
+    int-to-long p0, p1
+
+    .line 7
+    return-wide p0
+.end method
+
+.method public final getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 4
+
+    .line 1
+    invoke-virtual {p3}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v1, p0, Loq1;->mpow:Lz3;
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Loq1;->xwzp()Z
+    if-nez v1, :cond_0
+
+    .line 8
+    .line 9
+    new-instance v1, Lz3;
+
+    .line 10
+    .line 11
+    const/16 v2, 0xd
+
+    .line 12
+    .line 13
+    invoke-direct {v1, v0, v2}, Lz3;-><init>(Landroid/content/Context;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v1, p0, Loq1;->mpow:Lz3;
+
+    .line 17
+    .line 18
+    :cond_0
+    move-object v0, p2
+
+    .line 19
+    check-cast v0, Landroid/widget/TextView;
+
+    .line 20
+    .line 21
+    const/4 v1, 0x0
+
+    .line 22
+    if-nez p2, :cond_1
+
+    .line 23
+    .line 24
+    invoke-virtual {p3}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p2
+
+    .line 28
+    invoke-static {p2}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p2
+
+    .line 32
+    sget v0, Ldc2;->mtrl_calendar_day:I
+
+    .line 33
+    .line 34
+    invoke-virtual {p2, v0, p3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p2
+
+    .line 38
+    move-object v0, p2
+
+    .line 39
+    check-cast v0, Landroid/widget/TextView;
+
+    .line 40
+    .line 41
+    :cond_1
+    invoke-virtual {p0}, Loq1;->nvkl()I
+
+    .line 42
+    .line 43
+    .line 44
+    move-result p2
+
+    .line 45
+    sub-int p2, p1, p2
+
+    .line 46
+    .line 47
+    if-ltz p2, :cond_3
+
+    .line 48
+    .line 49
+    iget-object p3, p0, Loq1;->cjea:Lnq1;
+
+    .line 50
+    .line 51
+    iget v2, p3, Lnq1;->c:I
+
+    .line 52
+    .line 53
+    if-lt p2, v2, :cond_2
+
+    .line 54
+    .line 55
+    goto :goto_0
+
+    .line 56
+    :cond_2
+    const/4 v2, 0x1
+
+    .line 57
+    add-int/2addr p2, v2
+
+    .line 58
+    invoke-virtual {v0, p3}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p3
+
+    .line 65
+    invoke-virtual {p3}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p3
+
+    .line 69
+    iget-object p3, p3, Landroid/content/res/Configuration;->locale:Ljava/util/Locale;
+
+    .line 70
+    .line 71
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object p2
+
+    .line 75
+    filled-new-array {p2}, [Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p2
+
+    .line 79
+    const-string v3, "%d"
+
+    .line 80
+    .line 81
+    invoke-static {p3, v3, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object p2
+
+    .line 85
+    invoke-virtual {v0, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 86
+    .line 87
+    .line 88
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 89
+    .line 90
+    .line 91
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    .line 92
+    .line 93
+    .line 94
+    goto :goto_1
+
+    .line 95
+    :cond_3
+    :goto_0
+    const/16 p2, 0x8
+
+    .line 96
+    .line 97
+    invoke-virtual {v0, p2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 98
+    .line 99
+    .line 100
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    .line 101
+    .line 102
+    .line 103
+    :goto_1
+    invoke-virtual {p0, p1}, Loq1;->tfhs(I)Ljava/lang/Long;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object p0
+
+    .line 107
+    if-nez p0, :cond_4
+
+    .line 108
+    .line 109
+    goto :goto_2
+
+    .line 110
+    :cond_4
+    if-nez v0, :cond_5
+
+    .line 111
+    .line 112
+    :goto_2
+    return-object v0
+
+    .line 113
+    :cond_5
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-static {}, Lsd3;->rqym()Ljava/util/Calendar;
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object p0
+
+    .line 120
+    invoke-virtual {p0}, Ljava/util/Calendar;->getTimeInMillis()J
+
+    .line 121
+    .line 122
+    .line 123
+    const/4 p0, 0x0
+
+    .line 124
+    throw p0
+.end method
+
+.method public final hasStableIds()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final nvkl()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Loq1;->a:Lgu;
+
+    .line 2
+    .line 3
+    iget v0, v0, Lgu;->c:I
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Loq1;->cjea:Lnq1;
+
+    .line 6
+    .line 7
+    iget-object v1, p0, Lnq1;->cjea:Ljava/util/Calendar;
+
+    .line 8
+    .line 9
+    const/4 v2, 0x7
+
+    .line 10
+    invoke-virtual {v1, v2}, Ljava/util/Calendar;->get(I)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v2
+
+    .line 14
+    if-lez v0, :cond_0
+
+    .line 15
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    invoke-virtual {v1}, Ljava/util/Calendar;->getFirstDayOfWeek()I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    :goto_0
+    sub-int/2addr v2, v0
+
+    .line 22
+    if-gez v2, :cond_1
+
+    .line 23
+    .line 24
+    iget p0, p0, Lnq1;->b:I
+
+    .line 25
+    .line 26
+    add-int/2addr v2, p0
+
+    .line 27
+    :cond_1
+    return v2
+.end method
+
+.method public final rqym(I)I
+    .locals 1
+
+    .line 1
+    add-int/lit8 p1, p1, -0x1
+
+    .line 2
+    .line 3
+    :goto_0
+    invoke-virtual {p0}, Loq1;->nvkl()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-lt p1, v0, :cond_1
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Loq1;->bgdu(I)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-eqz v0, :cond_0
+
+    .line 14
+    .line 15
+    return p1
+
+    .line 16
+    :cond_0
+    add-int/lit8 p1, p1, -0x1
+
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_1
+    const/4 p0, -0x1
+
+    .line 20
+    return p0
+.end method
+
+.method public final tfhs(I)Ljava/lang/Long;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Loq1;->nvkl()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-lt p1, v0, :cond_1
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Loq1;->cjea()I
 
     .line 8
     .line 9
     .line 10
-    move-result p1
+    move-result v0
 
     .line 11
-    iget-object p0, p0, Loq1;->bgdu:Landroid/graphics/drawable/Drawable;
+    if-le p1, v0, :cond_0
 
     .line 12
     .line 13
-    if-eqz p1, :cond_0
+    goto :goto_0
 
     .line 14
-    .line 15
-    const p1, 0x101009e
+    :cond_0
+    invoke-virtual {p0}, Loq1;->nvkl()I
 
+    .line 15
     .line 16
     .line 17
+    move-result v0
+
     .line 18
-    filled-new-array {p1}, [I
+    sub-int/2addr p1, v0
 
     .line 19
+    add-int/lit8 p1, p1, 0x1
+
     .line 20
     .line 21
-    move-result-object p1
+    iget-object p0, p0, Loq1;->cjea:Lnq1;
 
     .line 22
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
-
     .line 23
+    iget-object p0, p0, Lnq1;->cjea:Ljava/util/Calendar;
+
     .line 24
     .line 25
-    return-void
+    invoke-static {p0}, Lsd3;->xwzp(Ljava/util/Calendar;)Ljava/util/Calendar;
 
     .line 26
-    :cond_0
-    const p1, -0x101009e
-
     .line 27
     .line 28
+    move-result-object p0
+
     .line 29
-    filled-new-array {p1}, [I
+    const/4 v0, 0x5
 
     .line 30
+    invoke-virtual {p0, v0, p1}, Ljava/util/Calendar;->set(II)V
+
     .line 31
     .line 32
-    move-result-object p1
-
     .line 33
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
+    invoke-virtual {p0}, Ljava/util/Calendar;->getTimeInMillis()J
 
     .line 34
     .line 35
     .line 36
+    move-result-wide p0
+
+    .line 37
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    return-object p0
+
+    .line 42
     :cond_1
-    return-void
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 43
+    return-object p0
 .end method
 
-.method public final tfhs(I)V
-    .locals 2
+.method public final xwzp(I)I
+    .locals 1
 
     .line 1
-    iget v0, p0, Loq1;->rqym:I
+    :cond_0
+    add-int/lit8 p1, p1, 0x1
 
     .line 2
     .line 3
-    if-le p1, v0, :cond_0
+    invoke-virtual {p0}, Loq1;->cjea()I
 
     .line 4
     .line 5
-    move p1, v0
-
     .line 6
-    :cond_0
-    iget-object v0, p0, Loq1;->b:Lio/apptik/widget/MultiSlider;
+    move-result v0
 
     .line 7
+    if-gt p1, v0, :cond_1
+
     .line 8
-    iget v1, v0, Lio/apptik/widget/MultiSlider;->f:I
-
     .line 9
-    .line 10
-    if-ge p1, v1, :cond_1
+    invoke-virtual {p0, p1}, Loq1;->bgdu(I)Z
 
+    .line 10
     .line 11
     .line 12
-    move p1, v1
+    move-result v0
 
     .line 13
-    :cond_1
-    iget v1, p0, Loq1;->xwzp:I
+    if-eqz v0, :cond_0
 
     .line 14
     .line 15
-    if-eq v1, p1, :cond_2
+    return p1
 
     .line 16
+    :cond_1
+    const/4 p0, -0x1
+
     .line 17
-    iput p1, p0, Loq1;->xwzp:I
-
-    .line 18
-    .line 19
-    iget v1, p0, Loq1;->nvkl:I
-
-    .line 20
-    .line 21
-    if-ge v1, p1, :cond_2
-
-    .line 22
-    .line 23
-    iput p1, p0, Loq1;->nvkl:I
-
-    .line 24
-    .line 25
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
-
-    .line 26
-    .line 27
-    .line 28
-    :cond_2
-    return-void
-.end method
-
-.method public final xwzp()Z
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Loq1;->a:Z
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x1
-
-    .line 6
-    return p0
-
-    .line 7
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 8
     return p0
 .end method
