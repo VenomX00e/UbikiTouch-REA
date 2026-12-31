@@ -39,12 +39,32 @@ jobs:
           java -jar /tmp/apktool.jar b -p /tmp/apktool-fw apktool-decoded -o dist/UbikiTouch-unsigned.apk
 
       - name: Align & Sign APK
+        env:
+          SIGNING_KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_B64 }}
+          SIGNING_KEYSTORE_PASS: ${{ secrets.SIGNING_KEYSTORE_PASS }}
+          SIGNING_KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
+          SIGNING_KEY_PASS: ${{ secrets.SIGNING_KEY_PASS }}
         run: |
           BUILD_TOOLS=$(ls -1d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
           echo "Using build-tools: $BUILD_TOOLS"
           "$BUILD_TOOLS/zipalign" -p -f 4 dist/UbikiTouch-unsigned.apk dist/UbikiTouch-aligned.apk
-          keytool -genkeypair -v -keystore /tmp/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
-          "$BUILD_TOOLS/apksigner" sign --ks /tmp/debug.keystore --ks-pass pass:android --ks-key-alias androiddebugkey --key-pass pass:android --out dist/UbikiTouch-debug-signed.apk dist/UbikiTouch-aligned.apk
+          if [ -n "$SIGNING_KEYSTORE_B64" ]; then
+            echo "Signing with persistent repository keystore"
+            printf '%s' "$SIGNING_KEYSTORE_B64" | base64 -d > /tmp/release.keystore
+            KS_PATH=/tmp/release.keystore
+            KS_PASS="$SIGNING_KEYSTORE_PASS"
+            KS_ALIAS="$SIGNING_KEY_ALIAS"
+            KEY_PASS="$SIGNING_KEY_PASS"
+          else
+            echo "Signing with ephemeral debug keystore"
+            keytool -genkeypair -v -keystore /tmp/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+            KS_PATH=/tmp/debug.keystore
+            KS_PASS=android
+            KS_ALIAS=androiddebugkey
+            KEY_PASS=android
+          fi
+          "$BUILD_TOOLS/apksigner" sign --ks "$KS_PATH" --ks-pass "pass:$KS_PASS" --ks-key-alias "$KS_ALIAS" --key-pass "pass:$KEY_PASS" --out dist/UbikiTouch-debug-signed.apk dist/UbikiTouch-aligned.apk
+          rm -f /tmp/release.keystore /tmp/debug.keystore
           "$BUILD_TOOLS/apksigner" verify dist/UbikiTouch-debug-signed.apk
 
       - name: Upload Signed APK artifact
